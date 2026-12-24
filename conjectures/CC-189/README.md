@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-189-1469598104022875299`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-189-1469598104022875338`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-189-C1` | `ev-frame` | Metagenomic phage contigs show that CRISPR-like cassettes inside one family of TnpB/Cas12f-like gene | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 67/72 = 93.05% | Internal SVG label check (figures/ev-frame-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-189-0654-1469598104012054223` |
 | `CC-189-C2` | `ev-renewal` | Sequence comparisons between related genes suggest that repeats and spacers are renewed after a cass | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 3/36 = 8.33% | Internal SVG label check (figures/ev-renewal-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-189-0655-1469598104012274479` |
 | `CC-189-C3` | `ev-pairing` | Many cassette sequences also contain a hairpin that is predicted to pair with the repeat, as in a gu | **PARTIALLY_SUPPORTED** | Kernel proportion: 61/72 = 84.72% | Internal SVG label check (figures/ev-pairing-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations i | `LUNAR-25.1-CLM-189-0656-1469598104012038013` |
-| `CC-189-C4` | `ev-ruvc` | Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease | **PARTIALLY_SUPPORTED** | Kernel proportion: 2/68 = 2.94% | Internal SVG label check (figures/ev-ruvc-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in sou | `LUNAR-25.1-CLM-189-0657-1469598104012267871` |
+| `CC-189-C4` | `ev-ruvc` | Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease | **PARTIALLY_SUPPORTED** | Kernel proportion: 2/68 = 2.94% | Independent RCSB PDB 3D geometry: 8H1J(ch=1,L1=362,clashes=0,lig=ZN) | Internal SVG label check (figures/ev-ruvc-chart.svg): 5 | `LUNAR-25.1-CLM-189-0657-1469598104012267571` |

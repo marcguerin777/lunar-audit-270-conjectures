@@ -3,10 +3,10 @@
   "cid": 317,
   "title": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-317-1469598103630257989",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-317-1469598103630258028",
   "statuses": [
     "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED"
@@ -113,8 +113,8 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "RCSB_PDB_3D:7NAK",
       "data_used": "RCSB_PDB_3D:7NAK [source: conj_317.json#ev-folds + figure.svg sha256:51ee40bcb5de]",
-      "calculated_value": "Independent RCSB PDB 3D residue & coordinate check: 7NAK (matched residues=Glu642, Ca=1120, clashes=0)",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Directly verified against independent downloaded public PDB 3D residue coordinates, UniProtKB/RefSeq sequence, or IUPAC 2021 mass (<=10 ppm, Cox & Mann 2008) with no severe caveats.",
+      "calculated_value": "Independent RCSB PDB 3D geometry: 7NAK(ch=8,L1=140,clashes=0,lig=1QD) | Independent RCSB PDB 3D residue & coordinate check: 7NAK (matched residues=Glu642, Ca=1120, clashes=0)",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
       "verdict": "CONFIRMED_BY_PUBLIC_DATA",
       "verdict_code": 1,
       "k1": 0,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted active site alone does not show that bacterial HET cleaves NAD+. Structure predictions showed no docking of HET with Thoeris proteins from the same locus (0 of 33 pairs), although this test was weak.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620659119"
+      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620658819"
     }
   ]
 }

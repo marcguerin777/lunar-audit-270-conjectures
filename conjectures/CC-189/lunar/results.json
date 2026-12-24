@@ -3,10 +3,10 @@
   "cid": 189,
   "title": "CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-189-1469598104022875299",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-189-1469598104022875338",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -110,11 +110,11 @@
       "cc_id": "CC-189",
       "block_id": "ev-ruvc",
       "claim_text": "Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease domain appears inactive.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_189.json#ev-ruvc + figures/ev-ruvc-chart.svg sha256:45621266bb5b]",
-      "calculated_value": "Kernel proportion: 2/68 = 2.94% | Internal SVG label check (figures/ev-ruvc-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "RCSB_PDB_3D:8H1J",
+      "data_used": "RCSB_PDB_3D:8H1J [source: conj_189.json#ev-ruvc + figures/ev-ruvc-chart.svg sha256:45621266bb5b]",
+      "calculated_value": "Kernel proportion: 2/68 = 2.94% | Independent RCSB PDB 3D geometry: 8H1J(ch=1,L1=362,clashes=0,lig=ZN) | Internal SVG label check (figures/ev-ruvc-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 2,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Sequence alone does not establish that the RuvC domain is inactive. A TnpB and a Fanzor nuclease that also lack the usual catalytic glutamate use an alternative one to cleave DNA in vitro [9].",
-      "kernel_trace_id": "LUNAR-25.1-CLM-189-0657-1469598104012267871"
+      "kernel_trace_id": "LUNAR-25.1-CLM-189-0657-1469598104012267571"
     }
   ]
 }

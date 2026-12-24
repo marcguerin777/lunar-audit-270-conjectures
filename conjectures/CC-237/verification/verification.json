@@ -9,7 +9,7 @@
   "claims_confrontable": 3,
   "claims_insufficient": 0,
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
+    "CONFIRMED_BY_PUBLIC_DATA",
     "PARTIALLY_SUPPORTED"
   ]
 }

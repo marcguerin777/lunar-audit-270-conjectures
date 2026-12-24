@@ -3,10 +3,10 @@
   "cid": 122,
   "title": "Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-122-1469598103955350559",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-122-1469598103955350559",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -29,7 +29,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_122.json#ev-range + figures/ev-range-chart.svg sha256:bcc2cad1282e]",
-      "calculated_value": "Kernel proportion: 0/29 = 0.00% | Internal SVG label check (figures/ev-range-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel proportion: 0/29 = 0.00% | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 5/5 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-range-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,

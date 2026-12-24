@@ -3,10 +3,10 @@
   "cid": 138,
   "title": "A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-138-1469598104069392459",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-138-1469598104069392459",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -85,7 +85,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_138.json#ev-joints + figures/ev-joints-chart.svg sha256:d7471c62f850]",
-      "calculated_value": "Kernel proportion: 94/141 = 66.66% (text stated 67.0%) | Internal SVG label check (figures/ev-joints-chart.svg): 6 numerical values matched in Anthropic SVG",
+      "calculated_value": "Kernel proportion: 94/141 = 66.66% (text stated 67.0%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 3/3 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-joints-chart.svg): 6 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,

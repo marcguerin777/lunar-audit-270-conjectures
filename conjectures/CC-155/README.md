@@ -1,10 +1,10 @@
 # CC-155 — The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-155-1469598104052314552`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-155-1469598104052314603`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=28, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-155-C1` | `ev-trees` | Protein trees place a dinoflagellate Argonaute family beside prokaryotic Argonautes, and three of fo | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-155-0548-1469598104043186947` |
 | `CC-155-C2` | `ev-genes` | Genome sequences and gene models show that several dinoflagellate genera carry this Argonaute family | **PARTIALLY_SUPPORTED** | Kernel proportion: 11/13 = 84.61% | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: AL | `LUNAR-25.1-CLM-155-0549-1469598104043114682` |
 | `CC-155-C3` | `ev-spread` | Searches of protein databases and transcriptomes extend the gene family to at least 20 dinoflagellat | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 48/68 (70.58%) vs 22/68 (32.35%), delta=+38.23 pp, z=+4.46 | Internal SVG label check (figure.svg): 1 numerical values matched in An | `LUNAR-25.1-CLM-155-0550-1469598104043115282` |
-| `CC-155-C4` | `ev-residues` | Protein alignments show that most family members retain both the guide-binding pocket and the cataly | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 21/29 = 72.41% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-155-0551-1469598104043092397` |
+| `CC-155-C4` | `ev-residues` | Protein alignments show that most family members retain both the guide-binding pocket and the cataly | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 21/29 = 72.41% | Independent RCSB PDB 3D geometry: 4W5N(ch=1,L1=806,clashes=0,lig=IPH,MG) | Independent NCBI RefSeq verification: WP_05899882 | `LUNAR-25.1-CLM-155-0551-1469598104043087324` |

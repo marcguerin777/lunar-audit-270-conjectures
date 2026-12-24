@@ -3,14 +3,13 @@
   "cid": 98,
   "title": "Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-098-1469598103979586244",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-098-1469598103979586296",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED",
-    "INSUFFICIENT_EVIDENCE"
+    "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
@@ -55,13 +54,13 @@
       "cc_id": "CC-098",
       "block_id": "ev-strain",
       "claim_text": "Nanopore reads of a *Flavobacterium columnare* prophage extend the pattern to Cas9, with frequent misreads on both strands at all six guided PAMs.",
-      "verification_scope": "NON_CONFRONTABLE",
-      "public_data_sources": "none",
-      "data_used": "none [source: conj_98.json#ev-strain + figure.svg sha256:d56c3894ec0c]",
-      "calculated_value": "Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R4 (NON_CONFRONTABLE): No confrontable quantitative metric, SVG numeric match, or directly testable public-DB sequence/structure/mass assertion in this block.",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "verdict_code": 4,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_016510.2; NCBI_Genome_CDS_tRNA:GCF_000240075.2",
+      "data_used": "NCBI_RefSeq:NC_016510.2; NCBI_Genome_CDS_tRNA:GCF_000240075.2 [source: conj_98.json#ev-strain + figure.svg sha256:d56c3894ec0c]",
+      "calculated_value": "Independent NCBI RefSeq verification: NC_016510.2(len=3162432bp) | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000240075.2(CDS=2697,tRNA=74,GC=32.16%,GAA=51896,GAG=8888,TTA=45623,stops={'TAA': 2109, 'TAG': 366, 'TGA': 194, 'TTA': 3}) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=1, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=85.37% | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -75,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The misreads could reflect DNA damage at bound Cas9 [6][7] rather than chemical marking. One phage lineage carrying the candidate genes kept apparent marks after over 20 doublings on a host without matching guides.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-098-0359-1469598103967676033"
+      "kernel_trace_id": "LUNAR-25.1-CLM-098-0359-1469598103967481983"
     },
     {
       "claim_id": "CC-098-C3",

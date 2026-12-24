@@ -3,10 +3,10 @@
   "cid": 105,
   "title": "A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-105-1469598103972561574",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-105-1469598103972561613",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -29,7 +29,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_105.json#ev-mark + figures/ev-mark-chart.svg sha256:4394c839b132]",
-      "calculated_value": "Kernel proportion: 39/9783 = 0.39% | Internal SVG label check (figures/ev-mark-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel proportion: 39/9783 = 0.39% | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-mark-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -110,11 +110,11 @@
       "cc_id": "CC-105",
       "block_id": "ev-folds",
       "claim_text": "Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein predicted to fold like RelE toxins, which cleave mRNA on ribosomes.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_105.json#ev-folds + figure.svg sha256:ced434a92dde]",
-      "calculated_value": "Kernel matched contrast #1: 179/351 (50.99%) vs 5/463 (1.07%), delta=+49.92 pp, z=+16.86 | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "RCSB_PDB_3D:2A6R; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "RCSB_PDB_3D:2A6R; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_105.json#ev-folds + figure.svg sha256:ced434a92dde]",
+      "calculated_value": "Kernel matched contrast #1: 179/351 (50.99%) vs 5/463 (1.07%), delta=+49.92 pp, z=+16.86 | Independent RCSB PDB 3D geometry: 2A6R(ch=6,L1=84,clashes=0,lig=MG) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_000316575.1(comp=100.0%,contam=0.1%,GC=42.2%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=1, MQ=0, 0 flagged | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 179,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "An ordinary HigB-type toxin, rather than either untested candidate, could make the cuts. Spacer starts lack the stop-codon clustering seen with overexpressed RelE and show a five-nucleotide offset that known ribosomal A-site cuts alone would not produce.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-105-0385-1469598103973006507"
+      "kernel_trace_id": "LUNAR-25.1-CLM-105-0385-1469598103973014015"
     }
   ]
 }

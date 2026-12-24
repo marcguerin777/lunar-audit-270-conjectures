@@ -3,8 +3,8 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-123-1469598103954385497`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-123-1469598103954385497`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=5; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -21,5 +21,5 @@
 |:---|:---|:---|:---|:---|:---|
 | `CC-123-C1` | `ev-females` | Whole-body DNA reads of probable female pigeon lice show that inherited giant Cryptons are almost en | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-females-chart.svg): 6 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-123-0442-1469598103942192074` |
 | `CC-123-C2` | `ev-males` | Whole-body DNA reads of probable males show that giant Cryptons persist almost exclusively on an ove | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 190/306 (62.09%) vs 2/271 (0.73%), delta=+61.36 pp, z=+15.61 | Kernel matched contrast #2: 95/101 (94.06%) vs 93/99 (93.94%), delta= | `LUNAR-25.1-CLM-123-0443-1469598103941902757` |
-| `CC-123-C3` | `ev-activin` | DNA reads of 110 pigeon lice show that a Crypton fixed in the population is missing from part of eve | **PARTIALLY_SUPPORTED** | Kernel proportion: 60/77 = 77.92% | Internal SVG label check (figures/ev-activin-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations i | `LUNAR-25.1-CLM-123-0444-1469598103941838099` |
+| `CC-123-C3` | `ev-activin` | DNA reads of 110 pigeon lice show that a Crypton fixed in the population is missing from part of eve | **PARTIALLY_SUPPORTED** | Kernel proportion: 60/77 = 77.92% | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures | `LUNAR-25.1-CLM-123-0444-1469598103941838099` |
 | `CC-123-C4` | `ev-songbird` | DNA reads from another louse group, the *Brueelia* complex, show that most individuals carry a relat | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 0/19 = 0.00% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-123-0445-1469598103942086738` |

@@ -3,10 +3,10 @@
   "cid": 1,
   "title": "Some stalked ciliates may assemble codons by splicing arrays of tens to hundreds of 1- and 2-nucleotide exons",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-001-1469598103933965931",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-001-1469598103933965714",
   "statuses": [
     "PARTIALLY_SUPPORTED"
   ],
@@ -81,11 +81,11 @@
       "cc_id": "CC-001",
       "block_id": "ev-frame",
       "claim_text": "Codon counts show that the joined exons are depleted of the stop codon TGA in only one reading frame, as expected of coding sequence.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_1.json#ev-frame + figures/ev-frame-chart.svg sha256:83def50a29b7]",
-      "calculated_value": "Kernel proportion: 33/36 = 91.66% | Internal SVG label check (figures/ev-frame-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:XP_004208646.1",
+      "data_used": "NCBI_RefSeq:XP_004208646.1 [source: conj_1.json#ev-frame + figures/ev-frame-chart.svg sha256:83def50a29b7]",
+      "calculated_value": "Kernel proportion: 33/36 = 91.66% | Independent NCBI RefSeq verification: XP_004208646.1(len=260aa) | Internal SVG label check (figures/ev-frame-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 33,
@@ -101,7 +101,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "TGA depletion does not prove translation and could partly reflect avoidance of triplets resembling splice sites. In *Campanella*, about two-thirds of arrays match deposited proteins when unspliced, with the introns read as coding.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-001-0002-1469598103933404619"
+      "kernel_trace_id": "LUNAR-25.1-CLM-001-0002-1469598103933407083"
     },
     {
       "claim_id": "CC-001-C4",

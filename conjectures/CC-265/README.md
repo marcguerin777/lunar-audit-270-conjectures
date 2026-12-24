@@ -3,8 +3,8 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-265-1469598104081049728`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-265-1469598104081049814`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=19, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -20,6 +20,6 @@
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
 | `CC-265-C1` | `ev-virusgroups` | Cataloged human gut phage genomes with three or more predicted AGG start codons nearly always encode | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 134/136 (98.52%) vs 99/52444 (0.18%), delta=+98.34 pp, z=+172.44 | Internal SVG label check (figures/ev-virusgroups-chart.svg): 6 nu | `LUNAR-25.1-CLM-265-0862-1469598103669893779` |
-| `CC-265-C2` | `ev-match` | Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise | **PARTIALLY_SUPPORTED** | Kernel proportion: 16/20 = 80.00% | Internal SVG label check (figures/ev-match-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in  | `LUNAR-25.1-CLM-265-0863-1469598103669834705` |
+| `CC-265-C2` | `ev-match` | Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise | **PARTIALLY_SUPPORTED** | Kernel proportion: 16/20 = 80.00% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_009696275.1(CDS=5943,tRNA=52,GC=49.29%,GAA=79346,GAG=55315,TTA=124 | `LUNAR-25.1-CLM-265-0863-1469598103669972333` |
 | `CC-265-C3` | `ev-kin` | Alignments between related phages show that the same genes have predicted AGG starts more often in c | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 14/32 (43.75%) vs 2/30 (6.66%), delta=+37.09 pp, z=+3.33 | Internal SVG label check (figures/ev-kin-chart.svg): 5 numerical values m | `LUNAR-25.1-CLM-265-0864-1469598103670241676` |
-| `CC-265-C4` | `ev-structure` | Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature | **PARTIALLY_SUPPORTED** | Kernel proportion: 192/231 = 83.11% | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitati | `LUNAR-25.1-CLM-265-0865-1469598103669862798` |
+| `CC-265-C4` | `ev-structure` | Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature | **PARTIALLY_SUPPORTED** | Kernel proportion: 192/231 = 83.11% | Independent PRIDE REST API check: 1/1 live (PXD011515:0files) | Internal SVG label check (figures/ev-structure-chart.svg): | `LUNAR-25.1-CLM-265-0865-1469598103669890958` |

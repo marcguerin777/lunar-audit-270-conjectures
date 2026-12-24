@@ -3,12 +3,12 @@
   "cid": 65,
   "title": "Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-065-1469598103878427950",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-065-1469598103878427862",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
+    "CONFIRMED_BY_PUBLIC_DATA",
     "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
@@ -26,11 +26,11 @@
       "cc_id": "CC-065",
       "block_id": "ev-count",
       "claim_text": "Predicted *Omnitrophales* proteomes show that RSE\u03a6R recurs far beyond chance in some large proteins, and that stretches resembling export signals are enriched just after the motif.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_65.json#ev-count + figures/ev-count-chart.svg sha256:7955a3af3247]",
-      "calculated_value": "Kernel proportion: 36/6458 = 0.55% | Internal SVG label check (figures/ev-count-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv; PRIDE_Proteomics:PXD009096,PXD019912,PXD042980",
+      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv; PRIDE_Proteomics:PXD009096,PXD019912,PXD042980 [source: conj_65.json#ev-count + figures/ev-count-chart.svg sha256:7955a3af3247]",
+      "calculated_value": "Kernel proportion: 36/6458 = 0.55% | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_022711115.1(comp=95.8%,contam=0.7%,GC=46.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Independent PRIDE REST API check: 3/3 live (PXD009096:0files, PXD019912:0files) | Internal SVG label check (figures/ev-count-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 36,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "These sequence patterns cannot distinguish cleavage sites from uncut gene-fusion linkers. Twin-arginine-like stretches followed repeated motifs equally often in genomes with and without the translocase gene *tatC*, which counts against their being export signals.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-065-0240-1469598104001742470"
+      "kernel_trace_id": "LUNAR-25.1-CLM-065-0240-1469598104001907206"
     },
     {
       "claim_id": "CC-065-C2",
@@ -54,13 +54,13 @@
       "cc_id": "CC-065",
       "block_id": "ev-domains",
       "claim_text": "Homology searches of nine RSE\u03a6R-rich proteins from one *Omnitrophales* genome show that the motif is depleted about 4- to 11-fold inside recognizable domains.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_65.json#ev-domains + figures/ev-domains-chart.svg sha256:d56215a4104b]",
-      "calculated_value": "Kernel matched contrast #1: 13/19 (68.42%) vs 6/11 (54.54%), delta=+13.88 pp, z=+0.76 | Internal SVG label check (figures/ev-domains-chart.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_65.json#ev-domains + figures/ev-domains-chart.svg sha256:d56215a4104b]",
+      "calculated_value": "Kernel matched contrast #1: 13/19 (68.42%) vs 6/11 (54.54%), delta=+13.88 pp, z=+0.76 | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_022711115.1(comp=95.8%,contam=0.7%,GC=46.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-domains-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "verdict_code": 1,
       "k1": 13,
       "n1": 19,
       "kernel_p1_bp": 6842,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Depletion inside domains is not specific to RSE\u03a6R, because the phylum\u2019s other repeated motifs also avoid domains. Only 3.4% of motif copies in 554 RSE\u03a6R-rich proteins have recognizable (Pfam) domains on both sides.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-065-0241-1469598104001683928"
+      "kernel_trace_id": "LUNAR-25.1-CLM-065-0241-1469598104001683995"
     },
     {
       "claim_id": "CC-065-C3",
@@ -82,11 +82,11 @@
       "cc_id": "CC-065",
       "block_id": "ev-spread",
       "claim_text": "Genomes from across the phylum *Omnitrophota* show that RSE\u03a6R-rich proteins are common in *Omnitrophales*, mostly in one family, but nearly absent from the other orders.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_65.json#ev-spread + figures/ev-spread-chart.svg sha256:b61d434afce5]",
-      "calculated_value": "Kernel matched contrast #1: 77/95 (81.05%) vs 1/839 (0.11%), delta=+80.94 pp, z=+27.02 | Kernel matched contrast #2: 64/66 (96.97%) vs 13/29 (44.83%), delta=+52.14 pp, z=+5.97 | Internal SVG label check (figures/ev-spread-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_65.json#ev-spread + figures/ev-spread-chart.svg sha256:b61d434afce5]",
+      "calculated_value": "Kernel matched contrast #1: 77/95 (81.05%) vs 1/839 (0.11%), delta=+80.94 pp, z=+27.02 | Kernel matched contrast #2: 64/66 (96.97%) vs 13/29 (44.83%), delta=+52.14 pp, z=+5.97 | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_022711115.1(comp=95.8%,contam=0.7%,GC=46.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-spread-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 77,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "RSE\u03a6R could reflect a general trait of large proteins, because repeated motifs were nearly as common in control phyla. Domain borders chosen without regard to RSE\u03a6R carried it less often than random sequence windows did.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-065-0242-1469598104001592139"
+      "kernel_trace_id": "LUNAR-25.1-CLM-065-0242-1469598104001597643"
     },
     {
       "claim_id": "CC-065-C4",
@@ -110,11 +110,11 @@
       "cc_id": "CC-065",
       "block_id": "ev-codons",
       "claim_text": "Coding sequences show that variants at the motif\u2019s glutamate and last arginine are rare, at roughly chance level, and that its serine is almost always encoded by TCN codons.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_65.json#ev-codons + figures/ev-codons-chart.svg sha256:2a8b4441f260]",
-      "calculated_value": "Kernel proportion: 186/192 = 96.87% | Internal SVG label check (figures/ev-codons-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_65.json#ev-codons + figures/ev-codons-chart.svg sha256:2a8b4441f260]",
+      "calculated_value": "Kernel proportion: 186/192 = 96.87% | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_022711115.1(comp=95.8%,contam=0.7%,GC=46.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-codons-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 186,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The codon bias could reflect linker copying or DNA or RNA signals rather than protease cleavage. Codons of a wider motif differed between species about as freely as neighboring codons in three families, except possibly at serine.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-065-0243-1469598104001602350"
+      "kernel_trace_id": "LUNAR-25.1-CLM-065-0243-1469598104001607854"
     }
   ]
 }

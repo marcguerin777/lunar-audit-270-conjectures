@@ -3,15 +3,16 @@
   "cid": 235,
   "title": "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase \u03b5",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-235-1469598104102429865",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-235-1469598104102426655",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "PARTIALLY_SUPPORTED",
+    "DATA_ERROR"
   ],
-  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "primary_bucket": "FLAGGED_METHOD_OR_DATA",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -26,13 +27,13 @@
       "cc_id": "CC-235",
       "block_id": "ev-genomes",
       "claim_text": "Genome assemblies from both orders of acariform mites lack detectable endogenous *POLE1*, although they almost always contain other replication genes.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_235.json#ev-genomes + figures/ev-genomes-chart.svg sha256:7b08bf56adc5]",
-      "calculated_value": "Kernel matched contrast #1: 226/231 (97.83%) vs 0/20 (0.00%), delta=+97.83 pp, z=+14.02 | Internal SVG label check (figures/ev-genomes-chart.svg): 7 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Assembly_MIMAG_Flagged",
+      "data_used": "NCBI_Assembly_MIMAG_Flagged [source: conj_235.json#ev-genomes + figures/ev-genomes-chart.svg sha256:7b08bf56adc5]",
+      "calculated_value": "Kernel matched contrast #1: 226/231 (97.83%) vs 0/20 (0.00%), delta=+97.83 pp, z=+14.02 | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 6/6 found, HQ=0, FLAGGED=1 (GCF_000239435.1(suppressed)) | Internal SVG label check (figures/ev-genomes-chart.svg): 7 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R6 (INDEPENDENT_PUBLIC_DATA): Accession directly cited in this evidence block is suppressed/withdrawn in NCBI Assembly.",
+      "verdict": "DATA_ERROR",
+      "verdict_code": 6,
       "k1": 226,
       "n1": 231,
       "kernel_p1_bp": 9783,
@@ -46,7 +47,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The genome assemblies, many of them drafts filtered for contaminants [4], could have missed *POLE1*. Most acariform species retain POLE2, a subunit that binds POLE1 and was lost with it in some fungi [5].",
-      "kernel_trace_id": "LUNAR-25.1-CLM-235-0784-1469598104107367839"
+      "kernel_trace_id": "LUNAR-25.1-CLM-235-0784-1469598104107378897"
     },
     {
       "claim_id": "CC-235-C2",

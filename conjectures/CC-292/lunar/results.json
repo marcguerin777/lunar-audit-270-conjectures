@@ -3,10 +3,10 @@
   "cid": 292,
   "title": "Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-292-1469598103655590809",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-292-1469598103655590848",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -54,11 +54,11 @@
       "cc_id": "CC-292",
       "block_id": "ev-relatives",
       "claim_text": "Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases, suggesting a reaction that could explain the genetic associations.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_292.json#ev-relatives + figure.svg sha256:5fc554327a96]",
-      "calculated_value": "Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NP_001095841.1",
+      "data_used": "NCBI_RefSeq:NP_001095841.1 [source: conj_292.json#ev-relatives + figure.svg sha256:5fc554327a96]",
+      "calculated_value": "Independent NCBI RefSeq verification: NP_001095841.1(len=684aa) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Homology alone does not establish bromination by ERFAD, which could simply be a reductase [10]. Hypobromous acid from peroxidases [11] could equally make 6-bromotryptophan, and release of this acid might even explain OroF\u2019s own activity.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-292-0962-1469598103646721576"
+      "kernel_trace_id": "LUNAR-25.1-CLM-292-0962-1469598103646724040"
     },
     {
       "claim_id": "CC-292-C3",

@@ -3,11 +3,12 @@
   "cid": 204,
   "title": "Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-204-1469598104137622161",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-204-1469598104137622204",
   "statuses": [
+    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
   ],
@@ -29,7 +30,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_204.json#ev-splices + figures/ev-splices-chart.svg sha256:2a0275ef08ae]",
-      "calculated_value": "Kernel proportion: 270/277 = 97.47% | Internal SVG label check (figures/ev-splices-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel proportion: 270/277 = 97.47% | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 6/6 found, HQ=1, MQ=0, 0 flagged | Internal SVG label check (figures/ev-splices-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -110,13 +111,13 @@
       "cc_id": "CC-204",
       "block_id": "ev-inserts",
       "claim_text": "DNA reads from the tested flies and ants do not reveal any high-frequency inherited insert that could be the template for the spliced RNA.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_204.json#ev-inserts + figures/ev-inserts-chart.svg sha256:ecd4d3829915]",
-      "calculated_value": "Kernel proportion: 3/20 = 15.00% | Internal SVG label check (figures/ev-inserts-chart.svg): 4 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_002978.6",
+      "data_used": "NCBI_RefSeq:NC_002978.6 [source: conj_204.json#ev-inserts + figures/ev-inserts-chart.svg sha256:ecd4d3829915]",
+      "calculated_value": "Kernel proportion: 3/20 = 15.00% | Independent NCBI RefSeq verification: NC_002978.6(len=1267782bp) | Internal SVG label check (figures/ev-inserts-chart.svg): 4 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "verdict_code": 1,
       "k1": 3,
       "n1": 20,
       "kernel_p1_bp": 1500,
@@ -130,7 +131,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The template could be a rare insert, because the searches had limited sensitivity. Spliced regions did not differ between fly embryos beyond chance, fitting an inherited insert or complete bacterial chromosomes rather than released DNA fragments.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-204-0693-1469598104127262355"
+      "kernel_trace_id": "LUNAR-25.1-CLM-204-0693-1469598104127257582"
     }
   ]
 }

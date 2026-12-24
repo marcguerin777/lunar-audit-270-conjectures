@@ -1,10 +1,10 @@
 # CC-133 — Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
-- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-133-1469598103948527591`
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E2 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-133-1469598103948525380`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-133-C1` | `ev-match` | In long-read seawater metagenomes, many TAL-like repeat arrays from three plankton lineages partly m | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 202/337 = 59.94% (text stated 60.0%) | Internal SVG label check (figures/ev-match-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-133-0473-1469598104070007778` |
 | `CC-133-C2` | `ev-moves` | Flanking DNA retained from earlier sites reveals gene copies that have moved, most of which match th | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 26/59 = 44.06% (text stated 44.0%) | `LUNAR-25.1-CLM-133-0474-1469598104070087990` |
 | `CC-133-C3` | `ev-alleles` | Allele comparisons show that arrays also partly match bases removed by insertion, weakly suggesting  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 27/39 (69.23%) vs 1/20 (5.00%), delta=+64.23 pp, z=+4.68 | Internal SVG label check (figures/ev-alleles-chart.svg): 3 numerical valu | `LUNAR-25.1-CLM-133-0475-1469598104069671993` |
-| `CC-133-C4` | `ev-fold` | Protein sequences and structure models indicate that the arrays are fused to putative enzymes resemb | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-fold-structure.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-133-0476-1469598104069943828` |
+| `CC-133-C4` | `ev-fold` | Protein sequences and structure models indicate that the arrays are fused to putative enzymes resemb | **CONFIRMED_BY_PUBLIC_DATA** | Independent TMalign 3D superposition: AF-A0A835YZ04_vs_1EMH(ali=170,RMSD=4.23A,TM1=0.205,TM2=0.551); AF-A0A835YZ04_vs_1UI0(ali=170,RMSD=3.68A,TM1=0.212,TM2=0.66 | `LUNAR-25.1-CLM-133-0476-1469598104069911118` |

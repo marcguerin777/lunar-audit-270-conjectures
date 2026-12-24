@@ -3,10 +3,10 @@
   "cid": 306,
   "title": "Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-306-1469598103632888899",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-306-1469598103632888938",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,11 +26,11 @@
       "cc_id": "CC-306",
       "block_id": "ev-karl",
       "claim_text": "Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a split ribonucleotide reductase subunit, NrdA.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_306.json#ev-karl + figure.svg sha256:76c799fce6ca]",
-      "calculated_value": "Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:YP_009881478.1,YP_009881480.1",
+      "data_used": "NCBI_RefSeq:YP_009881478.1,YP_009881480.1 [source: conj_306.json#ev-karl + figure.svg sha256:76c799fce6ca]",
+      "calculated_value": "Independent NCBI RefSeq verification: YP_009881478.1(len=298aa), YP_009881480.1(len=647aa) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "Splicing is untested, and the protein halves could work without being joined, as those of another split NrdA do [8]. A 12-residue N-intein could also be too short to bind or fold with the C-intein.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-306-1011-1469598103628142094"
+      "kernel_trace_id": "LUNAR-25.1-CLM-306-1011-1469598103628144558"
     },
     {
       "claim_id": "CC-306-C2",

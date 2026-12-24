@@ -3,8 +3,8 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-049-1469598103898605016`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-049-1469598103898605016`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-049-C1` | `ev-assemblies` | Genome assemblies from 42 of 47 preselected moth and butterfly species reveal stretches of DNA that  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 42/47 (89.36%) vs 22/1208 (1.82%), delta=+87.54 pp, z=+26.77 | Internal SVG label check (figures/ev-assemblies-chart.svg): 6 numeric | `LUNAR-25.1-CLM-049-0186-1469598103884000818` |
+| `CC-049-C1` | `ev-assemblies` | Genome assemblies from 42 of 47 preselected moth and butterfly species reveal stretches of DNA that  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 42/47 (89.36%) vs 22/1208 (1.82%), delta=+87.54 pp, z=+26.77 | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ | `LUNAR-25.1-CLM-049-0186-1469598103884000818` |
 | `CC-049-C2` | `ev-molecules` | Long reads from eight moths and a seahorse contain the fragments in their assembled order, so the re | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-049-0187-1469598103884067468` |
 | `CC-049-C3` | `ev-animals` | Sequencing reads show that the junctions between fragments recur in a second animal in 8 of 16 speci | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 10146/10548 (96.18%) vs 1/9846 (0.01%), delta=+96.17 pp, z=+137.27 | Kernel matched contrast #2: 10146/10548 (96.19%) vs 454/519 (87 | `LUNAR-25.1-CLM-049-0188-1469598103883921324` |
 | `CC-049-C4` | `ev-ends` | Genome assemblies of five species show a common sequence motif at the fragment ends, as expected if  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 9/22 (40.90%) vs 4/25 (16.00%), delta=+24.90 pp, z=+1.90 | Internal SVG label check (figures/ev-ends-chart.svg): 4 numerical values  | `LUNAR-25.1-CLM-049-0189-1469598103883867990` |

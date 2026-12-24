@@ -3,10 +3,10 @@
   "cid": 135,
   "title": "Some insect Helitron transposases may recognize their transposon\u2019s 5\u2032 end through a modular code",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-135-1469598104068097666",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-135-1469598104068097666",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -113,7 +113,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_135.json#ev-reads + figures/ev-reads-chart.svg sha256:1ce97840a7d9]",
-      "calculated_value": "Kernel matched contrast #1: 14/17 (82.35%) vs 2/262 (0.76%), delta=+81.59 pp, z=+14.02 | Kernel matched contrast #2: 102/5346 (1.91%) vs 24/33472 (0.07%), delta=+1.83 pp, z=+21.92 | Internal SVG label check (figures/ev-reads-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel matched contrast #1: 14/17 (82.35%) vs 2/262 (0.76%), delta=+81.59 pp, z=+14.02 | Kernel matched contrast #2: 102/5346 (1.91%) vs 24/33472 (0.07%), delta=+1.83 pp, z=+21.92 | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-reads-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,

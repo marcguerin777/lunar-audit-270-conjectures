@@ -3,8 +3,8 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-310-1469598103637545806`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-310-1469598103637545845`
 - **MIMAG Assembly Quality Metadata**: MIMAG low completeness (<50%): GCF_002381345.1 (25.3%)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-310-C1` | `ev-genome` | Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome la | **PARTIALLY_SUPPORTED** | Kernel proportion: 52/54 = 96.29% | Internal SVG label check (figures/ev-genome-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in | `LUNAR-25.1-CLM-310-1023-1469598103615307753` |
+| `CC-310-C1` | `ev-genome` | Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome la | **PARTIALLY_SUPPORTED** | Kernel proportion: 52/54 = 96.29% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000011805.1(CDS=3793,tRNA=119,GC=39.0%,GAA=58759,GAG=22516,TTA=543 | `LUNAR-25.1-CLM-310-1023-1469598103614835622` |
 | `CC-310-C2` | `ev-lux` | Assemblies from the same two colonies show that, despite these losses, the bacterium retains six int | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 269/270 = 99.62% | Internal SVG bar check (figures/ev-lux-chart.svg): bar=100.00% vs text=99.63% (delta=0.370 pp; 1 bars) | `LUNAR-25.1-CLM-310-1024-1469598103615201183` |
 | `CC-310-C3` | `ev-seawater` | Amplicon surveys show that the bacterium’s 16S rRNA gene is present in all ten colonies examined but | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 4/720 = 0.55% | Internal SVG label check (figures/ev-seawater-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-310-1025-1469598103615368086` |
 | `CC-310-C4` | `ev-trees` | DNA and RNA reads from five colonies yield the same tree for the bacterium’s protein-coding genes an | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-310-1026-1469598103615504505` |

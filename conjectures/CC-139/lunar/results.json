@@ -3,10 +3,10 @@
   "cid": 139,
   "title": "Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-139-1469598104072490377",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-139-1469598104072490463",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,11 +26,11 @@
       "cc_id": "CC-139",
       "block_id": "ev-homology",
       "claim_text": "Sequence alignments show that a predicted protein fragment from a soil acidobacterium is closer to animal XXYLT1 than to any other known enzyme.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_139.json#ev-homology + figures/ev-homology-chart.svg sha256:8331b6a71d17]",
-      "calculated_value": "Kernel proportion: 7/8 = 87.50% | Internal SVG label check (figures/ev-homology-chart.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE, ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_040005235.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "NCBI_Genome_CDS_tRNA:GCA_040005235.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_139.json#ev-homology + figures/ev-homology-chart.svg sha256:8331b6a71d17]",
+      "calculated_value": "Kernel proportion: 7/8 = 87.50% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_040005235.1(CDS=5164,tRNA=42,GC=66.31%,GAA=41188,GAG=79430,TTA=1708,stops={'TAA': 871, 'TAG': 1580, 'TGA': 2590, 'TTA': 0}) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_040005235.1(comp=100.0%,contam=0.3%,GC=65.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=34.14% | Internal SVG label check (figures/ev-homology-chart.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE, ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 7,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "SMALL_SAMPLE;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A best match alone cannot establish orthology, because the GT8 family has many bacterial members. A GT8 tree grouped the bacterial XXYLT1-like proteins with animal XXYLT1, but only one of two branch-support measures upheld this.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-139-0497-1469598104059547997"
+      "kernel_trace_id": "LUNAR-25.1-CLM-139-0497-1469598104059244251"
     },
     {
       "claim_id": "CC-139-C2",
@@ -54,11 +54,11 @@
       "cc_id": "CC-139",
       "block_id": "ev-dna",
       "claim_text": "Genome assemblies indicate that the XXYLT1-like gene lies in bacterial DNA, despite its resemblance to animal genes.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_139.json#ev-dna + figures/ev-dna-chart.svg sha256:ad515dbf1199]",
-      "calculated_value": "Published quantitative metrics extracted: 95%, 95% | Written limitations in source block: CONTRADICTING_DATA, ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_040005235.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "NCBI_Genome_CDS_tRNA:GCA_040005235.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_139.json#ev-dna + figures/ev-dna-chart.svg sha256:ad515dbf1199]",
+      "calculated_value": "Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_040005235.1(CDS=5164,tRNA=42,GC=66.31%,GAA=41188,GAG=79430,TTA=1708,stops={'TAA': 871, 'TAG': 1580, 'TGA': 2590, 'TTA': 0}) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_040005235.1(comp=100.0%,contam=0.3%,GC=65.9%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=34.14% | Written limitations in source block: CONTRADICTING_DATA, ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "CONTRADICTING_DATA;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "An assembly error could still have joined the gene to its bacterial neighbors at a stretch of repetitive DNA. Most read pairs at the gene\u2019s truncated end contradict the contig\u2019s last 201 nucleotides.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-139-0498-1469598104059889439"
+      "kernel_trace_id": "LUNAR-25.1-CLM-139-0498-1469598104059452565"
     },
     {
       "claim_id": "CC-139-C3",

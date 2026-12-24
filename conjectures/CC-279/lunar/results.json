@@ -3,16 +3,16 @@
   "cid": 279,
   "title": "The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-279-1469598103659890998",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-279-1469598103659887776",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "PARTIALLY_SUPPORTED",
+    "DATA_ERROR"
   ],
-  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "primary_bucket": "FLAGGED_METHOD_OR_DATA",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -56,12 +56,12 @@
       "block_id": "ev-structure",
       "claim_text": "Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "RCSB_PDB_3D:5FPH",
-      "data_used": "RCSB_PDB_3D:5FPH [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
-      "calculated_value": "Independent RCSB PDB 3D residue & coordinate check: 5FPH (matched residues=Arg159,Glu106, Ca=2695, clashes=0) | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Directly verified against independent downloaded public PDB 3D residue coordinates, UniProtKB/RefSeq sequence, or IUPAC 2021 mass (<=10 ppm, Cox & Mann 2008) with no severe caveats.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "public_data_sources": "RCSB_PDB_3D:5FPH; NCBI_RefSeq:WP_072976126.1; NCBI_Genome_CDS_tRNA:GCF_000744835.1; NCBI_Assembly_MIMAG_Flagged",
+      "data_used": "RCSB_PDB_3D:5FPH; NCBI_RefSeq:WP_072976126.1; NCBI_Genome_CDS_tRNA:GCF_000744835.1; NCBI_Assembly_MIMAG_Flagged [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
+      "calculated_value": "Independent RCSB PDB 3D geometry: 5FPH(ch=7,L1=385,clashes=0,lig=GNP,MG,MSE,TRS) | Independent NCBI RefSeq verification: WP_072976126.1(len=371aa) | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000744835.1(CDS=3202,tRNA=55,GC=34.15%,GAA=58569,GAG=11422,TTA=43358,stops={'TAA': 2439, 'TAG': 542, 'TGA': 215, 'TTA': 0}) | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 3/3 found, HQ=3, FLAGGED=1 (GCF_007751035.1(suppressed)) | Kernel NCBI genome GAA/(GAA+GAG) ratio=83.68% | Independent RCSB PDB 3D residue & coordinate check: 5FPH (matched residues=Arg159,Glu106, Ca=2695, clashes=0) | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R6 (INDEPENDENT_PUBLIC_DATA): Accession directly cited in this evidence block is suppressed/withdrawn in NCBI Assembly.",
+      "verdict": "DATA_ERROR",
+      "verdict_code": 6,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -75,7 +75,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A similar predicted fold does not establish IRG family membership, because related GTPases fold alike. With structural similarity normalized by bacterial domain length, mouse Irga6 barely beat the next best match (0.72 versus 0.69).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651488705"
+      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651311292"
     },
     {
       "claim_id": "CC-279-C3",

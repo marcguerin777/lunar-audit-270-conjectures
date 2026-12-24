@@ -3,10 +3,10 @@
   "cid": 178,
   "title": "Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-178-1469598104025114051",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-178-1469598104025114090",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -29,7 +29,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_178.json#ev-palindrome + figures/ev-palindrome-chart.svg sha256:c5cd6426a988]",
-      "calculated_value": "Internal SVG label check (figures/ev-palindrome-chart.svg): 4 numerical values matched in Anthropic SVG",
+      "calculated_value": "NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-palindrome-chart.svg): 4 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
@@ -110,11 +110,11 @@
       "cc_id": "CC-178",
       "block_id": "ev-fold",
       "claim_text": "AlphaFold models of five of the six families place the covarying residues on the predicted DNA-contacting face of a winged-helix fold.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_178.json#ev-fold + figures/ev-fold-chart.svg sha256:1c0f1e530c09]",
-      "calculated_value": "Kernel proportion: 25/36 = 69.44% | Internal SVG label check (figures/ev-fold-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A1Y1R9X8_vs_1BM8,AF-A0A1Y1R9X8_vs_6Y93; RCSB_PDB_3D:1BM8,6Y93; UniProtKB_Inactive:A0A1Y1R9X8",
+      "data_used": "TMalign_3D:AF-A0A1Y1R9X8_vs_1BM8,AF-A0A1Y1R9X8_vs_6Y93; RCSB_PDB_3D:1BM8,6Y93; UniProtKB_Inactive:A0A1Y1R9X8 [source: conj_178.json#ev-fold + figures/ev-fold-chart.svg sha256:1c0f1e530c09]",
+      "calculated_value": "Kernel proportion: 25/36 = 69.44% | Independent TMalign 3D superposition: AF-A0A1Y1R9X8_vs_1BM8(ali=85,RMSD=3.95A,TM1=0.161,TM2=0.484); AF-A0A1Y1R9X8_vs_6Y93(ali=75,RMSD=4.58A,TM1=0.136,TM2=0.400) | Independent RCSB PDB 3D geometry: 1BM8(ch=1,L1=99,clashes=0,lig=none); 6Y93(ch=2,L1=105,clashes=0,lig=none) | Independent UniProtKB currency warning: 1/1 cited accession(s) INACTIVE/OBSOLETE (A0A1Y1R9X8) | Internal SVG label check (figures/ev-fold-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 25,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "SMALL_SAMPLE",
       "limitations_excerpt": "Modest predicted resemblance to a DNA-binding fold does not establish palindrome binding, which has not been measured. The five winged-helix families appear related, so with the sixth family they give only two independent cases.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-178-0622-1469598104031994150"
+      "kernel_trace_id": "LUNAR-25.1-CLM-178-0622-1469598104031694098"
     }
   ]
 }

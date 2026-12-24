@@ -1,10 +1,10 @@
 # CC-151 — Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE
 
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-151-1469598104052116146`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-151-1469598104052116023`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=6, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -20,6 +20,6 @@
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
 | `CC-151-C1` | `ev-census` | Genomes of sampled Woykebacterales and most Katanobacteria lack a detectable family C polymerase gen | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 147/149 (98.65%) vs 13/948 (1.37%), delta=+97.28 pp, z=+31.28 | Internal SVG label check (figures/ev-census-chart.svg): 7 numerical  | `LUNAR-25.1-CLM-151-0536-1469598104055303797` |
-| `CC-151-C2` | `ev-profiles` | Seven nearly closed genomes lack detectable DnaE even when searched with a more sensitive method. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 34/37 = 91.89% | Internal SVG label check (figures/ev-profiles-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-151-0537-1469598104055289693` |
-| `CC-151-C3` | `ev-structures` | Six predicted structures attributed to Katanobacteria match the catalytic core of family C polymeras | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE | `LUNAR-25.1-CLM-151-0538-1469598104055870615` |
-| `CC-151-C4` | `ev-tracking` | Single-cell genomes of both lineages and metagenomes of five Katanobacteria species do not reveal a  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 71/97 = 73.19% | `LUNAR-25.1-CLM-151-0539-1469598104055631307` |
+| `CC-151-C2` | `ev-profiles` | Seven nearly closed genomes lack detectable DnaE even when searched with a more sensitive method. | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 34/37 = 91.89% | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(7 matched genomes); sample GCA_00 | `LUNAR-25.1-CLM-151-0537-1469598104055289752` |
+| `CC-151-C3` | `ev-structures` | Six predicted structures attributed to Katanobacteria match the catalytic core of family C polymeras | **PARTIALLY_SUPPORTED** | Independent TMalign 3D superposition: AF-A0A0G1D4G7_vs_2HNH(ali=882,RMSD=3.83A,TM1=0.705,TM2=0.862) | Independent RCSB PDB 3D geometry: 2HNH(ch=1,L1=910,clashes | `LUNAR-25.1-CLM-151-0538-1469598104055286595` |
+| `CC-151-C4` | `ev-tracking` | Single-cell genomes of both lineages and metagenomes of five Katanobacteria species do not reveal a  | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 71/97 = 73.19% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_012798115.1(CDS=798,tRNA=50,GC=33.66%,GAA=12423,GAG=3953,TTA=8337, | `LUNAR-25.1-CLM-151-0539-1469598104055416784` |

@@ -3,10 +3,10 @@
   "cid": 223,
   "title": "A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-223-1469598104123068292",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-223-1469598104123068378",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -27,9 +27,9 @@
       "block_id": "ev-structure",
       "claim_text": "AlphaFold models of the deaminase\u2019s N-terminal domain best match CARF in searches of solved structures.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "UniProtKB_Inactive:F0WBH1",
-      "data_used": "UniProtKB_Inactive:F0WBH1 [source: conj_223.json#ev-structure + figures/ev-structure-chart.svg sha256:6aacba4e9032]",
-      "calculated_value": "Kernel matched contrast #1: 45/45 (100.00%) vs 20/24 (83.33%), delta=+16.67 pp, z=+2.82 | Independent UniProtKB status check: inactive/obsolete accession(s) F0WBH1 (Inactive) | Internal SVG label check (figures/ev-structure-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "TMalign_3D:AF-A0A3R6WR11_vs_9C68; RCSB_PDB_3D:9C68; UniProtKB_Inactive:A0A3R6WR11",
+      "data_used": "TMalign_3D:AF-A0A3R6WR11_vs_9C68; RCSB_PDB_3D:9C68; UniProtKB_Inactive:A0A3R6WR11 [source: conj_223.json#ev-structure + figures/ev-structure-chart.svg sha256:6aacba4e9032]",
+      "calculated_value": "Kernel matched contrast #1: 45/45 (100.00%) vs 20/24 (83.33%), delta=+16.67 pp, z=+2.82 | Independent TMalign 3D superposition: AF-A0A3R6WR11_vs_9C68(ali=144,RMSD=3.28A,TM1=0.243,TM2=0.672) | Independent RCSB PDB 3D geometry: 9C68(ch=2,L1=161,clashes=0,lig=none) | Independent UniProtKB currency warning: 1/1 cited accession(s) INACTIVE/OBSOLETE (A0A3R6WR11) | Independent UniProtKB status check: inactive/obsolete accession(s) F0WBH1 (Inactive) | Internal SVG label check (figures/ev-structure-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The predicted resemblance to CARF could reflect convergence rather than descent. A wider search also ranked CARF first for about a quarter of the non-CARF models that most resembled the domain or known CARFs.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-223-0740-1469598104111330118"
+      "kernel_trace_id": "LUNAR-25.1-CLM-223-0740-1469598104111459216"
     },
     {
       "claim_id": "CC-223-C2",
@@ -82,11 +82,11 @@
       "cc_id": "CC-223",
       "block_id": "ev-genomes",
       "claim_text": "Genome assemblies place the domain in most of the oomycetes and diatoms examined, although neither group has detectable CRISPR genes of its own.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_223.json#ev-genomes + figures/ev-genomes-chart.svg sha256:3f5c5e4e62ee]",
-      "calculated_value": "Kernel matched contrast #1: 188/191 (98.42%) vs 76/85 (89.41%), delta=+9.01 pp, z=+3.39 | Kernel matched contrast #2: 169/172 (98.26%) vs 257/264 (97.35%), delta=+0.91 pp, z=+0.62 | Internal SVG label check (figures/ev-genomes-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: CONTRADICTING_DATA",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_013050.1",
+      "data_used": "NCBI_RefSeq:NC_013050.1 [source: conj_223.json#ev-genomes + figures/ev-genomes-chart.svg sha256:3f5c5e4e62ee]",
+      "calculated_value": "Kernel matched contrast #1: 188/191 (98.42%) vs 76/85 (89.41%), delta=+9.01 pp, z=+3.39 | Kernel matched contrast #2: 169/172 (98.26%) vs 257/264 (97.35%), delta=+0.91 pp, z=+0.62 | Independent NCBI RefSeq verification: NC_013050.1(len=1011177bp) | Internal SVG label check (figures/ev-genomes-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: CONTRADICTING_DATA",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 188,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "CONTRADICTING_DATA",
       "limitations_excerpt": "Some gene copies could be contaminants, because two of three tests could miss bacterial DNA. Whether these apparently CRISPR-lacking organisms make an immune signal for the domain to sense is unknown; searches for signal synthases conflicted.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-223-0742-1469598104111481479"
+      "kernel_trace_id": "LUNAR-25.1-CLM-223-0742-1469598104111481895"
     },
     {
       "claim_id": "CC-223-C4",

@@ -3,10 +3,10 @@
   "cid": 278,
   "title": "Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-278-1469598103656926173",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-278-1469598103656926003",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -27,9 +27,9 @@
       "block_id": "ev-structures",
       "claim_text": "In predicted structures, some bacterial and metagenomic domains share both the fold of Z\u03b1 and its three central Z-DNA contact residues.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "RCSB_PDB_3D:1QBJ; NCBI_RefSeq:WP_023096322.1",
-      "data_used": "RCSB_PDB_3D:1QBJ; NCBI_RefSeq:WP_023096322.1 [source: conj_278.json#ev-structures + figures/ev-structures-chart.svg sha256:822f8f9f2d82]",
-      "calculated_value": "Kernel proportion: 74/76 = 97.36% | Independent RCSB PDB 3D residue & coordinate check: 1QBJ (matched residues=Asn173,Trp195,Tyr177, Ca=194, clashes=0) | Independent NCBI RefSeq sequence check: WP_023096322.1 (len=670 aa, matched=Asn631,Trp650,Tyr635) | Internal SVG label check (figures/ev-structures-chart.svg): 8 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
+      "public_data_sources": "TMalign_3D:AF-A0A0K6ILA5_vs_1QBJ; RCSB_PDB_3D:1QBJ; UniProtKB:A0A0K6ILA5; NCBI_RefSeq:WP_023096322.1",
+      "data_used": "TMalign_3D:AF-A0A0K6ILA5_vs_1QBJ; RCSB_PDB_3D:1QBJ; UniProtKB:A0A0K6ILA5; NCBI_RefSeq:WP_023096322.1 [source: conj_278.json#ev-structures + figures/ev-structures-chart.svg sha256:822f8f9f2d82]",
+      "calculated_value": "Kernel proportion: 74/76 = 97.36% | Independent TMalign 3D superposition: AF-A0A0K6ILA5_vs_1QBJ(ali=57,RMSD=1.40A,TM1=0.098,TM2=0.780) | Independent RCSB PDB 3D geometry: 1QBJ(ch=3,L1=65,clashes=0,lig=none) | Independent UniProtKB sequence verification: A0A0K6ILA5(len=571) | Independent NCBI RefSeq verification: WP_023096322.1(len=670aa) | Independent RCSB PDB 3D residue & coordinate check: 1QBJ (matched residues=Asn173,Trp195,Tyr177, Ca=194, clashes=0) | Independent NCBI RefSeq sequence check: WP_023096322.1 (len=670 aa, matched=Asn631,Trp650,Tyr635) | Internal SVG label check (figures/ev-structures-chart.svg): 8 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures do not establish Z-DNA binding, and the bacterial domains could instead recognize right-handed B-DNA. Three arbitrary three-residue combinations were even more enriched than the triad, and a structure search found weaker-than-predicted enrichment.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103648322826"
+      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103647818045"
     },
     {
       "claim_id": "CC-278-C2",
@@ -54,11 +54,11 @@
       "cc_id": "CC-278",
       "block_id": "ev-profiles",
       "claim_text": "Sequence profiles identify a wider bacterial family of Z\u03b1-like domains, whose members usually retain the Asn\u2013Tyr\u2013Trp triad of contact residues.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_278.json#ev-profiles + figures/ev-profiles-chart.svg sha256:6c8846d2b163]",
-      "calculated_value": "Kernel matched contrast #1: 542/810 (66.91%) vs 257/474 (54.21%), delta=+12.70 pp, z=+4.53 | Kernel matched contrast #2: 16/16 (100.00%) vs 72/76 (94.74%), delta=+5.27 pp, z=+0.94 | Internal SVG bar check (figures/ev-profiles-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:WP_114797382.1",
+      "data_used": "NCBI_RefSeq:WP_114797382.1 [source: conj_278.json#ev-profiles + figures/ev-profiles-chart.svg sha256:6c8846d2b163]",
+      "calculated_value": "Kernel matched contrast #1: 542/810 (66.91%) vs 257/474 (54.21%), delta=+12.70 pp, z=+4.53 | Kernel matched contrast #2: 16/16 (100.00%) vs 72/76 (94.74%), delta=+5.27 pp, z=+0.94 | Independent NCBI RefSeq verification: WP_114797382.1(len=547aa) | Internal SVG bar check (figures/ev-profiles-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 542,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The resemblance to Z\u03b1 could reflect convergent evolution [3]. Z\u03b1 was the best-matching Pfam family for only 6 of 530 triad-bearing domains once the triad was masked, down from 211 of 669 before masking.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-278-0910-1469598103648296093"
+      "kernel_trace_id": "LUNAR-25.1-CLM-278-0910-1469598103648298557"
     },
     {
       "claim_id": "CC-278-C3",

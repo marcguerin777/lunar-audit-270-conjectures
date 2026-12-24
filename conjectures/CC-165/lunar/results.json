@@ -3,10 +3,10 @@
   "cid": 165,
   "title": "Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-165-1469598104046586712",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-165-1469598104046586503",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -29,7 +29,7 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_165.json#ev-layout + figures/ev-layout-chart.svg sha256:9fa28368bdd3]",
-      "calculated_value": "Kernel matched contrast #1: 347/3889 (8.92%) vs 54/69137 (0.07%), delta=+8.85 pp, z=+72.62 | Internal SVG label check (figures/ev-layout-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "calculated_value": "Kernel matched contrast #1: 347/3889 (8.92%) vs 54/69137 (0.07%), delta=+8.85 pp, z=+72.62 | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-layout-chart.svg): 5 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
@@ -54,11 +54,11 @@
       "cc_id": "CC-165",
       "block_id": "ev-bodies",
       "claim_text": "Gene sequences predict that most of the tRNA-like RNAs would be charged with the wrong amino acid for their anticodon.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_165.json#ev-bodies + figures/ev-bodies-chart.svg sha256:7aa6c954a2e3]",
-      "calculated_value": "Kernel matched contrast #1: 1164/1310 (88.85%) vs 14/531 (2.63%), delta=+86.22 pp, z=+34.91 | Internal SVG label check (figures/ev-bodies-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: CONTRADICTING_DATA",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCF_000014005.1",
+      "data_used": "NCBI_Genome_CDS_tRNA:GCF_000014005.1 [source: conj_165.json#ev-bodies + figures/ev-bodies-chart.svg sha256:7aa6c954a2e3]",
+      "calculated_value": "Kernel matched contrast #1: 1164/1310 (88.85%) vs 14/531 (2.63%), delta=+86.22 pp, z=+34.91 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000014005.1(CDS=4940,tRNA=47,GC=58.89%,GAA=48675,GAG=47807,TTA=3957,stops={'TAA': 1619, 'TAG': 1931, 'TGA': 1378, 'TTA': 0}) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 3/3 found, HQ=2, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=50.44% | Internal SVG label check (figures/ev-bodies-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: CONTRADICTING_DATA",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 1164,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "CONTRADICTING_DATA",
       "limitations_excerpt": "Predicted mischarging does not show that the tRNA-like RNAs need silencing, because they could be inert or harmless. Body\u2013anticodon conflict was equally common at loci with complete antisense genes and those lacking the antisense promoter.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-165-0575-1469598104036988549"
+      "kernel_trace_id": "LUNAR-25.1-CLM-165-0575-1469598104036582641"
     },
     {
       "claim_id": "CC-165-C3",

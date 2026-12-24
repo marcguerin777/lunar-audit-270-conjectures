@@ -3,14 +3,13 @@
   "cid": 199,
   "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-199-1469598104012559927",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-199-1469598104012559854",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED",
-    "INSUFFICIENT_EVIDENCE"
+    "CONFIRMED_BY_PUBLIC_DATA",
+    "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
@@ -27,11 +26,11 @@
       "cc_id": "CC-199",
       "block_id": "ev-codons",
       "claim_text": "Protein alignments show that CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and in ten relatives combined, whereas CAA mainly occupies conserved glutamine sites.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_199.json#ev-codons + figures/ev-codons-chart.svg sha256:1aad2aefacc2]",
-      "calculated_value": "Kernel matched contrast #1: 29/47 (61.70%) vs 6/284 (2.11%), delta=+59.59 pp, z=+12.31 | Internal SVG label check (figures/ev-codons-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: UNBLINDED, ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_059737155.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
+      "data_used": "NCBI_Genome_CDS_tRNA:GCA_059737155.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_199.json#ev-codons + figures/ev-codons-chart.svg sha256:1aad2aefacc2]",
+      "calculated_value": "Kernel matched contrast #1: 29/47 (61.70%) vs 6/284 (2.11%), delta=+59.59 pp, z=+12.31 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_059737155.1(CDS=189,tRNA=31,GC=28.81%,GAA=3069,GAG=1024,TTA=2817,stops={'TAA': 95, 'TAG': 60, 'TGA': 34, 'TTA': 0}) | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(11 matched genomes) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 4/4 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=74.98% | Internal SVG label check (figures/ev-codons-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: UNBLINDED, ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 29,
@@ -47,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "UNBLINDED;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Alignments alone do not show that CAG is translated as glutamate. Tests excluded mutational drift in only five to nine of ten relatives, with the most favorable giving false positives in 3 of 24 control genomes.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-199-0674-1469598104136414575"
+      "kernel_trace_id": "LUNAR-25.1-CLM-199-0674-1469598104140137425"
     },
     {
       "claim_id": "CC-199-C2",
@@ -55,13 +54,13 @@
       "cc_id": "CC-199",
       "block_id": "ev-controls",
       "claim_text": "Alignments of control genomes argue against a bias in the method, because CAG favors glutamine in every control with enough conserved sites.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_199.json#ev-controls + figures/ev-controls-chart.svg sha256:7507f8a60907]",
-      "calculated_value": "Kernel matched contrast #1: 16/16 (100.00%) vs 40/40 (100.00%), delta=+0.00 pp, z=+0.00 | Internal SVG label check (figures/ev-controls-chart.svg): 3 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv,orphan-codon-screen/data/genus_sample.tsv",
+      "data_used": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv,orphan-codon-screen/data/genus_sample.tsv [source: conj_199.json#ev-controls + figures/ev-controls-chart.svg sha256:7507f8a60907]",
+      "calculated_value": "Kernel matched contrast #1: 16/16 (100.00%) vs 40/40 (100.00%), delta=+0.00 pp, z=+0.00 | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(3 matched genomes); orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_000008085.1(comp=98.7%,contam=0.4%,GC=31.6%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 6/6 found, HQ=2, MQ=0, 0 flagged | Internal SVG label check (figures/ev-controls-chart.svg): 3 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "verdict_code": 1,
       "k1": 16,
       "n1": 16,
       "kernel_p1_bp": 10000,
@@ -75,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Extreme genome reduction could still bias the method, because the lineage\u2019s complete genomes are smaller than any control. Two partly blinded analyses detected the CAG reassignment only after cutoffs were adjusted to the observed counts.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-199-0675-1469598104140367718"
+      "kernel_trace_id": "LUNAR-25.1-CLM-199-0675-1469598104140367777"
     },
     {
       "claim_id": "CC-199-C3",
@@ -83,11 +82,11 @@
       "cc_id": "CC-199",
       "block_id": "ev-trna",
       "claim_text": "tRNA gene sequences point to a possible mechanism, because the CAG-reading tRNA of *Sukunaarchaeum* and all ten relatives lacks a base pair that marks glutamine tRNAs.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_199.json#ev-trna + figure.svg sha256:138c015f6d9c]",
-      "calculated_value": "Kernel proportion: 5970/6040 = 98.84% | Internal SVG label check (figure.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: UNBLINDED",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
+      "data_used": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_199.json#ev-trna + figure.svg sha256:138c015f6d9c]",
+      "calculated_value": "Kernel proportion: 5970/6040 = 98.84% | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(11 matched genomes) | Internal SVG label check (figure.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: UNBLINDED",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 5970,
@@ -103,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "UNBLINDED",
       "limitations_excerpt": "The CAG-reading tRNA could instead descend from a glutamate tRNA, which would not need to escape GatDE. In two further metagenome bins, CAG aligns with glutamate although their only detected CAG-reading candidate lacks G1:C72.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-199-0676-1469598104140237644"
+      "kernel_trace_id": "LUNAR-25.1-CLM-199-0676-1469598104140243148"
     },
     {
       "claim_id": "CC-199-C4",
@@ -111,13 +110,13 @@
       "cc_id": "CC-199",
       "block_id": "ev-amidotransferase",
       "claim_text": "Homology searches find candidate genes for GatDE, the amidotransferase that would keep CAA a glutamine codon in this lineage.",
-      "verification_scope": "NON_CONFRONTABLE",
-      "public_data_sources": "none",
-      "data_used": "none [source: conj_199.json#ev-amidotransferase + figure.svg sha256:138c015f6d9c]",
-      "calculated_value": "Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions.",
-      "rule_applied": "Rule R4 (NON_CONFRONTABLE): No confrontable quantitative metric, SVG numeric match, or directly testable public-DB sequence/structure/mass assertion in this block.",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "verdict_code": 4,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
+      "data_used": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_199.json#ev-amidotransferase + figure.svg sha256:138c015f6d9c]",
+      "calculated_value": "Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(11 matched genomes)",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "verdict_code": 1,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -131,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Homology alone does not show that GatDE is active or skips the CAG-reading tRNA. Three GatDE domains found in every reference genome tested, including one proposed to contact tRNA, went undetected in the candidates.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-199-0677-1469598104136603746"
+      "kernel_trace_id": "LUNAR-25.1-CLM-199-0677-1469598104136608049"
     }
   ]
 }

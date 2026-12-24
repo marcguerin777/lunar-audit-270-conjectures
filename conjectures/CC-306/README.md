@@ -3,8 +3,8 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-306-1469598103632888899`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-306-1469598103632888938`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=10, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-306-C1` | `ev-karl` | Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a spl | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-306-1011-1469598103628142094` |
+| `CC-306-C1` | `ev-karl` | Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a spl | **PARTIALLY_SUPPORTED** | Independent NCBI RefSeq verification: YP_009881478.1(len=298aa), YP_009881480.1(len=647aa) | Internal SVG label check (figure.svg): 1 numerical values matched i | `LUNAR-25.1-CLM-306-1011-1469598103628144558` |
 | `CC-306-C2` | `ev-census` | Public genomes and metagenomes extend the prediction to 195 groups of short N-inteins (12–20 residue | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 188/195 (96.41%) vs 7/19 (36.84%), delta=+59.57 pp, z=+8.71 | Internal SVG label check (figures/ev-census-chart.svg): 5 numerical va | `LUNAR-25.1-CLM-306-1012-1469598103627376229` |
 | `CC-306-C3` | `ev-reads` | Raw sequencing reads from related phages support a genuine split, rather than an assembly error, at  | **PARTIALLY_SUPPORTED** | Kernel proportion: 15/40 = 37.50% | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-306-1013-1469598103627642072` |
 | `CC-306-C4` | `ev-selection` | Comparisons of coding sequences indicate that purifying selection maintains the C-inteins and codons | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-306-1014-1469598103628042061` |

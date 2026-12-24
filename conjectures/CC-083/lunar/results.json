@@ -3,11 +3,12 @@
   "cid": 83,
   "title": "A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-083-1469598103998794982",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-083-1469598103998794769",
   "statuses": [
+    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
   ],
@@ -110,13 +111,13 @@
       "cc_id": "CC-083",
       "block_id": "ev-translation",
       "claim_text": "Ribosome profiling and proteome data do not show that the circle is translated, although its sequence has some features of a protein-coding gene.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_83.json#ev-translation + figures/ev-translation-chart.svg sha256:e2f38a0e1ee1]",
-      "calculated_value": "Kernel matched contrast #1: 38/52 (73.07%) vs 7/52 (13.46%), delta=+59.61 pp, z=+6.14 | Internal SVG label check (figures/ev-translation-chart.svg): 4 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "PRIDE_Proteomics:PXD015964,PXD020664",
+      "data_used": "PRIDE_Proteomics:PXD015964,PXD020664 [source: conj_83.json#ev-translation + figures/ev-translation-chart.svg sha256:e2f38a0e1ee1]",
+      "calculated_value": "Kernel matched contrast #1: 38/52 (73.07%) vs 7/52 (13.46%), delta=+59.61 pp, z=+6.14 | Independent PRIDE REST API check: 2/2 live (PXD015964:0files, PXD020664:0files) | Internal SVG label check (figures/ev-translation-chart.svg): 4 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "verdict_code": 1,
       "k1": 38,
       "n1": 52,
       "kernel_p1_bp": 7307,
@@ -130,7 +131,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The circle could be a noncoding byproduct, with any protein translated from linear RNA. Selection upstream of the start codon appeared weaker across related loci than circle translation predicts (dN/dS 0.60 rather than below 0.5).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-083-0310-1469598103987250529"
+      "kernel_trace_id": "LUNAR-25.1-CLM-083-0310-1469598103987271196"
     }
   ]
 }

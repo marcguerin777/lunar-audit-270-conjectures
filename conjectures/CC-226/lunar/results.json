@@ -3,10 +3,10 @@
   "cid": 226,
   "title": "Some unlinked genes in a calcareous sponge may share 3\u2032 coding exons by trans-splicing",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9324824,
-  "kernel_sha256": "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a",
+  "kernel_bytes": 9482062,
+  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V4-226-1469598104123969879",
+  "conjecture_trace_id": "LUNAR-25.1-C270V5-226-1469598104123969918",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -82,11 +82,11 @@
       "cc_id": "CC-226",
       "block_id": "ev-genomes",
       "claim_text": "Genomic data from other sponges reveal a few loci related to tail 2 but do not show whether the *L. chagosensis* donors form a cluster.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_226.json#ev-genomes + figure.svg sha256:1ba8f664ee74]",
-      "calculated_value": "Kernel proportion: 97/141 = 68.79% | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_088648.1",
+      "data_used": "NCBI_RefSeq:NC_088648.1 [source: conj_226.json#ev-genomes + figure.svg sha256:1ba8f664ee74]",
+      "calculated_value": "Kernel proportion: 97/141 = 68.79% | Independent NCBI RefSeq verification: NC_088648.1(len=36034923bp) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 3/3 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 97,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A donor cluster spliced in cis remains the main alternative to trans-splicing. Attempts to locate the donors failed or were uninformative, and most of the conjecture\u2019s RNA-based predictions tested alongside them were not fully met.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-226-0754-1469598104116986019"
+      "kernel_trace_id": "LUNAR-25.1-CLM-226-0754-1469598104116988483"
     },
     {
       "claim_id": "CC-226-C4",
