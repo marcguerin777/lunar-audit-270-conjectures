@@ -4,7 +4,7 @@
 
 Audit scientifique indépendant et reproductible des **270** conjectures publiées dans le catalogue *Claude Conjectures* d'Anthropic, exécuté de manière déterministe par **LUNAR OS v25.1 bare-metal** (NebulaQ-S, point fixe `g0 = g1 = g2`).
 
-Cet audit est inachevé. Les comptes ci-dessus sont l’état local actuel : 30 des 1 083 affirmations ont été recalculées sur des données publiques indépendantes. La plupart des affirmations restent un contrôle de cohérence interne ou d’existence des données.
+Cet audit est inachevé. Les comptes ci-dessous sont l’état local actuel : 30 des 1 083 affirmations ont été recalculées sur des données publiques indépendantes. La plupart des affirmations restent un contrôle de cohérence interne ou d’existence des données.
 
 ## Résultats agrégés mesurés (générés automatiquement depuis les 270 dossiers)
 

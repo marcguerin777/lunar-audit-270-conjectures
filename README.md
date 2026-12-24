@@ -4,7 +4,7 @@
 
 Independent, reproducible scientific audit of all **270** conjectures published in Anthropic's *Claude Conjectures* catalog, executed deterministically by **LUNAR OS v25.1 bare-metal** (NebulaQ-S, fixed-point `g0 = g1 = g2`).
 
-This audit is unfinished. The counts above are the current local state: 30 of 1,083 atomic claims were recomputed on independent public data. Most claims remain internal consistency or data-existence checks only.
+This audit is unfinished. The counts below are the current local state: 30 of 1,083 atomic claims were recomputed on independent public data. Most claims remain internal consistency or data-existence checks only.
 
 ## Aggregate Measured Results (auto-generated from the 270 dossiers)
 
