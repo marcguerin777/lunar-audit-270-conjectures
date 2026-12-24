@@ -1,20 +1,33 @@
-# CC-088: A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males
+# Original Conjecture CC-088 — A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males
 
-- Official URL: https://conjectures.claude.com/genome-gazing/88
-- Catalog version: 3 (2026-12-17T16:19:44Z)
-- Official content_sha256: 5bf08b6993e04c6fe62d58a800fbb5e17bc12ecb477fdfec94c3863073a37436
+- **Official URL**: https://conjectures.claude.com/c/88
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:44Z
+- **Content SHA-256**: `5bf08b6993e04c6fe62d58a800fbb5e17bc12ecb477fdfec94c3863073a37436`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 42909 bytes | SHA-256 `38a7fac3bf2d750162fe4532bdb8dce8b417ba1257acb65d21575017203a0892` | https://conjectures.claude.com/data/c/88/v3/files/38a7fac3bf2d750162fe4532bdb8dce8b417ba1257acb65d21575017203a0892-42909/share.png
+- `figures/ev-dose-chart.svg` | HTTP 200 | 35914 bytes | SHA-256 `3d5e40964de80cc5c0c5c6e67b994cfbcb88322b7a86979b5861115f5590735a` | https://conjectures.claude.com/data/c/88/v3/files/3d5e40964de80cc5c0c5c6e67b994cfbcb88322b7a86979b5861115f5590735a-35914/figures/ev-dose-chart.svg
+- `figure.svg` | HTTP 200 | 37318 bytes | SHA-256 `3f97cd78e2bd8e3028690a141b8f38acbd037e2baa92e721ab5d90f463248b66` | https://conjectures.claude.com/data/c/88/v3/files/3f97cd78e2bd8e3028690a141b8f38acbd037e2baa92e721ab5d90f463248b66-37318/figure.svg
+- `figures/ev-joins-chart.svg` | HTTP 200 | 22722 bytes | SHA-256 `7b5ca30b129531b757343f383d2b180b887c3fa6eb0fcab716f5b09692cb08b7` | https://conjectures.claude.com/data/c/88/v3/files/7b5ca30b129531b757343f383d2b180b887c3fa6eb0fcab716f5b09692cb08b7-22722/figures/ev-joins-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Insects normally assemble each mRNA from a single transcript and only rarely join separate transcripts by trans-splicing. If the conjecture is correct, one caddisfly species would trans-splice noncoding RNAs onto the mRNAs of many genes on the Z sex chromosome, almost exclusively in males. Because males have two Z chromosomes and females have one, any resulting drop in Z-linked expression could offer a route to dosage compensation. More fundamentally, sex would influence whether an mRNA comes from one gene or two.
 
+### Block `sum`
+
 Trans-splicing has been confirmed in the silkworm [1], but a survey of eight insect species found intergenic trans-splicing in fewer than 2% of genes [2]. Public RNA-seq data from 20 *Plectrocnemia conspersa* caddisflies, sexed by genotype, now show that the mRNAs of many Z-linked genes can begin with exons from a different gene (Fig. 1a). Most of these foreign exons come from two long noncoding RNAs, A and B, which are expressed in both sexes but joined to Z-linked mRNAs almost exclusively in males. Such joins occur in 168 of every 1,000 RNA A reads sampled from males, compared with 0.03 per 1,000 from females. Because RNA A is transcribed from an autosome, these joins link sequences from different chromosomes, yet the joins were not detected in genomic DNA from one male. Males may therefore form the joins at the RNA level, by trans-splicing the two noncoding RNAs onto Z-linked transcripts.
+
+### Block `fig`
 
 ![Female and male caddisflies both make non-coding RNAs A and B, but almost only in males do these replace the 5′ exons of some Z-linked mRNAs, by proposed trans-splicing, above bar charts showing 168 against 0.03 joins per 1,000 RNA A reads in males and females and frequent joins in 183 of 290 Z-linked genes against 15 of 7,470 autosomal genes.](figure.svg)
 
 Male *Plectrocnemia conspersa* caddisflies may trans-splice long noncoding RNAs A and B onto Z-linked mRNAs. (a) Normally spliced mRNAs each come from one gene. Joins, which replace an mRNA’s 5′ exons with another gene’s exons, were found in RNA (solid) but not in one male’s DNA (0 of 628), suggesting trans-splicing (dashed). In two male RNA-seq runs, 7–12% of Z-linked mRNA molecules were joined, counting joins from any gene. (b) In males, 3,432 of 20,451 RNA A reads and 452 of 4,828 RNA B reads were joined to Z-linked mRNAs, compared with 1 of 31,916 and 0 of 4,299 in females, with sex inferred from genotype. The control RNAs (0 joins in both sexes) are autosomal and together about as abundant as RNA A. (c) A gene is frequently joined if at least 10% of spliced male reads at one intron contain a join. In one analysis, 183 of 290 well-covered protein-coding Z-linked genes met this criterion, compared with 15 of 7,470 autosomal genes of any kind (control).
 
-### In short-read bulk RNA-seq of 20 *Plectrocnemia conspersa* caddisflies, two long noncoding RNAs are joined to Z-linked mRNAs almost exclusively in inferred males.
+### Block `ev-joins`: In short-read bulk RNA-seq of 20 *Plectrocnemia conspersa* caddisflies, two long noncoding RNAs are joined to Z-linked mRNAs almost exclusively in inferred males.
 
 Reads from 8 males and 12 females, sexed by genotype, were searched for joins between one RNA (the donor) and a splice acceptor in another gene. The main donors were two long noncoding RNAs, A (autosomal) and B (Z-linked), and every animal expressed both. In a subsample of each run, however, 3,432 of 20,451 RNA A reads from males were joined to a Z-linked gene, compared with only 1 of 31,916 from females (Figs. 1b, 2). RNA B showed the same bias, whereas 24 autosomal control RNAs, together about as abundant as RNA A, were not joined to any Z-linked gene (Fig. 2). In the complete runs, too, joining was almost exclusive to males. The joins were spread across many genes, usually at one intron in each, and a gene was counted as frequently joined if at least 10% of the spliced male reads at that intron had 5′ exons from another gene. In one analysis, 183 of 290 well-covered protein-coding genes on the Z met this criterion, compared with only 15 of 7,470 genes of any kind on autosomes (Fig. 1c). In other analyses, 32–64% of Z-linked genes were frequently joined, although only 7–12% of all Z-linked mRNA molecules had foreign 5′ exons in two male runs (Fig. 1a). Joins of this kind can arise by trans-splicing [3], which would also link the donor’s intron to a branch point in the partner transcript. Four molecules from three males showed this link, although only one had the A-to-T misincorporation typical of a branch. By comparison, library chimeras alone were expected to produce fewer than 0.1 such links.
 
@@ -29,7 +42,7 @@ In *Plectrocnemia conspersa* caddisflies, long noncoding RNAs A and B are joined
 - **Method** In two million read pairs from each run (SRA spots 20,000,001 to 22,000,000), a custom program located the last 18 nucleotides of each donor exon and then mapped the following 40 nucleotides to the donor’s own exon, to its intron, or to an acceptor in another gene. Sex was inferred by comparing Z-linked with autosomal heterozygosity, and autosomal differentiation was measured as Fst (425 sites, 3,000 permutations). The preset thresholds, chosen with knowledge of earlier counts from these runs, were a 20-fold male bias for RNA A and separation of at least 90% of animals by sex. The gene counts were exploratory, and the caddisfly Z was singled out in a screen of many species, with no correction for multiple testing.
 - **Outputs** Join rate of each donor in each run, by location of the acceptor. Inferred sex, which matched the join rate in all 20 animals. Numbers of frequently joined Z-linked and autosomal genes.
 
-### Genomic DNA from one inferred male does not show the joins seen in RNA, which argues against an origin in gene fusions.
+### Block `ev-dna`: Genomic DNA from one inferred male does not show the joins seen in RNA, which argues against an origin in gene fusions.
 
 If the joined RNAs were transcribed from fused genes, the same joins would be present in DNA. This prediction was tested in one *P. conspersa* individual, which was inferred to be male because read depth on its Z matched that on its autosomes. Genomic contigs from this animal (about 90× Illumina coverage) were searched for 628 distinct joins that RNA A or B formed in males. The search recovered 93–99% of control sequences, which span the same splice donors and acceptors in their unspliced form, but none of the joins (Fig. 1a). A separate search of the animal’s raw DNA reads did not find joins from these splice donors either, whereas fusions to any foreign donor at 263 Z-linked acceptors would have given about 7,900 joined reads (about 6,000 for RNAs A and B). Even without a fusion, the autosomal RNA A could reach Z-linked genes by ordinary cis splicing if copies of its gene were dispersed along the Z. However, the splice donors of both RNAs were single-copy, and every DNA read that crossed them continued into the donor’s own intron. RNA A is therefore unlikely to be spliced in cis from dispersed copies.
 
@@ -40,7 +53,7 @@ If the joined RNAs were transcribed from fused genes, the same joins would be pr
 - **Method** Joins were included if their acceptor had at least five male reads from RNA A or B, and a custom program represented each as a 31-mer (16 donor and 15 acceptor nucleotides). Sequences spanning exon–intron boundaries in the genome served as positive controls, and normal splice junctions and shuffled donor–acceptor pairs served as negative controls. Under the preset criteria for the contig search, recovery of at least 80% of the positive controls and at most two joins (of 150 or more tested) would support formation in RNA, whereas three or more joins at different genes would count against it.
 - **Outputs** Counts of the joins and positive controls recovered from each DNA dataset. The search did not recover any negative controls.
 
-### Long-read RNA-seq also shows the joins in one *P. conspersa* male, and some other caddisfly genera have similar but unconfirmed joins, often at the same introns.
+### Block `ev-genera`: Long-read RNA-seq also shows the joins in one *P. conspersa* male, and some other caddisfly genera have similar but unconfirmed joins, often at the same introns.
 
 The joins were also sought with a second sequencing method, in 14 *P. conspersa* Iso-Seq runs that included at least four inferred females. In the run from one male, 776 of 1,681 RNA A reads were joined to a Z-linked gene, mostly within its coding sequence, compared with only 2 of about 22,700 in the other runs. Joining was also male-biased in public reads from some other caddisflies, including *Hesperophylax*, *Rhyacophila*, and *Arctopsyche grandis*. In one count, recurring foreign 5′ sequences preceded Z-linked exons in 163 of 266,766 reads from five samples with two Z chromosomes, compared with 0 of 322,590 from six samples with one. In the same count, however, nine *Micrasema* runs with two Z alleles had no such reads (0 of 338,757), even the runs in which other counts found joins. In *A. grandis*, recurring donor RNAs were joined to Z-linked genes in 615 of 2,305 reads from inferred males but in none of 5,515 from inferred females. The resemblance between genera often extended to the position of the joins. Even between *Plectrocnemia* and *Dicosmoecus*, which belong to different suborders, the joins fell at the same intron in 36 of the 59 shared genes compared, compared with 13 expected by chance. Beyond caddisflies, public RNA-seq data revealed weaker male-biased joining in moths and butterflies, which appear to share their Z with caddisflies [4] and can compensate for its dosage [5]. This joining accounted for under 1% of splices at the tested introns and fell 4- to 20-fold without the masculinizing protein Masc, which controls compensation in silkworms [6][7]. However, joining was not found to contribute to compensation in moths and butterflies.
 
@@ -51,7 +64,7 @@ The joins were also sought with a second sequencing method, in 14 *P. conspersa*
 - **Method** In *P. conspersa* (RNA A), *A. grandis* and *Hesperophylax*, custom programs measured the share of donor reads that were joined to a Z-linked gene. The other caddisfly genera and the moths and butterflies were analyzed separately, with different measures. Caddisflies were sexed by heterozygosity on the Z, and the comparison in moths and butterflies covered the 31 species with both male and female data. A test for male-only joining in a second genus was preset, although its genotyping panels were enlarged and filters for sequence copies were added post hoc. The remaining comparisons between species were exploratory. In the count of recurring foreign 5′ sequences, sex was called before joins were scored.
 - **Outputs** Numbers of joins in each run and each genus.
 
-### In bulk RNA-seq of *P. conspersa*, the sexes have similar amounts of normally spliced mRNA where the joins occur, but a role in dosage compensation remains unresolved.
+### Block `ev-dose`: In bulk RNA-seq of *P. conspersa*, the sexes have similar amounts of normally spliced mRNA where the joins occur, but a role in dosage compensation remains unresolved.
 
 Joined and unjoined Z-linked genes were compared in two tissues from seven males and five females. If the joins offset the second Z of males, male-to-female mRNA ratios should be closer to 1 in joined than in unjoined genes, not only at the intron that receives the joins but also upstream of it and across the whole gene (Fig. 3b). At the intron itself, normally spliced mRNA, which keeps the gene’s own 5′ exons, was about equally abundant in males and females (ratios of 1.03 and 1.02 in the two tissues). At similarly placed control introns of unjoined genes, by contrast, this mRNA was more abundant in males (ratios of 1.64 and 1.54; Fig. 3a). This difference between joined and unjoined genes was significant in only one tissue in the primary analysis, although a second analysis found it significant in both (*P* ≤ 0.015). Upstream, the difference was significant when ten control introns were averaged but not when one was used. Across the whole gene, the difference was not significant (Fig. 3b), nor did the ratios track the share of joined reads. This test of compensation, which had low power, was therefore inconclusive, and why males form the joins remains unexplained.
 
@@ -66,12 +79,14 @@ In *Plectrocnemia conspersa* caddisflies, the sexes have similar amounts of norm
 - **Method** Custom programs grouped genes by their joins in one tissue and measured ratios in the other. A gene was counted as joined if more than 10% of the spliced male reads at one intron had 5′ exons from another gene, and as unjoined if fewer than 1% of at least 100 such reads did. In the primary analysis, the groups were matched for expression tertile and intron number, each unjoined gene had one control intron, and animals and genes were bootstrapped 2,000 times. The second analysis (400 bootstraps) used the three best-matched unjoined genes and either one control intron or the average of ten (exploratory). The preset criteria for support were differences of at least 0.15 (*P* < 0.05) at and upstream of the joins, and at least 0.05 across the whole gene.
 - **Outputs** Median male-to-female ratio of each group in each tissue, normalized to autosomal genes. Separate ratios covered the intron that receives the joins (or the control intron), the regions upstream and downstream of it, and the whole gene apart from that intron.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If male Plectrocnemia conspersa caddisflies trans-splice two long noncoding RNAs onto many Z-linked mRNAs…*
 
 1. **Do the two noncoding RNAs block translation, or give males shortened versions of Z-linked proteins?** Many noncoding RNAs regulate mRNAs by binding them, but these two might do so by becoming part of the mRNAs. RNA A appears to join mostly within coding sequence, so translation would fail or need another start codon. Both outcomes have parallels: transcribing extended 5′ ends reduces translation of hundreds of mRNAs [8] in budding yeast meiosis, and alternative trans-splicing shortens and relocates an enzyme [9] in *Trypanosoma brucei*. An answer might uncover repression that mRNA counts miss, or a source of male-only proteins.
 2. **Does the moth protein Masc repress Z-linked genes by triggering premature cleavage of their transcripts?** Dosage compensation is usually traced to chromatin but might also act on unfinished RNA. In *Caenorhabditis elegans* operons, cutting a growing transcript between genes is coupled to trans-splicing [10], so caddisfly introns where several different RNAs join may likewise be cut. Similar joins in moths seem too rare to balance dosage but largely depend on Masc, which downregulates both male Z chromosomes [11] in silkworms. Finding Masc-dependent cuts could reveal an ancient form of repression, shared with caddisflies, that leaves joins as by-products.
+
+### Block `refs`
 
 1. Shao et al. 2012, RNA. “Alternative splicing and trans-splicing events revealed by analysis of the *Bombyx mori* transcriptome.” Silkworm RNA-seq identified 58 trans-splicing events, confirmed *mod(mdg4)* trans-splicing and validated others, suggesting trans-splicing was more widespread in insects than thought. [Link](https://doi.org/10.1261/rna.029751.111)
 2. Kong et al. 2015, Nature Communications. “The evolutionary landscape of intergenic trans-splicing events in insects.” Across eight insect species, intergenic trans-splicing involved only about 1.58% of genes, indicating low activity, with only *mod(mdg4)*-like events conserved across species. [Link](https://doi.org/10.1038/ncomms9734)
@@ -85,7 +100,7 @@ In *Plectrocnemia conspersa* caddisflies, the sexes have similar amounts of norm
 10. Blumenthal 2005, WormBook. “Trans-splicing and operons.” A review described how, in *Caenorhabditis elegans* operons, cleavage and polyadenylation of the growing transcript at one gene’s end were closely coupled to trans-splicing about 100 nucleotides downstream. [Link](https://doi.org/10.1895/wormbook.1.5.1)
 11. Tomihara et al. 2022, Biology Letters. “Masculinizer-induced dosage compensation is achieved by transcriptional downregulation of both copies of Z-linked genes in the silkworm, Bombyx mori.” In silkworm males, genes on both the maternal and the paternal Z chromosome were transcriptionally upregulated when *Masc* was knocked down. [Link](https://doi.org/10.1098/rsbl.2022.0116)
 
-### Plectrocnemia RNA reads
+### Block `dat1`: Plectrocnemia RNA reads
 
 Illumina poly(A) RNA of 20 *Plectrocnemia conspersa* and Iso-Seq RNA of other individuals, released September 2, 2026
 
@@ -130,13 +145,13 @@ Illumina poly(A) RNA of 20 *Plectrocnemia conspersa* and Iso-Seq RNA of other in
 - [SRR40418175](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40418175)
 - [SRR40418176](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40418176)
 
-### Plectrocnemia genome assembly
+### Block `dat2`: Plectrocnemia genome assembly
 
 Genome assembly of *Plectrocnemia conspersa* used for donor and acceptor placement
 
 - [GCA_051122295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051122295.1/)
 
-### Plectrocnemia DNA reads
+### Block `dat3`: Plectrocnemia DNA reads
 
 Illumina, nanopore, and further DNA reads filed as *Plectrocnemia conspersa*
 
@@ -146,7 +161,7 @@ Illumina, nanopore, and further DNA reads filed as *Plectrocnemia conspersa*
 - [PRJNA607895](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA607895)
 - [SRR12518621](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12518621)
 
-### Arctopsyche Iso-Seq reads
+### Block `dat4`: Arctopsyche Iso-Seq reads
 
 Iso-Seq RNA of six *Arctopsyche grandis* larvae and one larva of another *Arctopsyche* species (deposited as *A. grandis*), and the *A. grandis* genome assembly
 
@@ -163,7 +178,7 @@ Iso-Seq RNA of six *Arctopsyche grandis* larvae and one larva of another *Arctop
 - [GCA_051622035.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051622035.2/)
 - [GCF_051622035.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051622035.1/)
 
-### Other caddisfly RNA
+### Block `dat5`: Other caddisfly RNA
 
 RNA reads of *Rhyacophila*, *Hesperophylax*, *Limnephilus*, and another *Plectrocnemia* library
 

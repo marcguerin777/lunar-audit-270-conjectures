@@ -1,20 +1,35 @@
-# CC-056: Some bacterial proteins may recognize phage genes using tandem repeats that each match three codons
+# Original Conjecture CC-056 — Some bacterial proteins may recognize phage genes using tandem repeats that each match three codons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/56
-- Catalog version: 3 (2026-12-17T16:19:23Z)
-- Official content_sha256: 0309b735db1bf13425dd3100f653b9d09f8a6ef987c57b402cfea94d9e38b3cc
+- **Official URL**: https://conjectures.claude.com/c/56
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:23Z
+- **Content SHA-256**: `0309b735db1bf13425dd3100f653b9d09f8a6ef987c57b402cfea94d9e38b3cc`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 38140 bytes | SHA-256 `104a0ee52f10989b9c60b994aa82afdafecb466c52ed49e0e13a1e2080e153fa` | https://conjectures.claude.com/data/c/56/v3/files/104a0ee52f10989b9c60b994aa82afdafecb466c52ed49e0e13a1e2080e153fa-38140/share.png
+- `figures/ev-hidden-chart.svg` | HTTP 200 | 22409 bytes | SHA-256 `4ded19a4e301d278725699689ddb06d9848d03f749b35038665cdd7c16247b0d` | https://conjectures.claude.com/data/c/56/v3/files/4ded19a4e301d278725699689ddb06d9848d03f749b35038665cdd7c16247b0d-22409/figures/ev-hidden-chart.svg
+- `figures/ev-loci-chart.svg` | HTTP 200 | 36769 bytes | SHA-256 `9f901f657f79255471aa6350ecf04d3c2d7c3da192971dbbd30287f647ebd4f5` | https://conjectures.claude.com/data/c/56/v3/files/9f901f657f79255471aa6350ecf04d3c2d7c3da192971dbbd30287f647ebd4f5-36769/figures/ev-loci-chart.svg
+- `figures/ev-ha-chart.svg` | HTTP 200 | 23294 bytes | SHA-256 `c71f0bd26063ce680123e81abeb71ce9c8081a34cac1c0fcf1f0264550067c67` | https://conjectures.claude.com/data/c/56/v3/files/c71f0bd26063ce680123e81abeb71ce9c8081a34cac1c0fcf1f0264550067c67-23294/figures/ev-ha-chart.svg
+- `figures/ev-heldout-chart.svg` | HTTP 200 | 25473 bytes | SHA-256 `c73cdb06c6a016248c8cfb55327e87e1a3ebeb3df428980020ecf2c5cdca6f9f` | https://conjectures.claude.com/data/c/56/v3/files/c73cdb06c6a016248c8cfb55327e87e1a3ebeb3df428980020ecf2c5cdca6f9f-25473/figures/ev-heldout-chart.svg
+- `figure.svg` | HTTP 200 | 33449 bytes | SHA-256 `f9e6a9915a4dc2dac1e22e71a172d0228d7964cb1d298fbf5e000a93421360df` | https://conjectures.claude.com/data/c/56/v3/files/f9e6a9915a4dc2dac1e22e71a172d0228d7964cb1d298fbf5e000a93421360df-33449/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 To recognize a phage, bacteria with CRISPR systems store fragments of its DNA and transcribe them into guide RNAs. If the conjecture is correct, some bacterial proteins would recognize a phage gene without any guide, using an array of repeats that each match a few codons. This array could defend the cell by directing a nuclease or methyltransferase to that gene. Some cells would thus carry viral sequence information in protein as well as in nucleic acid.
 
+### Block `sum`
+
 Sequence-specific antiphage nucleases are classed as either guided by nucleic acids or, like restriction enzymes, dependent on DNA modification [1]. Bacterial genomes and metagenomes now reveal nuclease-fused translocases that resemble type ISP restriction enzymes [2] but carry an array of DUF17194 (Pfam PF42280) repeats in place of the methyltransferase and target-recognition domains (Fig. 1a). Target sequences were predicted from the amino acids of these and other translocase-borne arrays, using a trained code analogous to that of TAL effectors [3]. Of 170 families of related arrays not used in training, 12 loosely matched a phage gene, compared with about 1 for scrambled arrays, whose repeats were shuffled or swapped between arrays (Fig. 1b). Ten of the 12 matches lay in phage head genes, and prediction accuracy exceeded chance most clearly at the first two bases of codons. A minority of the arrays may thus recognize phage genes, often head genes, through repeats that match the first two bases in each of three consecutive codons.
+
+### Block `fig`
 
 ![A restriction enzyme that cuts phage DNA is drawn above a planctomycete enzyme whose DUF17194 repeats may each match the first two bases of three codons in a phage gene, with bars showing 12 of 170 array families matching against about 1 when scrambled, and 52% of hidden bases predicted against 27% by chance.](figure.svg)
 
 Some arrays of the protein repeat DUF17194 may recognize phage genes. (a) In a planctomycete enzyme, an array replaces the methyltransferase and target-recognition domains of type ISP restriction enzymes, which cut DNA. Each repeat is proposed (dashed lines) to match the first two bases (gold) of three consecutive codons, often in a head gene, although binding and cleavage are untested. (b) A trained code predicted targets from the repeats’ amino acids. Of 170 families of related arrays excluded from training, 12 matched phage genes (10 in head genes), compared with about 1 for scrambled arrays, whose repeats were shuffled or swapped between arrays. Matches were loose, with 68% of bases as predicted, versus 63% at the best sites of similarly long unmatched arrays. (c) In another search, each codon was hidden in turn. For the 20 families that still matched, the code correctly predicted 52% of 488 hidden first and second codon bases, compared with 27% expected by chance from base frequencies.
 
-### Phage gene sequences contain loose matches, often in head genes, to the targets predicted for a minority of DUF17194 arrays.
+### Block `ev-heldout`: Phage gene sequences contain loose matches, often in head genes, to the targets predicted for a minority of DUF17194 arrays.
 
 Possible targets of translocase-borne DUF17194 arrays were sought in phage genes of any function [4], using a code that predicts bases from the amino acids of each repeat. The code was trained on inferred, rather than measured, target sites and then applied to 170 families of related arrays, in three sets held out from training. Of these families, 12 scored above the cutoff for a match, compared with about 1 when the arrays were scrambled (Fig. 2a). Because scrambled arrays retain natural repeats, this control argues against base composition as the cause of the excess. The excess recurred when the same arrays were used to search unannotated phage DNA, so it does not depend on gene annotation or an assumed reading frame. The 12 matches to phage genes were loose, with 68% of bases as predicted, only slightly more than at the best sites of unmatched arrays of similar length (63%; Fig. 2a). Nevertheless, 10 of the 12 lay in head genes, compared with 4 of the 50 best sites of scrambled arrays (Fig. 2b). A further search with long arrays also favored head genes, although fewer than half of its matches lay in them. The possible targets are therefore often, but not always, head genes.
 
@@ -29,7 +44,7 @@ Targets predicted for a minority of DUF17194 arrays loosely match phage genes, o
 - **Method** The code, a custom kernel logistic model that predicts nine bases from 12 residues of each repeat, was trained by alternately locating sites and refitting. A match on either strand required a corrected score above 4 natural-log units. Head genes (major capsid, portal, or head protease) were identified with Pfam and HH-suite. The code, cutoff, gene collections, controls, and decisive test were specified in advance, whereas pooling of the three sets and the focus on head genes were exploratory. The reading frame was taken from an observed match.
 - **Outputs** Each array family and each scrambled array was assigned a score, a best site, a strand, and a target gene family.
 
-### In phage genes, held-out DUF17194 arrays predict first and second codon bases better than chance, even when these bases are hidden from the search.
+### Block `ev-hidden`: In phage genes, held-out DUF17194 arrays predict first and second codon bases better than chance, even when these bases are hidden from the search.
 
 To test the DUF17194 code on bases that could not influence the search, each codon of a phage site was hidden in turn, and the site was located from the remaining codons. In the 20 held-out families that still gave a match without the hidden codon, the code correctly predicted 52% of the 488 bases hidden at first and second codon positions, compared with 27% by chance (Figs. 1c, 3). The code assigns three codons, and thus six such positions, to each repeat, and accuracy exceeded chance at all six. In a separate analysis, accuracy at these positions was lower (35–46%) but still exceeded chance more clearly than did accuracy at third positions. As a further control, the reading frame and the spacing (bases per repeat) were varied in the first held-out set. Eight families matched head genes in the proposed frame at nine bases per repeat, whereas no other combination tested gave a match. Predicted structures of protein–DNA complexes had the same spacing, with a median of 9.0 base pairs per repeat. Together, these results fit a model in which a repeat matches the first two bases in each of three consecutive codons, a gapped pattern like that of RNA-guided VIPR systems [5] (Fig. 1a).
 
@@ -44,7 +59,7 @@ Arrays of DUF17194 protein repeats predict hidden bases in phage genes better th
 - **Method** Scores were recomputed without each codon, and hidden bases were weighted over the alleles of each site. Accuracy at each position was compared by permutation with the base frequency at that position. The separate analysis used a second program, which scored third bases in the 16 best-scoring families of the first set. Nine combinations of frame and spacing (8, 9, or 10 bases) were tested in the first set by shifting the scoring matrix. A custom program retrained the code on one strand and scored the other, and ESMFold2 predicted the complexes. The silent-base test located sites in synonymously recoded head genes and then scored the natural silent bases. The silent-base test was exploratory.
 - **Outputs** Accuracy was recorded for each hidden position, matching families were counted for each frame, spacing, and strand, and base pairs per repeat were measured in each complex.
 
-### In planctomycete genomes, translocase-borne DUF17194 arrays accompany a nuclease or a predicted methyltransferase, and the two forms appear to match different classes of capsid gene.
+### Block `ev-loci`: In planctomycete genomes, translocase-borne DUF17194 arrays accompany a nuclease or a predicted methyltransferase, and the two forms appear to match different classes of capsid gene.
 
 In a survey of genomes and metagenomes, a minority of DUF17194 arrays lay on translocases. These array-bearing enzymes occur mostly in planctomycetes and take two forms. The nuclease-fused form (297 of 2,378 DUF17194 genes) joins the translocase to an Mrr nuclease, as type ISP restriction enzymes do [2], but carries the array in place of their methyltransferase and target-recognition domains. The methyltransferase-linked form lacks the nuclease and is usually encoded beside a predicted methyltransferase (30 of 41 loci, compared with 0 of 59 nuclease-fused loci). Arrays of both forms were compared with two classes of capsid gene: those of prophages and those of resident operons, which are chromosomal clusters of head genes that lie among housekeeping genes and mostly lack tail genes. Eight families of nuclease-fused arrays gave a match, all to prophages. By contrast, 15 methyltransferase-linked families matched resident operons and only 3 matched prophages (*P* = 0.0001 between forms; Fig. 4). However, methyltransferase-linked arrays also matched free phages, with scores similar to or higher than those for resident operons. One untested explanation for the difference between forms is that a methyltransferase, unlike a nuclease, can target phage genes that have relatives in a resident operon without cleaving the host chromosome.
 
@@ -59,7 +74,7 @@ Two forms of translocase-borne DUF17194 repeat array appear to match different c
 - **Method** Domains were identified with Pfam, and the methyltransferase was identified by its fold. A capsid gene family was assigned to prophages if tail or replication genes usually lay nearby, and to resident operons if they rarely did and the family occurred in at least 10 genomes. Capsid scores were not corrected for database size, and the cutoff of 18 natural-log units was lowered for the comparison without training arrays. Counts were compared by Fisher’s exact test.
 - **Outputs** The analysis recorded the domains and neighbors of each gene, the class of each capsid family, and the best score for each array and capsid gene.
 
-### Phage gene sequences also contain loose matches for about 3% of array families of the unrelated helicase-associated (HA) repeat.
+### Block `ev-ha`: Phage gene sequences also contain loose matches for about 3% of array families of the unrelated helicase-associated (HA) repeat.
 
 HA arrays lie at the end of the same kind of translocase as DUF17194 arrays, with or without a recognizable nuclease domain. A code trained for these arrays, again with three codons per repeat, was used to search conserved segments of phage genes (Fig. 5a). Of 979 held-out families, 32 gave a match, compared with 2.2 on average for scrambled arrays (Fig. 5b). The HA matches were loose, with about 60% of bases as predicted, compared with about 50% for the best scrambled arrays. Nevertheless, with one repeat hidden from the search, three of its residues faced the base expected from known protein–DNA chemistry in over half of cases (second follow-up sample included), compared with under a quarter for scrambled arrays. Three separately built codes also gave modest excesses of matches in phage but not bacterial DNA, further arguing against chance as the source of matches for a small minority of HA arrays. If these arrays bound mRNA or protein, they should match only one strand, but 25 of the 32 matches were antisense and 7 were sense (Fig. 5b). Both counts exceeded those for scrambled arrays (1.8 and 0.4, respectively), and a code trained on one strand predicted bases on the other. Double-stranded DNA is thus more clearly favored as the target of HA arrays than of DUF17194 arrays.
 
@@ -74,12 +89,14 @@ Phage genes loosely match the predicted targets of about 3% of helicase-associat
 - **Method** In a custom program, neural models predicted bases from 10 residues of each repeat. This code was fixed before the held-out families were scored, and a match required a corrected score above 4 natural-log units. Pooling of the held-out sets was exploratory, and one set on its own matched less often than expected. The three separately built codes were trained on sites inferred by the main search and were applied in all six frames to records selected with scrambled arrays, with a cutoff at the 99.9th percentile of scrambled scores.
 - **Outputs** Each HA array family and each control was assigned a score, a best site, a strand, and a target gene family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some arrays of the bacterial protein repeat DUF17194 recognize phage genes…*
 
 1. **Do arrays acquire phage targets three codons at a time, by borrowing repeats from other arrays?** Some bacteria may have protein-based immune memories that, unlike CRISPR spacers, cannot be copied from the invader. Most DUF17194 arrays lack a translocase and could supply spare repeats, letting selection extend a weakly protective match by three codons per repeat. Sea lampreys likewise build immune receptors from a bank of repeats [6], and recombination between two *Salmonella* genes created a new restriction specificity [7]. Tracing repeats to their donors could show whether bacteria keep a library of parts for recognizing new viruses.
 2. **Do methyltransferase-linked arrays regulate the phage-like head operons found in planctomycete chromosomes?** Proteins that recognize viruses could also let a cell control viral genes it has kept. Some arrays encoded beside a predicted methyltransferase appear to match both phages and these operons, and the arrays’ nuclease-free translocase might spread methylation nearby. In *Escherichia coli*, methylation can set heritable expression states [8], and in mammalian embryonic stem cells, zinc-finger proteins recognizing retroviral sequences help direct methylation to a neighboring promoter [9]. An answer could show whether bacteria, like mammals, use repeat proteins to place epigenetic marks.
+
+### Block `refs`
 
 1. Hong & Bondy-Denomy 2026, PLoS Pathogens. “It’s not me, it’s you: Anti-phage nuclease specificity inside a bacterium.” Reviewed how anti-phage DNA-targeting systems distinguish self from invader, dividing sequence specificity into RNA/DNA-guided (CRISPR-Cas, argonautes) and modification-dependent classes (restriction-modification, phosphorothioation, BREX). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12904381/)
 2. van Aelst et al. 2015, Nucleic Acids Research. “Mapping DNA cleavage by the Type ISP restriction-modification enzymes following long-range communication between DNA sites in different orientations.” Mapping of cleavage by single-chain LlaGI and LlaBIII, which combine Mrr nuclease, helicase-like translocase, and methyltransferase-recognition domains, showed nucleases activated distantly after collision without dimerizing. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4666363/)
@@ -91,11 +108,11 @@ Phage genes loosely match the predicted targets of about 3% of helicase-associat
 8. Casadesús and Low 2006, Microbiology and Molecular Biology Reviews. “Epigenetic Gene Regulation in the Bacterial World.” A review reported that inherited patterns of DNA adenine methylation could create distinct epigenetic states in *Escherichia coli* and governed phase variation at several loci. [Link](https://doi.org/10.1128/mmbr.00016-06)
 9. Rowe et al. 2013, Development. “De novo DNA methylation of endogenous retroviruses is shaped by KRAB-ZFPs/KAP1 and ESET.” In mammalian embryonic stem cells, introduced endogenous retrovirus sequences directed methylation of a neighboring promoter. This methylation required a KRAB zinc-finger protein that recognized the sequences, plus two cofactors. [Link](https://doi.org/10.1242/dev.087585)
 
-### IMG/VR v4 phage records
+### Block `dat1`: IMG/VR v4 phage records
 
 Phage records searched; records holding the 12 matched sites (one, IMGVR_UViG_2936177252_000001, holds a head-gene cluster from the genome of the cultured bacterium *Posidoniimonas corsicana*) and the temperate phage matched by a *Zavarzinella* array (IMGVR_UViG_3300047160_008438, IMGVR_UViG_2936177252_000001, IMGVR_UViG_3300033571_018003, IMGVR_UViG_3300004481_000270, IMGVR_UViG_3300017991_000506, IMGVR_UViG_3300025848_000582, IMGVR_UViG_3300029267_001685, IMGVR_UViG_3300037308_000041, IMGVR_UViG_3300028399_000037, IMGVR_UViG_3300036785_000111, IMGVR_UViG_3300005530_000814, IMGVR_UViG_3300047160_020815, IMGVR_UViG_3300045107_000301)
 
-### GTDB and GenBank genomes
+### Block `dat2`: GTDB and GenBank genomes
 
 Bacterial genomes searched for DUF17194 arrays; *Zavarzinella* genome and reads; *Methylobacter psychrophilus* genome with HA repeats
 
@@ -103,25 +120,25 @@ Bacterial genomes searched for DUF17194 arrays; *Zavarzinella* genome and reads;
 - [PRJNA781406](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA781406)
 - [GCF_025583945.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025583945.1/)
 
-### UniProt
+### Block `dat3`: UniProt
 
 One DUF17194 repeat protein and one example of the linked methyltransferase
 
 - [A0A225D3W0](https://www.uniprot.org/uniprotkb/A0A225D3W0)
 - [A0A354GYH7](https://www.uniprot.org/uniprotkb/A0A354GYH7)
 
-### Pfam
+### Block `dat4`: Pfam
 
 Protein family profiles for repeats and enzymes, including helicase-associated (HA) repeats
 
 - [PF03457](https://www.ebi.ac.uk/interpro/entry/pfam/PF03457/)
 
-### NCBI SRA long reads
+### Block `dat5`: NCBI SRA long reads
 
 PacBio HiFi metagenome reads that include array-carrying bacteria
 
 - [SRR29483437](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29483437)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

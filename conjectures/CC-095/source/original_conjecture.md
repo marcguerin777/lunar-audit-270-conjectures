@@ -1,20 +1,34 @@
-# CC-095: A diversity-generating retroelement in equid gut bacteria may rewrite entire peptide cores behind a conserved leader
+# Original Conjecture CC-095 — A diversity-generating retroelement in equid gut bacteria may rewrite entire peptide cores behind a conserved leader
 
-- Official URL: https://conjectures.claude.com/genome-gazing/95
-- Catalog version: 3 (2026-12-17T16:19:48Z)
-- Official content_sha256: b5f70fa8e982568f0f8300d5a6010194c87a9d08b09fc79665e68407294db88d
+- **Official URL**: https://conjectures.claude.com/c/95
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:48Z
+- **Content SHA-256**: `b5f70fa8e982568f0f8300d5a6010194c87a9d08b09fc79665e68407294db88d`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 43000 bytes | SHA-256 `53f4bdf663c253414d42c8076d7a82f0051072a31cb3fbe04107c0ef5a8627bd` | https://conjectures.claude.com/data/c/95/v3/files/53f4bdf663c253414d42c8076d7a82f0051072a31cb3fbe04107c0ef5a8627bd-43000/share.png
+- `figures/ev-locus-chart.svg` | HTTP 200 | 28600 bytes | SHA-256 `60e24fb02cb94276645cf688900220800ca311dee61a35159b44fcc0ecb2311a` | https://conjectures.claude.com/data/c/95/v3/files/60e24fb02cb94276645cf688900220800ca311dee61a35159b44fcc0ecb2311a-28600/figures/ev-locus-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 18384 bytes | SHA-256 `6a2daf401e6227be8236de4f306176ec4264414f160bdc203adf5e82e8083d81` | https://conjectures.claude.com/data/c/95/v3/files/6a2daf401e6227be8236de4f306176ec4264414f160bdc203adf5e82e8083d81-18384/figures/ev-rna-chart.svg
+- `figure.svg` | HTTP 200 | 40475 bytes | SHA-256 `84c1e37c2489fbaa20387b2082dc77cf2a0210b0321ed1187089532390e9bdfa` | https://conjectures.claude.com/data/c/95/v3/files/84c1e37c2489fbaa20387b2082dc77cf2a0210b0321ed1187089532390e9bdfa-40475/figure.svg
+- `figures/ev-adenine-chart.svg` | HTTP 200 | 20512 bytes | SHA-256 `9f03b9704cd734d907a73c4a6d9ec0f52c543798173199399953c3024549d157` | https://conjectures.claude.com/data/c/95/v3/files/9f03b9704cd734d907a73c4a6d9ec0f52c543798173199399953c3024549d157-20512/figures/ev-adenine-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Microbes use diversity-generating retroelements to make many variants of a protein, usually by mutating one patch of a folded binding domain. If the conjecture is correct, one such element in the gut bacteria of horses and asses would instead randomize an entire short peptide, in length as well as sequence, while sparing the attached export signal. Among the many resulting peptides, a few could act against phages or competing cells. Random-peptide libraries, familiar from the laboratory, would thus also exist in nature.
 
+### Block `sum`
+
 Some bacterial peptides pair a conserved N-terminal leader with a highly variable core [1], but the source of this variation is unresolved [2]. Variation made by diversity-generating retroelements (DGRs) in proteins such as pilus adhesins [3] has a recognizable signature, because these elements miscopy their templates specifically at adenines [4]. Gut metagenomes, mostly from equids, now reveal this signature in a peptide gene beside a DGR. The peptide’s leader, which resembles the double-glycine export signal of bacteriocins, is conserved across samples. By contrast, the core-coding sequence takes hundreds of forms that differ from the DGR’s templates mainly at adenines and often in length (Fig. 1a, c). Even at what appears to be a single locus, reads from one wild ass contain 21 variants of this sequence’s 3′ end (Fig. 1b). These variants differ from the template at 62% of adenines but only 2% of other bases. In equid gut bacteria, this DGR may thus rewrite both the sequence and length of the whole core peptide (Fig. 1a).
+
+### Block `fig`
 
 ![A typical DGR varies one patch of a folded protein, whereas the DGR of equid gut bacteria may rewrite a whole peptide core in sequence and length, above bars that show changes at 62% of template adenines against 2% of other bases and insertions or deletions in 42 of 47 new cores against 25 of 372 other DGRs.](figure.svg)
 
 A diversity-generating retroelement (DGR) in equid gut bacteria may rewrite whole peptides. (a) A typical DGR miscopies template adenines to vary one fixed-length patch of a folded protein. The equid gut DGR may instead vary the sequence and length of the whole core, the segment after the conserved leader, yielding many peptides from hundreds of gene variants. A few peptides could inhibit phages or competing cells. Dark bands mark changed bases at illustrative positions, and dashes mark proposed steps and products. (b) At an apparently single locus in one wild ass sample, 21 variants of the core’s 3′ end differ from the template at 62% of adenines and 2% of other bases (control). (c) Insertions or deletions (indels) occur in 42 of 47 presumably new cores (template-fitting sequences seen once within their own run, in intact DGR cassettes) relative to the closest known template. Such changes occur in 25 of 372 previously surveyed DGRs (counted per DGR), although a separate analysis found them in one-third of other DGRs’ targets.
 
-### Public gut metagenomes show that hundreds of peptide cores carry the adenine substitutions typical of a DGR and often differ in length from the known templates.
+### Block `ev-adenine`: Public gut metagenomes show that hundreds of peptide cores carry the adenine substitutions typical of a DGR and often differ in length from the known templates.
 
 Metagenome reads and assemblies revealed a DGR cassette in which a peptide gene is followed by the accessory gene *avd*, a template, and a reverse transcriptase gene. Across samples, the peptide’s leader was conserved, with a ratio of nonsynonymous to synonymous polymorphism (pN/pS) of 0.35, whereas its core varied widely and showed little sign of selection. To test whether this variation comes from miscopied adenines, core-coding sequences (cores), including those outside intact cassettes, were aligned to the known versions of the template. Of 2,341 complete cores, 518 fit a template when its adenines were allowed to vary, whereas none did when C, G, or T could vary instead (Fig. 2a). The score threshold was set from these controls, but freeing an equal number of random other positions also gave at most one fit. Length was then examined in 47 complete cores that were counted as newly made because they fit a template, lay in an intact cassette, and were seen only once in their run (3 of the 47 recur in another study). Of these new cores, 42 had insertions or deletions (indels) relative to the closest known template. By contrast, such length changes were rare in an earlier survey, occurring in only 25 of 372 other DGRs (Fig. 2b), mostly beside AAC repeats, where template slippage was suggested [5]. Together, the substitutions and indels are consistent with a DGR that rewrites the whole core in both sequence and length.
 
@@ -29,7 +43,7 @@ Peptide core-coding sequences (cores) from gut metagenomes often differ from div
 - **Method** After duplicate deposits were merged, cores of 30–150 nucleotides were aligned to the templates using parasail (match 2, mismatch −4, variable base 1 if unchanged and 0 if changed, gap opening 6, gap extension 1). A core was counted as fitting if it scored at least 45 (99th percentiles of the C, G, and T controls: 30, 36, and 42) and had changed at no more than 10% of the template bases that were not allowed to vary. Indels were counted per core, whereas the survey [5] counted elements. The separate analysis of template fits was run with and without an exploratory choice of two templates by gene context. The five loci were compared in assemblies from two samples. To test for selection, nonsynonymous and synonymous differences were counted between related cores, and new cores were compared with retained cores by Fisher’s exact tests and Pearson correlation. The preset criterion for this comparison was a depletion of stop codons (*P* < 0.01) or a 1.5-fold shift in an amino acid class at variable codons (*P* < 0.001).
 - **Outputs** Template fit, indels, and reading frame were recorded for each core, and amino acid and stop codon frequencies were recorded for new and retained cores.
 
-### Fecal metagenome reads from one wild ass show that the core varies even at a locus that is otherwise nearly uniform.
+### Block `ev-locus`: Fecal metagenome reads from one wild ass show that the core varies even at a locus that is otherwise nearly uniform.
 
 A sample from one Asiatic wild ass was used to test whether cores vary at a single locus and not merely among strains. Unlike most samples, which contain several bacterial strains, this one had a single allele of the DGR’s *avd* and reverse transcriptase genes. The template likewise occurred in only one version, and the leader appeared almost invariant. Yet the 42 read pairs assigned to this locus contained 21 variants of the core’s 3′ end (one variant in 20 pairs, one variant in 3 pairs, and 19 variants in a single pair each; Fig. 3a). As expected of DGR products, these variants differed from the template at 62% of adenines but only 2% of other bases. They also varied in length, with predicted peptides of 7–30 amino acids. When the locus was instead identified by its flanking DNA, it still had at least nine different cores. In a separate test for exchange between loci, none of 18 less common cores from this sample was a copy or recombinant of other sampled cores. Cores also varied on one DGR allele in each of three more animals, including a donkey. The donkey allele yielded seven variants in eight read pairs, whereas a control peptide gene without the cassette did not vary (Fig. 3b). Together, these results suggest that the DGR has diversified the locus, at least in the wild ass.
 
@@ -44,7 +58,7 @@ The core, the peptide segment after the conserved leader, varies at an apparentl
 - **Method** Read pairs were assigned to a locus by their position upstream of *avd* or by at least 40 nucleotides of unique flanking DNA. A site was counted as polymorphic if at least 10% of reads differed from the majority. Substitutions were scored against the single template, with shared 5′ segments counted once, and were scored again in the deduplicated pairs that reached *avd*. The expected 10-fold adenine bias was tested in a separate, blind count. Cores were also counted in the 31 pairs that shared the DNA just outside the cassette, where read depth was compared with that of *avd*. The test for exchange used 55 pairs linked to the cassette. Samples from other animals were split by allele, and the preset threshold for a second animal was four cores with the same flanking DNA.
 - **Outputs** Variation was recorded for each site in the leader, template, *avd*, and reverse transcriptase gene. Read support, length, and substitutions at adenines and other bases were recorded for each variant.
 
-### Gut metatranscriptomes suggest that both the peptide gene and the DGR template are transcribed.
+### Block `ev-rna`: Gut metatranscriptomes suggest that both the peptide gene and the DGR template are transcribed.
 
 To detect RNA from the peptide gene, public gut RNA-seq data were searched for the end motif, a conserved sequence that follows the core in the DGR cassette. The motif occurred in 11,681 fragments from 32 runs filed as RNA, 12 of which (PRJNA1460268, 4,320 of the fragments) have DNA-like gene content. In the seven runs that were strand-specific, 2,431 fragments matched the coding strand and only 120 matched the antisense strand (Fig. 4a). This strand bias supports transcription of the peptide genes that carry the motif. Rewriting of the core would also require template RNA, which the reverse transcriptase copies into DNA. In each of two runs filed as RNA, one of which (SRR38453732) resembles a DNA library, about 30 reads covered the reverse transcriptase gene, whereas the template region had 6–12 times this coverage (Fig. 4b). Because the two regions were covered equally in a DNA sequencing run, the excess points to transcription of the template. This inference rests on the one run that is clearly RNA (SRR24630995, 9–12 times). In the run that resembles a DNA library (6–9 times), the excess lies over the spacer rather than the start of the template, and extra DNA copies of that segment were not excluded.
 
@@ -59,7 +73,7 @@ Gut metatranscriptomes suggest that the peptide gene and diversity-generating re
 - **Method** Fragments that contained the end motif were counted and, in strand-specific runs, assigned to the coding or antisense strand. Coverage of the template region (the template and adjacent spacer) was compared with that of the reverse transcriptase gene in two runs filed as RNA (SRR24630995 and SRR38453732) and one DNA run (SRR19135263).
 - **Outputs** Fragment counts were recorded for each run and, in strand-specific runs, for each strand. Relative coverage was recorded for each cassette region in the two runs filed as RNA.
 
-### Long reads and contigs place the DGR cassette on two kinds of mobile DNA: a mobilizable plasmid and an element that resembles a phage satellite.
+### Block `ev-carriers`: Long reads and contigs place the DGR cassette on two kinds of mobile DNA: a mobilizable plasmid and an element that resembles a phage satellite.
 
 In one sample, all 31 HiFi long reads of the 2.3-kb cassette placed it on a circular 9.28-kb plasmid. In contigs from the wild ass, the cassette lay instead in a roughly 14-kb element that had capsid and packaging genes but lacked tail genes. The element thus resembles capsid-forming satellites, which borrow their tails from phages [6]. Neither the plasmid nor this satellite-like element encoded a transporter to export the peptides. In nanopore reads from one horse herd, however, another version of the cassette lay 1.0 kb downstream of an operon for a C39 transporter, the type that cleaves double-glycine leaders during export. Eight reads of this version, from four horses, contained seven different cores beside a nearly uniform template, although six of the cores rest on one error-prone read each and the test that required six reads from each of two horses was not met. A clue to the cassette’s function comes from its position in the satellite-like element. Related satellites lacked the peptide gene at this position, but 29 of 42 had methyltransferase or restriction genes there. Given that satellites can carry defense genes [7], the cassette could likewise have a role in defense.
 
@@ -70,12 +84,14 @@ In one sample, all 31 HiFi long reads of the 2.3-kb cassette placed it on a circ
 - **Method** Long reads were mapped with mappy. Satellites were counted as related if their large terminase had at least 80% identity, and those from human-associated sources were excluded. Genes in 3,500-bp flanking regions were predicted with pyrodigal and annotated with a custom program. Equid studies were identified from run labels.
 - **Outputs** Gene content was recorded for each mobile element, and cargo genes were recorded for each related satellite.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a retroelement in equid gut bacteria rewrites the sequence and length of whole peptides…*
 
 1. **Do rare useful peptides escape further rewriting and persist as stable new genes?** A retroelement that rewrites whole peptides could give bacteria a dedicated way to make new genes. Laboratory libraries show that some random peptides can benefit bacteria [8], but here any useful variant risks being overwritten. In a *Bordetella* phage, efficient rewriting requires hairpin-forming DNA beside the target [9], so a peptide gene that lost its own hairpins might keep its latest sequence. Even if most variants are neutral, such escapes could help explain how peptide families diversify behind a conserved leader.
 2. **Do this retroelement and related ones change sequence length by slipping at the adenines they miscopy?** Insertions and deletions are usually accidents, but a template might program them along with substitutions. In vitro, a *Bordetella* phage reverse transcriptase adds the correct nucleotide least efficiently opposite adenine [10], and other reverse transcriptases can miscopy or skip modified RNA bases [11]. If ordinary adenine poses a similar obstacle here, the new strand might slip, dropping or repeating nucleotides. An answer could show whether frequent length change is this retroelement’s specialty or a common error that folded proteins tolerate poorly.
+
+### Block `refs`
 
 1. Li et al. 2010, Proceedings of the National Academy of Sciences. “Catalytic promiscuity in the biosynthesis of cyclic peptide secondary metabolites in planktonic marine cyanobacteria.” In *Prochlorococcus* MIT9313, one promiscuous enzyme converted up to 29 different ribosomal precursor peptides into polycyclic lantipeptides with highly diverse ring topologies. [Link](https://doi.org/10.1073/pnas.0913677107)
 2. Laurenceau et al. 2020, bioRxiv. “Association of lanthipeptide genes with TnpA REP transposases in marine picocyanobacteria.” TnpA REP transposases co-localized with prochlorosin genes in marine picocyanobacteria and were proposed to diversify them, though later phylogenies did not give strong evidence for or against a causal role. [Link](https://doi.org/10.1101/2020.03.09.984088)
@@ -89,14 +105,14 @@ In one sample, all 31 HiFi long reads of the 2.3-kb cassette placed it on a circ
 10. Handa et al. 2020, Nucleic Acids Research. “Determinants of adenine-mutagenesis in diversity-generating retroelements.” In vitro, the reverse transcriptase complex of a *Bordetella* phage retroelement incorporated correct nucleotides inefficiently opposite all template bases and least efficiently opposite adenine. [Link](https://doi.org/10.1093/nar/gkaa1240)
 11. Werner et al. 2020, Nucleic Acids Research. “Machine learning of reverse transcription signatures of variegated polymerases allows mapping and discrimination of methylated purines in limited transcriptomes.” Reverse transcription of RNA containing modified bases produced misincorporation, arrest, or nucleotide skipping, in patterns that differed among 13 enzymes. [Link](https://doi.org/10.1093/nar/gkaa113)
 
-### Diversified-locus metagenome
+### Block `dat1`: Diversified-locus metagenome
 
 Fecal metagenome of a wild equid, labeled Asiatic wild ass, containing the diversified locus
 
 - [SRR19135263](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19135263)
 - [PRJNA784453](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA784453)
 
-### DGR-bearing metagenome runs
+### Block `dat2`: DGR-bearing metagenome runs
 
 Gut metagenome and RNA runs with five or more read pairs joining cores to the second hairpin or *avd* (21 of the 24, plus SRR37948339; SRR19135263 is listed above)
 
@@ -123,20 +139,20 @@ Gut metagenome and RNA runs with five or more read pairs joining cores to the se
 - [SRR24630994](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24630994)
 - [SRR40869567](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40869567)
 
-### Plasmid long reads
+### Block `dat3`: Plasmid long reads
 
 HiFi reads carrying the whole cassette on a 9.28-kb circular plasmid (a run filed as the horse nematode *Coronocyclus labiatus*; the plasmid’s host is unnamed)
 
 - [ERR11658728](https://www.ebi.ac.uk/ena/browser/view/ERR11658728)
 
-### Horse-herd and donkey projects
+### Block `dat4`: Horse-herd and donkey projects
 
 Nanopore runs of one horse herd, and the project of the donkey run SRR22093164
 
 - [PRJNA788958](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA788958)
 - [PRJNA894235](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA894235)
 
-### Elephant gut metagenomes
+### Block `dat5`: Elephant gut metagenomes
 
 *Loxodonta africana* gut metagenomes containing the DGR genes, a template, and three cores beside the cassette
 
@@ -146,7 +162,7 @@ Nanopore runs of one horse herd, and the project of the donkey run SRR22093164
 - [SRR38067767](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38067767)
 - [SRR38067765](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38067765)
 
-### Related satellite genomes
+### Block `dat6`: Related satellite genomes
 
 Bacterial genomes with satellites sharing the large terminase; cargo at the cassette’s position compared
 
@@ -163,7 +179,7 @@ Bacterial genomes with satellites sharing the large terminase; cargo at the cass
 - [GCA_018713365.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_018713365.1/)
 - [GCA_020859985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020859985.1/)
 
-### Gut metatranscriptomes
+### Block `dat7`: Gut metatranscriptomes
 
 Public gut runs filed as RNA with reads of the cassette’s end motif
 
@@ -200,6 +216,6 @@ Public gut runs filed as RNA with reads of the cassette’s end motif
 - [SRR38453734](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38453734)
 - [SRR38453735](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38453735)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

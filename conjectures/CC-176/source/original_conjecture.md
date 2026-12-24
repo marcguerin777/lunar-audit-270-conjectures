@@ -1,20 +1,35 @@
-# CC-176: Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain
+# Original Conjecture CC-176 — Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain
 
-- Official URL: https://conjectures.claude.com/genome-gazing/176
-- Catalog version: 3 (2026-12-17T16:20:43Z)
-- Official content_sha256: 1c818d7f65cc2ff89c22f0d55fc92d7a265925ef9010655534fc08beee81134b
+- **Official URL**: https://conjectures.claude.com/c/176
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:43Z
+- **Content SHA-256**: `1c818d7f65cc2ff89c22f0d55fc92d7a265925ef9010655534fc08beee81134b`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-covariation-chart.svg` | HTTP 200 | 20067 bytes | SHA-256 `17fc0681676e6250bd8c562da14b93aff2cb456adceae833f7e55efcbfb66108` | https://conjectures.claude.com/data/c/176/v3/files/17fc0681676e6250bd8c562da14b93aff2cb456adceae833f7e55efcbfb66108-20067/figures/ev-covariation-chart.svg
+- `figures/ev-boxes-chart.svg` | HTTP 200 | 15925 bytes | SHA-256 `6462e4745083187dc1c2980e26de45ee687078b33c31973e2e0019307a9af740` | https://conjectures.claude.com/data/c/176/v3/files/6462e4745083187dc1c2980e26de45ee687078b33c31973e2e0019307a9af740-15925/figures/ev-boxes-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 186634 bytes | SHA-256 `a7678159d3dcc048001e31d3b9e5f35a450ff6a02855b250594f3dcee69ee786` | https://conjectures.claude.com/data/c/176/v3/files/a7678159d3dcc048001e31d3b9e5f35a450ff6a02855b250594f3dcee69ee786-186634/figures/ev-fold-structure.svg
+- `figure.svg` | HTTP 200 | 29933 bytes | SHA-256 `b52256fef03becc63bc12ee4613914b3039906ab90bef4c57ae268cf29486f97` | https://conjectures.claude.com/data/c/176/v3/files/b52256fef03becc63bc12ee4613914b3039906ab90bef4c57ae268cf29486f97-29933/figure.svg
+- `figures/ev-exchange-chart.svg` | HTTP 200 | 20275 bytes | SHA-256 `b56b22dd7c6f5f57e293a4fe89d26a16ffa06aa6c2a306b538ac30afdf377f05` | https://conjectures.claude.com/data/c/176/v3/files/b56b22dd7c6f5f57e293a4fe89d26a16ffa06aa6c2a306b538ac30afdf377f05-20275/figures/ev-exchange-chart.svg
+- `share.png` | HTTP 200 | 36751 bytes | SHA-256 `bcfa1c88452051e001bb8ec741b476ed0d37ea62eb66bd77ad6ac30e6629e5f2` | https://conjectures.claude.com/data/c/176/v3/files/bcfa1c88452051e001bb8ec741b476ed0d37ea62eb66bd77ad6ac30e6629e5f2-36751/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many prokaryotic proteins regulate their own transcription through a familiar DNA-binding fold, such as the helix-turn-helix. If the conjecture is correct, some protein-modifying enzymes of the Fic family in archaea would instead use a small, uncharacterized β-sheet domain to bind paired motifs in their own promoters. The same domain occurs in a few unrelated enzymes, and the motifs would tend to accompany it from gene to gene. An enzyme could thus gain or lose self-regulation along with a single domain.
 
+### Block `sum`
+
 Two bacterial Fic proteins with a helix-turn-helix can bind their own promoters [1][2], and one represses transcription at two inverted 10-bp repeats [1]. Self-repression also occurs among integrases [3], which can bind DNA through a three-stranded β-sheet [4]. Genome surveys now show that genes encoding the archaeal β-sheet domain, which is predicted to have a similar fold, are often preceded by two matching 10-bp motifs (boxes; Fig. 1a). Across archaeal genera that encode Fic proteins both with and without the domain, two identical boxes preceded on average 53% of Fic genes with the domain (Fig. 1b), compared with 27% of those without it and 9% of random genes. Box sequence also varied with domain sequence: archaeal genes for unrelated proteins tended to share boxes when their domains were similar, and residues on one face of the modeled β-sheet covaried with individual bases of the boxes. In archaea, the domain may thus bind the paired boxes in its own gene’s promoter and so regulate that gene (Fig. 1a).
+
+### Block `fig`
 
 ![Gene maps compare a bacterial Fic protein with a helix-turn-helix, which represses its own gene at two promoter repeats, with an archaeal Fic protein whose β-sheet domain may bind two promoter boxes and regulate its gene, above bars showing that box pairs precede 53% of archaeal Fic genes with the domain, 27% of those without it and 9% of random genes, and that 14 of 15 selected gene pairs with similar domains on unrelated proteins share boxes, against 2.0 expected.](figure.svg)
 
 An archaeal β-sheet domain (predicted fold) may regulate its own gene by binding paired 10-bp promoter motifs (boxes). (a) The bacterial Fic protein CccR binds inverted repeats in its own promoter through a helix-turn-helix and represses its own transcription. In archaea, boxes are observed (solid), whereas binding and regulation are proposed (dashed). (b) On average across 462 archaeal genera (451 for random genes), two identical boxes precede 53% of Fic genes encoding the domain, compared with 27% of Fic genes without it and 9% of random genes (both controls). The difference narrows when control Fic genes encode a similarly long N-terminal region (53% compared with 36%, not shown). (c) Of 15 selected archaeal gene pairs encoding similar β-sheet domains in otherwise unrelated proteins, 14 share a box sequence at eight or more of its ten bases, compared with 2.0 pairs expected by chance (control).
 
-### In archaeal genomes, Fic genes that encode the β-sheet domain are preceded by paired 10-bp boxes about twice as often as Fic genes without it.
+### Block `ev-boxes`: In archaeal genomes, Fic genes that encode the β-sheet domain are preceded by paired 10-bp boxes about twice as often as Fic genes without it.
 
 A survey of prokaryotic genomes found the domain in 14 types of protein, usually near the N-terminus. The 13,184 genes analyzed mostly encode nucleotidyltransferases or small stand-alone proteins in bacteria, and mostly Fic proteins in archaea. A separate test compared the DNA upstream of Fic genes with and without the domain, in archaeal genera that have both kinds of Fic gene. Averaged across these genera, two identical boxes preceded 53% of Fic genes with the domain (Fig. 2), compared with 27% of those without it and 9% of random genes. Genes with the domain were also enriched for box pairs under two other definitions of a box, and the enrichment extended to bacteria, although pairs were rare at genes for several types of protein and were not detected at any of 29 integrase genes. Some repressors, such as NrdR, are known to bind paired sites [5][6], and in archaea the boxes usually lay where a bound protein could obstruct transcription. Indeed, a permissive motif matrix found pairs at 1,595 archaeal genes with the domain and a predicted TATA box, and at 1,550 of them the pair flanked the TATA box. Archaeal genes with the domain and a box pair also had a near-consensus TATA box more often than random genes did (72% compared with 41%). This excess would fit a repressor, because activator-dependent promoters are usually far from consensus, but it goes with the domain rather than with detected pairs. When one mismatch was allowed, 84% of archaeal Fic genes with the domain had such a TATA box with or without an exact pair, compared with 56% of Fic genes without the domain and 50% of random genes.
 
@@ -29,7 +44,7 @@ In archaea, paired boxes (two identical 10-bp sequences) precede Fic genes encod
 - **Method** The domain was detected with two profiles built with MAFFT and hmmbuild, one for its archaeal long-hairpin branch (25-bit threshold) and one for its mainly bacterial short-hairpin branch (30 bits). In the main survey, a custom program sought a 10-mer beginning with TGT at −27 to −11 and, on either strand of the same 100 nucleotides, a copy identical at 9 or more of the 10 bases. The second survey used its own box definition. The comparison of Fic genes with and without the domain (462 genera) counted any 10-mer with an exact copy on either strand 12–60 nucleotides away in the 120 nucleotides upstream, only at genes with at least 100 gene-free nucleotides there. The permissive archaeal matrix was built from the TGT motifs and scored their first five bases, and bacterial pairs were detected with three family matrices at 10 bits. Controls were random genes, relatives lacking the domain, and, for the TGT and bacterial tests, shuffled windows. A near-consensus TATA box (two purines followed by TTTA[AT]A) was sought at all 1,995 archaeal genes with pairs detected by the permissive matrix. The 1.5-fold limit and the expected excess with the domain (threefold overall, fivefold between closest Fic relatives) were preset, whereas the main survey was exploratory. The comparison with domain-lacking Fic genes of similar N-terminal length was exploratory.
 - **Outputs** Genes with the domain were counted by protein type and phylum. The frequency of box pairs was recorded for each definition and control set, as were box positions relative to predicted promoters.
 
-### Sequence comparisons of archaeal genes indicate that the boxes tend to accompany the domain from one type of protein to another.
+### Block `ev-exchange`: Sequence comparisons of archaeal genes indicate that the boxes tend to accompany the domain from one type of protein to another.
 
 Archaeal genes with the domain were each compared with a partner, the gene that encodes the most similar domain on a different type of protein. If the domain has been exchanged between types of protein, partners should share a box sequence but keep the spacing between boxes that is typical of their own protein type. Of 15 selected genes for non-Fic enzymes, 14 indeed shared their box sequence with the partner at eight or more of its ten bases, compared with 2.0 expected by chance (12 at nine or more, compared with 0.7; Figs. 1c, 3a). In two larger sets, box sequences also agreed in most comparisons (87 of 94 and 80 of 111; Fig. 3a). Spacing, by contrast, matched the partner’s in only 17 of the 111 main-survey comparisons, where 52 matches would be expected with a random gene of the same protein type. A second test used the glycyl-tRNA synthetases (GlyRS) of the archaeal order Pacearchaeales, whose gene tree implies repeated gains or losses of the domain. A motif matrix trained on these genes detected the gene-proximal box at 166 of 257 genes with the domain but at only 1 of 220 without it (Fig. 3b). In 42 of 68 comparisons between nearest relatives with and without the domain, only the gene with the domain had this box, and the reverse was not found. In these synthetases, the box thus appears to be gained or lost together with the domain.
 
@@ -44,7 +59,7 @@ Upstream 10-bp motifs (boxes) tend to accompany an archaeal β-sheet domain acro
 - **Method** Each partner encoded the closest relative of the domain on another protein type (at least 70% identity in the two surveys), and box sharing was scored against chance. The 15 selected genes had boxes, and their closest domain relative lay on another protein type. The gene-proximal box was scored by a custom program, with matrices trained either on GlyRS or on Fic and minimal nucleotidyltransferase boxes. The domain and the rest of the protein were compared as predictors of box sharing within gene triplets, in a preset test (133 triplets) and an exploratory fit (two sets, of 204 and 306 triplets). Tests for mobile elements examined target-site duplications, terminal inverted repeats, nearby recombinases, boxes after the stop codon, and motifs flanking IS1634 elements.
 - **Outputs** Each set yielded an observed and an expected count of shared boxes. Each GlyRS gene tested was scored for the domain and for the gene-proximal box.
 
-### Alignments of related archaeal genes further show that individual residues of the domain covary with individual bases of the boxes.
+### Block `ev-covariation`: Alignments of related archaeal genes further show that individual residues of the domain covary with individual bases of the boxes.
 
 To find residues that might recognize particular bases, substitutions in the domain were compared with substitutions in its boxes. Among 867 pairs of related archaeal genes, about 24 pairs differed at residue 22 of the domain, and most of these also differed at base 1 of the box. This residue–base link had a covariation score of 7.8, compared with at most 5.1 in shuffled data (Fig. 4a). A separate analysis, scored on a different scale, traced substitutions along trees that connect related proteins. In archaeal Fic proteins, it identified seven residue–base links that outscored every control position outside the domain (best z score 10.3, compared with at most 4.16; Fig. 4b). Five of the top links in Fic proteins again ranked highest in a second, independent genome survey. In 364 genes held out from the analysis, the seven links jointly outscored all 20,000 random sets of positions (z score 7.85, compared with at most 7.6). In a further test on archaeal Fic genes, the six residues that best tracked box sharing in the phylum Nanobdellota predicted it in all other phyla, and the reverse. The two selected sets of residues had z scores of 3.6 and 3.7, compared with at most 2.2 for 500 random sets of six residues and 0.8 and 1.7 for the rest of the domain. Four residues in both sets (5, 14, 29, and 31) are among the seven links. Moreover, the tree analysis linked Arg or Lys to guanine, Glu or Asp to cytosine, and Val or Ile to thymine, a pattern that resembles the known readout of bases by proteins. Together, these associations suggest that the domain recognizes specific DNA sequences in archaea.
 
@@ -59,7 +74,7 @@ Residues of the archaeal β-sheet domain covary with bases of its boxes, the 10-
 - **Method** In gene pairs, changes of residue were scored against changes of base, and the scores were compared with 500 shuffles and recalculated within domain subfamilies. The threshold of four bacterial matches was preset. For the tree analysis, genes were thinned to 95% identity and joined into spanning trees by their protein sequence outside the domain. A custom program then computed Cochran–Mantel–Haenszel z scores along the edges, stratified by protein identity and by the fractions of domain and box that had changed. Positions outside the domain and shuffles within strata served as controls.
 - **Outputs** Each analysis yielded a score for every residue–base combination and a control maximum. Held-out z scores and the number of residues shared by bacteria and archaea were also recorded.
 
-### In an AlphaFold model, six covarying residues of archaeal Fic proteins line one face of the β-sheet in the same order as their bases in the box.
+### Block `ev-structure`: In an AlphaFold model, six covarying residues of archaeal Fic proteins line one face of the β-sheet in the same order as their bases in the box.
 
 AlphaFold predicts that the archaeal domain forms three antiparallel β-strands packed against one helix (pLDDT 91.1). The strands contain six of the seven residues that covary with box bases in Fic proteins. All six point away from the helix, compared with 13 of the 24 strand positions overall. The spatial order of the six residues closely matches the order of their bases in the box (rho 0.986, *P* ≈ 0.005), whereas their order in the protein sequence does not (rho −0.232). The residues span 26 Å, which is compatible with the nine base steps of one box in the major groove. The predicted structure also resembles a known DNA-binding fold, which forms the three-stranded arm-binding domain of integrases [4] (Fig. 5) and recurs in mobile endonucleases [7][8]. Models of the β-sheet domain reached TM-scores of 0.57–0.64 against one arm-binding domain (normalized to model length; 0.38–0.52 against those of the Tn916 and λ integrases), and 29 tyrosine integrases have the β-sheet domain at the usual position of the arm-binding domain. Among Pfam families, the archaeal domain clearly matched only DUF6788 and the N-terminus of IS1634 transposases. Pfam suggests DNA binding as one function for members of both families, and the same function has been proposed for an N-terminal antitoxin domain [9]. Overall, these features of the β-sheet domain fit a DNA-binding role.
 
@@ -74,12 +89,14 @@ An archaeal domain is predicted to resemble the arm-binding domain of an integra
 - **Method** The position of each covarying residue along the sheet was correlated with the position of its base in the box. This correlation was compared with those for all 720 possible orders and for sets of six random outward-facing positions. Models were searched against the PDB, and A0A849QMJ7, A0A356IYB5, and a further model, X0ZXH0 (residues 1–58), were compared with 3JU0 by TM-score. Pfam matches were counted at *P* < 0.001, and reversed sequences served as the control.
 - **Outputs** The analysis gave the orientation and spatial order of each covarying residue, the structural similarity of each model and the number of sequences matching each Pfam family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an archaeal β-sheet domain regulates its own gene by binding paired promoter motifs…*
 
 1. **Does the domain turn an archaeal glycyl-tRNA synthetase into a sensor of glycine shortage?** Because enzymes already recognize their substrates, gaining a DNA-binding domain could be an evolutionary shortcut to nutrient sensing. Uncharged tRNA, a synthetase substrate that signals starvation, overrides a transcription terminator [10] in *Bacillus subtilis* and eases a yeast synthetase’s repression of its own translation [11]. In Pacearchaeales, many glycyl-tRNA synthetases carry the domain, and uncharged tRNA might pull them off their promoters when glycine runs short. An answer could show whether these archaea raise synthetase production on demand, without a separate regulator.
 2. **Does activating an archaeal Fic enzyme also release it from its own promoter?** When an enzyme is its own repressor, one switch could control both its activity and its synthesis. Tetramer formation opposes activation [12] of a *Neisseria meningitidis* Fic enzyme, and in its mammalian relative FICD, monomers modify a target protein, whereas dimers undo the modification [13]. If the archaeal enzymes behave similarly and bind their paired motifs as dimers, separating the subunits might start modification and transcription together. An answer could reveal whether newly made enzyme then limits the response by restoring dimers.
+
+### Block `refs`
 
 1. Wang et al. 2022, Nature Communications. “A secreted effector with a dual role as a toxin and as a transcriptional factor.” Footprinting showed that the Fic protein CccR protects two inverted 10-bp repeats separated by 26 bp in its own promoter, which it represses. [Link](https://doi.org/10.1038/s41467-022-35522-9)
 2. Runge et al. 2026, FEBS Letters. “The *Shewanella oneidensis* Fic enzyme SoFic targets the switch‐I region of EF‐Tu for AMPylation.” Showed that the *Shewanella oneidensis* Fic enzyme SoFic modifies and demodifies elongation factor EF-Tu and binds its own promoter DNA in vitro, suggesting a dual role in transcription and translation. [Link](https://doi.org/10.1002/1873-3468.70457)
@@ -95,7 +112,7 @@ An archaeal domain is predicted to resemble the arm-binding domain of an integra
 12. Stanger et al. 2016, Proceedings of the National Academy of Sciences. “Intrinsic regulation of FIC-domain AMP-transferases by oligomerization and automodification.” Tetramer formation opposed activation of *Neisseria meningitidis* NmFic and, together with self-modification, made its activity depend nonmonotonically on its concentration. [Link](https://doi.org/10.1073/pnas.1516930113)
 13. Perera et al. 2019, The EMBO Journal. “An oligomeric state‐dependent switch in the ER enzyme FICD regulates AMPylation and deAMPylation of BiP.” The endoplasmic reticulum Fic enzyme FICD switched from a dimer that removed AMP from the chaperone BiP to a monomer that attached AMP. [Link](https://doi.org/10.15252/embj.2019102177)
 
-### GTDB genomes
+### Block `dat1`: GTDB genomes
 
 9,468 archaeal and 189,746 bacterial genomes searched for the domain and upstream boxes; example assemblies listed
 
@@ -104,7 +121,7 @@ An archaeal domain is predicted to resemble the arm-binding domain of an integra
 - [GCA_964383425.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964383425.1/)
 - [GCA_000306725.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000306725.1/)
 
-### Pfam
+### Block `dat2`: Pfam
 
 Protein family profiles, including DUF6788 and the IS1634 transposase N-terminal domain
 
@@ -112,7 +129,7 @@ Protein family profiles, including DUF6788 and the IS1634 transposase N-terminal
 - [PF30413](https://www.ebi.ac.uk/interpro/entry/pfam/PF30413/)
 - [PF12281](https://www.ebi.ac.uk/interpro/entry/pfam/PF12281/)
 
-### AlphaFold models
+### Block `dat3`: AlphaFold models
 
 Predicted structures of four proteins that carry the domain
 
@@ -121,18 +138,18 @@ Predicted structures of four proteins that carry the domain
 - [A0A351YVJ8](https://www.uniprot.org/uniprotkb/A0A351YVJ8)
 - [A0A1C6J8M8](https://www.uniprot.org/uniprotkb/A0A1C6J8M8)
 
-### Protein Data Bank
+### Block `dat4`: Protein Data Bank
 
 Experimental structures for fold comparison, including an integrase arm-binding domain
 
 - [3JU0](https://www.rcsb.org/structure/3JU0)
 
-### Transcription start sites
+### Block `dat5`: Transcription start sites
 
 Published differential RNA-seq map of *Haloferax volcanii*, covering the domain-encoding gene *HVO_A0256*
 
 - [PMC4983044](https://pmc.ncbi.nlm.nih.gov/articles/PMC4983044/)
 
-### PLSDB and INPHARED
+### Block `dat6`: PLSDB and INPHARED
 
 Plasmid and phage sequences surveyed for spaced inverted repeats, including *Thermus* conjugative elements

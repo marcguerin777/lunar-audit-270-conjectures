@@ -1,20 +1,35 @@
-# CC-243: Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2
+# Original Conjecture CC-243 — Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2
 
-- Official URL: https://conjectures.claude.com/genome-gazing/243
-- Catalog version: 3 (2026-12-17T16:21:24Z)
-- Official content_sha256: dcc47265b2221db6cce5b78b85cdc50f37f84062cc3f90da04048be00d22f7b1
+- **Official URL**: https://conjectures.claude.com/c/243
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:24Z
+- **Content SHA-256**: `dcc47265b2221db6cce5b78b85cdc50f37f84062cc3f90da04048be00d22f7b1`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 26886 bytes | SHA-256 `0949caaff8125c39ab944f27fa8d5adbc86cf0e48f597908edde0483de17b246` | https://conjectures.claude.com/data/c/243/v3/files/0949caaff8125c39ab944f27fa8d5adbc86cf0e48f597908edde0483de17b246-26886/figure.svg
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 33139 bytes | SHA-256 `4e5237b889e844c36b0e26236c941780fc326666607adb05af666e04c383ad9b` | https://conjectures.claude.com/data/c/243/v3/files/4e5237b889e844c36b0e26236c941780fc326666607adb05af666e04c383ad9b-33139/figures/ev-junctions-chart.svg
+- `figures/ev-repeats-chart.svg` | HTTP 200 | 22274 bytes | SHA-256 `50aa856d933d884f9502ba7ce1ce7e543d9372cb52e63649410f63c9e460ec3c` | https://conjectures.claude.com/data/c/243/v3/files/50aa856d933d884f9502ba7ce1ce7e543d9372cb52e63649410f63c9e460ec3c-22274/figures/ev-repeats-chart.svg
+- `figures/ev-retrons-chart.svg` | HTTP 200 | 21322 bytes | SHA-256 `8a52ff6a5245845ed4ebf41a2c02757d7dfe88e9dddec2664dc48020f5e47dd1` | https://conjectures.claude.com/data/c/243/v3/files/8a52ff6a5245845ed4ebf41a2c02757d7dfe88e9dddec2664dc48020f5e47dd1-21322/figures/ev-retrons-chart.svg
+- `figures/ev-composition-chart.svg` | HTTP 200 | 20838 bytes | SHA-256 `8b5f09ad7d66dd213186dcf833c97ecb832693b44ea9e54b239726ebcde30954` | https://conjectures.claude.com/data/c/243/v3/files/8b5f09ad7d66dd213186dcf833c97ecb832693b44ea9e54b239726ebcde30954-20838/figures/ev-composition-chart.svg
+- `share.png` | HTTP 200 | 38557 bytes | SHA-256 `a124ebad4fd47e6edadc059ba82e646b22e95c1d87b26c3603b69cb07976513b` | https://conjectures.claude.com/data/c/243/v3/files/a124ebad4fd47e6edadc059ba82e646b22e95c1d87b26c3603b69cb07976513b-38557/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria record past infections by storing fragments of invading DNA, called spacers, in CRISPR arrays. Many bacteria also encode reverse transcriptases, some of which defend against phages, but the DNA that these enzymes make is often unknown. If the conjecture is correct, natural arrays would also capture fragments of this DNA, so the products of some unstudied enzymes could be inferred from genome sequences alone. Bacterial immune memory would thus record a cell’s defenses as well as its attackers.
 
+### Block `sum`
+
 Reverse transcriptases (RTs) within CRISPR systems can supply spacers [1][2], and spacers spanning an engineered splice junction absent from DNA showed that one such RT takes them from RNA [1]. Among stand-alone RTs, only those of retrons have been shown to supply spacers, and only in the laboratory [3][4]. Another stand-alone RT, DRT2, copies an RNA template into tandem-repeat DNA [5][6] (Fig. 1a), recognizable by head-to-tail junctions that are absent from a single chromosomal copy of the template. A search of 32 million natural spacers now reveals 29 that span such a junction, compared with none in a control search with reversed sequences. Moreover, in sequencing reads from rodent guts, 28 of 282 newly added type II-C spacers matched the template where the DRT2 gene was present, compared with none of 77 where it was absent. In public genomes, other spacers matched the regions copied by some retrons or suggested the products of two uncharacterized RTs. Natural arrays may therefore acquire DNA made by the cell’s own RTs, leaving spacers that reveal what some of these enzymes make.
+
+### Block `fig`
 
 ![Invading phage DNA supplies a CRISPR spacer (solid arrow), and tandem-repeat DNA made by a bacterium's own reverse transcriptase, DRT2, may supply a junction spacer (dashed arrow), above bars showing 29 junction spacers against none in a control and template matches in 28 of 282 new spacers with DRT2 against 0 of 77 without it.](figure.svg)
 
 Bacteria may acquire CRISPR spacers from DNA made by their own reverse transcriptases. (a) Spacers, the DNA fragments stored between repeats (diamonds) in CRISPR arrays, are usually captured from invaders such as phages (top). The reverse transcriptase DRT2 copies an RNA template into tandem-repeat DNA, whose head-to-tail junctions are absent from the template’s single chromosomal copy (bottom). Dashes mark the proposed capture of a junction. (b) Among 32 million natural spacers, 29 span a DRT2 junction, whereas none match reversed-sequence controls, which estimate chance matches. Some junction spacers (12 of 28 cataloged) could instead record phage infections. (c) In rodent gut sequencing runs with the DRT2 gene, 28 of 282 (9.9%) new type II-C spacers (rare spacers at an array’s start) match the template, compared with none of 77 in control runs lacking both gene and template. This comparison rests on one *Prevotella* lineage.
 
-### Public genomes and metagenomes contain CRISPR spacers, some newly added, that match the known DNA product of the reverse transcriptase DRT2.
+### Block `ev-junctions`: Public genomes and metagenomes contain CRISPR spacers, some newly added, that match the known DNA product of the reverse transcriptase DRT2.
 
 Spacers were screened for head-to-tail junctions, which link template copies in the product of *Klebsiella pneumoniae* DRT2 [5][6] but are absent from a single chromosomal copy of the template. Among 32 million spacers, 29 spanned a DRT2 junction, compared with none for reversed-sequence controls (Fig. 1b). If spacers came from the chromosome instead, they should match not only the template but also the DNA that flanks it. However, six spacers matched the template region at one *Neisseria* locus and six more did so across 89 further species, whereas none matched the corresponding flanks or other control DNA (Fig. 2). To detect recent acquisition, raw reads from 1,640 rodent gut sequencing runs were searched for rare spacers newly added at the start of an array. Where the DRT2 gene was present, 28 of 282 new type II-C spacers matched the template, compared with none of 77 where it was absent (*P* = 9 × 10⁻⁴; Fig. 1c). Runs without the gene also lack the template, so this contrast alone does not exclude acquisition from the chromosome; however, in a further count none of 177 such spacers matched the other 2,224 nucleotides of the locus (Fig. 2). Some runs had been chosen because they contained a match, but the difference persisted when all runs already known to contain one were excluded (one-sided *P* = 0.02). Most of the rare spacers that matched the template spanned a junction, and their array belonged to the same *Prevotella* lineage as the DRT2 gene. Together, these results suggest that natural arrays acquire DNA made by the cell’s own DRT2.
 
@@ -29,7 +44,7 @@ Some CRISPR spacers match the DNA product of the reverse transcriptase DRT2. At 
 - **Method** RTs were classified with PADLOC-DB, and spacers were compared with DRT2 templates joined head to tail. In assembled runs, a custom program counted a spacer only if a single run held every indexed 31-mer of the spacer and its flanking repeats. The *Neisseria* test compared 138 copied nucleotides with 7,099 control nucleotides. The 89-species test, which was specified in advance, compared the 350 nucleotides upstream of the RT gene with the gene, its flanks, and A+T-matched host DNA (97,520 upstream and 774,140 control positions), and with reversed sequences. A rodent gut spacer was counted as new if it was rare and lay next to an array’s first spacer, in a pairing that no other run showed on six or more reads. For *S. ruminantium*, 26 other targets of arrays with the same Cas9 type were used to infer the PAM (NNGYRAW).
 - **Outputs** Numbers of spacers matching a junction, a template, or a control region, presence of DRT2 in each genome or run, and fit of the PAM to the product and to the chromosome.
 
-### Genome surveys and laboratory reads extend such matches to some retrons and possibly to G2L4-type and Cas1-associated reverse transcriptases.
+### Block `ev-retrons`: Genome surveys and laboratory reads extend such matches to some retrons and possibly to G2L4-type and Cas1-associated reverse transcriptases.
 
 If spacers come from an RT product, they should cluster in the sequence that the RT copies. In public genomes, spacers that match a class of myxobacterial retrons did cluster in this way, falling in the copied *msd* region but not in the uncopied *msr* region or the RT gene. For type VI-like retrons, 50 families of related spacers likewise clustered in one short region upstream of the operon, whereas only 2 fell in the much longer RT genes (Fig. 3a). In a further comparison, most families centered on the main sequence that one such retron copies. For G2L4-type RTs, too, 13 of 24 spacers matching their own genome fell in a segment that these enzymes are inferred to copy. Other spacers were recognized by their structure rather than by their position. Retron DNA folds into a hairpin, and in reanalyzed laboratory reads, the retron of *Escherichia coli* BL21 yielded mosaic spacers that combine the hairpin’s two arms (13 events, compared with 3 control mosaics from the opposite strand). In natural type III CRISPR arrays, some spacers instead followed one genomic strand and then folded back along the other. Genomes with a Cas1-associated RT (RT-Cas1) contained 25 of these fold-back spacers (219 per million spacers), whereas genomes without RT-Cas1 contained 2 (12 per million; Fig. 3b). This excess fits snap-back cDNA synthesis, an in vitro reaction in which RT-Cas1 extends the folded-back end of its template [7].
 
@@ -44,7 +59,7 @@ CRISPR spacers match some retrons and possibly products of Cas1-associated rever
 - **Method** Spacers that match their own genome, which occur in about a fifth of bacteria with CRISPR [9], were located relative to *msd*, *msr*, and the RT gene. The main sequence copied by a type VI-like retron was identified from direct sequencing of its DNA. Two custom programs, one with blinded counts, classified BL21 spacers as linear or mosaic, and the reported counts come from the 88-run study. A spacer was counted as folding back if its only match to its genome, outside arrays, consisted of two exact pieces of at least 11 nucleotides, on opposite strands and within 150 nucleotides of each other. Thresholds were specified in advance for the BL21 and 812-genome tests and for the blinded fold-back count, whereas the first fold-back search and both type VI-like comparisons were exploratory. In the scan, some count thresholds were specified in advance and others were exploratory. The literature, including a review speculating that retrons contribute to adaptive immunity [10] and another stating, without data, that retrons make cDNA for new spacers [11], was searched for natural retron spacers.
 - **Outputs** Numbers of spacers in copied and control regions for each RT family, mosaic events in BL21, and fold-back spacers per million distinct spacers that lack a full-length match in their genome.
 
-### Spacers and a conserved RNA motif predict that an uncharacterized reverse transcriptase, UG39, makes tandem repeats, and sequencing reads contain such repeats.
+### Block `ev-repeats`: Spacers and a conserved RNA motif predict that an uncharacterized reverse transcriptase, UG39, makes tandem repeats, and sequencing reads contain such repeats.
 
 Because spacers match some known RT products, they could also reveal unknown ones, as has been reported for a type VI retron with spacers acquired in the laboratory [4]. This possibility was examined for UG39, an “unknown group” RT [12] that has not been studied experimentally. In some public genomes, an RNA encoded just upstream of the UG39 gene contains a conserved 20-nucleotide motif. Although this motif was not repeated in any of 16 chromosomal copies, some spacers contained it as a tandem repeat (Fig. 4a). Such spacers were associated with UG39: seven CRISPR array lineages had both in the same genome, compared with 0.78 expected after matching for relatedness (Fig. 4a). UG39 was therefore predicted to copy the motif into tandem repeats. Indeed, raw reads from three pure cultures of bacteria with UG39 contained tandem repeats, each matching that strain’s own upstream sequence. Repeats of the motif itself appeared in 334 of 61,610 public DNA libraries. If these repeats were merely short chromosomal tracts, long reads would show them joined directly to other DNA. However, such joins were absent from 65 of 67 repeat-containing reads in one nanopore run from river water (Fig. 4b), which argues against a short tract in that sample. The spacers may thus record a tandem-repeat product of UG39.
 
@@ -59,7 +74,7 @@ CRISPR spacers may record tandem repeats made by the reverse transcriptase UG39.
 - **Method** Head-to-tail copies of the 20-nucleotide motif were sought in spacers, chromosomal loci, and DNA libraries. The product was predicted from the spacers and, as has been done for DRT2 and DRT10 homologs [6][13], from the RNA sequence. The number of array lineages with both a tandem-repeat spacer and UG39 was compared with the number expected after matching for relatedness. Each long read with the repeat was examined for other sequence attached to it.
 - **Outputs** The predicted repeat unit, observed and expected numbers of lineages with UG39, and numbers of libraries and nanopore reads containing the repeat.
 
-### The base composition of spacers likewise suggests that a second uncharacterized reverse transcriptase, UG9, makes DNA with only purines on one strand.
+### Block `ev-composition`: The base composition of spacers likewise suggests that a second uncharacterized reverse transcriptase, UG9, makes DNA with only purines on one strand.
 
 Some RTs make DNA without a template. Spacers taken from such DNA would be among the many that cannot be mapped to a source [14], but their base composition could still point to the enzyme. The DRT3 system is known to build an untemplated strand of alternating A and C [15], so it served as a reference. In a discovery set of public genomes, A-C repeat spacers (one break or up to three other end bases allowed) were indeed associated with DRT3, which was present in 12 of the 24 CRISPR array lineages with an A-C spacer but in only 0.9% of other lineages (Fig. 5a). Purine-only spacers were similarly associated with UG9, an RT that has a partner DNA polymerase. This RT was present in 8 of the 35 lineages with such a spacer but in only 0.2% of other lineages (Fig. 5b). In all, genomes with UG9 contained 12 purine-only spacers, compared with 0.03–0.17 expected from ordinary DNA acquisition. When the association was then examined in a test set of further genomes, purine-only spacers occurred in 2 of 21 lineages with UG9, compared with 19 of 45,989 without it (*P* = 0.00004). These results suggest that the spacers record a purine-only strand made by UG9.
 
@@ -74,12 +89,14 @@ Purine-only spacers may record DNA made by the reverse transcriptase (RT) UG9. B
 - **Method** Spacers that were purine-only or A-C over their whole length were counted by array lineage and compared with the numbers expected from ordinary DNA acquisition. The comparison within genera used one genome per GTDB species. Two exploratory screens for associations covered 1,805 pairings and 353,502 gene families, respectively. The purine cutoff and the pooling of subtypes that gave 8 of 35 lineages were also exploratory, whereas the list of test genomes and the threshold for support were specified in advance.
 - **Outputs** Observed and expected numbers of purine-only and A-C spacers, lineages with each kind of spacer with and without UG9 or DRT3, and P values for association.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If bacteria acquire CRISPR spacers from DNA made by their own stand-alone reverse transcriptases…*
 
 1. **Do bacterial exonucleases limit CRISPR autoimmunity by clearing the cell’s surplus reverse-transcribed DNA?** Any cell that copies its RNA into DNA while monitoring for foreign DNA risks attacking itself. Spacers from a retron’s reverse-transcribed DNA could target the chromosome, so bacteria may need a counterpart to Trex1, a mammalian exonuclease that prevents autoimmunity and can degrade reverse-transcribed DNA [16]. One candidate is *Escherichia coli* exonuclease I (SbcB), which impedes prime editing [17], a technique that also writes such DNA into genomes. An answer could show whether bacteria and animals tolerate their own reverse transcriptases by similar means.
 2. **Can spacers from DRT2’s DNA hold that defense in reserve until a phage disables Cas9?** Besides recognizing invaders, immune memory might control when other, costlier defenses act. The *Klebsiella pneumoniae* reverse transcriptase DRT2 halts infected cells by building a toxic gene from repeats [6] whose junctions are absent from the chromosome. Given a suitable motif (PAM), junction spacers found in *Prevotella* could let Cas9 suppress such a gene until a phage’s anti-CRISPR protein intervenes, much as an *Acinetobacter* CRISPR system keeps a toxin repressed [18]. The outcome could reveal whether these spacers simply disarm DRT2 or make it CRISPR’s backup.
+
+### Block `refs`
 
 1. Silas et al. 2016, Science. “Direct CRISPR spacer acquisition from RNA by a natural reverse transcriptase–Cas1 fusion protein.” In *Marinomonas mediterranea*, a type III RT-Cas1 fusion acquired RNA-derived spacers in vivo in an RT-dependent manner; in vitro, with Cas2, it ligated RNA into arrays before reverse transcription. [Link](https://doi.org/10.1126/science.aad4234)
 2. Lee et al. 2023, Cell. “Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs.” Found that the type III CRISPR system of *Roseiflexus*, which includes an RT, holds spacers matching RNA viruses and viroid-like circular RNAs. [Link](https://doi.org/10.1016/j.cell.2022.12.039)
@@ -100,13 +117,13 @@ Purine-only spacers may record DNA made by the reverse transcriptase (RT) UG9. B
 17. Zhang et al. 2024, Nature Communications. “BacPE: a versatile prime-editing platform in bacteria by inhibiting DNA exonucleases.” In *Escherichia coli*, the exonuclease encoded by *sbcB* impeded prime editing, and deleting this gene along with two other exonuclease genes raised editing efficiency up to 100-fold. [Link](https://doi.org/10.1038/s41467-024-45114-4)
 18. Wang et al. 2023, Nature Communications. “Associate toxin-antitoxin with CRISPR-Cas to kill multidrug-resistant pathogens.” An *Acinetobacter* type I-F CRISPR effector repressed the bactericidal RNA of CreTA, a kind of toxin–antitoxin module that induced dormancy or death when CRISPR was inactivated. [Link](https://doi.org/10.1038/s41467-023-37789-y)
 
-### GenBank and GTDB
+### Block `dat1`: GenBank and GTDB
 
 Bacterial genomes with CRISPR arrays and reverse transcriptase genes, including *Streptococcus ruminantium*
 
 - [GCF_021654535.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_021654535.1/)
 
-### Public sequencing runs
+### Block `dat2`: Public sequencing runs
 
 Sequence Read Archive runs and Logan assemblies, including those with *Neisseria* and *Streptococcus ruminantium* spacers
 
@@ -115,13 +132,13 @@ Sequence Read Archive runs and Logan assemblies, including those with *Neisseria
 - [PRJEB36029](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB36029)
 - [SRR25764600](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25764600)
 
-### Spacer acquisition reads
+### Block `dat3`: Spacer acquisition reads
 
 Spacers acquired by laboratory *Escherichia coli* BL21; the accession covers one of several studies
 
 - [PRJNA625964](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625964)
 
-### Environmental long reads
+### Block `dat4`: Environmental long reads
 
 Nanopore reads from river water, sewage, and sludge granules
 
@@ -129,17 +146,17 @@ Nanopore reads from river water, sewage, and sludge granules
 - [PRJNA1207805](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1207805)
 - [PRJNA1224817](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1224817)
 
-### Phage and plasmid sequences
+### Block `dat5`: Phage and plasmid sequences
 
 Viral and plasmid genomes from IMG/VR, UHGV, INPHARED, and PLSDB
 
-### PADLOC-DB and Pfam
+### Block `dat6`: PADLOC-DB and Pfam
 
 Defense system and protein family profiles
 
 - [PF00078](https://www.ebi.ac.uk/interpro/entry/pfam/PF00078/)
 - [PF01867](https://www.ebi.ac.uk/interpro/entry/pfam/PF01867/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

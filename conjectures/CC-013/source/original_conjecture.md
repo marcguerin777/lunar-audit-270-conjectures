@@ -1,20 +1,34 @@
-# CC-013: Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it
+# Original Conjecture CC-013 — Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it
 
-- Official URL: https://conjectures.claude.com/genome-gazing/13
-- Catalog version: 7 (2026-12-17T16:18:49Z)
-- Official content_sha256: 9d48b11b4297cc8c6c73afbd1ed3aa725fbee000b55815352f43a2892fae2671
+- **Official URL**: https://conjectures.claude.com/c/13
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:49Z
+- **Content SHA-256**: `9d48b11b4297cc8c6c73afbd1ed3aa725fbee000b55815352f43a2892fae2671`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-census-chart.svg` | HTTP 200 | 16776 bytes | SHA-256 `439abef5927d35d7bced8a130d39e27f0423b1e8d4ba86a23d236a644e9af45b` | https://conjectures.claude.com/data/c/13/v7/files/439abef5927d35d7bced8a130d39e27f0423b1e8d4ba86a23d236a644e9af45b-16776/figures/ev-census-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 29278 bytes | SHA-256 `68923c60b9a4b27dcb34d31237a960ccfcdd95bd35841549303cb8fb96bed291` | https://conjectures.claude.com/data/c/13/v7/files/68923c60b9a4b27dcb34d31237a960ccfcdd95bd35841549303cb8fb96bed291-29278/figures/ev-reads-chart.svg
+- `share.png` | HTTP 200 | 41469 bytes | SHA-256 `7bac0977af844bfb31b06381aca2fabfef26def46ccdf391147e8cee20908c94` | https://conjectures.claude.com/data/c/13/v7/files/7bac0977af844bfb31b06381aca2fabfef26def46ccdf391147e8cee20908c94-41469/share.png
+- `figure.svg` | HTTP 200 | 40903 bytes | SHA-256 `bbb3473e9fdb83a3144f59464060dad12dbc3ad47a58e27e711c58793c3420e9` | https://conjectures.claude.com/data/c/13/v7/files/bbb3473e9fdb83a3144f59464060dad12dbc3ad47a58e27e711c58793c3420e9-40903/figure.svg
+- `figures/ev-absence-chart.svg` | HTTP 200 | 26048 bytes | SHA-256 `d844772408e7d6729c7ecdc78e7e772f82a6d73e88da97e8ca563886aef6b6ec` | https://conjectures.claude.com/data/c/13/v7/files/d844772408e7d6729c7ecdc78e7e772f82a6d73e88da97e8ca563886aef6b6ec-26048/figures/ev-absence-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Microbes use [FeFe]-hydrogenase to produce or consume hydrogen gas. The enzyme depends on a di-iron unit, a cofactor that each cell is thought to build for itself with proteins called maturases. However, many bacteria keep the enzyme without any detectable maturase, and these bacteria often encode a putative importer. If the conjecture is correct, importing the unit or a precursor would offer them an alternative to building it. Microbes could then share this cofactor, much as they share vitamin B₁₂.
 
+### Block `sum`
+
 In the laboratory, cells that lack maturases can activate [FeFe]-hydrogenase (HydA) by taking up a synthetic di-iron unit [1][2]. In nature, some archaea and bacteria encode HydA but appear to lack one or more maturases [3][4][5], and a survey found ATP-binding cassette (ABC) transporter genes in some *hydA* neighborhoods [6]. Public genome assemblies now reveal thousands of bacteria that retain HydA without any detectable maturase, too many to be explained by assembly gaps. These maturase-less bacteria often encode a putative importer of unknown cargo, usually a particular ABC system and rarely a TonB-dependent receptor (Fig. 1a). Across HydA-encoding bacteria, such importers occurred in 56% of maturase-less genomes, compared with 13% of maturase-encoding genomes (Fig. 1b). The difference persisted among close relatives (63% compared with 29%), and for the ABC system it recurred in newly released genomes with divergent HydA. In bacteria, retention of HydA without maturases may thus be linked to these putative importers, which could take up the di-iron unit or a precursor (Fig. 1a).
+
+### Block `fig`
 
 ![A bacterium whose maturases build the di-iron unit of FeFe-hydrogenase is compared with a maturase-less bacterium that may take it up through a putative ABC importer, above bars showing importers in 56% of maturase-less against 13% of maturase-encoding genomes and 9,106 maturase-less genomes against at most 770 expected from assembly gaps.](figure.svg)
 
 Retention of [FeFe]-hydrogenase (HydA) in maturase-less bacteria, which lack detectable HydE, HydF, and HydG, may be linked to a putative importer. (a) Maturases build the di-iron unit of HydA (left), whereas maturase-less bacteria may import this unit or a precursor (pale yellow) through an ATP-binding cassette (ABC) system of unknown cargo (right). Dashes mark what is proposed, expected or not found, and gene positions are arbitrary. (b) Among HydA-encoding bacteria, putative importers (the ABC system or, rarely, a TonB-dependent receptor) occur in 56% of 9,581 maturase-less genomes and 13% of 11,119 genomes with maturases. In 1,377 pairs of nearest relatives (one without maturases and one with), which control for lineage, the respective values are 63% and 29%. (c) A separate search of 120,182 genomes found 9,106 maturase-less genomes encoding HydA with an intact active site, compared with at most 770 expected to appear maturase-less because of assembly gaps.
 
-### Genome assemblies reveal thousands of bacteria that encode [FeFe]-hydrogenase (HydA) without any detectable maturase, far more than assembly gaps can explain.
+### Block `ev-absence`: Genome assemblies reveal thousands of bacteria that encode [FeFe]-hydrogenase (HydA) without any detectable maturase, far more than assembly gaps can explain.
 
 A search of the Genome Taxonomy Database (GTDB) identified 9,106 representative bacterial genomes that encode HydA with an intact active site but lack all three maturases, HydE, HydF, and HydG (Fig. 1c). These absences could be artifacts of either incomplete assembly or insensitive searches. However, a model of genome completeness attributed no more than 770 of them to assembly gaps, even by the widest estimate (Fig. 2). Moreover, genes that fell into such gaps should reappear in newly released assemblies of close relatives, but the maturases reappeared consistently for only 28 of the 1,269 genomes tested. The searches were also sensitive enough to recover 99.3% of HydG and 98.5% of HydE sequences from phyla that had been left out of the search profiles. To reveal any unannotated genes, 683 maturase-less genomes were then searched in all six reading frames. This search found a single HydE fragment and no HydG, whereas it detected maturases in all 200 maturase-encoding controls. Together, these tests argue that most of the absences do not result from assembly gaps or overlooked close homologs.
 
@@ -29,7 +43,7 @@ Bacterial genomes that encode [FeFe]-hydrogenase (HydA) without detectable matur
 - **Method** Custom profile hidden Markov models identified HydA and the maturases, in a count separate from the importer census. Sensitivity was measured by leave-one-phylum-out recovery, and the absences expected from gaps were modeled from genome completeness. Maturases were counted as reappearing if at least half of a genome’s newly released, near-complete relatives encoded two or three of them.
 - **Outputs** Observed and expected numbers of maturase-less genomes were recorded, along with recovery rates for HydG and HydE and the maturase content of each genome’s relatives.
 
-### Raw sequencing reads from 96 maturase-less isolates support the absence of two maturases, HydG and HydE, independently of genome assembly.
+### Block `ev-reads`: Raw sequencing reads from 96 maturase-less isolates support the absence of two maturases, HydG and HydE, independently of genome assembly.
 
 HydG and HydE were sought directly in the reads of bacterial isolates whose assemblies encode HydA without any detectable maturase. If the two genes had merely been missed during assembly, they would remain in the reads in proportion to sequencing depth. In that case, the isolates together should have yielded about 27,800 matches to HydG, but they yielded only 45 (Fig. 3). Matches to HydE were similarly scarce, with 121 found compared with about 33,700 expected. Neither gene was detected in any of the 96 isolates, whereas HydA was detected in 95 of them, and both genes were detected in all 49 maturase-encoding control isolates. These shortfalls argue against faulty assembly as the reason that the isolates appear to lack the two genes.
 
@@ -44,7 +58,7 @@ Raw reads support the absence of the maturases HydG and HydE from 96 maturase-le
 - **Method** A custom program searched the unassembled reads for HydG and HydE sequences. Sequencing depth was used to estimate how many matches each gene would give if it were present.
 - **Outputs** For each maturase, observed and expected matches were summed over the 96 isolates.
 
-### A genome census shows that maturase-less genomes are enriched for putative importers of unknown cargo, even when compared with their close relatives.
+### Block `ev-census`: A genome census shows that maturase-less genomes are enriched for putative importers of unknown cargo, even when compared with their close relatives.
 
 Among HydA-encoding bacteria, 9,581 genomes without detectable maturases were compared with 11,119 that encode maturases. In this census, a putative importer (a particular ABC system or, rarely, a TonB-dependent receptor) occurred in 56% of the maturase-less genomes but in only 13% of the others (Fig. 4). A separate count, which added a third, weaker candidate (HymD), found putative importers in just 211 of 100,143 genomes without HydA. To control for lineage, the comparison was repeated in 1,377 pairs of nearest relatives on the species tree (1,199 within a family, 753 within a genus), one without maturases and one with. An importer occurred in 63% of the paired maturase-less genomes and in 29% of their maturase-encoding relatives (Fig. 4). In 517 of these pairs, only the maturase-less genome had an importer, whereas 47 pairs showed the reverse (266 compared with 20 within genera). However, the importers had been chosen for their enrichment in the census, which may inflate the contrast. The ABC system was therefore retested in two ways. First, a narrow clade of ABC binding proteins was chosen independently, using half of the taxonomic families. In the held-out half, 108 pairs had this clade only in the maturase-less genome, whereas 16 pairs showed the reverse. Second, the ABC system showed the same pattern in newly released genomes with divergent HydA, even after matching for lineage, genome size, and number of ABC ATPases (42 pairs compared with 8). By contrast, most of 72 control gene families did not show such enrichment in the same matched genomes (exceptions included one encoded near *hydA*). The association with the ABC system thus held in these newer genomes.
 
@@ -59,7 +73,7 @@ Putative importers are enriched in maturase-less genomes, which encode [FeFe]-hy
 - **Method** Candidate importers, including the NMT1-like ABC system, were drawn from hydrogenase operons in an exploratory analysis and scored with profile hidden Markov models. Maturase-less genomes were paired or tested for decay only if their HydA was intact. The narrow ABC clade was chosen from 106 clades of NMT1-fold binding proteins, without the census profile. Newly released genomes were scored with that profile in one pair per taxonomic family, and their HydA was counted as divergent below 95% identity to earlier sequences. Maturase loss was modeled on HydA and species trees, and decay was compared among relatives by three measures with preset thresholds, including dN/dS.
 - **Outputs** The analyses gave the importer frequency in each class of genome, the numbers of pairs with an importer in only one member, and relative rates of maturase loss and HydA decay.
 
-### Published culture data are mixed on whether maturase-less bacteria with a putative importer make H₂ when grown without neighboring microbes.
+### Block `ev-cultures`: Published culture data are mixed on whether maturase-less bacteria with a putative importer make H₂ when grown without neighboring microbes.
 
 Published H₂ measurements were compiled for maturase-less species that encode a putative importer. If these bacteria rely on their neighbors for the di-iron unit, their HydA should be inactive in pure culture. As predicted, seven species made at most a trace of H₂ when grown alone [7][8][9][10][11][12][13]; for one, *Atopobium parvulum*, the authors reported no hydrogenase gene [10], but the strain’s genome encodes a protein (WP_012808500.1) with the [FeFe]-hydrogenase catalytic domain and its three H-cluster motifs. However, two others did make H₂ in pure culture. The first, *Spirochaeta africana* [14], does not encode a detectable [NiFe]-hydrogenase that could account for the gas. The second, strain CC00311 (labeled *Gemmiger formicilis*), was found in a reanalysis of data from gut isolates [7] and accumulated 60,511 ppm H₂ on an undefined medium. HydG and HydE were not found in the sequencing reads of this strain, although HydF was checked only by annotation. A third species, *Defluviitoga tunisiensis*, also made H₂ when grown alone, but its candidate importer is a borderline match. H₂ production by these three maturase-less bacteria argues against dependence on neighbors for the di-iron unit. Such cases are rare, however. In a compendium of fermentation products [15], among HydA-encoding species without [NiFe]-hydrogenase or nitrogenase, H₂ was listed for 2 of 51 maturase-less species (one of them *S. africana*), compared with 81 of 151 with maturases. Within shared families, the corresponding counts were 1 of 19 compared with 29 of 48 species. H₂ was not always assayed, entries of “little or no H₂” were counted as none, and H₂ was not listed for any of the 13 maturase-less species without an importer.
 
@@ -70,12 +84,14 @@ Published H₂ measurements were compiled for maturase-less species that encode 
 - **Method** Maturases and putative importers were scored in most genomes with the profile hidden Markov models of the census. *D. tunisiensis* was also searched with separate profiles, *M. prima* was genotyped in a separate search, and the reads of CC00311 were searched for HydG and HydE.
 - **Outputs** Each species was scored for H₂ production, maturases, and putative importers.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bacteria without maturases activate [FeFe]-hydrogenase by importing its di-iron cofactor or a precursor…*
 
 1. **Do gut bacteria make less butyrate when their neighbors supply the di-iron cofactor?** What a gut bacterium provides to its host, including beneficial butyrate, may depend on cofactors from other species. Fermenters can reroute their electrons: added heme lets aerated *Lactococcus lactis* respire [17], and some human gut bacteria make more butyrate [18] when given a hydrogenase inhibitor. Maturase-less *Roseburia inulinivorans* makes little or no hydrogen when grown alone, but imported cofactor might activate its hydrogenase and divert electrons from butyrate. Pure cultures could then overstate how much butyrate such species supply to the colon.
 2. **Do hydrogen-consuming bacteria give the di-iron cofactor to maturase-less fermenters and collect hydrogen in return?** Many anaerobic communities run on hydrogen, and a shared cofactor could let hydrogen consumers switch on their suppliers. The sulfate reducer *Desulfovibrio vulgaris* is a plausible donor, since it grows on hydrogen [19] and makes its own [FeFe]-hydrogenase. Under nutrient stress, *D. vulgaris* can exchange molecules in close contact [20] with the fermenter *Clostridium acetobutylicum*, and similar proximity might let a maturase-less partner import the cofactor. Repayment in fuel could explain why a microbe would build a cofactor and give it away.
+
+### Block `refs`
 
 1. Khanna et al. 2017, Energy & Environmental Science. “In vivo activation of an [FeFe] hydrogenase using synthetic cofactors.” An [FeFe] hydrogenase incorporated synthetic cofactors inside living cells, achieving artificial enzyme activation under in vivo conditions. [Link](https://doi.org/10.1039/c7ee00135e)
 2. Land et al. 2019, Chemical Science. “Discovery of novel [FeFe]-hydrogenases for biocatalytic H2-production.” Feeding synthetic [2Fe]adt to *E. coli* expressing apo-[FeFe]-hydrogenases matured them in vivo, enabling purification-free screening that identified active *Solobacterium moorei* and *Thermoanaerobacter mathranii* enzymes. [Link](https://doi.org/10.1039/c9sc03717a)
@@ -98,15 +114,15 @@ Published H₂ measurements were compiled for maturase-less species that encode 
 19. Valente et al. 2006, Journal of Bacteriology. “Selenium Is Involved in Regulation of Periplasmic Hydrogenase Gene Expression in Desulfovibrio vulgaris Hildenborough.” The sulfate reducer *Desulfovibrio vulgaris* grew with hydrogen as electron donor and made periplasm-facing hydrogenases, including an [FeFe] enzyme. [Link](https://doi.org/10.1128/jb.188.9.3228-3235.2006)
 20. Benomar et al. 2015, Nature Communications. “Nutritional stress induces exchange of cell material and energetic coupling between bacterial species.” In an artificial consortium of *D. vulgaris* and *Clostridium acetobutylicum*, tight cell contacts were associated with an exchange of molecules, including proteins, and with increased hydrogen production. [Link](https://doi.org/10.1038/ncomms7283)
 
-### GTDB R232 representatives
+### Block `dat1`: GTDB R232 representatives
 
 Bacterial and archaeal representative genomes, ≥90% complete and ≤5% contaminated, newest genome Sep 3, 2025
 
-### Newer public genomes
+### Block `dat2`: Newer public genomes
 
 Bacterial and archaeal genomes released Sep 4, 2025 to Dec 2, 2026
 
-### Defluviitoga genomes
+### Block `dat3`: Defluviitoga genomes
 
 Closed and draft genomes of *Defluviitoga tunisiensis* and a related species (GCA_029780115.1) searched for maturases and importers
 
@@ -114,12 +130,12 @@ Closed and draft genomes of *Defluviitoga tunisiensis* and a related species (GC
 - [GCA_029780115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029780115.1/)
 - [GCA_982385095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_982385095.1/)
 
-### PDB 3HN0
+### Block `dat4`: PDB 3HN0
 
 Crystal structure of a substrate-binding protein relative used for the cargo-cleft analysis
 
 - [3HN0](https://www.rcsb.org/structure/3HN0)
 
-### Pfam families
+### Block `dat5`: Pfam families
 
 Protein family profiles for HydA, NMT1-like binding proteins, and the ECF transporter subunits that HymD resembles

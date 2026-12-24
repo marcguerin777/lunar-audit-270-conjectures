@@ -1,19 +1,25 @@
 # CC-082 — Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Overall Status**: INSUFFICIENT_EVIDENCE | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-082-582956819061495745
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-082-149225463574710624`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-082-C1 | A: Identity & Existence | Public source datasets cited for CC-082 (Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites,  | **INSUFFICIENT_EVIDENCE** | Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked. |
-| CC-082-C2 | B: Molecular Coherence | Sequences of dual-repeat arrays with a variable ninth spacer base show an excess of guides whose two ninth bases are com | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-082-C3 | B: Molecular Coherence | Sequences of stem-loop arrays extend the excess of complementary ninth bases to a second type of TIGR array. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-082-C4 | C: Biological Context | Searches of viral and metagenomic DNA show that stem-loop guides best match sites of 17 bp, the length expected if their | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-082-C5 | B: Molecular Coherence | Sequences of dual-repeat arrays with a fixed ninth base show a different pattern, a modest tendency for a guide’s two sp | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-082-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-082: Some phage and bacterial TIGR-Tas guides may re | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-082-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-082: Some phage and bacterial TIGR-Tas gui | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-082; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-082-C1` | `ev-pairing` | Sequences of dual-repeat arrays with a variable ninth spacer base show an excess of guides whose two | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 72/80 (90.00%) vs 827/3177 (26.03%), delta=+63.97 pp, z=+12.64 | SVG label check (figures/ev-pairing-chart.svg): 5 numerical values  | `LUNAR-25.1-CLM-082-0303-1469598103984033063` |
+| `CC-082-C2` | `ev-stemloop` | Sequences of stem-loop arrays extend the excess of complementary ninth bases to a second type of TIG | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-082-0304-1469598103984200198` |
+| `CC-082-C3` | `ev-sites` | Searches of viral and metagenomic DNA show that stem-loop guides best match sites of 17 bp, the leng | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 4 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-082-0305-1469598103984209630` |
+| `CC-082-C4` | `ev-frame` | Sequences of dual-repeat arrays with a fixed ninth base show a different pattern, a modest tendency  | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-frame-chart.svg): 8 numerical values matched in published SVG | `LUNAR-25.1-CLM-082-0306-1469598103984354125` |

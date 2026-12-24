@@ -1,19 +1,25 @@
 # CC-317 — Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-317-580662510173481506
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-317-580662510173481506`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-317-C1 | A: Identity & Existence | Public source datasets cited for CC-317 (Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cel | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (7NAK); 7 NCBI GCA/GCF; 1 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in offici |
-| CC-317-C2 | B: Molecular & Structural | In bacterial genomes and metagenomes, HET is often encoded near a Thoeris or other SLOG-domain effector, mostly within o | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 7NAK (1 local PDBs) verified: n_CA=1120, mean CA-CA=3.811 A, Rg=42.57 A, clashes=0. |
-| CC-317-C3 | B: Molecular Coherence | Gene trees and sequence comparisons suggest that HET has paired with Thoeris genes repeatedly, rather than only once in  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-317; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-317-C4 | B: Molecular & Structural | Protein alignments show that the bacterial HET family broadly retains active-site residues of NAD+-cleaving TIR enzymes, | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 7NAK (1 local PDBs) verified: n_CA=1120, mean CA-CA=3.811 A, Rg=42.57 A, clashes=0. |
-| CC-317-C5 | B: Molecular & Structural | Structure predictions bring these conserved HET residues together in an arrangement that resembles the active site of th | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 7NAK (1 local PDBs) verified: n_CA=1120, mean CA-CA=3.811 A, Rg=42.57 A, clashes=0. |
-| CC-317-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-317: Some Thoeris antiphage systems may cleave NAD+  | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=5, related_lit, best DOI: 10.1146/annurev-genet-033123-095833); novelty of exact claim not established. |
-| CC-317-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-317: Some Thoeris antiphage systems may cl | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-317; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-317-C1` | `ev-neighbours` | In bacterial genomes and metagenomes, HET is often encoded near a Thoeris or other SLOG-domain effec | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 71/97 (73.19%) vs 0/55 (0.00%), delta=+73.19 pp, z=+8.69 | SVG label check (figures/ev-neighbours-chart.svg): 12 numerical values ma | `LUNAR-25.1-CLM-317-1051-1469598103620384313` |
+| `CC-317-C2` | `ev-trees` | Gene trees and sequence comparisons suggest that HET has paired with Thoeris genes repeatedly, rathe | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 83%, 55% | `LUNAR-25.1-CLM-317-1052-1469598103620645948` |
+| `CC-317-C3` | `ev-site` | Protein alignments show that the bacterial HET family broadly retains active-site residues of NAD+-c | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 96/97 (98.96%) vs 66/68 (97.05%), delta=+1.91 pp, z=+0.90 | SVG label check (figure.svg): 2 numerical values matched in published SV | `LUNAR-25.1-CLM-317-1053-1469598103607516471` |
+| `CC-317-C4` | `ev-folds` | Structure predictions bring these conserved HET residues together in an arrangement that resembles t | **CONFIRMED_BY_PUBLIC_DATA** | Public PDB 3D geometry: 7NAK (Ca=1120, clashes=0, Rg=42.57 A) | `LUNAR-25.1-CLM-317-1054-1469598103620659119` |

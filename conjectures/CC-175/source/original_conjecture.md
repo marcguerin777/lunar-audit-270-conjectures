@@ -1,22 +1,38 @@
-# CC-175: Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing
+# Original Conjecture CC-175 — Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing
 
-- Official URL: https://conjectures.claude.com/genome-gazing/175
-- Catalog version: 2 (2026-12-17T16:20:44Z)
-- Official content_sha256: 1cc3f365562d619afe45af00ad756f13c7c6cb54321968c1e0da6e5f8a356c9e
+- **Official URL**: https://conjectures.claude.com/c/175
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:20:44Z
+- **Content SHA-256**: `1cc3f365562d619afe45af00ad756f13c7c6cb54321968c1e0da6e5f8a356c9e`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 32709 bytes | SHA-256 `07e1312abc084fea9222f58256a148e7cd578f3b8286bff903a15cc071966b74` | https://conjectures.claude.com/data/c/175/v2/files/07e1312abc084fea9222f58256a148e7cd578f3b8286bff903a15cc071966b74-32709/share.png
+- `figure.svg` | HTTP 200 | 25220 bytes | SHA-256 `355b19be37c5fa6a7e7895775318bdc3790230542b7a757e2d66807b70dda6e4` | https://conjectures.claude.com/data/c/175/v2/files/355b19be37c5fa6a7e7895775318bdc3790230542b7a757e2d66807b70dda6e4-25220/figure.svg
+- `figures/ev-pairing-chart.svg` | HTTP 200 | 23621 bytes | SHA-256 `4d11005bde33516800fb89d7967d50e211fc1e8c5e47875b183eba13a9e07a30` | https://conjectures.claude.com/data/c/175/v2/files/4d11005bde33516800fb89d7967d50e211fc1e8c5e47875b183eba13a9e07a30-23621/figures/ev-pairing-chart.svg
+- `figures/ev-branch-chart.svg` | HTTP 200 | 43295 bytes | SHA-256 `b54a51a6af5afd23bf372b6e5054d24765acc8a02d57a917e17750969f7e3221` | https://conjectures.claude.com/data/c/175/v2/files/b54a51a6af5afd23bf372b6e5054d24765acc8a02d57a917e17750969f7e3221-43295/figures/ev-branch-chart.svg
+- `figures/ev-partner-chart.svg` | HTTP 200 | 34235 bytes | SHA-256 `e5821124a53ecd742c3c13d844177143bbdf3d78eb48dcc71c43c47626c4ba06` | https://conjectures.claude.com/data/c/175/v2/files/e5821124a53ecd742c3c13d844177143bbdf3d78eb48dcc71c43c47626c4ba06-34235/figures/ev-partner-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Anthropic
 
+### Block `sig`
+
 Nuclear pre-mRNA introns are removed by the spliceosome, an enzyme built around RNAs encoded elsewhere in the genome. One of these RNAs, U6, pairs with the intron’s 5′ splice site and binds the metal ions that catalyze splicing. If the conjecture is correct, some fungal and protist introns would instead perform both tasks themselves and so be part of the enzyme as well as its substrate. A third kind of spliceosome could thus exist alongside the known major and minor forms.
 
+### Block `sum`
+
 Nuclear pre-mRNA introns and the spliceosome’s catalytic core are both thought to derive from group II introns [1], which catalyze their own removal with a similar core [2]. Some nuclear introns contain conserved structures, but these have been proposed to serve noncatalytic roles, such as regulating splicing [3][4] or encoding a small nucleolar RNA [5], and self-splicing has been reported in vitro for one *Giardia* gene [6]. Genome assemblies of certain protists and early-branching fungi now reveal an intronic element that weakly resembles U6 and shares two of its active-site motifs (Fig. 1a). A short stretch of this element is usually complementary to the intron’s 5′ splice site, where U6 normally pairs. The stretch and splice site also evolve together: on species trees, 81 changes in one were compensated in the other, compared with 11–14 in shuffled controls. In one *Dictyostelium discoideum* intron, RNA-seq further maps the branch point to its predicted position within the element. The element may thus replace U6 in catalyzing the removal of its own intron.
+
+### Block `fig`
 
 ![A usual intron paired with a separate U6 RNA is compared with an intron whose own U6-like element may pair with the 5′ splice site and catalyze splicing, above bar charts of 39 of 50 complementary combinations against about 8 after shuffling and of 81 compensatory changes against 11–14 after shuffling branches or positions. In 280 of the introns, the element showed 70 compensatory changes and U6 none.](figure.svg)
 
 Some fungal and protist introns contain an element that weakly resembles U6, the spliceosome’s catalytic RNA, and may replace it in catalysis. (a) Usual introns pair their 5′ splice site with U6, a separate molecule encoded elsewhere, whereas element-bearing introns would pair this site with their element, which has the same two motifs. White boxes are exons, rungs mark possible base pairs, dots mark branch points, and dashed parts are proposed or predicted. (b) Of 50 distinct combinations of element and splice site, 39 are complementary at 4–5 consecutive nucleotides where U6 normally pairs, compared with about 8 in shuffled controls, which reassign elements among introns of the same gene. (c) Across 445 introns, species trees show 81 compensatory changes (stars), in which element and splice site change on the same branch and remain complementary, compared with 11–14 in controls that shuffle branches or positions. In 280 of these introns, the element showed 70 compensatory changes and U6 showed none.
 
-### Comparisons with known RNA families show that an element in some fungal and protist introns weakly resembles U6 and shares conserved nucleotides with the U6 active site.
+### Block `ev-likeness`: Comparisons with known RNA families show that an element in some fungal and protist introns weakly resembles U6 and shares conserved nucleotides with the U6 active site.
 
 The element was found in some protists and early-branching fungi, within introns of six genes: *RPS9*, *RPL7*, *RPL34*, *CstF-64*, *RPF1*, and a cyclin-dependent kinase gene. Like U6, it contains the active-site motifs GAGA and AGC, followed by a stem-loop. Three nucleotides of these motifs (A51, G52, and G60 in yeast U6) were invariant among 124 distinct elements, whereas the nucleotides between the motifs varied. The stem-loop, however, resembled that of U6 only in part. Elements aligned to U6 matched the upper portion of its internal stem-loop more often than did other sites with the same motifs, but they did not match its lower stem, and over half lacked its bulged uridine. To assess the overall resemblance, the elements were compared with every RNA family in the Rfam database. U6 or its minor-spliceosome counterpart, U6atac, matched 29 of 90 elements at E ≤ 10 and was the best match for 23, but matched only 6 of 270 shuffled sequences that retained both motifs. Thus, although the resemblance was mostly weak, the two motifs alone do not account for it.
 
@@ -27,7 +43,7 @@ The element was found in some protists and early-branching fungi, within introns
 - **Method** Infernal 1.1.5 was used to align the elements of 165 introns to the Rfam U6 model, and other sites with the two motifs were aligned as controls. Different sets of elements were used to rank the Rfam families and to score similarity to U6atac, for which an 80-nt window and a threshold of 12 bits were specified in advance. Substitutions were counted along a minimum spanning tree of each gene’s stem-loop sequences. Because many introns with the element have AT-AC ends, genomes were searched for minor-spliceosome RNAs, counting hits at E ≤ 0.001, a looser cutoff than the score threshold of each Rfam family. Genera with and without the element were compared within taxonomic orders.
 - **Outputs** The number and type of substitutions at each position, the motif variant and model scores of each element, and the score of each spliceosomal RNA in each genome.
 
-### Genome assemblies show that a short stretch of the U6-like element is usually complementary to its intron’s 5′ splice site, and that the two evolve together.
+### Block `ev-pairing`: Genome assemblies show that a short stretch of the U6-like element is usually complementary to its intron’s 5′ splice site, and that the two evolve together.
 
 Because U6 pairs with the 5′ splice site within intron nucleotides +4 to +8, an element that acts like U6 should pair there too, through the corresponding five-nucleotide stretch just upstream of its GAGA motif. Indeed, across four genes, 39 of 50 distinct combinations of stretch and splice site were complementary at four or five consecutive nucleotides, compared with about 8 for shuffled stretches (Fig. 1b). In the larger set used for the species trees, 110 of 158 were complementary (including only 22 of 42 in the kinase gene), compared with about 18 for shuffled stretches (Fig. 2a). This complementarity could reflect shared descent alone, but if selection maintains it, a change in one sequence should be compensated in the other. Species trees showed 81 such compensatory changes, compared with 11–14 after shuffling, which indicates that shared descent is not the explanation. By contrast, in 280 of these introns the element showed about 70 compensatory changes and U6, whose pairing nucleotides hardly vary, showed none (Fig. 1c). Compensatory changes could still arise without selection, because the stretch and splice site form an inverted repeat, in which one arm can be copied from the other. In ordinary introns, however, only 9.2% of all changes in inverted repeats of similar length were compensated, no more than expected by chance. In the stretch and splice site, this share was 59%, which argues against copying (Fig. 2b). Selection thus appears to keep the element complementary to its splice site.
 
@@ -42,7 +58,7 @@ A five-nucleotide stretch of the U6-like element usually matches its intron’s 
 - **Method** Custom models, some trained on known elements, were used to search NCBI assemblies available to February 2026. Of the 101 introns, 93 were found by a model that ignores the stretch and splice site, and three were included for their complementarity. Splice sites were located from flanking protein motifs or reading frames, and in the blind test they were read only after the stretches had been recorded. Changes were reconstructed by parsimony on species trees built from conserved proteins, and counted as compensatory if both nucleotides changed on one branch and could still pair. Changes in inverted repeats were scored between sister genomes. Among a genome’s U6 and related RNAs, the best match was chosen anew for each intron. The prediction that stretches in new combinations would match 60% of changed splice-site nucleotides was specified in advance. The test of short repeats in the most closely related genomes was exploratory.
 - **Outputs** The coordinates, first eight nucleotides, stretch, and complementary positions of each intron, and the numbers of complementary combinations (observed and shuffled) and compensatory changes in each gene.
 
-### RNA-seq reads further show that one intron of the amoeba *Dictyostelium discoideum* uses the branch point predicted from its element.
+### Block `ev-branch`: RNA-seq reads further show that one intron of the amoeba *Dictyostelium discoideum* uses the branch point predicted from its element.
 
 In ordinary introns, U2 RNA selects the branch point, an adenosine within a consensus sequence. The element, however, ends in a predicted hairpin with a bulged adenosine, so it was expected to supply the branch point itself (Fig. 3a). Because splicing joins the intron’s 5′ end to the branch point to form a lariat, sequenced fragments that cross this junction reveal which nucleotide was used. In the element-bearing *CstF-64* intron of *D. discoideum*, 78 of 97 junctions lay on the predicted adenosine (Fig. 3b). A wider search found 153 more junctions on this adenosine, in 26 other sequencing projects. In principle, reverse transcriptase could create false junctions by switching templates on RNA that retains the intron, but some of that RNA is marked by an internal splice, which removes only part of the intron. Had the junctions come from template switching, about 21 of the 87 junction fragments scored for this splice should have carried it, but none did. A second intron of this species, in *RPL7*, has both the element and a consensus branch sequence, yet 32 of its 36 junctions lay on the predicted adenosine, and none lay at the consensus (Fig. 3b). The predicted branch point is thus firmly supported in *CstF-64* and likely in *RPL7*.
 
@@ -57,7 +73,7 @@ In two *Dictyostelium discoideum* introns, most lariat junctions, which join the
 - **Method** The predicted branch points were specified in advance. A custom program retrieved reads containing the first 14–16 nt of the intron and mapped the preceding sequence within the intron, counting duplicates within a run once. Retention was compared with that of 20 control introns (*CstF-64*) or of another intron in the same gene (*RPS9* and *RPL7*). In the kinase gene, spliced fractions were estimated from reads or contig depth, mostly in one run per intron, and the 14 complementary and 8 noncomplementary introns were compared by a two-sided Mann-Whitney test.
 - **Outputs** The project, run, junction position, and junction nucleotide of each fragment and whether it carries the internal splice, and the spliced and unspliced fractions of each intron relative to controls.
 
-### Genome assemblies and DNA reads show that in some lineages the element has a possible partner, a U4-like gene that was repeatedly lost with it.
+### Block `ev-partner`: Genome assemblies and DNA reads show that in some lineages the element has a possible partner, a U4-like gene that was repeatedly lost with it.
 
 U4 RNA pairs with U6 and delivers it to the spliceosome, so the element could pair with a similar partner in some species. Genomes were therefore scanned for U4-like genes complementary to the element. Such a gene was found in 16 of 47 genomes that have the element (carriers), but not in any of 26 noncarriers (Fig. 4a). In the fungus *Diversispora*, where the gene was identified without regard to complementarity, the gene and the element also show a compensatory change. If the gene serves the element, the two should be lost together, and both were indeed lost in five lineages, including three clades of the fungus *Coemansia* (Fig. 4b). This pattern of loss was unusual, as none of 5,358 conserved protein families was missing from all three clades. Both complementarity and shared loss thus link the gene to the element in some lineages.
 
@@ -72,12 +88,14 @@ A U6-like intronic element and its possible partner, a U4-like gene, were repeat
 - **Method** A custom program searched genomes for a kink-turn upstream of an Sm site and scored each locus for complementarity to the element (Watson-Crick 1, G-U 0.5, mismatch −1; threshold 18), with reversed sequences as controls. A loss was counted as shared if a lineage had lost its last element and also lacked the gene. A sequence was counted as detected in a *Coemansia* run if its short sequence patterns reached 10% of the U6 count. Protein families were sought with DIAMOND, and trees were built with IQ-TREE. Covariance-model hits (Infernal) had to reach E ≤ 0.01 and outscore the U4 and U4atac models, and each control search used a model that omitted one clade. The further genera (23 carriers and 31 noncarriers) were held out from training and compared by a clade-stratified exact test. The three other scan thresholds and the 60% and 40% criteria were specified in advance. The threshold of 18 and the inconclusive reading of the further-genera test were exploratory.
 - **Outputs** The best locus, pairing scores, control score and E-value for each genome, the presence of the element and the U4-like gene in each assembly or run, and the scores of protein families in each clade.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some nuclear introns carry part of the catalytic RNA that removes them…*
 
 1. **Do these introns use a stripped-down spliceosome that keeps U5 but bypasses U1 and U11?** These introns could be living models of how self-splicing RNAs came to need a spliceosome. The introns’ U6-like element may supply the branch point and select the 5′ splice site without the minor spliceosome’s U11 or its counterpart U1, which the red alga *Cyanidioschyzon merolae* apparently lacks [8]. The U5 particle, essential even in the human minor spliceosome [9], might still use its protein Prp8 to brace the element, much as a protein stabilizes a group II intron’s fold [10]. An answer could show how much of the spliceosome exists only to find introns.
 2. **Do ribosomal proteins L7 and S9 limit their own production by inhibiting their introns’ active sites?** End-product inhibition, familiar from metabolism, could extend to a splicing enzyme dedicated to one gene. The element occurs in *RPL7*, whose yeast counterpart represses its own splicing [11], and in *RPS9*, whose counterpart in fly cells alters its own splicing when overexpressed [3]. Surplus L7 or S9 might bind and refold the element, much as a signaling molecule regulates a self-splicing RNA [12] in *Clostridium difficile*. Finding that the element is also a sensor could explain why these introns keep it.
+
+### Block `refs`
 
 1. Vosseberg et al. 2023, Molecular Biology and Evolution. “Integrating Phylogenetics With Intron Positions Illuminates the Origin of the Complex Spliceosome.” Reconstructed a 145-protein LECA spliceosome whose core U2, U5, and U6 snRNAs, PRPF8, and introns derived from group II introns, with 13 minor-specific proteins. [Link](https://doi.org/10.1093/molbev/msad011)
 2. Fica et al. 2014, Nature Structural & Molecular Biology. “Evidence for a group II intron–like catalytic triplex in the spliceosome.” Reported evidence that the spliceosome contains a catalytic triplex resembling that of group II self-splicing introns. [Link](https://doi.org/10.1038/nsmb.2815)
@@ -92,7 +110,7 @@ A U6-like intronic element and its possible partner, a U4-like gene, were repeat
 11. Granas et al. 2025, Nucleic Acids Research. “Autoregulation of RPL7B by inhibition of a structural splicing enhancer.” In yeast, excess Rpl7 protein bound a conserved structure in the first *RPL7B* intron, eliminating an alternative enhancer structure and repressing splicing. [Link](https://doi.org/10.1093/nar/gkaf739)
 12. Lee et al. 2010, Science. “An Allosteric Self-Splicing Ribozyme Triggered by a Bacterial Second Messenger.” In *Clostridium difficile*, binding of cyclic di-GMP to a riboswitch favored a conformation of a group I ribozyme that promoted self-splicing in the presence of GTP. [Link](https://doi.org/10.1126/science.1190713)
 
-### Dictyostelium RNA-seq projects
+### Block `dat1`: Dictyostelium RNA-seq projects
 
 Raw *Dictyostelium discoideum* RNA-seq reads searched for lariat junctions of *CstF-64* and *RPL7* introns
 
@@ -101,7 +119,7 @@ Raw *Dictyostelium discoideum* RNA-seq reads searched for lariat junctions of *C
 - [PRJNA659065](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA659065)
 - [PRJNA1137275](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1137275)
 
-### Carrier genome assemblies
+### Block `dat2`: Carrier genome assemblies
 
 Genomes of *D. discoideum* AX4, *Basidiobolus meristosporus*, *Coemansia reversa*, *Mycoemilia scoparia*, and *Spiromyces aspiralis*
 
@@ -111,7 +129,7 @@ Genomes of *D. discoideum* AX4, *Basidiobolus meristosporus*, *Coemansia reversa
 - [GCA_027575805.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027575805.1/)
 - [GCA_027478575.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027478575.1/)
 
-### Intron-bearing contigs
+### Block `dat3`: Intron-bearing contigs
 
 Contigs with element-bearing introns of *Rhizophagus*, *Phlyctochytrium*, *Vermamoeba*, *Paratrimastix*, *Basidiobolus*, and *Capsaspora*
 
@@ -127,7 +145,7 @@ Contigs with element-bearing introns of *Rhizophagus*, *Phlyctochytrium*, *Verma
 - [JNEO01017205.1](https://www.ncbi.nlm.nih.gov/nuccore/JNEO01017205.1)
 - [JNEO01004172.1](https://www.ncbi.nlm.nih.gov/nuccore/JNEO01004172.1)
 
-### Gut fungal assemblies
+### Block `dat4`: Gut fungal assemblies
 
 Nine Neocallimastigomycota genomes whose *CstF-64* intron element reads AGT in place of AGC
 
@@ -141,7 +159,7 @@ Nine Neocallimastigomycota genomes whose *CstF-64* intron element reads AGT in p
 - [GCA_027248965.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027248965.1/)
 - [GCA_002157105.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002157105.1/)
 
-### Lineages without the element
+### Block `dat5`: Lineages without the element
 
 Assemblies of dictyostelid, glomeromycotan, and *Coemansia* lineages that lack the element, and of *Speleostelium*, which has it
 
@@ -157,7 +175,7 @@ Assemblies of dictyostelid, glomeromycotan, and *Coemansia* lineages that lack t
 - [GCA_027575445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027575445.1/)
 - [GCA_027577175.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027577175.1/)
 
-### Rfam snRNA models
+### Block `dat6`: Rfam snRNA models
 
 Covariance models of U4, U4atac, U6, U6atac, U11, and U12 small nuclear RNAs
 

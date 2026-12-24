@@ -1,20 +1,34 @@
-# CC-068: Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes
+# Original Conjecture CC-068 — Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/68
-- Catalog version: 1 (2026-12-17T16:19:31Z)
-- Official content_sha256: 1632be6db94f194ecb32039f1b17694d879b0af1c38d94138157550a550bd7c7
+- **Official URL**: https://conjectures.claude.com/c/68
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:31Z
+- **Content SHA-256**: `1632be6db94f194ecb32039f1b17694d879b0af1c38d94138157550a550bd7c7`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-kept-chart.svg` | HTTP 200 | 18240 bytes | SHA-256 `091c3678280115d72739eb190384a75044e8ab2140d0f50cb2b31abb8bf31428` | https://conjectures.claude.com/data/c/68/v1/files/091c3678280115d72739eb190384a75044e8ab2140d0f50cb2b31abb8bf31428-18240/figures/ev-kept-chart.svg
+- `share.png` | HTTP 200 | 41215 bytes | SHA-256 `65dac6d479572b1fde2e2b884d1bdc51dfa882dca3eeadb3f150fcf78ae792be` | https://conjectures.claude.com/data/c/68/v1/files/65dac6d479572b1fde2e2b884d1bdc51dfa882dca3eeadb3f150fcf78ae792be-41215/share.png
+- `figures/ev-reads-chart.svg` | HTTP 200 | 31222 bytes | SHA-256 `7db233653cc7c53b1c914529ccafd8c00b927ed571dcc9f2bcf6e648e953d5c7` | https://conjectures.claude.com/data/c/68/v1/files/7db233653cc7c53b1c914529ccafd8c00b927ed571dcc9f2bcf6e648e953d5c7-31222/figures/ev-reads-chart.svg
+- `figure.svg` | HTTP 200 | 28628 bytes | SHA-256 `cf169ce5715ff4415ba3418d98643a4f41afda6e6626e08cba72fc4bc063a4dd` | https://conjectures.claude.com/data/c/68/v1/files/cf169ce5715ff4415ba3418d98643a4f41afda6e6626e08cba72fc4bc063a4dd-28628/figure.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 33936 bytes | SHA-256 `fd4b3342a7f50e9ac980658b6af69480dd7f96cfffde4ce9b365859d4da04a2b` | https://conjectures.claude.com/data/c/68/v1/files/fd4b3342a7f50e9ac980658b6af69480dd7f96cfffde4ce9b365859d4da04a2b-33936/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Phages make their proteins on host ribosomes, and even phages that encode ribosomal proteins are thought to rely on the host for all ribosomal RNA (rRNA). If the conjecture is correct, some freshwater phages would instead supply their own 16S rRNA, the core of the small ribosomal subunit, which decodes mRNA. Infected bacteria would then contain hybrid ribosomes, with phage rRNA in one subunit and host rRNA in the other. Functional rRNA genes would no longer set cells apart from viruses.
 
+### Block `sum`
+
 Phages can encode translation factors [1] and even ribosomal proteins [2][3], but rRNA genes in viral sequences have been set aside as cellular contamination [4][5] or judged probably nonfunctional [6]. Long-read metagenomes now reveal four closed genomes of uncultured T4-like phages that carry a complete 16S gene but lack large-subunit rRNA genes (Fig. 1a). Raw reads from many projects argue against contamination, because 279 of 313 DNA fragments that extend past the 16S gene continue into phage rather than cellular sequence (Fig. 1b). The gene also shows signs of selection, as it largely retains conserved bases despite being only 84–86% identical to the nearest cellular reference sequence. Moreover, ponds contain low levels of RNA that matches the gene, and a possible methyl mark on this RNA suggests that some of it assembles with ribosomal proteins. These phages may thus supply their own small-subunit rRNA during infection, while relying on host large subunits.
+
+### Block `fig`
 
 ![A typical phage relies on a ribosome with only host rRNA, whereas a freshwater T4-like phage carries a 16S gene proposed to supply the small-subunit rRNA of a hybrid ribosome, and bars show that raw reads mostly join the gene to phage DNA and that the gene varies at far fewer conserved positions than expected by chance.](figure.svg)
 
 Some freshwater T4-like phages may supply their own 16S ribosomal RNA (rRNA). Dashed lines mark proposed or expected features. (a) Typical phages lack rRNA genes and rely on host rRNA in infected bacteria (left), whereas four closed T4-like genomes encode small-subunit (16S) but not large-subunit (23S and 5S) rRNA (right). Small subunits containing phage rRNA may join host large subunits to form hybrid ribosomes. (b) In raw reads, 279 of 313 DNA fragments extending past the phage 16S gene reach phage DNA and 4 (1%) appear cellular, arguing against contamination. By contrast, 473 of 474 fragments extending past the 16S gene of the freshwater bacterium *Polynucleobacter* (control) appear cellular. (c) Of 188 positions that vary among six copies of the phage 16S gene, 5 are conserved in cells, compared with 80 expected if the variable positions were placed at random. This deficit suggests that the phage gene is under selection, which could be more relaxed than in cells.
 
-### Long-read assemblies place one complete 16S rRNA gene at the same locus in each of four closed T4-like phage genomes.
+### Block `ev-genomes`: Long-read assemblies place one complete 16S rRNA gene at the same locus in each of four closed T4-like phage genomes.
 
 Searches of environmental assemblies recovered a divergent type of 16S gene, whole or in part, on at least 48 contigs from 12 or more bodies of water. Such a gene can be assigned to a phage only if it is linked to virion genes, which most of the inspected contigs lacked. Four closed T4-like genomes do provide this link, as each contains the 16S gene together with genes for capsid, portal, terminase, and sheath proteins. One genome (348 kb) comes from Swedish lake mesocosms, and three (364–369 kb) come from a Texas river. In all four, the 16S gene lies between the gene for the ribosomal protein bS21 and those for the chaperones DnaK and HSP20. Unlike cells, however, the four phages do not encode the 23S and 5S rRNAs of the large ribosomal subunit. To act in translation, their 16S rRNA would therefore have to work with host large subunits, as foreign 16S rRNAs appear to do in the laboratory [7][8]. The result would be a hybrid ribosome, like those proposed for archaeal extrachromosomal elements that carry rRNA operons [9] (Fig. 1a).
 
@@ -25,7 +39,7 @@ Searches of environmental assemblies recovered a divergent type of 16S gene, who
 - **Method** A custom program with a preset rule screened the assemblies for rRNA genes flanked by viral rather than cellular k-mers, and contigs with the 16S gene were counted whether or not they passed. Genes were annotated with Infernal 1.1.5 and Rfam (rRNAs) or with pyrodigal and Pfam (proteins). Related phages were recognized by their ClpX and bS21 genes. The Texas genomes were checked against their reads every 500 nt. Read depth at the 16S locus was compared with that of the terminase, sheath, and capsid genes.
 - **Outputs** A map of the locus in each closed genome, and the length and neighboring genes of the 16S copy on each contig.
 
-### Raw, unassembled DNA reads from many projects also link the 16S gene to phage DNA rather than to a cellular rRNA operon.
+### Block `ev-reads`: Raw, unassembled DNA reads from many projects also link the 16S gene to phage DNA rather than to a cellular rRNA operon.
 
 Because bacterial 16S sequences can occur in phage samples [10], raw reads were used to test whether the phage 16S gene had been misassembled from a cellular rRNA operon. In such an operon, the 16S gene is typically followed by a spacer tRNA or 23S gene. However, none of the 190 read pairs that passed the 3′ end of the phage gene reached either of these neighbors, whereas about 80 would have done so at the rate seen in *Polynucleobacter*, a freshwater bacterium and possible host. In a separate search across 45 projects, the gene was usually followed by phage DNA instead. Of 313 DNA fragments that passed the gene’s 3′ end, 279 reached phage sequence and only 4 appeared cellular (Figs. 1b, 2). By contrast, nearly all corresponding fragments from *Polynucleobacter* appeared cellular (473 of 474). Long Nanopore reads from a PCR-amplified Texas sample also placed phage DNA on both sides of the 16S gene, with at least seven single molecules spanning it from the bS21 gene to the DnaK gene. The full set of 48 Nanopore runs from the Texas river, all PCR-amplified, contained 45 such molecules in 16 runs. Of 202 molecules that extended at least 500 nt past the 16S gene, 187 reached phage genes, 4 reached a divergent 23S gene, and 11 could not be classified. None reached cellular DNA, compared with 112 of 114 control molecules with a bacterial 16S gene (Fig. 2). In addition, on four paired dates in a Maryland pond, the phage gene’s share of all 16S reads was 10–89 times higher in virus particles than in cells, compared with 0.4–1.0 times for *Polynucleobacter* 16S. The raw reads thus argue against misassembly from a cellular operon.
 
@@ -40,7 +54,7 @@ Raw reads extending past the phage 16S gene mostly reach phage DNA, arguing agai
 - **Method** Reads that contained a diagnostic 20-mer (absent from the 16S genes of 6,133 genera) were aligned with minimap2 2.31; for the 190 read pairs, the 313 fragments, and the molecules from all 48 Nanopore runs, reads were instead retrieved with diagnostic 24-mers and analyzed with BLASTN or custom programs. Sequence beyond the 3′ end of the gene was classified by its match to phage or cellular DNA. In one preset test, under 10% of reads with at least 20 phage-specific positions were expected to reach a spacer tRNA or 23S gene. The stricter, post hoc definition required 60 such positions.
 - **Outputs** Numbers of read pairs, fragments, and single molecules that continue from the 16S gene into phage or cellular DNA.
 
-### Sequence alignments show that the phage 16S genes form a divergent lineage that largely retains conserved bases, although less strictly than related bacterial genes do.
+### Block `ev-kept`: Sequence alignments show that the phage 16S genes form a divergent lineage that largely retains conserved bases, although less strictly than related bacterial genes do.
 
 If the phages had merely packaged a host gene by accident [11], their 16S gene would closely match that of a cell. Yet the copies in the closed genomes were only 84–86% identical to the nearest cellular gene in the Genome Taxonomy Database (GTDB). Six phage copies from one Swedish sample were similarly divergent and formed their own clade within the bacterial order Burkholderiales. The differences among these six copies showed two signs of selection on the RNA. First, they tended to preserve its secondary structure, as 59 altered base pairs could still form, whereas only 12 were broken in one or more copies. Second, the differences largely avoided the positions that are conserved in cells, as only 5 of the 188 variable positions were of this kind, compared with 80 expected by chance (Figs. 1c, 3a). Nevertheless, a larger set of 15 phage copies varied at about four times as many conserved positions as did comparably diverse sets of related bacterial genes (Fig. 3b). In separate counts on other sets of 17–19 copies, however, half or more of such positions (20 of 26, 19 of 24, and 4 of 8) lay in base pairs that could still form. This left a smaller excess of uncompensated changes (4–6, compared with 2–3 in cells). Together, these results suggest that the phage gene is under selection, which could be more relaxed than in cells.
 
@@ -55,7 +69,7 @@ Phage 16S genes largely retain bases conserved in cells, although copies in clos
 - **Method** Phage and GTDB genes (without uncultured SILVA clones) were aligned to the Rfam model RF00177 with Infernal 1.1.5, and a tree was built with IQ-TREE 3.1.3 (GTR+F+G4, 1,000 ultrafast bootstraps). The six copies were scored at 649 conserved positions, using pairwise alignments of phage and GTDB genes to the *Escherichia coli* 16S gene. The next two analyses used alignments to RF00177 made with a custom program. An exploratory analysis compared the 15 copies with sets of 15 Burkholderiales genes at 701 conserved positions. One preset test required base pairing in every copy to reach the cellular fifth percentile. Another compared pairwise 16S identity with that of open reading frames over 10 kb away (Spearman correlation).
 - **Outputs** Pairwise identities, a 16S tree, numbers of changes at base pairs and at conserved positions, and the rank correlation with genes far from the locus.
 
-### Water metatranscriptomes contain a rare RNA that matches the phage 16S gene and bears a possible methyl mark of incorporation into small ribosomal subunits.
+### Block `ev-rna`: Water metatranscriptomes contain a rare RNA that matches the phage 16S gene and bears a possible methyl mark of incorporation into small ribosomal subunits.
 
 In a search for transcripts of the phage 16S gene, all matching fragments from one strand-specific metatranscriptome (at least 32) came from the sense strand. Matching RNA also occurred in 22 of 93 German pond samples but was rare overall (about 3 fragments for every 10,000 from *Polynucleobacter*-type 16S rRNA). The amount of matching RNA tracked the expression of phage genes far from the 16S locus (partial rank correlation 0.62, compared with at most 0.30 for cellular 16S controls), which fits an origin in the phages or their hosts. Whether this RNA enters small subunits was tested indirectly, through methylation of the 16S base U1498. In vitro, the *Escherichia coli* enzyme RsmE methylates this base in assembled subunits but barely acts on free rRNA [12] (Fig. 4a). Reverse transcriptase often misreads the methylated base, leaving errors in RNA reads but not in DNA reads. In a blind test of eight ponds, such errors appeared in 8 of 33 matching RNA fragments, compared with 0 of 14 DNA fragments from other waters (one-sided *P* = 0.04, two-sided *P* = 0.08; Fig. 4b). Larger, partly nonblind analyses of the pond RNA found the same errors (in one, 32 of 107 RNA fragments compared with 0 of 486 DNA fragments from 41 projects), which were overall about half as frequent as in bacterial rRNA. This misreading suggests that some of the RNA assembles with ribosomal proteins.
 
@@ -70,12 +84,14 @@ Pond RNA matching the phage 16S gene bears a possible methyl mark of incorporati
 - **Method** Reads with diagnostic k-mers were mapped to the locus, and distinct fragments were identified by their two ends. The matching RNA and 149 cellular 16S controls were each correlated with phage transcripts (Spearman), with *Polynucleobacter* 16S, month, and run size as covariates. Misreading in RNA and DNA was compared by Fisher’s exact test. DNA contigs were retrieved with pond RNA 31-mers that differed from GTDB 16S genes by at least three edits. Their flanks were counted as phage if they matched the Texas locus over at least 150 nt or encoded a protein closer to those of Texas phages than to the Burkholderiales proteins examined. The blind test and the tests of correlation, flanks, linkage, and RNA ends were preset, but the three-edit cutoff was not.
 - **Outputs** Strand and position of each fragment, correlations with phage transcripts, U1498 base calls for each pond, and numbers of contigs with phage or cellular flanks.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some freshwater T4-like phages supply their own 16S ribosomal RNA during infection…*
 
 1. **Does the phage 16S rRNA resist an antiviral defense that cuts the host’s own copy?** The spare parts a virus carries can point to undiscovered host defenses. Phage T5 supplies a cleavage-resistant tRNA [13] to counter a bacterial defense that cuts host tRNA. By analogy, phages that encode 16S but no other rRNA may face an enzyme like the *Mycobacterium tuberculosis* nuclease that nearly halts translation by cutting only 16S rRNA [14]. A resistant phage copy could show that this arms race of cleavage and replacement reaches rRNA, with changes at normally conserved bases perhaps marking the cleavage site.
 2. **Do the phage’s 16S rRNA and ribosomal protein bS21 together steer translation toward virion proteins?** Supplying part of the ribosome could let a virus choose which mRNAs are translated. In *Escherichia coli*, a natural 16S variant alters gene expression [15], and in *Flavobacterium johnsoniae*, bS21 shapes mRNA choice through contact with 16S rRNA [16]. The phage’s adjacent 16S and bS21 genes could supply versions of both molecules, perhaps late in infection, since other freshwater phages express bS21 along with virion genes [3]. A bias toward virion proteins could show that some phages time gene expression by switching to specialized ribosomes.
+
+### Block `refs`
 
 1. Al-Shayeb et al. 2020, Nature. “Clades of huge phages from across Earth’s ecosystems.” Metagenome-derived huge phages, including the Mahaphage clade, encoded tRNAs, tRNA synthetases, translation factors, and ribosomal proteins; rRNA genes were not discussed. [Link](https://doi.org/10.1038/s41586-020-2007-4)
 2. Mizuno et al. 2019, Nature Communications. “Numerous cultivated and uncultivated viruses encode ribosomal proteins.” Viral genome searches found 14 ribosomal proteins, bS21 most common; over 99% of viruses carried a single gene, insufficient to build ribosomes, and bS21 entered *E. coli* ribosomes. [Link](https://doi.org/10.1038/s41467-019-08672-6)
@@ -94,7 +110,7 @@ Pond RNA matching the phage 16S gene bears a possible methyl mark of incorporati
 15. Kurylo et al. 2018, Cell Reports. “Endogenous rRNA Sequence Variation Can Regulate Stress Response Gene Expression and Phenotype.” In nutrient-limited *Escherichia coli*, the most upregulated rRNA operon encoded a natural 16S variant, and ribosomes carrying it affected the expression of functionally coherent gene sets. [Link](https://doi.org/10.1016/j.celrep.2018.08.093)
 16. McNutt et al. 2023, Nucleic Acids Research. “Ribosomes lacking bS21 gain function to regulate protein synthesis in Flavobacterium johnsoniae.” Purified *Flavobacterium johnsoniae* ribosomes lacking bS21, which helped sequester the 16S 3′ end, initiated faster on an mRNA with a strong Shine–Dalgarno sequence and slower on mRNAs with none. [Link](https://doi.org/10.1093/nar/gkad047)
 
-### Swedish lake-tank assemblies
+### Block `dat1`: Swedish lake-tank assemblies
 
 JGI long-read assemblies of Swedish lake-water mesocosms holding phage contigs that carry the gene
 
@@ -105,7 +121,7 @@ JGI long-read assemblies of Swedish lake-water mesocosms holding phage contigs t
 - [3300071639](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300071639)
 - [3300071640](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300071640)
 
-### Lavaca River long reads
+### Block `dat2`: Lavaca River long reads
 
 Nanopore metagenome runs of a Texas river; three closed phage genomes and single molecules spanning the gene
 
@@ -115,7 +131,7 @@ Nanopore metagenome runs of a Texas river; three closed phage genomes and single
 - [SRR29492075](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29492075)
 - [SRR29492117](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29492117)
 
-### Elbe estuary runs
+### Block `dat3`: Elbe estuary runs
 
 Paired DNA and RNA runs of one Elbe estuary sample; short reads cross the locus junctions
 
@@ -123,14 +139,14 @@ Paired DNA and RNA runs of one Elbe estuary sample; short reads cross the locus 
 - [ERR14949450](https://www.ebi.ac.uk/ena/browser/view/ERR14949450)
 - [ERR14949533](https://www.ebi.ac.uk/ena/browser/view/ERR14949533)
 
-### Stranded water RNA
+### Block `dat4`: Stranded water RNA
 
 Stranded total RNA run of one water sample with sense RNA of the phage 16S
 
 - [PRJNA1418084](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1418084)
 - [SRR37483954](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37483954)
 
-### German pond RNA
+### Block `dat5`: German pond RNA
 
 Unstranded total RNA of German kettle-hole ponds, and pond DNA used as a control
 
@@ -138,10 +154,10 @@ Unstranded total RNA of German kettle-hole ponds, and pond DNA used as a control
 - [SRP268202](https://www.ncbi.nlm.nih.gov/sra/?term=SRP268202)
 - [SRR33770517](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33770517)
 
-### GTDB r232
+### Block `dat6`: GTDB r232
 
 Bacterial 16S genes of 6,133 genera used for nearest-cell identity, tree, and conserved positions
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

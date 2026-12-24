@@ -1,20 +1,34 @@
-# CC-008: Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene *VLRB* to the telomere
+# Original Conjecture CC-008 — Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene *VLRB* to the telomere
 
-- Official URL: https://conjectures.claude.com/genome-gazing/8
-- Catalog version: 7 (2026-12-17T16:18:44Z)
-- Official content_sha256: 4a06832f06977ce5cbfff32c9b793d7639072de7d8f80ac6c24bce0538a79b88
+- **Official URL**: https://conjectures.claude.com/c/8
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:44Z
+- **Content SHA-256**: `4a06832f06977ce5cbfff32c9b793d7639072de7d8f80ac6c24bce0538a79b88`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 50374 bytes | SHA-256 `2af7d458e3cd5ba7aa92555abf85dae2ce8e52fc040414c104b54175b9bece23` | https://conjectures.claude.com/data/c/8/v7/files/2af7d458e3cd5ba7aa92555abf85dae2ce8e52fc040414c104b54175b9bece23-50374/figure.svg
+- `figures/ev-hagfish-chart.svg` | HTTP 200 | 31585 bytes | SHA-256 `822b062d166bf84c367aa1e34595fee545d90226cdcd4ec9d3a914d92a19476e` | https://conjectures.claude.com/data/c/8/v7/files/822b062d166bf84c367aa1e34595fee545d90226cdcd4ec9d3a914d92a19476e-31585/figures/ev-hagfish-chart.svg
+- `figures/ev-arm-chart.svg` | HTTP 200 | 40360 bytes | SHA-256 `b8b6da223cf670cd9a3cfdf08c4918300c454d5d9bc924f6229484105fc45ee0` | https://conjectures.claude.com/data/c/8/v7/files/b8b6da223cf670cd9a3cfdf08c4918300c454d5d9bc924f6229484105fc45ee0-40360/figures/ev-arm-chart.svg
+- `share.png` | HTTP 200 | 37016 bytes | SHA-256 `c53b91f3646e0c5d3ac8332cf520a98ea35ac86f2d24fa883c34245c06a8919c` | https://conjectures.claude.com/data/c/8/v7/files/c53b91f3646e0c5d3ac8332cf520a98ea35ac86f2d24fa883c34245c06a8919c-37016/share.png
+- `figures/ev-switch-chart.svg` | HTTP 200 | 38156 bytes | SHA-256 `e5caef70275eef2dd6a8e899fda9e8f1349ee3c0429cc7f9935c5a7514460912` | https://conjectures.claude.com/data/c/8/v7/files/e5caef70275eef2dd6a8e899fda9e8f1349ee3c0429cc7f9935c5a7514460912-38156/figures/ev-switch-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Somatic cells normally keep both parents’ copies of each chromosome. Although recombination can replace the end of one copy with that of the other, in animals this loss of heterozygosity is known mostly from rare cell clones. If the conjecture is correct, many healthy antibody-producing cells in lampreys would undergo such a replacement, beginning at the antibody gene itself. Losing one parent’s alleles of nearly two hundred genes would thus be routine in a vertebrate immune system.
 
+### Block `sum`
+
 Homologous chromosomes can recombine in somatic cells [1], including at mammalian antibody genes [2][3][4]. The lamprey antibody gene, *VLRB*, is assembled anew in each antibody-producing (VLRB) cell [5][6] and lies roughly 10 Mb from the tip of chromosome 21. Single-cell RNA-seq of three sea lampreys now shows that about 40–60% of VLRB cells express only one parent’s copy of the chromosome end beyond this gene, compared with about 1–3% of other cells. Yet the region’s RNA output is not reduced, as if the expressed copy were present twice. Full-length single-cell RNA-seq of another lamprey, *Eudontomyzon morii*, connects this monoallelic expression to the assembled *VLRB* gene, whose transcripts often start with one parent’s sequence and switch to the other’s. Cells with this switch usually express only the second parent’s chromosome end. Many lamprey VLRB cells may therefore replace one parent’s chromosome end with the other’s, becoming homozygous from *VLRB* onward (Fig. 1a).
+
+### Block `fig`
 
 ![Chromosome pairs show one parent’s end possibly replaced from VLRB to the telomere in lamprey antibody-producing cells, and bars show that one-parent expression of this end is common in these cells, rare in others, and linked to a switch of parent within the VLRB RNA.](figure.svg)
 
 Many lamprey antibody-producing (VLRB) cells may become homozygous from the antibody gene *VLRB* to the telomere (about 10 Mb, nearly 200 genes). (a) Other cells express both parents’ copies of this chromosome 21 end (parent 1, blue; parent 2, gold), whereas many VLRB cells express only one, without reduced output. These observations (solid) suggest that either parent’s end may replace the other’s (dashed). Chromosomes are not to scale. (b) In single-cell RNA-seq of three sea lampreys, an estimated 63%, 58%, and 48% of VLRB cells express only one parent’s end, compared with about 1–3% of other blood cells (control). (c) In the lamprey *Eudontomyzon morii*, *VLRB* transcripts often switch from one parent’s sequence to the other’s. Bars show the percentage of VLRB cells expressing only the end inferred to come from parent 2, the source of the transcript’s 3′ sequence. This pattern occurs in 92 of 143 cells with the switch (64%), compared with 35 of 279 without it (13%, control), suggesting that replacement begins inside *VLRB*.
 
-### Single-cell RNA-seq of sea and Arctic lampreys shows that many antibody-producing (VLRB) cells express only one parent’s copy of the end of chromosome 21.
+### Block `ev-arm`: Single-cell RNA-seq of sea and Arctic lampreys shows that many antibody-producing (VLRB) cells express only one parent’s copy of the end of chromosome 21.
 
 In blood from three sea lampreys, heterozygous markers showed that an estimated 48–63% of VLRB cells expressed only one copy of this region, the roughly 10 Mb beyond *VLRB* (Figs. 1b, 2). Such monoallelic expression was rare both in other cells (about 1–3%) and on 27 control chromosomes (at most 8% of VLRB cells in one animal). A count under the rule used for chromosome 21 gave at most 8% on 39 chromosomes in this animal and on 9 and 13 chromosomes in the other two, apart from one gene that was often monoallelic in all cell types of one animal. Either parent’s copy could be expressed, but within a cell, even markers 8 Mb apart came from the same parent. Monoallelic cells were also common in Arctic lampreys (36–55% of VLRB cells in seven samples and 24% in the eighth sample; Fig. 2). In another count, the six animals sampled in blood gave 34–54% and the two sampled in kidney 21–32%. The unexpressed copy could have been silenced, deleted, or, as in some human blood cells [7][8], replaced by the other. Silencing or deletion should lower the region’s RNA output unless the other copy compensates, yet output in sea lampreys was not reduced. Silencing alone should also leave a cell with one *VLRB* allele from each parent, usually one assembled and one unassembled [5]. Instead, the spacer of the unassembled allele and the 3′ end of the assembled allele carried the same parent’s markers in 226 of 286 monoallelic sea lamprey cells (79%), compared with 47 of 257 biallelic cells (18%) and 29 of 45 intermediate cells. One animal supplied three-quarters of these cells, and the parental pairing of spacer and 3′ markers was inferred from biallelic cells, because no molecule spans both and six genome assemblies do not fix it. Replacement could explain both the unreduced output and the same-parent markers, so these RNA results favor it over deletion or uncompensated silencing.
 
@@ -29,7 +43,7 @@ Many antibody-producing (VLRB) lamprey cells express only one parent’s copy of
 - **Method** Heterozygous markers were identified in non-VLRB cells with a custom program (depth at least 15, allele fraction 0.25–0.75), and markers that appeared monoallelic within these cells were removed. A count without this filter gave the same baseline. Markers beyond position 5.95 Mb of chromosome 21 were phased and then scored in held-out cells. The percentage of monoallelic cells in each sea lamprey was estimated with a three-state mixture model, using cells with at least five marker-bearing RNA molecules. An individual cell was called monoallelic if it had at least six such molecules, 88% or more of them from one parent. Control chromosomes required eight such molecules per call and 30 classified cells. Arctic lamprey percentages came from the second analysis, which used two different callers and Gibbs sampling, and clonality in *E. morii* was assessed in a single analysis of long reads. The *VLRA* prediction was specified in advance.
 - **Outputs** Percentage of monoallelic cells in each animal, boundary of the monoallelic region (between positions 5.2 and 5.8 Mb), and parental origin of the assembled and unassembled *VLRB* alleles in each cell.
 
-### Full-length single-cell RNA-seq of the lamprey *Eudontomyzon morii* links the monoallelic chromosome end to *VLRB* transcripts that switch from one parent’s sequence to the other’s.
+### Block `ev-switch`: Full-length single-cell RNA-seq of the lamprey *Eudontomyzon morii* links the monoallelic chromosome end to *VLRB* transcripts that switch from one parent’s sequence to the other’s.
 
 In 546 of 1,403 VLRB cells from six heterozygous animals, transcripts of the assembled *VLRB* gene began with one parent’s exon 1 and ended with the other’s 3′ sequence. This switch is unlikely to reflect chimeras from library preparation, because a cell’s transcripts usually had the same combination of parental sequences, and controls for chimeras between animals gave false switches in only 5 of 2,201 cells. The data also argue against trans-splicing from the unassembled allele, as exon 1 did not match that allele in 82 of 85 cases, and two reads from one animal showed the switch in unspliced precursors. The two parental sequences thus appear to be joined in the DNA. If the chromosome is replaced from this join onward, everything beyond the gene should come from the same parent as the 3′ sequence. Indeed, among cells with at least five informative molecules, 92 of 143 with the switch (64%) expressed only that parent’s chromosome end, compared with 35 of 279 without it (13%; Fig. 1c); 23 and 16 of these cells, respectively, were intermediate. Three animals supplied 86 of the 92 cells, mostly through one gene 3 Mb from *VLRB*. A count with all 32 short-read runs of these libraries gave 134 of 223 (60%; 45–88% in five animals and 0 of 3 in the sixth animal), compared with 47 of 382 (12%; Fig. 3). In this count, 86% of 1,453 molecules more than 6 Mb from *VLRB* came from that parent in cells with the switch, compared with 55% of 2,532 in cells without it. Alleles beyond the gene were phased to the 3′ allele in these same cells, so their parental origin is inferred. Moreover, the chromosome end yielded about as much RNA in monoallelic as in biallelic cells (ratio 0.97, excluding highly expressed genes), whereas deletion or uncompensated silencing would halve its output. These results favor replacement over either alternative and suggest that it begins inside *VLRB*.
 
@@ -44,7 +58,7 @@ In six *Eudontomyzon morii* lampreys, a switch between parental sequences within
 - **Method** Full-length reads from two pooled libraries (supraneural body, five samples; blood, two) were matched to single cells with a custom program. The inherited pairing of exon 1 and 3′ alleles was inferred. The 3′ spacer of the unassembled allele matched the assembled 3′ end in 87 of 91 switched cells from all six animals, as this pairing but not the reverse predicts. The reference assembly and GCA_056783725.1 (filed as *E. morii*) carry this pairing, and 14 chromosomes of seven other animals agree with it. Pooled cells were assigned to animals with a mixture model (groups of at least 40 cells), and doublets were flagged. In the check for chimeras within a cell, its transcripts were counted as agreeing if at least 90% had the same combination of exon 1 and 3′ alleles. RNA output beyond *VLRB* was compared between monoallelic and biallelic cells in a planned set of six *E. morii* and in three sea lampreys. This analysis excluded ribosomal genes, other highly expressed genes and the genes used to classify the cells. The small comparison used 25 monoallelic and 39 biallelic cells and covered the distal part of the chromosome end, more than 6 Mb from *VLRB*.
 - **Outputs** Percentage of VLRB cells with the switch in each sample, parent expressed beyond *VLRB* in each cell, and ratio of RNA output in monoallelic cells to that in biallelic cells.
 
-### In full-length mRNA from one Atlantic hagfish, about a quarter of the sequences from assembled *VLRB* genes show a similar switch between parents.
+### Block `ev-hagfish`: In full-length mRNA from one Atlantic hagfish, about a quarter of the sequences from assembled *VLRB* genes show a similar switch between parents.
 
 The switch seen in lampreys was also sought in hagfishes, which are the only other living jawless vertebrates and likewise assemble *VLRB* [9]. In one Atlantic hagfish (*Myxine glutinosa*), 240 of 957 mRNA sequences of the assembled gene had a 5′ leader from one parent and a 3′ end from the other (Fig. 4). This switch was similarly frequent in every organ sampled (22–28% of sequences) and ran about equally often in both directions. If it were caused by chimeras formed during library preparation (library chimeras), switches should also occur within the 3′ end, but only 8 of 1,265 sequences changed parent there (Fig. 4). This control does not span the gene’s assembled repeats, but markers 1.1 kb apart in the 3′ end (7 of 1,089) and in 33 other genes (30 of 4,718) disagreed as rarely in three libraries of this animal. The switch also appeared in 3 of 18 sequences from a second animal, and one of two DNA reads of assembled hagfish *VLRB* genes (two species) showed it. Together, these results suggest that the switch inside *VLRB* is not confined to lampreys.
 
@@ -59,12 +73,14 @@ In one Atlantic hagfish, about a quarter of mRNA sequences from the assembled an
 - **Method** The 5′ leader and the 3′ end of each *VLRB* mRNA were assigned to a parental allele with a custom program that did not use a reference genome. Chimera formation during library preparation was measured from changes of parent at a marker within the 3′ end. Switches were tallied by organ and direction in a second analysis of the first animal. The analysis of assembled genes was exploratory, whereas the threshold for switches in unassembled mRNA was specified in advance.
 - **Outputs** Percentage of sequences from assembled genes that had the switch in each animal, compared with the control, and switches by organ and by direction in the first hagfish.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If many lamprey antibody-producing cells become homozygous from the antibody gene VLRB to the telomere…*
 
 1. **Do lampreys assemble their antibody gene by break-induced replication, an error-prone form of DNA repair?** A risky way of repairing chromosomes may have become a routine way of making antibodies. Break-induced replication, studied mainly in yeast, lets a broken DNA end switch templates [10] and copy hundreds of kilobases, reaching the telomere [11]. Lampreys build *VLRB* by copying from several donor segments [6], so one more switch, to the other parent’s chromosome, could finish the gene and replace the roughly ten megabases beyond it. An answer might identify the copying machinery and show how healthy cells limit its errors.
 2. **Do inherited variants between *VLRB* and the telomere help decide which antibody-producing clones expand?** Lymphocytes are selected for what they bind, but in lampreys the alleles these cells keep may also matter. Replacing this chromosome end would create rival cells with only maternal or only paternal versions of nearly two hundred genes. In expanded human blood clones, such replacements tended to duplicate proliferation-promoting alleles [12], and in mosaic mice, cells expressing one X-linked variant failed to form lymphocytes when facing normal competitors [13]. An answer could show whether recessive variants, masked in other tissues, shape antibody responses.
+
+### Block `refs`
 
 1. Al Zouabi et al. 2022, bioRxiv. “Molecular Underpinnings and Environmental Drivers of Spontaneous Loss of Heterozygosity in *Drosophila* Intestinal Stem Cells.” Whole-genome sequencing of spontaneous LOH events in *Drosophila* intestinal stem cells showed they arose primarily via mitotic recombination, likely double Holliday junction crossovers. [Link](https://doi.org/10.1101/2022.07.21.500951)
 2. Kingzette et al. 1998, Proceedings of the National Academy of Sciences. “Trans-chromosomal recombination within the Ig heavy chain switch region in B lymphocytes.” Rabbit IgA hybridomas showed VH and Calpha from different IgH alleles joined within the Smu/Salpha switch region, indicating trans-chromosomal recombination at up to 7%. [Link](https://doi.org/10.1073/pnas.95.20.11840)
@@ -80,7 +96,7 @@ In one Atlantic hagfish, about a quarter of mRNA sequences from the assembled an
 12. Loh et al. 2020, Nature. “Monogenic and polygenic inheritance become instruments for clonal selection.” In expanded human blood clones, copy-neutral loss of heterozygosity tended to replace chromosome segments with homologous segments carrying alleles that promote blood cell expansion. [Link](https://doi.org/10.1038/s41586-020-2430-6)
 13. Buenaventura et al. 2024, Nature Genetics. “Competition shapes the landscape of X-chromosome-linked genetic diversity.” In mice mosaic through X inactivation, clones expressing a *Stag2* variant contributed normally to most tissues but failed to form lymphocytes, an absence that required competition from wild-type clones. [Link](https://doi.org/10.1038/s41588-024-01840-5)
 
-### Sea lamprey single-cell RNA
+### Block `dat1`: Sea lamprey single-cell RNA
 
 Single-cell RNA from blood of three sea lampreys
 
@@ -88,7 +104,7 @@ Single-cell RNA from blood of three sea lampreys
 - [SRR38321595](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38321595)
 - [SRR31416759](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31416759)
 
-### E. morii full-length RNA
+### Block `dat2`: E. morii full-length RNA
 
 Full-length and matched short-read single-cell RNA from *Eudontomyzon morii* lampreys
 
@@ -99,7 +115,7 @@ Full-length and matched short-read single-cell RNA from *Eudontomyzon morii* lam
 - [SRR28826966](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28826966)
 - [SRR28826974](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28826974)
 
-### Hagfish full-length mRNA
+### Block `dat3`: Hagfish full-length mRNA
 
 Full-length *VLRB* mRNA from two Atlantic hagfish, *Myxine glutinosa*
 
@@ -109,7 +125,7 @@ Full-length *VLRB* mRNA from two Atlantic hagfish, *Myxine glutinosa*
 - [ERR13757952](https://www.ebi.ac.uk/ena/browser/view/ERR13757952)
 - [ERR13757953](https://www.ebi.ac.uk/ena/browser/view/ERR13757953)
 
-### Lamprey genome assemblies
+### Block `dat4`: Lamprey genome assemblies
 
 Assemblies used to map lamprey reads; chromosome 21 as NC_133687.1
 

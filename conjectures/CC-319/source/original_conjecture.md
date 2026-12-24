@@ -1,22 +1,38 @@
-# CC-319: Some animal transposases may use a single α-helix to read both DNA turns of a nucleosome
+# Original Conjecture CC-319 — Some animal transposases may use a single α-helix to read both DNA turns of a nucleosome
 
-- Official URL: https://conjectures.claude.com/genome-gazing/319
-- Catalog version: 2 (2026-12-22T02:57:12Z)
-- Official content_sha256: efad686e1f561ecbfa07fe119f42931ad6ae01a4a370e9743d0224dcbc6e5c41
+- **Official URL**: https://conjectures.claude.com/c/319
+- **Catalog Version**: v2 | **Released**: 2026-12-22T02:57:12Z
+- **Content SHA-256**: `efad686e1f561ecbfa07fe119f42931ad6ae01a4a370e9743d0224dcbc6e5c41`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-structures-chart.svg` | HTTP 200 | 37273 bytes | SHA-256 `2441e1a9efc72cad12ed2c11988ab38bcc698502c4f005972a045176eac778f1` | https://conjectures.claude.com/data/c/319/v2/files/2441e1a9efc72cad12ed2c11988ab38bcc698502c4f005972a045176eac778f1-37273/figures/ev-structures-chart.svg
+- `figures/ev-spacing-chart.svg` | HTTP 200 | 26709 bytes | SHA-256 `328b1ee99ab8975786d6c583515c0ddc717b521b8ff81e380181333a6eff86f5` | https://conjectures.claude.com/data/c/319/v2/files/328b1ee99ab8975786d6c583515c0ddc717b521b8ff81e380181333a6eff86f5-26709/figures/ev-spacing-chart.svg
+- `figures/ev-covariation-chart.svg` | HTTP 200 | 25663 bytes | SHA-256 `b6f2e41a4babd20a2b57686896daa3fb6546e489c069d628ac0e9bbece3ee386` | https://conjectures.claude.com/data/c/319/v2/files/b6f2e41a4babd20a2b57686896daa3fb6546e489c069d628ac0e9bbece3ee386-25663/figures/ev-covariation-chart.svg
+- `share.png` | HTTP 200 | 45229 bytes | SHA-256 `cfd312f068c856d8b0448583ecef8425c24a8fd3f8ad9836938925b22b52d36d` | https://conjectures.claude.com/data/c/319/v2/files/cfd312f068c856d8b0448583ecef8425c24a8fd3f8ad9836938925b22b52d36d-45229/share.png
+- `figure.svg` | HTTP 200 | 56470 bytes | SHA-256 `f73bfbc1834da81f05a6a12e25bec9ad4b372aab3ec78759a0cf838c2fe037b7` | https://conjectures.claude.com/data/c/319/v2/files/f73bfbc1834da81f05a6a12e25bec9ad4b372aab3ec78759a0cf838c2fe037b7-56470/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 A DNA-binding domain is usually thought to read one continuous stretch of bases. Wrapping DNA into nucleosomes can hinder such reading, but it also places distant sequences side by side, an arrangement already proposed as a recognition platform for a single DNA-binding ligand and bound by a synthetic one [1]. If the conjecture is correct, the transposases of hATm, a group of animal transposons, would read two such sequences with a single α-helix. The nucleosome would thus assemble the binding site rather than obstruct it. More generally, chromatin could contain protein-binding sites that assays on naked DNA miss.
 
+### Block `sum`
+
 DNA makes about 1.7 turns around a nucleosome, so sequences about 80 bp apart become neighbors [1]. Many human transcription factors recognize nucleosome-specific motifs [2], and some read both turns, using two subunits [3] or, in simulations, two domains [4]. Such long-spaced motifs were proposed as targets for experimental search [4]. Long recognition helices were proposed as possible binders of both turns [3], but whether one domain can read bases on both turns is unknown. Alignments of 5,408 animal hATm transposon families now reveal a candidate, a predicted α-helix of the transposase. Residues at opposite ends of this helix covary with bases in two DNA motifs, and the residue–base pairings resemble those of zinc fingers. Such covariation can indicate direct contact, yet the two motifs lie a full 80 bp apart. This spacing, conserved in 192 of 224 hATm clades, would place the motifs on adjacent turns of a nucleosome. Structural models suggest that the helix can span these turns. This single helix may therefore read two distant motifs that a nucleosome brings side by side (Fig. 1a).
+
+### Block `fig`
 
 ![A typical domain reads one DNA motif, whereas the two ends of one hATm transposase helix covary with motifs 80 bp apart that a proposed nucleosome brings side by side under the helix, above bars for residue–base covariation and the conserved 80-bp spacing.](figure.svg)
 
 One predicted α-helix of animal hATm transposases may read two DNA motifs that a nucleosome brings together. (a) Whereas a typical DNA-binding domain reads one motif, helix residues 70 and 88 covary (change together in evolution) with bases in two motifs 80 bp (one nucleosomal turn) apart. The same DNA may wrap around histones (dashed arrow). Dashed outlines mark proposed structures. Binding has not been measured, and most tests of histone involvement failed. (b) Bars show how often changes in both residue and base between sister transposon families fit pairing rules, such as asparagine (Asn) with adenine (A). Only changes that unambiguously follow or break a rule are counted. Rules learned at the covarying bases fit 494 of 589 changes (84%), whereas control rules learned at adjacent bases fit 64%. (c) A motif spacing of 80 bp (one turn) fits best in 192 of 224 hATm clades, and other spacings fit best in the remaining 32.
 
-### Alignments of 5,408 hATm families show that residues at opposite ends of one predicted transposase α-helix covary with bases in two motifs 80 bp apart.
+### Block `ev-covariation`: Alignments of 5,408 hATm families show that residues at opposite ends of one predicted transposase α-helix covary with bases in two motifs 80 bp apart.
 
 To identify possible protein–DNA contacts, hATm transposases and the transposon ends that they bind were searched for residues and bases that change together in evolution. After correction for shared ancestry, residue 70 at one end of a predicted α-helix covaried with a base in one DNA motif, and residue 88 at the other end of the helix covaried with a base in a second motif (Fig. 2a). These two associations followed a code that combines three residue–base pairings known from zinc fingers (Asn–A, His–G, and Asp–C) with a fourth (Ser88–C). This code fit 720 of the 846 cases in which sister families differed in both residue and base (paired changes; Fig. 2b). In a blind reanalysis of the same alignments, a program given neither the code nor the positions ranked the two associations highest among 8,810 residue–base combinations. Trained on half of the host genera, the program also learned rules that included all four pairings, and these rules fit 494 of 589 unambiguous paired changes (84%) in the other half (Figs. 1b, 2b). This fit was motif-specific, falling to chance when each residue was tested against the other motif (Fig. 2a). Each end of the helix may therefore contact a different motif.
 
@@ -31,7 +47,7 @@ Residues at opposite ends of a predicted hATm transposase α-helix covary with b
 - **Method** Transposases were clustered into families at 90% protein identity, and mutual closest homologs were treated as sister families. Custom programs scored covariation between residues and bottom-strand bases. The blind reanalysis accepted a rule if at least 30 families had the amino acid and at least half of them shared one base. A change followed the rules if swapping the two families’ bases worsened the fit, broke them if swapping improved the fit, and was otherwise ambiguous. Residue–base combinations with at least 40 unambiguous changes were ranked by a post hoc statistic, (following − breaking)/√(following + breaking). The other criteria were preset, although the positions and counts were already known; the separate counts among close homologs and the analysis of the new collection had no preset criteria. In the distant relatives, the equivalent residues had to give two of the five strongest associations.
 - **Outputs** For each residue–base combination and control, changes were counted as following the learned rules, breaking them, or being ambiguous.
 
-### Aligned transposon ends show that the 80-bp spacing is conserved in most hATm clades and that some other transposon groups have similar spacings.
+### Block `ev-spacing`: Aligned transposon ends show that the 80-bp spacing is conserved in most hATm clades and that some other transposon groups have similar spacings.
 
 Because a nucleosome would fix the distance between the two covarying DNA motifs, their spacing was compared among 224 hATm clades. In 192 of them, the best-fitting spacing was 80 bp, the length of one nucleosomal turn (Figs. 1c, 3a). This value was not imposed by the search method, as it also emerged when each motif was aligned separately. In keeping with a fixed spacing, insertions and deletions were less frequent between the motifs than beside them (0.64 versus 1.2–2.0 per 100 bp; Fig. 3b). Such conservation argues against binding of naked DNA by two protein modules on a flexible tether, which would allow the spacing to vary. Similar spacings also occurred in other transposon groups, including selected Kolobok elements (15 of 24 clades), P elements, and Chapaev elements. In sponge P elements, one basic peptide within the transposase covaried with motifs 78 bp apart, and in Chapaev elements, two domains covaried with motifs 76 bp apart (Fig. 3a). In both cases, the DNA around the motifs matched the sequence preferences of the histone octamer (correlations of 0.72 and 0.62, versus at most 0.23 at other positions). Covariation with two motifs about one nucleosomal turn apart is thus not unique to hATm.
 
@@ -46,7 +62,7 @@ Most hATm transposon clades conserve an 80-bp spacing between two DNA motifs tha
 - **Method** Custom programs looked for the base predicted from residue 70 at each distance from base +56. The spacing in individual ends was measured by aligning the first motif alone (5,108 ends), and again by aligning each motif alone at any separation of 40–120 bp (2,187 ends). Enrichment of motif pairs 72–81 bp apart was tested against four neighboring distance bins (for Kolobok, 70–81 bp and two bins). The expectations for spacing, A/T periodicity and enrichment were preset. In an exploratory analysis without a threshold, DNA sequence was correlated with octamer preference matrices at each candidate nucleosome center.
 - **Outputs** The analyses gave motif spacing per end and clade, fit to the code per distance, insertion and deletion rates per DNA segment, and motif-pair counts per transposon group.
 
-### Structural models suggest that the transposase helix can span both DNA turns of a nucleosome, although unrestrained models rarely place it on both covarying bases.
+### Block `ev-structures`: Structural models suggest that the transposase helix can span both DNA turns of a nucleosome, although unrestrained models rarely place it on both covarying bases.
 
 Two kinds of modeling tested whether the helix can span both DNA turns, as some proteins do [6][7][8][9] and long helices were proposed to do [3]. First, structures of the helix-containing domain bound to a nucleosome were predicted without restraints. When the nucleosome carried the Widom 601 positioning sequence, the helix spanned the turns in 84 of 90 models, whereas control DNA-binding domains did so in only 2 of 15 (Fig. 4). In 59 of the 90 models, the helix lay in the major grooves proposed for the two motifs. When the nucleosome instead carried the domain’s cognate transposon end, the helix spanned the turns in 15 of 18 models, versus 8 of 18 with another family’s end. However, the helix never contacted both covarying bases of the cognate end (Fig. 4). Second, an AlphaFold model of the domain was fitted rigidly to nucleosome structures, with the covarying residues restrained to bases at a range of positions and spacings. Of these placements, the proposed one (±1 bp) ranked among the best 5% in both of the structures in which placements were ranked. The other six structures favored a spacing of 80 or 81 bp, in line with that of the motifs. Together, these models suggest that nucleosome geometry would allow one helix to reach both motifs.
 
@@ -61,7 +77,7 @@ Unrestrained, low-confidence models suggest that the hATm transposase helix can 
 - **Method** Domains were co-folded in OpenDDE with nucleosomes (three seeds per input) or naked duplexes, and a custom program recorded their contacts. The helix was counted as spanning if its two ends lay within 10 Å of major grooves on different turns. The proposed grooves were those of bases −26 to −22 and +54 to +58. Rigid fits were scored at each spacing, with displaced restraints and right-handed wrapping as controls. Side chains were fixed in the initial fit, and a second program then fitted all eight structures, with restraint lengths and strands chosen post hoc. Criteria were preset for the initial fit, for base contacts and for the Widom 601 models, whereas the count of spanning models on transposon ends was exploratory.
 - **Outputs** Each predicted model was scored for spanning, groove pair, base contacts, histone contacts, and confidence. The rigid fits gave a deviation for each position and spacing of the bases.
 
-### Chromatin and whole-genome sequencing data show periodic nuclease cuts and fragment ends at hATm ends, as on wrapped DNA, but do not show a nucleosome positioned on the motifs.
+### Block `ev-chromatin`: Chromatin and whole-genome sequencing data show periodic nuclease cuts and fragment ends at hATm ends, as on wrapped DNA, but do not show a nucleosome positioned on the motifs.
 
 Public chromatin and whole-genome libraries were examined for signs of a nucleosome at hATm transposon ends. One possible sign is periodic cutting, because wrapped DNA is cut on its exposed face about every 10 bp. In mosquitoes, micrococcal nuclease cuts recurred every 10.2 bp at hATm ends and in the flanking host DNA, as did fragment ends in whole-genome libraries whose nucleosomal ladder is inferred to reflect cutting of chromatin before DNA extraction. This periodicity was stronger than in controls such as naked DNA (amplitude 0.14–0.29 versus 0.02–0.06). The position (phase) of the periodic cuts and fragment ends also indicates which face of the DNA is exposed. Averaged over 23 related hATm families from three mosquito species, this phase matched the one expected for the proposed nucleosome. In these families, the major grooves at both covarying bases thus appear to face outward, where the transposase helix could reach them. A nucleosome positioned on the motifs should also leave an excess of nucleosome-sized fragments there. However, such fragments reached only 1.0–1.8 times background in mosquitoes, were depleted in ctenophores, and were not enriched in cuttlefish, squid, or silkworm. Libraries from three phyla therefore did not show a positioned nucleosome.
 
@@ -72,12 +88,14 @@ Public chromatin and whole-genome libraries were examined for signs of a nucleos
 - **Method** Read starts (cuts and fragment ends) and fragment midpoints were counted around hATm ends and in flanking DNA. The period and phase of the cuts and fragment ends were fitted after detrending, with the phase calibrated to ±2.5 bp on Widom 601 spike-ins. Micrococcal nuclease digests (*A. aegypti* CUT&RUN) and whole-genome libraries with a nucleosomal ladder (*A. albopictus* and *Culiseta annulata*) were compared with naked DNA, sheared DNA and whole-genome libraries without a ladder (from the same study as those with one). Flank composition and the ends of other repeat families served as further controls. The periodicity was found in an exploratory analysis and then tested on further runs against preset thresholds.
 - **Outputs** Each run and family yielded an amplitude, period and phase for the cuts or fragment ends. Nucleosome-sized fragments were scored for enrichment of their midpoints at the center of the proposed nucleosome.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If one helix of hATm transposases reads two DNA motifs brought together by a nucleosome…*
 
 1. **Do silenced hATm transposons jump more readily than expressed ones because their ends stay wrapped?** Hosts silence transposons by packing them into heterochromatin, a defense that a nucleosome-reading transposase could exploit. In *Drosophila* cells, transcription can partly unwrap nucleosomes [10] near gene starts, and similar unwrapping at a hATm end might pull its two motifs apart. Silenced copies may therefore be better substrates where methylation permits binding: methylated *Sleeping Beauty* jumped at least 100-fold more efficiently [11] than the unmethylated transposon in mouse cells, but fully methylated *Ds*, from hATm’s superfamily, could not excise without replication [12] in petunia cells. An answer could reveal a division of labor in which expressed copies supply transposase and silenced copies move.
 2. **Have birds and reptiles turned the hATm helix into a clamp that holds specific nucleosomes shut?** Nucleosome-binding transcription factors are best known for opening chromatin, but one gripping both DNA turns could do the opposite. A transposase domesticated in primates retains its ancestral DNA-binding specificity [13], as might the hATm-related domain encoded by some bird and reptile genes. If this domain includes the helix, it may act like the synthetic molecule that bridged both turns and stabilized a nucleosome [1] in vitro. An answer might reveal repressors that recognize motifs 80 bp apart and keep the intervening DNA wrapped.
+
+### Block `refs`
 
 1. Edayathumangalam et al. 2004, Proceedings of the National Academy of Sciences. “Molecular recognition of the nucleosomal “supergroove”.” A designed hairpin polyamide dimer bound a nucleosomal supergroove, crosslinking DNA sites about 80 bp apart on adjacent gyres in a 2-Å crystal structure and stabilizing the nucleosome. [Link](https://doi.org/10.1073/pnas.0401743101)
 2. Zheng et al. 2026, bioRxiv. “Transcription factors read a second regulatory code in chromatin.” NCAP-SELEX mapping of 269 human transcription factors found many recognizing nucleosome-specific motifs distinct from their naked-DNA sites, read through DNA deformation and histone contacts. Its supplementary motif tables might include a two-part motif. [Link](https://doi.org/10.64898/2026.09.23.753737)
@@ -93,19 +111,19 @@ Public chromatin and whole-genome libraries were examined for signs of a nucleos
 12. Ros and Kunze 2001, Genetics. “Regulation of Activator/Dissociation Transposition by Replication and DNA Methylation.” In petunia cells, a fully methylated *Ds* transposon could not excise from a nonreplicating vector, and replication restored excision. [Link](https://doi.org/10.1093/genetics/157.4.1723)
 13. Cordaux et al. 2006, Proceedings of the National Academy of Sciences. “Birth of a chimeric primate gene by capture of the transposase gene from a mobile element.” In vitro, the transposase-derived DNA-binding domain of primate SETMAR retained its ancestral specificity for a 19-bp motif in the ends of *Hsmar1* transposons. [Link](https://doi.org/10.1073/pnas.0601161103)
 
-### NCBI GenBank and RefSeq
+### Block `dat1`: NCBI GenBank and RefSeq
 
 2,503 animal assemblies searched; 703 hold the 5,408 hATm families; listed is a *Candelabrum cocksii* scaffold with a hATm element
 
 - [OZ005670.1](https://www.ncbi.nlm.nih.gov/nuccore/OZ005670.1)
 
-### AlphaFold DB
+### Block `dat2`: AlphaFold DB
 
 Predicted model of the hATm N-terminal helical domain used for the rigid nucleosome fit
 
 - [A0A6G0TTW6](https://www.uniprot.org/uniprotkb/A0A6G0TTW6)
 
-### Protein Data Bank
+### Block `dat3`: Protein Data Bank
 
 Eight nucleosome structures (six X-ray, two cryo-EM) used for rigid fits of the helix
 
@@ -118,7 +136,7 @@ Eight nucleosome structures (six X-ray, two cryo-EM) used for rigid fits of the 
 - [5AV9](https://www.rcsb.org/structure/5AV9)
 - [1KX5](https://www.rcsb.org/structure/1KX5)
 
-### Sequence Read Archive
+### Block `dat4`: Sequence Read Archive
 
 Public chromatin and whole-genome runs of 11 animal species, plus silkworm and ctenophore runs; listed are *Ephydatia muelleri* Micro-C runs
 
@@ -127,7 +145,7 @@ Public chromatin and whole-genome runs of 11 animal species, plus silkworm and c
 - [SRR28164561](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164561)
 - [SRR28164562](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164562)
 
-### NCBI Gene
+### Block `dat5`: NCBI Gene
 
 Host genes retaining the domain in chicken, a finch, an anole and a turtle
 
@@ -136,7 +154,7 @@ Host genes retaining the domain in chicken, a finch, an anole and a turtle
 - [LOC103278222](https://www.ncbi.nlm.nih.gov/gene/?term=LOC103278222)
 - [LOC102946037](https://www.ncbi.nlm.nih.gov/gene/?term=LOC102946037)
 
-### Pfam
+### Block `dat6`: Pfam
 
 Pfam 39.0 family matching a region beyond the N-terminal domain in some members
 

@@ -1,21 +1,29 @@
 # CC-034 — Animal genomes contain inteins that may move between DNA polymerase genes of Polinton transposons
 
 - **Domain**: mobile-dna | **Campaign**: FLSHclust / Genome gazing
-- **Overall Status**: EXPERIMENTALLY_CONFIRMED | **Experimental Maturity**: E4
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-034-409090337157588736
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: EXPERIMENTALLY_CONFIRMED, COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E4 | **Confrontable Claims**: 4/8
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-034-409090337157588736`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PRIOR_DESCRIBED (finding; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (9 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-034-C1 | A: Identity & Existence | Public source datasets cited for CC-034 (Animal genomes contain inteins that may move between DNA polymerase genes of Po | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (13 NCBI GCA/GCF; 18 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public AP |
-| CC-034-C2 | C: Biological Context | Genome assemblies and sequencing reads show that inteins, intact or degraded, interrupt the catalytic site of Polinton p | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-034; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-034-C3 | C: Biological Context | Genome assemblies of a nudibranch, a brittle star and, less clearly, a razor clam contain divergent polymerase genes wit | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-034; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-034-C4 | B: Molecular Coherence | Phylogenetic analyses likewise suggest intein transfer and show that the residues needed for protein splicing remain con | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-034; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-034-C5 | C: Biological Context | Public stranded RNA-seq data show that the intein-containing polymerase gene is transcribed at low levels in two sea slu | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-034; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-034-C6 | C: Biological Context | Public RNA-seq data show that an intein also interrupts an animal’s own essential gene, the spliceosome gene PRP8 of a m | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-034; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-034-C7 | C: Biological & Experimental | Animal intein protein splicing occurs in cell-free reactions. | **EXPERIMENTALLY_CONFIRMED** | Reported wet-lab experimental assay in Anthropic Catalog I (CC-034, positive control baseline); independent third-party lab replication pending. |
-| CC-034-C8 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-034: Animal genomes contain inteins that may move be | **EXPERIMENTALLY_CONFIRMED** | Anthropic Catalog I experimental finding (CC-034); prior-art scan before 2026-12-17 logged (finding). |
-| CC-034-C9 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-034: Animal genomes contain inteins that m | **EXPERIMENTALLY_CONFIRMED** | Experimental validation reported in Anthropic Catalog I for CC-034 (positive control baseline, maturity E4); independent third-party replication still recommend |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (8 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-034-C1` | `ev-census` | Genome assemblies and sequencing reads show that inteins, intact or degraded, interrupt the catalyti | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 571/574 = 99.47% | SVG bar geometry (figure.svg): bar=100.00% vs text=99.48% (delta=0.523 pp; 1 bars verified) | `LUNAR-25.1-CLM-034-0128-1469598103899436598` |
+| `CC-034-C2` | `ev-divergence` | Genome assemblies of a nudibranch, a brittle star and, less clearly, a razor clam contain divergent  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 2/20 = 10.00% | SVG label check (figures/ev-divergence-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-034-0129-1469598103899508717` |
+| `CC-034-C3` | `ev-trees` | Phylogenetic analyses likewise suggest intein transfer and show that the residues needed for protein | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-034-0130-1469598103899477897` |
+| `CC-034-C4` | `ev-rna` | Public stranded RNA-seq data show that the intein-containing polymerase gene is transcribed at low l | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 68/71 (95.77%) vs 210/222 (94.59%), delta=+1.18 pp, z=+0.39 | SVG label check (figures/ev-rna-chart.svg): 4 numerical values matched | `LUNAR-25.1-CLM-034-0131-1469598103903239938` |
+| `CC-034-C5` | `ev-x4` | Public RNA-seq data show that an intein also interrupts an animal’s own essential gene, the spliceos | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-034-0132-1469598103899493465` |
+| `CC-034-C6` | `ev-validation` | Experimental evidence | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-034-0133-1469598103899502641` |
+| `CC-034-C7` | `ev-lab` | Animal intein protein splicing occurs in cell-free reactions. | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: PREDICTION_ONLY, SMALL_SAMPLE, MISSING_CONTROL | `LUNAR-25.1-CLM-034-0134-1469598103899515313` |
+| `CC-034-C8` | `outcome` | Wet-lab experimental validation reported by Anthropic | **EXPERIMENTALLY_CONFIRMED** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-034-0135-1469598103899526488` |

@@ -1,20 +1,34 @@
-# CC-049: Moth and butterfly chromosomes may be partly built by joining short fragments of other chromosomes
+# Original Conjecture CC-049 — Moth and butterfly chromosomes may be partly built by joining short fragments of other chromosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/49
-- Catalog version: 3 (2026-12-17T16:19:19Z)
-- Official content_sha256: 8488d4386b7b21b2aaf02e959631bb1f8664f727a8f886c30fc26a7537f409c5
+- **Official URL**: https://conjectures.claude.com/c/49
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:19Z
+- **Content SHA-256**: `8488d4386b7b21b2aaf02e959631bb1f8664f727a8f886c30fc26a7537f409c5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 76957 bytes | SHA-256 `45e158c6730dabfe9dffe66973c2a1ebebda6ddb55907daa1003be8f6bf3b2bb` | https://conjectures.claude.com/data/c/49/v3/files/45e158c6730dabfe9dffe66973c2a1ebebda6ddb55907daa1003be8f6bf3b2bb-76957/figure.svg
+- `figures/ev-animals-chart.svg` | HTTP 200 | 67452 bytes | SHA-256 `a6209b22bf50fa55bac995a8ab5426811a4e509ce95fcf444fabd69480ab0d2c` | https://conjectures.claude.com/data/c/49/v3/files/a6209b22bf50fa55bac995a8ab5426811a4e509ce95fcf444fabd69480ab0d2c-67452/figures/ev-animals-chart.svg
+- `figures/ev-assemblies-chart.svg` | HTTP 200 | 36662 bytes | SHA-256 `b4ba6afe8654d8f9af0a958dc389c4ff6bfb24c40f481b9dacaf7474f9ceb845` | https://conjectures.claude.com/data/c/49/v3/files/b4ba6afe8654d8f9af0a958dc389c4ff6bfb24c40f481b9dacaf7474f9ceb845-36662/figures/ev-assemblies-chart.svg
+- `figures/ev-ends-chart.svg` | HTTP 200 | 60497 bytes | SHA-256 `ce34c98a5cf6c1639aac8221a867995fbf92233ff241d7ac8b1d080849c702dc` | https://conjectures.claude.com/data/c/49/v3/files/ce34c98a5cf6c1639aac8221a867995fbf92233ff241d7ac8b1d080849c702dc-60497/figures/ev-ends-chart.svg
+- `share.png` | HTTP 200 | 39756 bytes | SHA-256 `d77f48ae3ad5322b8183b88aabb5edd0bf8a319dfdb41db497af8691f7e1c124` | https://conjectures.claude.com/data/c/49/v3/files/d77f48ae3ad5322b8183b88aabb5edd0bf8a319dfdb41db497af8691f7e1c124-39756/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 New chromosomes are generally thought to begin as long pieces broken off or copied from existing ones. If the conjecture is correct, parts of supernumerary B chromosomes or female-specific W chromosomes in some moths and butterflies would instead be built by joining much shorter fragments, only one to a few nucleosomes long. These fragments could come from dying cells, which cut their DNA between nucleosomes. Cell death would then supply raw material for genome evolution.
 
+### Block `sum`
+
 The B chromosomes of rye and a cichlid fish are mosaics of other chromosomes [1][2], and lepidopteran W chromosomes acquire genes and long segments from autosomes [3][4][5]. Genome assemblies of some moths and butterflies now reveal finer mosaics, in which short fragments from distant loci lie end to end. In the dingy footman moth, about half of a putative B chromosome traces to some 54,000 such fragments, drawn from all the other chromosomes (Fig. 1a). Fragment lengths in this and other species peak at regular intervals, as expected for DNA cut between nucleosomes. Raw long reads from several moths span junctions between the fragments, and in half of the species tested, the junctions recur in a second animal (Fig. 1b). A second footman, for example, carries 96% of the junctions tested. Some moths and butterflies may thus build heritable chromosome regions by joining fragments, one to a few nucleosomes long, from across the genome.
+
+### Block `fig`
 
 ![A new chromosome made of long pieces stands above a moth's putative B chromosome, about half of which is some 54,000 short fragments from all 30 other chromosomes, possibly cut between nucleosomes and joined, with bars showing that a second animal carries 96% of tested junctions in the dingy footman, 87% in an Erebia butterfly and none in two other species, against 1 of 9,846 simulated junctions, and that fragment lengths peak regularly in 27 of 42 species but not in simulations.](figure.svg)
 
 Some moth and butterfly chromosomes may be partly built from short fragments of other chromosomes. (a) New chromosomes are thought to begin as long pieces, whereas about half of the dingy footman moth’s putative supernumerary (B) chromosome traces to short fragments from all 30 other chromosomes (positions and grouping are illustrative). Dashes mark the proposed cutting between nucleosomes, perhaps in dying cells, and subsequent joining. (b) Junctions, where fragments from distant loci meet, recurred in a second animal in 8 of 16 species (not all shown), suggesting inheritance. Second animals shared 10,146 of 10,548 junctions tested in the footman, 454 of 519 in *Erebia albergana*, and none in two other species. Simulated junctions, sought in the second footman, control for chance matches. (c) Fragment lengths peaked at regular intervals, as expected for DNA cut between nucleosomes, in 27 of 42 preselected species with such fragments. Simulated fragments control for chance peaks and showed no regular ones.
 
-### Genome assemblies from 42 of 47 preselected moth and butterfly species reveal stretches of DNA that appear to be partly stitched together from fragments of other chromosomes.
+### Block `ev-assemblies`: Genome assemblies from 42 of 47 preselected moth and butterfly species reveal stretches of DNA that appear to be partly stitched together from fragments of other chromosomes.
 
 Within a stitched stretch (Fig. 2a), short fragments from distant loci lie end to end. The stretches were up to about 18 Mb long, and although some were on unplaced scaffolds, most lay on B, W, or other atypical chromosomes. In the dingy footman (*Eilema griseolum*), for example, some 54,000 fragments made up about half of a 21-Mb putative B chromosome. These fragments came from all 30 other chromosomes and had a median length of 162 bp, about the length of the DNA in one nucleosome. If the fragments were cut between nucleosomes, their lengths should peak at regular intervals, forming a ladder. Fragment lengths passed a test for such a ladder in 27 of the 42 species, whereas simulated fragments did not form a ladder (Fig. 1c). In most of the species that passed, the peaks lay near 150–180 bp and near twice that length. Longer fragments were also common, and in 20 of the 27 species the median length was 232–684 bp, or one to a few nucleosomes. Long stretches appear to be rare, because a blind screen of 1,208 moths and butterflies not examined before gave a signal, weak or strong, in only 22 of them, all of which are counted among the 47 preselected species (Fig. 2b). The signal was strong in 13 of the 1,208, compared with none of 1,504 species from other insect groups.
 
@@ -29,7 +43,7 @@ DNA in most moths and butterflies preselected as candidates appears partly stitc
 - **Method** Custom programs mapped fragments to their source loci in the same genome. A 20-kb window was counted as stitched if it had at least four junctions between abutting fragments whose sources lay over 20 kb apart. Fragment lengths were tested for peaks at intervals of 140–210 bp. Random joining was tested by how often neighboring fragments from distant loci shared a source chromosome, and a junction was counted as blunt if its fragments shared at most one nucleotide. The blind screen sought successive short sequences that matched ten or more chromosomes. The per-species tests, footman tests and screen predictions were specified in advance, although some preliminary results, mainly for the footman, had been seen. The counts of nonrandom joining and supernumerary chromosomes and the test among comparable genomes were exploratory.
 - **Outputs** For each species, the length of stitched DNA, the number and lengths of its fragments, a ladder *P* value, and the shares of same-chromosome neighbors and blunt junctions. For each insect group, the number of screen signals.
 
-### Long reads from eight moths and a seahorse contain the fragments in their assembled order, so the regions examined are unlikely to be assembly artifacts.
+### Block `ev-molecules`: Long reads from eight moths and a seahorse contain the fragments in their assembled order, so the regions examined are unlikely to be assembly artifacts.
 
 Because an assembler could create the appearance of stitching by misjoining short sequences, the assemblies were checked in two ways against raw long reads, each of which comes from a single DNA molecule. In the dingy footman, the reads were searched for individual fragments, and all but one of the 9,624 tested lay whole within single reads. In eight other moths, the reads were searched for consecutive junctions between fragments, and a seahorse (*Hippocampus hippocampus*) was included in this search because its assembly likewise contains joined fragments. The search found 169 reads (52 from the seahorse) that each spanned 5–16 junctions in the same order as in the assembly. These reads indicate that the fragments examined were already joined in the DNA that was sequenced.
 
@@ -40,7 +54,7 @@ Because an assembler could create the appearance of stitching by misjoining shor
 - **Method** About 1,100 junction-spanning 23-mers were taken from the eight densest 10-kb windows of each species. In a test specified in advance, a custom program located these 23-mers in each run’s first 200,000 long reads, without alignment, and compared their order with the assembly. Two of the moths were not counted toward this test because they gave too few control matches. Each footman fragment was sought in full within single reads. Seahorse fragments were tested for single source loci, a length ladder, and blunt junctions at the thresholds used for moths.
 - **Outputs** The number of junctions spanned in order by each read, and whether each footman fragment lay within a single read.
 
-### Sequencing reads show that the junctions between fragments recur in a second animal in 8 of 16 species, suggesting that these stitched stretches are inherited.
+### Block `ev-animals`: Sequencing reads show that the junctions between fragments recur in a second animal in 8 of 16 species, suggesting that these stitched stretches are inherited.
 
 A junction that arose as an artifact or in somatic cells should be confined to one animal, whereas an inherited junction can recur in others. Junctions from the putative B chromosome of a male dingy footman were therefore sought in raw reads from an independently caught, genetically distinct female. Her reads contained 10,146 of the 10,548 junctions tested, compared with only 1 of 9,846 simulated junctions (Fig. 3b). The same comparison was made within 15 other species, all with a nucleosome-like ladder of fragment lengths. In seven of them, a second animal shared junctions along the stitched stretch, including 454 of the 519 tested in the butterfly *Erebia albergana* (Fig. 3a, b). Three of the seven species had low read coverage and showed only 17–29% of their junctions. Simulated junctions, however, were almost never found (one match in 135 sequencing runs). Together, these results argue against an artifactual or somatic origin for the shared junctions.
 
@@ -55,7 +69,7 @@ Junctions, where fragments from distant loci meet, recur in a second animal in 8
 - **Method** Junction-spanning 23-mers were sought with a custom program in raw reads or in contigs built from them. Nonjunction sequences, autosomal sequences, and simulated junctions served as controls. The footman counts (10,146 of 10,548 32-mers, a subset of 22,590 of 23,420 32- to 42-mers, and the 9,846 simulated junctions) came from another program and required two read pairs. Second animals were identified from sample records and sexed by their Z-to-autosome ratio. Across species, recurrence required at least five junctions and a detection rate at least 0.15 times that of autosomal sequences and five times that of simulated junctions. Recurrence was counted as partial at 0.03–0.15 times the autosomal rate or when matches clustered in one region. Thresholds were specified in advance, and a contamination filter was relaxed for two species before their reads were counted.
 - **Outputs** Junction counts for each run, and a class for each species (shared, partly shared, not shared, or undetermined).
 
-### Genome assemblies of five species show a common sequence motif at the fragment ends, as expected if a nuclease cut the DNA.
+### Block `ev-ends`: Genome assemblies of five species show a common sequence motif at the fragment ends, as expected if a nuclease cut the DNA.
 
 The ends of the stitched fragments were examined because a sequence-selective nuclease leaves a characteristic motif where it cuts [7]. In each of five species, the cut sites lay within a motif of about 10 nucleotides, and the five motifs were similar (correlation, r = 0.79–0.97; Fig. 4a, b). The same motif was found in public reads of short DNA molecules from 9 of 22 abdomens (weakly in all but one), 4 of 25 whole animals, and 0 of 8 thoraxes. The match was close (r = 0.94) in molecules from the fresh abdomen of one female *Xestia triangulum* moth, and the lengths of these molecules also formed a nucleosome-like ladder. Dying cells, which produce such ladders, are a proposed source of the stitched fragments because their cleaved DNA can be rejoined. Such DNA is ligated into circles in mouse cells [8] and has been suggested to form concatemers [9][10] and enter mammalian genomes [11][12][13], perhaps also in germ cells [9][10] and in other multicellular organisms [9]. To test for a dying-cell source, the motif was compared with the cut sites of the apoptotic nuclease CAD (caspase-activated DNase). In a reanalysis of CAD-digested fly chromatin, the match was only partial (r = 0.64; Fig. 4b). The fragment ends are thus consistent with cleavage by a nuclease but do not identify the enzyme.
 
@@ -70,12 +84,14 @@ DNA fragments joined in the genomes of five moth species share an end motif, as 
 - **Method** A custom program learned the end motif separately in five species by expectation maximization. Short DNA was scored for the motif and tested for length peaks at intervals of 160–195 bp. The mouse profile was scored by log-likelihood, and CAD was expected to reach 40% of the moth motif’s fit. The CAD, whole-female and silkworm tests were specified in advance, and the *Xestia* tests were planned after that abdomen’s motif had been seen. The tally of motif detection across tissues was exploratory.
 - **Outputs** Motif correlations among species and with fresh tissue, motif detection in each sample, and the fit of CAD in each moth.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some moth and butterfly chromosomes are partly stitched from short fragments of other chromosomes…*
 
 1. **Could a stitched fragment of *Masculinizer* help turn a B chromosome into a sex-determining W?** A dispensable B chromosome might gain control of sex without acquiring any intact gene. In silkworms, a small RNA (piRNA) from the W chromosome silences the male-determining gene *Masculinizer* [16], and the diamondback moth’s W makes piRNAs from partial copies of that gene [17]. The dingy footman’s putative B carries some 54,000 fragments, and one short piece of *Masculinizer* yielding antisense piRNAs might feminize or kill males. Finding such a piece could show how a B becomes female-specific, a proposed origin of the lepidopteran W [18].
 2. **Were some stitched chromosomes built from a related species’ genome, broken down in a hybrid?** Some hybrids destroy one parent’s genome, yet its pieces might still cross the species barrier. Hybrid water frogs degrade that genome inside surviving germ cells [19], and a fungus gnat’s extra germline chromosomes probably arose through hybridization [20]. In a hybrid moth, similar destruction could leave a germ cell with fragments of every chromosome, like those on the dingy footman’s putative B chromosome. Tracing those fragments to another species could link short-fragment stitching to hybridization, a proposed origin of eukaryotic B chromosomes [2].
+
+### Block `refs`
 
 1. Valente et al. 2014, Molecular Biology and Evolution. “Origin and Evolution of B Chromosomes in the Cichlid Fish *Astatotilapia latifasciata* Based on Integrated Genomic Analyses.” Genome sequencing of *Astatotilapia latifasciata* with and without B chromosomes showed the B carried thousands of sequences duplicated from essentially every ancestral chromosome. [Link](https://doi.org/10.1093/molbev/msu148)
 2. Martis et al. 2012, Proceedings of the National Academy of Sciences. “Selfish supernumerary chromosome reveals its origin as a mosaic of host genome and organellar sequences.” Sequencing of sorted rye chromosomes showed B chromosomes were mosaics of several A-chromosome fragments (mainly 3R, 7R) plus organellar DNA, proposed to have arisen by recombination about 1.1–1.3 Mya. [Link](https://doi.org/10.1073/pnas.1204237109)
@@ -98,21 +114,21 @@ DNA fragments joined in the genomes of five moth species share an end motif, as 
 19. Chmielewska et al. 2018, Scientific Reports. “The programmed DNA elimination and formation of micronuclei in germ line cells of the natural hybridogenetic water frog Pelophylax esculentus.” In the hybrid frog *Pelophylax esculentus*, which eliminates one parental genome, germline cells formed micronuclei that were degraded by autophagy without apoptotic cell death. [Link](https://doi.org/10.1038/s41598-018-26168-z)
 20. Hodson et al. 2022, PLoS Biology. “Gene-rich germline-restricted chromosomes in black-winged fungus gnats evolved through hybridization.” In the fungus gnat *Bradysia coprophila*, genes on germline-restricted chromosomes matched another fly family better than they matched the gnat’s own family, suggesting that these chromosomes probably arose through hybridization. [Link](https://doi.org/10.1371/journal.pbio.3001559)
 
-### Dingy footman genome
+### Block `dat1`: Dingy footman genome
 
 *Eilema griseolum* genome build with putative B chromosome B1, and the alternate haplotype of the same animal
 
 - [GCA_963662185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963662185.1/)
 - [GCA_963662095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963662095.1/)
 
-### Footman raw reads
+### Block `dat2`: Footman raw reads
 
 Raw reads of the genome animal and a second, female *Eilema griseolum*
 
 - [ERR11867197](https://www.ebi.ac.uk/ena/browser/view/ERR11867197)
 - [ERR11872544](https://www.ebi.ac.uk/ena/browser/view/ERR11872544)
 
-### Carrier genome builds
+### Block `dat3`: Carrier genome builds
 
 Public Lepidoptera genome builds carrying stitched stretches
 
@@ -143,7 +159,7 @@ Public Lepidoptera genome builds carrying stitched stretches
 - [GCA_965113115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965113115.1/)
 - [GCA_923060345.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_923060345.2/)
 
-### Second-animal runs
+### Block `dat4`: Second-animal runs
 
 Public raw reads of other animals of carrier species
 
@@ -163,16 +179,16 @@ Public raw reads of other animals of carrier species
 - [ERR12083122](https://www.ebi.ac.uk/ena/browser/view/ERR12083122)
 - [SRR25618724](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25618724)
 
-### Fresh abdomen reads
+### Block `dat5`: Fresh abdomen reads
 
 Short-DNA long reads of one fresh *Xestia triangulum* abdomen
 
 - [ERR17229034](https://www.ebi.ac.uk/ena/browser/view/ERR17229034)
 
-### Hornworm tissue expression
+### Block `dat6`: Hornworm tissue expression
 
 *Manduca sexta* gene expression across tissues and stages
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 We thank the Darwin Tree of Life Project, Project Psyche and the Wellcome Sanger Institute Tree of Life Programme for genome assemblies and reads.

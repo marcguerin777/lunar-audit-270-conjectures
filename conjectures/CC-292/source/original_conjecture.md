@@ -1,20 +1,33 @@
-# CC-292: Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan
+# Original Conjecture CC-292 — Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan
 
-- Official URL: https://conjectures.claude.com/genome-gazing/292
-- Catalog version: 2 (2026-12-17T16:21:56Z)
-- Official content_sha256: b2376a325bd4fbe8a3f6311ce86603865862162184839cefe5777eba1fa58892
+- **Official URL**: https://conjectures.claude.com/c/292
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:56Z
+- **Content SHA-256**: `b2376a325bd4fbe8a3f6311ce86603865862162184839cefe5777eba1fa58892`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 39631 bytes | SHA-256 `5fc554327a9652f87519fc898260402985049d91f29ccbde087c70ac99e187f4` | https://conjectures.claude.com/data/c/292/v2/files/5fc554327a9652f87519fc898260402985049d91f29ccbde087c70ac99e187f4-39631/figure.svg
+- `figures/ev-source-chart.svg` | HTTP 200 | 29909 bytes | SHA-256 `870d289ce22ce73cc04dab10f265661023d835d80acb8f682e793f26c59c689e` | https://conjectures.claude.com/data/c/292/v2/files/870d289ce22ce73cc04dab10f265661023d835d80acb8f682e793f26c59c689e-29909/figures/ev-source-chart.svg
+- `share.png` | HTTP 200 | 40671 bytes | SHA-256 `a358e3505511167f5ecd42a12e7640fece31bf7301a809b5996a15d68bc5a641` | https://conjectures.claude.com/data/c/292/v2/files/a358e3505511167f5ecd42a12e7640fece31bf7301a809b5996a15d68bc5a641-40671/share.png
+- `figures/ev-genetics-chart.svg` | HTTP 200 | 30957 bytes | SHA-256 `c51b9f8a7fd1b5ad46a1d33d416ac4dc63466614116143960b283dd30d470d47` | https://conjectures.claude.com/data/c/292/v2/files/c51b9f8a7fd1b5ad46a1d33d416ac4dc63466614116143960b283dd30d470d47-30957/figures/ev-genetics-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Human blood contains 6-bromotryptophan, yet no human enzyme is known to brominate tryptophan selectively. Bromination in the body is instead attributed to peroxidases, which act unselectively through hypobromous acid. If the conjecture is correct, the protein ERFAD would provide a second route, using a flavin cofactor to brominate one specific carbon of tryptophan. This route could account for both the blood metabolite and brominated peptides such as bovine neuropeptide B. Humans would thus have a type of halogenating enzyme known mostly from microbes.
 
+### Block `sum`
+
 ERFAD is a flavoprotein of the endoplasmic reticulum (ER), where it assists in protein degradation [1]. Its natural reaction is unknown, but a sponge homolog brominates pyrroles [2] and a more distant bacterial homolog brominates a tryptophan residue [3]. Published human genetic data link ERFAD itself to 6-bromotryptophan, a metabolite whose low serum levels predict the progression of chronic kidney disease [4]. Among 4,709 German patients with this disease, plasma 6-bromotryptophan was 0.77 standard deviations lower in carriers of rare protein-altering ERFAD variants than in noncarriers [5]. In Finnish men, lower levels were also associated with three missense variants in ERp90 [6], a binding partner of ERFAD [1]. Moreover, in reanalyzed bulk RNA-seq of a sea snail that makes a brominated dye, transcripts for both proteins were strongly enriched in the dye gland. Homology, genetics, and expression together suggest that ERFAD may brominate tryptophan and be a source of the 6-bromotryptophan in human blood (Fig. 1).
+
+### Block `fig`
 
 ![Three aligned reactions show sponge OroF brominating a pyrrole, bacterial DarH brominating a tryptophan residue at carbon 5 and, by a dashed arrow, human ERFAD possibly making the 6-bromotryptophan of blood, with bar charts showing lower plasma 6-bromotryptophan in carriers of ERFAD or ERp90 variants and strong enrichment of both RNAs in a sea snail's dye gland.](figure.svg)
 
 The human flavoprotein ERFAD may brominate tryptophan and be a source of blood 6-bromotryptophan. (a) Two ERFAD homologs, sponge OroF and bacterial DarH, catalyze observed brominations (solid arrows). Their amino acid identity to ERFAD over aligned positions is about 48–50% and 32%, respectively. ERFAD, shown with its binding partner ERp90, is proposed to brominate tryptophan at carbon 6, but this reaction is untested (dashed). (b) Among 4,709 patients with chronic kidney disease, plasma 6-bromotryptophan is 0.77 standard deviations (SD) lower in carriers of rare protein-altering ERFAD variants than in noncarriers. Among 6,136 Finnish men, three ERp90 missense variants are associated with levels 0.51, 1.05, and 1.18 SD lower per allele. Noncarriers, who lack the respective variants, define zero. (c) In the sea snail *Dicathais orbita*, ERFAD and ERp90 RNAs are enriched about 300-fold and 200-fold, respectively, in the gland that makes brominated dye precursors (n = 6 samples). ERFAD levels are normalized to ten other endoplasmic reticulum (ER) genes, and ERp90 read pairs, counted in raw reads, are normalized to ER genes. Both measures are shown relative to those in the snail’s other organs, which are set to 1.
 
-### Published human genetic data link protein-altering variants in either ERFAD or its binding partner ERp90 to lower blood levels of 6-bromotryptophan.
+### Block `ev-genetics`: Published human genetic data link protein-altering variants in either ERFAD or its binding partner ERp90 to lower blood levels of 6-bromotryptophan.
 
 In a study of 4,709 German patients with chronic kidney disease, rare variants in *FOXRED2*, the gene for ERFAD, were pooled in a burden test [5]. Plasma 6-bromotryptophan was 0.77 standard deviations (SD) lower in carriers than in noncarriers (*P* = 1 × 10⁻¹⁶; Figs. 1b, 2). The association persisted when the most significant variant, Ile336Met, was excluded, and this variant was separately associated with lower levels in Finnish men [6]. In one of two studies of Duroc pigs, a region containing *FOXRED2* was likewise linked to the metabolite [7]. Both human cohorts also implicated *TXNDC16*, the gene for ERp90. Three missense variants in this gene were associated with 6-bromotryptophan levels 0.51–1.18 SD lower per allele in the Finnish men [6] (Figs. 1b, 2). In the German patients, the burden test of rare *TXNDC16* variants was not significant, but fine-mapping linked two commoner missense variants to lower levels [8]. By contrast, a new scan of common variants detected no genome-wide significant association at the genes for peroxidasin and other peroxidases, the enzymes usually credited with bromination. Similarly, heterozygous loss of eosinophil peroxidase did not lower 6-bromotryptophan, and heterozygous loss of myeloperoxidase lowered it by at most 5%, although four alleles that lower myeloperoxidase were together associated with slightly less 6-bromotryptophan (−0.06 SD, *P* = 0.005, nearly all from two of them; Fig. 2). Overall, these data suggest that the blood level depends on both ERFAD and its partner.
 
@@ -29,7 +42,7 @@ Protein-altering variants in ERFAD or its binding partner ERp90 are linked to lo
 - **Method** Results for single variants and for the burden of 28 *FOXRED2* variants were taken from the published tables. Custom programs combined the four human GWAS (up to about 21,700 people) by fixed-effect meta-analysis, using the three non-German cohorts for the Val177Ile effect (−0.32 SD, up to half of which could reflect linkage to Ile336Met). Each peroxidase gene was ranked among size-matched genes by its strongest association within 100 kb (allele frequency at least 0.1%), and two loss-of-function alleles were pooled for eosinophil peroxidase. The scan of 42 ER redox and degradation genes was preset for all four GWAS, although the Finnish cohort was omitted from its main analysis. The control loci were *ACY3*, *SLC17A1*, *SLC6A19*, and *NAT8*.
 - **Outputs** For each variant or burden test, an effect size (SD) with its standard error, *P* value, and allele count. For the scans, *P* values for each gene and for the ER gene set.
 
-### Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases, suggesting a reaction that could explain the genetic associations.
+### Block `ev-relatives`: Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases, suggesting a reaction that could explain the genetic associations.
 
 OroF, from the sponge *Axinella corrugata*, uses FAD, NADPH, and bromide to brominate pyrroles [2]. DarH, from the bacterium *Pseudoalteromonas luteoviolacea*, acts instead on a tryptophan residue in the cyclic peptide darobactin, slowly brominating the residue at carbon 5 [3]. In new pairwise alignments, ERFAD was closer to OroF (about 48–50% amino acid identity) than to DarH (32% over 499 residues; Fig. 1a). The original studies reported 43% identity for OroF [2], which corresponds to the same matches counted over all 684 residues of ERFAD, and 22% over 128 residues for DarH [3]. Neither study proposed that the human protein is a halogenase. Yet bromination of tryptophan at carbon 6 has a precedent in mammals, because an unknown enzyme brominates this position in the N-terminal tryptophan of bovine neuropeptide B [9]. Combined with the genetic link to 6-bromotryptophan, the homology makes ERFAD a candidate for brominating tryptophan at this same carbon (Fig. 1a).
 
@@ -40,7 +53,7 @@ OroF, from the sponge *Axinella corrugata*, uses FAD, NADPH, and bromide to brom
 - **Method** Each homolog was aligned pairwise with ERFAD, and the resulting amino acid identity was compared with the published value. Substrates, cofactors, and assay conditions were compiled from the original reports.
 - **Outputs** Substrate, halide, product, and cofactors of each homolog, and its sequence identity to ERFAD.
 
-### Bulk RNA-seq of a sea snail shows that transcripts for both ERFAD and ERp90 are strongly enriched in a gland that makes brominated dye precursors.
+### Block `ev-snail`: Bulk RNA-seq of a sea snail shows that transcripts for both ERFAD and ERp90 are strongly enriched in a gland that makes brominated dye precursors.
 
 Public reads from one study were reanalyzed to compare the organs of *Dicathais orbita*, a snail that makes a brominated purple dye. The snail’s *FOXRED2* homolog encodes a protein 52% identical to human ERFAD. In six dye gland samples, *FOXRED2* RNA was about as abundant as RNA from reference genes (ratio 0.54–1.9), whereas in four other organs the ratio was at most 0.007 (the egg capsule gland, which also contains dye precursors, had an intermediate level). This difference did not simply reflect higher expression of ER genes in general, because *FOXRED2* RNA was enriched about 300-fold in the dye gland over other organs even after normalization to ten other ER genes (Fig. 1c). RNA from *TXNDC16*, the gene for ERp90, was predicted to follow the same pattern and was indeed enriched about 200-fold (116- to 275-fold across normalizations of whole raw reads, with 15,053 read pairs in the dye gland and 31 in seven other samples). By contrast, the corresponding gland of abalone, which lacks the dye, did not show this enrichment in the one sample examined. Homologs of two genes linked to 6-bromotryptophan in humans are thus expressed together at a site of bromination.
 
@@ -51,7 +64,7 @@ Public reads from one study were reanalyzed to compare the organs of *Dicathais 
 - **Method** A custom program computed read depth over the *FOXRED2* and *TXNDC16* transcripts. Depth in the assemblies was normalized to ten other ER genes and compared among organs, and *FOXRED2* levels were checked separately in raw reads against five reference genes; *TXNDC16* read pairs were counted in whole raw reads. The prediction for *TXNDC16* was based on the *FOXRED2* result and specified before *TXNDC16* was measured.
 - **Outputs** For each organ, the normalized levels of *FOXRED2* and *TXNDC16* RNA and their fold enrichment.
 
-### Metabolomic data from one mouse study show that bromotryptophan persists without gut microbes, as expected of a host product, but human data are inconclusive.
+### Block `ev-source`: Metabolomic data from one mouse study show that bromotryptophan persists without gut microbes, as expected of a host product, but human data are inconclusive.
 
 Because gut microbes rather than ERFAD could be the source of bromotryptophan, serum data from germ-free and conventional mice were reanalyzed. The germ-free mice had about 7,000-fold less of the microbial metabolite indoxyl sulfate, yet the two groups had similar levels of bromotryptophan (ratio 1.06, 95% CI 0.67–1.85; Fig. 3). In humans, by contrast, a reanalyzed study of children with autism could not test a microbial source, because their treatment with vancomycin and a bowel cleanse was expected to halve microbial markers but did not (Fig. 3). In another study, of 8,583 Swedes, gut microbial species explained only 2.3% of the variance in blood 6-bromotryptophan. This share was below the median of 12.5% for 38 compounds presumed to be microbe-dependent but within their range, as four of these compounds had even lower shares. The results thus argue against a gut microbial source in the mice studied but do not exclude one in humans.
 
@@ -66,12 +79,14 @@ Bromotryptophan persisted without gut microbes in one mouse study, but human dat
 - **Method** Published tables were searched by compound name. Custom programs compared each child’s levels with baseline as log ratios with paired confidence intervals, and host metabolites served as negative controls. A preset criterion for microbial depletion required two microbial markers to halve (*P* < 0.01). The variance explained by gut species and the responses to diet were compared across metabolites.
 - **Outputs** Ratio, 95% confidence interval, and *P* value for each metabolite and comparison, and the number of mice in each group with detectable bromotryptophan.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the human flavoprotein ERFAD brominates tryptophan…*
 
 1. **Does ERFAD commit some misfolded proteins to degradation by brominating their exposed tryptophans?** Cells must decide which proteins will never fold, and bromination could be an unrecognized way to make that decision final. In the endoplasmic reticulum of budding yeast, attaching mannose terminates failed folding attempts [14]. Human ERFAD helps clear certain misfolded proteins [15] from the same compartment and might likewise hinder refolding by adding a bulky bromine to tryptophans exposed by misfolding. Such a mark could explain ERFAD’s role in degradation and identify blood 6-bromotryptophan as a remnant of discarded proteins.
 2. **Does ERFAD brominate some secreted peptides that, like neuropeptide B, begin with tryptophan?** Because peptide hormones pass through the endoplasmic reticulum, bromination there could be a recurring but overlooked modification in mammals. Some bacterial halogenases of free tryptophan can also modify certain peptides ending in tryptophan [16]. Bovine neuropeptide B is instead brominated on its N-terminal tryptophan [17], so one feature ERFAD might recognize is the amino group that this residue shares with free tryptophan. That preference could reveal new brominated hormones in a subset of precursors whose signal peptide is cut just before a tryptophan.
+
+### Block `refs`
 
 1. Riemer et al. 2011, PLoS ONE. “Identification of the PDI-Family Member ERp90 as an Interaction Partner of ERFAD.” ERp90, a soluble ER PDI-family glycoprotein lacking CXXC motifs, co-immunoprecipitated with the FAD-binding ERAD flavoprotein ERFAD, proposed as a redox enzyme, likely directly. [Link](https://doi.org/10.1371/journal.pone.0017037)
 2. Kim et al. 2026, Journal of the American Chemical Society. “An Alkaloid Biosynthetic Gene Bundle in Animals.” A bundled *oro* gene cluster, present in all six oroidin-producing sponge species examined, was found; five Oro proteins were biochemically validated for pyrrole-imidazole alkaloid biosynthesis. [Link](https://doi.org/10.1021/jacs.5c18350)
@@ -91,7 +106,7 @@ Bromotryptophan persisted without gut microbes in one mouse study, but human dat
 16. Sana et al. 2022, Biomolecules. “Halogenation of Peptides and Proteins Using Engineered Tryptophan Halogenase Enzymes.” Selected bacterial tryptophan halogenases, known to act on the free amino acid, chlorinated and brominated peptides in vitro, preferring a C-terminal motif that ends in tryptophan. [Link](https://doi.org/10.3390/biom12121841)
 17. Fujii et al. 2002, Journal of Biological Chemistry. “Identification of a Neuropeptide Modified with Bromine as an Endogenous Ligand for GPR7.” Neuropeptide B purified from bovine hypothalamus was brominated at carbon 6 of its N-terminal tryptophan, although bromination did not influence receptor binding in vitro. [Link](https://doi.org/10.1074/jbc.m205883200)
 
-### Scherer 2025 supplementary tables
+### Block `dat1`: Scherer 2025 supplementary tables
 
 *FOXRED2* rare-variant burden and single-variant rows, 4,709 German kidney patients
 
@@ -99,7 +114,7 @@ Bromotryptophan persisted without gut microbes in one mouse study, but human dat
 - [rs9610522](https://www.ncbi.nlm.nih.gov/snp/rs9610522)
 - [rs146532334](https://www.ncbi.nlm.nih.gov/snp/rs146532334)
 
-### Yin 2022 supplementary data
+### Block `dat2`: Yin 2022 supplementary data
 
 *FOXRED2* and *TXNDC16* association rows in 6,136 Finnish men
 
@@ -108,7 +123,7 @@ Bromotryptophan persisted without gut microbes in one mouse study, but human dat
 - [rs61744423](https://www.ncbi.nlm.nih.gov/snp/rs61744423)
 - [rs141268117](https://www.ncbi.nlm.nih.gov/snp/rs141268117)
 
-### GWAS Catalog summary statistics
+### Block `dat3`: GWAS Catalog summary statistics
 
 Full genome-wide results for blood 6-bromotryptophan in three cohorts
 
@@ -116,19 +131,19 @@ Full genome-wide results for blood 6-bromotryptophan in three cohorts
 - [GCST90264725](https://www.ebi.ac.uk/gwas/studies/GCST90264725)
 - [GCST90616200](https://www.ebi.ac.uk/gwas/studies/GCST90616200)
 
-### Germ-free mouse serum
+### Block `dat4`: Germ-free mouse serum
 
 Mass spectra of serum from germ-free and conventional mice
 
 - [MSV000090974](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000090974)
 
-### Purple snail RNA runs
+### Block `dat5`: Purple snail RNA runs
 
 RNA sequencing of *Dicathais orbita* dye gland and other organs
 
 - [PRJEB12262](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB12262)
 
-### Protein and family records
+### Block `dat6`: Protein and family records
 
 Human ERFAD, human ERp90, bacterial DarH, and the domain family shared by ERFAD and DarH
 

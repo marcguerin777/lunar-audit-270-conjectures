@@ -1,20 +1,34 @@
-# CC-165: Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs
+# Original Conjecture CC-165 — Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs
 
-- Official URL: https://conjectures.claude.com/genome-gazing/165
-- Catalog version: 1 (2026-12-17T16:20:37Z)
-- Official content_sha256: 80ee1cf87dd45b341ee2dc00630970f5ecdffece8d418e4a789fe5c4ce28c5d5
+- **Official URL**: https://conjectures.claude.com/c/165
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:37Z
+- **Content SHA-256**: `80ee1cf87dd45b341ee2dc00630970f5ecdffece8d418e4a789fe5c4ce28c5d5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-reads-chart.svg` | HTTP 200 | 33671 bytes | SHA-256 `466c35251705f47f85261fd274fff595c39ab80209b785bd7a4285d2f46b2871` | https://conjectures.claude.com/data/c/165/v1/files/466c35251705f47f85261fd274fff595c39ab80209b785bd7a4285d2f46b2871-33671/figures/ev-reads-chart.svg
+- `figures/ev-bodies-chart.svg` | HTTP 200 | 29313 bytes | SHA-256 `7aa6c954a2e335380c24dcc9edc264ce175cef7aac0fa43f5d0dad4815c80df5` | https://conjectures.claude.com/data/c/165/v1/files/7aa6c954a2e335380c24dcc9edc264ce175cef7aac0fa43f5d0dad4815c80df5-29313/figures/ev-bodies-chart.svg
+- `share.png` | HTTP 200 | 45624 bytes | SHA-256 `809f5a146605127ab7e5a23de1db4dadb825a82b646583a4ef1fd7f60daf79c7` | https://conjectures.claude.com/data/c/165/v1/files/809f5a146605127ab7e5a23de1db4dadb825a82b646583a4ef1fd7f60daf79c7-45624/share.png
+- `figures/ev-layout-chart.svg` | HTTP 200 | 27563 bytes | SHA-256 `9fa28368bdd36f6f2d0ed653b295d97237895bbe22030142c82bcaa5bdc3d408` | https://conjectures.claude.com/data/c/165/v1/files/9fa28368bdd36f6f2d0ed653b295d97237895bbe22030142c82bcaa5bdc3d408-27563/figures/ev-layout-chart.svg
+- `figure.svg` | HTTP 200 | 58470 bytes | SHA-256 `a88a0fca040b36efbde1ccd7cad0dfdf75785580fb33e79ceff2db8cc611fce4` | https://conjectures.claude.com/data/c/165/v1/files/a88a0fca040b36efbde1ccd7cad0dfdf75785580fb33e79ceff2db8cc611fce4-58470/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A tRNA that carries the wrong amino acid for its anticodon introduces errors into proteins. Some soil bacteria naturally encode such mistranslating tRNAs, which can be lethal when expressed in *Escherichia coli*. If the conjecture is correct, many similar RNAs would be silenced in their native hosts by a small antisense RNA that is encoded just downstream and pairs with their anticodon arm. A cell could therefore harbor a mistranslating tRNA and still make accurate proteins.
 
+### Block `sum`
+
 Relatives of mistranslating tRNAs have been tentatively linked to toxin–antitoxin systems [1][2], some of which use a base-pairing RNA as the antitoxin [3][4]. RNAs complementary to tRNAs also occur naturally [5][6][7][8], and an RNA engineered to pair with an anticodon loop can inhibit its target tRNA [9]. A search of 198,656 genomes now reveals 1,458 tRNA-like genes, mostly in Acidobacteriota, each followed by an antisense sequence that is complementary to the gene’s own anticodon arm and lies between a predicted promoter and a terminator. In long-read RNA-seq from one soil study, most antisense RNA molecules (78 of 103) begin just after this promoter, as expected for separate transcripts. The tRNA-like genes themselves usually encode RNAs that, unlike ordinary tRNAs, are predicted to carry the wrong amino acid. The antisense RNAs may silence these tRNA-like RNAs by pairing with their anticodon arm, thereby protecting the bacteria from mistranslation (Fig. 1a).
+
+### Block `fig`
 
 ![An ordinary tRNA yields accurate protein, a tRNA-like RNA alone would insert the wrong amino acid, and an antisense RNA from the adjacent gene may cover its anticodon arm and keep protein accurate, above bars showing that antisense genes mostly match the anticodon arm and that most tRNA-like RNAs are predicted to carry the wrong amino acid.](figure.svg)
 
 Antisense RNAs may silence tRNA-like RNAs predicted to cause mistranslation. (a) Unlike an ordinary tRNA (left), a tRNA-like RNA would insert the wrong amino acid into proteins (middle) unless an antisense RNA encoded downstream pairs with its anticodon arm (right). The 1,458 loci are mostly in Acidobacteriota. Separate antisense RNAs were detected in one soil study. Solid lines mark observed features, and dashed lines mark proposed or predicted ones, including the promoter (bent arrow) and terminator (hairpin). (b) In 15,264 genomes, mostly from eight phyla, 629 predicted antisense genes are complementary to the anticodon arm and 9 to other tRNA parts, the control. A broader search found 1,416 and 722, respectively. (c) Isotype models, which classify tRNAs by amino acid, predict an amino acid that conflicts with the anticodon for 517 of 531 tRNA-like RNA genes (97%), compared with 146 of 1,310 ordinary tRNAs (11%), the control. Pairing, mistranslation, and silencing were not measured.
 
-### Genome sequences reveal 1,458 tRNA-like genes, mostly in Acidobacteriota, that are followed by a predicted antisense gene complementary to their anticodon arm.
+### Block `ev-layout`: Genome sequences reveal 1,458 tRNA-like genes, mostly in Acidobacteriota, that are followed by a predicted antisense gene complementary to their anticodon arm.
 
 In 198,656 genomes, the DNA downstream of each predicted tRNA gene was searched for a sequence complementary to that gene’s anticodon arm. Such an antisense sequence was counted as a complete gene if it lay between a predicted promoter and a terminator (Fig. 2a). Across 27 phyla, the predicted tRNA genes included 1,458 tRNA-like genes with such an antisense partner, 792 of them in Acidobacteriota and all but 47 in eight phyla. The complementarity was largely specific to each tRNA-like gene’s own anticodon arm. When part of the search was repeated to estimate chance matches, the original arms yielded 335 complete antisense genes in 1.41 million trials, whereas arms swapped in from other tRNAs yielded none in 8.25 million trials (Fig. 2b). Likewise, in a search of 15,264 genomes, nine-tenths of them from those eight phyla, 629 complete antisense genes matched the anticodon arm but only 9 matched other tRNA regions (Fig. 1b). The distribution of antisense sequences hints at their function: in a 4,011-genome scan, they followed 347 of 3,889 genes predicted to cause mistranslation but only 54 of 69,137 genes predicted to support accurate translation. Moreover, in the acidobacterium *Sulfotelmatobacter*, about 120 antisense genes but only 6 tRNA-like genes had no adjacent partner, as expected if tRNA-like genes are harmful unless silenced. This excess of solitary antisense genes, also seen outside the genus, fits a protective role like that of Sok antisense RNA, which represses the toxin gene *hok* [4].
 
@@ -29,7 +43,7 @@ Predicted antisense genes follow 1,458 tRNA-like genes. (a) Each antisense gene 
 - **Method** For each tRNA gene predicted by ARAGORN, custom programs searched for an exact antisense match of at least 11 nucleotides that covered tRNA positions 33–37 and began 15–200 nucleotides downstream. An antisense gene was counted as complete if sigma-70 promoter boxes preceded the match and a terminator followed within 95 nucleotides. Arms were swapped in one-sixth of the predictions, and each trial compared one arm with one downstream region. Mistranslation was predicted from a conflict between a gene’s identity determinants and its anticodon. Background matches were subtracted from the count of solitary antisense genes. The divergence of promoter boxes relative to flanking DNA was bootstrapped over 1,382 sequence clusters, and a ratio of at most one-half was expected under selection. This test and the threefold G-U test were specified in advance.
 - **Outputs** Loci with a complete antisense gene were counted per genome and phylum, and separately for original and swapped arms. The promoter divergence ratio was recorded for each phylum and comparison.
 
-### Gene sequences predict that most of the tRNA-like RNAs would be charged with the wrong amino acid for their anticodon.
+### Block `ev-bodies`: Gene sequences predict that most of the tRNA-like RNAs would be charged with the wrong amino acid for their anticodon.
 
 To test whether the tRNA-like RNAs could cause mistranslation, the amino acid that each would carry was predicted by two methods from its body, the sequence outside the anticodon. Isotype models, which classify tRNAs by amino acid, agreed with the anticodon in 1,164 of 1,310 ordinary tRNAs but in only 14 of 531 tRNA-like genes (Fig. 1c), fewer than the roughly 26 obtained by shuffling anticodons among these genes. Likewise, identity determinants, the nucleotides by which aminoacyl-tRNA synthetases recognize their tRNAs [10], agreed with the anticodon in only 16 of the 1,388 tRNA-like genes that could be assigned an amino acid, compared with 98–99% of ordinary alanine, leucine, and serine tRNAs (Fig. 3). This conflict between body and anticodon, reported earlier for some acidobacterial tRNAs encoded near toxin-antitoxin genes [1], recurred in newly deposited Acidobacteriota genomes, at all 59 loci with a complete antisense gene (Fig. 3). Besides having determinants for the wrong amino acid, the tRNA-like genes largely lacked those for the correct one. The arginine determinant A20, for example, is present in nearly all ordinary arginine tRNAs but in only 5 of 166 tRNA-like genes with arginine anticodons. Despite these anomalies, the acceptor and T stems were intact or nearly so in 818 of 856 tRNA-like genes, which argues against simple decay into pseudogenes.
 
@@ -44,7 +58,7 @@ Most tRNA-like RNAs are predicted to carry the wrong amino acid for their antico
 - **Method** Each body was assigned an amino acid from published identity determinants [10], including G3:U70 for alanine, A20 for arginine, and a long variable arm with A73 for leucine or with G73 for serine. Isotype models provided a separate assignment. Both assignments were compared with the anticodon, and ordinary tRNAs served as controls. The acceptor and T stems were counted as intact or nearly so if at least 11 of their 12 base pairs were retained. A standard anticodon arm required a paired stem, U33, and purine 37. GenBank genomes were searched for tRNAs with nhmmer and then for a downstream antisense sequence, and loci with a complete antisense gene were scored.
 - **Outputs** For each gene, the predicted amino acid was recorded and scored for agreement with the anticodon. Stem base pairs and conserved loop nucleotides were counted in tRNA-like genes and ordinary tRNAs.
 
-### Long-read RNA-seq from one soil study detects separate antisense RNAs, as well as tRNA-like RNAs that are mostly longer than mature tRNAs.
+### Block `ev-reads`: Long-read RNA-seq from one soil study detects separate antisense RNAs, as well as tRNA-like RNAs that are mostly longer than mature tRNAs.
 
 To determine whether the antisense gene is transcribed separately, RNA ends were mapped in a reanalysis of nanopore cDNA reads from a soil metatranscriptome. A short, separate RNA should begin just after the predicted promoter, whereas a read-through transcript should continue from the upstream tRNA-like gene. Of 103 antisense RNA molecules, 78 began at the predicted start site, and most of these came from the acidobacterium *Sulfotelmatobacter*. The starts peaked sharply at this site: in an overlapping count, 40 of 50 reads began there, compared with at most 1 read in any nearby control window (Fig. 4a). Some tRNA-like genes were also transcribed, and their RNAs were usually longer than a mature tRNA (Fig. 4b), as reported for a *Bacillus cereus* pseudo-tRNA [11]. Even so, the tRNA-like reads from *Sulfotelmatobacter* loci ended about 42 nucleotides before the antisense start site, a gap that argues against read-through as the source of the antisense RNAs at these loci.
 
@@ -59,7 +73,7 @@ Long-read RNA-seq from one soil study detects separate antisense RNAs and mostly
 - **Method** Transcription was predicted to start at the seventh nucleotide after the −10 promoter box, and the 78 starts lay within 2 nucleotides of this site. Excluding the 40 molecules that had served as search queries left 42 of 63 starting there. For the overlapping count, reads with an exact 24-nucleotide match to a locus were aligned locally (Biopython PairwiseAligner) and were kept if they were at least 85% identical over at least 40 nucleotides. Starts within 3 nucleotides of the site were compared with starts in control windows shifted by −40, −30, −20, +15, and +25 nucleotides. This test, which was specified in advance, required 20 or more fragments from three or more studies, with at least 30% starting at the site. The decisions to treat the single study as support and to examine the second soil were made post hoc.
 - **Outputs** The strand, start, and end of each read were recorded relative to the predicted start site and terminator, along with the number of reads from each distinct RNA. The 3′ end of each tRNA-like molecule was scored as mature, extended, or neither.
 
-### Cyanophage genomes contain the same kind of antisense gene, in this case complementary to the anticodon arm of a functional host tRNA.
+### Block `ev-phages`: Cyanophage genomes contain the same kind of antisense gene, in this case complementary to the anticodon arm of a functional host tRNA.
 
 About 10.7 million viral contigs were searched for genes antisense to the tRNAs of *Synechococcus*, a host of cyanophages. The search required the same arrangement as in bacteria: a promoter, a sequence complementary to the anticodon arm, and a terminator. A cyanophage gene antisense to tRNA-Val met these criteria in 291 related genomic contexts, compared with at most 5 contexts for decoy arms, the control for chance matches. In RNA-seq data from one infection, chimeric reads, which can arise when two paired RNAs are ligated together, gave indirect evidence that the RNA from this gene contacts tRNA-Val. Of the five RNAs ligated to the antisense RNA, four were halves of tRNA-Val, even though this tRNA supplied only 3% of all tRNA ligation junctions. Beyond this example, a separate search with different criteria found 34 similar arrangements in phage and plasmid collections, compared with 12 in each of two controls. Together, these findings suggest that genes antisense to anticodon arms are not confined to the bacterial tRNA-like loci.
 
@@ -70,12 +84,14 @@ About 10.7 million viral contigs were searched for genes antisense to the tRNAs 
 - **Method** A viral sequence was counted as an antisense gene if it lay between a promoter and a terminator and was complementary to at least 15 nucleotides of a host or decoy anticodon arm. RNAs ligated to the antisense RNA were identified in chimeric reads, and the share of tRNA-Val among them was compared with its share of all tRNA junctions. Transcription initiation was assessed from RNA 5′ ends enriched by tobacco acid pyrophosphatase.
 - **Outputs** Genomic contexts were counted per host or decoy arm, and junctions were counted per ligated RNA.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If bacterial antisense RNAs silence tRNA-like RNAs that would otherwise cause mistranslation…*
 
 1. **Does phage infection free the tRNA-like RNAs and turn mistranslation against the virus?** Viruses rely on their host to translate accurately, so errors made on demand could be a defense. *Escherichia coli* engineered to read two serine codons as leucine resists viruses by mistranslating their proteins [12]. Because phages can deplete a bacterial RNA antitoxin by halting host transcription [13], infection might likewise remove the antisense RNAs, freeing stored tRNA-like RNAs just when most new proteins are viral. An answer could reveal natural immune systems that corrupt translation instead of stopping it.
 2. **Does escape from solitary antisense genes drive the tRNA-like RNAs to misread new codons?** Conflict between selfish genes could generate new ways to misread the genetic code. If tRNA–antisense pairs spread as toxin–antitoxin systems, the observed solitary antisense genes might disarm incoming pairs, much as a chromosomal *Erwinia* system protects against its plasmid counterpart [14]. Because the antisense RNA covers the anticodon, a pair could escape by changing that triplet in both genes and still work: yeast serine tRNAs mistranslate with several engineered anticodons [15]. Finding such escapes might explain how mistranslating tRNAs diversify without benefiting cells.
+
+### Block `refs`
 
 1. Mukai et al. 2016, Nucleic Acids Research. “Transfer RNAs with novel cloverleaf structures.” Identified 8/4 and 9/3 tRNAs, proposed as suppressors or regulatory RNAs in Acidobacteria, that inserted serine, alanine, or cysteine at stop and sense codons in *Escherichia coli*. [Link](https://doi.org/10.1093/nar/gkw898)
 2. Krahn et al. 2020, Frontiers in Microbiology. “Naturally Occurring tRNAs With Non-canonical Structures.” Reviewed allo-tRNAs, noting that the abundant UAU group did not function in translation in *E. coli* and was hypothesized to be associated with transposons or toxin-antitoxin systems. The review also noted polycistronic allo-tRNA transcripts in soil. [Link](https://doi.org/10.3389/fmicb.2020.596914)
@@ -93,7 +109,7 @@ About 10.7 million viral contigs were searched for genes antisense to the tRNAs 
 14. Bast et al. 2008, Journal of Bacteriology. “Chromosomal Toxin-Antitoxin Systems May Act as Antiaddiction Modules.” The chromosomal *ccd* system of *Erwinia chrysanthemi* protected cells from killing by its plasmid homolog, and such protection was proposed to select for plasmid toxins that escape recognition. [Link](https://doi.org/10.1128/jb.00357-08)
 15. Zimmerman et al. 2018, Nucleic Acids Research. “Conditional accumulation of toxic tRNAs to cause amino acid misincorporation.” In *Saccharomyces cerevisiae*, mass spectrometry identified hundreds of peptides with the expected serine substitutions for five of six serine tRNAs with engineered anticodons. [Link](https://doi.org/10.1093/nar/gky623)
 
-### Soil long-read metatranscriptome
+### Block `dat1`: Soil long-read metatranscriptome
 
 Nanopore cDNA reads of soil RNA from a comparison of extraction kits
 
@@ -103,17 +119,17 @@ Nanopore cDNA reads of soil RNA from a comparison of extraction kits
 - [SRR28223360](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28223360)
 - [SRR28223363](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28223363)
 
-### Second soil RNA study
+### Block `dat2`: Second soil RNA study
 
 Soil RNA reads showing tRNA-like precursors of two element families
 
 - [SRP058431](https://www.ncbi.nlm.nih.gov/sra/?term=SRP058431)
 
-### GTDB release 232
+### Block `dat3`: GTDB release 232
 
 Representative bacterial and archaeal genomes used for a second element count
 
-### Example carrier genomes
+### Block `dat4`: Example carrier genomes
 
 *Sulfotelmatobacter*, *Silvibacterium bohemicum*, *Anaerolinea thermophila*, and Palsa-744 genomes carrying complete or partial elements
 
@@ -123,7 +139,7 @@ Representative bacterial and archaeal genomes used for a second element count
 - [GCF_000199675.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000199675.1/)
 - [GCA_963695305.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963695305.1/)
 
-### Other RNA libraries
+### Block `dat5`: Other RNA libraries
 
 Wetland, peat, permafrost, and soil RNA libraries examined as possible replicates
 
@@ -134,6 +150,6 @@ Wetland, peat, permafrost, and soil RNA libraries examined as possible replicate
 - [ERP136567](https://www.ncbi.nlm.nih.gov/sra/?term=ERP136567)
 - [SRP505385](https://www.ncbi.nlm.nih.gov/sra/?term=SRP505385)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

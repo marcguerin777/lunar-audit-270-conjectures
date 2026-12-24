@@ -1,20 +1,34 @@
-# CC-235: Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε
+# Original Conjecture CC-235 — Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε
 
-- Official URL: https://conjectures.claude.com/genome-gazing/235
-- Catalog version: 1 (2026-12-17T16:21:18Z)
-- Official content_sha256: 2be5c6954292e626bad24e7524383e9b231aa1e6d221e74be73110afd5019af5
+- **Official URL**: https://conjectures.claude.com/c/235
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:18Z
+- **Content SHA-256**: `2be5c6954292e626bad24e7524383e9b231aa1e6d221e74be73110afd5019af5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-rna-chart.svg` | HTTP 200 | 44647 bytes | SHA-256 `038604e1259c95f860f6334a0171c9cb873a0953cfbf57a2785588b76afdc9aa` | https://conjectures.claude.com/data/c/235/v1/files/038604e1259c95f860f6334a0171c9cb873a0953cfbf57a2785588b76afdc9aa-44647/figures/ev-rna-chart.svg
+- `share.png` | HTTP 200 | 37250 bytes | SHA-256 `100f2a3f0f3d4d9e869a989c86fc88907f4e180abe3f24cf8cbe2661475b8577` | https://conjectures.claude.com/data/c/235/v1/files/100f2a3f0f3d4d9e869a989c86fc88907f4e180abe3f24cf8cbe2661475b8577-37250/share.png
+- `figure.svg` | HTTP 200 | 79822 bytes | SHA-256 `154f48ecb287052b75b777544ecd195ac22ca0d3f8f02c885822d0e20f101bbb` | https://conjectures.claude.com/data/c/235/v1/files/154f48ecb287052b75b777544ecd195ac22ca0d3f8f02c885822d0e20f101bbb-79822/figure.svg
+- `figures/ev-labels-chart.svg` | HTTP 200 | 32361 bytes | SHA-256 `3a0c3040c51f7bb10a19477b39dad3607aba2aabed521eb01aba1cad4076b4ca` | https://conjectures.claude.com/data/c/235/v1/files/3a0c3040c51f7bb10a19477b39dad3607aba2aabed521eb01aba1cad4076b4ca-32361/figures/ev-labels-chart.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 32352 bytes | SHA-256 `7b08bf56adc5c00ebc2d6dc6b72b3256436a46ee6d566c22832d79aeed0743d1` | https://conjectures.claude.com/data/c/235/v1/files/7b08bf56adc5c00ebc2d6dc6b72b3256436a46ee6d566c22832d79aeed0743d1-32352/figures/ev-genomes-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Eukaryotes normally copy the leading DNA strand with polymerase epsilon and the lagging strand with polymerase delta. Polymerase epsilon is essential in yeast, but some parasitic microbes and symbiotic fungi have lost part or all of it. If the conjecture is correct, acariform mites, which include spider mites and dust mites, would be the first animals shown to lack its large subunit, and polymerase delta would copy both strands of their DNA. These mites would also need another way to activate the replicative helicase, so even the core machinery of animal DNA replication could be rewired by evolution.
 
+### Block `sum`
+
 POLE1, the large subunit of polymerase (Pol) ε, has a catalytic half and a noncatalytic half [1]. In yeast, Pol δ can serve as a slower substitute for the catalytic half, but the rest of Pol ε is still needed to activate the replicative helicase [2]. Genome assemblies and sequencing reads now show that the acariform mites examined lack a detectable copy of either half of *POLE1* (Fig. 1a). Although some samples contained *POLE1* sequences attributed to other organisms, no endogenous gene was found in any of 96 genomes or 202 RNA-seq runs (Fig. 1b). By contrast, 83 of 84 control runs from ticks, spiders, and other invertebrates contained at least a fragment of the catalytic half. The mites also lacked detectable endogenous transcripts for Dcc1, a partner of Pol ε, but they retained Pol δ. Acariform mites may thus replicate their DNA without POLE1, using Pol δ to copy both strands (Fig. 1a).
+
+### Block `fig`
 
 ![Genes and replication forks show POLE1 supplying Pol ε for the leading strand in other animals, while in acariform mites POLE1 is not found and a dashed Pol δ takes that strand, above bars showing POLE1 in nearly all control samples but no endogenous copy in 96 acariform genomes or 202 RNA-seq runs, and 8,584 spider mite reads for POLD1 against none for POLE1.](figure.svg)
 
 Acariform mites may replicate DNA without POLE1, the large subunit of polymerase (Pol) ε. (a) In other animals, such as ticks, Pol ε copies the leading strand and Pol δ the lagging strand, whereas in acariform mites, such as spider mites, Pol δ may copy both. Solid outlines mark observed features, and dashed outlines mark proposed or undetected ones. (b) Bars show the percentage of samples with *POLE1* (for control RNA-seq runs, its catalytic half). Among controls (ticks, spiders, and other nonacariform invertebrates), all 12 genomes contained the gene, and 83 of 84 RNA-seq runs contained at least part of its catalytic half. No endogenous copy was found in 96 acariform genomes or 202 runs. Some genomes and 25 runs did contain *POLE1* sequences, but those examined were attributed to other organisms. (c) Of 210.6 million RNA-seq reads from the spider mite *Tetranychus urticae*, 8,584 matched the Pol δ gene *POLD1* (control), but none matched *POLE1*.
 
-### Genome assemblies from both orders of acariform mites lack detectable endogenous *POLE1*, although they almost always contain other replication genes.
+### Block `ev-genomes`: Genome assemblies from both orders of acariform mites lack detectable endogenous *POLE1*, although they almost always contain other replication genes.
 
 No endogenous *POLE1* was found in any of 96 acariform assemblies, whereas all 12 chromosome-level assemblies of ticks, spiders, and a horseshoe crab encoded the full-length protein and its partner Dcc1. An earlier gene table also lacked *POLE1* for some of these acariform mites [3]. Some acariform assemblies did contain *POLE1* sequences, but those examined were attributed to parasites or other organisms on evidence such as closest homologs and read depth. An endogenous copy could still be hidden by random assembly gaps, in which case other replication genes should be missing too. However, in 21 acariform assemblies, these control genes almost always reached the chosen alignment-score threshold of 50 bits, whereas endogenous *POLE1* and *Dcc1* never did (Fig. 2). Alternatively, POLE1 could have diverged too far to be recognized, so its noncatalytic half and short C-terminal tail were sought with sequence profiles. These profiles recognized the noncatalytic half even in distantly related *Giardia* (52 bits) but gave only weak matches among the predicted proteins of 12 acariform species (11–31 bits). Likewise, the tail had possible matches, all judged foreign, in just 3 of 78 assemblies, whereas the similar tail of Pol α (a control) was found in 75 (Fig. 2). In the species tested, a full-length *POLE1* is therefore unlikely to be hidden by random gaps or divergence.
 
@@ -29,7 +43,7 @@ Acariform mite assemblies lack detectable endogenous *POLE1*, which encodes the 
 - **Method** Assemblies public by November 2026, including the *Tetranychus urticae* reference [6], were searched in six frames with MMseqs2 and DIAMOND blastx. The tail was sought in open reading frames of at least 25 codons with a HMMER profile built from 122 non-chelicerate eukaryotes, and a possible match required 22 bits. Forty assemblies were also searched with profiles for a lone noncatalytic half. Sources were inferred from closest homolog, read depth, recurrence, and codon usage. RefSeq’s *Dermatophagoides farinae* gene *PolE1*, which lies among gregarine-like genes, was counted as foreign, and the two mislabeled assemblies, which contain *POLE1*, were reassigned to a non-acariform predatory mite and a springtail. Detection at E ≤ 1e−10 with 50% query coverage was specified in advance, whereas the 50-bit threshold and the judgment that the marginal *T. urticae* match arose by chance were post hoc.
 - **Outputs** The best bit score and query coverage were recorded for each gene in each assembly. The likely source and the depth relative to *POLD1* and *POLA1* were recorded for each *POLE1* contig examined.
 
-### RNA-seq data from 76 acariform species, searched independently of any genome assembly, also lack detectable endogenous *POLE1* and *Dcc1*.
+### Block `ev-rna`: RNA-seq data from 76 acariform species, searched independently of any genome assembly, also lack detectable endogenous *POLE1* and *Dcc1*.
 
 Because genome assemblies can miss genes, *POLE1* was also sought in transcripts assembled without a reference genome. All 84 control runs from non-acariform mites, ticks, and other invertebrates contained at least part of the gene, and 83 contained part of its catalytic half. By contrast, only 25 of 202 acariform runs contained any *POLE1* sequence, all of it attributed to other organisms (Fig. 3). *Dcc1* followed a similar pattern, appearing in 71 control runs but in just two acariform runs, both of which contained sequence from a non-acariform predatory mite. Searches of raw reads from a dust mite and a spider mite did not identify endogenous *POLE1* either. In the spider mite, 8,584 reads matched the Pol δ gene, *POLD1*, but none matched *POLE1* (Fig. 1c) (two control mites, 424 compared with 63 and 241 compared with 75). These sequence searches could still miss a short, diverged remnant, so predicted structures of acariform proteins were also searched. This structure search was sensitive enough to recognize another polymerase subunit, POLD3, at about 20% sequence identity (in 4 of 12 protein sets). Yet the only part of POLE1 it found was a catalytic half, probably foreign, in one older dust mite protein set. The transcripts thus agree with the genome assemblies, and the structures weigh against a short remnant.
 
@@ -44,7 +58,7 @@ RNA-seq data from acariform mites, assembled without a reference genome, lack de
 - **Method** Translated contigs were searched with a custom program, mainly with human queries. Human POLE1 was split into its catalytic half (residues 1–1200), noncatalytic half (1201–2000), and tail (2001–2286), and hits required E ≤ 1e−5 and a 10-bit margin over POLD1, POLA1, and REV3L. A run was informative if it reached 50% coverage of POLD1, POLA1, and MCM2. Sources were inferred from closest homolog (UniRef100, NCBI NR), recurrence, and depth. Sensitivity was measured with 384 simulated tails and two control segments, the POLA1 tail and the POLD3 N terminus. Raw reads encoding at least two POLE1 7-mers were checked with BLASTX, and *POLD1* reads were counted by 7-mers. The three parts of POLE1 were compared with the AlphaFold DB models using Foldseek. The contig criteria were specified in advance, whereas the *Blomia* DNA depth comparison was exploratory.
 - **Outputs** Gene detection, query coverage, and raw-read counts were recorded for each run. Depth and likely source were recorded for each *POLE1* contig, and detection of simulated tails was recorded at each level of identity.
 
-### Unfiltered DNA sequencing runs from both acariform orders lack detectable endogenous *POLE1*, arguing against its removal during genome assembly or filtering.
+### Block `ev-dna`: Unfiltered DNA sequencing runs from both acariform orders lack detectable endogenous *POLE1*, arguing against its removal during genome assembly or filtering.
 
 Raw DNA reads were searched because they should retain a gene left out of an assembly. The catalytic half of an endogenous *POLE1* was found in all 11 controls (non-acariform mites, ticks, and other chelicerates) but not in any of 34 acariform species. In a separate search, unfiltered contigs from 70 of 156 acariform runs did contain *POLE1* sequences, but those examined were attributed to other organisms. An endogenous copy should be sequenced about as deeply as the mite’s Pol δ gene, *POLD1*, yet the 360 *POLE1* contigs typically reached only a small fraction of that depth (median *POLE1*-to-*POLD1* ratio, 0.0545). The strongest candidate, in the moss mite *Fuscozetes fuscipes*, approached the expected depth (ratio, 0.86) but looked foreign in other respects. It matched a fungus slightly better than any animal and lay among intronless open reading frames on a contig with elevated GC content. Moreover, the sample seems to contain a fungus, because 66 of 68 universal genes had a second, usually fungal, copy within twofold of this contig’s depth and within 0.06 of its GC fraction. Even the strongest candidate thus appears to come from another organism.
 
@@ -55,7 +69,7 @@ Raw DNA reads were searched because they should retain a gene left out of an ass
 - **Method** Contigs from at most four runs per species were searched with the same custom program, queries, and criteria as the RNA-seq contigs. Sources were inferred from closest homolog (10-bit margin), recurrence, GC content at third codon positions, and depth relative to *POLD1* and *POLA1*. Raw reads were matched to 9-residue peptides from non-mite proteins. Each species needed 30 *POLD1* reads, and *POLE1* reads counted as endogenous if they reached a quarter of the rate expected from controls, unless they were at least 70% identical to a non-mite organism. This analysis, which classified 32 species, was blinded, although its thresholds were set when the results of other analyses were known. The tests that classified the other two species (*Nothrus palustris* and *Platynothrus peltifer*), the depth comparison, and the *Fuscozetes* attribution were exploratory.
 - **Outputs** The *POLE1* contigs of each run were recorded with their depth and, for those examined, their likely source.
 
-### In TrEMBL protein annotations of 888 animal gene sets, only acariform mites lack endogenous POLE1 together with two of its partners.
+### Block `ev-labels`: In TrEMBL protein annotations of 888 animal gene sets, only acariform mites lack endogenous POLE1 together with two of its partners.
 
 Acariform gene sets were compared with those of other animals, because annotation gaps can mimic the true gene losses that occur in arthropods [7]. Only one of the seven acariform sets, from a dust mite, had POLE1 entries, and these were attributed to other organisms. All seven also lacked annotations for Dcc1 and Ctf8, two subunits of a clamp loader that binds Pol ε (Fig. 4). By contrast, POLE1 and Dcc1 were annotated in all 15 sets from the mites’ closest relatives, the other chelicerates. Individual gaps did occur among the 881 non-acariform sets, 4.8% of which lacked a POLE1 entry. However, none of the 881 lacked POLE1, Dcc1, and Ctf8 together (95% upper bound, 0.4% of sets; Fig. 4). The comparison therefore provides weak evidence against routine annotation gaps as the explanation for the acariform pattern.
 
@@ -70,12 +84,14 @@ Animal gene sets in TrEMBL are compared for annotations of POLE1, the large subu
 - **Method** A custom program scored the existing Pfam annotations of each gene set. A set was informative if six control replication proteins were all annotated (CDC45, Pol α, PCNA, MCM2, a GINS subunit and the primase large subunit). POLE1 was counted if either of two POLE1-specific domains (DUF1744 or POL2_thumb) was annotated, and Dcc1 and Ctf8 were counted by their family annotations.
 - **Outputs** The presence of each annotation was recorded for each gene set, and the sets lacking annotations singly or jointly were counted by taxonomic group.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If acariform mites replicate their genomes without POLE1, the large subunit of DNA polymerase ε…*
 
 1. **Has the leftover subunit POLE2 switched partners to tether polymerase δ to the replicative helicase?** A subunit that outlasts its enzyme can reveal how evolution rewires essential machinery. Most acariform species retain POLE1’s partner POLE2, whose yeast counterpart helps polymerase ε, but not δ, work with the helicase [8] in vitro. A newly evolved contact might let POLE2 couple polymerase δ to DNA unwinding, much as the archaeon *Thermococcus kodakarensis* tethers its own polymerase [9] through a helicase-binding subunit. An answer could show whether mites reinvented a dedicated leading-strand polymerase or kept POLE2 only to start replication.
 2. **Do these mites use polymerase δ to deliver old histones to both new DNA strands?** Changing how DNA is copied may also change how cells pass on epigenetic memory. In budding yeast, two polymerase ε subunits help supply the leading strand [10] with old, marked histones, whereas a polymerase δ subunit supplies the lagging strand [11]. Without POLE1, the leading-strand route would lose its usual anchor, risking uneven sharing of old histones, which can disrupt this memory [12] in helicase-mutant mammalian embryonic stem cells. Lacking the usual leading-strand polymerase, these mites could reveal whether histone delivery follows the polymerase or the strand.
+
+### Block `refs`
 
 1. Kazlauskas et al. 2020, Nucleic Acids Research. “Diversity and evolution of B-family DNA polymerases.” All *Entamoeba* and some microsporidia lacked PolEpsilon entirely or its inactive C-terminal half, and their PolAlpha C-terminal domains resembled PolEpsilon’s. [Link](https://doi.org/10.1093/nar/gkaa760)
 2. Yeeles et al. 2017, Molecular Cell. “How the Eukaryotic Replisome Achieves Rapid and Efficient DNA Replication.” In reconstituted yeast replisomes, Pol ε was required for CMG activation, and Pol δ-catalyzed leading-strand synthesis with Pol ε lacking its catalytic domain was over threefold slower. [Link](https://doi.org/10.1016/j.molcel.2016.11.017)
@@ -90,7 +106,7 @@ Animal gene sets in TrEMBL are compared for annotations of POLE1, the large subu
 11. Tian et al. 2024, Proceedings of the National Academy of Sciences. “DNA polymerase delta governs parental histone transfer to DNA replication lagging strand.” The polymerase δ subunit Pol32 bound histones and mediated their transfer to the lagging strand, and its deletion sent parental histones predominantly to the leading strand. [Link](https://doi.org/10.1073/pnas.2400610121)
 12. Wenger et al. 2023, Nature Genetics. “Symmetric inheritance of parental histones governs epigenome maintenance and embryonic stem cell identity.” In mammalian embryonic stem cells with mutant MCM2, asymmetric segregation of parental histones compromised the inheritance of histone modifications, and developmental competence was diminished. [Link](https://doi.org/10.1038/s41588-023-01476-x)
 
-### Acariform genome assemblies
+### Block `dat1`: Acariform genome assemblies
 
 Public genome assemblies of 36 of the 38 acariform mite species searched in six frames (all except *Sarcoptes scabiei* and *Dermatophagoides farinae*)
 
@@ -131,18 +147,18 @@ Public genome assemblies of 36 of the 38 acariform mite species searched in six 
 - [GCA_025170145.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025170145.1/)
 - [GCA_034698365.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_034698365.1/)
 
-### Control mite assemblies
+### Block `dat2`: Control mite assemblies
 
 *Galendromus occidentalis* genome and a phytoseiid genome filed under *Lepidoglyphus destructor*
 
 - [GCF_000255335.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000255335.2/)
 - [GCA_031001835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031001835.1/)
 
-### Logan run contigs
+### Block `dat3`: Logan run contigs
 
 Reference-free contigs of public SRA, ENA, and DDBJ RNA and DNA runs of mites and chelicerate controls
 
-### Raw read runs
+### Block `dat4`: Raw read runs
 
 RNA runs of *Tetranychus urticae*, *Dermatophagoides pteronyssinus*, and two parasitiform controls (20 million reads each)
 
@@ -153,11 +169,11 @@ RNA runs of *Tetranychus urticae*, *Dermatophagoides pteronyssinus*, and two par
 - [SRR29686341](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29686341)
 - [SRR28880402](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28880402)
 
-### AlphaFold DB acariform models
+### Block `dat5`: AlphaFold DB acariform models
 
 AlphaFold DB models of acariform proteins searched with Foldseek (129,866 models)
 
-### Named mite runs
+### Block `dat6`: Named mite runs
 
 Mite RNA and DNA runs containing other organisms’ *POLE1*, the *Blomia* tail, or open *Ctf8* hits, and comparison runs lacking them
 
@@ -179,7 +195,7 @@ Mite RNA and DNA runs containing other organisms’ *POLE1*, the *Blomia* tail, 
 - [SRR22764661](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764661)
 - [ERR15978952](https://www.ebi.ac.uk/ena/browser/view/ERR15978952)
 
-### Raw DNA read runs
+### Block `dat7`: Raw DNA read runs
 
 DNA runs filed under 35 acariform species (34 informative; SRR2175485, filed under *Halotydeus destructor* but from a *Bacillus* genome project, had no *POLD1* reads and was not counted) and 11 controls whose raw reads were counted, with the second samples of *Platynothrus peltifer* and *Nothrus palustris*
 
@@ -238,7 +254,7 @@ DNA runs filed under 35 acariform species (34 informative; SRR2175485, filed und
 - [SRR25621808](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25621808)
 - [ERR15978952](https://www.ebi.ac.uk/ena/browser/view/ERR15978952)
 
-### UniProt TrEMBL gene sets
+### Block `dat8`: UniProt TrEMBL gene sets
 
 Animal gene sets with Pfam annotations, including two foreign *D. pteronyssinus* POLE1 entries since removed from UniProt
 

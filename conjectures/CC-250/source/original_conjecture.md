@@ -1,20 +1,35 @@
-# CC-250: Collodarian radiolarians may use the reading frame to target inherited premature stop codons for RNA editing
+# Original Conjecture CC-250 — Collodarian radiolarians may use the reading frame to target inherited premature stop codons for RNA editing
 
-- Official URL: https://conjectures.claude.com/genome-gazing/250
-- Catalog version: 1 (2026-12-17T16:21:28Z)
-- Official content_sha256: 642eb3091c8fd60dee30219fa4e62ea43e75d853da4a996a791377237a2480e5
+- **Official URL**: https://conjectures.claude.com/c/250
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:28Z
+- **Content SHA-256**: `642eb3091c8fd60dee30219fa4e62ea43e75d853da4a996a791377237a2480e5`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-shift-chart.svg` | HTTP 200 | 40758 bytes | SHA-256 `162f90cfbb33b443882a704c54403ec9b1fbef69fda6147bd52439fddcbf8308` | https://conjectures.claude.com/data/c/250/v1/files/162f90cfbb33b443882a704c54403ec9b1fbef69fda6147bd52439fddcbf8308-40758/figures/ev-shift-chart.svg
+- `figures/ev-frame-chart.svg` | HTTP 200 | 54282 bytes | SHA-256 `48de549159efef5b846dbc603670f07908230e09b20d9d035603fc098c3772ca` | https://conjectures.claude.com/data/c/250/v1/files/48de549159efef5b846dbc603670f07908230e09b20d9d035603fc098c3772ca-54282/figures/ev-frame-chart.svg
+- `figure.svg` | HTTP 200 | 47236 bytes | SHA-256 `5b41bb063b6610d2544063a7a36f5f62f062c2670e65945cd509f935501dd906` | https://conjectures.claude.com/data/c/250/v1/files/5b41bb063b6610d2544063a7a36f5f62f062c2670e65945cd509f935501dd906-47236/figure.svg
+- `figures/ev-inherited-chart.svg` | HTTP 200 | 34163 bytes | SHA-256 `7b76652d6b18304ac5f47f8818e65766206b5803dbbe2c9326db5998a3961352` | https://conjectures.claude.com/data/c/250/v1/files/7b76652d6b18304ac5f47f8818e65766206b5803dbbe2c9326db5998a3961352-34163/figures/ev-inherited-chart.svg
+- `share.png` | HTTP 200 | 31285 bytes | SHA-256 `7f087874a06de66a54d0367f69b33bd14aae0c0070792c4be4d7bbab283fc58b` | https://conjectures.claude.com/data/c/250/v1/files/7f087874a06de66a54d0367f69b33bd14aae0c0070792c4be4d7bbab283fc58b-31285/share.png
+- `figures/ev-relatives-chart.svg` | HTTP 200 | 46956 bytes | SHA-256 `f7fec5295a4086a9afbf65233cf6db3c453dd99ad5c1589c21d207b8ba4db5ca` | https://conjectures.claude.com/data/c/250/v1/files/f7fec5295a4086a9afbf65233cf6db3c453dd99ad5c1589c21d207b8ba4db5ca-46956/figures/ev-relatives-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A premature stop codon usually disables a gene by truncating its protein. RNA editing can remove such stops, but editing enzymes whose site recognition is known find their targets through a sequence motif, an RNA structure, or a guide RNA. If the conjecture is correct, an RNA editor in collodarian radiolarians, a group of marine protists, would instead use the reading frame to find inherited stops and convert them to tryptophan codons. A cell could thus live with broken genes by repairing only their transcripts.
 
+### Block `sum`
+
 Some organelles appear to read internal stop codons as amino acids [1], whereas others remove them by RNA editing [2][3]. In mitochondria of paradinids, which are rhizarian relatives of radiolarians, genes interrupted by many in-frame stops have extensively edited transcripts [4]. Editing also acts on nuclear-encoded mRNAs [5], and in the fungus *Fusarium* it converts premature stops to the tryptophan codon UGG [6][7]. Pooled plankton DNA and RNA from Tara Oceans now show that genes of radiolarians and their relatives likewise contain premature stops where the RNA mostly has UGG. At selected positions in one sample, 92% of DNA fragments had the stop, compared with only 15% of RNA fragments (Fig. 1a, b). RNA from one sample of the collodarian *Collozoum* further links the presence of UGG to the reading frame. UGG replaced stops more often when apparent splicing errors shifted them into frame, whereas it replaced inherited stops less often on frameshifted molecules, both upstream and downstream of the shift. Collodarians may thus use the reading frame to find inherited stops in nuclear-encoded mRNAs and edit most of them to UGG, restoring tryptophan (Fig. 1a).
+
+### Block `fig`
 
 ![A premature stop truncates a typical cell's protein, whereas a proposed collodarian RNA editor turns an in-frame UAG, but not an out-of-frame one, into UGG to give a full-length protein, and bars below show the stop in 92% of plankton DNA fragments but 15% of RNA fragments, and UGG at 13.7% of Collozoum stops shifted into frame against 0.4% of out-of-frame controls.](figure.svg)
 
 Collodarian radiolarians may use the reading frame to edit inherited premature stops to the tryptophan (Trp) codon UGG. (a) A premature stop typically truncates the protein, whereas the proposed frame-dependent editor would restore tryptophan and leave out-of-frame stops, which span two codons (boxes), unedited. Solid lines mark observations, dashed lines mark proposals, and UAG represents any stop. (b) In one pooled plankton sample, 92% of 536 DNA fragments but 15% of RNA fragments had the stop (blue) at 297 positions selected for having both stop and UGG in RNA. These positions lie in genes of radiolarians and their relatives, which are not proven to be collodarian. (c) Where apparent splicing errors shifted the frame in RNA from one sample of the collodarian *Collozoum*, UGG replaced 13.7% of the new frame’s first stops, compared with 0.4% of out-of-frame control stops. This excess was 36-fold, or 14-fold when the controls came from the same fragments.
 
-### In pooled plankton DNA, genes of radiolarians and their relatives contain premature stops where RNA from the same samples mostly has the tryptophan codon UGG.
+### Block `ev-inherited`: In pooled plankton DNA, genes of radiolarians and their relatives contain premature stops where RNA from the same samples mostly has the tryptophan codon UGG.
 
 Many collodarian mRNAs occur in two versions, with either a stop or UGG at the same position. At Tara Oceans station 148, positions with both versions had the stop in 92% of DNA fragments but only 15% of RNA fragments, a difference that equally expressed alleles would not produce (Fig. 1b). Such stops appear to be inherited, because those found in the Pacific recurred at this Atlantic station (35 of 38 covered positions). In a larger test, metagenomic DNA from 13 samples was matched to transcripts of the collodarian *Collozoum*. The DNA often had a stop where the transcripts encode tryptophan (1,066 of 4,116 matches), but seldom at out-of-frame TGG triplets (62 of 1,552 matches; Fig. 2a). Even where the DNA showed only the stop, RNA from the same samples nearly always had UGG (10,792 of 11,292 matches, compared with 173 of 460 at out-of-frame triplets, likewise chosen as TGG in the transcripts; Fig. 2b). To account for the UGG, rare intact gene copies would need an estimated 7- to 800-fold higher expression than stop-bearing copies. Alternatively, editing could convert adenosine to inosine [4][7], which is sequenced as G but hinders cDNA priming. Indeed, random priming was about one-third less frequent on the G of apparently edited stops than on gene-encoded UGG. This priming deficit, seen at two stations, suggests that intact copies are not the main source of UGG at inherited stops.
 
@@ -29,7 +44,7 @@ Pooled plankton DNA often has premature stops where RNA mostly has the tryptopha
 - **Method** For the station comparisons, a custom program aligned DNA to RNA contigs, which were classified by their best DIAMOND match in EukProt. A position was selected if its contig had UGG and at least two, and at least 5%, of its RNA fragments had a stop. At station 148, these positions lay in 229 genes matching Rhizaria (radiolarians and their relatives). The 13-sample test counted exact 31-mer matches at 18,887 in-frame TGG codons and 6,000 out-of-frame TGG triplets. Its threshold (a fivefold excess of stops in frame) was preset, but these two sets of sites were not. Priming events were pooled over 1,046 stops, and the haplotype test compared the variants linked to the stop in DNA with those linked to UGG in RNA. The station 148 count, the priming and haplotype tests, and the threshold for amplified DNA were all preset. The correction applied to the haplotype test was exploratory.
 - **Outputs** Counts of stop and tryptophan codons in DNA and RNA, by position and frame, and the ratio of observed to expected priming events at each station.
 
-### In RNA-seq of one *Collozoum* sample, UGG replaces stops more often when they are shifted into frame and replaces inherited stops less often on frameshifted molecules.
+### Block `ev-shift`: In RNA-seq of one *Collozoum* sample, UGG replaces stops more often when they are shifted into frame and replaces inherited stops less often on frameshifted molecules.
 
 If premature stops trigger editing, as they are proposed to trigger gene repair in *Escherichia coli* [8], a stop triplet should be edited only when it is in frame. This prediction was tested on RNA fragments with a gap that resembles a splicing error. By shifting the frame, such a gap can turn out-of-frame stop triplets into premature stops. In the collodarian *Collozoum*, UGG replaced the first stop of the new frame 36 times as often as it replaced the controls, which were out-of-frame stop triplets (*P* = 4 × 10⁻⁶⁸; Figs. 1c, 3a). The excess involved all three stop codons and was still 14-fold when the controls came from the same fragments. It recurred in radiolarians and their relatives at two Tara Oceans stations in the Pacific, but was not significant in the noncollodarian radiolarian *Eucyrtidium* or in animals. Conversely, a gap can move an inherited stop out of frame, where it should escape editing. In *Collozoum*, UGG replaced such stops in only 3 of 50 fragments, compared with 40 of 54 fragments in which the gap preserved the frame. The gain of UGG in frame is thus consistent with editing that depends on reading frame, whereas the loss affects frameshifted molecules as a whole (Fig. 3b).
 
@@ -44,7 +59,7 @@ In RNA from one *Collozoum* sample, replacement of stops (UAG shown) by UGG vari
 - **Method** A custom program found frameshifted fragments. An alignment gap was counted as splice-like if it was at least 4 nucleotides long and had GU at its start or AG at its end. Inherited stops were mid-gene positions with both stop and UGG reads, and the controls were out-of-frame stop triplets and animal contigs. Separate counts used an alternative control, the gapped reads that move a triplet into the third frame. The preset thresholds were a fivefold excess of UGG at stops entering the frame and less than half the usual UGG at stops leaving it. The Pacific samples also had to reach *P* < 0.001 and a minimum of five positions at station 131 or four distinct stops at station 93. The count of inherited stops upstream of splice-like gaps (deletions only) used separately selected ERR2034987 contigs and a separate aligner. These contigs were at least 400 nucleotides long and 30-fold deep, with 30–50% G+C and an open frame of at least 100 codons. Each stop was classed as upstream or downstream of the gap, and each distinct fragment was counted once.
 - **Outputs** Counts of fragments with a stop or UGG at the first stop of each new frame and at each inherited stop shifted out of frame.
 
-### In RNA-seq of three collodarians, UGG also replaces near-stop codons (one substitution from a stop) more often in frame, but common new stop alleles mostly remain unchanged.
+### Block `ev-frame`: In RNA-seq of three collodarians, UGG also replaces near-stop codons (one substitution from a stop) more often in frame, but common new stop alleles mostly remain unchanged.
 
 Frame-dependent editing should act on new stops as well as inherited ones. For example, if a substitution in DNA or RNA turned CAG into UAG, editing would convert this new stop to UGG. Near-stop codons such as CAG should therefore occasionally become UGG, but mainly when they lie in frame. Indeed, UGG replaced CAG, CGA, or CAA at 78 in-frame positions in *Collozoum*, compared with 8.5 predicted from the out-of-frame rate (Fig. 4a). A wider set of near-stop codons gave two- to threefold in-frame excesses in reanalyzed *Thalassicolla* reads [9] and in one *Rhaphidozoum* sample (Fig. 4a). The excess was absent from G+C-rich contigs of the noncollodarian radiolarian *Eucyrtidium* and from the algal symbiont of *Thalassicolla*. If the excess reflects rescued nonsense mutations, positions with UGG should also have a stop allele. However, few did, either in *Collozoum* (2 of 78 positions) or in DNA from one Tara Oceans station (3 of 47 positions). Conversely, at least 10% of the new stop alleles that were common in the *Collozoum* reads were expected to show UGG in two or more fragments, but only 1 of 187 did (Fig. 4b). The *Collozoum* excess thus does not show that mutations are rescued, and could instead reflect stops that arise in RNA rather than DNA.
 
@@ -59,7 +74,7 @@ In RNA of three collodarians, UGG appears to replace near-stop codons (one subst
 - **Method** Custom programs counted UGG at CAG, CGA, and CAA in raw reads on the deepest contigs, and separately at a wider set of 13 near-stop codons, all at least two substitutions from UGG. In-frame counts were compared with out-of-frame rates by Poisson tests. Among the controls were the algal contigs and codon changes that do not pass through a stop. A new stop allele was counted as common if it occurred in at least four fragments and 5% of coverage. The test of these alleles in *Collozoum* and the 3-fold threshold for three codons were preset, and the 2.5-fold threshold for 13 codons in *Thalassicolla* was set separately for that count. Attributing the excess in the ocean-RNA negative controls to genes of radiolarians and their relatives was exploratory.
 - **Outputs** Observed and predicted numbers of positions with UGG, by codon and frame, and counts of fragments with the stop, UGG or the intact codon at the position of each common stop allele.
 
-### In sequence alignments, related radiolarians usually have tryptophan where collodarians have an inherited stop, but rarely where UGG replaces a near-stop codon.
+### Block `ev-relatives`: In sequence alignments, related radiolarians usually have tryptophan where collodarians have an inherited stop, but rarely where UGG replaces a near-stop codon.
 
 Editing to UGG would restore the original amino acid only if the stop arose from a tryptophan codon. In alignments of genes from the collodarians *Thalassicolla* and *Rhaphidozoum*, related radiolarians had tryptophan at 293 of 397 inherited stops, so most of these stops do appear to have arisen from tryptophan codons. UGG at near-stop codons, which are one substitution from a stop, could likewise reflect an ancestral tryptophan codon, or it could come from a paralog that encodes tryptophan. Unlike editing of a new stop, either origin predicts that relatives often have tryptophan at the aligned position. However, relatives had tryptophan at only 4 of 270 such positions and at none of 313 matched control codons (Fig. 5). In both sets, relatives usually had the amino acid of the unchanged codon instead. These results argue against an ancestral or paralogous origin for the UGG at near-stop codons.
 
@@ -74,12 +89,14 @@ Related radiolarians usually have tryptophan where collodarians have inherited s
 - **Method** A custom program masked the tested position, aligned each gene with its homologs and recorded the most common residue at that position. Sequences from the same run or with more than 92% identity were excluded. For near-stop codons, the preset threshold was tryptophan at no more than 15% of at least 30 positions.
 - **Outputs** The most common residue among relatives at each position, classed as tryptophan, the amino acid of the unchanged codon, or neither.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If collodarians use the reading frame to edit inherited premature stops into tryptophan codons…*
 
 1. **Have collodarians repurposed the machinery of nonsense-mediated decay to repair faulty mRNAs?** Most eukaryotes already use the reading frame to find and destroy mRNAs with premature stops, so repair may be a short evolutionary step. In human cells, stops far from the poly(A) tail can trigger this decay [12]. In collodarians, the decay factor UPF1 might recruit the editor to such stops, much as a partner protein lets a tRNA deaminase edit mRNA [13] in the fungus *Fusarium*. Editing that fades near the tail could reveal this link and explain how normal stop codons are spared.
 2. **Can editing be a stepping stone to a nuclear genetic code in which UGA means tryptophan?** Genetic code changes are usually traced to the translation machinery, but editing could give a codon its new meaning first. Restorative editing facilitates the emergence of premature stops [6] in *Fusarium*, and inherited collodarian stops lie mostly where relatives have tryptophan. A UGA-reading tRNA could then be favored for rescuing unedited transcripts, making UGA mean both tryptophan and stop [14], as it appears to in one strain of the protist *Amoebophrya*. A radiolarian that decodes UGA but still edits UAG might reveal this transition in progress.
+
+### Block `refs`
 
 1. Macher et al. 2023, mBio. “Single-Cell Genomics Reveals the Divergent Mitochondrial Genomes of Retaria (Foraminifera and Radiolaria).” Alignments of radiolarian mitochondrial proteins suggested TGA encoded tryptophan, TAG tyrosine, and TAA occasionally tyrosine while mostly serving as the stop codon. [Link](https://doi.org/10.1128/mbio.00302-23)
 2. Richardson et al. 2014, Molecular Biology and Evolution. “Genome-Wide Transcript Profiling Reveals the Coevolution of Plastid Gene Sequences and Transcript Processing Pathways in the Fucoxanthin Dinoflagellate *Karlodinium veneficum*.” In the *Karlodinium veneficum* plastid, editing removed every premature in-frame stop codon across 11 genes in polyuridylylated transcripts, including an *atpA* TGA edited to glutamine. [Link](https://doi.org/10.1093/molbev/msu189)
@@ -96,13 +113,13 @@ Related radiolarians usually have tryptophan where collodarians have inherited s
 13. Feng et al. 2024, Nature Communications. “Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi.” In *Fusarium graminearum*, the tRNA deaminase Tad2–Tad3 edited mRNA, an ability that relied on its interaction with the sexual-stage protein Ame1. [Link](https://doi.org/10.1038/s41467-024-48336-8)
 14. Bachvaroff 2019, PLoS ONE. “A precedented nuclear genetic code with all three termination codons reassigned as sense codons in the syndinean Amoebophrya sp. ex Karlodinium veneficum.” Transcript alignments suggested that one *Amoebophrya* strain read UAA and UAG as glutamine and UGA as tryptophan, while UGA also appeared to be its sole stop codon. [Link](https://doi.org/10.1371/journal.pone.0212912)
 
-### Thalassicolla RNA reads
+### Block `dat1`: Thalassicolla RNA reads
 
 RNA reads of four pooled handpicked *Thalassicolla nucleata* with their symbiotic algae
 
 - [SRR7533167](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7533167)
 
-### Collozoum, Eucyrtidium RNA
+### Block `dat2`: Collozoum, Eucyrtidium RNA
 
 RNA reads of one *Collozoum* colony and one *Eucyrtidium acuminatum* sample
 
@@ -110,13 +127,13 @@ RNA reads of one *Collozoum* colony and one *Eucyrtidium acuminatum* sample
 - [ERR2034991](https://www.ebi.ac.uk/ena/browser/view/ERR2034991)
 - [PRJEB21821](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB21821)
 
-### Rhaphidozoum RNA reads
+### Block `dat3`: Rhaphidozoum RNA reads
 
 RNA reads of one *Rhaphidozoum* sample (a second sample of the same project, ERR3497282 to ERR3497285, holds little of the host; two of its runs served as relatives)
 
 - [ERR3497288](https://www.ebi.ac.uk/ena/browser/view/ERR3497288)
 
-### Tara Oceans RNA
+### Block `dat4`: Tara Oceans RNA
 
 Metatranscriptomes of 180–2,000 µm plankton, stations 148, 147, 131, and 93
 
@@ -126,13 +143,13 @@ Metatranscriptomes of 180–2,000 µm plankton, stations 148, 147, 131, and 93
 - [ERR1719202](https://www.ebi.ac.uk/ena/browser/view/ERR1719202)
 - [ERR1719320](https://www.ebi.ac.uk/ena/browser/view/ERR1719320)
 
-### Tara Oceans DNA
+### Block `dat5`: Tara Oceans DNA
 
 Metagenome of 180–2,000 µm plankton, station 148, same filter as its RNA
 
 - [ERR1726889](https://www.ebi.ac.uk/ena/browser/view/ERR1726889)
 
-### Radiolarian relative runs
+### Block `dat6`: Radiolarian relative runs
 
 RNA runs of radiolarians used as relatives in alignments
 

@@ -1,20 +1,34 @@
-# CC-140: Rare reverse transcriptase–Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between *dif*-like sites
+# Original Conjecture CC-140 — Rare reverse transcriptase–Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between *dif*-like sites
 
-- Official URL: https://conjectures.claude.com/genome-gazing/140
-- Catalog version: 1 (2026-12-17T16:20:22Z)
-- Official content_sha256: 2c09fb30082d35f1282428684f116b5f0691b214d3f1c625aeab757c7876bb4d
+- **Official URL**: https://conjectures.claude.com/c/140
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:22Z
+- **Content SHA-256**: `2c09fb30082d35f1282428684f116b5f0691b214d3f1c625aeab757c7876bb4d`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 39306 bytes | SHA-256 `3c6c1b306cad954267b2fb6122defb91de58eb722516b82ec6af9a6418b30a79` | https://conjectures.claude.com/data/c/140/v1/files/3c6c1b306cad954267b2fb6122defb91de58eb722516b82ec6af9a6418b30a79-39306/figure.svg
+- `figures/ev-neighbours-chart.svg` | HTTP 200 | 19392 bytes | SHA-256 `4852dbde50269b84af4c74d1e4b80b2d864cd6d5e51730e2a6f78d6391c99c23` | https://conjectures.claude.com/data/c/140/v1/files/4852dbde50269b84af4c74d1e4b80b2d864cd6d5e51730e2a6f78d6391c99c23-19392/figures/ev-neighbours-chart.svg
+- `figures/ev-hosts-chart.svg` | HTTP 200 | 35338 bytes | SHA-256 `4c6382d246c7a74d1c11dfffc82d68248e7b53997049da410bb932cd92c0581b` | https://conjectures.claude.com/data/c/140/v1/files/4c6382d246c7a74d1c11dfffc82d68248e7b53997049da410bb932cd92c0581b-35338/figures/ev-hosts-chart.svg
+- `share.png` | HTTP 200 | 41079 bytes | SHA-256 `b057a02a7e1cf5eb52d6fb93bc3a5b5551a78f2757fe3eafaa584f715aade308` | https://conjectures.claude.com/data/c/140/v1/files/b057a02a7e1cf5eb52d6fb93bc3a5b5551a78f2757fe3eafaa584f715aade308-41079/share.png
+- `figures/ev-fold-structure.svg` | HTTP 200 | 288147 bytes | SHA-256 `fcbdbb03927529fc5673e6b4ac0a21f8d29b0e4dbb700e83627b6df41081176f` | https://conjectures.claude.com/data/c/140/v1/files/fcbdbb03927529fc5673e6b4ac0a21f8d29b0e4dbb700e83627b6df41081176f-288147/figures/ev-fold-structure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In bacterial CRISPR immunity, the Cas1–Cas2 integrase records infections by inserting short foreign sequences, called spacers, between the repeats of an array. Some Cas1 proteins perform this task while fused to a reverse transcriptase. If the conjecture is correct, one rare clade of these fusions, acting alone or with recombinases, would insert whole genes between repeats that resemble recombination sites. Enzymes known for building immune memory could thus also move genes in some bacteria.
 
+### Block `sum`
+
 CRISPR-associated reverse transcriptases (RTs) are usually encoded beside a CRISPR array [1], to which RT–Cas1 fusions can add short spacers [2][3]. However, at least four RT–Cas1 loci on single contigs had neither arrays nor effectors listed [1]. Cas1 also occurs in transposon-like elements called casposons [4], and the Cas1 of one casposon can insert much longer DNA in vitro [5]. Metagenomic contigs now show that a rare RT–Cas1 clade from uncultured Acidobacteriota and Myxococcota retains its catalytic motifs but, like its sister clade, lacks the usual CRISPR neighbors. None of 30 loci in the rare clade had an effector gene nearby, and none of the 14 that could be assessed for arrays had an array. Instead, some loci carried a site that resembles *dif*, the chromosomal target of Xer recombinases. Much as CRISPR repeats flank spacers, direct repeats of this site flanked a total of 13 inserts, each containing a single gene. The clade’s RT–Cas1–Cas2 module may therefore insert single genes between *dif*-like sites, alone or with Xer recombinases (Fig. 1a).
+
+### Block `fig`
 
 ![Ordinary RT–Cas1–Cas2 inserts short spacers between CRISPR repeats, whereas a rare clade may insert a single gene between two dif-like sites upstream of RT–Cas1, alone or with Xer recombinases, and bars show that the rare clade lacks CRISPR neighbors but carries the site in 12 of 35 gene groups.](figure.svg)
 
 A rare reverse transcriptase (RT)–Cas1–Cas2 module may insert single genes between sites resembling *dif*, the chromosomal target of Xer recombinases. (a) Gene maps compare ordinary RT–Cas1 loci (distant relatives serving as controls) with rare-clade loci, whose Cas2 is predicted. Ordinary modules insert short spacers between CRISPR repeats, whereas the rare module may insert genes (13 inserts found) between *dif*-like sites (triangles) upstream of RT–Cas1, alone or with Xer recombinases. Solid lines mark observed features, and dashed lines mark proposed ones. (b) CRISPR neighbors (effector genes or spacer arrays) occurred at 80 of 99 ordinary loci, 0 of 30 rare-clade loci (14 assessable for arrays), and 0 of 54 sister-clade loci. The dashed bar shows that, based on ordinary loci trimmed to matching flank lengths, about 12 rare-clade loci were expected to have neighbors if loci are independent. (c) The *dif*-like site occurred at 0 of 93 ordinary loci and in 12 of 35 rare-clade gene groups (sets of related RT–Cas1 genes).
 
-### Metagenomic contigs did not show CRISPR effector genes beside any of 30 loci of a rare RT–Cas1 clade, or spacer arrays beside the 14 that could be assessed for them.
+### Block `ev-neighbours`: Metagenomic contigs did not show CRISPR effector genes beside any of 30 loci of a rare RT–Cas1 clade, or spacer arrays beside the 14 that could be assessed for them.
 
 CRISPR neighbors, meaning effector genes or spacer arrays, were present at 80 of 99 ordinary RT–Cas1 loci (distant relatives that served as controls; Fig. 1b). In the DNA flanking the rare clade’s RT–Cas1 and Cas2 genes, by contrast, even a permissive search did not find any effector gene, and arrays were not found at any locus whose assembly could reveal them (the other 16 loci came from Logan, an assembly collection that did not show arrays even at 219 ordinary loci; Fig. 2a). Two further analyses tested whether contig breaks could account for these missing neighbors. First, because short-read assemblies break at arrays, raw reads were examined at the ends of contigs. These reads contained array-like repeats at six of nine ordinary loci, but not at any of nine rare-clade loci (one-sided Fisher *P* ≈ 0.005; Fig. 2b). Second, the 99 ordinary loci were trimmed to the flank lengths available for the rare clade. If rare-clade loci had neighbors as often as these trimmed loci, about 12 of the 30 should still have had a neighbor (*P* = 3.9 × 10⁻⁹ for finding none, assuming independent loci; Fig. 1b). Counting each cluster of related loci only once lowered this expectation to 3.9 loci, but the absence remained significant (*P* = 0.0019).
 
@@ -29,7 +43,7 @@ CRISPR neighbors (effector genes or spacer arrays) were not found beside a rare 
 - **Method** Loci were merged at 95% RT–Cas1 identity, and up to 10 kb was searched on each side. A custom program called arrays as three or more repeats (23–50 nt, at least 85% identical) separated by dissimilar spacers (18–60 nt). Effectors were sought with HMMER and Pfam profiles, at gathering thresholds and permissively (E < 0.001). Expected counts summed, across rare-clade loci, the fraction of trimmed ordinary loci with a neighbor. This expected-count rule was fixed after hosts were searched but before flanks were examined. Scoring Logan loci only for effectors was exploratory, as was the raw-read comparison, which used the terminal 25 nt of contigs.
 - **Outputs** Effector genes and spacer arrays at each locus, expected neighbor counts for four sets of loci, and array-like repeats at contig ends.
 
-### DNA sequences beside some of the clade’s loci instead contain a *dif*-like site, two copies of which can flank a single gene.
+### Block `ev-inserts`: DNA sequences beside some of the clade’s loci instead contain a *dif*-like site, two copies of which can flank a single gene.
 
 The DNA within 5 kb of the rare clade’s RT–Cas1 genes contained a recurring 37-nt site that resembles *dif*, the chromosomal target of Xer recombinases. This site occurred in 12 of the clade’s 35 gene groups (sets of related RT–Cas1 genes, fragments included), but was not found at any of 93 ordinary RT–Cas1 loci (Fig. 1c). In five groups (one of them outside the 35), direct repeats of the site flanked a total of 13 inserts, each containing a single gene. At 481–1,376 nt, these inserts were far longer than CRISPR spacers. The site also occurred empty, without an insert, in four groups, and raw reads showed the empty and filled forms together in 3 of 13 groups examined. Such coexistence was not seen at any of 45 control sites (weaker matches to the site elsewhere). Only one host genome, assembled from long reads, was found to contain both an insert and its parent gene (the matching gene elsewhere in the genome). In this long-read host, two exact repeats beside the RT–Cas1–Cas2 module flank a whole host gene, and this insert shares 488 identical nucleotides with its parent gene, 317 kb away. This arrangement is consistent with the insertion of single genes by the module, alone or with Xer recombinases (Fig. 1a).
 
@@ -40,7 +54,7 @@ The DNA within 5 kb of the rare clade’s RT–Cas1 genes contained a recurring 
 - **Method** Flanking DNA was searched for direct repeat pairs (30–60 nt, at least 90% identical, within 4 kb). The search for the 37-nt site was exploratory and omitted each group’s own copy when that group was scored. Resemblance of the long-read host’s 36-nt repeats to *dif* was judged by eye, and its insert was compared with the rest of its genome. The repeat-pair count, the test of whether the sister clade shares the site, the expected pattern of insert ends, and a raw-read test of eight selected groups were specified in advance. Searches for other dif-like direct repeats in the sister clade were exploratory.
 - **Outputs** Repeat pairs and insert lengths at each locus, empty and filled *dif*-like sites in each gene group, and the position and identity of the parent gene in the long-read host.
 
-### Protein alignments show that the clade retains its RT and Cas1 catalytic motifs, and predicted structures suggest a short Cas2 and a pseudo-ATPase domain.
+### Block `ev-domain`: Protein alignments show that the clade retains its RT and Cas1 catalytic motifs, and predicted structures suggest a short Cas2 and a pseudo-ATPase domain.
 
 Pfam profiles identified both an RT and a Cas1 domain in the 1,173-amino-acid fusion protein of one rare-clade host (LBMAG42). Across the clade, the fusion proteins are as little as 36% identical, yet nearly all retain the RT motif YADD and the catalytic residues of Cas1 wherever their sequences cover these positions. Such conservation suggests that both active sites remain under constraint in these proteins. In addition, at about ten examined loci, the fusion gene overlaps a short reading frame whose product is predicted to fold like Cas2 and the related protein VapD (AlphaFold2, pLDDT 92.8; Fig. 3). The clade’s module thus appears to share three of its parts (RT, Cas1, and Cas2) with a previously characterized CRISPR integrase, the Cas6–RT–Cas1–Cas2 complex [7]. In place of Cas6, however, the fusion has an N-terminal domain whose sequence is rare, matching only 9 of 1.84 billion protein cluster representatives. This domain is closest in predicted fold to the ATPases VirB4 and HerA (DALI Z = 11.0 and 10.6). Because its ATP-binding motifs are altered (arginine replaces the Walker A lysine, and Walker B is degenerate), the domain is inferred to be a pseudo-ATPase.
 
@@ -55,7 +69,7 @@ The short protein is predicted to fold like Cas2 and the related VapD. Its 78-re
 - **Method** Domains were assigned with Pfam, NCBIfam, and PADLOC profiles, and a profile of the N-terminal domain (about residues 20–400) was searched against the cluster representatives. AlphaFold2 models of this domain and of Cas2 (78 amino acids in LBMAG42) were compared with known structures using Foldseek, and the N-terminal model was also compared using DALI. Alignments were inspected for the Walker motifs, YADD, and the catalytic residues of Cas1 (E of EGRAG, and D and E of FDLIEPFR).
 - **Outputs** Domain boundaries, conservation of each motif across the aligned members, and the confidence and structural matches of each model.
 
-### Genome-wide searches leave open whether the clade uses distant arrays: one near-complete host genome lacks arrays and effectors, but three other hosts encode effectors.
+### Block `ev-hosts`: Genome-wide searches leave open whether the clade uses distant arrays: one near-complete host genome lacks arrays and effectors, but three other hosts encode effectors.
 
 Even without CRISPR neighbors, the RT–Cas1–Cas2 module could work in trans with a type III CRISPR system encoded elsewhere, as proposed for other such modules [8]. The clade’s hosts, which are uncultured Acidobacteriota and Myxococcota, should then carry both an array and type III effector genes. This combination occurred in 67 of 89 hosts of ordinary RT–Cas1 (including 12 of 12 genomes with at most 10 contigs and 37 of 55 with over 100 contigs), but not in any of the three rare-clade hosts compared with them (Fig. 4b). One of the three has an intact module in a near-complete genome assembled from long reads. No array, effector gene, or other Cas1 was found in this long-read host, although arrays are also rare in its relatives (1 of 20 genomes). Nor was an array found in the other two hosts, whose assemblies are fragmented, but both carry type III genes on short contigs, as well as another Cas1 (whole or partial; Fig. 4a). In one of these two hosts, only about the first 150 codons of RT–Cas1 are assembled (without this host, 1 of 2 compared hosts carries type III genes). Outside this comparison, however, a fourth host with a near-complete genome does carry an array (type I), which lies with effector genes and another Cas1–Cas2 on a different contig from the module (Fig. 4a).
 
@@ -70,12 +84,14 @@ Genome-wide searches leave open whether a rare reverse transcriptase (RT)–Cas1
 - **Method** The compared hosts (each at least 80% complete) and the controls were searched with a custom array program and with Pfam profiles at gathering thresholds. An array required at least four repeats, or three that were at least 95% identical, and one low-complexity call in the long-read host was excluded. A type III call required Cas10, or at least two Cas7/RAMP genes within ten genes. Groups were compared with one-sided Fisher tests, and the comparison with ordinary hosts was specified in advance (*P* < 0.01, at least four species). The type I host was searched with 127 CRISPR Pfam profiles and a custom array program.
 - **Outputs** Spacer arrays, effector genes and additional Cas1–Cas2 genes in each genome.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a rare reverse transcriptase–Cas1–Cas2 module inserts single genes between dif-like sites…*
 
 1. **Does the module copy messenger RNAs, so that bacteria duplicate the genes they express most?** Gene duplication is usually an accident, but some bacteria may have an enzyme for it. A reverse transcriptase–Cas1 fusion in *Marinomonas mediterranea* acquires CRISPR spacers from RNA [2], so the module’s inserts, one of which duplicates a host gene, may also begin as RNA. Abundant transcripts might then be copied most often, much as mouse genes more active in reproductive tissues tend to leave more RNA-derived copies [9]. An answer could show whether the environment, through gene expression, steers which bacterial genes gain copies.
 2. **Does the module turn ordinary genes into mobile cassettes that spread to other bacteria?** Bacteria trade many genes as cassettes flanked by recombination sites, yet how genes first gain those sites is unclear. One model, proposed for bacterial integrons, involves a reverse transcriptase [10], as does this module. The genes it inserts might be ready to move, because Xer recombinases can excise DNA between directly repeated *dif* sites [11] in *Escherichia coli* and integrate some mobile elements [12] into bacterial genomes. The answer could show whether a rare enzyme makes cassettes that common recombinases help spread.
+
+### Block `refs`
 
 1. Toro et al. 2017, Scientific Reports. “The Reverse Transcriptases Associated with CRISPR-Cas Systems.” Phylogenetic analysis of 118 CRISPR-associated RTs found arrays usually within 1 kb of the RT gene, and two uncultured archaeal RTs apparently lacking arrays or *cas* genes. [Link](https://doi.org/10.1038/s41598-017-07828-y)
 2. Silas et al. 2016, Science. “Direct CRISPR spacer acquisition from RNA by a natural reverse transcriptase–Cas1 fusion protein.” In *Marinomonas mediterranea*, a type III RT–Cas1 fusion acquired RNA spacers in vivo in an RT-dependent manner, and with Cas2 ligated RNA into the array in vitro. [Link](https://doi.org/10.1126/science.aad4234)
@@ -90,7 +106,7 @@ Genome-wide searches leave open whether a rare reverse transcriptase (RT)–Cas1
 11. Bloor and Cranenburgh 2006, Applied and Environmental Microbiology. “An Efficient Method of Selectable Marker Gene Excision by Xer Recombination for Gene Replacement in Bacterial Chromosomes.” Native Xer recombinases of *Escherichia coli* and *Bacillus subtilis* excised an engineered chromosomal marker gene flanked by directly repeated *dif* sites, leaving a single site. [Link](https://doi.org/10.1128/aem.72.4.2520-2525.2006)
 12. Midonet and Barre 2014, Microbiology Spectrum. “Xer Site-Specific Recombination: Promoting Vertical and Horizontal Transmission of Genetic Information.” A review described how some mobile elements integrate using the widespread Xer recombinases, a strategy that should ease spread to new hosts but requires overcoming the cell’s usual controls. [Link](https://doi.org/10.1128/microbiolspec.mdna3-0056-2014)
 
-### Host genome assemblies
+### Block `dat1`: Host genome assemblies
 
 Near-complete Acidobacteriota host and fragmented host LBMAG42 carrying the module, and a fragmented genome (GCA_964492355.1) with only the start of RT–Cas1, cut at a contig end
 
@@ -98,13 +114,13 @@ Near-complete Acidobacteriota host and fragmented host LBMAG42 carrying the modu
 - [GCA_014191855.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014191855.1/)
 - [GCA_964492355.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964492355.1/)
 
-### Newer host assembly
+### Block `dat2`: Newer host assembly
 
 Near-complete host with a type I array and effectors on another contig
 
 - [GCA_964766165.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964766165.1/)
 
-### LBMAG42 module contig
+### Block `dat3`: LBMAG42 module contig
 
 Contig and proteins of the fusion gene and its neighbors in a Myxococcota genome
 
@@ -112,23 +128,23 @@ Contig and proteins of the fusion gene and its neighbors in a Myxococcota genome
 - [GDX79842.1](https://www.ncbi.nlm.nih.gov/protein/GDX79842.1)
 - [GDX79840.1](https://www.ncbi.nlm.nih.gov/protein/GDX79840.1)
 
-### Soil metagenome project
+### Block `dat4`: Soil metagenome project
 
 Soil samples, one containing the module on a 457-kb contig
 
 - [PRJEB58634](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB58634)
 
-### Array-caller control genome
+### Block `dat5`: Array-caller control genome
 
 *Marinomonas mediterranea* MMB-1, with known arrays and type III-B genes
 
 - [GCF_000192865.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000192865.1/)
 
-### GTDB release 232
+### Block `dat6`: GTDB release 232
 
 Representative genomes, taxonomy and completeness of hosts and comparison sets
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
@@ -136,11 +152,11 @@ Experimental structures and predicted models drawn in the figures
 - [6ZI1](https://www.rcsb.org/structure/6ZI1)
 - [AF-A0A4P5VZU1](https://alphafold.ebi.ac.uk/entry/A0A4P5VZU1)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Genomes and metagenomes behind the counts
+### Block `dat9`: Genomes and metagenomes behind the counts
 
 | Data | Accessions |
 |---|---|

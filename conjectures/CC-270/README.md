@@ -1,19 +1,25 @@
 # CC-270 — A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-270-115221058380630941
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-270-115221058380630941`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=7, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-270-C1 | A: Identity & Existence | Public source datasets cited for CC-270 (A deep-sea bacterium may load its contractile injection system with a histone H | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (1KX5); 1 RefSeq; 2 NCBI GCA/GCF; 13 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title |
-| CC-270-C2 | B: Molecular Coherence | A deep-sea sediment metagenome encodes a largely complete injection system whose predicted cargo includes a protein with | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-270; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-270-C3 | B: Molecular Coherence | Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that spans three bacterial  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-270; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-270-C4 | B: Molecular & Structural | Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB. | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 1KX5 (1 local PDBs) verified: n_CA=974, mean CA-CA=3.804 A, Rg=36.937 A, clashes=0. [Key figures in block: pLDDT 79] |
-| CC-270-C5 | B: Molecular & Structural | In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that contacts H2B but lack  | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 1KX5 (1 local PDBs) verified: n_CA=974, mean CA-CA=3.804 A, Rg=36.937 A, clashes=0. |
-| CC-270-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-270: A deep-sea bacterium may load its contractile i | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=7, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-270-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-270: A deep-sea bacterium may load its con | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-270; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-270-C1` | `ev-contig` | A deep-sea sediment metagenome encodes a largely complete injection system whose predicted cargo inc | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 48/85 = 56.47% | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-270-0874-1469598103656501998` |
+| `CC-270-C2` | `ev-family` | Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that sp | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-270-0875-1469598103656953349` |
+| `CC-270-C3` | `ev-folds` | Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in Alph | **CONFIRMED_BY_PUBLIC_DATA** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Public PDB 3D geometry: 1KX5 (Ca=974, clashes=0, Rg=36.937 A) | `LUNAR-25.1-CLM-270-0876-1469598103656959532` |
+| `CC-270-C4` | `ev-core` | In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that co | **PARTIALLY_SUPPORTED** | Kernel proportion: 7/20 = 35.00% | SVG label check (figures/ev-core-chart.svg): 4 numerical values matched in published SVG | Public PDB 3D geometry: 1KX5 (Ca=9 | `LUNAR-25.1-CLM-270-0877-1469598103656576142` |

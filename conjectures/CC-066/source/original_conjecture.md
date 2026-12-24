@@ -1,20 +1,33 @@
-# CC-066: A fungal mitochondrial code may split normally synonymous codons AGU and AGC between serine and arginine
+# Original Conjecture CC-066 — A fungal mitochondrial code may split normally synonymous codons AGU and AGC between serine and arginine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/66
-- Catalog version: 1 (2026-12-17T16:19:29Z)
-- Official content_sha256: cf65dbeefb2f95f7db7c57079b5c3542caf08a28220458e2c6b13a8edc5a867d
+- **Official URL**: https://conjectures.claude.com/c/66
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:29Z
+- **Content SHA-256**: `cf65dbeefb2f95f7db7c57079b5c3542caf08a28220458e2c6b13a8edc5a867d`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-creek-chart.svg` | HTTP 200 | 19141 bytes | SHA-256 `4072241ffc6f4b95b62ac7dab37ed9cf93919b9e54eb19fc1d7d6eb5ebd72a19` | https://conjectures.claude.com/data/c/66/v1/files/4072241ffc6f4b95b62ac7dab37ed9cf93919b9e54eb19fc1d7d6eb5ebd72a19-19141/figures/ev-creek-chart.svg
+- `share.png` | HTTP 200 | 43190 bytes | SHA-256 `7c9328641d665d67ce15702a8c2fbc1832f6971d4f7d6ed8bc9c727928ea12fc` | https://conjectures.claude.com/data/c/66/v1/files/7c9328641d665d67ce15702a8c2fbc1832f6971d4f7d6ed8bc9c727928ea12fc-43190/share.png
+- `figures/ev-codons-chart.svg` | HTTP 200 | 19002 bytes | SHA-256 `c6a03978031d354edb4856ad20e64255973935c42865f3a68a9bf5c016fc29d2` | https://conjectures.claude.com/data/c/66/v1/files/c6a03978031d354edb4856ad20e64255973935c42865f3a68a9bf5c016fc29d2-19002/figures/ev-codons-chart.svg
+- `figure.svg` | HTTP 200 | 52071 bytes | SHA-256 `eb1e83f186bd67efa08fca21cc50c3d9341f69f94bd66a4e29dd94330b888aa8` | https://conjectures.claude.com/data/c/66/v1/files/eb1e83f186bd67efa08fca21cc50c3d9341f69f94bd66a4e29dd94330b888aa8-52071/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In known genetic codes, two codons that differ only by a final U or C specify the same amino acid, because one tRNA reads both through wobble pairing. If the conjecture is correct, the mitochondria of a fungus found with water striders would split one such pair between two amino acids: AGU would keep its usual meaning, serine, whereas AGC would be read mainly as arginine. Wobble pairing would thus constrain the genetic code less than has been assumed.
 
+### Block `sum`
+
 Even mitochondria, which have repeatedly reassigned codons [1], are not known to split a pair of U- and C-ending codons between two amino acids [2] (Fig. 1a). In *Escherichia coli*, however, an engineered tRNA with A instead of G at the wobble position can read AGU without detectably reading AGC [3]. Protein alignments now distinguish these two codons in the mitochondrial genome of a fungus known only from water strider DNA. At positions conserved in other mitochondria, AGU still favors serine, whereas 17 of 26 AGC codons align with arginine and none with serine (Fig. 1b). The genome also lacks the usual tRNA gene for this pair and instead encodes a putative serine tRNA with a wobble A (Fig. 1a). Together, these findings suggest that the fungus’s mitochondria may read AGC mainly as arginine while retaining AGU for serine.
+
+### Block `fig`
 
 ![One tRNA with a wobble G usually reads AGU and AGC as serine, whereas in a fungus’s mitochondria a tRNA with a wobble A may read AGU as serine, leaving AGC to be read mainly as arginine, above bars showing AGC at conserved arginines.](figure.svg)
 
 Mitochondria of a water strider-associated fungus may read AGU as serine but AGC mainly as arginine. (a) One serine tRNA normally reads both codons through its wobble base, which pairs with the third codon base. The fungus’s mitochondrial genome lacks this tRNA’s gene but encodes two tRNAs proposed (dashed) to split the pair: one may prefer AGU and the other may read AGC. Generic cloverleaves show anticodons 3′ to 5′. (b) At positions conserved in other mitochondria, the control serine codon AGU aligns with serine at 19 of 46 positions and arginine at 2, whereas AGC aligns with arginine at 17 of 26 and never with serine. Other amino acids are omitted.
 
-### Alignments of mitochondrial proteins from a fungus found with water striders show that AGC falls mainly at conserved arginines, whereas AGU still favors conserved serines.
+### Block `ev-codons`: Alignments of mitochondrial proteins from a fungus found with water striders show that AGC falls mainly at conserved arginines, whereas AGU still favors conserved serines.
 
 DNA reads of the water strider *Aquarius paludum* [4] yielded a mitochondrial genome that was attributed to a fungus (here called the strider fungus) because the same sample contained a fungal 18S rRNA gene. Each codon’s meaning was inferred from the amino acids that other mitochondria conserve at the positions where the codon occurs. As expected for a serine codon, AGU aligned with serine at 19 of 46 conserved positions and with arginine at only 2. By contrast, AGC aligned with arginine at 17 of 26 such positions and never with serine (Fig. 2a), and another aligner gave a similar result (arginine at 14 of 18). Other pairs of U- and C-ending codons showed a far weaker contrast. Giving AGU and AGC separate meanings improved the fit to the alignments by 35–43 log-likelihood units, whereas the next-highest pair gained 4.4–5.0. Related fungi also tended to encode arginine where the strider fungus has AGC: at least one had a standard arginine codon (AGA or AGG) at 27 of 31 aligned AGC sites, compared with 1 of 92 AGU sites (Fig. 2b). The aligned AGC codons do not appear to be sequencing or assembly errors, because raw reads confirmed them all, and RAD-seq of sister strains from four more water striders agreed at every AGC site covered. Together, the results suggest that AGU and AGC differ in meaning.
 
@@ -29,7 +42,7 @@ In mitochondria of a water strider-associated fungus (strider fungus), AGC, norm
 - **Method** Translations with the codons AGY, UUY, AUY, CGN, and CUN masked were aligned to MAFFT-based profile HMMs in three setups: hmmsearch with Swiss-Prot references, and a custom frameshift-tolerant aligner with Swiss-Prot or UniRef/NR references. Sites were kept in the two highest posterior classes of hmmsearch (about 0.85 and above) or, for the custom aligner, when the eight codons on each side scored at least 3 nats, or 6 together with both sides above 0, and a position was counted as conserved if at least 70% of 10 or more references shared one residue. The hmmsearch test (arginine at 14 of 18 conserved AGC positions) and its threshold (60% arginine) were specified in advance, but were not independent of prior inspection of the counts. The custom aligner, the UniRef/NR references and the comparison of AGC with AGA and AGG (one-sided Fisher test) were exploratory. Codons of relatives from one clade were compared using the RefSeq references. Raw reads were counted by exact matches to the nucleotides flanking each AGC codon in a second gene annotation. The 18S rRNA contig was placed as sister to the Blastocladiales in a tree of 146 sequences from early-branching fungi and their relatives.
 - **Outputs** For each codon and alignment setup, residue counts at conserved positions and log-likelihoods of the 20 possible meanings. A 95% upper bound on the share of AGC sites that behave as serine.
 
-### RNA sequences of a related fungus from a creek tentatively favor arginine at AGC and do not show editing of this codon.
+### Block `ev-creek`: RNA sequences of a related fungus from a creek tentatively favor arginine at AGC and do not show editing of this codon.
 
 AGU and AGC were also compared in a relative of the strider fungus, using mitochondrial genes recovered from RNA sampled in a Pennsylvania creek. In this creek fungus, AGU again favored serine, aligning with it at 10 of 24 conserved positions and with arginine at only 2. AGC, which was rarer, instead aligned with arginine at 4 of 5 conserved positions (Fig. 3a). When all nine aligned AGC sites, conserved or not, were scored, arginine had the highest posterior probability of the 20 amino acids and was well ahead of serine. Because such a small sample could favor the wrong amino acid by chance, the same scoring was applied to sets of nine sites from codons of known meaning. Only about 0.01% of these sets favored a wrong amino acid as clearly as the AGC sites favored arginine. The RNA also allowed a direct test of whether AGC is edited to a standard arginine codon before translation. Strand-specific RNA-seq reads covered 18 in-frame AGC codons, including unaligned ones, and retained AGC at all of them (in 272 of 273 fragments; Fig. 3b). This result argues against such editing in the creek fungus.
 
@@ -44,7 +57,7 @@ Mitochondrial RNA of a creek fungus tentatively favors arginine at AGC, normally
 - **Method** Codons were masked, aligned and scored as for the strider fungus, with an equal prior on each of the 20 amino acids. Counts are from the frameshift-tolerant aligner with Swiss-Prot references. The hmmsearch setup and five criteria were specified in advance, whereas the second reference set was exploratory. At AGC, arginine had to rank first, reach a posterior of 0.99 and lead serine by at least 5 log-likelihood units (nats). At AGU, serine had to lead arginine by at least 5 nats. At most 1% of the overlapping sets drawn from known codons could give a wrong assignment with a lead as large as that of arginine over the runner-up. Editing was assessed by counting raw reads at in-frame AGC codons.
 - **Outputs** For each alignment setup, the best-supported meanings of AGC and AGU and their posterior probabilities. Read counts at each AGC site.
 
-### The strider fungus’s mitochondrial genome lacks the usual tRNA gene for AGU and AGC but encodes a putative serine tRNA with an altered wobble base.
+### Block `ev-trna`: The strider fungus’s mitochondrial genome lacks the usual tRNA gene for AGU and AGC but encodes a putative serine tRNA with an altered wobble base.
 
 A genome that splits AGU from AGC was expected to lack the usual serine tRNA (anticodon GCU), whose wobble G lets it read both codons (Fig. 1a). Indeed, this tRNA was not found among the 22 tRNA genes of the closed mitochondrial genome, although a related fungus from a fish gut encodes it. Only two of the 22 tRNAs correspond to codons that begin with AG, and both are predicted to form complete cloverleaves. One is a putative serine tRNA (anticodon ACU), whose wobble A was confirmed by all 67 raw reads covering it, and the other is an arginine tRNA (anticodon UCU) with a wobble U. Published experiments suggest how these two wobble bases could split the pair. In *Escherichia coli*, an engineered tRNA with an unmodified ACU anticodon read AGU with 9.4% efficiency but did not detectably read AGC [3]. Some other engineered tRNAs with a wobble A also preferred U-ending codons, although imperfectly [5][6][7]. By contrast, a wobble U can read any third base, including C, in fourfold degenerate codons of tobacco plastids [8]. In the strider fungus, the putative serine tRNA may thus prefer AGU, leaving AGC to be read mainly by the arginine tRNA (Fig. 1a).
 
@@ -55,12 +68,14 @@ A genome that splits AGU from AGC was expected to lack the usual serine tRNA (an
 - **Method** tRNA genes were sought on both strands with tRNAscan-SE (organellar mode), ARAGORN, and a scan for any serine tRNA with the anticodon GCU or ACU. The two genes for AGN codons were folded manually, and the anticodon loop of one unidentified gene was checked for GCU. The ACU tRNA was assigned to serine from its anticodon and its serine-type acceptor stem. This identity was tested by finding its closest match in each of the six fungal tRNA sets. In an exploratory analysis, the AGC sites of ERR14374453 were compared with those of relatives.
 - **Outputs** The genome’s tRNA genes and their anticodons.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a fungus’s mitochondria read AGU as serine but AGC mainly as arginine…*
 
 1. **Did the arginine tRNA gain AGC by losing a chemical modification of its wobble U?** Codon meanings can depend on tRNA chemistry that gene sequences do not reveal. One anticodon modification appears to reassign a lysine codon [9] in starfish mitochondria, and another seems to restrict wobble U to A- and G-ending codons [10] in *Neurospora crassa* mitochondria. Without that restriction, the arginine tRNA could capture AGC while the better-matched serine tRNA keeps AGU. Because two other fungi have both tRNAs but apparently no split, an answer could show that one tRNA-modifying enzyme determines which of two genetic codes is used.
 2. **Does a G in the middle position make U- and C-ending codons easier to split?** Base-pair stability may determine which new genetic codes can evolve. In *Escherichia coli*, engineered tRNAs with unmodified wobble A mostly ignore C-ending codons [3], so splits may hinge on a mispaired tRNA capturing those codons. Ribosome structures suggest that the middle pair’s stability helps control third-base mispairing [11], although hydrogen-bond number does not predict four-codon reading efficiency [8] in tobacco plastids. An answer could show whether the middle G of the apparently captured codon, fungal AGC, is a coincidence or a rule that predicts further splits.
+
+### Block `refs`
 
 1. Sengupta et al. 2007, Journal of Molecular Evolution. “The Mechanisms of Codon Reassignments in Mitochondrial Genetic Codes.” Analyzed mitochondrial codon reassignments by phylogeny and codon usage, finding codon disappearance explained stop-to-sense changes but most sense-to-sense reassignments involved other mechanisms. [Link](https://doi.org/10.1007/s00239-006-0284-7)
 2. Shulgina & Eddy 2021, eLife. “A computational screen for alternative genetic codes in over 250,000 genomes.” Screening over 250,000 bacterial and archaeal genomes found arginine codon reassignments and argued that pairing rules prevent U- and C-ending codons from having separate meanings. The study noted that such a split had not been observed in any known genetic code. [Link](https://doi.org/10.7554/elife.71402)
@@ -74,7 +89,7 @@ A genome that splits AGU from AGC was expected to lack the usual serine tRNA (an
 10. Heckman et al. 1980, Proceedings of the National Academy of Sciences. “Novel features in the genetic code and codon reading patterns in Neurospora crassa mitochondria based on sequences of six mitochondrial tRNAs.” *Neurospora crassa* mitochondrial tRNA sequences suggested that an unmodified wobble U read all four codons of a family, whereas a modified U read only A- and G-ending codons. [Link](https://doi.org/10.1073/pnas.77.6.3159)
 11. Ye and Lehmann 2022, Nucleic Acids Research. “Genetic code degeneracy is established by the decoding center of the ribosome.” Cryo-EM-based analysis showed that ribosomal residue A1493 helped stabilize the second codon–anticodon base pair, whose stability had been linked by earlier structural work to nonspecific pairing at the third position. [Link](https://doi.org/10.1093/nar/gkac171)
 
-### Water strider DNA
+### Block `dat1`: Water strider DNA
 
 Whole-genome DNA of *Aquarius paludum* carrying the fungus, and RAD-seq of four more striders and of one with the source’s specimen code
 
@@ -87,20 +102,20 @@ Whole-genome DNA of *Aquarius paludum* carrying the fungus, and RAD-seq of four 
 - [PRJNA809540](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA809540)
 - [PRJNA810941](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA810941)
 
-### Creek RNA
+### Block `dat2`: Creek RNA
 
 Stranded RNA from a Pennsylvania creek containing a related fungus (SRR7080630), and stream-water DNA from Great Smoky Mountains National Park (SRR17562740)
 
 - [SRR7080630](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7080630)
 - [SRR17562740](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17562740)
 
-### Fish-gut DNA
+### Block `dat3`: Fish-gut DNA
 
 DNA of a fish gut containing a related fungus with a serine tRNA (GCU)
 
 - [SRR30026443](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30026443)
 
-### Water strider RNA
+### Block `dat4`: Water strider RNA
 
 Three public *Aquarius paludum* RNA libraries, in which no RNA of the fungus was found
 
@@ -108,10 +123,10 @@ Three public *Aquarius paludum* RNA libraries, in which no RNA of the fungus was
 - [SRR27541579](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27541579)
 - [SRR17258928](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17258928)
 
-### Swiss-Prot reference proteins
+### Block `dat5`: Swiss-Prot reference proteins
 
 Mitochondrial proteins of fungi, plants, protists, and early animals used as alignment references
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

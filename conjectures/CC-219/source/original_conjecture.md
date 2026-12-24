@@ -1,20 +1,34 @@
-# CC-219: The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA
+# Original Conjecture CC-219 — The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/219
-- Catalog version: 1 (2026-12-17T16:21:06Z)
-- Official content_sha256: 39ba268cc31310eead70812785e090887cf4f5b46c4553f93b39b7e76000c7f5
+- **Official URL**: https://conjectures.claude.com/c/219
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:06Z
+- **Content SHA-256**: `39ba268cc31310eead70812785e090887cf4f5b46c4553f93b39b7e76000c7f5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-mark-chart.svg` | HTTP 200 | 36063 bytes | SHA-256 `1a26372e0c2ef86cb762799b97c5eaecc123111617c3336543c3c5bfea48d59a` | https://conjectures.claude.com/data/c/219/v1/files/1a26372e0c2ef86cb762799b97c5eaecc123111617c3336543c3c5bfea48d59a-36063/figures/ev-mark-chart.svg
+- `share.png` | HTTP 200 | 48337 bytes | SHA-256 `25dd5eed6dca203a25348df1586c721623512d5679912cbba6ffc7c1bf1cfa7c` | https://conjectures.claude.com/data/c/219/v1/files/25dd5eed6dca203a25348df1586c721623512d5679912cbba6ffc7c1bf1cfa7c-48337/share.png
+- `figure.svg` | HTTP 200 | 52276 bytes | SHA-256 `273a5dc7afc304c8562b95f5333aaef895bcda2d1da20a68ea3b9cb56833da17` | https://conjectures.claude.com/data/c/219/v1/files/273a5dc7afc304c8562b95f5333aaef895bcda2d1da20a68ea3b9cb56833da17-52276/figure.svg
+- `figures/ev-writer-chart.svg` | HTTP 200 | 28288 bytes | SHA-256 `78510fa08494ae8f25b2266d948e6136555a01ac0b28443b834f10d81fda330d` | https://conjectures.claude.com/data/c/219/v1/files/78510fa08494ae8f25b2266d948e6136555a01ac0b28443b834f10d81fda330d-28288/figures/ev-writer-chart.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 32328 bytes | SHA-256 `d56ddbc88f53f6762c3502e8c2d1eb7f1fe5c3508568cbf84095bb5946fbc783` | https://conjectures.claude.com/data/c/219/v1/files/d56ddbc88f53f6762c3502e8c2d1eb7f1fe5c3508568cbf84095bb5946fbc783-32328/figures/ev-genomes-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Host enzymes can modify the ribosomes of organelles, but mitochondria and chloroplasts are too ancient to reveal how early such modification begins. A younger organelle, the nitroplast, arose from a nitrogen-fixing cyanobacterium and already imports proteins from its algal host. If the conjecture is correct, these proteins would include RlmH, a ribosomal RNA methyltransferase whose gene is missing from the nitroplast and nearly all of its free-living relatives. Hosts could thus modify an organelle’s core machinery early in its evolution.
 
+### Block `sum`
+
 In many bacteria, uridine 1915 (U1915) of 23S rRNA is converted to pseudouridine, which RlmH then methylates [1][2][3] (Fig. 1a). The product, 3-methylpseudouridine, leaves a trace in RNA sequencing data because reverse transcriptase misreads it. Marine metatranscriptomes now reveal such misreads in nitroplast rRNA. In the nitroplast lineage hosted by the alga *Braarudosphaera bigelowii*, U1915 was misread in 71% of pooled RNA read pairs but not in any DNA read pairs. This difference indicates that the rRNA is modified, yet the *rlmH* gene was not detected in any of 47 nitroplast genomes (Fig. 1b, c). Instead, the alga’s transcripts encode two forms of RlmH: one is presumed to serve the chloroplast, whereas the other, an apparent duplicate, is fused to the sequence that targets proteins to the nitroplast. The nitroplast may therefore import this duplicate to make 3-methylpseudouridine at U1915 (Fig. 1a).
+
+### Block `fig`
 
 ![A bacterium methylates U1915 of its 23S rRNA with its own RlmH, whereas the nitroplast may import an algal RlmH that carries a nitroplast targeting sequence, and bars show that nitroplast rRNA is often misread at U1915 although no rlmH gene was found in nitroplast genomes.](figure.svg)
 
 The alga *Braarudosphaera bigelowii* may supply its nitrogen-fixing organelle, the nitroplast, with the methyltransferase RlmH. (a) In many bacteria, RlmH from their own gene methylates pseudouridine at 23S rRNA position U1915. The alga appears to encode one RlmH presumed to serve the chloroplast and an apparent duplicate fused to the nitroplast targeting sequence. This duplicate may be imported and methylate nitroplast 23S rRNA. Dashes mark proposed or undetected features. (b) Reverse transcriptase misreads methylated U1915 as another base. In this alga’s nitroplast lineage, U1915 was misread in 71% of 642 pooled RNA sequencing read pairs, indicating an unidentified modification. Nitroplast DNA, the control for genomic substitution, showed no misreads in 736 read pairs. Misread rates in cyanobacterial RNA were 65% for *Prochlorococcus* (control with *rlmH*) and 0.10% for *Synechocystis* (control without *rlmH*). (c) Searches found *rlmH* in none of 47 nitroplast genomes, whereas RluD-family pseudouridine synthase genes, the control for gene detection, were found in all four genomes tested.
 
-### Marine metatranscriptomes indicate that nitroplast 23S rRNA is modified at U1915, the nucleotide that RlmH methylates in bacteria.
+### Block `ev-mark`: Marine metatranscriptomes indicate that nitroplast 23S rRNA is modified at U1915, the nucleotide that RlmH methylates in bacteria.
 
 Methylation by RlmH prevents U1915 from base pairing, so reverse transcriptase misreads the site as another base. Such misreads were rare in two free-living relatives of the nitroplast: *Crocosphaera watsonii* (0.5% of reads), which usually lacks *rlmH*, and cultured *Synechocystis* (0.10%), which lacks the gene. Misreads were absent or nearly absent in the nitrogen-fixing endosymbiont of the diatom *Epithemia*. By contrast, misreads were common in *Synechococcus* (74%) and *Prochlorococcus* (65%), cyanobacteria that encode RlmH and served as positive controls (Fig. 2). The nitroplast (UCYN-A) resembled these controls rather than the two relatives. In data pooled from three sequencing projects, U1915 was misread in 102 of the 143 rRNA molecules assigned to the nitroplast by the sequence flanking this site (Fig. 2). A stricter assignment rule gave a similar rate (64% of reads) in seven further projects with working positive controls. Six other projects were excluded because their positive controls had under 10% misreads; in a separate count, 12% of nitroplast reads there were misread (16 of 137), and the 13 projects pooled gave 55%. The site was most often misread as adenine, as in the controls, and the overall misread rate remained high when three nitroplast lineages were counted separately, including A2, the lineage found in *B. bigelowii*. A substitution in the genome could mimic a misread, but it would appear in DNA as well as in RNA. In lineage A2, however, U1915 was misread in 71% of 642 pooled RNA read pairs but not in any of 736 DNA read pairs (one whole-genome-amplified library; the RNA came from other, environmental samples; Figs. 1b, 2). The misreads thus point to a modification of the RNA itself.
 
@@ -29,7 +43,7 @@ Reverse transcriptase misreads indicate that nitroplast 23S rRNA is modified at 
 - **Method** Custom programs counted any base other than T at U1915 (*E. coli* numbering) as a misread. A read pair with nitroplast sequence on both sides of U1915 was counted as one molecule, whereas the stricter rule counted single reads that matched the nitroplast from position −50 to +8, U1915 aside. This rule also required the read pair to match the nitroplast sequence from +45 to +75, which differs from that of *C. watsonii* at +68. The rule could score overlapping mates twice, but a count by read pair gave 63% (380 of 603). Read pairs were assigned to lineage A1, A2, or A4 by lineage-specific bases, with the same rule for RNA and DNA. The expected misread rates, including at least 40% for the nitroplast and under 1% for relatives without *rlmH*, were specified before the full counts. The looser rule, which used one downstream base and was tested in the seven further projects, was also specified in advance, as were the survey of bacterial orders and the rejection criterion for the count of *C. watsonii*-like reads. The stricter rule was exploratory, and the exclusion of projects whose positive controls had under 10% misreads, the survey rechecks, and the decision not to apply the rejection criterion were all post hoc.
 - **Outputs** Misread and total counts at U1915 were obtained for each organism and run.
 
-### Searches of 47 nitroplast genomes did not find an *rlmH* gene to account for the modification at U1915.
+### Block `ev-genomes`: Searches of 47 nitroplast genomes did not find an *rlmH* gene to account for the modification at U1915.
 
 In *E. coli*, U1915 is modified by two enzymes: RluD converts it to pseudouridine, and RlmH is required to methylate it [1][2] (Fig. 3a). Nitroplast (UCYN-A) genomes yielded candidates for only the first of these enzymes. The proteins predicted from these genomes had no strong match to a sequence profile of RlmH. Nor did a search of four genomes in all six reading frames reveal an unannotated *rlmH*, although it recovered RluD-family genes from each (Fig. 3a, b). Nearly all of the nitroplast’s free-living relatives also lack *rlmH*, which was found in only 21 of 1,013 species of the order Cyanobacteriales. Of the 86 other species in the nitroplast’s family, only *Crocosphaera* sp. Alani8 had a detectable copy, whose phylogeny and locus suggest that it was acquired late. If the nitroplast instead encodes a different methyltransferase for U1915, that enzyme might be recognized by its absence from relatives without the modification. In each of the two nitroplast genomes tested, 36 proteins lacked a close match in two such relatives, but none of them was a known RNA methyltransferase. In one genome, all 36 either had homologs in other relatives without *rlmH* or appeared too short to be enzymes. The searches thus did not identify any nitroplast enzyme for the methylation step.
 
@@ -44,7 +58,7 @@ Searches of nitroplast genomes did not find the methyltransferase gene *rlmH*. (
 - **Method** Each genome’s proteins, predicted with pyrodigal where needed, were searched with the RlmH profile (Pfam SPOUT_MTase) in pyhmmer at an E-value cutoff of 0.001. Matches of 50 bits or more were counted as *rlmH* (21 Cyanobacteriales species, 50–178 bits); weaker ones (83 species, 11–35 bits, among them two nitroplast species at 12 bits) were not. For six-frame searches, genomes were translated through stop codons, filters were relaxed, and the E-value cutoff was 10. Cyanobacteriales were surveyed from their existing protein annotations, and TrmD served as a positive control. Proteins of GCF_000025125.1 and GCF_020885515.1 were compared with those of the two relatives using phmmer (E-value cutoff 1e−6). A protein whose best bit score was below half its length was counted as unmatched and annotated with Pfam. The survey and the second test for a changed target, a modified form of the first, were exploratory, whereas the criterion for excess read starts in *Synechocystis* was specified in advance.
 - **Outputs** Each genome was scored for *rlmH*, and six-frame searches gave the best bit scores for the RlmH and RluD families. Length, Pfam domains, and homologs were recorded for each unmatched protein.
 
-### Host transcripts and DNA encode a candidate for the missing enzyme, an algal RlmH fused to the nitroplast targeting sequence.
+### Block `ev-writer`: Host transcripts and DNA encode a candidate for the missing enzyme, an algal RlmH fused to the nitroplast targeting sequence.
 
 The genome-reduced nitroplast [4] imports algal proteins [5], so a methyltransferase for its rRNA could come from the host. Such an arrangement is known in vertebrate mitochondria [6] and is predicted for the photosynthetic organelle of the amoeba *Paulinella* [7]. A possible parallel involves bacterial symbionts: the mealybug *Planococcus citri* carries an *rlmI*-like RNA methyltransferase gene of bacterial origin that has a recognizable eukaryotic signal peptide and is expressed about 26 times more strongly in the bacteriome than in the whole insect [8]. Candidates for the nitroplast’s methyltransferase were therefore sought among 3,615 predicted host proteins that carry uTP, the C-terminal nitroplast targeting sequence. These proteins, pooled from many samples, included 14 full-length sequences of an RlmH–uTP fusion (Fig. 4). The fusion is also encoded in host DNA and retains all 12 conserved residues of the RlmH family. In a phylogeny, the fusion fell among the RlmH proteins of haptophytes, the algal group that includes the host, as sister to the RlmH of *Phaeocystis* (branch support 0.89). Most other haptophyte copies (9 of 14) begin with a leader of 35–62 residues that could target them to the chloroplast. In the fusion, the corresponding region has only 17 residues, but *B. bigelowii* also expresses a second RlmH, which appears to have a chloroplast-type leader and to lack uTP. This form, inferred from two separate contigs, was found alongside the fusion in reanalyzed RNA-seq reads [9] from a cultured strain that has lost its nitroplast. Together, these results suggest that the fusion arose when a duplicate of the presumed chloroplast enzyme acquired uTP.
 
@@ -59,12 +73,14 @@ The haptophyte *Braarudosphaera bigelowii* encodes the rRNA methyltransferase Rl
 - **Method** RlmH domains found by hmmsearch (SPOUT_MTase profile) were aligned for the phylogeny if they reached 45 bits and 105 profile columns. A custom program searched assembled contigs of the cultured strain with the fusion protein. The algal RlmH was sought in the proteome database with a custom Smith-Waterman program and with DIAMOND (very-sensitive mode, E-value cutoff 0.001), and *Phaeocystis* and *E. coli* RlmH were added as positive controls.
 - **Outputs** Domain positions, conserved residues, leader length, identity, and phylogenetic placement were recorded for each RlmH sequence. The searches also gave the read depth of each contig and an alignment score for each sequence in the proteome database.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the alga Braarudosphaera bigelowii supplies its nitrogen-fixing organelle with the rRNA methyltransferase RlmH…*
 
 1. **Has the nitroplast gained other rRNA or tRNA modifications from enzymes that first served the chloroplast?** Protein import may give a young organelle new traits besides replacing lost ones. RlmH, rare among the nitroplast’s free-living relatives, apparently acquired its nitroplast targeting sequence as a copy of a presumed chloroplast enzyme, and other enzymes may have followed, since both organelles descend from cyanobacteria. A replacement chloroplast in the dinoflagellate *Karenia mikimotoi* likewise seems to use its predecessor’s RNA-editing pathway [10], and trypanosome mitochondria carry a tRNA modification that bacteria lack [11]. Further borrowed modifications could show that an older organelle shapes how a younger one makes proteins.
 2. **Does a nitroplast protease switch on imported RlmH by cutting off its targeting sequence?** A targeting sequence could decide both where an enzyme goes and when it starts working. Bacterial RlmH needs its C-terminal tail for catalysis [3], so the algal enzyme’s C-terminal targeting sequence may obstruct the active site. A cut is plausible, because mitochondria and chloroplasts cleave N-terminal targeting sequences after import [12], and cyanobacterial proteases trim the C terminus of maturing hydrogenases [13]. Activation by cleavage could reveal how a young organelle comes to process imported proteins, perhaps by reusing an ancestral protease.
+
+### Block `refs`
 
 1. Ero et al. 2008, RNA. “Identification of pseudouridine methyltransferase in *Escherichia coli*.” Deletion, complementation, and in vitro assays showed that *E. coli* YbeA, renamed RlmH, N3-methylates pseudouridine 1915 of 23S rRNA, acting on 70S ribosomes rather than 50S subunits. [Link](https://doi.org/10.1261/rna.1186608)
 2. Purta et al. 2008, RNA. “YbeA is the m3Ψ methyltransferase RlmH that targets nucleotide 1915 in 23S rRNA.” In *Escherichia coli*, *ybeA* (renamed *rlmH*) was required for m3Ψ1915 methylation of 23S rRNA, with homologs in most bacterial lineages but essentially absent from archaea and eukaryotes, apart from orthologs in plant chloroplasts; it noted cyanobacterial genomes with *rluD* but no *rlmH*. [Link](https://doi.org/10.1261/rna.1198108)
@@ -80,7 +96,7 @@ The haptophyte *Braarudosphaera bigelowii* encodes the rRNA methyltransferase Rl
 12. Garrido et al. 2022, Genome Biology and Evolution. “The Evolutionary History of Peptidases Involved in the Processing of Organelle-Targeting Peptides.” Eukaryotes were inferred to have acquired the peptidases that cleave and degrade N-terminal targeting peptides at the time of the mitochondrial and chloroplast endosymbioses. [Link](https://doi.org/10.1093/gbe/evac101)
 13. Devine et al. 2009, BMC Microbiology. “Diversity and transcription of proteases involved in the maturation of hydrogenases in Nostoc punctiforme ATCC 29133 and Nostoc sp. strain PCC 7120.” In cyanobacteria, the specific proteases HupW and HoxW were described as completing maturation of nickel-iron hydrogenase large subunits by cleaving their C termini. [Link](https://doi.org/10.1186/1471-2180-9-53)
 
-### UCYN-A and comparison genomes
+### Block `dat1`: UCYN-A and comparison genomes
 
 Eleven UCYN-A genomes plus *Prochlorococcus*, *Rippkaea*, and one *Crocosphaera* genome searched for *rlmH*
 
@@ -99,7 +115,7 @@ Eleven UCYN-A genomes plus *Prochlorococcus*, *Rippkaea*, and one *Crocosphaera*
 - [GCF_029919255.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029919255.1/)
 - [GCF_001050835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001050835.1/)
 
-### Sea RNA runs
+### Block `dat2`: Sea RNA runs
 
 Six public sea metatranscriptome runs containing nitroplast 23S rRNA reads, from four projects
 
@@ -114,14 +130,14 @@ Six public sea metatranscriptome runs containing nitroplast 23S rRNA reads, from
 - [PRJNA1062801](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1062801)
 - [PRJNA1520463](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1520463)
 
-### Sorted-cell DNA runs
+### Block `dat3`: Sorted-cell DNA runs
 
 DNA reads of sorted UCYN-A cells, the unmodified-template control
 
 - [SRR29740220](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29740220)
 - [SRR29740223](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29740223)
 
-### Control RNA runs
+### Block `dat4`: Control RNA runs
 
 RNA reads of *Crocosphaera watsonii*, *Microcystis*, *Epithemia clementina*, and a *Crocosphaera* ribotype misread at U1915
 
@@ -131,13 +147,13 @@ RNA reads of *Crocosphaera watsonii*, *Microcystis*, *Epithemia clementina*, and
 - [SRR30347337](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30347337)
 - [SRR27504657](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27504657)
 
-### Cultured alga RNA reads
+### Block `dat5`: Cultured alga RNA reads
 
 RNA reads of *Braarudosphaera bigelowii* strain KC1-P2, which has lost its nitroplast
 
 - [DRR256530](https://www.ncbi.nlm.nih.gov/sra/?term=DRR256530)
 
-### Nitroplast proteome deposit
+### Block `dat6`: Nitroplast proteome deposit
 
 Coale 2024 host and UCYN-A protein search set and import candidates
 

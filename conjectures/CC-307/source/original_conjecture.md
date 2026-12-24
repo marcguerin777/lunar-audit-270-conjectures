@@ -1,20 +1,34 @@
-# CC-307: Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements
+# Original Conjecture CC-307 — Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements
 
-- Official URL: https://conjectures.claude.com/genome-gazing/307
-- Catalog version: 1 (2026-12-17T16:22:06Z)
-- Official content_sha256: fb31c97d5b828eaef8c009d7ad59d7b320ed4cf19830b5559cc22d7e5a0e390f
+- **Official URL**: https://conjectures.claude.com/c/307
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:06Z
+- **Content SHA-256**: `fb31c97d5b828eaef8c009d7ad59d7b320ed4cf19830b5559cc22d7e5a0e390f`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-selection-chart.svg` | HTTP 200 | 18997 bytes | SHA-256 `3bd07cc9d0915e9196dd9a0af0e7edd7cbadbf81eeba1a9783ee29b49710ee3c` | https://conjectures.claude.com/data/c/307/v1/files/3bd07cc9d0915e9196dd9a0af0e7edd7cbadbf81eeba1a9783ee29b49710ee3c-18997/figures/ev-selection-chart.svg
+- `share.png` | HTTP 200 | 45996 bytes | SHA-256 `79fb8d02a455e320f49a83516e28c9c7b3a6c356790f602c0f04cb2eddb0b60e` | https://conjectures.claude.com/data/c/307/v1/files/79fb8d02a455e320f49a83516e28c9c7b3a6c356790f602c0f04cb2eddb0b60e-45996/share.png
+- `figures/ev-domains-chart.svg` | HTTP 200 | 22558 bytes | SHA-256 `81e8b7ac8d2c03696afe1944e0f480855f03fa8bc45a182b05dce69d82ee6024` | https://conjectures.claude.com/data/c/307/v1/files/81e8b7ac8d2c03696afe1944e0f480855f03fa8bc45a182b05dce69d82ee6024-22558/figures/ev-domains-chart.svg
+- `figure.svg` | HTTP 200 | 53018 bytes | SHA-256 `83aba79384efc7893cc926d720ae26b8516e54efc9b9f12b5d4f9a237bfe63a9` | https://conjectures.claude.com/data/c/307/v1/files/83aba79384efc7893cc926d720ae26b8516e54efc9b9f12b5d4f9a237bfe63a9-53018/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 18597 bytes | SHA-256 `847a387785e28c4c375ea3bc84bce99551872ccf1e209975fe29a32ba873bf9b` | https://conjectures.claude.com/data/c/307/v1/files/847a387785e28c4c375ea3bc84bce99551872ccf1e209975fe29a32ba873bf9b-18597/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many plasmids and viruses copy their DNA by rolling-circle replication, in which an initiator protein, Rep, nicks one strand at the origin and a separate polymerase extends the cut end. If the conjecture is correct, the nick in some small mobile elements would be made by a Rep that is fused to a polymerase. The same protein could go on to copy the element, probably with a host helicase. Rolling-circle replication would then not always need separate proteins to cut and copy DNA.
 
+### Block `sum`
+
 Rolling-circle initiators (Reps) are sometimes fused to helicases [1], and some mobile elements encode DNA polymerases [2][3]. However, a survey of family A polymerases did not describe any fused to a Rep [4], and two suspected Rep–polymerase fusions showed little or no DNA synthesis [5][6]. Metagenomic sequences now reveal ten related genes (one partial) that each join a predicted Rep to an exonuclease and a family A polymerase. Reads from three samples support this fusion, and pairwise codon comparisons indicate purifying selection on the Rep, which retains both of its DNA-nicking tyrosines across about 50 alleles. Six of the ten genes lie on small mobile elements, including one integrated in an archaeal genome. Each of these six genes contains a candidate target for nicking, a site that resembles the rolling-circle origin of phage phiX174. The fused protein may thus nick these probably archaeal elements at a conserved site inside its own gene (Fig. 1a).
+
+### Block `fig`
 
 ![In typical rolling-circle plasmids Rep nicks the origin and a separate polymerase copies, whereas in likely archaeal mobile elements one predicted Rep–exonuclease–polymerase protein may nick an origin-like site inside its own gene and then copy, above plots showing reads throughout the linker of three fused genes and low Rep dN/dS in three gene pairs.](figure.svg)
 
 A predicted fusion of a rolling-circle initiator (Rep) and a DNA polymerase may nick its own gene. (a) Typically, Rep nicks the origin, and a separate polymerase copies the rolling-circle plasmid. The fusion, encoded by a likely archaeal element, might do both, probably with a host helicase. Nicking tyrosines (Y) occur in about 50 alleles. Six mobile elements carry the phiX174 origin-like site shown (up to two mismatches, position illustrative). Dashes mark untested proposals. (b) At least 100, 12, and 6 metagenomic reads span every Rep–exonuclease linker position in the Reef, Sediment, and Subsurface elements (named after their samples), whereas none would be expected for a misassembled gene. (c) In three pairs of related fused genes, the ratios of nonsynonymous to synonymous substitution rates for Rep are 0.09, 0.13, and 0.20, within the conserved range (below 0.3, where 1 means no selection). Frameshifted controls, which are the whole aligned genes read out of frame, give ratios of 1.1–2.7.
 
-### Metagenomic reads support an intact Rep–exonuclease–polymerase gene and show that one mobile element carrying it is integrated in an archaeal genome.
+### Block `ev-reads`: Metagenomic reads support an intact Rep–exonuclease–polymerase gene and show that one mobile element carrying it is integrated in an archaeal genome.
 
 The fusion is encoded by ten related genes (one partial; an eleventh gene, of full length, is not included in the counts below), six of which lie on assembled mobile elements named after their source samples: Lake, Reef, Mangrove, Sediment, Subsurface, and Enrichment. If the fusion were an assembly chimera, reads would not span the linker between the predicted Rep and the exonuclease. Instead, they spanned every position of this linker in the three most deeply sequenced elements, with at least 100 reads per position in Reef, 12 in Sediment, and 6 in Subsurface (Figs. 1b, 2a). The reads also argue against a gene-calling error, as they gave an open reading frame in all five elements that could be checked, including the more sparsely sequenced Lake and Enrichment. Other reads extended into host DNA, confirming that three elements (Sediment, Enrichment, and a relative of Enrichment) are integrated. For Sediment, 25 reads crossed one junction with host DNA and 41 crossed the other, whereas another 82 crossed the empty site, which is the same locus without the element (Fig. 2b). This site matches a genome from the DHVEG-1 group of archaea, and Enrichment likewise adjoins archaeal genes at one end. The reads thus support a genuine fusion and point to archaeal hosts.
 
@@ -29,7 +43,7 @@ Metagenomic reads support an intact fused gene and one mobile element’s integr
 - **Method** A custom program retrieved reads that shared a 31-mer with an element. Depths were taken from ungapped alignments, and frameshifts were assessed by indel-aware mapping with minimap2. A read was counted as spanning a position if it extended 20 nucleotides to each side with at most two mismatches. Twenty linker-length windows in the polymerase region were the positive controls. The tests of read pairs, depth and reading frame were specified in advance.
 - **Outputs** For each sample, minimum linker depth, median gene depth, and counts of bridging read pairs, stop codons, and indels. Counts of reads across integration junctions, the empty site and excised-circle junctions.
 
-### Codon comparisons in three gene pairs indicate that purifying selection maintains each domain of the fusion, including the predicted Rep.
+### Block `ev-selection`: Codon comparisons in three gene pairs indicate that purifying selection maintains each domain of the fusion, including the predicted Rep.
 
 Even within an intact gene, the Rep could be decaying. The fused genes of three mobile elements (Lake, Enrichment, and Subsurface) were therefore each compared, domain by domain, with a relative from another sequencing project. The ratio of nonsynonymous to synonymous substitution rates (dN/dS) was expected to lie below 0.3 for a conserved Rep and above 0.7 for a decaying one. All three Rep ratios (0.09–0.20) fell in the conserved range (Figs. 1c, 3), as did their 95% bootstrap intervals. By contrast, frameshifted controls, in which each whole aligned gene pair was read out of frame, gave ratios of 1.1–2.7 (a conserved gene read out of frame exceeds 1, so these controls are not neutral). The exonuclease and polymerase were constrained as well (dN/dS of 0.19–0.41 in the Lake and Enrichment pairs; Fig. 3), and likelihood-ratio tests rejected neutral evolution for every domain in every pair. Together, these comparisons argue against decay of the Rep in the genes examined.
 
@@ -44,7 +58,7 @@ Codon comparisons indicate purifying selection on each domain of the fusion. Rat
 - **Method** A custom program estimated pairwise dN/dS by the Nei-Gojobori method, with 95% bootstrap intervals and frameshifted controls (each whole aligned gene pair read at +1 and +2). PAML yn00 and codeml were also applied to each domain, with a likelihood-ratio test against dN/dS = 1. The two Rep thresholds, the limit for synonymous divergence (dS of 1.5), and the separate decay test were specified in advance. Pfam was used to search the six elements for helicase genes.
 - **Outputs** Likelihood-ratio statistics for each domain and gene pair. Nei-Gojobori dN/dS, dS and bootstrap intervals for all but the Subsurface exonuclease and polymerase.
 
-### Protein alignments show that the predicted Rep, although divergent, retains both of the tyrosines that would nick DNA.
+### Block `ev-domains`: Protein alignments show that the predicted Rep, although divergent, retains both of the tyrosines that would nick DNA.
 
 The fused proteins of six assembled mobile elements share just 32–64% amino acid identity, and Pfam recognizes only one of their Rep domains. However, Pfam also misses most of the nearest unfused Reps, so poor recognition marks a divergent branch of Reps rather than an effect of the fusion. Despite this divergence, AlphaFold2 models of two of the six Rep domains resemble solved structures of rolling-circle Reps (TM-score at least 0.60). Moreover, all six domains retain the YxxKY motif, with its two nicking tyrosines (Fig. 4a). These tyrosines remain unchanged across about 50 alleles of the fused gene (Fig. 4b), as do the motif’s lysine and the first of two metal-binding histidines. Such conservation in otherwise divergent proteins fits a role in nicking.
 
@@ -59,7 +73,7 @@ Predicted rolling-circle initiators (Reps) fused to an exonuclease and a polymer
 - **Method** Motif residues were counted at aligned positions, and Reps were scored against Pfam gathering cutoffs. AlphaFold2 models of the Rep, built with family alignments, were compared with solved rolling-circle Reps by TM-score. The test for both metal-binding histidines was specified in advance.
 - **Outputs** Nicking tyrosines, metal-binding motif, and Pfam match for each Rep, and TM-score for each model.
 
-### Metagenome assemblies reveal a candidate target for the Rep, a predicted rolling-circle origin inside the fused gene itself.
+### Block `ev-assemblies`: Metagenome assemblies reveal a candidate target for the Rep, a predicted rolling-circle origin inside the fused gene itself.
 
 In all six assembled mobile elements, the fused gene contains a site that resembles the replication origin of phage phiX174 (Fig. 1a). Each site has at most two mismatches to CGACTTG^ATA (^ marks the predicted nick), a motif that differs from the phage origin by only one nucleotide. An origin inside the *rep* gene is typical of rolling-circle plasmids and has been reported, with the same CTTG^ATA core, for the archaeal Reps Rep74 and Rep75 [7]. Within the site’s motif, the CTTG just before the predicted nick is conserved in eight of the ten fused genes. Conservation extends to the preceding CGA, an arginine codon, even though other codons would encode the same residue: all 14 examined alleles with this arginine use CGA, whereas codons vary at other conserved arginines. Neither the gene nor the motif is confined to the six elements. A search of public contigs found the gene in four other sequencing projects, two of which yielded distinct variants (one partial). The four projects represent three independent sources, as two contain the same lake-sediment DNA. The motif also occurs in 14 of 25 distantly related elements with an unfused Rep, whereas a shuffled motif occurs in 0.7 elements on average. The assemblies thus point to a conserved, origin-like site that the Rep may nick.
 
@@ -70,12 +84,14 @@ In all six assembled mobile elements, the fused gene contains a site that resemb
 - **Method** The whole proteins and their Rep and polymerase halves were used to search the contigs, with reversed sequences as negative controls. A copy was counted as distinct below 95% amino acid identity, and a probable amplification chimera (SRR7181596) was excluded. A circular form was inferred from overlapping contig ends or the assembly graph. The motif search in distant relatives allowed one mismatch and used 150 shuffled motifs. Site conservation was tested in alignment windows, with one less-conserved column allowed. The arginine codon was counted where the site is in frame, which excluded Sediment and one allele from its lineage. Strand bias was measured as G+T content at fourfold degenerate sites in the polymerase half of the gene. The tests of recurrence, circularity, site conservation, and strand bias were specified in advance, with thresholds set when the tyrosines, each site motif, and whole-element G+T were already known.
 - **Outputs** Amino acid identity and reading frame for each contig, and length and form for each element. Motif matches in relatives with an unfused Rep. Site motif, arginine codon, and G+T content for each sequence.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a Rep–polymerase fusion from likely archaeal mobile elements nicks DNA inside its own gene…*
 
 1. **Does the fusion reserve the polymerase for the DNA molecule that encoded it?** Many replicators that make their own polymerase are vulnerable to cheats, copies that drop the gene and borrow the enzyme. In mixed infections, the initiator of phage phiX174 nicked only genomes that encoded it [8]. If translation begins during transcription [9], as it appears to in the archaeon *Thermococcus kodakaraensis*, an emerging Rep could catch the phiX174-like origin in its own gene, bringing the polymerase along. An answer could show whether competition with cheats brought Rep and polymerase together in one gene.
 2. **Does the Rep double as a tether that keeps the polymerase at the replication fork?** Most replicative polymerases need a separate protein to stay on DNA, but this fusion suggests a simpler solution. The phage phiX174 initiator bonds covalently to one end [10] of the nicked strand, and that end travels with the fork [11]. A *Staphylococcus* plasmid Rep makes a *Bacillus* helicase more processive [12] in vitro, and a fused Rep carried at the fork could likewise keep its polymerase copying. The answer might reveal an enzyme that holds one end of a strand while extending the other.
+
+### Block `refs`
 
 1. Kazlauskas et al. 2019, Nature Communications. “Multiple origins of prokaryotic and eukaryotic single-stranded DNA viruses from bacterial and archaeal plasmids.” Rep domain architectures were compared across HUH replicons, with nuclease–SF3 helicase fusions in eukaryotic CRESS-DNA viruses, parvoviruses, and nine bacterial plasmid groups, but not prokaryotic viruses. [Link](https://doi.org/10.1038/s41467-019-11433-0)
 2. Iyer et al. 2008, Biology Direct. “A new family of polymerases related to superfamily A DNA polymerases and T7-like DNA-dependent RNA polymerases.” Identified TV-Pol polymerases related to family A DNA polymerases in mobile elements and viruses, some fused to D5-like helicases and predicted to act as primase-polymerases. [Link](https://doi.org/10.1186/1745-6150-3-39)
@@ -90,7 +106,7 @@ In all six assembled mobile elements, the fused gene contains a site that resemb
 11. Eisenberg et al. 1977, Proceedings of the National Academy of Sciences. “ϕX174 cistron A protein is a multifunctional enzyme in DNA replication.” In phiX174 rolling circles seen by electron microscopy, the 5′ end, presumably with the initiator bound, looped back and accompanied the replication fork around the template. [Link](https://doi.org/10.1073/pnas.74.8.3198)
 12. Soultanas 1999, Nucleic Acids Research. “Plasmid replication initiator protein RepD increases the processivity of PcrA DNA helicase.” RepD, the initiator of *Staphylococcus* plasmid pC221, increased the processivity of the *Bacillus stearothermophilus* helicase PcrA in vitro and enabled it to displace DNA from a nicked substrate. [Link](https://doi.org/10.1093/nar/27.6.1421)
 
-### Linker read runs
+### Block `dat1`: Linker read runs
 
 Reads spanning the fused gene, from Reef (amplified DNA from sorted magnetotactic bacteria) and the Sediment and Subsurface metagenomes
 
@@ -100,7 +116,7 @@ Reads spanning the fused gene, from Reef (amplified DNA from sorted magnetotacti
 - [ERR15087788](https://www.ebi.ac.uk/ena/browser/view/ERR15087788)
 - [PRJEB87250](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB87250)
 
-### Sediment integration site
+### Block `dat2`: Sediment integration site
 
 Sediment metagenome runs covering the integrated element’s ends and empty archaeal site
 
@@ -109,7 +125,7 @@ Sediment metagenome runs covering the integrated element’s ends and empty arch
 - [SRR29278617](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29278617)
 - [PRJNA1119096](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1119096)
 
-### Member source assemblies
+### Block `dat3`: Member source assemblies
 
 Lake sediment assembly containing the 6,039-bp circle and the enrichment run
 
@@ -118,7 +134,7 @@ Lake sediment assembly containing the 6,039-bp circle and the enrichment run
 - [SRR22763440](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22763440)
 - [PRJNA836174](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA836174)
 
-### Further project contigs
+### Block `dat4`: Further project contigs
 
 Runs from four other projects carrying the fused frame on one contig
 
@@ -131,14 +147,14 @@ Runs from four other projects carrying the fused frame on one contig
 - [SRR39243553](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39243553)
 - [PRJNA1478637](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1478637)
 
-### Logan contigs
+### Block `dat5`: Logan contigs
 
 Logan v1.2 assembled contigs of public sequencing runs, through 2025
 
-### GTDB archaeal representatives
+### Block `dat6`: GTDB archaeal representatives
 
 GTDB release R232 archaeal representative genomes searched for further members
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

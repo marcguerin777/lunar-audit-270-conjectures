@@ -1,20 +1,33 @@
-# CC-274: *Eremothecium* fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA
+# Original Conjecture CC-274 — *Eremothecium* fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/274
-- Catalog version: 1 (2026-12-17T16:21:44Z)
-- Official content_sha256: e35be838d4fa0bbb38400796566000d34c63ed37643a07502b869d6554fd1356
+- **Official URL**: https://conjectures.claude.com/c/274
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:44Z
+- **Content SHA-256**: `e35be838d4fa0bbb38400796566000d34c63ed37643a07502b869d6554fd1356`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-match-chart.svg` | HTTP 200 | 31117 bytes | SHA-256 `024ce7a2ce081c705f5c8d8d3f7e814538a161f19f8e9d5c241e1623efd4716a` | https://conjectures.claude.com/data/c/274/v1/files/024ce7a2ce081c705f5c8d8d3f7e814538a161f19f8e9d5c241e1623efd4716a-31117/figures/ev-match-chart.svg
+- `share.png` | HTTP 200 | 47922 bytes | SHA-256 `05de8eb0b7815068c15e8f48e9f07d834db239bd0f990de11ef413b9bd3d063d` | https://conjectures.claude.com/data/c/274/v1/files/05de8eb0b7815068c15e8f48e9f07d834db239bd0f990de11ef413b9bd3d063d-47922/share.png
+- `figures/ev-promoter-chart.svg` | HTTP 200 | 32261 bytes | SHA-256 `37ff52e1b9fa36569188767807e8fbf36dbabaf9b3c985e6299a1c4487dc8e67` | https://conjectures.claude.com/data/c/274/v1/files/37ff52e1b9fa36569188767807e8fbf36dbabaf9b3c985e6299a1c4487dc8e67-32261/figures/ev-promoter-chart.svg
+- `figure.svg` | HTTP 200 | 54966 bytes | SHA-256 `e0b288325a1559b20f7e890a92c3bf4795c72bcba4215ba5136d20c2811a66be` | https://conjectures.claude.com/data/c/274/v1/files/e0b288325a1559b20f7e890a92c3bf4795c72bcba4215ba5136d20c2811a66be-54966/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Fanzors are eukaryotic nucleases that cut DNA at sites specified by a guide RNA. They are typically encoded by mobile elements and are not known to serve their hosts. If the conjecture is correct, a domesticated Fanzor would instead act as a host enzyme in *Eremothecium* fungi, relatives of baker’s yeast. These fungi keep mating-type cassettes but, like their *Kluyveromyces* and *Lachancea* relatives, lack the switching nuclease HO, and switching has not been directly observed in *Eremothecium*. Fanzor2 could make the DNA break that would initiate it, a task that known yeast nucleases perform without a guide. DNA cleavage by a nuclease bound to its own guide RNA would then be part of a eukaryotic life cycle.
 
+### Block `sum`
+
 Like other Fanzors [1][2], Fanzor2 needs a guide RNA, which mobile elements encode at the 3′ end of the nuclease gene. Earlier surveys found a Fanzor2 gene in *Eremothecium* [3] and flagged it as possibly domesticated, without proposing a function [4]. Six genome assemblies from four *Eremothecium* lineages now show that this gene has remained at one locus and retained its catalytic residues (Fig. 1a). The DNA just downstream encodes a candidate guide RNA, and public RNA-seq shows abundant RNA over this region in three of these lineages, separate from the Fanzor2 mRNA in two. This RNA contains a predicted fold with a conserved core, in which 23 of 28 substitutions preserve base pairing, compared with 10 expected by chance. Weaker evidence hints at a link to mating: the gene shares a promoter motif with mating genes, and the RNA partly matches the mating-type locus. *Eremothecium* may thus have domesticated Fanzor2 as a host nuclease guided by this RNA, with the mating-type locus as one possible target (Fig. 1a).
+
+### Block `fig`
 
 ![A mobile element carries Fanzor2 and its guide RNA between loci with no known host role, whereas Eremothecium keeps the gene at one locus beside a candidate guide RNA and may use it to cut the mating-type locus and switch mating type, above bar charts of the protein's slow evolution and the RNA's conserved base pairing.](figure.svg)
 
 *Eremothecium* fungi may have domesticated Fanzor2 as an RNA-guided host nuclease. (a) Fanzor2 is typically encoded by mobile elements with no known host role (left), but in six genomes from four *Eremothecium* lineages, its gene remains at one locus beside a candidate guide RNA detected in 3 of 4 lineages. This RNA could direct Fanzor2, whose catalytic residues are intact, to cut the mating-type locus and initiate mating-type switching, although the RNA matches that locus only at chance level in one of two clades. Solid lines mark observations, and dashed lines mark proposals. (b) Fanzor2 has accumulated 0.390 amino acid substitutions per site across the genus, compared with a median of 0.833 for other genes from the same six genomes. (c) In the candidate guide RNA’s core (the conserved helices of its predicted fold), 23 of 28 substitutions preserve predicted base pairing, compared with 10 expected by chance, that is, if substitutions accumulated regardless of pairing.
 
-### Six *Eremothecium* genome assemblies each carry one slowly evolving Fanzor2 gene at the same locus, with its catalytic residues intact.
+### Block `ev-gene`: Six *Eremothecium* genome assemblies each carry one slowly evolving Fanzor2 gene at the same locus, with its catalytic residues intact.
 
 The six assemblies represent four lineages of the genus: the *Ashbya* group, *E. cymbalariae*, *E. coryli*, and *E. sinecaudum*. In all four, the Fanzor2 gene lies between *OAZ1* and *CWC21*, as previously recorded for three species [5]. By contrast, it was not found at this locus in any of 41 genomes from nine other genera. This distribution indicates that the gene was gained on the branch leading to *Eremothecium*. Since that gain, all four lineages have retained the Asp–Glu–Asp triad that the RuvC nuclease domain needs to cleave DNA. The gene has a frameshift in the *E. cymbalariae* assembly, but this is probably a sequencing error, as public reads from wild *E. cymbalariae*-like yeasts (six fragments from three studies) show an open reading frame. A possible frameshift in an *Ashbya*-like yeast, seen in two RNA fragments, remains unresolved.
 
@@ -27,7 +40,7 @@ The protein as a whole has evolved slowly across the genus, at about half the me
 - **Method** Genomes were translated in six frames, and orthologs were recognized by shared five-residue words and aligned semi-globally with custom programs (minimum coverage 85%). Substitutions per site across the genus (tree length) came from a non-negative least-squares fit of Kimura amino acid distances to a fixed tree. The rate on each branch was measured against 390 genes with a comparable tree length. Both direct counts and a codon model were used to estimate dN/dS. Covariation was sought among 35 protein–RNA pairs, in seven tests specified in advance. A limited literature search did not reveal a host function for any Fanzor.
 - **Outputs** For each genome, Fanzor2 copy number, location, and RuvC residues. For each outgroup, whether the locus is occupied. For each gene, pairwise dN/dS, tree length, and relative branch rates.
 
-### Alignments and public RNA-seq reveal a candidate guide RNA downstream of the Fanzor2 gene, conserved in its predicted fold and detected in three of four lineages.
+### Block `ev-fold`: Alignments and public RNA-seq reveal a candidate guide RNA downstream of the Fanzor2 gene, conserved in its predicted fold and detected in three of four lineages.
 
 The candidate RNA comes from block B, a previously annotated conserved sequence beginning about 250–465 nucleotides (nt) past the Fanzor2 stop codon. If block B folds as RNA, substitutions should tend to preserve its predicted base pairs. Across eight aligned sequences, 23 of 28 single substitutions in the core helices preserved pairing, compared with 10 expected by chance (*P* about 0.0002; Fig. 1c). Across all 52 predicted pairs, 27 substitutions preserved pairing and 17 broke it. In four further lineages, 18 of 29 substitutions (62%) preserved pairing, below the expected 70% but above the median of 39% for permuted pairings (*P* = 0.004). Block B also ranked first for preserved pairing among 326 conserved blocks in four genomes, a set that included tRNAs and small nuclear RNAs, although one small nuclear RNA block came close. Block B’s core pairs contained G·U 67 times but never the mismatch A·C (79 and 4 times, respectively, across all 52 pairs), which indicates that the Fanzor2 strand is the one that folds. Near the fold’s 3′ end, 21 unpaired nucleotides form the proposed guide segment, which would bind target DNA. Related Fanzor2 guide RNAs have a similar overall layout, which weakly supports this role, but most have a hairpin that the *Eremothecium* RNA lacks.
 
@@ -42,7 +55,7 @@ In the *E. cymbalariae*- and *E. coryli*-like yeasts, the block B transcript is 
 - **Method** The alignment was folded by a custom minimum-free-energy program that combines simplified energies with a covariance term. Each substitution was placed on the species tree and scored for whether it preserved a pair. The core (44 of the 52 predicted pairs) was an exploratory choice. To obtain the *P* value, evolution from the reconstructed ancestor was simulated 400,000 times, with the observed number of substitutions on each branch (transition fraction 0.46) and helices chosen anew each time. The further lineages were tested against permuted pairings and a 70% threshold specified in advance. Read pairs from eight RNA-seq runs were mapped to the loci of *E. cymbalariae* and *E. coryli*, and three goji runs supplied further fragment ends. The runs with *Ashbya*-like and *E. sinecaudum*-like yeasts were unstranded. Other yeast genes served as the reference for abundance, and untemplated A tracts marked poly(A) sites.
 - **Outputs** The consensus fold of block B and, for each helix, the numbers of pair-preserving and pair-breaking substitutions.
 
-### Promoter sequences from three species show that the Fanzor2 gene, like mating genes, has a candidate repressor-binding site that could confine expression to haploid cells.
+### Block `ev-promoter`: Promoter sequences from three species show that the Fanzor2 gene, like mating genes, has a candidate repressor-binding site that could confine expression to haploid cells.
 
 In diploid budding yeasts, the a1-α2 heterodimer represses haploid-specific genes, including the gene for HO, the nuclease that initiates mating-type switching. A conserved a1-α2 binding site upstream of the Fanzor2 gene would therefore suggest that this gene is also haploid-specific (Fig. 2). All six *Eremothecium* assemblies had a candidate a1-α2 site in this region, matching 9–12 of the 12 consensus positions. However, close matches are common in any one genome: 8–10% of promoters match at least 10 positions. To single out conserved sites, 4,079 ortholog groups were ranked by the total number of positions matched across three species (*A. gossypii*, *E. sinecaudum*, and *E. cymbalariae*). The Fanzor2 gene ranked near the top, alongside three genes in the mating pheromone pathway (*STE4*, *STE5*, and *STE18*; Fig. 2). Its high rank remained significant after correction for multiple testing (*P* = 0.014) and persisted under three alternative scoring methods. In RNA-seq of wild yeasts that express both a1 and α2, Fanzor2 mRNA was scarce. Repression by a1-α2 could explain this scarcity, although antisense RNA covered the gene in one lineage. Overall, the promoter hints at a role for Fanzor2 in haploid cells.
 
@@ -57,7 +70,7 @@ Like three mating genes, the Fanzor2 gene has a candidate binding site for the a
 - **Method** Up to 800 nt upstream of each start codon, both strands were searched for the a1-α2 consensus (CRTGT-N7-TACATCA) with a custom program. Each gene’s best site scored up to 12 in each species, and the three scores were added. The frequency of matches in a single genome was measured within 600 nt of the start codon. The correction for multiple testing covered the different motifs and statistics tried. The three alternative methods searched a uniform 400-nt window, scored sites with a *Saccharomyces cerevisiae* weight matrix, or adjusted for sequence length.
 - **Outputs** Each gene’s best site in each species, with its position and score, and a ranking of ortholog groups by total score.
 
-### Genome scans point to the mating-type locus as a possible target, but its match to the proposed guide is at chance level in one of two clades.
+### Block `ev-match`: Genome scans point to the mating-type locus as a possible target, but its match to the proposed guide is at chance level in one of two clades.
 
 The candidate a1-α2 binding site in the Fanzor2 promoter raised the possibility that the nuclease targets the mating-type locus. In *Eremothecium*, this locus occurs in several copies (cassettes), although these fungi lack the nuclease HO [6]. To identify candidate targets, whole genomes were scanned for sites that match the proposed guide segment and recur across lineages. In each of four scans, the best such site lay in the cassettes, at the end of their shared region X (Fig. 3). A cut there, 12–19 nt before the mating-type-specific region, could initiate mating-type switching, as cuts by HO [7] or the domesticated transposase Kat1 [8] do in related yeasts. In one clade (*E. sinecaudum* and *E. coryli*), the guide segment would form 14 consecutive base pairs with X, including one G·U pair (Fig. 3). The adjoining triplet, ACG, is a candidate for the target-adjacent motif (TAM) that a Fanzor also requires. Only 1–2% of shuffled guides found an equally good site beside ACG, although the match was unremarkable when the TAM was ignored.
 
@@ -74,12 +87,14 @@ Genome scans weakly support the mating-type locus as a Fanzor2 target. The map p
 - **Method** In the blind scans, custom programs matched each lineage’s guide (beginning 5′-ACCACAUAA) against both strands of its genome, with no TAM requirement. For each of several starts, the top site recurring at orthologous positions was tested against 200–400 sets of shuffled guides. In separate searches, matches over 12–15 nt had to lie beside ACG, AAC (the TAM for a start one nucleotide earlier), or a looser form of these motifs. Fisher’s exact test related the residue equivalent to Glu194 (Glu260 in ApmFz2) to the central TAM nucleotide. The match to X was exploratory, whereas the thresholds of each scan and the five sequence-blind definitions of a target (12 consecutive pairs, at most one G·U) were specified in advance. The boundaries of the guide segment were also exploratory.
 - **Outputs** For each scan and start, the top recurring site and how often shuffled guides equaled it. For each genome, the pairing with X and any competing sites. For each family, the central TAM nucleotide and the residue equivalent to Glu194.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Eremothecium fungi have domesticated the RNA-guided nuclease Fanzor2 from a mobile element…*
 
 1. **Did Fanzor2 acquire its guide sequence when a mobile ancestor inserted into the mating-type locus?** To serve its host, a selfish nuclease must gain a useful target. Fanzor’s bacterial relative TnpB records its transposon’s insertion site in its guide [9] and cuts vacant sites, maintaining the transposon [10] through recombination. If Fanzor2 cuts the mating-type locus, its guide sequence may be flanking DNA that was moved with the gene, by rearrangement rather than transposition, from an old insertion at that locus, where the yeast *Kluyveromyces lactis* can switch mating type by cutting probable transposon remnants [8]. An answer could show whether a chance insertion turned transposon maintenance into mating-type switching.
 2. **Does trimming of the long guide transcript control when Fanzor2 can cut DNA?** Any domesticated nuclease must be kept from cutting at the wrong time. In two *Eremothecium* lineages, the candidate guide’s transcript is roughly twice the predicted length and might be an inactive precursor. Fanzor2 could trim it, much as prokaryotic TnpB can process its guide from its own, potentially inhibitory mRNA [11], or host enzymes could trim it, much as the RNA exosome of baker’s yeast processes telomerase RNA [12]. An answer could show whether the host tamed this nuclease partly through its RNA.
+
+### Block `refs`
 
 1. Saito et al. 2023, Nature. “Fanzor is a eukaryotic programmable RNA-guided endonuclease.” Eukaryotic Fanzor proteins cleaved dsDNA guided by omegaRNA and edited human cells, with activity emerging at 7–10-nt guides and plateauing around 11–13 nt (11–12 nt for two Fanzor2 enzymes). [Link](https://doi.org/10.1038/s41586-023-06356-2)
 2. Jiang et al. 2023, Science Advances. “Programmable RNA-guided DNA endonucleases are widespread in eukaryotes and their viruses.” Surveyed diverse Fanzors across eukaryotes and viruses, finding transposase associations and multiple evolutionary radiations, and showed they are RNA-guided DNA endonucleases that edit human cell genomes. [Link](https://doi.org/10.1126/sciadv.adk0171)
@@ -94,7 +109,7 @@ Genome scans weakly support the mating-type locus as a Fanzor2 target. The map p
 11. Nety et al. 2023, The CRISPR Journal. “The Transposon-Encoded Protein TnpB Processes Its Own mRNA into ωRNA for Guided Nuclease Activity.” Purified TnpB generated its guide RNA from its own mRNA by 5′ processing, and a region of that mRNA inhibited DNA cleavage, a potential regulatory mechanism. [Link](https://doi.org/10.1089/crispr.2023.0015)
 12. Coy et al. 2013, PLoS ONE. “The Sm Complex Is Required for the Processing of Non-Coding RNAs by the Exosome.” In *Saccharomyces cerevisiae*, the exosome processed telomerase RNA from a polyadenylated precursor into its mature form, a step that required an intact binding site for Sm proteins. [Link](https://doi.org/10.1371/journal.pone.0065606)
 
-### Eremothecium genome assemblies
+### Block `dat1`: Eremothecium genome assemblies
 
 Six assemblies of five *Eremothecium* species, *A. gossypii* in two strains, and a second genome filed as *E. coryli*
 
@@ -106,7 +121,7 @@ Six assemblies of five *Eremothecium* species, *A. gossypii* in two strains, and
 - [GCA_000710315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000710315.1/)
 - [GCA_062053292.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062053292.1/)
 
-### E. sinecaudum GenBank records
+### Block `dat2`: E. sinecaudum GenBank records
 
 Chromosome and mitochondrial records of *E. sinecaudum* ATCC 58844 with the depositors’ conserved-sequence mark
 
@@ -120,14 +135,14 @@ Chromosome and mitochondrial records of *E. sinecaudum* ATCC 58844 with the depo
 - [CP014249](https://www.ncbi.nlm.nih.gov/nuccore/CP014249)
 - [NC_030895.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_030895.1)
 
-### Sequencing runs with yeast contigs
+### Block `dat3`: Sequencing runs with yeast contigs
 
 A metagenome run and a wild citrus RNA-seq run (filed as genomic DNA) holding contigs of unnamed *Eremothecium* lineages
 
 - [SRR24994263](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24994263)
 - [SRR35336433](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35336433)
 
-### Plant sequencing runs
+### Block `dat4`: Plant sequencing runs
 
 Plant samples carrying *E. cymbalariae*-like, *E. coryli*-like, *Ashbya*-like, or *E. sinecaudum*-like yeasts
 
@@ -161,7 +176,7 @@ Plant samples carrying *E. cymbalariae*-like, *E. coryli*-like, *Ashbya*-like, o
 - [SRR11814930](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11814930)
 - [SRR11814964](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11814964)
 
-### Outgroup yeast genomes
+### Block `dat5`: Outgroup yeast genomes
 
 Annotated budding-yeast assemblies without the gene, used for comparison
 

@@ -1,22 +1,37 @@
-# CC-161: X11, an uncultured lineage from coastal mud, may branch between Asgard archaea and eukaryotes
+# Original Conjecture CC-161 — X11, an uncultured lineage from coastal mud, may branch between Asgard archaea and eukaryotes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/161
-- Catalog version: 2 (2026-12-17T16:20:34Z)
-- Official content_sha256: f9d99f98e3f18439257276664ab824dc38e011adde49963eab2ed6b29338a214
+- **Official URL**: https://conjectures.claude.com/c/161
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:20:34Z
+- **Content SHA-256**: `f9d99f98e3f18439257276664ab824dc38e011adde49963eab2ed6b29338a214`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 46192 bytes | SHA-256 `2c76ba1975361281c78f931ec72968e21b4951870002bb11c5e465700717171c` | https://conjectures.claude.com/data/c/161/v2/files/2c76ba1975361281c78f931ec72968e21b4951870002bb11c5e465700717171c-46192/share.png
+- `figure.svg` | HTTP 200 | 23793 bytes | SHA-256 `835de35be39b859d147dd2abb1baea5e2e156719a21287fda95aa76f57e9e5d4` | https://conjectures.claude.com/data/c/161/v2/files/835de35be39b859d147dd2abb1baea5e2e156719a21287fda95aa76f57e9e5d4-23793/figure.svg
+- `figures/ev-counts-chart.svg` | HTTP 200 | 20223 bytes | SHA-256 `b2cc2c6a43565beeff09c723b73e8253085e053777ba20194dbeabfe9ac56fe0` | https://conjectures.claude.com/data/c/161/v2/files/b2cc2c6a43565beeff09c723b73e8253085e053777ba20194dbeabfe9ac56fe0-20223/figures/ev-counts-chart.svg
+- `figures/ev-rrna-chart.svg` | HTTP 200 | 17595 bytes | SHA-256 `d38f5aeefe05ebbff758f8e612de82ead9d40b9c3c2fef3d0edba1cc746656c4` | https://conjectures.claude.com/data/c/161/v2/files/d38f5aeefe05ebbff758f8e612de82ead9d40b9c3c2fef3d0edba1cc746656c4-17595/figures/ev-rrna-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Anthropic
 
+### Block `sig`
+
 Asgard archaea are the closest known relatives of eukaryotes, yet they lack the nucleus and mitochondria that the last eukaryotic common ancestor already had. The steps between these two kinds of cell must be inferred, because no living lineage is known to have branched off along the way. If the conjecture is correct, X11, an uncultured lineage from coastal mud, would be such an offshoot. Studying it could reveal which features of complex cells came first.
 
+### Block `sum`
+
 In phylogenomic trees, the branch leading to eukaryotes (the eukaryote stem) joins the Asgard archaea [1][2] within or beside the group Heimdallarchaeia [3][4]. Such trees rely on genomes, but environmental ribosomal RNA (rRNA) has revealed further deep lineages, including putative Asgard relatives [5] and novel eukaryotes, two of which (NL5 and NL11) branched outside all eukaryotic sequences in their survey’s reference tree [6]. Trees of concatenated 16S and 23S rRNAs from coastal-mud metatranscriptomes now place X11 on the eukaryote stem (Fig. 1a). Even models that allow for site-specific base preferences and for convergence with eukaryotes mostly favor this position over the best one within archaea. The margin is narrow, at 11–22 log-likelihood units (−3 to 24 across trees and alignments in an independent reanalysis; Fig. 1b). The mud also contains mRNAs that covary in abundance with X11’s rRNA, and membrane proteins encoded by these mRNAs likewise favor the stem. X11 may thus have branched off after the eukaryotic line split from Asgard archaea but before the last eukaryotic common ancestor.
+
+### Block `fig`
 
 ![A genome tree with no offshoot between Asgard archaea and eukaryotes stands beside an rRNA tree in which a dashed branch leaves the eukaryote stem for X11, an unseen cell known from its 16S and 23S rRNAs, above bars showing that X11’s rRNA favors the stem, only narrowly once convergence is modeled, and that co-occurring membrane proteins also favor it.](figure.svg)
 
 X11, an uncultured lineage from coastal mud, may branch from the eukaryote stem, the branch leading to the last eukaryotic common ancestor. (a) Simplified trees distinguish X11’s observed ribosomal RNAs (rRNAs, solid) from its proposed cell and branch (dashed). The usual genome tree has no known stem offshoot. Asgard archaea have no nucleus. (b) Bars show the stem’s log-likelihood lead over the best archaeal position (0, no preference), with tips spanning ranges. Under the standard model, X11 rRNA scores 94–105 units, whereas known Asgard archaea (control) score at most 4.6 (21 in a second taxon set, where X11 scores 95). Once convergence with eukaryotes is modeled, the lead is narrow: X11 scores 11–22 in the main analysis and −3 to 24 in an independent reanalysis, both allowing site-specific base preferences, and 2–5 in a low-power test without these preferences. (c) Candidate proteins (16 fragments) are encoded by mRNAs of unidentified source that covary with X11 rRNA. With convergence modeled, the proteins score 54–68 units, whereas simulated archaea (control) score at most 6. The membrane subset (six fragments from four proteins, comprising three membrane proteins and one soluble subunit) scores 52–63, and the ribosomal subset (seven proteins) scores an inconclusive 6–7.
 
-### Ribosomal RNA trees place X11 on the eukaryote stem, as sister to all eukaryotes, but only narrowly once convergent evolution is modeled.
+### Block `ev-rrna`: Ribosomal RNA trees place X11 on the eukaryote stem, as sister to all eukaryotes, but only narrowly once convergent evolution is modeled.
 
 The separately assembled 16S and 23S rRNAs of X11 are archaeal in structure, and the 23S appears to be circular, as in archaea but not eukaryotes [7]. Nevertheless, in trees that included 58 Asgard archaea, the concatenated rRNAs fell outside every Asgard clade and grouped with eukaryotes (100% bootstrap support; Fig. 2a). The standard general time-reversible (GTR) model favored the eukaryote stem over the best archaeal position by 94–105 log-likelihood units, whereas this lead was at most 4.6 units for known Asgard archaea tested in this taxon set (in one of the two alignments, before a contaminated sequence was removed) and up to 21 units for archaeal controls in the second set described below, where X11’s lead was 95 units (Figs. 1b, 2b). However, deep placements depend on model fit [1], and an archaeon could be drawn to the stem if its rRNA had converged on that of eukaryotes. Such convergence was therefore modeled explicitly in a second taxon set. Under GTR, X11’s lead then fell to 2–5 units, but this test lacked power, as even simulated stem lineages had only small leads. Under site-profile models, which let base preferences vary among sites, X11 retained a lead of 11–22 units (Fig. 2b). In the main analysis under these models, no simulated archaeon matched this lead, and 60 real archaea scored at most 1.3 units. Site-profile models thus still favor the stem, although narrowly.
 
@@ -31,7 +46,7 @@ Ribosomal RNAs of lineage X11 favor the eukaryote stem, the branch leading to eu
 - **Method** Sequences were aligned to archaeal and eukaryotic covariance models with Infernal, and trees were built in IQ-TREE (GTR+F+R5, 1,000 ultrafast bootstraps). Custom programs scored placements, with a 12-profile mixture in place of CAT-GTR, and fitted convergence models in which X11 and the stem can share shifts in rate and base preference. Control archaea were placed without their relatives, and the DPANN controls were fitted under one convergence model. Strong artificial convergence was created by substituting eukaryotic bases into Asgard rRNAs (125–187 of 3,187 columns), and half that strength served as the positive control. Criteria for the placement, simulation and segment tests were specified in advance, and the richest convergence models were exploratory.
 - **Outputs** Branch support and log-likelihood leads for X11, controls, and simulations under each model and alignment. Leads for individual rRNA segments and read coverage at assembly junctions.
 
-### Metatranscriptome read counts reveal mRNAs that covary with X11’s rRNA at three coastal sites, providing candidates for the lineage’s protein-coding genes.
+### Block `ev-counts`: Metatranscriptome read counts reveal mRNAs that covary with X11’s rRNA at three coastal sites, providing candidates for the lineage’s protein-coding genes.
 
 Because the genome of X11 has not been sequenced, its genes were sought among mRNAs from coastal mud. An mRNA from X11 should appear only in sequencing runs that contain X11’s rRNA, and the two should rise and fall together. Indeed, candidate mRNAs for ribosomal proteins, the elongation factor EF-1α, and the translocon subunit Sec61 accompanied the rRNA in Texas, Hong Kong, and nearby Shenzhen. These mRNAs were not found in the 28 runs with little or no X11 rRNA (0–52 molecules), where sequencing depth alone would have predicted about 15 ribosomal-protein read pairs (Fig. 3a). At each site, pooled housekeeping mRNAs also rose and fell with the rRNA (Spearman’s ρ = 0.71–0.85; Fig. 3b). Although some runs had been used to select the mRNAs, the correlation persisted in 34 held-out Texas runs (ρ = 0.75, compared with −0.04 and 0.44 for two sets of control mRNAs). The covarying mRNAs, which also include those for EF-2, ESCRT proteins, and tubulins, are of both archaeal and eukaryotic type. Overall, the counts modestly favor X11 itself as the source of these mRNAs, rather than a neighboring organism that covaries by chance (likelihood ratio 2–10).
 
@@ -46,7 +61,7 @@ Candidate mRNAs of unidentified source covary with rRNA of the uncultured lineag
 - **Method** Candidate mRNAs were selected partly by codon usage. A custom program counted read pairs at least 88% identical to each mRNA (59 ribosomal-protein, 69 EF-1α, and 38 Sec61 pairs) and ranked runs by their number of distinct X11 rRNA molecules. Counts were normalized to sequencing depth before Spearman correlations were calculated for each site. Links to the rRNA were sought in 6,464 unique mRNA read pairs. Criteria for the Texas correlation (ρ of at least 0.8), the tubulin test in 14 further Texas runs, and the recurrence of control mRNAs were specified in advance, and most other counts were exploratory.
 - **Outputs** Read pairs per mRNA set in X11-rich, X11-poor, and X11-free or nearly free runs, and correlations per site.
 
-### Protein trees also favor the eukaryote stem for membrane proteins encoded by the covarying mRNAs, but are inconclusive for ribosomal proteins once convergence is modeled.
+### Block `ev-proteins`: Protein trees also favor the eukaryote stem for membrane proteins encoded by the covarying mRNAs, but are inconclusive for ribosomal proteins once convergence is modeled.
 
 To trace the origin of the mRNAs that covary with X11’s rRNA, 16 fragments of the encoded proteins were concatenated and placed on a tree of archaea and eukaryotes. Even under the most stringent models of convergent evolution, the fragments favored the eukaryote stem over the best archaeal position by 54–68 log-likelihood units, whereas 13 simulated archaea reached at most 6 units (Fig. 1c). The seven ribosomal proteins contributed little to this lead, together scoring only 6–7 units, and most of it came instead from the membrane proteins Sec61, STT3, and V-ATPase subunit c, analyzed with the soluble V-ATPase subunit B (Fig. 1c). This membrane set favored the stem by 52–63 units over archaea and by 59–80 units over living eukaryotes. Chimeric sequences could distort such placements, as one study suggested for the EF-2 of Lokiarchaeota [11]. However, the fragments do not appear to be misassembled from archaeal and eukaryotic reads, because 131 of 209 individual molecules, read without assembly, already encoded both archaea-specific and eukaryote-specific residues. In a separate count, this combination appeared in five of seven genes and was about as common in two fast-evolving eukaryotes, so it does not by itself indicate a stem position. Given their placement, the membrane proteins may belong to a stem lineage, but it is not known whether that lineage is X11.
 
@@ -57,12 +72,14 @@ To trace the origin of the mRNAs that covary with X11’s rRNA, 16 fragments of 
 - **Method** A custom program placed the fragments on a fixed reference tree under C60 site profiles. Convergence was modeled as shared shifts in rate and amino acid preference, with C60 or 128 fitted profiles, on a second reference tree that lacks DPANN archaea and has eukaryotes beside Njordarchaeia. Controls were trimmed to matching columns and placed without their close relatives, and simulations were refitted with the model that generated them. The individual molecules read without assembly came from nine genes. The richest convergence model was exploratory.
 - **Outputs** Log-likelihood lead and position along the stem for each gene and concatenated set, under standard and convergence models, with the corresponding values for controls and simulations.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If X11, an uncultured lineage from coastal mud, branches between Asgard archaea and eukaryotes…*
 
 1. **Does X11 make ATP on internal membranes, using the enzyme that became the lysosome’s proton pump?** Internal membranes are a hallmark of eukaryotes, yet their original function is unknown. Proton pumps like the lysosome’s V-ATPase probably evolved from ATP synthases [12], and comparison with the archaeon *Sulfolobus* implies that the V-ATPase moved in from an ancestral cell’s surface [13]. Gene trees suggest that key eukaryotic features preceded mitochondria [14], and if this move did too, the internalized enzyme may have kept making ATP. X11, whose candidate proteins include V-ATPase subunits, might preserve that stage and show whether internal membranes first supplied energy.
 2. **Did giant viruses take some of their seemingly ancient genes from X11’s lineage?** Whether giant viruses helped shape the first eukaryotes depends on when these viruses arose. Several genes of amoeba-infecting medusavirus branch at the root of eukaryotes [15], and some giant-virus aminoacyl-tRNA synthetases appear to predate the last eukaryotic common ancestor [16]. Yet X11 would have split off before that ancestor, so genes taken from X11 much later would look equally old. Close matches in X11 could reveal a host outside the eukaryotes and weaken the case that giant viruses are so ancient.
+
+### Block `refs`
 
 1. Williams et al. 2019, Nature Ecology & Evolution. “Phylogenomics provides robust support for a two-domains tree of life.” Analyses of over 3,000 gene families found eukaryotes consistently nested within archaea, near Heimdallarchaeota, in a two-domains tree when model fit to data was considered. [Link](https://doi.org/10.1038/s41559-019-1040-x)
 2. Imachi et al. 2020, Nature. “Isolation of an archaeon at the prokaryote–eukaryote interface.” Isolated the Asgard archaeon *Candidatus* Prometheoarchaeum syntrophicum MK-D1 and, using a ribosomal-protein tree of cultured organisms, placed it as sister to eukaryotes. [Link](https://doi.org/10.1038/s41586-019-1916-6)
@@ -81,7 +98,7 @@ To trace the origin of the mRNAs that covary with X11’s rRNA, 16 fragments of 
 15. Yoshikawa et al. 2019, Journal of Virology. “Medusavirus, a Novel Large DNA Virus Discovered from Hot Spring Water.” Medusavirus, grown in *Acanthamoeba castellanii*, was placed at the root of the eukaryotic clades in trees of several key genes, including that for DNA polymerase. [Link](https://doi.org/10.1128/jvi.02130-18)
 16. Kijima et al. 2024, Molecular Biology and Evolution. “Complex Genomes of Early Nucleocytoviruses Revealed by Ancient Origins of Viral Aminoacyl-tRNA Synthetases.” Trees of aminoacyl-tRNA synthetases from large and giant DNA viruses suggested that some of the viral enzymes originated before the last eukaryotic common ancestor. [Link](https://doi.org/10.1093/molbev/msae149)
 
-### Hong Kong seagrass RNA
+### Block `dat1`: Hong Kong seagrass RNA
 
 RNA and DNA of sediment under and beside seagrass at San Tau, Hong Kong
 
@@ -92,7 +109,7 @@ RNA and DNA of sediment under and beside seagrass at San Tau, Hong Kong
 - [SRR35786808](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35786808)
 - [SRR35786815](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35786815)
 
-### Shenzhen mangrove RNA
+### Block `dat2`: Shenzhen mangrove RNA
 
 RNA of mangrove sediment, Shenzhen
 
@@ -101,15 +118,15 @@ RNA of mangrove sediment, Shenzhen
 - [SRR31076168](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31076168)
 - [PRJNA1281289](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1281289)
 
-### GTDB release 232
+### Block `dat3`: GTDB release 232
 
 Archaeal and bacterial reference genomes used for backbones and controls
 
-### RNAcentral release 28
+### Block `dat4`: RNAcentral release 28
 
 Noncoding RNA sequences searched for matches to X11 rRNA
 
-### Rfam 15 rRNA models
+### Block `dat5`: Rfam 15 rRNA models
 
 Archaeal and eukaryotic covariance models for 16S and 23S alignment
 
@@ -118,6 +135,6 @@ Archaeal and eukaryotic covariance models for 16S and 23S alignment
 - [RF01960](https://rfam.org/family/RF01960)
 - [RF02543](https://rfam.org/family/RF02543)
 
-### EukProt
+### Block `dat6`: EukProt
 
 Eukaryote proteomes used for protein backbones and controls

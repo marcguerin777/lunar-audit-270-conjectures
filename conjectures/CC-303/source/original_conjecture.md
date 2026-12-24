@@ -1,20 +1,35 @@
-# CC-303: Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site
+# Original Conjecture CC-303 — Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site
 
-- Official URL: https://conjectures.claude.com/genome-gazing/303
-- Catalog version: 1 (2026-12-17T16:22:03Z)
-- Official content_sha256: 39ad9a19d290baa500f824707ecb56c1fb4e53475a82a3c48d0518f647a5ff60
+- **Official URL**: https://conjectures.claude.com/c/303
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:03Z
+- **Content SHA-256**: `39ad9a19d290baa500f824707ecb56c1fb4e53475a82a3c48d0518f647a5ff60`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-reads-chart.svg` | HTTP 200 | 32011 bytes | SHA-256 `2d40f134f869a53f36050ac8ddfb22cfdfdd5db665ca1808d88d29b507487cf0` | https://conjectures.claude.com/data/c/303/v1/files/2d40f134f869a53f36050ac8ddfb22cfdfdd5db665ca1808d88d29b507487cf0-32011/figures/ev-reads-chart.svg
+- `figures/ev-copies-chart.svg` | HTTP 200 | 19319 bytes | SHA-256 `758f1cfc76b40b0d903f7b558903d3d9a62a6f2527e99d980e57146fc7583f7a` | https://conjectures.claude.com/data/c/303/v1/files/758f1cfc76b40b0d903f7b558903d3d9a62a6f2527e99d980e57146fc7583f7a-19319/figures/ev-copies-chart.svg
+- `share.png` | HTTP 200 | 34691 bytes | SHA-256 `c23bb9e393abaf9885d442a2e9f132086a3c0f07576014616ac2dfcaead248e3` | https://conjectures.claude.com/data/c/303/v1/files/c23bb9e393abaf9885d442a2e9f132086a3c0f07576014616ac2dfcaead248e3-34691/share.png
+- `figures/ev-sites-chart.svg` | HTTP 200 | 20259 bytes | SHA-256 `dc0ec16b218748c1a04409dfb6f5bb4b7221bc47469295db1c932737813e1d2f` | https://conjectures.claude.com/data/c/303/v1/files/dc0ec16b218748c1a04409dfb6f5bb4b7221bc47469295db1c932737813e1d2f-20259/figures/ev-sites-chart.svg
+- `figures/ev-lab-chart.svg` | HTTP 200 | 17887 bytes | SHA-256 `ea656a0b109e51ffde5e8072cdcb4e14ab0ab09c20398f7478ceea8f3403b055` | https://conjectures.claude.com/data/c/303/v1/files/ea656a0b109e51ffde5e8072cdcb4e14ab0ab09c20398f7478ceea8f3403b055-17887/figures/ev-lab-chart.svg
+- `figure.svg` | HTTP 200 | 44858 bytes | SHA-256 `ffb4028b1dc0f9259b9bf7f05013eb9b457adb4d77fa97a3944bff74944147ba` | https://conjectures.claude.com/data/c/303/v1/files/ffb4028b1dc0f9259b9bf7f05013eb9b457adb4d77fa97a3944bff74944147ba-44858/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 IS110 elements are bacterial mobile DNAs that use a bridge RNA to select where they insert. Typically, a single loop of this RNA base-pairs with host DNA, giving the element one target sequence. If the conjecture is correct, members of one IS110 family, including IS117 from *Streptomyces*, would instead use multiple loops, each recognizing a different sequence. Insertion would thus remain specific without being confined to one target. This flexibility could let a mobile element insert when its preferred site is missing.
 
+### Block `sum`
+
 A typical IS110 insertion sequence [1] expresses the bridge RNA from its noncoding left end [2][3]. Two guide sequences in the target-binding loop pair with the DNA flanking the insertion point [4], so the loop that selected a site should match both flanks. Genome records now show that many left ends in the IS117 family encode extra predicted loops upstream of the usual one (Fig. 1a). Insertion sites in this family often matched an upstream loop on both flanks (286 of 496), whereas control sites from other IS110 families almost never did (1 of 4,960 trials; Fig. 1b). Moreover, elements with identical left ends sometimes occupied sites that matched different loops. For IS117 itself, four of seven published laboratory insertion sites [5][6] partially matched one upstream loop, and the other three partially matched another. Thus, in IS117 and its relatives, two or more upstream loops of one left end may each select a different insertion site.
+
+### Block `fig`
 
 ![A typical IS110 bridge RNA selects one target with one loop, whereas IS117 has three extra predicted loops, two of which may select different insertion sites, and bars show that 286 of 496 family sites but only 1 of 4,960 control trials match an upstream loop and that three published IS117 sites partially match loop 2 and four loop 3, against 0.15% of possible sites in control DNA.](figure.svg)
 
 IS117 and related IS110 mobile elements may use multiple RNA loops to select different insertion sites. (a) A typical IS110 left end (top) expresses a bridge RNA whose target-binding (usual) loop carries two guides, sequences that pair with one target sequence in host DNA flanking the insertion point. The *Streptomyces* IS117 left end encodes a predicted RNA with three extra loops upstream. Dashed lines mark proposed features. (b) An upstream loop matches both flanks at 286 of 496 IS117-family insertion sites, compared with 1 of 4,960 control trials with sites drawn from other IS110 families. (c) Of seven published laboratory insertion sites of IS117, three partially match loop 2 and four partially match loop 3 (10–12 of 13 guide positions in the best alignment), whereas none matches loop 1 or the usual loop. By chance, 0.15% of possible insertion points (CT dinucleotides) in control DNA match as closely. The seven sites form two sequence classes and therefore represent just two independent matches.
 
-### Genome records show that IS117-family insertion sites often match a predicted upstream loop rather than the loop in the usual position.
+### Block `ev-sites`: Genome records show that IS117-family insertion sites often match a predicted upstream loop rather than the loop in the usual position.
 
 Most long left ends in the IS117 family (303 of 327) encoded one to three predicted loops upstream of the usual target-binding position (Fig. 2a). Any loop that directed an insertion should match the DNA on both sides of the element. Indeed, both flanks matched the same upstream loop at 286 of 496 insertion sites, but in only 1 of 4,960 trials with sites drawn from other IS110 families (Fig. 2a). Such matches recurred in a multi-loop lineage that had been held out from the main analysis. By contrast, in a separate genome search, the loop in the usual position (the donor-adjacent loop) gave the best match only in short left ends that lacked an upstream loop (6 of 10 such left ends, compared with 0 of 334 insertions with longer left ends; Fig. 2b). Upstream loops may thus select many of the insertion sites in this family.
 
@@ -29,7 +44,7 @@ IS117-family insertion sites often match a predicted RNA loop upstream of the us
 - **Method** Custom programs detected loops with a sequence profile (recall about 63%) and located element ends from the donor-binding loop and the CT core, the dinucleotide at the insertion point. A left end was counted as long if at least 250 nucleotides preceded the donor-binding loop. Insertions with confirmed ends were scored over 15 nucleotides (8 of the left flank, the core, and 5 of the right flank), whereas the 496 sites were scored under a different, stricter rule. The separate genome search used another profile, and the held-out records were analyzed blind and then rescored unblinded to count matches.
 - **Outputs** Number of upstream loops per left end, rate at which each loop position matches both flanks, share of sites that no single loop matches, and extent of the matched sequence.
 
-### Genome assemblies show that even elements with identical left ends sometimes occupy sites that match different upstream loops.
+### Block `ev-copies`: Genome assemblies show that even elements with identical left ends sometimes occupy sites that match different upstream loops.
 
 If a left end had only one active loop, the insertion sites of its identical copies would be expected to match that loop alone. This expectation was tested in 12,455 Streptomycetaceae assemblies, where 23 left ends had identical copies at dissimilar sites within the same genome. For 13 of these left ends, the sites instead matched two different upstream loops. In nine of these cases, the entire elements were identical and lay on a single contig longer than 5 Mb. Likewise, in six of seven separately selected pairs of copies with identical left ends, the two copies lay at sites that matched different loops (chance match rate, 1.5–4.5% per site; Fig. 3). An IS117 relative in a draft genome of *Streptomyces acidiscabies*, and another element in a complete *Streptomyces* chromosome, even had copies at sites matching three different loops. A single left end may therefore have more than one target.
 
@@ -44,7 +59,7 @@ IS117 relatives with identical left ends (noncoding regions encoding bridge RNA)
 - **Method** Copies were grouped by identical left end, and the site of each copy was scored against each loop. In the exploratory analysis of selected pairs, element ends were set where the two copies diverged, and each site had to match a loop at 13 or more of 15 nucleotides. The chance match rate for each left end came from 174–233 distinct sites of other recombinase clusters.
 - **Outputs** For each genome set, the number of identical left ends classed as using two loops, using one loop, or unclear. For the selected pairs, the matching loop and score of each copy.
 
-### Published laboratory insertion sites of IS117 itself each partially match one of two upstream loops.
+### Block `ev-lab`: Published laboratory insertion sites of IS117 itself each partially match one of two upstream loops.
 
 IS117 encodes three predicted upstream loops, numbered 1 to 3 from the outermost. Their guides were compared with seven published sites at which IS117 vectors had inserted in two foreign hosts, *Actinosynnema pretiosum* (with an end-modified element) [5] and *Mycobacterium smegmatis* [6]. In its best alignment, each site matched a loop at 10–12 of the 13 guide positions, whereas only 0.15% of possible insertion points (CT dinucleotides) in control DNA did so (Fig. 4). None of the seven sites matched loop 1 or the donor-adjacent loop, which occupies the usual target-binding position. Instead, four sites matched loop 3 and three matched loop 2 (Figs. 1c, 4), and each host yielded sites of both kinds. The original studies had likewise divided the sites into two sequence classes [5][6], so the seven sites count as just two independent matches. Chance nevertheless remains an unlikely explanation, because each class included a site that matched at 11 or more positions, a level reached by 0.02% of possible insertion points in control DNA (*P* < 10⁻⁶). The two published classes may therefore reflect recognition by two different loops.
 
@@ -59,7 +74,7 @@ Seven published IS117 insertion sites from *Actinosynnema pretiosum* and *Mycoba
 - **Method** The published sites and the possible insertion points in control DNA were scored against the 13 positions of each loop’s left and right guides, with the left guide allowed to shift by one nucleotide. A search of the two IS117 studies [5][6] and of papers on IS110 RNAs [2][3][4][7][8] did not find natural arrays of target-binding loops with different guides.
 - **Outputs** For each published site, the matching loop and the number of guide positions matched.
 
-### DNA sequencing reads from *Streptomyces coelicolor* and close relatives reveal a few apparent IS117 insertions at sites that match the same two loops.
+### Block `ev-reads`: DNA sequencing reads from *Streptomyces coelicolor* and close relatives reveal a few apparent IS117 insertions at sites that match the same two loops.
 
 A new IS117 insertion creates two junctions with host DNA (Fig. 5a), which are absent from the reference genome but can appear in individual reads. In public DNA sequencing runs from the element’s native host (*S. coelicolor*) and close relatives, a minority of reads showed such junctions at eight sites, five of which matched a loop at 10 or more of 13 guide positions. Both junctions, one at each end of the element, were found at four of these sites. Three of the four matched upstream loop 2 and the other matched loop 3. Because junctions can also appear by chance, potential sites matching these two loops were compared with similar sites predicted for mock elements. Both junctions appeared at 4 of 317 loop-matched sites but at only 1 of 36,734 mock-element sites (Fig. 5b). A second control comprised 944 sites that resemble the flanks of IS117 in the reference genome but not any guide, and none of these had both junctions (Fig. 5b). Loops 2 and 3 thus match apparent insertions in these *Streptomyces* samples as well as laboratory insertions in foreign hosts.
 
@@ -74,12 +89,14 @@ Four apparent IS117 insertions lie at loop-matched sites, which match predicted 
 - **Method** A match to a loop required agreement at 10 or more of its 13 guide positions. For each site, the junction with either end of IS117 was predicted and sought in the reads. The share of sites with both junctions was then compared between IS117 and the mock elements.
 - **Outputs** Nonreference sites joined to IS117, the loop that matches each, and the numbers of loop-matched and control sites with reads across both junctions.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Streptomyces IS117 and its relatives use multiple RNA loops to select different insertion sites…*
 
 1. **Do some loops target the chromosome, whereas others target plasmids that travel between cells?** A mobile element needs a safe home and a vehicle to new hosts, and separate loops could secure each. The bacterial transposon Tn7 evolved one targeting pathway for a conserved chromosomal site and another for mobile plasmids [9]. Many *Streptomyces* plasmids share a highly conserved DNA motif [10], the kind of target that a single IS117 loop might recognize. Loops specialized for each destination could show that IS117 has converged on the strategy of the more elaborate Tn7.
 2. **Is the multi-loop RNA cut into separate guide RNAs, like a CRISPR array transcript?** Arrays of guide RNAs let one protein reach many targets, and IS117 may reveal how such arrays evolve. TIGR arrays from phages and parasitic bacteria are processed into short guides [11] for proteins such as TasR, which structurally resembles IS110 recombinases. A bacterial IS110 complex holds the target-binding and donor-binding loops in separate recombinase dimers [4], so an IS117 loop might work once detached. Free, active loops could show that IS117 and TIGR systems share guide processing as well as protein structure.
+
+### Block `refs`
 
 1. Siguier et al. 2015, Microbiology Spectrum. “Everyman's Guide to Bacterial Insertion Sequences.” This review surveyed over 4000 prokaryotic insertion sequences, their organization, limited transposition mechanisms, and genomic impact, and described the individual IS families in detail. [Link](https://doi.org/10.1128/microbiolspec.mdna3-0030-2014)
 2. Durrant et al. 2024, Nature. “Bridge RNAs direct programmable recombination of target and donor DNA.” Showed the IS621 bridge RNA has one target-binding and one donor-binding internal loop, each reprogrammable, while predicted bridge RNAs of many IS1111 orthologs place potential donor-binding nucleotides in multi-loop structures. [Link](https://doi.org/10.1038/s41586-024-07552-4)
@@ -93,7 +110,7 @@ Four apparent IS117 insertions lie at loop-matched sites, which match predicted 
 10. Thoma et al. 2014, Frontiers in Microbiology. “The stability region of the Streptomyces lividans plasmid pIJ101 encodes a DNA-binding protein recognizing a highly conserved short palindromic sequence motif.” A palindromic DNA sequence, bound by a protein of the conjugative plasmid pIJ101, was highly conserved in many *Streptomyces* plasmids. [Link](https://doi.org/10.3389/fmicb.2014.00499)
 11. Faure et al. 2025, Science. “TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.” Tandem interspaced guide RNA (TIGR) arrays from phages and parasitic bacteria were processed into 36-nucleotide guides, and the associated protein TasR structurally resembled IS110 transposases. [Link](https://doi.org/10.1126/science.adv9789)
 
-### Actinomycete host assemblies
+### Block `dat1`: Actinomycete host assemblies
 
 Public assemblies of *Streptomyces* and other Actinomycetes carrying IS117-family elements with loop arrays
 
@@ -138,18 +155,18 @@ Public assemblies of *Streptomyces* and other Actinomycetes carrying IS117-famil
 - [GCF_030817415.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030817415.1/)
 - [GCF_000244955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000244955.1/)
 
-### Public sequencing runs
+### Block `dat2`: Public sequencing runs
 
 1,214 public DNA sequencing runs of *Streptomyces coelicolor* and close relatives
 
-### *S. acidiscabies* draft genome
+### Block `dat3`: *S. acidiscabies* draft genome
 
 Draft genome assembly of *Streptomyces acidiscabies* 84-104 carrying six copies of an IS117 relative
 
-### Published IS117 insertion sites
+### Block `dat4`: Published IS117 insertion sites
 
 Laboratory insertion sites of IS117 vectors in *Actinosynnema pretiosum* and *Mycobacterium smegmatis*
 
-### Acknowledgment
+### Block `dat5`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

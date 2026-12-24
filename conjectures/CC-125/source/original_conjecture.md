@@ -1,20 +1,32 @@
-# CC-125: A marine ciliate may produce seasonal protein variants by shifting the boundaries of programmed DNA deletions
+# Original Conjecture CC-125 — A marine ciliate may produce seasonal protein variants by shifting the boundaries of programmed DNA deletions
 
-- Official URL: https://conjectures.claude.com/genome-gazing/125
-- Catalog version: 3 (2026-12-17T16:20:09Z)
-- Official content_sha256: 3994fdf8edb3b1d92611a69c3d0caede02efca59decf303bd06f5d86ae232f16
+- **Official URL**: https://conjectures.claude.com/c/125
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:09Z
+- **Content SHA-256**: `3994fdf8edb3b1d92611a69c3d0caede02efca59decf303bd06f5d86ae232f16`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 54763 bytes | SHA-256 `6243b4ff6e6558866156e18a22d57b95d49fca1889e636621a41a53096cab4b7` | https://conjectures.claude.com/data/c/125/v3/files/6243b4ff6e6558866156e18a22d57b95d49fca1889e636621a41a53096cab4b7-54763/figure.svg
+- `share.png` | HTTP 200 | 46177 bytes | SHA-256 `9f31151e1c36922cd6ef290d75c2a822366c784ac044636b02648863a428d500` | https://conjectures.claude.com/data/c/125/v3/files/9f31151e1c36922cd6ef290d75c2a822366c784ac044636b02648863a428d500-46177/share.png
+- `figures/ev-diophrys-chart.svg` | HTTP 200 | 46241 bytes | SHA-256 `b01222c53adc2d131caea6ec5b8a55356ca703690b9570c479b3a299e76fee76` | https://conjectures.claude.com/data/c/125/v3/files/b01222c53adc2d131caea6ec5b8a55356ca703690b9570c479b3a299e76fee76-46241/figures/ev-diophrys-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 After mating, ciliates build a new somatic genome by deleting segments of germline DNA and rejoining the ends. This process normally yields one protein sequence from each allele. If the conjecture is correct, shifting the point of rejoining in a marine ciliate would let the same allele encode one amino acid in winter and another in summer. A single genome would then store protein variants that otherwise distinguish cold-water from warm-water lineages. Cells could thus acclimate through programmed changes in DNA sequence.
 
+### Block `sum`
+
 Ciliates can rearrange the same germline DNA in different ways, producing transient errors [1], junctions that differ by a few base pairs between cell lines [2], alternative mating types [3][4], or paralogous genes [5]. A common type of deleted segment, termed an internal eliminated sequence (IES), usually lies between two short repeats that are joined into one (Fig. 1a). These repeats usually match, but in one *Stylonychia* gene they can differ by a base, with the left repeat’s base retained at some junctions and the right repeat’s at others [6]. Variation in that gene among strains had suggested that either copy of a long repeat can be used in unscrambling, a possible source of macronuclear variation [7]. Public seawater sequencing data now link such mismatches to seasonal change in a *Strombidium*-like ciliate. At hundreds of nonsynonymous sites, its genes alternate between a cold-season and a warm-season base. Of 86 IESs found at seasonal sites, 80 had both bases, one in each repeat. Moreover, the ciliate’s relatives in warmer seas tend to encode the warm-season amino acids, and a second marine ciliate, *Diophrys* sp., also stores alternative bases in its repeats. The point at which the repeats are joined may thus determine the amino acid, allowing one genotype to make seasonal versions of its proteins.
+
+### Block `fig`
 
 ![A typical ciliate deletes germline DNA between matching repeats and makes one protein, whereas a Strombidium-like ciliate has a cold-season base in one repeat and a warm-season base in the other and may shift the deletion to make a winter or a summer protein, with bars showing both bases at 80 of 86 deleted segments against none at control sites, and the warm-season amino acid in the warmer relative in 270 comparisons against 129 in the colder.](figure.svg)
 
 A *Strombidium*-like ciliate may make seasonal proteins from one allele. (a) Ciliates build somatic DNA by programmed deletion (scissors) of internal eliminated sequences (IESs) from germline DNA and by joining the flanking repeats. Where repeats are mismatched, the point of joining would determine whether the cold-season or warm-season base remains. Dashes mark proposed steps. (b) Of 86 IESs at sites whose base alternates seasonally, 80 had both bases. No such IES occurred at 163 synonymous control sites, whose variants encode the same amino acid, compared with 18 expected. (c) In 399 comparisons, the ciliate’s relatives from waters more than 5 °C apart differed by the two seasonal amino acids. The summer amino acid belonged to the warmer-sea relative in 270 (68%) and to the colder-sea relative in 129 (32%). The line at 50% marks no bias. Control positions, outside the seasonal sites, showed no bias (50% of comparisons). The bias at seasonal sites need not reflect temperature, because relatives from waters under 2 °C apart also showed one (59%, not shown).
 
-### Public DNA and mRNA reads show that a *Strombidium*-like ciliate’s coding sequences occur in three seasonal versions, apparently made from the same alleles.
+### Block `ev-seasons`: Public DNA and mRNA reads show that a *Strombidium*-like ciliate’s coding sequences occur in three seasonal versions, apparently made from the same alleles.
 
 Reads of the ciliate from 644 seawater sequencing runs were examined at 278 nonsynonymous sites that alternate between a cold-season and a warm-season base. In Cape Cod Bay, these sites changed in two waves. At early-changing sites, the frequency of warm-season bases rose from at most 21% between February and May to 93–94% in June. At late-changing sites, this frequency was still 10% in June and reached 25–90% in July and August. The first wave thus replaces a winter version of the sequences with an intermediate version, and the second produces a late-summer version. Both the seasonal change and the order of its waves recurred across studies and in 108 further runs. The change is not due to RNA editing, because it affected DNA as well as mRNA. If the change were due to ordinary alleles that oscillate seasonally, as in *Drosophila* [8], each base should be linked to particular variants nearby. However, in mRNA from one group of Cape Cod Bay samples, late-changing sites were not detectably linked to nearby synonymous variants: linkage disequilibrium (median D′) was only 0.21, compared with 1.0 among the synonymous variants themselves. DNA showed the same contrast in the North Sea (late-changing sites, 0.35 compared with 1.0) and the Salish Sea (early-changing sites, 0.25 compared with 0.8–1.0), whereas East Asian DNA could not test this contrast, because synonymous variants there were unlinked too. In the Cape Cod Bay, North Sea, and Salish Sea samples, the same alleles therefore appear to yield either base.
 
@@ -25,7 +37,7 @@ Reads of the ciliate from 644 seawater sequencing runs were examined at 278 nons
 - **Method** Reads were scored with a custom program that matched 25-nt sequences containing the cold-season base, the warm-season base, or a third base as a control. Runs had to cover at least eight early-changing and six late-changing loci. In studies not used to find the sites, December–April was compared with July–October by two-sided Mann–Whitney test. Linkage was measured on molecules that spanned a seasonal site and a synonymous variant. Versions were compared for genetic distance (FST) and for variants in repair and development genes. The main tests of season, order, and genetic distance were specified in advance, whereas the main linkage analysis was exploratory.
 - **Outputs** Version per run, monthly frequency of warm-season bases at early-changing and late-changing sites, D′ per pair of variants, and FST among pooled samples.
 
-### Single DNA reads place the cold-season and warm-season bases at opposite ends of 80 deleted segments, suggesting that the point of rejoining determines which base a gene retains.
+### Block `ev-storage`: Single DNA reads place the cold-season and warm-season bases at opposite ends of 80 deleted segments, suggesting that the point of rejoining determines which base a gene retains.
 
 To test whether one germline allele stores both seasonal bases, seawater DNA was searched for single reads that span an entire deleted segment (IES) at a seasonal site. Of the 86 IESs found, 80 had the cold-season base in one flanking repeat and the warm-season base in the other (Fig. 1b). By contrast, no such IES was found at 163 control sites (synonymous variants) in the 22 runs searched for them, where 18 such IESs were expected (Fig. 1b), and another count found none at 211 control sites, where 36 were expected. At the IESs with both bases, the two repeats match over a short stretch, termed an arm, on each side of the seasonal base. Joining the repeats in one arm retains the cold-season base, whereas joining them in the other (the warm-season arm) retains the warm-season base. The warm-season arm was usually the shorter of the two (68 of 80 IESs). In a held-out subset of IESs, this arm was also shorter at late-changing than at early-changing sites (2.6 compared with 4.1 nt, *P* = 0.0002). One untested hypothesis for this pattern is that each developing somatic nucleus sets a minimum arm length for joining, perhaps in response to temperature, which alters IES excision in *Paramecium* [9][10]. As this minimum fell, longer warm-season arms would come into use before shorter ones, producing the three seasonal versions in order.
 
@@ -36,7 +48,7 @@ To test whether one germline allele stores both seasonal bases, seawater DNA was
 - **Method** A custom program retrieved reads that matched 14-nt sequences on both flanks of a seasonal site or control site, 18–140 nt apart. Lengths of the warm-season arm were compared by one-sided rank test in IESs not used to derive the pattern (37 at early-changing and 16 at late-changing sites). Within each group, arm length was tested for correlation with site order. Winter samples were searched separately for the warm-season ends of the 80 IESs and for whole IESs with both bases.
 - **Outputs** Base in each repeat and length of each arm per IES, and number of loci with evidence of storage per search.
 
-### Single-cell DNA from a second marine ciliate, *Diophrys* sp., shows that one germline can store alternative bases in the same way.
+### Block `ev-diophrys`: Single-cell DNA from a second marine ciliate, *Diophrys* sp., shows that one germline can store alternative bases in the same way.
 
 Reads from three *Diophrys* cells were used to select 208 sites at which the left and right repeats of an IES differ by a base. At 164 of these sites, germline reads from a single cell contained both bases (Fig. 2a). The two bases nearly always encode different amino acids, as only 3 of 187 scored sites were synonymous (15–42 expected, *P* < 0.0001; Fig. 2b). Somatic DNA, in turn, occurred in a right version and a left version, depending on which repeat supplied the base. The right-repeat base predominated in one cell (194 of 202 scored sites), whereas the left-repeat base predominated in a seawater mesocosm (88 of 103 sites; Fig. 2a). The two versions also differed at 14 further loci, each of which, as predicted, had a germline IES that stored the left-repeat base. Like most stored warm-season bases of the *Strombidium*-like ciliate, left-repeat bases are retained when the repeats are joined in their shorter matching stretch (the short arm). In left-version samples of two *Diophrys* lineages, retention of these bases rose with the length of the short arm, leveling off at 3 nt in one lineage. In both ciliates, the choice of base is thus related to arm length.
 
@@ -51,7 +63,7 @@ One *Diophrys* germline can store alternative bases in the left (L) and right (R
 - **Method** IESs were selected with a custom program if their repeats were mismatched, their short arm was at least 3 nt long, and they contained GATCGA, AATAAT, or a run of purines. Control IESs had short arms of 0 or 1 nt. A read was counted as germline if it continued from a gene into an IES. Synonymous sites were counted among the 187 IESs with an assigned reading frame and compared with two null models. The retained base was called by majority among reads matched to each junction by k-mers. Sample temperatures were estimated from metadata without knowledge of the bases. Site selection was exploratory, whereas the tests of further loci, germline reads, and season were specified in advance.
 - **Outputs** Germline base per repeat, synonymous fraction of sites, version per cell or sample, and share of the left-repeat base per short-arm length.
 
-### Tara Oceans RNA data show that relatives of the *Strombidium*-like ciliate in warmer seas tend to encode its warm-season amino acids, suggesting a thermal role.
+### Block `ev-relatives`: Tara Oceans RNA data show that relatives of the *Strombidium*-like ciliate in warmer seas tend to encode its warm-season amino acids, suggesting a thermal role.
 
 To test whether the seasonal amino acids track water temperature, as variants in the marine bacterium SAR11 do [11], homologs of 485 seasonal codons were examined in the ciliate’s relatives. Sister lineages were compared whenever their waters differed by more than 5 °C. In 399 of 1,084 comparisons, the lineages differed by the same two amino acids that alternate with the seasons in the ciliate. The warm-season amino acid belonged to the warmer lineage in 270 of these comparisons (68%) and to the colder lineage in only 129 (Fig. 1c). By contrast, control positions did not show a bias in either direction (50% of comparisons). The ciliate thus appears to store, in one genome, substitutions that otherwise distinguish cold-water from warm-water lineages.
 
@@ -62,12 +74,14 @@ To test whether the seasonal amino acids track water temperature, as variants in
 - **Method** Homologous windows were identified by peptide sequences outside the seasonal sites, and an average-linkage tree was built for each window. Comparisons used sister lineages that were 3–33% divergent in nucleotide sequence and omitted the *Strombidium*-like ciliate and any lineage within 7% of it. As specified in advance, the warmer lineage was expected to encode the warm-season amino acid in at least 55% of comparisons between waters more than 5 °C apart, against 47–53% of those between waters less than 2 °C apart and 48–52% at control positions. For late-changing sites, the split of comparisons at 10 °C was exploratory.
 - **Outputs** For each comparison of sister lineages, whether the warm-season amino acid belonged to the warmer or the colder lineage.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a marine ciliate uses programmed DNA deletion to make seasonal versions of its proteins…*
 
 1. **Does a change of season trigger sex, allowing this ciliate to acclimate?** Beyond mixing genes, sex could pay off immediately by refitting proteins for the season. When *Paramecium* rebuilds its somatic genome after sex, the extent of DNA deletion varies with temperature [9] but then appears fairly stable during asexual growth [12]. The marine ciliate may therefore need sex to change protein versions, and its seasonal shifts could reflect synchronized mating or self-fertilization. The answer might reveal whether cells time sex to acclimate, or whether selection merely favors those that happened to switch.
 2. **Do parental RNAs pass the seasonal protein versions on to sexual offspring?** A protein sequence acquired in response to the environment might be inherited without germline mutation. Other ciliates suggest a route: *Paramecium* reproduces maternal DNA deletions through small RNAs [13], and *Oxytricha* guides rearrangement with RNA copies of somatic chromosomes [14]. Similar copies would carry the outgoing season’s bases, so at the same temperature, offspring might encode winter proteins in spring but summer proteins in autumn. An answer could show how a developing nucleus weighs inherited instructions against present conditions.
+
+### Block `refs`
 
 1. Möllenbeck et al. 2008, PLoS ONE. “The Pathway to Detangle a Scrambled Gene.” Developmental PCR time-courses in *Stylonychia lemnae* and *Oxytricha trifallax* found frequent junctions at 1–8 nt cryptic pointers near authentic pointers, errors absent from mature macronuclei. [Link](https://doi.org/10.1371/journal.pone.0002330)
 2. Austerberry et al. 1989, Nucleic Acids Research. “Sequence microheterogeneity is generated at junctions of programmed DNA deletions in *Tetrahymena* thermophila.” In *Tetrahymena thermophila*, the same programmed DNA deletions produced junction sequences that differed by 3 or 4 bp among independent cell lines. [Link](https://doi.org/10.1093/nar/17.18.7263)
@@ -84,7 +98,7 @@ To test whether the seasonal amino acids track water temperature, as variants in
 13. Singh et al. 2014, Nature. “Genome-defence small RNAs exapted for epigenetic mating-type inheritance.” In *Paramecium tetraurelia*, mating type was inherited maternally through small RNAs that scanned the old somatic genome and let the new one reproduce the old genome’s deletions. [Link](https://doi.org/10.1038/nature13318)
 14. Lindblad et al. 2017, RNA. “Thousands of RNA-cached copies of whole chromosomes are present in the ciliate Oxytricha during development.” During development, *Oxytricha trifallax* made long RNA copies of over 10,000 of its 16,000 somatic chromosomes; such templates had earlier been found to program DNA rearrangement. [Link](https://doi.org/10.1261/rna.058511.116)
 
-### *Strombidium*-like species runs
+### Block `dat1`: *Strombidium*-like species runs
 
 644 DNA and mRNA runs of 143 studies containing the *Strombidium*-like ciliate, including Cape Cod Bay and Belgian series
 
@@ -92,7 +106,7 @@ To test whether the seasonal amino acids track water temperature, as variants in
 - [PRJNA1021244](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1021244)
 - [PRJEB106603](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB106603)
 
-### *Diophrys* single cells
+### Block `dat2`: *Diophrys* single cells
 
 Three whole-genome-amplified single *Diophrys* sp. cells from Qingdao
 
@@ -101,7 +115,7 @@ Three whole-genome-amplified single *Diophrys* sp. cells from Qingdao
 - [SRR14235452](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14235452)
 - [SRR14235453](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14235453)
 
-### *Diophrys* lineage 1
+### Block `dat3`: *Diophrys* lineage 1
 
 Oyster tank mRNA, seawater mesocosm DNA, chiton mRNA, and crab tank mRNA
 
@@ -110,7 +124,7 @@ Oyster tank mRNA, seawater mesocosm DNA, chiton mRNA, and crab tank mRNA
 - [DRR531563](https://www.ncbi.nlm.nih.gov/sra/?term=DRR531563)
 - [PRJNA1358244](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1358244)
 
-### *Diophrys* lineage 2
+### Block `dat4`: *Diophrys* lineage 2
 
 Tank DNA at 28 °C, mussel tank mRNA, and *Pyropia yezoensis* culture mRNA
 
@@ -119,12 +133,12 @@ Tank DNA at 28 °C, mussel tank mRNA, and *Pyropia yezoensis* culture mRNA
 - [PRJNA1124268](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1124268)
 - [PRJNA1464211](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464211)
 
-### Plastic biofilm samples
+### Block `dat5`: Plastic biofilm samples
 
 Biofilms on plastic from Qingdao and Hong Kong, summer and winter, with *Diophrys* lineages 1 and 2
 
 - [PRJNA1307277](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1307277)
 
-### Tara Oceans RNA runs
+### Block `dat6`: Tara Oceans RNA runs
 
 746 RNA runs from 85 stations with recorded temperature, −2 to 30 °C

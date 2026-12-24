@@ -1,50 +1,35 @@
 {
-  "audit_date": "2026-12-24",
-  "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 8718960,
-  "kernel_sha256": "bd211f57d36282a1c889ae666bc9cf4e135afe5eeceedaebdb130d5108bf50a5",
   "conjectures_total": 270,
   "dossiers_completed": 270,
   "pdfs_generated": 540,
-  "atomic_claims_total": 1896,
-  "unique_claim_texts": 1896,
-  "claims_per_conjecture_min": 5,
-  "claims_per_conjecture_max": 10,
-  "claims_per_conjecture_mean": 7.02,
-  "atomic_claim_verdicts": {
-    "CONFIRMED_BY_PUBLIC_DATA": 253,
-    "INSUFFICIENT_EVIDENCE": 1351,
-    "COMPUTATIONALLY_SUPPORTED": 89,
-    "PARTIALLY_SUPPORTED": 174,
-    "DATA_ERROR": 9,
-    "PRIOR_ART_FOUND": 8,
-    "EXPERIMENTALLY_CONFIRMED": 12
-  },
-  "conjecture_overall_buckets": {
-    "PARTIALLY_SUPPORTED": 241,
-    "DATA_ERROR": 5,
-    "PRIOR_ART_FOUND": 8,
+  "figures_downloaded_ok": 1319,
+  "svgs_parsed": 1043,
+  "pngs_downloaded": 276,
+  "atomic_claims_total": 1083,
+  "template_claims": 0,
+  "claims_confrontable_quantitatively": 1034,
+  "claims_insufficient_evidence": 49,
+  "claims_per_conjecture_min": 3,
+  "claims_per_conjecture_max": 8,
+  "claim_verdict_distribution": {
+    "PARTIALLY_SUPPORTED": 369,
+    "METHODOLOGY_ERROR": 1,
+    "COMPUTATIONALLY_SUPPORTED": 618,
+    "INSUFFICIENT_EVIDENCE": 49,
+    "CONFIRMED_BY_PUBLIC_DATA": 41,
     "EXPERIMENTALLY_CONFIRMED": 4,
-    "INSUFFICIENT_EVIDENCE": 12
+    "DATA_ERROR": 1
   },
-  "by_domain": {
-    "splicing": 43,
-    "genetic-codes": 44,
-    "gene-editors": 60,
-    "genome-rearrangement": 33,
-    "cellular-complexity": 33,
-    "animals-and-humans": 21,
-    "central-dogma": 3,
-    "mobile-dna": 33
+  "conjecture_primary_bucket_distribution": {
+    "PARTIALLY_SUPPORTED": 207,
+    "FLAGGED_METHOD_OR_DATA": 2,
+    "COMPUTATIONALLY_SUPPORTED": 57,
+    "EXPERIMENTALLY_CONFIRMED": 4
   },
-  "by_maturity": {
-    "E0": 215,
-    "E1": 51,
-    "E4": 4
-  },
-  "anomalies_logged": 13,
-  "prior_art_found": 8,
-  "prior_art_partial": 159,
-  "prior_art_no_match": 99,
-  "independent_discoveries_validated": 0
+  "prior_art_confirmed_conjectures": 0,
+  "mimag_assembly_quality_flagged_conjectures": 4,
+  "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
+  "kernel_bytes": 9168776,
+  "kernel_sha256": "f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9",
+  "determinism_verified": true
 }

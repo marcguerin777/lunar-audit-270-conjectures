@@ -1,20 +1,33 @@
-# CC-256: A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations
+# Original Conjecture CC-256 — A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations
 
-- Official URL: https://conjectures.claude.com/genome-gazing/256
-- Catalog version: 1 (2026-12-17T16:21:32Z)
-- Official content_sha256: b83b68df267fb84081b8f473d258fd54fed76dfdb4064b686ffca3dce7cd1096
+- **Official URL**: https://conjectures.claude.com/c/256
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:32Z
+- **Content SHA-256**: `b83b68df267fb84081b8f473d258fd54fed76dfdb4064b686ffca3dce7cd1096`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 48689 bytes | SHA-256 `147715f3ec918405f03554baae76ce01d0fc4d4bbc89152928e0a3ce37dc9f60` | https://conjectures.claude.com/data/c/256/v1/files/147715f3ec918405f03554baae76ce01d0fc4d4bbc89152928e0a3ce37dc9f60-48689/figure.svg
+- `share.png` | HTTP 200 | 48993 bytes | SHA-256 `26e531ea3ff5cea44f82d2f02cc791245388c98a705ff58a1d39d1d8357ac3e6` | https://conjectures.claude.com/data/c/256/v1/files/26e531ea3ff5cea44f82d2f02cc791245388c98a705ff58a1d39d1d8357ac3e6-48993/share.png
+- `figures/ev-matches-chart.svg` | HTTP 200 | 25361 bytes | SHA-256 `5c37a89ad857bb9a323cda5a2f97edbef8b166ce9d98fb90edb00a3afae8be09` | https://conjectures.claude.com/data/c/256/v1/files/5c37a89ad857bb9a323cda5a2f97edbef8b166ce9d98fb90edb00a3afae8be09-25361/figures/ev-matches-chart.svg
+- `figures/ev-breaks-chart.svg` | HTTP 200 | 21292 bytes | SHA-256 `b7951dc28f01e7937a9cf0ecffb1b63eb32452a2a4824d54abae8fe32701b7a7` | https://conjectures.claude.com/data/c/256/v1/files/b7951dc28f01e7937a9cf0ecffb1b63eb32452a2a4824d54abae8fe32701b7a7-21292/figures/ev-breaks-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A frameshift mutation normally inactivates a gene, because ribosomes read all later codons out of frame. Yet many mealybugs, a group of scale insects, tolerate multiple such mutations in their mitochondrial genes. If the conjecture is correct, a family of nuclear-encoded proteins called T3ef would help mitochondrial ribosomes in these insects shift back into frame. The mutated genes would then yield full-length proteins without repair of the DNA or mRNA. One genome could thus help set the reading frame of genes in another.
 
+### Block `sum`
+
 Four mitochondrial genes of the citrus mealybug were recently found to contain frameshift mutations (frame breaks) that persist in their mRNAs [1]. Factors that help mitochondria overcome such breaks have been reported in a yeast mutant [2] and proposed in the protist *Perkinsus* [3][4]. A survey of scale insect genomes now points to a candidate factor in mealybugs, the previously described *T3ef* gene family [5], which encodes repeats like those of algal RNA-binding proteins. Among scale insects examined in the same way, all 22 species with three or more *T3ef* genes had multiple breaks, compared with only 2 of 91 samples without the family. Species with more of these genes also tended to have more breaks. Published mass spectrometry data [1] further show that the citrus mealybug produces nearly all of its predicted T3ef proteins. Together, these findings suggest that T3ef proteins may help ribosomes cross the breaks in mealybug mitochondria (Fig. 1a, c).
+
+### Block `fig`
 
 ![A ribosome normally reads out of frame after a frameshift mutation and makes an inactive protein, whereas in a mealybug nuclear-encoded T3ef proteins may enter the mitochondrion and help the ribosome shift back into frame to make a full-length protein, above bars showing multiple mitochondrial frameshifts in all 22 scale insect species with three or more T3ef genes against 2 of 91 samples with none, and only 4.09% of RNA reads corrected at short homopolymer runs against 3.51% expected.](figure.svg)
 
 Nuclear-encoded T3ef proteins may help mealybug mitochondrial ribosomes cross frameshift mutations. Dashes mark proposed or expected features. (a) An insertion (+) typically shifts ribosomes out of frame (boxes mark codons; digits mark original codon positions). In the citrus mealybug, where mass spectrometry detected 32 of 33 predicted T3ef proteins, these proteins may enter mitochondria and help ribosomes regain the frame. (b) Among scale insects, multiple frameshifts occur in the mitochondrial DNA (mtDNA) of all 22 species with at least three *T3ef* genes, compared with 2 of 91 control samples lacking these genes. This association largely reflects one evolutionary event. (c) At frameshifts in U/A homopolymer runs of up to nine nucleotides, 95.91% of citrus mealybug RNA reads keep the frameshift, whereas 4.09% are corrected by a change in run length that restores the frame. The corrected share is near the 3.51% expected by chance from length variation in runs without frameshifts, although longer runs may be corrected more often.
 
-### RNA reads from five mealybug species show that mitochondrial frame breaks in shorter homopolymer runs remain largely uncorrected in the mRNA.
+### Block `ev-breaks`: RNA reads from five mealybug species show that mitochondrial frame breaks in shorter homopolymer runs remain largely uncorrected in the mRNA.
 
 Alignment to intact homologs revealed 18–25 frameshift mutations (frame breaks) in the mitochondrial genes of the citrus mealybug (*Planococcus citri*), depending on the method. The preprint of a recent study [1] reports breaks in four genes of this species and lists ribosomal frameshifting and transcriptional slippage among possible explanations. In this and eight other species, four of every five breaks lay in a homopolymer run of at least six U or A nucleotides, extending a report [1] of several *P. citri* breaks at A or T runs. Raw DNA reads from 11 further species supported 51 of 54 breaks in such runs, which argues against assembly errors. Even so, two mechanisms could spare ribosomes from crossing the breaks. First, the mRNA could be corrected by a change in run length that restores the frame. At runs of up to nine nucleotides, however, such changes appeared in only 4.09% of *P. citri* long RNA reads (Iso-Seq), close to the 3.51% expected from length variation in unbroken runs (Fig. 2). In four other species, nearly all RNA reads likewise contained the breaks in runs of up to ten nucleotides. Second, a separate polypeptide could begin at a known start codon downstream, leaving the intervening codons untranslated and free to evolve. Yet at 20 break sites, these codons retained 93% of the usual constraint on protein sequence (95% interval 76–106%). These results argue against mRNA correction at the shorter runs and against separate polypeptides of this kind.
 
@@ -29,7 +42,7 @@ Mitochondrial frameshift mutations (frame breaks) in shorter homopolymer runs re
 - **Method** Custom frameshift-aware programs aligned each gene to intact homologs, and run lengths were counted in DNA and RNA reads. Protein constraint was measured on the codons between a break and the first possible new start, with randomized codons as the control. This test used 20 of 54 aligned break sites: at 31, the new frame did not contain a start codon before the break in at least one sample, but at 11 of these a possible start followed the break at once, which left no codon to score.
 - **Outputs** Frame breaks per species, run-length distributions in DNA and RNA reads, and the share of usual constraint retained downstream of breaks.
 
-### Genome comparisons link the mitochondrial frame breaks to the nuclear *T3ef* gene family, which tends to be larger in species with more breaks.
+### Block `ev-tally`: Genome comparisons link the mitochondrial frame breaks to the nuclear *T3ef* gene family, which tends to be larger in species with more breaks.
 
 The citrus mealybug has 33 *T3ef* genes, whereas many other scale insects have none. Among species examined in the same way for mitochondrial frame breaks (Fig. 1b), all 22 with three or more *T3ef* genes had multiple breaks, compared with only 2 of 91 samples without the family. One of these two samples had 2 candidate breaks and the other had 28 in degenerate gene copies; 12 others of the 91 had a single candidate break, and a few of these calls are unsettled. As predicted, this pattern extended to two root mealybugs, which lie outside the main mealybug lineage. One had 31 *T3ef* genes and 15 breaks, whereas the other (*Rhizoecus amorphophalli*) had neither. A second prediction was that species with more *T3ef* genes would have more breaks. In the 13 species used for this test, gene number and break number indeed rose together (Spearman correlation 0.96), and they did so even after phylogenetic correction (0.93–0.95). Of all 7,319 gene families examined in these species, *T3ef* followed break number most closely. The correlation remained high (0.90) across 31 species with two or more *T3ef* genes, a set that omitted the mealybugs *Trionymus*, *Planococcus minor*, and *Hypogeococcus*. It was lower (0.77) in a different set of 29 species that included *Trionymus*. Together, these associations make T3ef proteins candidates for a role at the breaks.
 
@@ -40,7 +53,7 @@ The citrus mealybug has 33 *T3ef* genes, whereas many other scale insects have n
 - **Method** Two independent custom programs identified T3ef repeats. To count breaks, the main mitochondrial sequence of each species was aligned to intact homologs, allowing for frameshifts. Gene and break numbers were compared by Spearman correlation (with breaks scaled to the codons read in the sets of 31 and 17 species, unscaled in the sets of 13 and 29) and, for phylogenetic correction, by the correlation of phylogenetic contrasts. Gene families were ranked by their correlation with break number. Predictions for the two root mealybugs and the 13 test species were specified in advance, with rough counts known for 2 of the 13. The 31-species test was specified after most of its counts were known, and the phylogenetic correction and the *Trionymus* recount, which found at least six breaks in place of two, were post hoc.
 - **Outputs** Numbers of *T3ef* genes and frame breaks per species, and correlations and gene family ranks per species set.
 
-### Published mass spectrometry data show that the citrus mealybug produces nearly all of its predicted T3ef proteins.
+### Block `ev-spectra`: Published mass spectrometry data show that the citrus mealybug produces nearly all of its predicted T3ef proteins.
 
 The preprint of a recent study [1] reports the proteins detected by mass spectrometry in a mitochondrial fraction of the citrus mealybug. On reanalysis, those annotated as uncharacterized proved to include 32 of the insect’s 33 predicted T3ef proteins (Fig. 1a), each identified by 5–36 unique peptides.
 
@@ -51,7 +64,7 @@ The preprint of a recent study [1] reports the proteins detected by mass spectro
 - **Method** The table was searched for *T3ef* gene identifiers and for peptides from the four broken mitochondrial genes. T3ef proteins were compared with cytosolic ribosomal proteins by spectra per residue. mRNA levels were counted in the RNA-seq reads from 31-nucleotide words unique to each gene and normalized on about 500 random nuclear genes. The classifier scored the first 60 residues of each protein. It was trained on Swiss-Prot animal proteins other than those of insects, and on held-out insect proteins it passed 95% of mitochondrial proteins at a threshold that passed 5% of others. The tests of mRNA levels and import signals were specified in advance.
 - **Outputs** Unique peptides per T3ef protein, and peptides and spectra from the broken mitochondrial genes.
 
-### Sequence-based predictions place possible RNA binding sites for a few T3ef proteins just downstream of frame breaks.
+### Block `ev-matches`: Sequence-based predictions place possible RNA binding sites for a few T3ef proteins just downstream of frame breaks.
 
 T3ef proteins contain arrays of repeats similar to the octotricopeptide repeats [8] through which algal regulators bind RNA. The arrays could bind the mRNA just downstream of a break, much as frameshift-stimulating proteins bind downstream of a viral slippery sequence [9]. Because each algal repeat is thought to recognize about one nucleotide, the RNA targets of the arrays were predicted with a code that assigns one nucleotide to each repeat. This code was fitted to the known breaks of nine training species and then tested in other species. In five held-out species, 9 of 53 arrays had their best-matching RNA site just downstream of a break, compared with about 1 expected by chance (Fig. 3). This excess recurred in 11 further species (6 of 122 arrays, compared with 0.74 expected). When not limited to their best match, the arrays of these 11 species, in their natural (forward) repeat order, gave 10 array–site pairs (counted once per lineage of related arrays) downstream of breaks, compared with 1 in reversed order (backward control). In the shuffled control, 200 repeat shuffles that preserved relatedness among arrays gave a mean of 1.7 pairs and never more than 5 (*P* = 0.005). However, all nine matches in the held-out species came from arrays with close homologs in the training species, whereas the 17 arrays without such homologs gave none (Fig. 3). Likewise, 7 of the 10 pairs in the 11 further species were already known from other species. The excess over chance thus rests mainly on a few array–site pairs that recur across species.
 
@@ -66,12 +79,14 @@ A few T3ef proteins may bind mealybug mitochondrial mRNA downstream of frame bre
 - **Method** Reads of the 11 species were assembled with SPAdes. Custom programs converted one residue of each repeat to a nucleotide (Glu = U, Asp = G, Gly/Ala/Ser/Thr = A, Asn/Gln/His = C or U) and scored each trimmed array at about 10,000 positions in the mitochondrial genes. An array was counted if its best match lay 2–11 nucleotides downstream of a broken run. To count as an array–site pair, a match had to start at the first position of a codon, at least 13 nucleotides downstream of the start of the run. It also had to score above 1 bit, with at most 1% of 300 shuffles scoring as high. The code and the position rules were fitted to known breaks, and the chance expectation for the held-out species allowed for the fitting of the code. Related arrays were grouped by single-linkage clustering (DIAMOND, at least 70% identity), and structures were modeled with ESMFold2. The tests of new pairs, strongly matched sites, conservation at synonymous positions and RNA fragment coverage were specified in advance.
 - **Outputs** The best-matching position per array, and the numbers of new and known pairs per species set for forward, backward and shuffled arrays.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If T3ef proteins help mealybug mitochondrial ribosomes translate across frameshift mutations…*
 
 1. **Does RNA polymerase slippage keep newly frameshifted genes working until a T3ef protein takes over?** Where no suitable helper already exists, dependence on one seems hard to evolve, because a harmful mutation and its remedy rarely arise together. In bacterial symbionts of aphids and ants, polymerase slippage on runs of A restores the frame in some transcripts [10], and mealybugs show signs of this at long runs. A T3ef protein could later evolve to recognize such a site, much as two similar *Chlamydomonas* proteins gained new mRNA targets through single substitutions [11]. An answer might show that transcription errors open the way to protein-guided frameshifting.
 2. **Do T3ef proteins lock frameshifts in place by making reversion to the intact gene harmful?** A protein that compensates for a mutation may end up making that mutation necessary. In *Euplotes* ciliates, frameshift sites accumulate by drift despite weak selection against them [12], but in mealybugs selection might preserve them. Reversion may leave a slippery run where T3ef keeps shifting ribosomes, now out of frame, much as an encephalomyocarditis virus protein drives frameshifting at up to 70% efficiency [13]. A reverted gene that yields less protein than the mutant could show how dependence between genomes becomes permanent.
+
+### Block `refs`
 
 1. Warren et al. 2026, Proceedings of the National Academy of Sciences. “Expression of four mitochondrial tRNAs from only two loci.” Four mitochondrial tRNAs were expressed as overlapping pairs from opposite strands of two loci, aminoacylated, found in mitoribosomes, and showed strand-specific modification and editing. [Link](https://doi.org/10.1073/pnas.2534946123)
 2. Weiss-Brummer et al. 1987, Current Genetics. “At least two nuclear-encoded factors are involved together with a mitochondrial factor (MR1) in spontaneous mitochondrial frameshift-suppression of the yeast *S. cerevisiae*.” Spontaneous mitochondrial frameshift suppression in *Saccharomyces cerevisiae* involved at least two nuclear-encoded factors together with a mitochondrial factor, MR1. [Link](https://doi.org/10.1007/BF00405761)
@@ -87,14 +102,14 @@ A few T3ef proteins may bind mealybug mitochondrial mRNA downstream of frame bre
 12. Gaydukova et al. 2023, Proceedings of the National Academy of Sciences. “Nontriplet feature of genetic code in Euplotes ciliates is a result of neutral evolution.” Transcriptomes of eight *Euplotes* species showed that frameshift sites were accumulating by genetic drift faster than weak selection removed them. [Link](https://doi.org/10.1073/pnas.2221683120)
 13. Napthine et al. 2017, Nature Communications. “Protein-directed ribosomal frameshifting temporally regulates gene expression.” Protein 2A of encephalomyocarditis virus activated ribosomal frameshifting, whose efficiency rose from 0% to 70% over the course of infection. [Link](https://doi.org/10.1038/ncomms15582)
 
-### Citrus mealybug genome
+### Block `dat1`: Citrus mealybug genome
 
 *Planococcus citri* nuclear assembly and mitochondrial genome from the same specimen
 
 - [GCF_950023065.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950023065.1/)
 - [OX465514.1](https://www.ncbi.nlm.nih.gov/nuccore/OX465514.1)
 
-### Training species assemblies
+### Block `dat2`: Training species assemblies
 
 Genome assemblies of the eight mealybug species used with *P. citri* to fit the code
 
@@ -107,7 +122,7 @@ Genome assemblies of the eight mealybug species used with *P. citri* to fit the 
 - [GCA_038380155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038380155.1/)
 - [GCA_018107765.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_018107765.1/)
 
-### Held-out species reads
+### Block `dat3`: Held-out species reads
 
 Genome sequencing runs of five held-out mealybug species
 
@@ -117,7 +132,7 @@ Genome sequencing runs of five held-out mealybug species
 - [SRR41053375](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41053375)
 - [SRR41053369](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41053369)
 
-### Eleven further species
+### Block `dat4`: Eleven further species
 
 Genome reads of eleven mealybug species, released November 18, 2026
 
@@ -134,7 +149,7 @@ Genome reads of eleven mealybug species, released November 18, 2026
 - [SRR35211604](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35211604)
 - [SRR35578048](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35578048)
 
-### Citrus mealybug RNA reads
+### Block `dat5`: Citrus mealybug RNA reads
 
 Iso-Seq long reads, RNA-seq, and native mitochondrial RNA fragments of *P. citri*
 
@@ -147,6 +162,6 @@ Iso-Seq long reads, RNA-seq, and native mitochondrial RNA fragments of *P. citri
 - [SRR36220374](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36220374)
 - [SRR36220375](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36220375)
 
-### Mitochondrial peptide table
+### Block `dat6`: Mitochondrial peptide table
 
 Supplementary peptide table from an impure *P. citri* mitochondrial fraction in the Warren et al. preprint

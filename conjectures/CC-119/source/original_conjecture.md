@@ -1,20 +1,34 @@
-# CC-119: DNA methylation in *Naegleria* amoebae may target gapped palindromes that span about one helical turn
+# Original Conjecture CC-119 — DNA methylation in *Naegleria* amoebae may target gapped palindromes that span about one helical turn
 
-- Official URL: https://conjectures.claude.com/genome-gazing/119
-- Catalog version: 3 (2026-12-17T16:20:06Z)
-- Official content_sha256: 551c25dccedb6b2a75b5551ebd8e2f258cd0a5b286a9bf03abe0341067fa2b7d
+- **Official URL**: https://conjectures.claude.com/c/119
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:06Z
+- **Content SHA-256**: `551c25dccedb6b2a75b5551ebd8e2f258cd0a5b286a9bf03abe0341067fa2b7d`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 47407 bytes | SHA-256 `6c5844ffd74357c05f543f85a38d99c6351e877e78c09d25578cb56091ebbd09` | https://conjectures.claude.com/data/c/119/v3/files/6c5844ffd74357c05f543f85a38d99c6351e877e78c09d25578cb56091ebbd09-47407/share.png
+- `figures/ev-kinetics-chart.svg` | HTTP 200 | 41030 bytes | SHA-256 `bc438097181b0f802d99d012390d92a239736388de7586ca7f39977c510ec3fd` | https://conjectures.claude.com/data/c/119/v3/files/bc438097181b0f802d99d012390d92a239736388de7586ca7f39977c510ec3fd-41030/figures/ev-kinetics-chart.svg
+- `figures/ev-linkage-chart.svg` | HTTP 200 | 35896 bytes | SHA-256 `d8dc3de932159e87847bcb42541ad10e983cacc55e82892641f12ed8f04e8a24` | https://conjectures.claude.com/data/c/119/v3/files/d8dc3de932159e87847bcb42541ad10e983cacc55e82892641f12ed8f04e8a24-35896/figures/ev-linkage-chart.svg
+- `figure.svg` | HTTP 200 | 66282 bytes | SHA-256 `e90ad3408f70381165785a92034272408a3437210b8eecf63bf28dfb7d52576c` | https://conjectures.claude.com/data/c/119/v3/files/e90ad3408f70381165785a92034272408a3437210b8eecf63bf28dfb7d52576c-66282/figure.svg
+- `figures/ev-rule-chart.svg` | HTTP 200 | 34927 bytes | SHA-256 `eb78565b24e6d10e4662475ac5804c577f576426c1c42a72a23f1dcf323ec76b` | https://conjectures.claude.com/data/c/119/v3/files/eb78565b24e6d10e4662475ac5804c577f576426c1c42a72a23f1dcf323ec76b-34927/figures/ev-rule-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Cells often inherit cytosine methylation at short sites, such as CG, that read the same on both DNA strands. This symmetry allows enzymes to copy the mark from the old strand to the new one after replication. Methylation at asymmetric sites, as in plants and fungi, is instead re-established with guidance from histone marks or small RNAs. If the conjecture is correct, *Naegleria* amoebae would methylate a much longer symmetric site, whose two cytosines lie about one helical turn apart rather than in adjacent base pairs. If an enzyme copies the mark across such a gap, direct strand-to-strand inheritance of cytosine methylation would not be limited to short sites.
 
+### Block `sum`
+
 Like some other eukaryotes [1][2][3], *Naegleria gruberi* methylates cytosines outside CG, but the study that mapped this methylation did not find a strong sequence preference [4]. Reanalysis of that study’s enzymatic methyl-sequencing (EM-seq) and bisulfite reads now reveals a preference for cytosines with a guanine (G) 9 or 10 bases upstream. In methylated regions, only about 28% of cytosines have this G, yet they account for 72–93% of the 5-methylcytosine. The preferred site (5′-G…C-3′) reads the same on both strands, as CG does, and has a second cytosine opposite the G (Fig. 1a). Average methylation levels match more closely between these two cytosines than between other nearby cytosines. In a second species, *N. lovaniensis*, PacBio polymerase kinetics (an indirect readout of methylation) suggest similar sites, with the G one base closer to the cytosine. Both species may thus methylate symmetric sites whose two opposite-strand cytosines, each specified by its own upstream G, lie about one helical turn apart.
+
+### Block `fig`
 
 ![DNA helices compare the mammalian CG site, methylated in adjacent base pairs, with the Naegleria G…C site, whose cytosines lie about one helical turn apart and whose methyl mark may be copied to the new strand, above bars showing that methylation tracks the upstream G and that partner cytosines match in methylation level more closely than other nearby cytosines.](figure.svg)
 
 *Naegleria* amoebae may methylate symmetric DNA sites whose two cytosines (Cs) lie about one helical turn apart. (a) Mammals copy methylation (Me) between strands at CG sites after replication. In methylated regions of *N. gruberi*, most methylated Cs have a guanine (G) 9 or 10 bases upstream. Like CG, this site reads the same on both strands, with a second C, the partner, opposite the G. Dashed lines mark the proposed methylation of both partners on one molecule and copying between them without CG. (b) In the methylated regions, the methylation level (fraction of reads methylated) is 0.40–0.58 for Cs with the upstream G and 0.01–0.08 for control Cs without it, across 13 enzymatic methyl-sequencing and bisulfite runs. (c) Methylation levels, averaged across molecules, correlate more strongly between partners (r = 0.92–0.97) than between nearby Cs that are not partners (control, r = 0.72–0.74). Lighter bar ends span the ranges.
 
-### EM-seq and bisulfite reads reveal a guanine 9 or 10 bases upstream of most 5-methylcytosines in methylated regions of *N. gruberi*, implying a symmetric site.
+### Block `ev-rule`: EM-seq and bisulfite reads reveal a guanine 9 or 10 bases upstream of most 5-methylcytosines in methylated regions of *N. gruberi*, implying a symmetric site.
 
 In a reanalysis of 13 sequencing runs from one study [4], methylated regions spanned about 1% of the genome [5]. Within them, the upstream guanine (G) was present for 72–93% of 5-methylcytosines (68–91% in a separate count on regions chosen in other runs), compared with about 28% of all cytosines. Across runs, the methylation level (fraction of reads methylated) was 0.40–0.58 with this G but only 0.01–0.08 without it (Figs. 1b, 2b). In two of these libraries, unmethylated phage lambda DNA gave a pooled level of about 0.002 with or without the G, arguing against a technical artifact (Fig. 2b). Methylation also tracked the G at 39 loci (27 of them in one repeat family) where some alleles or repeat copies lack this G. In otherwise methylated molecules, loss of this G lowered the cytosine’s methylation level from 0.83 to 0.06 (Fig. 2b), whereas loss of a G at other distances did not. Besides predicting methylation, the G makes the site symmetric, because both strands then read 5′-G…C-3′. The cytosine opposite the G, termed the partner, therefore has its own G equally far upstream (Fig. 2a). This gapped palindrome, reminiscent of the bipartite targets of type I restriction–modification enzymes [6] and of an *Oxytricha* methylation motif with C-rich peaks about 10 bases apart [1], places partners about one helical turn apart. The methylation levels of partners correlated more strongly (r = 0.92–0.97) than those of nearby nonpartners (r = 0.72–0.74; Fig. 1c) and remained correlated after adjustment for local sequence and region. The site thus appears symmetric in both sequence and average methylation level.
 
@@ -29,7 +43,7 @@ In methylated regions of *Naegleria gruberi*, cytosine methylation (Me) favors s
 - **Method** Reads were mapped with a custom conversion-aware program. Methylated regions were the 871 windows of 500 bases that exceeded 4% methylation over at least 100 calls in 10 or more EM-seq runs. Levels were compared by G position (offsets −40 to +40), by flanking and intervening bases, and between sequence variants of ordinary read depth and frequency. The limit on any rise in lambda methylation with the upstream G (1.5-fold) was specified in advance, as was the first search for molecules sequenced on both strands (matched by identical fragment ends). The second search was chosen with counts already known.
 - **Outputs** Methylation level by upstream G position (9, 10, both, or neither) and share of 5-methylcytosines with the G, per run. Level for each sequence variant, correlation of levels between partners, and number of molecules sequenced on both strands.
 
-### Single *N. gruberi* reads show that adjacent cytosines sharing an upstream guanine tend to be methylated together, as expected if methylation is coupled between strands.
+### Block `ev-linkage`: Single *N. gruberi* reads show that adjacent cytosines sharing an upstream guanine tend to be methylated together, as expected if methylation is coupled between strands.
 
 Because each read covers only one strand, coupling between strands was tested indirectly, at CC dinucleotides. When the two cytosines of such a dinucleotide lie 9 and 10 bases downstream of the same G, they share one partner, the cytosine opposite that G (Fig. 3). If both cytosines follow the methylation of this partner, a read should rarely show only one of them methylated. In reanalyzed EM-seq reads from solvent-treated cultures [4], such discordance occurred in just 2.0% of methylated dinucleotides with a shared partner, compared with 22% of those whose cytosines had different upstream Gs and thus separate partners (Fig. 3). Adjacent cytosines can also agree simply because a whole region is methylated, but this regional effect explained only part of the difference. Even at partly methylated loci where the regional effect was weaker, methylation of the two cytosines remained tightly correlated when they shared a partner (phi coefficient 0.964, compared with 0.571 with separate partners). This agreement could reflect copying between partners, similar to that proposed for base J, a modified thymine in *Leishmania* [7]. In such copying, a methylated cytosine on the old strand would direct methylation of its partner on the new strand after replication (Fig. 1a), much as CG methylation is maintained in mammals [8] and the fungus *Cryptococcus neoformans* [9].
 
@@ -44,7 +58,7 @@ Adjacent *Naegleria gruberi* cytosines (Cs) sharing an upstream guanine (G) rare
 - **Method** Discordant dinucleotides were counted on single reads. Phi was calculated separately, at loci where both cytosines had methylation levels of 0.1–0.9 (241 with a shared partner and 145 with separate partners). The regional effect was measured as phi with an unlinked cytosine 4–20 bases away and was counted as weaker below 0.7 (64 shared-partner loci). Discordance under 5-azacytidine was compared with that expected from independent losses of methylation. The single-read criteria were chosen with counts already known, whereas the memory test, which used methylated molecules only, was specified in advance.
 - **Outputs** Discordance and phi for each class of dinucleotide, and observed and expected changes in discordance under 5-azacytidine.
 
-### PacBio polymerase kinetics suggest similar sites in a second species, *N. lovaniensis*, with the guanine 8 or 9 bases upstream.
+### Block `ev-kinetics`: PacBio polymerase kinetics suggest similar sites in a second species, *N. lovaniensis*, with the guanine 8 or 9 bases upstream.
 
 In ten public PacBio runs from one *N. lovaniensis* culture, methylation was assessed indirectly, from polymerase kinetics, because modified bases alter the time that the polymerase takes to add a nucleotide. Five of the runs were used to find genomic windows, covering about 1% of the genome, in which this kinetic signal depended on an upstream G. When these windows were tested in the other five runs, the signal at cytosines rose by 0.25–0.27 relative units with a G 8 or 9 bases upstream, but by at most 0.07 with a G 7 or 10 bases upstream (Fig. 4a). The signal thus peaks at two consecutive distances, as methylation does in *N. gruberi*, although each distance is one base shorter (Fig. 4b). At these distances, a cytosine and its partner opposite the G would still lie about one helical turn apart.
 
@@ -59,7 +73,7 @@ PacBio polymerase kinetics, an indirect readout of methylation (Me), suggest tha
 - **Method** A custom program profiled polymerase interpulse durations at cytosines by distance to an upstream G. Covariance between partners was measured within single molecules sequenced on both strands, with neighboring cytosines and apparently unmethylated DNA as baselines. The covariance fit in apparently methylated regions was exploratory, whereas the isolated-pair test was specified in advance.
 - **Outputs** Rise in kinetic signal for each upstream G position, and single-molecule covariance for partners and each comparison class.
 
-### Genome assemblies hint at similar methylation in the related amoeba *Willaertia*, whose most AT-rich DNA has a deficit of opposite-strand cytosine pairs 8–22 bases apart.
+### Block `ev-genomes`: Genome assemblies hint at similar methylation in the related amoeba *Willaertia*, whose most AT-rich DNA has a deficit of opposite-strand cytosine pairs 8–22 bases apart.
 
 Pairs of cytosines on opposite strands, which are potential partners, were counted by their spacing in two assemblies of one *Willaertia* strain. Long-term methylation could leave a deficit of these pairs, because methylated cytosines are prone to C-to-T mutation. In the most AT-rich 1% of genomic windows, which are presumed to be transcriptionally silent, the pairs were indeed only 0.2–0.4 times as frequent as expected at every spacing from 8 to 22 bases. A similar range emerged from a single nanopore run on native *Willaertia* DNA, in which uncertain base calls at cytosines served as a proxy for methylation: this signal was clear at spacings of 9–22 bases and partial at 8. The deficit is thus consistent with methylation of partners, but over a wider range of spacings than the 9 or 10 bases seen in *N. gruberi*.
 
@@ -70,12 +84,14 @@ Pairs of cytosines on opposite strands, which are potential partners, were count
 - **Method** A custom program compared observed with expected numbers of opposite-strand cytosine pairs at each spacing, in 1-kb windows grouped by GC content (lowest 1%, 1–3%, 3–5%, and 5–10%). The nanopore signal was also examined by spacing.
 - **Outputs** Ratio of observed to expected cytosine pairs in each assembly, at each spacing from 8 to 22 bases.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Naegleria methylates symmetric DNA sites whose two cytosines lie about one helical turn apart…*
 
 1. **Does the methyltransferase measure the distance between two cytosines instead of reading the upstream guanine?** Enzymes usually recognize a methylation site by its sequence, but a distance might be enough to define one. The mammalian DNMT3A–DNMT3L methyltransferase complex can engage two CG sites at once [10] and has a structural preference for one spacing between them [11]. If a *Naegleria* enzyme grips both cytosines, the guanine may matter only because it pairs with one of them. An answer could show whether small changes in an enzyme’s reach give related species different methylation targets.
 2. **Does the need to encode proteins keep transposons from escaping methylation at these sites?** A genome defense is hard to evade if invaders cannot afford to lose its target sites. In mammalian cells, removing a transgene’s CG sites allowed it to be reactivated after silencing [12], and any protein can be encoded without CG. By contrast, dozens of amino acid pairs, such as glycine (GGN) three codons before proline (CCN), always create the amoeba’s G…C site. The young transposons methylated in *N. gruberi* [4] might reveal whether this constraint blocks escape or reshapes their proteins.
+
+### Block `refs`
 
 1. Bracht et al. 2012, Genome Biology. “Cytosine methylation and hydroxymethylation mark DNA for elimination in *Oxytricha trifallax*.” Methylation and hydroxymethylation mapping in developing *Oxytricha trifallax* identified an enriched 20 bp bipartite CC motif with C-rich peaks about 10 bp apart, proposed to recruit modification machinery. [Link](https://doi.org/10.1186/gb-2012-13-10-r99)
 2. Grandjean et al. 2007, PLoS ONE. “Inheritance of an Epigenetic Mark: The CpG DNA Methyltransferase 1 Is Required for De Novo Establishment of a Complex Pattern of Non-CpG Methylation.” In mice, a heritable three-profile non-CpG methylation pattern at a mutant *Rxr*α locus was regenerated each generation and abolished without *Dnmt1*, suggesting CpG patterns serve as blueprints. [Link](https://doi.org/10.1371/journal.pone.0001136)
@@ -90,7 +106,7 @@ Pairs of cytosines on opposite strands, which are potential partners, were count
 11. Emperle et al. 2021, Nucleic Acids Research. “Structural and biochemical insight into the mechanism of dual CpG site binding and methylation by the DNMT3A DNA methyltransferase.” A single DNMT3A–DNMT3L complex could bind two CG sites at its structurally preferred spacing, whereas more closely spaced sites were bound by two complexes. [Link](https://doi.org/10.1093/nar/gkab600)
 12. Feng et al. 2006, PLoS Genetics. “DNA Methylation Supports Intrinsic Epigenetic Memory in Mammalian Cells.” In mammalian cells, a CG-free transgene was silenced normally but resumed transcription in a reactivation test, whereas the unmodified transgene stayed silent. [Link](https://doi.org/10.1371/journal.pgen.0020065)
 
-### N. gruberi EM-seq runs
+### Block `dat1`: N. gruberi EM-seq runs
 
 Enzymatic methyl-sequencing of *Naegleria gruberi* cultures, untreated and drug- or solvent-treated
 
@@ -108,19 +124,19 @@ Enzymatic methyl-sequencing of *Naegleria gruberi* cultures, untreated and drug-
 - [SRR32097021](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32097021)
 - [SRR32097022](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32097022)
 
-### N. gruberi bisulfite run
+### Block `dat2`: N. gruberi bisulfite run
 
 Whole-genome bisulfite sequencing of *Naegleria gruberi*
 
 - [SRR33639630](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33639630)
 
-### N. gruberi reference genome
+### Block `dat3`: N. gruberi reference genome
 
 *Naegleria gruberi* genome assembly
 
 - [GCF_000004985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004985.1/)
 
-### N. lovaniensis PacBio reads
+### Block `dat4`: N. lovaniensis PacBio reads
 
 PacBio RS II reads of *Naegleria lovaniensis* with polymerase timing
 
@@ -135,20 +151,20 @@ PacBio RS II reads of *Naegleria lovaniensis* with polymerase timing
 - [SRR6921884](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6921884)
 - [SRR6921885](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6921885)
 
-### Willaertia genome assemblies
+### Block `dat5`: Willaertia genome assemblies
 
 Two *Willaertia* genome assemblies
 
 - [GCA_902984215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902984215.1/)
 - [GCA_041937235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041937235.1/)
 
-### Lambda phage genome
+### Block `dat6`: Lambda phage genome
 
 Lambda phage sequence used as unmethylated spike-in control
 
 - [J02459.1](https://www.ncbi.nlm.nih.gov/nuccore/J02459.1)
 
-### Nanopore reads
+### Block `dat7`: Nanopore reads
 
 Native nanopore reads of *Willaertia magna* and *Naegleria clarki*
 

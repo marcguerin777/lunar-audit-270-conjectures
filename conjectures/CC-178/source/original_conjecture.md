@@ -1,20 +1,36 @@
-# CC-178: Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences
+# Original Conjecture CC-178 — Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences
 
-- Official URL: https://conjectures.claude.com/genome-gazing/178
-- Catalog version: 2 (2026-12-17T16:20:46Z)
-- Official content_sha256: b9b13fedf45a789521533b90397ed0de94c5cc67beda7725b1c31437a041e523
+- **Official URL**: https://conjectures.claude.com/c/178
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:20:46Z
+- **Content SHA-256**: `b9b13fedf45a789521533b90397ed0de94c5cc67beda7725b1c31437a041e523`
 
-## Verbatim Catalog Text
+## Official Published Figures (7 files, SHA-256 verified)
+
+- `figures/ev-fold-chart.svg` | HTTP 200 | 30875 bytes | SHA-256 `1c0f1e530c0972a1922298614a59055c03db3cae2835e34749e733fb8affe4f3` | https://conjectures.claude.com/data/c/178/v2/files/1c0f1e530c0972a1922298614a59055c03db3cae2835e34749e733fb8affe4f3-30875/figures/ev-fold-chart.svg
+- `figure.svg` | HTTP 200 | 24521 bytes | SHA-256 `233127cf3a6d9680d56ba159f17f4025e607d0226d3738d600811b8f460426cf` | https://conjectures.claude.com/data/c/178/v2/files/233127cf3a6d9680d56ba159f17f4025e607d0226d3738d600811b8f460426cf-24521/figure.svg
+- `figures/ev-covariation-chart.svg` | HTTP 200 | 22375 bytes | SHA-256 `262a43fd78478bca2141eefb5761225db5e9b034ed1296f91baa8fb760adcebf` | https://conjectures.claude.com/data/c/178/v2/files/262a43fd78478bca2141eefb5761225db5e9b034ed1296f91baa8fb760adcebf-22375/figures/ev-covariation-chart.svg
+- `share.png` | HTTP 200 | 36624 bytes | SHA-256 `87061e1fb241410702c7fdb9f927176f33139a41a3c4e36532aecee3eec46cc3` | https://conjectures.claude.com/data/c/178/v2/files/87061e1fb241410702c7fdb9f927176f33139a41a3c4e36532aecee3eec46cc3-36624/share.png
+- `figures/ev-copies-chart.svg` | HTTP 200 | 17013 bytes | SHA-256 `89d45dff407cca60c0b16722d0c1d11a77cb50ff56169b14fa9c7452dc9463e3` | https://conjectures.claude.com/data/c/178/v2/files/89d45dff407cca60c0b16722d0c1d11a77cb50ff56169b14fa9c7452dc9463e3-17013/figures/ev-copies-chart.svg
+- `figures/ev-palindrome-chart.svg` | HTTP 200 | 19446 bytes | SHA-256 `c5cd6426a988920a4deda605ee4de049a0d1c1a57cda141e9685351b965b6ecf` | https://conjectures.claude.com/data/c/178/v2/files/c5cd6426a988920a4deda605ee4de049a0d1c1a57cda141e9685351b965b6ecf-19446/figures/ev-palindrome-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 730080 bytes | SHA-256 `c836331e5d6c0f769eb0e5f4265a68231900f65deba57e36ecca9710b4aa64c2` | https://conjectures.claude.com/data/c/178/v2/files/c836331e5d6c0f769eb0e5f4265a68231900f65deba57e36ecca9710b4aa64c2-730080/figures/ev-fold-structure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 DNA-binding proteins usually recognize sites that lie outside their own genes. If the conjecture is correct, many members of several protein families in bacteria and archaea would instead recognize a palindrome within their own coding sequence. The same stretch of DNA would then both encode part of a putative DNA-binding domain and serve as its target. A protein domain and its binding site would thus be inherited and transferred as a single unit.
 
+### Block `sum`
+
 The plasmid-encoded protein SpdA2 binds a palindrome within its own gene [1], and pT181-family initiators [2] and other proteins have known or candidate binding sites that overlap their genes [3][4][5][6][7][8]. Genome scans now reveal a conserved palindrome inside thousands of bacterial and archaeal genes, which encode six families of putative DNA-binding domains. Across 8,594 genomes, the palindrome occurs in 71–86% of genes from three of these families (RhuM, ORF6N, and YhcG), compared with 1–2% of genes from 12 other regulator families. As expected for a protein and its binding site, certain palindrome bases change together with residues encoded elsewhere in the gene, and in RhuM this covariation extends even to synonymous base changes (Fig. 1a, c). Moreover, structural models of five families place the covarying residues on the domain’s predicted DNA-contacting face. Where present, the palindrome may therefore be bound by the domain that it helps to encode, so that the domain and its site are inherited and transferred together (Fig. 1a).
+
+### Block `fig`
 
 ![A typical protein binds a site outside its gene, whereas a protein of six bacterial and archaeal families may bind a palindrome inside its own gene, above bars showing the palindrome in 71–86% of genes from three families against 1–2% of other regulator genes, and a RhuM residue changing in 24 of 25 gene pairs with a synonymous palindrome change against 8–16% of controls.](figure.svg)
 
 Many bacterial and archaeal proteins may bind a DNA palindrome within their own coding sequence. (a) The six families include RhuM, ORF6N, and YhcG. Unlike a typical binding site, the palindrome (opposing arrows, about 27 base pairs) helps encode the protein, so gene and site may transfer together. Covarying residues, which change together with palindrome bases, lie on the predicted DNA-contacting face in five of six families. Dashes mark proposed events. (b) Across 8,594 genomes, the palindrome occurs in 86% of ORF6N, 82% of RhuM, and 71% of YhcG genes, compared with 1–2% of genes from 12 other regulator families (controls). Frequencies in the remaining three families (not shown) span 4–74% across scans. (c) A predicted DNA-contacting residue encoded outside the palindrome changed in 24 of 25 pairs (96%) of related RhuM genes whose palindromes differ by a synonymous base change. This residue changed in 8–16% of control pairs, which are matched for divergence but retain the same base. The white bar extension spans that range.
 
-### Genome scans reveal a conserved palindrome inside genes of six families, including most RhuM, ORF6N, and YhcG genes.
+### Block `ev-palindrome`: Genome scans reveal a conserved palindrome inside genes of six families, including most RhuM, ORF6N, and YhcG genes.
 
 The palindrome spans about 27 base pairs of coding sequence, at a position characteristic of the gene’s family. In 8,594 bacterial and archaeal genomes, it occurred in 71–86% of RhuM, ORF6N, and YhcG genes (Figs. 1b, 2a), compared with 1–2% of genes from 12 other regulator families. This and further scans, each counting one position per family, found the palindrome less often in DinD (50%) and Bro-N (19–42%) genes and found it in 4–74% of KilA-N genes (Fig. 2a); counting any position in or beside the domain raised the last two frequencies to 59–84%. A separate survey of all six families recovered 6,074 palindromes from 132 phyla. If these palindromes were by-products of protein sequence or codon bias, they would survive the shuffling of synonymous codons. Instead, shuffling lowered their frequency from 77–89% to 2–9% of the surveyed genes. The palindromes were also conserved between close relatives, which differed at only 6.3% of fourfold degenerate positions in the palindrome arms, compared with 53.6% in flanking DNA (Fig. 2b). This conservation argues against a mutational hot spot but could reflect an RNA hairpin. In that case, G·T mismatches between the arms should outnumber A·C mismatches, because RNA tolerates G·U pairs. The hairpins of transcription terminators showed this bias (266 G·T versus 86 A·C mismatches), but the pooled palindromes did not (855 versus 889). The palindrome therefore appears to be conserved as double-stranded DNA.
 
@@ -29,7 +45,7 @@ Genes of six families contain a conserved palindrome. (a) In 8,594 bacterial and
 - **Method** In the exploratory six-family survey, domains were identified with HMMER3, using four custom profiles and the Pfam profiles for KilA-N and the YhcG domain DUF1016_N (independent E-value below 0.0001, at least 70% coverage). Palindromes with a central spacer of 0–7 nucleotides were scored by a custom program at the alignment position where they were most frequent. A palindrome was counted if it scored at least 8 (+1 per complementary pair, −2 per mismatch). The main scan applied the same score to genes found with Pfam profiles (at least 70% of the profile), counting palindromes centered within 4 nucleotides of each family’s most frequent position. Controls were other positions, unrelated domains, and shuffles of synonymous codons within each gene. Close relatives shared more than 80% identity.
 - **Outputs** Palindrome frequencies were recorded for each family, genome set, and control. Synonymous differences were counted in the arms and flanks, and G·T and A·C mismatches were counted in each set.
 
-### Sequence alignments show that certain protein residues covary with particular palindrome bases, even at synonymous positions in RhuM and one Bro-N subfamily.
+### Block `ev-covariation`: Sequence alignments show that certain protein residues covary with particular palindrome bases, even at synonymous positions in RhuM and one Bro-N subfamily.
 
 Individual base pairs of the palindrome covaried with residues encoded elsewhere in the gene, as expected if the gene’s protein product, rather than another factor, binds the palindrome. In held-out taxonomic orders, these residues predicted the bases of ORF6N, RhuM, and YhcG palindromes in the usual reading frame with 78–93% accuracy, compared with 58–69% for a common-descent control that copied the base from the nearest related gene. The covarying residues lie in two predicted DNA-contacting elements, namely a recognition helix and a wing. Helix residues, unlike wing residues, tended to occur with the bases that the same amino acids are known to prefer in the major groove (45 of 61 cases, compared with 24.3 expected with permuted bases). However, the palindrome itself encodes a peptide within the protein, and the residues could be coevolving with this peptide rather than with the DNA. Synonymous changes separate the two explanations, because they alter a base but not the peptide. In RhuM, 25 pairs of related genes with identical peptides differed by such a change. A helix residue had also changed in 24 of these pairs, compared with 8–16% of matched control pairs without the base change (Fig. 3a). One Bro-N subfamily’s residues predicted a synonymous base in 96% of 24 clusters (50% for shuffled residues; Fig. 3b). Some RhuM and Bro-N residues thus seem to track bases, not only the peptide. Earlier authors raised, then doubted, the idea that RepA_N residues encoded in the origin determine which origin is bound [3].
 
@@ -44,7 +60,7 @@ Some residues appear to covary with synonymous bases of a palindrome (opposing a
 - **Method** A custom program ran mean-field direct coupling analysis between protein alignment positions and palindrome base pairs, with the palindrome-encoded residues masked. The RhuM pairs were compared with divergence-matched control pairs in which the base was unchanged. Residue-to-base tables were tested on held-out taxonomic orders. Tables built from GTDB R232 were also applied unchanged to the 12,880 newer genomes, with shuffled residues and other protein positions as controls. The RhuM synonymous test and a 70% accuracy threshold for the separate test of residue–base chemistry were specified in advance.
 - **Outputs** Rates of residue change were recorded for each class of gene pair, including the controls. The accuracy of base prediction was recorded for each family and position.
 
-### Genome searches show that the covariation partly extends to noncoding copies of the palindrome upstream of some genes.
+### Block `ev-copies`: Genome searches show that the covariation partly extends to noncoding copies of the palindrome upstream of some genes.
 
 Some genes that lack an internal palindrome have one upstream, a median of 51 nucleotides from the start codon. Because these upstream copies do not encode a peptide, they offer a second test of whether protein residues covary with the bases themselves. The bases of each copy were therefore predicted from the protein encoded beside it, using the covariation seen in internal palindromes. Across 227 genes, the fraction of bases predicted correctly was 0.78, compared with 0.62 when the bases were permuted (Fig. 4). This agreement between residues and upstream bases suggests that coevolution with the palindrome-encoded peptide is not the only source of the covariation.
 
@@ -59,7 +75,7 @@ Covariation between protein residues and the bases of internal (within-gene) pal
 - **Method** Residue-to-base tables derived from internal palindromes were applied to each protein’s sequence. The predicted bases were compared with the copy upstream of its gene and, as a control, with permuted bases.
 - **Outputs** Prediction accuracy and distance to the start codon were recorded for the upstream copies.
 
-### AlphaFold models of five of the six families place the covarying residues on the predicted DNA-contacting face of a winged-helix fold.
+### Block `ev-fold`: AlphaFold models of five of the six families place the covarying residues on the predicted DNA-contacting face of a winged-helix fold.
 
 The residues that covary with palindrome bases were identified from sequence alone, so their locations in the folded protein offer a separate test of DNA contact. As expected if they contact bases, most of these residues had few spatial neighbors in the models and were thus exposed: 25 of 36 had six or fewer neighbors, whereas the medians for all residues were 8–12 (Fig. 5b). In addition, the models of RhuM, ORF6N, DinD, Bro-N, and KilA-N resembled the winged-helix domain of the fungal regulator Mbp1 (Fig. 6). Earlier sequence analysis had predicted this fold for KilA-N and DNA binding for KilA-N and Bro-N [10]. In PCG2, a relative of Mbp1, this fold contacts DNA through its recognition helix and its wing. The covarying residues mapped to these same elements, at seven positions in the Mbp1 helix and one in the wing. The five families, although aligned separately, also shared one pattern of covariation: helix residues covaried with the inner part of each palindrome arm (base pairs 3–8 from the center), whereas wing residues covaried with the outer part (base pairs 10–13; Fig. 5a). This arrangement fits a dimer that places one subunit on each arm.
 
@@ -78,12 +94,14 @@ Predicted RhuM, ORF6N and Bro-N domains resemble the DNA-binding domain of yeast
 - **Method** Domain models were superposed on Mbp1 or Noc, and a TM-score was calculated for each superposition. Covarying positions from direct coupling analysis were mapped onto Mbp1 and compared with the known DNA contacts of PCG2. The Noc comparison used a separate set of domain models. To estimate exposure, each residue’s neighbors were counted within a half-sphere, with the median of all residues as the baseline.
 - **Outputs** A TM-score was recorded for each family. For each covarying position, the exposure, the corresponding reference residue, and the associated base pair were recorded.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If thousands of bacterial and archaeal proteins bind DNA palindromes within their own genes…*
 
 1. **Is YhcG an antiphage nuclease that reads its gene’s palindrome as a mark of self?** Mobile elements must survive the defenses they carry, and the simplest mark of self might be the defense gene. In *Salmonella*, the protein BstA blocks invading phages, but a short DNA sequence in its locus protects the prophage encoding BstA [4]. The palindrome might similarly restrain bacterial YhcG, a predicted nuclease related to restriction enzymes [11], sparing elements that multiply the site as they replicate. An answer could reveal a widespread defense whose protein and palindrome change together as invaders copy the mark.
 2. **Do KilA-N and Bro-N domains bring ready-made self-repression to the new genes they join?** Domain shuffling makes new proteins, but it might also supply their regulation. KilA-N and Bro-N domains appear to be extensively shuffled in DNA viruses [10], and a palindrome inside a domain, unlike one upstream, would always move with that domain. The bacterial regulator C.Kpn2I binds inside its gene and stalls RNA polymerase [6], so a new fusion might likewise repress itself without needing a particular promoter. An answer could show whether such a portable brake permits fusions with enzymes that are costly when overproduced.
+
+### Block `refs`
 
 1. Thoma et al. 2014, Frontiers in Microbiology. “The stability region of the *Streptomyces lividans* plasmid pIJ101 encodes a DNA-binding protein recognizing a highly conserved short palindromic sequence motif.” Found a conserved 12-bp palindrome (*sps*) within *spdA* coding regions of many *Streptomyces* plasmids; gel shifts showed pIJ101 SpdA2 bound *sps* in its own gene. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4170104/)
 2. Projan et al. 1985, Molecular and General Genetics. “Comparative sequence and functional analysis of pT181 and pC221, cognate plasmid replicons from *Staphylococcus aureus*.” In the *Staphylococcus aureus* plasmids pT181 and pC221, the replication origin lay within the N-terminal part of the initiator’s coding sequence (RepC, RepD), and hybrid initiators suggested that each protein recognizes the divergent region within its own origin. [Link](https://doi.org/10.1007/BF00330758)
@@ -97,39 +115,39 @@ Predicted RhuM, ORF6N and Bro-N domains resemble the DNA-binding domain of yeast
 10. Iyer et al. 2002, Genome Biology. “Extensive domain shuffling in transcription regulators of DNA viruses and implications for the origin of fungal APSES transcription factors.” Computational analysis defined the KilA-N domain from poxvirus D6R/N1R proteins and the distinct Bro-N domain from baculoviral Bro proteins as DNA-binding domains, linking KilA-N to fungal APSES. [Link](https://doi.org/10.1186/gb-2002-3-3-research0012)
 11. Kosinski et al. 2005, BMC Bioinformatics. “The PD-(D/E)XK superfamily revisited: identification of new members among proteins involved in DNA metabolism and functional predictions for domains of (hitherto) unknown function.” Sequence comparisons and modeling assigned YhcG, a protein of unknown function, to the PD-(D/E)XK nuclease superfamily, which was first identified in restriction enzymes. [Link](https://doi.org/10.1186/1471-2105-6-172)
 
-### GTDB R232 genomes
+### Block `dat1`: GTDB R232 genomes
 
 Bacterial and archaeal genomes used for further counts of the palindrome
 
-### Example RhuM gene
+### Block `dat2`: Example RhuM gene
 
 *Krumholzibacteriota* genome whose RhuM gene carries a perfect 27-bp palindrome at codons 83–92
 
 - [GCA_963674845.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963674845.2/)
 - [CAXXKE010000005.1](https://www.ncbi.nlm.nih.gov/nuccore/CAXXKE010000005.1)
 
-### Pfam domain models
+### Block `dat3`: Pfam domain models
 
 Profile models for RhuM, KilA-N, and DUF1016_N domains
 
 - [PF13310](https://www.ebi.ac.uk/interpro/entry/pfam/PF13310/)
 
-### Protein Data Bank
+### Block `dat4`: Protein Data Bank
 
 Mbp1 winged-helix domain and Noc structures used for fold comparison
 
 - [1bm8](https://www.rcsb.org/structure/1BM8)
 - [6Y93](https://www.rcsb.org/structure/6Y93)
 
-### AlphaFold Database
+### Block `dat5`: AlphaFold Database
 
 Predicted protein structures searched with the RhuM domain model
 
-### Rfam 14.1
+### Block `dat6`: Rfam 14.1
 
 RNA family models searched at 240 sites for hairpins (no match)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

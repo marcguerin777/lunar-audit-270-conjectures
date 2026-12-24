@@ -1,20 +1,34 @@
-# CC-081: A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11–20 stop codons
+# Original Conjecture CC-081 — A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11–20 stop codons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/81
-- Catalog version: 3 (2026-12-17T16:19:40Z)
-- Official content_sha256: b5882501b35c2d039b3e559c0b4579d14656f92b96e7836c63820b64cf3e8d3e
+- **Official URL**: https://conjectures.claude.com/c/81
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:40Z
+- **Content SHA-256**: `b5882501b35c2d039b3e559c0b4579d14656f92b96e7836c63820b64cf3e8d3e`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-transcripts-chart.svg` | HTTP 200 | 21370 bytes | SHA-256 `2a3c6cf97cea0d7f759fb72ac461b3a4781c667e002f3f7865d67db6e376b0dc` | https://conjectures.claude.com/data/c/81/v3/files/2a3c6cf97cea0d7f759fb72ac461b3a4781c667e002f3f7865d67db6e376b0dc-21370/figures/ev-transcripts-chart.svg
+- `figure.svg` | HTTP 200 | 55889 bytes | SHA-256 `81e7bd92acd4985ae60573d7bd4fff5c06a9863d0dcb077834dff1b22bb7e670` | https://conjectures.claude.com/data/c/81/v3/files/81e7bd92acd4985ae60573d7bd4fff5c06a9863d0dcb077834dff1b22bb7e670-55889/figure.svg
+- `figures/ev-coding-chart.svg` | HTTP 200 | 20281 bytes | SHA-256 `c637ff4d279dd626f95976d136d00013ea626a10b571f59f7f2ff3dc8337164c` | https://conjectures.claude.com/data/c/81/v3/files/c637ff4d279dd626f95976d136d00013ea626a10b571f59f7f2ff3dc8337164c-20281/figures/ev-coding-chart.svg
+- `share.png` | HTTP 200 | 48235 bytes | SHA-256 `dc048dbb4cb04cf59479240eb7864d7cf7b9558f8726bbc55afeebdc8196377a` | https://conjectures.claude.com/data/c/81/v3/files/dc048dbb4cb04cf59479240eb7864d7cf7b9558f8726bbc55afeebdc8196377a-48235/share.png
+- `figures/ev-cassette-chart.svg` | HTTP 200 | 37377 bytes | SHA-256 `e8e3f24d1b98d17a5e55bb8238ff09b45e49ce8f5037005a950a38b0c6b4208d` | https://conjectures.claude.com/data/c/81/v3/files/e8e3f24d1b98d17a5e55bb8238ff09b45e49ce8f5037005a950a38b0c6b4208d-37377/figures/ev-cassette-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The codon UAG normally ends translation, but some microbes read it as the amino acid pyrrolysine, which a dedicated aminoacyl-tRNA synthetase attaches to a matching tRNA. If the conjecture is correct, *Breoghania* and other bacteria would use a different synthetase–tRNA pair to insert an amino acid at the many UAGs within one small gene. The synthetase’s altered substrate pocket suggests an amino acid other than aspartate. This could be a standard amino acid or one that no organism is yet known to encode. In the latter case, the genetic code would be larger than is currently recognized.
 
+### Block `sum`
+
 Only 22 amino acids are known to be genetically encoded, even in bacteria [1][2] and phages [3] with repurposed codons, but genome screens could have missed a rare 23rd [4][5]. The 22nd, pyrrolysine, depends on a gene cassette that encodes its biosynthetic enzymes, synthetase, and tRNA [6]. Public genomes and metagenomes now reveal a similar cassette, whose synthetase resembles aspartyl-tRNA synthetase but has an altered substrate pocket. At 67 of 70 cassette loci, the cassette’s tRNA has an anticodon that matches UAG. Most loci also contain a possible target for the tRNA, a small gene with 11–20 in-frame UAGs. This gene is transcribed in some soil bacteria, its stop codons are largely conserved, and between these codons the gene evolves like a weakly constrained coding sequence. In *Breoghania corrubedonensis* and other bacteria, the synthetase and tRNA may thus decode the gene’s UAGs as either a standard amino acid or one beyond the known 22 (Fig. 1a).
+
+### Block `fig`
 
 ![Three columns show UAG as a stop in a typical gene, as pyrrolysine with a known synthetase–tRNA pair, and possibly as a standard or 23rd amino acid in a small, UAG-rich gene of Breoghania and other bacteria, above bars showing that most of the gene’s UAGs are conserved and that its dN/dS lies between that of a coding control and the value for no selection.](figure.svg)
 
 A synthetase–tRNA pair may decode a small gene’s UAG stop codons. (a) UAG typically ends translation (left), but the pyrrolysine (Pyl) cassette’s synthetase charges a tRNA that decodes UAG (middle). A similar cassette in *Breoghania* and other bacteria (right; UAG-matching tRNA at 67 of 70 loci), usually beside the small gene, may insert an unidentified standard or 23rd amino acid at UAG. Dashes mark proposed steps, stripes mark in-frame UAGs, and the tRNA's 210-nucleotide insert is omitted. (b) At 14 positions, UAG fills 642 of 644 codons in the 46 small-gene copies used to choose those positions. In a stricter test, UAG fills 40–52 of 56 codons (pale segment, range) in four copies found by searching soil reads only for the tRNA gene and aligned without favoring UAG. (c) Between its UAGs, the small gene (37 copies) has a ratio of nonsynonymous to synonymous substitution rates (dN/dS) of 0.39 (weak constraint), compared with 0.15 for the synthetase gene (coding control) and 1 expected without selection.
 
-### Genome and metagenome assemblies reveal a recurring cassette that encodes an altered aspartyl-tRNA synthetase and a UAG-matching tRNA, usually beside a small UAG-rich gene.
+### Block `ev-cassette`: Genome and metagenome assemblies reveal a recurring cassette that encodes an altered aspartyl-tRNA synthetase and a UAG-matching tRNA, usually beside a small UAG-rich gene.
 
 A search of public assemblies for extra synthetase genes beside tRNA genes identified the cassette in *Breoghania* and other bacteria. These include leaf symbionts, in which an earlier study recorded two of the cassette’s genes but did not discuss them [7]. The cassette’s synthetase is a homolog of aspartyl-tRNA synthetase (AspRS), and in *Breoghania* it coexists with an intact AspRS. All 19 full-length sequences of this homolog retain the ATP-binding residues but have five substitutions in the aspartate-binding pocket. Three of these substitutions alter the closest contacts with the aspartate side chain, suggesting a different substrate. The accompanying tRNA is also unusual, with a 210-nucleotide (nt) insert in its variable region, but otherwise most resembles tRNA-Leu. With the insert trimmed, the *Breoghania* copy of this tRNA scores 67 bits on the Rfam tRNA model, close to the median for endogenous tRNAs (66 bits) and far above decoy sequences trimmed in the same way (at most 7 bits). At 67 of the 70 cassette loci analyzed, which largely share one evolutionary origin, this tRNA has the UAG-matching anticodon CUA. Its possible target, a small gene with 11–20 in-frame UAGs, lies nearby at 54 of the 70 loci (Fig. 2). Where the flanking genes could be examined (about half the loci), the cassette nearly always encodes the same four enzymes as well. This combination of enzymes, synthetase, and tRNA resembles the one used to make pyrrolysine and insert it at UAG [6] (Fig. 1a).
 
@@ -29,7 +43,7 @@ A recurring bacterial cassette encodes an altered aspartyl-tRNA synthetase (AspR
 - **Method** Loci were found with a custom program, and their flanking genes were annotated. Each synthetase was aligned with *Escherichia coli* AspRS and compared at three side-chain contacts (K198, H448, and R489), a second-shell residue (D233), and an amino-group contact (E171). The tRNA gene, taken as 279 nt, was scored on the Rfam model (filters off) with and without its insert. Decoys were trimmed in the same way, and the best score among 515 trimmed versions was taken. Stop codons were counted across annotated genes.
 - **Outputs** Anticodon, presence of the small gene, and number of in-frame UAGs at each locus. Pocket substitutions in each synthetase, and bit score of each tRNA or decoy. Number of *Breoghania* genes that end in UAG (974 of 4,632).
 
-### Genome comparisons show that the small gene retains UAG at 14 positions and otherwise evolves like a weakly constrained protein-coding gene.
+### Block `ev-coding`: Genome comparisons show that the small gene retains UAG at 14 positions and otherwise evolves like a weakly constrained protein-coding gene.
 
 In *Breoghania*, 16 of the small gene’s 73 codons are UAG, so the gene can be translated in full only if this stop codon is repeatedly decoded as an amino acid. Across 46 complete copies of the gene, UAG was almost perfectly conserved at 14 positions (642 of 644 codons; Figs. 1b, 3a). In a separately drawn set of 37 copies, a gene finder that ignores UAG always chose the reading frame containing these codons. Between the UAGs, this frame showed signs of selection against amino acid changes, as expected if it encodes a protein. Its ratio of nonsynonymous to synonymous substitution rates (dN/dS) was 0.39, lower than in the other five frames but higher than in the synthetase gene (0.15; Fig. 1c). A related ratio, pN/pS, was likewise lower in the small gene (0.43) than in untranslated DNA from the same loci (0.78–1.01), and it was 0.60 in five further pairs of small-gene copies (Fig. 3b). The changes that did occur also fit a coding sequence, as third codon positions evolved fastest and amino acid replacements were conservative. Upstream of the small gene, a ribosome-binding site (AGGAGG) follows 37 of 48 variants of the cassette tRNA gene, whereas it follows none of the 49 endogenous *Breoghania* tRNA genes. In data released after September 2025, 11 of 16 further loci had a small gene with 15–17 UAGs, and UAG filled 152 of 154 codons at the 14 positions (133 when aligned without favoring UAG; Fig. 3a). Together, these features suggest that the small gene is translated through its UAGs.
 
@@ -44,7 +58,7 @@ The small gene retains UAG and otherwise evolves like a weakly constrained prote
 - **Method** The 14 conserved UAG positions were chosen from the 46 copies. A gene finder that ignores UAG assigned the reading frame, and dN/dS was calculated in all six frames. The measured pN/pS was compared with that of untranslated flanking DNA and with the value expected solely from the number of changes at each codon position. In an exploratory analysis, the AGGAGG motif was sought downstream of tRNA genes. A prediction was counted as post hoc if it was made or changed after the data had been seen. Most of the predictions that were met were post hoc.
 - **Outputs** Number of UAGs at the 14 positions. Predicted frame for each copy, dN/dS for each frame, and pN/pS for the small gene and its controls. Presence of a ribosome-binding site after each tRNA gene.
 
-### Long reads from soil metagenomes show that the small gene also retains most of its UAGs at four loci found by searching only for the tRNA gene.
+### Block `ev-reads`: Long reads from soil metagenomes show that the small gene also retains most of its UAGs at four loci found by searching only for the tRNA gene.
 
 Raw long reads were searched with the tRNA gene as the only query, because loci found without reference to the small gene give a less circular test of UAG conservation. At four such loci, each with a UAG-matching tRNA, the small gene was examined at its 14 conserved positions, giving 56 codons in all. Of these, 55 were UAG when the positions were located from the spacing of the UAGs themselves. That method can inflate conservation, so the positions were also located by an alignment that did not favor UAG. Even by this fairer estimate, most of the UAGs were conserved (40–52 of 56 codons; Fig. 1b).
 
@@ -55,7 +69,7 @@ Raw long reads were searched with the tRNA gene as the only query, because loci 
 - **Method** Reads were searched for the tRNA gene. In the neighboring small gene, the 14 conserved positions were located either by UAG spacing or by an alignment that did not favor UAG, and their UAGs were counted. In a separate count, positions were chosen afresh, first by an alignment specified in advance and then by a post hoc one.
 - **Outputs** Presence of a UAG-matching tRNA gene at each locus. Number of UAGs at the conserved positions under each counting method.
 
-### Soil RNA reads show that some bacteria with the cassette transcribe both the small gene and the tRNA, including its long insert.
+### Block `ev-transcripts`: Soil RNA reads show that some bacteria with the cassette transcribe both the small gene and the tRNA, including its long insert.
 
 Total-RNA reads from cropland soil were mapped to the cassette of one uncultured bacterium. Matching reads came from both the tRNA and its proposed target, the small gene, whose RNA retained all 16 UAGs (Fig. 4a). Transcripts of this gene also appeared in poly(A) RNA from one *Umbilicaria* lichen and in RNA from soybean roots, where they matched the cassette of *Bradyrhizobium* strain USDA 168. Transcripts of related tRNAs from other soils were checked for the long insert, because inserts in tRNA genes can be introns [9]. In one *Arabidopsis* rhizosphere study, the assembled tRNA transcripts were about 280 nt long, ended in CCA and still contained the insert (Fig. 4b). The underlying reads showed the insert in about 40 molecules, and floodplain soil yielded a transcript nearly identical to one of these tRNAs. In these soils, at least some of the tRNA molecules therefore retain their insert.
 
@@ -70,12 +84,14 @@ Some soil bacteria transcribe a gene cassette’s tRNA and its proposed target, 
 - **Method** A custom program mapped reads to the tRNA, small-gene, synthetase, and enzyme sequences and searched for these sequences in assembled contigs. Small-gene reads were checked at each UAG site, and assembled tRNA transcripts were checked for the insert and a terminal CCA. One soybean library, which supplied one-third of the matching reads, was examined before the expression criteria were set.
 - **Outputs** Number of reads for each cassette gene. Codon at each UAG site in small-gene reads. Length of each assembled tRNA transcript and presence of its insert.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a synthetase–tRNA pair in Breoghania decodes the stop codons within a small gene…*
 
 1. **Is the small gene an amino acid sensor that controls the cassette’s enzyme genes?** A genetic code might expand to measure a molecule rather than build proteins with it. Bacteria commonly switch on an amino acid’s synthesis when ribosomes slow at its codons [10] in an upstream reading frame, as in attenuation of the *Salmonella* leucine operon [11]. The small gene, UAG-rich but otherwise weakly constrained, could signal a shortage of charged tRNA by ending translation early, although it usually lies downstream of the synthetase, unlike these leaders. An answer might show whether it acts as a sensor or as a protein.
 2. **Does the tRNA’s long insert guide it to the small gene’s mRNA, sparing normal stop codons?** Confining a codon’s new meaning to one gene could expand the code without disturbing other proteins. In *Escherichia coli*, an mRNA signal marks a stop codon for selenocysteine insertion [12], and engineered tRNAs can tolerate small protein-binding hairpins in their variable region [13]. Unless spliced out, the cassette tRNA’s 210-nucleotide insert in that region might pair with the small gene’s mRNA downstream of its coding sequence, favoring that mRNA’s 16 UAGs over the 974 that end *Breoghania* genes. The result could reveal a tRNA that selects both codon and mRNA.
+
+### Block `refs`
 
 1. Fakih et al. 2026, Microbial Genomics. “A threonine-to-aspartate ACA codon reassignment in uncultivated Acidimicrobiales bacteria.” In *Acidimicrobiales* with ACA reassigned to aspartate, no dedicated duplicated AspRS was found; a non-discriminating AspRS with anticodon-binding substitutions was proposed to charge tRNA_UGU. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13819129/)
 2. Mukai et al. 2016, Angewandte Chemie International Edition. “Facile Recoding of Selenocysteine in Nature.” A metagenomic and genomic survey found natural tRNA(Sec) species reading UAG, with UAG-directed selenoprotein synthesis confirmed in *Geodermatophilus* and *Blastococcus*. [Link](https://doi.org/10.1002/anie.201511657)
@@ -91,7 +107,7 @@ Some soil bacteria transcribe a gene cassette’s tRNA and its proposed target, 
 12. Zinoni et al. 1990, Proceedings of the National Academy of Sciences. “Features of the formate dehydrogenase mRNA necessary for decoding of the UGA codon as selenocysteine.” In *Escherichia coli*, efficient decoding of the *fdhF* UGA codon as selenocysteine required at least 40 downstream bases of mRNA, which included a putative stem-loop. [Link](https://doi.org/10.1073/pnas.87.12.4660)
 13. Mukai 2020, International Journal of Molecular Sciences. “Rational Design of Aptamer-Tagged tRNAs.” In *Escherichia coli*, engineered UAG-reading tRNAs with small hairpin aptamers on the variable arm could function in translation, and the aptamers were recognized by their partner proteins. [Link](https://doi.org/10.3390/ijms21207793)
 
-### Breoghania reference genome
+### Block `dat1`: Breoghania reference genome
 
 *Breoghania corrubedonensis* DSM 23382 assembly carrying the cassette and the 73-codon small gene
 
@@ -99,7 +115,7 @@ Some soil bacteria transcribe a gene cassette’s tRNA and its proposed target, 
 - [GCA_003053845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003053845.1/)
 - [NZ_QAYG01000004.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_QAYG01000004.1)
 
-### Rhizosphere RNA study
+### Block `dat2`: Rhizosphere RNA study
 
 Rhizosphere and bulk-soil RNA reads from an *Arabidopsis* study with whole tRNA relatives, insert included
 
@@ -111,14 +127,14 @@ Rhizosphere and bulk-soil RNA reads from an *Arabidopsis* study with whole tRNA 
 - [SRR28969998](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28969998)
 - [SRR28970005](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28970005)
 
-### Floodplain soil metatranscriptome
+### Block `dat3`: Floodplain soil metatranscriptome
 
 Bulk floodplain soil RNA with one assembled tRNA relative
 
 - [SRR11563839](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11563839)
 - [PRJNA622045](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA622045)
 
-### Soil long-read runs
+### Block `dat4`: Soil long-read runs
 
 Raw metagenome long reads holding loci found by the tRNA gene alone
 
@@ -126,7 +142,7 @@ Raw metagenome long reads holding loci found by the tRNA gene alone
 - [ERR15660930](https://www.ebi.ac.uk/ena/browser/view/ERR15660930)
 - [SRR36388760](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36388760)
 
-### Newly released copies of the small gene
+### Block `dat5`: Newly released copies of the small gene
 
 One assembly or run for each of the 11 copies
 
@@ -142,14 +158,14 @@ One assembly or run for each of the 11 copies
 - [SRR38218751](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38218751)
 - [SRR39230581](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39230581)
 
-### Soybean root RNA
+### Block `dat6`: Soybean root RNA
 
 Unstranded root RNA libraries and the genome whose cassette the reads match
 
 - [PRJNA514200](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA514200)
 - [GCA_041260405.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041260405.1/)
 
-### Leaf-symbiont genomes
+### Block `dat7`: Leaf-symbiont genomes
 
 Genomes keeping the synthetase and tRNA(CUA) without the small gene
 
@@ -161,6 +177,6 @@ Genomes keeping the synthetase and tRNA(CUA) without the small gene
 - [GCA_940747215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_940747215.1/)
 - [GCA_940740205.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_940740205.1/)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

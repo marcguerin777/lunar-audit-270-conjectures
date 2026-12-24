@@ -1,20 +1,35 @@
-# CC-142: A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing
+# Original Conjecture CC-142 — A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing
 
-- Official URL: https://conjectures.claude.com/genome-gazing/142
-- Catalog version: 1 (2026-12-17T16:20:24Z)
-- Official content_sha256: 97dfaa3dcb8f992d543e3be781dfd8a21893b7d70157d0113f035a79d240989a
+- **Official URL**: https://conjectures.claude.com/c/142
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:24Z
+- **Content SHA-256**: `97dfaa3dcb8f992d543e3be781dfd8a21893b7d70157d0113f035a79d240989a`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-fold-structure.svg` | HTTP 200 | 335761 bytes | SHA-256 `3e44cfa15828a8d8801c2126fee1d204bcbf16aad8652b2ad3945c23643f12fe` | https://conjectures.claude.com/data/c/142/v1/files/3e44cfa15828a8d8801c2126fee1d204bcbf16aad8652b2ad3945c23643f12fe-335761/figures/ev-fold-structure.svg
+- `figure.svg` | HTTP 200 | 68427 bytes | SHA-256 `3e94a543eb86fe4956e0744498a73f16cc23217b997f397322e544c9051b2ca0` | https://conjectures.claude.com/data/c/142/v1/files/3e94a543eb86fe4956e0744498a73f16cc23217b997f397322e544c9051b2ca0-68427/figure.svg
+- `figures/ev-relatives-chart.svg` | HTTP 200 | 32702 bytes | SHA-256 `8d1d7cfca55d2725b184f4a4f8a8808da659c93f3c0beaa630146aa77ec56ed1` | https://conjectures.claude.com/data/c/142/v1/files/8d1d7cfca55d2725b184f4a4f8a8808da659c93f3c0beaa630146aa77ec56ed1-32702/figures/ev-relatives-chart.svg
+- `figures/ev-code-chart.svg` | HTTP 200 | 31845 bytes | SHA-256 `97d9afcd294c3820228966885d2061656d885d80839e1e1b24be94c91ed153f3` | https://conjectures.claude.com/data/c/142/v1/files/97d9afcd294c3820228966885d2061656d885d80839e1e1b24be94c91ed153f3-31845/figures/ev-code-chart.svg
+- `figures/ev-map-chart.svg` | HTTP 200 | 33058 bytes | SHA-256 `9c273230415883239eb87b7fc44c77aec3756fc089a5a645808bcd2d4dee04a3` | https://conjectures.claude.com/data/c/142/v1/files/9c273230415883239eb87b7fc44c77aec3756fc089a5a645808bcd2d4dee04a3-33058/figures/ev-map-chart.svg
+- `share.png` | HTTP 200 | 42380 bytes | SHA-256 `d68a8700eeaebba961377e5c2d6fb83c53e00ad02a2b4b5c93b7b8bacb3955be` | https://conjectures.claude.com/data/c/142/v1/files/d68a8700eeaebba961377e5c2d6fb83c53e00ad02a2b4b5c93b7b8bacb3955be-42380/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Dinoflagellates edit many adenosines in their mitochondrial RNA, but the enzymes responsible are unknown. Land plants instead edit cytidines, selecting them with pentatricopeptide repeat (PPR) proteins that read one RNA base per repeat according to a known code. If the conjecture is correct, a few PPR proteins in the parasitic dinoflagellate *Hematodinium* would select adenosines by this plant code and edit them with a fused deaminase. A single code would thus direct different kinds of RNA editing in distant lineages.
 
+### Block `sum`
+
 The mitochondrial mRNAs of *Hematodinium* are extensively edited [1], but a proposed role for PPR proteins in dinoflagellate editing remains unresolved [2][3][4]. Such proteins have been implicated in adenosine editing in the protist *Diplonema* [5][6][7], and in plants their repeats specify the RNA sequence just upstream of the edit [8]. This plant code has now been applied to the PPR-deaminase fusion proteins in one *Hematodinium* transcriptome to predict which of about 1,100 mitochondrial adenosines each fusion would select. Public DNA and RNA reads show that at least 25 of the roughly 1,100 adenosines are edited (Fig. 1a). With one repeat-finding program, the predicted adenosine was an edited one for 3 of 17 fusions, compared with 0.56 fusions expected by chance (Fig. 1b). A few of the fusions may thus use the plant code to recognize a sequence that ends three nucleotides before an adenosine, and then edit that adenosine to G (Fig. 1a).
+
+### Block `fig`
 
 ![A land plant protein reads RNA one base per repeat and edits C to U, while a Hematodinium PPR-deaminase fusion may use the same code to edit A to G, above bars showing that a few fusions match edited adenosines more often than chance predicts and that matched sites show G in 57% of RNA reads but 0.3% of DNA reads.](figure.svg)
 
 A few pentatricopeptide repeat (PPR)–deaminase fusion proteins may edit *Hematodinium* mitochondrial adenosines. (a) Plant PPR proteins select cytidines by reading one upstream base per repeat, and the fusions may select adenosines by this plant code. A-to-G editing is seen at 25+ sites. Dashes mark proposed binding, spacing, and catalysis. Repeats and base shapes are illustrative. (b) A fusion matches when its code-predicted adenosine, the best fit among about 1,100, is edited. With three repeat-finding programs (n, fusions), 3, 7, and 5 fusions match, compared with 0.56, 1.0–1.5 (5.0 when redrawn sites keep their sequence context), and 0.37 expected by chance (from shuffled repeats or redrawn sites). However, seven of eight further predicted sites were unedited. (c) At eight fusion-matched sites, pooled over two *Hematodinium* species, G appears in 57% of RNA reads (81,489 of 142,118) and 0.3% of DNA reads (10, compared with 3,202 with A). In the random control, 32 randomly chosen adenosines each show G in at most 0.4% of RNA reads.
 
-### *Hematodinium* protein sequences show that, under the plant code, a few PPR-deaminase fusions match the bases upstream of edited adenosines better than chance predicts.
+### Block `ev-code`: *Hematodinium* protein sequences show that, under the plant code, a few PPR-deaminase fusions match the bases upstream of edited adenosines better than chance predicts.
 
 The repeats of each fusion in one *Hematodinium* sp. transcriptome were located with a Pfam-based program and decoded, one base per repeat, into a predicted RNA target (Fig. 2a). In plants, such targets end four nucleotides upstream of the edited base [8]. Each predicted target was therefore compared with the bases upstream of about 1,100 mitochondrial adenosines, at spacings that placed its end 0–10 nucleotides before the adenosine. As a group, the 23 edited adenosines in this test fit the targets best at a spacing of three nucleotides (*P* about 0.001, corrected for the 11 spacings), one fewer than in plants. These adenosines also fit better than did control sites of similar base composition (*P* = 0.001). To identify individual matches, all the adenosines were ranked by their fit to each fusion at the three-nucleotide spacing (Fig. 2a). An edited adenosine ranked first for 3 of 17 fusions and for 0 of 52 families of unfused PPR proteins (2 of 52 at their own best spacing), which lack the deaminase. The three matching fusions compare with 0.56 fusions expected by chance (*P* = 0.05 for this count, corrected for the 11 spacings). Under a rule for longer repeats, the fusions gave five matches (*P* = 0.001). Such matches also exceeded chance with a second and a third repeat-finding program. They occurred for 7 of 15 fusions with the second program, compared with 1.0–1.5 expected (5.0 under the context-preserving control), and for 5 of 16 with the third, compared with 0.37 (Fig. 2b). Moreover, the matches at *cox1* positions 427, 592, and 1048 recurred across programs. Together, the results suggest that a few fusions recognize edited sites.
 
@@ -29,7 +44,7 @@ Under the plant pentatricopeptide repeat (PPR) code, a few *Hematodinium* PPR–
 - **Method** Custom programs located the repeats, decoded residues 5 and 35 of each, and scored every adenosine. The Pfam-based program identified deaminases with jackhmmer, grouped proteins into families at 70% identity, and scored fusion families with at least four repeats. Two further analyses, including the one with the lowest count, used nucleotides inferred from proteins. Null models shuffled the repeats or redrew the sites, and the partly randomized control preserved codon position and nucleotides −4 to +1. Fusions and unfused proteins were compared by Fisher’s exact test, and the join between repeats and deaminase was checked in 17 RNA libraries. The Pfam-based test (corrected for 11 spacings) and the second program’s code table and spacings (3 or 4) were specified in advance. The analyses shared data, the second program’s repeat boundaries were chosen with the edit positions known, and three of its seven matches required an added last repeat. The rule for longer repeats was exploratory.
 - **Outputs** Every adenosine received a score and a rank for each family and spacing. Families for which an edited adenosine ranked first were counted, with *P* values under each null model.
 
-### Sequencing reads of *Hematodinium* sp. show that at least 25 mitochondrial positions, including sites matched by fusions, are A in DNA but appear as G in RNA.
+### Block `ev-map`: Sequencing reads of *Hematodinium* sp. show that at least 25 mitochondrial positions, including sites matched by fusions, are A in DNA but appear as G in RNA.
 
 A comparison of public DNA and RNA-seq reads located 23 A-to-G and 2 C-to-U edits in the *Hematodinium* sp. mitochondrial genes *cox1*, *cob*, and *cox3*. The comparison thus recovered only part of the 41 edits that an earlier study had counted without listing their positions [1], with the largest shortfall in *cox1* (12 edits compared with 20). Two more A-to-G sites, *cox3* 741 and 742, were identified separately, giving at least 25 edited adenosines in all (Fig. 3a). To test whether the G arises in RNA or is encoded in DNA, raw reads were then counted at eight of the sites that PPR-deaminase fusions had matched in at least one analysis. Across these sites, G appeared in 57% of RNA reads (81,489 of 142,118) but was rare in DNA (10 reads, compared with 3,202 with A; Fig. 1c). These counts pool *Hematodinium* sp. with its sister species *Hematodinium perezi*. In *Hematodinium* sp. alone, G appeared in 56% of RNA reads (70,352 of 124,899) and in 9 DNA reads, compared with 1,250 with A (Fig. 3b); in *H. perezi*, one of the eight sites, *cox3* 125, showed no G in 180 RNA reads. G was also rare at 32 randomly chosen control adenosines, where it never exceeded 0.4% of RNA reads (Fig. 3b). Both results support RNA editing as the source of the G at the matched sites.
 
@@ -44,7 +59,7 @@ At least 25 *Hematodinium* sp. mitochondrial positions are A in DNA but appear a
 - **Method** Custom programs aligned contigs to the three genes and called edits from read fractions or from DNA-RNA differences that recurred across runs. For the Pfam-based test of the code, an edited site required A in DNA, together with G in at least 5% of 20 or more RNA reads or in contigs of at least two RNA runs. This test used *H. perezi* DNA at *cob* 832 and 957, and some other tests added two sites inferred from published protein sequences. The eight sites counted in raw reads were the seven edited adenosines that ranked first with the second repeat-finding program, and *cob* 378, which ranked first for an *H. perezi* fusion and second for its *Hematodinium* sp. ortholog.
 - **Outputs** The DNA and RNA nucleotides and their read fractions were recorded at each position, and changes were counted by gene and by kind of substitution.
 
-### RNA sequences of related parasites show that several fusions are retained together with their edited sites, although the comparison is inconclusive.
+### Block `ev-relatives`: RNA sequences of related parasites show that several fusions are retained together with their edited sites, although the comparison is inconclusive.
 
 If a PPR-deaminase fusion makes an edit, the two should be retained or lost together. Related parasites were therefore searched for the *Hematodinium* sp. fusions and for the edits that the plant code pairs with them. In the sister species *H. perezi*, RNA-seq contigs encode 15 fusions, all but one of which have a *Hematodinium* sp. ortholog. As expected, at least three of the 15 fusions matched an edited adenosine (up to eight, depending on the analysis). Another relative, a parasite of amphipods, appears to retain only some of the fusions. In this parasite, five sites whose fusion was undetected, fragmentary, or altered were unedited, with G in only 1 of 3,000 pooled RNA reads (Fig. 4a). By contrast, seven sites paired with six retained fusions were edited, with G in 20–82% of RNA reads. Likewise, in three further relatives, sites paired with 20 clearly identified fusion genes had G in 15% to over 99% of RNA reads. However, when the *Hematodinium* sp. repeats were used to forecast editing at eight additional sites, only one was edited in *Hematodinium* (Fig. 4b). This site, *cox3* 741, was edited in most reads from *Hematodinium* sp. in infected Tanner crabs, but only weakly in the culture that supplied the fusion sequences (12% of sense-strand read pairs) and in *H. perezi* (1.4–18%, depending on the count).
 
@@ -59,7 +74,7 @@ Several pentatricopeptide repeat (PPR)-deaminase fusions are retained with their
 - **Method** Open reading frames with a deaminase and at least five repeats were selected from joined contigs, orthologs were identified as reciprocal best matches, and adenosines were ranked at the three-nucleotide spacing. In the amphipod parasite, reads of both strands were pooled, and sites were counted as unedited below 2% G and as edited at 3% or more. These thresholds were chosen before the reads were counted, but after contigs had shown the five unedited sites. Editing in *Hematodinium* was compared with fusion RNA levels by correlation and by slope, and edited sites in *Amoebophrya* were called from DNA-RNA differences. The *H. perezi* test (at least three matches, p below 0.01) and the forecasts, which used *Hematodinium* sp. repeats, were specified in advance.
 - **Outputs** The ortholog, percent identity, base-specifying residues, and first-ranked adenosine were recorded for each gene, and reads with A and G were counted at each site.
 
-### The predicted structure of a related protein suggests that the domain proposed to make these edits resembles bacterial toxin-type deaminases.
+### Block `ev-fold`: The predicted structure of a related protein suggests that the domain proposed to make these edits resembles bacterial toxin-type deaminases.
 
 The C-terminal domain of the PPR-deaminase fusions was compared with known deaminases by sequence and, for a related protein, by predicted structure. In all 16 *Hematodinium* fusions that were aligned, the domain retains H-x-E and C-x-x-C, the motifs that form the zinc site of deaminases. An earlier survey, which did not describe the repeats, grouped the domains of six fusions with the DYW deaminases that edit cytidine in plants and suggested that such dinoflagellate deaminases may edit chloroplast RNA, perhaps gene-specifically [9]. However, the Pfam DYW profile did not recognize any of the 1,593 sequences in the domain’s family. Instead, the AlphaFold model of one family member, from the dinoflagellate *Polarella*, most closely resembled bacterial toxin-type deaminases (Fig. 5). Bacterial toxins, in turn, are thought to have given rise to other eukaryotic editing deaminases [10]. Moreover, other kinds of repeat-deaminase fusion, including engineered PUF fusions [11] and a PPR-DYW protein of *Diplonema*, participate in adenosine editing, although the plant code does not readily explain the *Diplonema* sites, which other partner proteins are proposed to specify, and the PPR-DYW protein’s deaminase domain has not yet shown activity in assays [5]. Nevertheless, the only evidence that the *Hematodinium* domain may deaminate adenosine is that all the edits paired with fusions are A-to-G, which is partly by construction, because the tests that paired them ranked adenosines alone. When every nucleotide was ranked, an edited adenosine still came first for three to five fusions, depending on the program (about 0.1 expected by chance).
 
@@ -74,12 +89,14 @@ The predicted fold of a *Polarella* domain resembles a toxin-type deaminase. The
 - **Method** A custom program compared the AlphaFold models and ranked the best match in each Pfam family, including the TadA-like, SsdA, DYW, and ADAR families, by the DALI Z-score formula. The deaminase family was searched with the Pfam DYW profile, and the fusions were searched with the PF14424 profile. Three C-terminal regions were also used as phmmer queries, with reversed sequences as controls. ESMFold2 modeled each fusion with zinc and its predicted target RNA, and a base was counted as lying in the zinc site if it was within 4.5 Å of the zinc with at most 20 clashes.
 - **Outputs** The analyses gave the best structural match in each Pfam family, the sequence matches of each query, and the zinc-site motif of each fusion.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the dinoflagellate Hematodinium uses pentatricopeptide repeat (PPR)–deaminase fusions to edit adenosines in mitochondrial RNA…*
 
 1. **Did chance binding by similar fusions start RNA editing in chloroplasts newly captured by dinoflagellates?** Captured chloroplasts offer a rare view of how genomes come to depend on RNA editing. The dinoflagellate *Karenia mikimotoi* apparently applies its ancestral editing pathway [13] to one such chloroplast, and comparisons among dinoflagellate chloroplasts suggest promiscuous editing followed by selection [14]. Fusions binding foreign RNA by chance could supply that promiscuity, much as an *Arabidopsis* PPR protein edited 33 off-target sites in tobacco [15]. An answer might show whether the inherited editors included fusions that, by masking later G-to-A mutations, became indispensable.
 2. **Do relatives of this deaminase add amino groups instead, making the U-to-C edits of other dinoflagellates?** Many enzymes remove amino groups from RNA bases, but few are known to add them. Adding one turns U into C, a change that made up 23% of edits [16] in two mitochondrial mRNAs of *Pfiesteria* and two other dinoflagellates. Some plants may use variants of their C-to-U editing domain [17], a deaminase, for this reaction, and designed versions can convert U to C [18] in bacteria. Dinoflagellate fusions whose repeats match U-to-C sites could show whether this chemistry evolved independently in distant lineages.
+
+### Block `refs`
 
 1. Jackson et al. 2012, Genome Biology and Evolution. “The Mitochondrial Genome and Transcriptome of the Basal Dinoflagellate *Hematodinium* sp.: Character Evolution within the Highly Derived Mitochondrial Genomes of Dinoflagellates.” Sequencing of *Hematodinium* sp. mitochondrial DNA and transcripts revealed an amplified, recombined multicopy genome, missing stop codons in *cox1* and *cob*, and extensive mRNA editing. [Link](https://doi.org/10.1093/gbe/evr122)
 2. Mungpakdee et al. 2014, Genome Biology and Evolution. “Massive Gene Transfer and Extensive RNA Editing of a Symbiotic Dinoflagellate Plastid Genome.” Sequencing of *Symbiodinium minutum* found nine plastid RNA editing types, one ADAR gene, and about 620 PPR genes, two with DYW deaminase motifs proposed as editing factors. [Link](https://doi.org/10.1093/gbe/evu109)
@@ -100,13 +117,13 @@ The predicted fold of a *Polarella* domain resembles a toxin-type deaminase. The
 17. Gutmann et al. 2019, Molecular Plant. “The Expansion and Diversification of Pentatricopeptide Repeat RNA-Editing Factors in Plants.” A survey of plant PPR proteins identified a clade of variants of the C-to-U editing domain, DYW, as strong candidates for U-to-C editing factors. [Link](https://doi.org/10.1016/j.molp.2019.11.002)
 18. Ichinose et al. 2022, Communications Biology. “U-to-C RNA editing by synthetic PPR-DYW proteins in bacteria and human culture cells.” Three of seven designed DYW domains, modeled on proteins of seedless plants and fused to PPR repeats, converted targeted uridine to cytidine in bacteria and human cells. [Link](https://doi.org/10.1038/s42003-022-03927-3)
 
-### *Hematodinium* proteins
+### Block `dat1`: *Hematodinium* proteins
 
 Predicted proteins of *Hematodinium* sp. SG-2012 from a culture transcriptome, in EukProt (EP00397)
 
 - [GEMP01](https://www.ncbi.nlm.nih.gov/Traces/wgs/GEMP01)
 
-### *Hematodinium* sp. reads
+### Block `dat2`: *Hematodinium* sp. reads
 
 RNA reads of the *Hematodinium* culture and infected Tanner crabs, and DNA reads of infected crabs (SRR26699472 contains the sister species *H. perezi*)
 
@@ -122,7 +139,7 @@ RNA reads of the *Hematodinium* culture and infected Tanner crabs, and DNA reads
 - [SRR26699472](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26699472)
 - [SRR36713201](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36713201)
 
-### *H. perezi* reads
+### Block `dat3`: *H. perezi* reads
 
 DNA and RNA reads of *Hematodinium perezi* from infected crabs
 
@@ -133,7 +150,7 @@ DNA and RNA reads of *Hematodinium perezi* from infected crabs
 - [SRR22965946](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22965946)
 - [SRR35964978](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35964978)
 
-### Amphipod parasite reads
+### Block `dat4`: Amphipod parasite reads
 
 RNA of the amphipod *Pseudorchomene* containing a *Hematodinium* relative, and DNA runs sharing its sequences
 
@@ -148,17 +165,17 @@ RNA of the amphipod *Pseudorchomene* containing a *Hematodinium* relative, and D
 - [SRR8862654](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8862654)
 - [SRR12147761](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12147761)
 
-### Mitochondrial gene sequences
+### Block `dat5`: Mitochondrial gene sequences
 
 Published DNA and cDNA sequences of *cox1*, *cob*, and *cox3* of *Hematodinium* sp. (HE610721-HE610773)
 
-### Deaminase structure model
+### Block `dat6`: Deaminase structure model
 
 AlphaFold model of a *Polarella* member of the deaminase family
 
 - [A0A813FCG5](https://www.uniprot.org/uniprotkb/A0A813FCG5)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

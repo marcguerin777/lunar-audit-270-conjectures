@@ -1,20 +1,34 @@
-# CC-286: Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones
+# Original Conjecture CC-286 — Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones
 
-- Official URL: https://conjectures.claude.com/genome-gazing/286
-- Catalog version: 1 (2026-12-17T16:21:53Z)
-- Official content_sha256: cb8e5516b439c9a63a79ef6ecc49f6043b7c5767a9c7bf40bfa8cf19bf1cb30e
+- **Official URL**: https://conjectures.claude.com/c/286
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:53Z
+- **Content SHA-256**: `cb8e5516b439c9a63a79ef6ecc49f6043b7c5767a9c7bf40bfa8cf19bf1cb30e`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 49150 bytes | SHA-256 `061b30dbd7190a3a7a583d0f252251fef12c32050eee49a7c071586f2907f84f` | https://conjectures.claude.com/data/c/286/v1/files/061b30dbd7190a3a7a583d0f252251fef12c32050eee49a7c071586f2907f84f-49150/figure.svg
+- `figures/ev-colonies-chart.svg` | HTTP 200 | 42477 bytes | SHA-256 `18e0713abe3e02c18af87ba488d6ba7db0e8da3adce798545e7bee94f1c92166` | https://conjectures.claude.com/data/c/286/v1/files/18e0713abe3e02c18af87ba488d6ba7db0e8da3adce798545e7bee94f1c92166-42477/figures/ev-colonies-chart.svg
+- `share.png` | HTTP 200 | 33814 bytes | SHA-256 `2a90d6190529c37b5dcba4c9bc40e2e940925d68b400ff5eaa1b9cd396c88dca` | https://conjectures.claude.com/data/c/286/v1/files/2a90d6190529c37b5dcba4c9bc40e2e940925d68b400ff5eaa1b9cd396c88dca-33814/share.png
+- `figures/ev-codons-chart.svg` | HTTP 200 | 40921 bytes | SHA-256 `8d246bddb18a67fb20004ed5bb9a4555a64447a55757639ef790f023196d110a` | https://conjectures.claude.com/data/c/286/v1/files/8d246bddb18a67fb20004ed5bb9a4555a64447a55757639ef790f023196d110a-40921/figures/ev-codons-chart.svg
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 40240 bytes | SHA-256 `aef7cc46ddfed2ea4eda2de0df91e9823d15e07e577d1614efbeca505181e7f5` | https://conjectures.claude.com/data/c/286/v1/files/aef7cc46ddfed2ea4eda2de0df91e9823d15e07e577d1614efbeca505181e7f5-40240/figures/ev-junctions-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria are well known to acquire large DNA segments by horizontal transfer. By contrast, reproductively isolated animal lineages are thought to exchange little more than transposons, viruses, and the occasional gene. If the conjecture is correct, corals and anemones would be an exception, having repeatedly acquired multi-kilobase segments, some with intact genes, from species in other families. Gene flow between some animal lineages could thus continue long after they stop interbreeding.
 
+### Block `sum`
+
 Horizontal transfer has moved large DNA fragments between grasses [1] and appears to have brought genes from other animals into a fungus gnat [2] and some fishes [3]. Corals have gained genes from algae and bacteria [4][5], and transfer between cnidarians themselves has been suggested for single genes [6][7][8] and a plasmid-like mitochondrial DNA [9][10]. Comparisons of coral and anemone genomes now reveal multi-kilobase segments that match species of other families or orders, in some cases far more closely than ordinary genes do (Fig. 1a). Single long reads from 14 genera join 46 such segments directly to flanking DNA, as expected if the segments reside in these genomes (Fig. 1b). Short reads further show that 85 of 86 wild colonies of the coral *Pocillopora* carry a segment that matches *Porites*, a coral of another family. Corals and anemones may thus have repeatedly acquired DNA segments by horizontal transfer from animals of other families and, occasionally, other orders.
+
+### Block `fig`
 
 ![A dashed arrow marks the proposed transfer of a 65-kb DNA segment from the stony coral Orbicella to the mushroom anemone Ricordea florida, with genes at least 99% identical against 68.5% for ordinary genes, above bars that show long reads crossing segment junctions about as often as native DNA and such segments recurring in most wild colonies (runs for Gorgonia) of three genera.](figure.svg)
 
 Corals and anemones may have acquired DNA segments from other families by horizontal transfer. (a) Two intact genes in a 65-kb *Ricordea florida* segment share 99.0–99.5% coding-sequence identity with *Orbicella*, a coral of another order, compared with 68.5% for ordinary, vertically inherited genes. The matching *Orbicella* DNA lies in two stretches. Solid outlines mark observations and dashed outlines mark proposals. Chromosomes are not to scale. (b) For 46 segments from 14 genera, long reads cross 91 junctions with flanking DNA at a median 94% of the level at control sites in native DNA of the same assemblies (100%), suggesting integration. No crossing reads are expected for misassembly. (c) In wild colonies, short reads detect segments matching another family: the coral *Porites* in 85 of 86 *Pocillopora* colonies, the coral *Stylophora* in 7 of 9 *Gorgonia* runs (eight samples), and the anemone *Anthopleura* in all 36 *Cladopsammia* colonies. Anemone-specific markers, the contamination control, were not detected in these *Cladopsammia* colonies.
 
-### Genome comparisons reveal DNA segments in the mushroom anemone *Ricordea* and the coral *Cladopsammia* that match other orders far more closely than ordinary genes do.
+### Block `ev-codons`: Genome comparisons reveal DNA segments in the mushroom anemone *Ricordea* and the coral *Cladopsammia* that match other orders far more closely than ordinary genes do.
 
 A broad search of coral and anemone genomes identified 194 segments that match species of another family, and 135 of these matches were well supported. Three segments illustrate how close such a match can be, even between orders. The largest, in *Ricordea florida*, matches the stony coral *Orbicella* over 65 kb, as two stretches that lie 2.5 Mb apart in *Orbicella*. This segment’s two intact genes are 99.0–99.5% identical to those of *Orbicella* in coding sequence, compared with 68.5% for ordinary genes of the two animals (Fig. 2a). The other two, a 10-kb segment and a 2.2-kb segment in the stony coral *Cladopsammia*, match the sea anemone *Anthopleura* and contain one gene each (the gene of the 2.2-kb segment encodes a cGAS-like protein). These genes were compared with *Anthopleura* at third codon positions, which should diverge even if the protein is conserved. The fractions of identical bases at these positions are 0.830 and 0.805, compared with a median of only 0.356 for ordinary genes (Fig. 2b). Each of the three segments is also missing from the corresponding site in the genome assembly of a relative (*R. yuma* or the coral *Turbinaria*), as expected for an insertion. In *R. yuma*, this held for all eight coral-like *R. florida* segments, compared with 18 of 149 random regions. Together, these comparisons suggest that all three segments are of foreign origin.
 
@@ -29,7 +43,7 @@ Genes in three DNA segments match other orders far more closely than ordinary ge
 - **Method** The *Cladopsammia* segments were aligned to proposed donors and host relatives by discontiguous megablast. In post hoc steps, relatives that share a segment were excluded, and genes were ranked by third-position identity among reciprocal best hits of at least 300 codons. Segments from the broad search were checked for flanks collinear with the donor, as were candidates over 6% diverged. The preset primary test ranked segments against inherited genes by similarity to the donor, and the random check omitted *Acropora* and *Montipora*. The 65-kb length excludes five later transposon insertions.
 - **Outputs** Nucleotide identity for each segment, third-position identity and rank for each gene, and presence or absence of each segment at the corresponding site in related genomes.
 
-### Single long reads from 14 genera join 46 segments directly to flanking DNA, as expected if these segments are integrated into the host genomes.
+### Block `ev-junctions`: Single long reads from 14 genera join 46 segments directly to flanking DNA, as expected if these segments are integrated into the host genomes.
 
 Because a genome assembler can join unrelated DNA by mistake, junctions between the segments and their flanks were examined in raw long reads. Single reads crossed a junction at 46 segments that match another family, including 14 that match another order. These reads extended at least 1 kb to each side of the junction and were about as numerous as those at control sites in native DNA (median ratio 0.94; Fig. 3b). At 23 of the 46 segments, the reads reached sequence that related genomes confirm as host DNA. Hi-C data from seven genera agreed with the reads: all 16 segments testable in the main analysis (one of them outside the 46) contacted flanking sequence about as often as native DNA does. Among these was the 65-kb *Orbicella*-like segment of *Ricordea florida* (Fig. 3a). If this segment were a contaminant, other *Orbicella* DNA should accompany it, yet markers of such DNA were not detected in either of two individuals whose reads matched the segment. Together, the reads and contacts suggest that these segments reside in the host genome, whatever their origin.
 
@@ -44,7 +58,7 @@ Single long reads join flanking DNA to 46 segments that match other anthozoan fa
 - **Method** A custom program identified reads that cross a junction, under criteria preset for all but five segments. In most cases, three long reads or one read from a second individual were required. Reads were counted using single-copy 31-mers lying 1–3 kb to each side of the junction, with 9–16 control sites per assembly. Under preset rules, Hi-C contacts were counted over 10–50 kb within one contig, wherever at least 20 read pairs were expected. Other *Orbicella* DNA was sought with 40 markers in the first *R. florida* and 300 in the second. The Hi-C extension beyond the main analysis was exploratory.
 - **Outputs** The number of reads across each junction, confirmation of the flank as host DNA, Hi-C contacts relative to native DNA, and detection of *Orbicella* markers in *R. florida*.
 
-### Short reads further show that several segments recur in wild colonies of the stony corals *Pocillopora* and *Cladopsammia* and of the sea fan *Gorgonia*.
+### Block `ev-colonies`: Short reads further show that several segments recur in wild colonies of the stony corals *Pocillopora* and *Cladopsammia* and of the sea fan *Gorgonia*.
 
 Candidate segments were sought in wild colonies from other sequencing projects, where an assembly error should not recur. In *Pocillopora*, 85 of 86 colonies carried a 14–19-kb segment that matches *Porites* (Figs. 1c, 4), a coral of another family. Reads joined this segment to its left flank in 27 of 33 colonies from one project. Shorter segments that match other orders also recurred. In *Cladopsammia gracilis*, all 36 colonies of one project carried, at single-copy depth, both segments that match the sea anemone *Anthopleura*, whereas markers of anemone contamination were not detected (Fig. 4). For the segment that encodes a cGAS-like protein, aligned reads crossed at least one junction in all 36 colonies and both junctions in 32. In *Gorgonia ventalina*, 7 of 9 low-coverage runs (eight samples) contained a segment that matches the stony coral *Stylophora* (Fig. 4), and five had reads across a junction. Inheritance was examined in an aquarium pedigree of the coral *Acropora hyacinthus*. One parent carried three long-established segments that match another taxonomic family, and each segment was passed to 7–13 of the 19 offspring. The segments examined are thus not confined to one individual, and at least some are heritable.
 
@@ -59,7 +73,7 @@ DNA segments matching other taxonomic families or orders recur in wild colonies.
 - **Method** In *Cladopsammia* and *Gorgonia*, the depth of unique 31-mers in each segment was compared with that of 300 single-copy host k-mers, and donor-specific k-mers served as markers of contamination. Reads from these genera were aligned at 85% identity or more over at least 60 nucleotides. A junction was counted as crossed if at least three of these reads covered every position, deletions included, and fewer than half were clipped. This rule was post hoc for *Cladopsammia* only, whereas exact matching and the expected numbers of colonies were preset.
 - **Outputs** The presence of each segment in each colony, the junctions that reads crossed, and read depth relative to host DNA.
 
-### RNA-seq detects the 65-kb *Orbicella*-like segment in only one of two *Ricordea florida* lineages, suggesting that this segment is not fixed in the species.
+### Block `ev-rna`: RNA-seq detects the 65-kb *Orbicella*-like segment in only one of two *Ricordea florida* lineages, suggesting that this segment is not fixed in the species.
 
 Because public DNA reads from additional individuals are sparse, RNA-seq data from two *R. florida* lineages were compared. In the lineage known to carry the 65-kb segment, reads covered all 10 regions tested within it, so the segment is detectable in RNA. Pooled poly(A) RNA from the second lineage, which is 3.8% diverged from the assembled genome, had been sequenced about five times as deeply. In this deeper dataset, reads covered 18 of 19 control regions in host DNA but none of the 10 regions in the segment. The second lineage could therefore lack the segment.
 
@@ -70,12 +84,14 @@ Because public DNA reads from additional individuals are sparse, RNA-seq data fr
 - **Method** A custom program aligned the reads to 10 regions within the 65-kb segment and to 19 regions of host DNA, which controlled for detection in a divergent lineage. RNA from the lineage known to carry the segment was the positive control.
 - **Outputs** The number of reads aligned to each region and the number of regions covered in each RNA-seq run.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If corals and anemones acquired DNA segments from other anthozoan families by horizontal transfer…*
 
 1. **Does an acquired cGAS-like gene let the coral *Cladopsammia* detect infections that its native sensors miss?** Borrowed immune genes could help long-lived corals keep pace with fast-evolving pathogens. One *Cladopsammia* segment, possibly from an anemone, encodes a cGAS-like protein, whose relatives detect DNA in mammals or RNA in fruit flies [11] and respond with nucleotide signals. Such signals control immune pathways in coral [12], and one of these signals induces antiviral genes [13] in the anemone *Nematostella*, so a foreign sensor might give existing defenses a new trigger. An answer could show whether reef animals share a pool of defense genes, as bacteria do.
 2. **Do some segments arrive as fragments of foreign sperm chromosomes during mass spawning?** A cross too distant to yield hybrids might still transmit a few genes. Because different corals can spawn in synchrony [14], eggs might admit an extra, foreign sperm and discard its chromosomes, much as rare crosses between plant species eliminate one parent’s genome [15]. In humans, stray chromosomes may shatter and reassemble at random [16], and insertion of similar debris could explain why one *Ricordea* segment joins stretches lying 2.5 Mb apart in *Orbicella*. Tracing this route might show whether spawning time shapes which reef animals exchange DNA.
+
+### Block `refs`
 
 1. Dunning et al. 2019, Proceedings of the National Academy of Sciences. “Lateral transfers of large DNA fragments spread functional genes among grasses.” A chromosome-level genome of the grass *Alloteropsis semialata* revealed 59 laterally acquired genes from at least nine donor grasses, clustered in 23 foreign fragments up to 170 kb long. [Link](https://doi.org/10.1073/pnas.1810031116)
 2. Kapoor et al. 2026, preprint. “Massive inter-animal horizontal gene transfer contributes to stress tolerance in the fungus gnat *Bradysia coprophila*.” Genome screening of the fungus gnat *Bradysia coprophila* identified 9.2% of protein-coding genes as putatively horizontally transferred, at least 78.3% with affinity to other animals, mostly springtails. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13780794/)
@@ -94,13 +110,13 @@ Because public DNA reads from additional individuals are sparse, RNA-seq data fr
 15. Ravi and Chan 2010, Nature. “Haploid plants produced by centromere-mediated genome elimination.” Elimination of one parental genome, already known from rare crosses between plant species, was induced in *Arabidopsis thaliana* by altering a single centromere protein. [Link](https://doi.org/10.1038/nature08842)
 16. Pellestor 2019, Molecular Cytogenetics. “Chromoanagenesis: cataclysms behind complex chromosomal rearrangements.” A review of human chromosome rearrangements described chromothripsis (shattering followed by random restitching) and named lagging chromosomes enclosed in micronuclei as a possible cause. [Link](https://doi.org/10.1186/s13039-019-0415-7)
 
-### Cladopsammia colony reads
+### Block `dat1`: Cladopsammia colony reads
 
 Whole-genome short reads of 36 wild *Cladopsammia gracilis* colonies from two sites
 
 - [PRJNA1378495](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1378495)
 
-### Sea fan skims
+### Block `dat2`: Sea fan skims
 
 Short-read skims of *Gorgonia ventalina* and *Antillogorgia* sea fans
 
@@ -108,7 +124,7 @@ Short-read skims of *Gorgonia ventalina* and *Antillogorgia* sea fans
 - [PRJEB40096](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB40096)
 - [PRJNA1043120](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1043120)
 
-### Ricordea long reads
+### Block `dat3`: Ricordea long reads
 
 Two long-read libraries of the sequenced *Ricordea florida*
 
@@ -116,7 +132,7 @@ Two long-read libraries of the sequenced *Ricordea florida*
 - [ERR9742064](https://www.ebi.ac.uk/ena/browser/view/ERR9742064)
 - [PRJEB52858](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB52858)
 
-### Other Ricordea reads
+### Block `dat4`: Other Ricordea reads
 
 RNA of *Ricordea florida* lineages and long reads of the sister species *Ricordea yuma*
 
@@ -124,7 +140,7 @@ RNA of *Ricordea florida* lineages and long reads of the sister species *Ricorde
 - [ERR10123701](https://www.ebi.ac.uk/ena/browser/view/ERR10123701)
 - [SRR35044778](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35044778)
 
-### Coral genome assemblies
+### Block `dat5`: Coral genome assemblies
 
 Assemblies of recipient, donor, and related corals, anemones, and sea fans
 

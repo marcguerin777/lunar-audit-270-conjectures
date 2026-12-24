@@ -1,22 +1,37 @@
-# CC-018: A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA
+# Original Conjecture CC-018 — A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/18
-- Catalog version: 7 (2026-12-17T16:18:52Z)
-- Official content_sha256: 06375d21fdabbefd75dec9d3a321e1341fbfda8e046a0bf6b4bdbea2f3786c4d
+- **Official URL**: https://conjectures.claude.com/c/18
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:52Z
+- **Content SHA-256**: `06375d21fdabbefd75dec9d3a321e1341fbfda8e046a0bf6b4bdbea2f3786c4d`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 36113 bytes | SHA-256 `172ff419912e89b580df512405a97ff40638091952fe728f0acbbae40981c196` | https://conjectures.claude.com/data/c/18/v7/files/172ff419912e89b580df512405a97ff40638091952fe728f0acbbae40981c196-36113/share.png
+- `figures/ev-assemblies-chart.svg` | HTTP 200 | 21456 bytes | SHA-256 `25d9e83bccaa0df8186931c09221c081ba2b0f38e39d0a74805838cb9af64485` | https://conjectures.claude.com/data/c/18/v7/files/25d9e83bccaa0df8186931c09221c081ba2b0f38e39d0a74805838cb9af64485-21456/figures/ev-assemblies-chart.svg
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 31349 bytes | SHA-256 `79222c48bef673400517752cdf80fe46f97ae6bc1b327cd64a547390e78be98d` | https://conjectures.claude.com/data/c/18/v7/files/79222c48bef673400517752cdf80fe46f97ae6bc1b327cd64a547390e78be98d-31349/figures/ev-junctions-chart.svg
+- `figure.svg` | HTTP 200 | 41979 bytes | SHA-256 `d10f55d24946f2d301536246e3790ac13f9e1520e4f073549c3fe3343783465d` | https://conjectures.claude.com/data/c/18/v7/files/d10f55d24946f2d301536246e3790ac13f9e1520e4f073549c3fe3343783465d-41979/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested**
 
+### Block `sig`
+
 Retrotransposons spread by copying their RNA into the host genome. Some, such as human L1, also copy host mRNAs but scatter the resulting gene copies across many sites. Others, such as R2, target one site in ribosomal DNA but rarely copy host RNAs. If the conjecture is correct, a sesame L1 would combine these two abilities by copying many different mRNAs and inserting most copies at one ribosomal DNA site. New gene copies could thus arise at a predictable place in a genome.
 
+### Block `sum`
+
 Plant L1s are thought to copy some mRNAs by recognizing their poly(A) tails [1], and gene copies with L1-like features lie at scattered loci in *Arabidopsis* and cassava [2]. Retrotransposons also occupy the ribosomal DNA (rDNA) repeats of plants [3], where the LINE Menolird18 lies in the transcribed spacers of melon and cucumber rDNA [4]. Fish L1-clade elements target 5S rRNA genes [5], and the R7Ag element targets the 18S rRNA gene of mosquitoes [6]. Genome reads from hundreds of sesame accessions now reveal an L1 that targets a single 18S site. This site, whose sequence is identical in humans, also contains copies of 149 sesame genes, and most copies tested are spliced, as expected of reverse-transcribed mRNAs (Fig. 1a). A separate, genome-wide search for rare spliced copies (those carried by few accessions) mapped 140 such copies to this site and 11 elsewhere (Fig. 1b). Besides sharing a location, the gene copies and L1 insertions have target-site duplications of similar lengths, suggesting that one enzyme made both. The sesame L1 may thus reverse-transcribe many different polyadenylated host mRNAs and insert most copies at this one site (Fig. 1a).
+
+### Block `fig`
 
 ![A diagram shows that human L1 scatters host mRNA copies across chromosomes while a sesame L1 may copy many host mRNAs into the 18S rDNA site that holds its own copies. Bars show that rare L1 insertions and gene copies lie mostly at that site and that 24 of 26 tested copies are spliced, against none of 26 noncarriers.](figure.svg)
 
 A sesame L1 retrotransposon may copy many host mRNAs, mostly into one 18S ribosomal DNA (rDNA) site. (a) Human L1, a typical L1, reverse-transcribes its own RNA (gold) and host mRNAs and inserts the copies at many scattered sites. In sesame, one site in the repeated 18S gene contains L1 insertions and, less often, copies of 149 host genes. Yellow ovals mark L1 reverse transcriptase, solid lines mark observations, dashed lines mark proposed steps, and AAA marks poly(A) tails. (b) A search anchored at the site found 337 rare sesame L1 insertions (those carried by few accessions), and a separate, less sensitive search found 3 elsewhere. A genome-wide search mapped 140 spliced gene copies to this site, compared with 11 elsewhere. (c) Exon–exon junctions, which are expected if copies come from spliced mRNA, appeared in genome reads in 24 of 26 tests of accessions carrying a gene copy and in 0 of 26 tests of accessions lacking that copy (control).
 
-### Short reads from sesame genomes show that an L1 targets a single 18S site, which also contains spliced copies of many host mRNAs.
+### Block `ev-junctions`: Short reads from sesame genomes show that an L1 targets a single 18S site, which also contains spliced copies of many host mRNAs.
 
 Reads from 1,238 sequencing runs were searched for insertions at one site in the repeated 18S rRNA gene (position 606, human numbering). Most of the 2,746 distinct insertions came from one L1 (hereafter the sesame L1). However, 151 were sense-oriented copies of 149 host genes, a much higher proportion than at the 18S targets of other L1s in sesame, poplar, and carrot (Fig. 2b). These gene copies had the structure of reverse-transcribed mRNAs. Of 26 private copies tested (each carried by only one accession), 24 showed exon–exon junctions, which were not detected in any of 26 noncarriers (Fig. 1c). Long reads revealed further spliced copies, joined to the site by poly(A) tails. Because searching only at the site could overstate targeting, rare insertions (those carried by few accessions) were also sought genome-wide. In 40 random accessions, the sesame L1 had 337 rare insertions at the site, compared with 3 elsewhere (Fig. 2a). Even allowing for incomplete detection, only an estimated 2–4% of such insertions lay outside the site. Rare spliced gene copies were likewise concentrated at the site, as a separate search of 560 runs mapped 140 such copies there and 11 elsewhere (Fig. 1b). Gene copies also resembled the L1 insertions in their target-site duplications, which peaked at the same four lengths, suggesting that one enzyme made both.
 
@@ -31,7 +46,7 @@ The sesame L1 retrotransposon targets one 18S rRNA gene site (position 606, huma
 - **Method** Custom programs searched reads for 5′ junctions following ATTGGAGGGCAA and for poly(A) tails preceding GTCTGGTGCC. A sesame junction required three reads in one run and three distinct read starts (exploratory thresholds chosen after the site was found), and the filters for long reads were also exploratory. In the 40 random accessions, an insertion at the site was counted as rare if it had three reads in one run and occurred in at most two accessions. In these accessions, L1 insertions elsewhere were sought in the sequence that follows the L1 3′ end within a read, a different search that was estimated, not measured, to detect about a third of them. Reads of 560 runs were searched for rare spliced gene copies without regard to position, and 151 of the 162 copies found were mapped, eight of them by hand (the mapping rule alone placed 135 at the site and 13 elsewhere, and left 14 unplaced). In these runs and in 701 further runs, Poisson regression related the number of gene copies to insertions of this L1 and of a control L1, a second sesame element that targets another 18S site.
 - **Outputs** Class and orientation of each junction, excluding 106 junctions into other rDNA that were not shown to be insertions. Exon-exon junctions of each gene copy. Share of gene copies in each species.
 
-### Genome assemblies show that the sesame L1 retains intact reading frames and that its 18S target sequence is identical in humans.
+### Block `ev-assemblies`: Genome assemblies show that the sesame L1 retains intact reading frames and that its 18S target sequence is identical in humans.
 
 Across three sesame assemblies, at least 13 copies of the L1 had an intact ORF2, which encodes the endonuclease, reverse transcriptase, and RNase H domains (Fig. 3a). Most young L1 copies (those at least 98% identical to the element’s reference sequence) lay at the 18S site. One of the L1 copies outside rDNA had both ORF1 and ORF2 intact, and two insertions at the site began with the sequence that flanks this copy, indicating that RNA transcribed at another locus can be copied into the site. The target sequence suggests how host mRNAs could be copied as well. The endonuclease is hypothesized to nick the bottom strand just after CAGACTT, exposing a TT that would pair with the poly(A) tail of an RNA and thereby prime reverse transcription, even if that RNA did not contain any L1 sequence. The target sequence is also conserved far beyond sesame, with a 17-nucleotide stretch found in nearly all plant assemblies (696 of 700) and animal orders (147 of 153) examined (Fig. 3b). In the human 18S gene, which is repeated hundreds of times, the 72 nucleotides around the insertion point are identical to those in sesame (Fig. 3a).
 
@@ -46,7 +61,7 @@ The sesame L1 retrotransposon retains intact open reading frames (ORFs), and its
 - **Method** Protein domains were annotated with Pfam 39.0 profiles. Custom programs assigned each young L1 copy with a 3′ end to the 18S site, other rDNA, or the rest of the genome. Sesame and human 18S sequences were compared around the insertion point (human nucleotides 605–606).
 - **Outputs** A reference sequence of the L1 with annotated domains and reading frames. Location of each young copy in each assembly, and of the intact copy outside rDNA (CM090912.1:7,237,143-7,244,525 in Yuzhi11).
 
-### Bulk RNA-seq shows that expression of the copied sesame genes is only about twice that of random genes, suggesting that copying is not confined to abundant mRNAs.
+### Block `ev-expression`: Bulk RNA-seq shows that expression of the copied sesame genes is only about twice that of random genes, suggesting that copying is not confined to abundant mRNAs.
 
 The 149 genes with copies at the 18S site were compared with 150 random genes in RNA-seq data from shoot tips, ovules, capsules, and seeds (12 runs). Copying was only weakly related to mRNA abundance in these tissues. In shoot tips, for example, the copied genes had a median of 19 reads per gene, compared with 11 for the random genes. To estimate the total number of genes that serve as templates, the 149 genes were checked against a second sample of gene copies from 701 further genome runs. This sample comprised 30 more sense-oriented copies at the site, most supported by only two reads. Five of these 30 copies came from genes that were already among the 149. If all template genes are copied equally often, this overlap puts their number at about 900 (95% limits, 390–2,800). Taken alone, the overlap would also fit copying in proportion to mRNA abundance, but a larger set of 169 copied mRNAs argues against this alternative. Only 9–12 of these mRNAs ranked among the 500 most abundant sesame mRNAs, whereas proportional copying predicts 59–78. These results are consistent with the copying of many different polyadenylated mRNAs.
 
@@ -57,7 +72,7 @@ The 149 genes with copies at the 18S site were compared with 150 random genes in
 - **Method** Reads were counted for each gene, and the medians of copied and random genes were compared. The mRNA levels of sesame genes and of their tomato orthologs were tested as predictors of copying. The number of template genes was estimated by capture-recapture, with a lower limit of 1,000 genes specified in advance as the threshold. L1 RNA per DNA copy was compared with the median of random genomic windows (preset threshold, five times the median). The preference for L1 RNA was estimated from its abundance and its share of insertions.
 - **Outputs** Read counts for each copied gene, each random gene, and the L1 transcript, with the median of each gene set.
 
-### Genome reads show that even closely related sesame lines can carry different insertions at the 18S site, as expected if these insertions are recent.
+### Block `ev-lines`: Genome reads show that even closely related sesame lines can carry different insertions at the 18S site, as expected if these insertions are recent.
 
 To look for recent activity, the 18S site was examined in reads from 73 closely related lines mutagenized with ethyl methanesulfonate (EMS). These lines carried 20 private insertions, each confined to one line and not detected in any other sequencing run. Besides being private, a new germline insertion would at first be heterozygous, so its read depth would be about half that of a fixed insertion. Thirteen of the 20 insertions fit this expectation, with low depth (at most 0.7 times that of fixed insertions). Two of the 20 were copies of host genes (*RAN1* and a *LEUNIG*-like gene), although neither was shown to be at half depth. Private insertions were much scarcer outside the site. In a wider set of 88 EMS lines, 24 private insertions lay at the site, whereas a separate search found only one private L1 insertion elsewhere. Although less sensitive, this search would have found about 14 if private insertions were as frequent elsewhere as at the site. Beyond the EMS panel, a reanalysis of published reads [9] from F10 recombinant inbred lines revealed eight more private insertions at the site, none of them a sense-oriented gene copy. Together, the private insertions in the two panels are consistent with recent activity.
 
@@ -68,12 +83,14 @@ To look for recent activity, the 18S site was examined in reads from 73 closely 
 - **Method** Lines with at most 2 of the 112 rare markers were counted as related. Fifteen of these related lines were excluded because they carried a junction that was rare in the panel but present in four or more other samples. A private insertion required two reads, two distinct read starts, and a target-site duplication of at most 19 nucleotides. The stricter filters required three reads, three distinct starts, and a duplication of 13–18 nucleotides. The read count of each insertion was divided by the mean of 28 fixed junctions in the same line. In the 88 lines, insertions at the site required three 5′-junction reads, and insertions elsewhere were located from the mates of L1 3′-end reads. The threshold of three private gene copies per panel was specified in advance, but not for this insertion site.
 - **Outputs** Identity, read support, and relative depth of each private insertion. Presence of each off-site L1 copy across the 88 related lines.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a sesame L1 retrotransposon copies many host mRNAs, mostly into one ribosomal DNA site…*
 
 1. **Do the gene copies in ribosomal DNA yield small RNAs that silence their parent genes?** Where a gene copy lands may determine whether it supplements or suppresses the original. In the diamondback moth, tandem reverse-transcribed copies of one mRNA yield small RNAs that appear to silence the parent gene [10]. The sesame copies might do the same if transcribed within disrupted rRNA, since some *Arabidopsis* mutants that misprocess rRNA convert it into small interfering RNAs [11]. Because sesame accessions carry different copies, such silencing could reveal an overlooked source of heritable variation in gene expression.
 2. **Does the sesame L1 help its host restore lost ribosomal DNA repeats?** A retrotransposon that keeps disrupting essential genes might also help preserve them. In *Drosophila*, the R2 element helps restore lost repeats [12] by cutting ribosomal DNA when copy number falls [13], triggering unequal recombination. Such losses might likewise activate L1s within sesame’s repeats, because *Arabidopsis* lines artificially depleted of repeats carry fewer silencing marks on the remaining repeats [14]. Recovery driven by L1 cuts, whichever RNA is then copied, could show that plants and animals independently recruited retrotransposons to maintain ribosomal DNA.
+
+### Block `refs`
 
 1. Ohshima 2012, Molecular Biology and Evolution. “Parallel Relaxation of Stringent RNA Recognition in Plant and Mammalian L1 Retrotransposons.” Plant L1-clade LINEs were inferred to mobilize SINEs and some mRNAs via poly(A) recognition, with ancestral stringent 3′-end recognition relaxing during plant evolution. [Link](https://doi.org/10.1093/molbev/mss147)
 2. Zhu et al. 2016, Scientific Reports. “LINE-1-like retrotransposons contribute to RNA-based gene duplication in dicots.” Young *Arabidopsis* and cassava retrocopies, some partial, showed L1-like polyA tails, TSDs, and TTAAAA-like sites at scattered loci, though an experimental L1 link remained untested. [Link](https://doi.org/10.1038/srep24755)
@@ -90,7 +107,7 @@ To look for recent activity, the 18S site was examined in reads from 73 closely 
 13. Watase and Yamashita 2024, PLoS Genetics. “RNA polymerase II-mediated rDNA transcription mediates rDNA copy number expansion in Drosophila.” In *Drosophila*, low ribosomal DNA copy number led to RNA polymerase II transcription of the repeats and expression of R2, whose DNA breaks facilitated copy number recovery. [Link](https://doi.org/10.1371/journal.pgen.1011136)
 14. Lopez et al. 2021, The Plant Cell. “Gene dosage compensation of rRNA transcript levels in Arabidopsis thaliana lines with reduced ribosomal gene copy number.” *Arabidopsis* lines edited to lose up to 90% of their ribosomal DNA repeats kept normal rRNA levels, which was associated with reduced silencing histone marks at these loci. [Link](https://doi.org/10.1093/plcell/koab020)
 
-### Sesame genome reads
+### Block `dat1`: Sesame genome reads
 
 Whole-genome short reads of 1,238 *Sesamum indicum* runs from six projects, plus two further projects
 
@@ -103,7 +120,7 @@ Whole-genome short reads of 1,238 *Sesamum indicum* runs from six projects, plus
 - [PRJEB8078](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB8078)
 - [PRJDB38171](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB38171)
 
-### Sesame assemblies
+### Block `dat2`: Sesame assemblies
 
 Four *Sesamum indicum* genome assemblies and the chromosome holding an intact L1 copy outside rDNA
 
@@ -113,7 +130,7 @@ Four *Sesamum indicum* genome assemblies and the chromosome holding an intact L1
 - [GCA_027475695.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027475695.1/)
 - [CM090912.1](https://www.ncbi.nlm.nih.gov/nuccore/CM090912.1)
 
-### Other reference assemblies
+### Block `dat3`: Other reference assemblies
 
 Poplar, carrot, *Arabidopsis*, rice, tomato, and human reference assemblies
 
@@ -124,7 +141,7 @@ Poplar, carrot, *Arabidopsis*, rice, tomato, and human reference assemblies
 - [GCF_036512215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036512215.1/)
 - [GCF_000001405.40](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/)
 
-### Other plant reads
+### Block `dat4`: Other plant reads
 
 Short reads of wild *Sesamum*, poplar, and carrot (first and last runs listed), and long reads of four sesame samples
 
@@ -142,7 +159,7 @@ Short reads of wild *Sesamum*, poplar, and carrot (first and last runs listed), 
 - [SRR20826792](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20826792)
 - [SRR20827188](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20827188)
 
-### Sesame RNA reads
+### Block `dat5`: Sesame RNA reads
 
 *Sesamum indicum* RNA reads: four projects that hold the 12 runs from shoot tips, ovules, capsules, and seeds, and the 13 runs from flowers, ovules, and shoot tips
 

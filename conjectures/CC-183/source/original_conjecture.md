@@ -1,20 +1,34 @@
-# CC-183: CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets
+# Original Conjecture CC-183 — CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets
 
-- Official URL: https://conjectures.claude.com/genome-gazing/183
-- Catalog version: 1 (2026-12-17T16:20:49Z)
-- Official content_sha256: 9ca0ee238f3b264846be36acfb00924a1873585fd39b1a43c36587d1d8e37905
+- **Official URL**: https://conjectures.claude.com/c/183
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:49Z
+- **Content SHA-256**: `9ca0ee238f3b264846be36acfb00924a1873585fd39b1a43c36587d1d8e37905`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-scytonema-chart.svg` | HTTP 200 | 32003 bytes | SHA-256 `0c9b42a224f31f21a9cf99571a492838811ce457dd3cc657692eb1055e594101` | https://conjectures.claude.com/data/c/183/v1/files/0c9b42a224f31f21a9cf99571a492838811ce457dd3cc657692eb1055e594101-32003/figures/ev-scytonema-chart.svg
+- `figure.svg` | HTTP 200 | 42709 bytes | SHA-256 `5daa59f90755121be82c1d7dcaef58fe888e2c2be85bc3379c1b32c1cb916a40` | https://conjectures.claude.com/data/c/183/v1/files/5daa59f90755121be82c1d7dcaef58fe888e2c2be85bc3379c1b32c1cb916a40-42709/figure.svg
+- `figures/ev-symbionts-chart.svg` | HTTP 200 | 30797 bytes | SHA-256 `ad9c024cfe00613a906f36c88b73a1de33a345349da8f2cf4ab3f46dd3ecc858` | https://conjectures.claude.com/data/c/183/v1/files/ad9c024cfe00613a906f36c88b73a1de33a345349da8f2cf4ab3f46dd3ecc858-30797/figures/ev-symbionts-chart.svg
+- `share.png` | HTTP 200 | 36743 bytes | SHA-256 `b33f4a67c76577597937f6b6be04f630aea257d4d2e2beb4ac4b5be027ff153c` | https://conjectures.claude.com/data/c/183/v1/files/b33f4a67c76577597937f6b6be04f630aea257d4d2e2beb4ac4b5be027ff153c-36743/share.png
+- `figures/ev-azospirillum-chart.svg` | HTTP 200 | 27260 bytes | SHA-256 `c03709e69bcb92bffd796eb6544f2b28979435fea3e3b448c72a9f8037e5fec9` | https://conjectures.claude.com/data/c/183/v1/files/c03709e69bcb92bffd796eb6544f2b28979435fea3e3b448c72a9f8037e5fec9-27260/figures/ev-azospirillum-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 CRISPR-associated transposons are bacterial mobile elements that use a guide RNA to select where they insert. Normally, one guide specifies one site, where the transposon adds DNA without removing any. If the conjecture is correct, some of these transposons would instead use two guides to specify two sites and replace the host DNA in between, such as a cluster of capsule or defense genes. RNA-guided transposition would thus shape bacterial genomes through gene loss as well as gene gain.
 
+### Block `sum`
+
 A CRISPR-associated transposon (CAST) ordinarily inserts at a fixed distance from the target of its guide RNA [1], leaving a short target-site duplication [2]. In the laboratory, two guided CAST insertions joined by Cre recombinase deleted 2.4–20 kb [1]. Genome comparisons now reveal CASTs that lie in place of host DNA (Fig. 1a), as some telomeric transposons do [3]. In *Azospirillum*, a type I-C CAST lies in place of resident phage genes at the same locus in all ten assemblies that contain the element. Two of its guides partly match sites near opposite edges of the missing DNA, and in nine assemblies both element ends lie at the expected distance from these sites. Type I-F CASTs in *Endozoicomonas* and a type V-K CAST in a cyanobacterium lie in place of other loci, often with ends near guide targets. Across the three types, all eight elements examined in full lack the usual target-site duplication (Fig. 1c). These CASTs may therefore replace the host DNA between two guide targets, removing loci of 7–26 kb.
+
+### Block `fig`
 
 ![Gene maps contrast a typical CAST, which inserts beside one guide target and keeps the host genes, with CASTs that may replace the genes between two targets, above bar charts showing that about half of type I-F ends lie beside a target (controls under 5%) and that all eight elements examined in full lack the usual target-site duplication.](figure.svg)
 
 Some CRISPR-associated transposons (CASTs) may replace host DNA between two targets, sites matching their guide RNAs. (a) A typical CAST (left) inserts at a fixed distance from one target, keeping host genes and leaving short flanking repeats (a target-site duplication). CASTs in *Azospirillum*, *Endozoicomonas*, and a cyanobacterium (right) instead lie where CAST-free relatives (top right) carry phage, capsule, defense, or DNA-modification genes (7–26 kb). Solid lines mark observations, and dashed lines mark proposed events. (b) In the type I-F CAST family found in *Endozoicomonas*, 19 of 36 left ends and 13 of 27 right ends lie at a fixed distance from a target. Control searches at other distances find targets for an average of 3.5% of left ends and 0.4% of right ends. (c) Target-site duplications flank 210 of 255 typical type I-F3 CASTs in a genome survey but none of eight fully examined CASTs from the lineages proposed to replace DNA (types I-C, I-F, and V-K). This comparison is weak, partly because most surveyed CASTs of other types also lacked detectable duplications.
 
-### Genome assemblies of *Azospirillum* show a type I-C CAST in place of phage genes, usually with both ends beside partial matches to its guides.
+### Block `ev-azospirillum`: Genome assemblies of *Azospirillum* show a type I-C CAST in place of phage genes, usually with both ends beside partial matches to its guides.
 
 Type I-C CASTs, known from metagenomes [4], were sought in about 700 Azospirillaceae assemblies. Ten of these (seven or eight strains) contained a type I-C lineage that lacks TnsA, the endonuclease that lets other CASTs move by cut and paste rather than by copying [5]. In nine, the element lay in place of the same 7 kb of resident phage DNA found in element-free relatives, and in the tenth, it lay in place of 8.2 kb at this locus (Fig. 2). As expected for a replacement, the three elements examined in full lacked a target-site duplication. Sequencing of one pure culture also supported replacement, with over 200 reads crossing each element–host junction but near-zero coverage across most of the missing DNA. This DNA runs from a terminase-like gene to the capsid gene, the same two genes targeted by the last two guides in every element’s CRISPR array. Although these guides had three to eight mismatches in 30 nt, they matched their targets better than any of 3,800 shuffled guides. In nine assemblies, both element ends also lay 38–49 bp from these targets, the distance expected for guided insertion. Finally, a phylogenetic tree of the flanking DNA implied that the replacement occurred about five separate times, which argues against the spread of a single replaced locus.
 
@@ -29,7 +43,7 @@ In ten *Azospirillum* assemblies, a CRISPR-associated transposon (CAST) lies in 
 - **Method** Custom programs mapped the DNA flanking each element onto relatives (at least 45 bp, or nearly all of a shorter flank, at 80% identity, looser than the 60 bp and 85% specified in advance). A site counted as a match if it lay 30–50 bp from the junction (25–45 bp for *tnsB*-side ends) and had an upstream TTN protospacer-adjacent motif (PAM) and at most seven mismatches in 30 nt. The ten assemblies were scored with their own last two spacers, using intact relatives for the terminase-like target, which all ten have lost. The wider family was scored with the best of the 72 spacers, and control searches used windows shifted to other distances. The tree was built from both 1.5-kb flanks (23 taxa, 30 block bootstraps). The criteria for intermediates, read support, family-wide matches (22.0% of *tnsB*-side ends), and separate origins were specified in advance.
 - **Outputs** Junction positions and missing DNA for each assembly, the distance from each junction to a guide target, read counts, and the number of separate replacements in each tree.
 
-### Genomes and sequencing reads of marine animal symbionts also show type I-F CASTs in place of capsule or defense loci, with guide targets beside only about half of their ends.
+### Block `ev-symbionts`: Genomes and sequencing reads of marine animal symbionts also show type I-F CASTs in place of capsule or defense loci, with guide targets beside only about half of their ends.
 
 Genomes of Endozoicomonadaceae symbionts and sequencing runs from marine animals yielded four complete elements of one type I-F family, three of them supported by long reads. All four lacked a target-site duplication, whereas CASTs of the experimentally characterized type I-F3 [6] usually had one (210 of 255 in a genome survey; Fig. 1c). Two of the four, both in *Endozoicomonas*, lay in place of capsule or defense loci that span 12–26 kb in element-free relatives (Fig. 3a). Across this CAST family, including incomplete elements, there were 46 left and 28 right ends in all. Among those in named genes, 34 of 35 left ends interrupted a gene at the start of a capsule, O-antigen, or defense cluster, and 20 of 22 right ends interrupted a gene at the opposite edge (start and edge were assigned by gene family). The ends also often lay at a fixed distance from a target of the family’s guides (19 of 36 left ends and 13 of 27 right ends; Figs. 1b, 3b). By contrast, control searches at other distances found a target for only 3.5% of left ends and 0.4% of right ends on average. Unlike the type I-C lineage, this family encodes the endonuclease TnsA, but all 18 distinct TnsA sequences lacked a catalytic lysine present in all 62 other Endozoicomonadaceae TnsA proteins examined. The family’s TnsA therefore appears to be inactive.
 
@@ -44,7 +58,7 @@ Type I-F CRISPR-associated transposons (CASTs) lie in place of capsule or defens
 - **Method** Custom programs recognized the ends of symbiont elements by a terminal TG with at least two TnsB-binding sites and checked their flanks for duplications of 4 or 5 bp. The survey located ends separately, favoring pairs with an exact 5-bp duplication. Both strands within 150 bp of each junction were searched for targets with C at PAM position −2 and identity at 21 of the 27 positions paired by Cascade (a post hoc cutoff). Control searches used the other windows 32–144 bp from the junction. The catalytic lysine (Lys132 in Tn7) was scored in jackhmmer and MAFFT alignments. Apart from the identity cutoff, the PAM rule, and the control windows, the criteria for intermediates, junction reads, and guide matches were specified in advance.
 - **Outputs** Target-site duplications and missing DNA for each element, the interrupted gene and the distance to a guide target for 74 distinct junctions, and the catalytic residues of each TnsA protein.
 
-### A cyanobacterial genome and a metagenome add two type V-K CASTs in place of a DNA-modification locus, each with both ends beside targets of its guides.
+### Block `ev-scytonema`: A cyanobacterial genome and a metagenome add two type V-K CASTs in place of a DNA-modification locus, each with both ends beside targets of its guides.
 
 In a *Chroococcidiopsis* genome deposited as *Scytonema millei*, a type V-K element lay in place of the 11-kb DNA phosphorothioation (*dnd*) locus found in element-free relatives (Fig. 4a). Both junctions were supported by reads and lay near matches to two of the element’s guides (identical at 26 of 30 and 25 of 28 nt, on the same strand). The first of these targets, in *dndE*, had its PAM 71 bp inside one edge of the missing DNA, whereas the second, with its PAM 60 bp outside the opposite edge, was retained (Fig. 4a, b). Another element, from an air metagenome, lay in place of 12.8 kb at the same locus, with different ends, 58 and 54 bp from the PAMs of matches to two of its guides (Fig. 4a, b). Consistent with replacement, both elements lacked a target-site duplication (the metagenomic element is not counted among the eight examined in full). Like the type I-C lineage, type V-K CASTs lack TnsA [2], so a genome survey tested whether the absence of TnsA is linked to replacement. However, candidate replacements, recognized by flanks widely separated in a relative, were not significantly more common in type V-K than in type I-F3, which nearly always encodes TnsA (8 of 52 compared with 14 of 165 elements, *P* = 0.19). After cases that reflect another genomic island in the relative were excluded, the difference fell just short of significance (5 of 52 type V-K compared with 5 of 165 type I-F3 elements, *P* = 0.06). Two type I-F3 elements of *Photobacterium leiognathi* even lay between widely separated targets of their guides, although each encodes a full-length TnsA with the conserved acidic and lysine residues.
 
@@ -59,7 +73,7 @@ Two type V-K CRISPR-associated transposons (CASTs) lie in place of the DNA phosp
 - **Method** A custom program located element ends, favoring pairs with an exact 5-bp duplication, and metagenomic junctions were located with a position weight matrix. Flanks were placed on relatives by parasail alignments of at least 100 bp at 80% identity. The missing DNA and retained flanks were searched with each element’s spacers, including those outside recognized arrays. The two CAST types were compared by Fisher’s exact tests, before and after post hoc exclusion of cases with another island in the relative. TnsA residues were checked against Pfam model PF08722 and 17 ordinary type I-F3 insertions. The expectation of two elements with guides for both ends was specified in advance.
 - **Outputs** Target-site duplications and flank separation for each element; the guide match, PAM, and distance at each end; and read counts at the junctions.
 
-### Long reads of edited *recA*+ *Escherichia coli* show that a TnsA-lacking CAST with off-target activity can join distant sites, as one proposed route to replacement requires.
+### Block `ev-ecoli`: Long reads of edited *recA*+ *Escherichia coli* show that a TnsA-lacking CAST with off-target activity can join distant sites, as one proposed route to replacement requires.
 
 Replacement could occur by a replicative jump, in which an element copies itself to a second site on the same DNA molecule, as proposed for deletions beside Tn5 [7]. Published long reads of CAST-edited *E. coli* [5] were therefore reanalyzed for the product of such a jump, a copy with distant flanks, which map over 300 bp apart or to opposite strands. Distant flanks were common with ShCAST [8], a type V-K system without TnsA that copies itself and inserts off target. They occurred in most single-copy products (86–94 molecules by two counting methods, compared with 31–34 ordinary insertions) but in only a small minority of cointegrates with the donor plasmid. By contrast, VchCAST, a type I-F system with an active TnsA, gave distant flanks in only 1 of about 430 molecules. Its TnsA D90A mutant, which copies itself but inserted only on target, gave none in 94 molecules. Recombination between completed insertions could also produce distant flanks, but none were found in about 1,330 molecules from *recA*+ clones with VchCAST copies over 1 Mb apart, although these copies were simple insertions, whereas most ShCAST copies in the published pools are cointegrates [5]. In these data, the distant flanks expected of a replicative jump thus came almost exclusively from the CAST that combines copying with off-target insertion.
 
@@ -70,12 +84,14 @@ Replacement could occur by a replicative jump, in which an element copies itself
 - **Method** Two independent custom programs found both element ends in each read and mapped the two flanks separately onto the reference genome. A copy with distant flanks had to show both exact ends on one molecule, and an ordinary insertion had to show a 5-bp duplication with both flanks at one site. The predictions for off-target clustering, the *recA1* frequency and sister-chromosome jumps were specified in advance.
 - **Outputs** Copies with distant flanks and ordinary insertions in each pool, the type of each rearrangement, guide matches at the second sites, and the density of off-target insertions near the target.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some CRISPR-associated transposons replace the host DNA between two guide targets…*
 
 1. **Does deleting host DNA protect the transposon from being erased by natural transformation?** Bacteria may lose useful genes because the loss keeps a transposon in place. In *Streptococcus pneumoniae*, recombination with imported DNA (transformation) removes long inserts more readily than it adds them [9], and some bacterial mobile elements disrupt transformation genes [10], perhaps to escape removal. In transformable hosts, which may include many cyanobacteria [11], one short transposon-free fragment could erase an ordinary insertion, but undoing a replacement would require the entire missing 7–26 kb. An answer might explain why these transposons lie in place of whole loci that one insertion could disable.
 2. **Can a plasmid that delivers the transposon leave with the displaced host genes?** Gene loss and horizontal transfer could be two outcomes of one RNA-guided process. CRISPR-associated transposons target plasmids that pass between bacteria [2], and if the TnsA-deficient lineages move by copying, a jump to one guide target could fuse an incoming plasmid into the chromosome. A jump to the second target could then loop out the plasmid with the intervening genes, much as the element IS26 causes deletions in Enterobacteriaceae plasmids [12]. The answer could show whether guide pairs also select which host genes travel.
+
+### Block `refs`
 
 1. Vo et al. 2020, Nature Biotechnology. “CRISPR RNA-guided integrases for high-efficiency, multiplexed bacterial genome engineering.” Developed CRISPR RNA-guided integrases for high-efficiency, multiplexed genome engineering in bacteria. [Link](https://doi.org/10.1038/s41587-020-00745-y)
 2. Hsieh & Peters 2024, Annual Review of Biochemistry. “Natural and Engineered Guide RNA–Directed Transposition with CRISPR-Associated Tn7-Like Transposons.” Reviewed CRISPR-associated Tn7-like transposons, noting 5-bp target-site duplications across Tn7 relatives and that TnsA-lacking elements usually carry site-specific resolvases to resolve cointegrates. [Link](https://doi.org/10.1146/annurev-biochem-030122-041908)
@@ -90,7 +106,7 @@ Replacement could occur by a replicative jump, in which an element copies itself
 11. Nies et al. 2020, PLoS ONE. “Natural transformation of the filamentous cyanobacterium Phormidium lacuna.” The filamentous cyanobacterium *Phormidium lacuna* was naturally transformable, and most of the cyanobacteria analyzed encoded all the protein factors for natural transformation. [Link](https://doi.org/10.1371/journal.pone.0234440)
 12. He et al. 2015, mBio. “Insertion Sequence IS26 Reorganizes Plasmids in Clinically Isolated Multidrug-Resistant Bacteria by Replicative Transposition.” In several Enterobacteriaceae isolates from one clinical center, a large fraction of plasmid reorganizations, including replicon fusions, inversions, and deletions, resulted from replicative transposition of IS26. [Link](https://doi.org/10.1128/mbio.00762-15)
 
-### Endozoicomonas element genomes
+### Block `dat1`: Endozoicomonas element genomes
 
 *Endozoicomonas* genomes with complete type I-F elements and element-free relatives
 
@@ -107,7 +123,7 @@ Replacement could occur by a replicative jump, in which an element copies itself
 - [GCA_965224475.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965224475.1/)
 - [GCA_965208495.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965208495.1/)
 
-### Marine animal symbiont runs
+### Block `dat2`: Marine animal symbiont runs
 
 Sequencing runs with complete type I-F elements or element ends, and reads across the EF212 junctions
 
@@ -118,7 +134,7 @@ Sequencing runs with complete type I-F elements or element ends, and reads acros
 - [ERR15606473](https://www.ebi.ac.uk/ena/browser/view/ERR15606473)
 - [ERR12736900](https://www.ebi.ac.uk/ena/browser/view/ERR12736900)
 
-### Azospirillum carrier assemblies
+### Block `dat3`: Azospirillum carrier assemblies
 
 *Azospirillum* assemblies and a metagenome bin (GCA_024707145.1) carrying the type I-C lineage, the intact phage locus, and strain TSA2s of the wider CAST family
 
@@ -135,7 +151,7 @@ Sequencing runs with complete type I-F elements or element ends, and reads acros
 - [VITI01000001.1](https://www.ncbi.nlm.nih.gov/nuccore/VITI01000001.1)
 - [GCF_004923315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004923315.1/)
 
-### Azospirillum read runs
+### Block `dat4`: Azospirillum read runs
 
 Pure-culture and environmental runs with junction reads and single insertions
 
@@ -146,7 +162,7 @@ Pure-culture and environmental runs with junction reads and single insertions
 - [SRR39620100](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39620100)
 - [SRR29980913](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29980913)
 
-### Chroococcidiopsis and relatives
+### Block `dat5`: Chroococcidiopsis and relatives
 
 *Chroococcidiopsis* genome (deposited as *Scytonema millei*) and reads, and cyanobacterial genomes with an intact *dnd* locus
 
@@ -159,7 +175,7 @@ Pure-culture and environmental runs with junction reads and single insertions
 - [GCF_000317125.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000317125.1/)
 - [GCF_032860985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_032860985.1/)
 
-### Edited E. coli reads
+### Block `dat6`: Edited E. coli reads
 
 Long reads, and short reads of insertion sites, of *E. coli* edited with ShCAST and VchCAST
 
@@ -169,6 +185,6 @@ Long reads, and short reads of insertion sites, of *E. coli* edited with ShCAST 
 - [PRJNA1010381](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1010381)
 - [PRJNA1550300](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1550300)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 The long reads of marine animals, and the metagenome assemblies GCA_965208495.1, GCA_965224475.1 and GCA_965232255.1, come from the Tree of Life and Canadian BioGenome projects, released under their open-data policies.

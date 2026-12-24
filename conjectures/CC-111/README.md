@@ -1,19 +1,25 @@
 # CC-111 — Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids
 
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-111-158013945040407339
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 2/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-111-158013945040407339`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-111-C1 | A: Identity & Existence | Public source datasets cited for CC-111 (Common hippos may make heavy-chain-only IgG antibodies that evolved independent | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (7EO0); 9 NCBI GCA/GCF; 27 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in offic |
-| CC-111-C2 | C: Biological Context | Genomic reads reveal the CH1-deleted IgG gene *H1* in all five common hippos examined but not in pygmy hippos. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-111-C3 | C: Biological Context | Bulk RNA-seq from one common hippo indicates that *H1* is expressed and accounts for about a quarter of IgG transcripts. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-111-C4 | B: Molecular & Structural | In structure predictions, most H1 variable domains dock poorly with light chains, but two of the four most completely se | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 7EO0 (1 local PDBs) verified: n_CA=887, mean CA-CA=3.818 A, Rg=35.745 A, clashes=0. [Key figures in block: pLDDT 91] |
-| CC-111-C5 | B: Molecular Coherence | Genome assemblies show that whales and ruminants, both relatives of hippos, retain a CH1-like exon in nearly all detecte | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-111-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-111: Common hippos may make heavy-chain-only IgG ant | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-111-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-111: Common hippos may make heavy-chain-on | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-111; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-111-C1` | `ev-dna` | Genomic reads reveal the CH1-deleted IgG gene *H1* in all five common hippos examined but not in pyg | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-111-0398-1469598103962683378` |
+| `CC-111-C2` | `ev-rna` | Bulk RNA-seq from one common hippo indicates that *H1* is expressed and accounts for about a quarter | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 309/310 (99.67%) vs 4/772 (0.51%), delta=+99.16 pp, z=+32.52 | SVG label check (figures/ev-rna-chart.svg): 5 numerical values matche | `LUNAR-25.1-CLM-111-0399-1469598103962540412` |
+| `CC-111-C3` | `ev-structures` | In structure predictions, most H1 variable domains dock poorly with light chains, but two of the fou | **CONFIRMED_BY_PUBLIC_DATA** | SVG label check (figures/ev-structures-chart.svg): 11 numerical values matched in published SVG | Public PDB 3D geometry: 7EO0 (Ca=887, clashes=0, Rg=35.745 A) | `LUNAR-25.1-CLM-111-0400-1469598103962698737` |
+| `CC-111-C4` | `ev-genomes` | Genome assemblies show that whales and ruminants, both relatives of hippos, retain a CH1-like exon i | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-111-0401-1469598103962709114` |

@@ -1,20 +1,34 @@
-# CC-300: The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs
+# Original Conjecture CC-300 — The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs
 
-- Official URL: https://conjectures.claude.com/genome-gazing/300
-- Catalog version: 1 (2026-12-17T16:22:01Z)
-- Official content_sha256: 4663ef7c94c0bd13ec5eadae600a45e20adbaa549594265aca83b8972b34d88b
+- **Official URL**: https://conjectures.claude.com/c/300
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:01Z
+- **Content SHA-256**: `4663ef7c94c0bd13ec5eadae600a45e20adbaa549594265aca83b8972b34d88b`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-eggreads-chart.svg` | HTTP 200 | 27674 bytes | SHA-256 `35b5cb6fde96f9df2d186b4b50fb32d1c9af3085d2a815093c82461a57f2b332` | https://conjectures.claude.com/data/c/300/v1/files/35b5cb6fde96f9df2d186b4b50fb32d1c9af3085d2a815093c82461a57f2b332-27674/figures/ev-eggreads-chart.svg
+- `figure.svg` | HTTP 200 | 42321 bytes | SHA-256 `5cc694679a5dd94b385fd1fb66ff0a6ce8ff800659c979fe9679c6772d7ce1b9` | https://conjectures.claude.com/data/c/300/v1/files/5cc694679a5dd94b385fd1fb66ff0a6ce8ff800659c979fe9679c6772d7ce1b9-42321/figure.svg
+- `figures/ev-scan-chart.svg` | HTTP 200 | 34617 bytes | SHA-256 `a390ca92bea21780ca8d391c97ff64aa2f5b2432283aed6f00e56d04333a0242` | https://conjectures.claude.com/data/c/300/v1/files/a390ca92bea21780ca8d391c97ff64aa2f5b2432283aed6f00e56d04333a0242-34617/figures/ev-scan-chart.svg
+- `figures/ev-ychrom-chart.svg` | HTTP 200 | 25043 bytes | SHA-256 `aca36bedc4d8093a18366dcba9962183c3361516e56b5f61b3374fa8236bb16f` | https://conjectures.claude.com/data/c/300/v1/files/aca36bedc4d8093a18366dcba9962183c3361516e56b5f61b3374fa8236bb16f-25043/figures/ev-ychrom-chart.svg
+- `share.png` | HTTP 200 | 35686 bytes | SHA-256 `f044cc36fc2106f83ea847e65af3233d3345f01141e2d7b2e46b74b4b2bbc0c8` | https://conjectures.claude.com/data/c/300/v1/files/f044cc36fc2106f83ea847e65af3233d3345f01141e2d7b2e46b74b4b2bbc0c8-35686/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Germ cells use PIWI-interacting RNAs (piRNAs) to silence transposons. These small RNAs are mostly cut from the long transcripts of loci called piRNA clusters, and sequence information is thought to flow only in this direction, from DNA to mature piRNA. If the conjecture is correct, the retrotransposon LINE-1 would reverse this flow in primates and guinea pigs by copying the mature piRNAs of eggs back into genomic DNA. A mother’s small RNAs could thus alter the genomes of her descendants.
 
+### Block `sum`
+
 LINE-1 is thought to have made DNA copies of other short RNAs, such as snoRNAs [1] and tRNA halves [2]. Human and macaque eggs are rich in piRNAs that are shorter still, at about 20 nucleotides [3]. Genome assemblies of primates and guinea pig now reveal inserts of this size with the hallmarks of LINE-1 insertion, including target-site duplications and A-rich tails (Fig. 1a). One scan of the mouse lemur genome found 6,319 such inserts, compared with only 84 when the sequence was written backward as a control (Fig. 1b). Many of the mouse lemur inserts are recent enough to vary between individuals, and 38% match the five main egg piRNA clusters. Moreover, small RNAs from guinea pig, macaque and human eggs preferentially begin exactly where cluster-matching inserts begin, as expected if the templates were mature piRNAs (Fig. 1c). LINE-1 may thus have reverse transcribed these egg piRNAs and inserted the copies into primate and guinea pig genomes (Fig. 1a).
+
+### Block `fig`
 
 ![In an egg, a piRNA cluster yields mature piRNAs, and dashed arrows carry one through LINE-1 back into a descendant's DNA as an insert of about 20 nucleotides with LINE-1 hallmarks, above bars showing that such inserts far exceed a reversed-genome control in mouse lemur, human and guinea pig but not mouse, and that pooled egg RNAs start 9 to 18 times as often where cluster-matching inserts start as nearby.](figure.svg)
 
 LINE-1 retrotransposons may have copied mature PIWI-interacting RNAs (piRNAs) from eggs into primate and guinea pig genomes. (a) Long transcripts of loci called piRNA clusters yield piRNAs of about 20 nt (usual flow), which LINE-1 may reverse transcribe (dashed) into genomic inserts. Egg clusters match 38% of mouse lemur, 11% of human, and 39% of guinea pig inserts. (b) One scan found 6,319 piRNA-sized inserts with LINE-1 hallmarks in mouse lemur, 1,247 in human, 639 in guinea pig, and 71 in mouse, whose eggs lack short piRNAs. The reversed-genome control (the same sequence written backward) could underestimate background. (c) Pooled egg small-RNA reads start at source sites (cluster positions matching inserts’ first bases; n, number of sites) 18 times as often as at nearby control positions in guinea pig and macaque, and 9 times as often as at nearby T bases in human. However, guinea pig pull-downs with antibody against the piRNA-binding protein PIWIL3 and with nonspecific IgG gave equal enrichment, and a site-by-site macaque test found none.
 
-### Genome assemblies of primates and guinea pig contain piRNA-sized inserts with LINE-1 hallmarks, and some of the inserts match the main egg piRNA clusters.
+### Block `ev-scan`: Genome assemblies of primates and guinea pig contain piRNA-sized inserts with LINE-1 hallmarks, and some of the inserts match the main egg piRNA clusters.
 
 Mammalian genomes were scanned for inserts that LINE-1 would leave by copying short egg piRNAs. An insert was counted only if it had the length (18–25 nucleotides) and the initial T (U in RNA) of these piRNAs and bore three LINE-1 hallmarks: an endonuclease nick motif, a target-site duplication and an A-rich tail. One scan found 6,319 such inserts in mouse lemur but only 84 in the reversed-genome control (the same sequence written backward). Inserts also far exceeded this control in human (1,247 compared with 98) and guinea pig (639 compared with 63), but not in mice, whose eggs lack the short piRNAs [3] (Fig. 2a). When other lengths were allowed, the inserts of apes, monkeys and lemurs formed a clear peak at 19–22 nucleotides, about the size of these piRNAs. Among 234 nonprimate genera, by contrast, only guinea pigs and the bamboo rat had a clear length peak. In muskrat, which was not among these genera, a separate test matched 121 of 538 inserts to RNAs most abundant in ovary (2 in control DNA). To trace the RNA templates, insert sequences were searched against five main egg piRNA clusters [4]. In mouse lemur, 38% of inserts matched a cluster’s sense strand, as did 39% in guinea pig and 11% in human (Fig. 2b). Because few inserts matched random genomic windows, the clusters appear to have supplied some of the templates.
 
@@ -29,7 +43,7 @@ Primate and guinea pig genomes contain piRNA-sized inserts with hallmarks of LIN
 - **Method** A custom program scored nick motifs, target-site duplications of 9–20 nucleotides and A-rich tails as log-likelihood ratios against local base composition, with a 24-bit threshold calibrated on human and mouse only. The 3′ fragments of Alu and LINE-1 elements were removed. A length peak was counted as clear if it was fourfold above the level of inserts of 34–41 nucleotides and eightfold above that of the reversed genome. Inserts were matched to the clusters with up to two mismatches, and random genomic windows served as a control.
 - **Outputs** Insert counts in each genome and reversed genome, insert length distributions, and the share of inserts that match egg piRNA clusters in each species.
 
-### DNA sequencing reads from mouse lemurs indicate that the tested inserts are true insertions rather than assembly errors, and that many are recent.
+### Block `ev-alleles`: DNA sequencing reads from mouse lemurs indicate that the tested inserts are true insertions rather than assembly errors, and that many are recent.
 
 To find inserts that are recent enough to be heterozygous, the two haplotype assemblies of one mouse lemur were compared. At sites that could be examined in both, 23% of the piRNA-sized inserts in one haplotype were missing from the other. Because assembly errors could produce the same pattern, long reads from this animal were searched for alleles with the insert (filled) and without it (empty). The reads contained both alleles at 874 of 1,019 apparently heterozygous sites, which argues against such errors. As expected for true insertions, most insert sites were also empty in distant outgroup species (86–99.7% of the few sites that could be read, depending on the comparison, and 76% in ring-tailed lemur, which shares older inserts). In addition, many inserts varied between animals, as 37% of 2,755 insert sites were polymorphic across 24 short-read runs from other mouse lemurs. Together, these results suggest that copying has continued into the recent past in the mouse lemur.
 
@@ -40,7 +54,7 @@ To find inserts that are recent enough to be heterozygous, the two haplotype ass
 - **Method** At sites that were filled in one haplotype, reads were searched for the junctions of filled and empty alleles. Thresholds were specified in advance for the share of sites with both alleles (80%) and the share that were polymorphic (1%). A de novo insertion required at least three offspring fragments spanning insert, tail and flank, and absence from both parents at a depth of at least ten reads.
 - **Outputs** The share of sites with both alleles in one animal, the share of polymorphic sites in each species, and the observed and expected numbers of de novo insertions.
 
-### Small-RNA reads from guinea pig, macaque and human eggs preferentially share their 5′ ends with cluster-matching inserts, suggesting that the templates were mature piRNAs.
+### Block `ev-eggreads`: Small-RNA reads from guinea pig, macaque and human eggs preferentially share their 5′ ends with cluster-matching inserts, suggesting that the templates were mature piRNAs.
 
 To test whether the inserts begin at the 5′ ends of mature piRNAs, the first base of each insert that matched an egg piRNA cluster was mapped to its position in that cluster, termed the source site. Egg RNA was unavailable for lemurs, but source sites could be examined in three other species by reanalyzing egg small-RNA sequencing reads [4]. Pooled reads began at these sites 18 times as often as at neighboring positions, both in macaque eggs and in a pull-down of the piRNA-binding protein PIWIL3 from guinea pig eggs. This enrichment did not simply reflect the tendency of piRNAs to start with U, because it persisted when source sites were compared with other T positions nearby. In human eggs, reads likewise began at source sites 9 times as often as at nearby T positions (Fig. 3a). Moreover, the short RNAs that begin at source sites were far more abundant in human eggs (7,635 reads per million, about half from one sequence that occurs at many genomic positions) than in fetal testis (0.14 per million, or 4 reads; Fig. 3b). These short RNAs remained abundant from the egg to the two-cell embryo and then declined in the morula. Both the 5′ ends and the tissue distribution of these RNAs thus suggest that cluster-matching inserts were copied from the mature piRNAs of eggs.
 
@@ -55,7 +69,7 @@ Egg small RNAs preferentially begin at source sites, the piRNA cluster positions
 - **Method** Reads were assigned to positions by their first 17 nucleotides and summed over source sites. The sums were compared with the mean of five positions on either side and with other T positions within 40–60 nucleotides. Long nontemplated tails (16 or more adenosines) were counted in eggs and two-cell embryos. The odds ratio compared piRNA families with structural RNA and microRNA families, pooled over three abundance bands.
 - **Outputs** Profiles of read 5′ ends for each species and library, source-site reads per million by tissue and stage, and A-tail frequencies by stage.
 
-### Sequences of the lemur Y chromosome, which eggs lack, also contain inserts that match egg piRNA clusters, arguing that copying is not confined to eggs.
+### Block `ev-ychrom`: Sequences of the lemur Y chromosome, which eggs lack, also contain inserts that match egg piRNA clusters, arguing that copying is not confined to eggs.
 
 To examine when in the life cycle copying occurs, inserts were sought on the Y chromosomes of lemurs. Across five genera, the nonrecombining Y carried 17 cluster-matching inserts, most of which were absent from another lemur’s Y, as expected for true insertions (Fig. 4a). Like heritable LINE-1 insertions in mice [5], these inserts could have arisen in male germ cells or in early embryos. Because only males transmit the Y, copying in male germ cells alone should make inserts twice as dense on this chromosome as on autosomes, whereas copying in embryos should make them about equally dense. Young cluster-matching inserts fit the second prediction, with a Y-to-autosome density ratio of 1.01 (95% interval 0.55–1.69; Fig. 4b). Adding old inserts, which decay faster on the Y, lowered the ratio but left it within the range expected for embryonic copying (0.5–1.5; Fig. 4b). Such copying has a precedent in transgenic rodents, where LINE-1 RNA carried over from germ cells can produce insertions, usually not heritable, after fertilization [6]. If the Y-linked inserts arose in embryos, their templates could likewise have been piRNAs carried over from the egg.
 
@@ -70,12 +84,14 @@ Lemur Y chromosomes carry inserts matching egg piRNA clusters, arguing that copy
 - **Method** Inserts were matched to egg piRNA clusters with at most one mismatch and were excluded if their flanks had a filled X-linked or autosomal paralog. Density was calculated per LINE-1 nick motif outside satellites, using mouse lemur reads and one Y per genus, with shared insertions counted in each genus. It was normalized to autosomal windows matched for GC content, with all non-Y contigs standing in for autosomes in ten of the 13 genera. Ratios were assessed with Poisson tests against criteria specified in advance.
 - **Outputs** Y-to-autosome and X-to-autosome density ratios for each insert class, and a list of Y-linked inserts with the state of their orthologous sites.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If LINE-1 has copied mature egg piRNAs back into primate and guinea pig genomes…*
 
 1. **Does 3′-end methylation normally keep piRNAs from being copied into the genome by LINE-1?** A chemical mark known for protecting small RNAs may also protect the genome from them. The inserts end in A-rich tails, and human LINE-1 reverse transcriptase recognizes a poly(A) tract on its template [7], suggesting that the piRNAs were tailed before copying. Methylation should block such tailing, but short piRNAs in human eggs lack 3′-end methylation [3] and may gain adenosines, as microRNAs do in early mouse embryos [8]. An answer could show whether one methyl group helps determine which small RNAs become heritable DNA.
 2. **Do inserts that land antisense in 3′ UTRs bring maternal mRNAs under piRNA control?** Scattered piRNA copies could turn a transposon defense into a regulator of ordinary genes. An antisense insert would give its host mRNA a ready-made target site, perfectly complementary to the original piRNA. In mouse spermatocytes, retrotransposon sequences in 3′ UTRs expose mRNAs to piRNA-guided decay [9], and in human eggs, short piRNAs may silence transposons by cleavage [3]. Because mouse lemurs carry thousands of inserts, many polymorphic, an answer might show that mothers differ in which genes their eggs silence.
+
+### Block `refs`
 
 1. Weber 2006, PLoS Genetics. “Mammalian Small Nucleolar RNAs Are Mobile Genetic Elements.” A survey of mammalian genomes identified snoRNA retroposons starting at the mature snoRNA 5′ end, carrying an A-rich tail and a target-site duplication of about 14 bp, likely L1-mediated. [Link](https://doi.org/10.1371/journal.pgen.0020205)
 2. Law & Burns 2026, Cell Genomics. “Comparative genomics reveals LINE-1 recombination with diverse RNAs.” Comparative genomics across 464 mammalian assemblies identified 21 human tRNA/LINE-1 chimeras, mostly antisense, whose half-length tRNA segments had breakpoints resembling tRNA-half cleavage sites. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174262/)
@@ -87,20 +103,20 @@ Lemur Y chromosomes carry inserts matching egg piRNA clusters, arguing that copy
 8. Yang et al. 2016, Science Advances. “Highly sensitive sequencing reveals dynamic modifications and activities of small RNAs in mouse oocytes and early embryos.” In one- to two-cell mouse embryos, zygotic microRNAs showed a marked increase in the addition of one or several adenosines to their 3′ ends. [Link](https://doi.org/10.1126/sciadv.1501482)
 9. Watanabe et al. 2014, Genome Research. “Retrotransposons and pseudogenes regulate mRNAs and lncRNAs via the piRNA pathway in the germline.” In mouse late spermatocytes, retrotransposon sequences in the 3′ untranslated regions (UTRs) of mRNAs were targeted by piRNAs for degradation. [Link](https://doi.org/10.1101/gr.180802.114)
 
-### Human reference genome
+### Block `dat1`: Human reference genome
 
 GRCh38 human assembly scanned for short inserts
 
 - [GCF_000001405.40](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/)
 
-### Mouse lemur genome
+### Block `dat2`: Mouse lemur genome
 
 Both haplotype assemblies of *Microcebus murinus*
 
 - [GCF_040939455.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040939455.1/)
 - [GCA_040939475.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040939475.2/)
 
-### Lemur Y assemblies
+### Block `dat3`: Lemur Y assemblies
 
 Y chromosome and Y contigs of lemurs including *Varecia rubra* and aye-aye
 
@@ -114,14 +130,14 @@ Y chromosome and Y contigs of lemurs including *Varecia rubra* and aye-aye
 - [CAUYQR010047557.1](https://www.ncbi.nlm.nih.gov/nuccore/CAUYQR010047557.1)
 - [CAUYMP010047996.1](https://www.ncbi.nlm.nih.gov/nuccore/CAUYMP010047996.1)
 
-### Egg small RNA reads
+### Block `dat4`: Egg small RNA reads
 
 Small-RNA reads of macaque, guinea pig, and human eggs, ovaries, and pull-downs
 
 - [GSE200470](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200470)
 - [PRJNA272542](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA272542)
 
-### Embryo and testis reads
+### Block `dat5`: Embryo and testis reads
 
 Human egg, embryo, fetal and postnatal testis, stem-cell-derived germ cell, and *Microcebus* testis small-RNA reads
 
@@ -134,7 +150,7 @@ Human egg, embryo, fetal and postnatal testis, stem-cell-derived germ cell, and 
 - [PRJNA506245](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA506245)
 - [SRR7704801](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7704801)
 
-### Mouse lemur long reads
+### Block `dat6`: Mouse lemur long reads
 
 Long reads of one *Microcebus murinus* used to type insertion alleles
 

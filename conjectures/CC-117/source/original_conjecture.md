@@ -1,20 +1,35 @@
-# CC-117: Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases
+# Original Conjecture CC-117 — Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases
 
-- Official URL: https://conjectures.claude.com/genome-gazing/117
-- Catalog version: 3 (2026-12-17T16:20:04Z)
-- Official content_sha256: 6c8acad32c2af50550ffa087cffd917a6d1c451d5229bef2808ff5fa223d7dd2
+- **Official URL**: https://conjectures.claude.com/c/117
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:04Z
+- **Content SHA-256**: `6c8acad32c2af50550ffa087cffd917a6d1c451d5229bef2808ff5fa223d7dd2`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-residues-chart.svg` | HTTP 200 | 18225 bytes | SHA-256 `1601191850749a85d99d622c3d3d39989447cded1351302091fa4e7434ebb544` | https://conjectures.claude.com/data/c/117/v3/files/1601191850749a85d99d622c3d3d39989447cded1351302091fa4e7434ebb544-18225/figures/ev-residues-chart.svg
+- `figures/ev-joints-chart.svg` | HTTP 200 | 41011 bytes | SHA-256 `4d465c988ebabe268a3c459c7c50dd084960cbb7267ed22dc1e5fdda2360c548` | https://conjectures.claude.com/data/c/117/v3/files/4d465c988ebabe268a3c459c7c50dd084960cbb7267ed22dc1e5fdda2360c548-41011/figures/ev-joints-chart.svg
+- `figure.svg` | HTTP 200 | 225280 bytes | SHA-256 `94e23bc7374e56d9a40d2e0e8cea60f8c60a9fb9cf593574e51a7126116c0e8e` | https://conjectures.claude.com/data/c/117/v3/files/94e23bc7374e56d9a40d2e0e8cea60f8c60a9fb9cf593574e51a7126116c0e8e-225280/figure.svg
+- `figures/ev-ends-chart.svg` | HTTP 200 | 20513 bytes | SHA-256 `ad351f9d7dac32071b7243d13469537fe975a9ce4a5f2fc4a93ab6a94d72a94d` | https://conjectures.claude.com/data/c/117/v3/files/ad351f9d7dac32071b7243d13469537fe975a9ce4a5f2fc4a93ab6a94d72a94d-20513/figures/ev-ends-chart.svg
+- `figures/ev-structure-chart.svg` | HTTP 200 | 359487 bytes | SHA-256 `b89acce56534d8705c01704d19948aadef98672076473472360733eb524c12af` | https://conjectures.claude.com/data/c/117/v3/files/b89acce56534d8705c01704d19948aadef98672076473472360733eb524c12af-359487/figures/ev-structure-chart.svg
+- `share.png` | HTTP 200 | 61784 bytes | SHA-256 `bb9117905788ab0ccc7c361b12075bf07c7a3b2ff6225238b6760b2c0ded66e6` | https://conjectures.claude.com/data/c/117/v3/files/bb9117905788ab0ccc7c361b12075bf07c7a3b2ff6225238b6760b2c0ded66e6-61784/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many fungi carry helicase genes near their chromosome ends, in DNA repeats that can be spread passively by homologous recombination. If the conjecture is correct, the helicase proteins would also contain a domain with the fold of tyrosine recombinases and topoisomerase IB, enzymes that cut and rejoin DNA. If active, this domain would give the repeats a DNA-recombining enzyme alongside their helicase. Some repeats at chromosome ends could therefore move themselves to new sites.
 
+### Block `sum`
+
 The subtelomeric Y′ elements of budding yeast encode a helicase [1] and were proposed to descend from mobile DNA [2]. Similar repeats in molds, classified in *Colletotrichum* as telomere-associated transposable elements [3], encode telomere-linked helicases (TLHs) [4]. A chapter on *Magnaporthe oryzae* suggested that TLH genes are perhaps carried to chromosome ends by some kind of transposon activity [5]. In TLHs, the helicase region is preceded by a partly described domain of unknown function [4][6]. AlphaFold models now show that this TLH domain, which also occurs in long Y′ proteins, resembles tyrosine recombinases, which were the best match among known structures for 32 of 34 models (Fig. 1a, b). These enzymes share five catalytic residues with topoisomerase IB, and the domain usually retains all five (in 551 of 602 domain copies scored in proteins annotated as helicases; Fig. 1c). Across fungal genomes, the domain is encoded mostly near chromosome ends, in repeats that become joined to new DNA in some mushroom lines. Given its predicted structure and conserved residues, the TLH domain may adopt the fold with which tyrosine recombinases and topoisomerase IB cut and rejoin DNA.
+
+### Block `fig`
 
 ![The DNA-cutting fold of tyrosine recombinases and topoisomerase IB stands beside the dashed, predicted fold of a fungal telomere-linked helicase, which has the same five catalytic residues and may join its chromosome-end repeat to new DNA, above bars showing that 32 of 34 models but no controls best match a recombinase and that 551 of 602 copies keep all five residues, although none of 30 models places the tyrosine, with one predicted structure superposed on a solved one.](figure.svg)
 
 Fungal telomere-linked helicases (TLHs) may contain the fold with which tyrosine recombinases and topoisomerase IB cut and rejoin DNA. (a) The TLH domain precedes the helicase region (gray oval) and is encoded in repeats (yellow) mostly near chromosome ends. It is predicted to resemble the catalytic fold (blue) of these DNA-cutting enzymes and usually retains their five catalytic residues. If active, the domain may cut and rejoin DNA, which could explain how the repeats become joined to new DNA in some mushroom lines. Solid strokes mark observations, and dashed strokes mark proposals. (b) A tyrosine recombinase was the best match among known structures for 32 of 34 AlphaFold models of the TLH domain, compared with 0 of 240 control segments from unrelated proteins. In one example, AlphaFold model A0A0C3S111 (orange) superposed on Cre recombinase (gray, PDB 1CRX) shows weak similarity (TM-score 0.51, normalized by the model segment’s 229 residues). (c) Of 602 TLH domain sequences scored, 551 retain all five catalytic residues. However, none of 30 3D models of helicase-bearing proteins confidently places the tyrosine (ringed) at the position of the catalytic tyrosine in Cre recombinase.
 
-### AlphaFold models of the TLH domain resemble the fold shared by tyrosine recombinases and topoisomerase IB.
+### Block `ev-structure`: AlphaFold models of the TLH domain resemble the fold shared by tyrosine recombinases and topoisomerase IB.
 
 In searches of the whole Protein Data Bank (PDB), a tyrosine recombinase was the best match for 32 of 34 models of the TLH domain, but not for any of 240 segments of unrelated proteins (Fig. 1b). Models from molds, basidiomycetes, and yeasts were also aligned directly with structures of recombinases and topoisomerase IB. Against recombinases, selected models reached similarity scores (TM-scores) of 0.45–0.58, compared with at most 0.39 against a panel of unrelated chains. Against topoisomerase IB, the same models had intermediate scores (0.37–0.53). To compare active sites, eight of these models, all from short proteins that lack the helicase, were superposed on Cre recombinase, and in every one, both catalytic arginine positions lay within 2.4 Å of those in Cre (Fig. 2a). The overall resemblance was also seen in 37 longer models, including those of Y′ and other helicases, and all but one of the 37 scored slightly higher against recombinases than against topoisomerase IB. In a separate set of 81 clusters of helicase-bearing models, scores were 0.45–0.58 against recombinases, 0.41–0.53 against topoisomerase IB, and 0.35–0.45 against the best of 1,998 unrelated domains (Fig. 2b), and every cluster scored higher against recombinases than against topoisomerase IB. Together, these comparisons support the shared fold and slightly favor the recombinases as the closer match.
 
@@ -29,7 +44,7 @@ AlphaFold models of the telomere-linked helicase (TLH) domain resemble the fold 
 - **Method** The domain, which Pfam DUF18545 partly covers, was taken from 30 residues before the first catalytic arginine to 30 residues after the tyrosine (45 residues on each side for the 30 models scored for tyrosine placement). Domains were searched against pdb100 with Foldseek and aligned with reference structures by TM-align, with scores normalized by query length. The selected models were the eight short models and three others. A separate analysis, of 81 model clusters, included Ndc10 among the reference structures. The active site was counted as placed if both arginines and the tyrosine lay within 4 Å of those in Cre, with a model confidence (pLDDT) of at least 70. As controls, the same test was applied to AlphaFold DB v6 models of 327 TLH domain proteins, 3,500 Phage_integrase (PF00589) proteins, and 3,041 captain (DUF3435) proteins, comparing models whose catalytic arginines had a pLDDT below 85. Fold and active-site criteria were specified in advance for the eight short models, seven of which were chosen afterward.
 - **Outputs** Best TM-score against each set, search rank, and E-value for each model. Cα distance from the equivalent Cre residue and pLDDT for each catalytic position.
 
-### Sequence alignments identify all five catalytic residues of this fold in most of the TLH domains scored.
+### Block `ev-residues`: Sequence alignments identify all five catalytic residues of this fold in most of the TLH domains scored.
 
 The resemblance to tyrosine recombinases was also detectable by sequence, as a profile of the whole TLH domain family matched these enzymes in two searches of the Pfam database (probability scores of 92.7% and 95.5%). The recombinases share five catalytic residues with topoisomerase IB (two arginines, a lysine, a histidine, and a tyrosine; Fig. 3a), and the corresponding positions of the TLH domain could be scored in 602 domain copies from 586 of 819 clusters of sequences annotated as helicases. Of these copies, 551 (92%) retained all five residues (538 of the 586 clusters; Fig. 3b). A stricter census, which counted unexplained alignment gaps as losses, found all five in 77% of proteins (Fig. 3b). The exceptions include most Tilletiales and some Dothideomycetes (21 of 55 domain copies; 18 of 52 clusters), which have lost the histidine (Fig. 3a). If the domain were decaying, such losses would be widespread. Instead, all five residues ranked in the most conserved tenth of domain positions among diverged mold and basidiomycete proteins. This degree of conservation was rare for random positions with the same amino acids (*P* about 0.001) and argues against decay in these fungi.
 
@@ -44,7 +59,7 @@ Most telomere-linked helicase (TLH) domains scored retain the five catalytic res
 - **Method** Census proteins were identified with HMMER 3.4 (E below 0.00001), using domain profiles seeded by eight proteins, among them A6R331 (TLH), A0A0C3S111 (basidiomycete), and P53819 (Y′), and excluding known recombinase and topoisomerase families. Positions were ranked by Jensen–Shannon divergence, with one protein from each cluster at 60% identity, and compared with 10,000 random draws of five positions. The third profile search used HHalign and Pfam profiles rebuilt by a custom program. The criteria for the ranking and for this search were specified in advance, and the *A. chevalieri* query was chosen post hoc.
 - **Outputs** Amino acids at the five catalytic positions for each protein and cluster. Conservation percentile for each position, and match probability and rank for each Pfam family.
 
-### Fungal genome assemblies show that most genes encoding the TLH domain lie near chromosome ends and point toward them.
+### Block `ev-ends`: Fungal genome assemblies show that most genes encoding the TLH domain lie near chromosome ends and point toward them.
 
 A search of 536 chromosome-level assemblies found 3,509 loci that encode the TLH domain. Of these loci, 2,485 lay within 50 kb of the end of an assembled sequence, compared with 139 expected by chance (Fig. 4a). This bias toward sequence ends extended to loci that also encode a helicase, although it was weaker in the mushroom-forming Agaricomycetes (190 of 375 such loci near ends) and absent from some yeast assemblies. Overall, 91% of the loci near an end pointed outward, toward that end (Fig. 4b). The loci form part of longer repeat units, whose inner (centromere-facing) borders can indicate how the units spread. Exchange by a site-specific recombinase would fix these borders at a short shared site, whereas copying by homologous recombination could scatter them. In one *Aspergillus chevalieri* genome, about half of the units had a sharp border at one of two telomere-like motifs, and a separate count found 20 motif sites joined to 17 different flanking sequences. These varied flanks suggest that homologous recombination, which requires matching sequences, is not the only source of the junctions in this genome.
 
@@ -59,7 +74,7 @@ Most fungal genes encoding the telomere-linked helicase (TLH) domain lie near ch
 - **Method** Loci were counted by their distance from a sequence end and by their orientation. In *A. chevalieri*, gene copies were located with tblastn, and the terminal 100 kb of the 16 chromosome ends, all assembled through to telomere repeats, were compared with blastn. In this genome, a border was defined as the innermost nucleotide of sequence at least 85% identical to another end, and borders within 20 bp were counted as shared. This test and the test across genera were specified in advance. Exploratory analyses identified the two motifs, ACTAGGGTATAG and a CTC[T]GGGTTAGG-like sequence, and aligned 3-kb flanks with blastn.
 - **Outputs** Distance from a sequence end and orientation for each locus. Border position for each chromosome end, and number of distinct flanks for each motif.
 
-### Sequence data from living mushroom lines show that repeats encoding the domain can become joined to new DNA at a fixed border.
+### Block `ev-joints`: Sequence data from living mushroom lines show that repeats encoding the domain can become joined to new DNA at a fixed border.
 
 In *Pleurotus pulmonarius* and *Pisolithus*, the repeat unit starts at a fixed inner border, so reads that span this border reveal whether the unit has been joined to different DNA. PacBio HiFi long reads from one *Pleurotus* strain contained 131 rare junctions at the border, most of them new, compared with 1–6 at control positions inside the unit (Fig. 5a). Almost all junction reads from this strain were nonreciprocal (223, compared with 2 reciprocal reads), which argues against an exchange of chromosome tips. In *Pisolithus*, junction formation was followed through one cross, in which only some siblings inherited a 400-kb chromosome tip that carries the unit. An unlinked copy of the unit formed new junctions in 9 of 11 siblings with this tip, compared with 0 of 9 without it (Fig. 5b). This cosegregation implicates the tip as a whole in forming junctions at a separate locus. The TLH domain, which the unit encodes, may make such junctions by cutting and rejoining DNA at the border (Fig. 1a).
 
@@ -74,12 +89,14 @@ Repeats encoding the telomere-linked helicase (TLH) domain can become joined to 
 - **Method** Junctions in long reads were counted at the inner border of the unit and at control positions inside it, and junction reads were classified as reciprocal or nonreciprocal. The second count used raw reads, and one of its sets of control positions was exploratory. Junction formation was compared with genotype in the *Pleurotus* spore lines and in the 20 *Pisolithus* siblings that carry the unlinked copy. Junctions between tandem units were scored for a fixed DNA end and, in an exploratory analysis, for microhomology.
 - **Outputs** Junction count for each position in the unit, and reciprocity for each junction. Inheritance of the chromosome tip and junction formation at the unlinked copy for each sibling.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If fungal telomere-linked helicases contain the catalytic fold of tyrosine recombinases and topoisomerase IB…*
 
 1. **Do fungal subtelomeric repeats move as single strands, peeled off the chromosome by their own helicase?** Chromosome tips may harbor a distinct kind of transposon, released by one cut. The recombinase-like domain could nick a repeat’s inner border, hold the 3′ end while the helicase unwinds to the telomere, and then attach the freed strand elsewhere. Some plant Helitron transposons also encode a helicase and a DNA-cutting enzyme [7], and a bacterial conjugation protein nicks and unwinds one strand for transfer [8]. Similar one-way transfer might explain why the repeats favor chromosome ends and show nonreciprocal junctions in one *Pleurotus* strain.
 2. **Can the recombinase-like domain heal broken chromosomes by attaching a repeat that already carries a telomere?** Seemingly selfish DNA may persist by rescuing chromosomes that have lost an end. Telomere-associated repeats can heal broken ends [9] in *Drosophila*, and budding yeast lacking telomerase copy Y′ repeats onto short telomeres through sequence pairing [10]. A repeat with its own joining enzyme could cap breaks that lack matching sequence, leaving varied junctions like those in one *Aspergillus* genome. An answer might show that fungi rebuild chromosome ends with a relative of the enzyme that makes hairpin telomeres [11] in the bacterium *Agrobacterium*.
+
+### Block `refs`
 
 1. Yamada et al. 1998, Journal of Biological Chemistry. “Y′-Help1, a DNA Helicase Encoded by the Yeast Subtelomeric Y′ Element, Is Induced in Survivors Defective for Telomerase.” Telomerase-deficient *tlc1* yeast survivors expressed Y’ elements and produced Y'-Help1, a Y'-encoded protein demonstrated to possess DNA helicase activity. [Link](https://doi.org/10.1074/jbc.273.50.33360)
 2. Louis & Haber 1992, Genetics. “The structure and evolution of subtelomeric Y' repeats in *Saccharomyces cerevisiae*.” *Saccharomyces cerevisiae* Y’ repeats carried two ORFs with only RNA-helicase-like homology; the elements’ structure and distribution suggested a mobile-element origin, though they now apparently move by recombination. [Link](https://doi.org/10.1093/genetics/131.3.559)
@@ -93,14 +110,14 @@ Repeats encoding the telomere-linked helicase (TLH) domain can become joined to 
 10. Churikov et al. 2014, PLoS Genetics. “Rad59-Facilitated Acquisition of Y′ Elements by Short Telomeres Delays the Onset of Senescence.” In telomerase-negative yeast, short telomeres paired with internal telomere-like tracts and acquired Y′ elements and terminal repeats by nonreciprocal translocation, which delayed senescence. [Link](https://doi.org/10.1371/journal.pgen.1004736)
 11. Huang et al. 2025, PLoS ONE. “Conversion of a telomere resolvase into a Cre-like site-specific recombinase.” Mutations converted the *Agrobacterium tumefaciens* hairpin telomere resolvase TelA, whose catalytic domain is related to those of tyrosine recombinases and topoisomerase IB, into a site-specific recombinase. [Link](https://doi.org/10.1371/journal.pone.0328478)
 
-### Aspergillus chevalieri M1 genome
+### Block `dat1`: Aspergillus chevalieri M1 genome
 
 Finished *Aspergillus chevalieri* M1 assembly, eight chromosomes with all 16 ends reaching telomere repeats (AP024416-AP024423)
 
 - [GCA_016861735.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016861735.1/)
 - [GCF_016861735.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016861735.1/)
 
-### AlphaFold DB models
+### Block `dat2`: AlphaFold DB models
 
 Predicted structures of mold, basidiomycete, fission-yeast, and Y’ family members
 
@@ -123,7 +140,7 @@ Predicted structures of mold, basidiomycete, fission-yeast, and Y’ family memb
 - [P0CX20](https://www.uniprot.org/uniprotkb/P0CX20)
 - [AF-A6ZPL6-F1](https://alphafold.ebi.ac.uk/entry/A6ZPL6)
 
-### PDB reference chains
+### Block `dat3`: PDB reference chains
 
 Tyrosine recombinase and topoisomerase IB structures used as comparison panels
 
@@ -151,7 +168,7 @@ Tyrosine recombinase and topoisomerase IB structures used as comparison panels
 - [1A41](https://www.rcsb.org/structure/1A41)
 - [3IGC](https://www.rcsb.org/structure/3IGC)
 
-### UniProtKB Y’ proteins
+### Block `dat4`: UniProtKB Y’ proteins
 
 *Saccharomyces cerevisiae* S288C Y’ helicase proteins checked for catalytic residues
 
@@ -166,7 +183,7 @@ Tyrosine recombinase and topoisomerase IB structures used as comparison panels
 - [P40434](https://www.uniprot.org/uniprotkb/P40434)
 - [P40889](https://www.uniprot.org/uniprotkb/P40889)
 
-### Pfam-A families
+### Block `dat5`: Pfam-A families
 
 Protein family profiles for tyrosine recombinases and helicase domains
 
@@ -174,6 +191,6 @@ Protein family profiles for tyrosine recombinases and helicase domains
 - [PF00270](https://www.ebi.ac.uk/interpro/entry/pfam/PF00270/)
 - [PF00271](https://www.ebi.ac.uk/interpro/entry/pfam/PF00271/)
 
-### UniRef100 and NCBI NR
+### Block `dat6`: UniRef100 and NCBI NR
 
 Fungal protein sequences searched for family members and residue counts

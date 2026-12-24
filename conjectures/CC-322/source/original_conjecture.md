@@ -1,20 +1,34 @@
-# CC-322: The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells
+# Original Conjecture CC-322 — The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/322
-- Catalog version: 1 (2026-12-17T16:22:13Z)
-- Official content_sha256: fc2694b5c742bd1142bd4cb3e70e5a39f8d0e1a48045a442bd9bfe3a504af6ff
+- **Official URL**: https://conjectures.claude.com/c/322
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:13Z
+- **Content SHA-256**: `fc2694b5c742bd1142bd4cb3e70e5a39f8d0e1a48045a442bd9bfe3a504af6ff`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-species-chart.svg` | HTTP 200 | 21523 bytes | SHA-256 `436a6e38116f3a22adbb5ed810d77c84ad665a1af3d682e62e7e6ab23c3682cb` | https://conjectures.claude.com/data/c/322/v1/files/436a6e38116f3a22adbb5ed810d77c84ad665a1af3d682e62e7e6ab23c3682cb-21523/figures/ev-species-chart.svg
+- `figures/ev-alleles-chart.svg` | HTTP 200 | 52907 bytes | SHA-256 `843990d6b6f20b50648d2bf548659d34be628af366e5e5510ffe0a3a1d681edf` | https://conjectures.claude.com/data/c/322/v1/files/843990d6b6f20b50648d2bf548659d34be628af366e5e5510ffe0a3a1d681edf-52907/figures/ev-alleles-chart.svg
+- `figures/ev-knockdown-chart.svg` | HTTP 200 | 27327 bytes | SHA-256 `be1b86ea1dbffe19de93caf8954f30560584029fc1d5c837eb8dee388543e59a` | https://conjectures.claude.com/data/c/322/v1/files/be1b86ea1dbffe19de93caf8954f30560584029fc1d5c837eb8dee388543e59a-27327/figures/ev-knockdown-chart.svg
+- `share.png` | HTTP 200 | 32498 bytes | SHA-256 `c6628b8f4bf01ae02686713ebd45e7f55ec053780a57e5601ada806133d5ac1b` | https://conjectures.claude.com/data/c/322/v1/files/c6628b8f4bf01ae02686713ebd45e7f55ec053780a57e5601ada806133d5ac1b-32498/share.png
+- `figure.svg` | HTTP 200 | 46510 bytes | SHA-256 `f6fffd9d6d3b995af3f409d93e15c63e32c38d598322fed2f629e1f9353de301` | https://conjectures.claude.com/data/c/322/v1/files/f6fffd9d6d3b995af3f409d93e15c63e32c38d598322fed2f629e1f9353de301-46510/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Animal mRNAs occasionally carry deletions that conventional splicing does not explain, as though the RNA had been cut and resealed. If the conjecture is correct, MITD1, a protein that binds the membrane-remodeling complex ESCRT-III during cell division, would have a role in cutting mRNA. A single experiment suggests that one class of these deletions may depend on MITD1 in human T24 bladder cancer cells. MITD1 could select the cut sites, either by cleaving the RNA directly or by guiding a nuclease. A protein that helps cells to divide would then also alter their mRNAs.
 
+### Block `sum`
+
 Some mRNA deletions are made by cutting and resealing [1][2], as in the unconventional splicing of *XBP1* [3], but the origin of many others is unclear [4][5]. MITD1 is not known to cut RNA, although its phospholipase D-like domain [6][7] has a proposed catalytic site that resembles one in a predicted bacterial nuclease [8]. RNA-seq data now link MITD1 to a rare class of deletions, termed scars, that share a sequence motif at their inferred cut sites (Fig. 1a). *MITD1* variants were associated with fewer scars in cattle and hens (Fig. 1c), and with fewer deletions in a fly noncoding RNA. More directly, each of three *MITD1* siRNAs reduced scars in one unreplicated experiment with human T24 cells. The knockdown cells had an estimated 8.5–17.5 scars per million reads from a gene panel, compared with 161 with control siRNA and 70 without transfection (Fig. 1b). In T24 cells, scar formation may thus depend on MITD1 (Fig. 1b, c).
+
+### Block `fig`
 
 ![MITD1, a protein of dividing cells, is proposed to select two cuts in an mRNA that is resealed as a scar, and bars show fewer scars in human T24 cells given MITD1 siRNAs and in cattle and hens with MITD1 variants.](figure.svg)
 
 Rare mRNA deletions, termed scars, may depend on the cytokinesis protein MITD1 in human T24 bladder cancer cells. (a) MITD1 may select cut sites. MITD1, or a nuclease it guides, could cut mRNA after G or U and before A or C (the shared motif), and resealing would leave a scar. Less MITD1 would mean fewer cuts. Solid lines mark observations, and dashed lines mark proposed steps. (b) In one unreplicated experiment (one sample per bar), mycoplasma-positive T24 cells treated with *MITD1* siRNAs 1, 2, and 3 had an estimated 15.7, 8.5, and 17.5 scars per million RNA-seq reads from a gene panel. By comparison, cells given control siRNA, which does not target *MITD1*, had 161, and untransfected cells had 70. (c) Bars compare scar rates in carriers of *MITD1* missense variants with rates in noncarriers (set to 1). The rate ratio was 0.67 per Lys247Gln copy in cattle blood, and hens homozygous for Asp213Asn had four- to fivefold fewer scars in gut RNA (shown at 0.25). The hen bars show 349 of 653 hens, omitting heterozygotes.
 
-### In bulk RNA-seq from one experiment in human T24 cells, each of three *MITD1* siRNAs reduced a rare class of mRNA deletions, termed scars.
+### Block `ev-knockdown`: In bulk RNA-seq from one experiment in human T24 cells, each of three *MITD1* siRNAs reduced a rare class of mRNA deletions, termed scars.
 
 Deletions away from splice sites were counted as scars if the inferred cut at each end lay after G or U and before A or C (the scar motif). In T24 bladder cancer cells, a panel of genes yielded an estimated 161 scars per million reads with control siRNA and 70 without transfection. The *MITD1* siRNAs, which left about 20–40% of their target mRNA, reduced the rate to 8.5–17.5 scars per million (Fig. 2a, b). A separate count of exact junctions on 38 mRNAs gave 5–12 scars in each knockdown sample, compared with 75 and 39 in the controls (another program, on about 220 mRNAs, gave 1–2 compared with 20 and 11). This decrease extended to a further 462 genes in the same samples and was larger than in any of 43 other treatment groups. Outside these groups, however, four K562 knockdowns of other genes, which shared one control, left about 10–30% of scars, with little change in *MITD1* mRNA (SRP013565). By contrast, the scar rate rose over 30-fold in K562 cells after CRISPR interference against IST1 and VPS4A, components of the ESCRT machinery with which MITD1 associates. Two controls addressed whether scars are artifacts of template switching during cDNA synthesis. First, spike-in RNAs added to other samples before extraction gave only 28 scar reads, compared with about 23,300 expected from the scar rate in mRNAs. Second, direct RNA sequencing, which bypasses cDNA, still detected scars in K562 cells (388 scars, compared with 111 deletions with a control motif). These controls argue against template switching on intact RNA, and the siRNA results suggest that scar formation in T24 cells depends on MITD1.
 
@@ -29,7 +43,7 @@ In one experiment, each of three *MITD1* siRNAs reduced mRNA deletions termed sc
 - **Method** A custom program searched reads for deletions that lay within one transcript and away from splice sites. Scars had to match the motif and have 0–2 nucleotides of microhomology (0–1 in the deeper CRISPRi, spike-in and direct RNA reads), and rates were compared at a single read length. The five T24 panel rates were estimated with a mixture model that apportioned all junctions with 0–2 shared nucleotides among sequence classes. Counting only junctions with the motif gave 13.9, 7.7, and 12.8 versus 117 and 47 per million (8- to 15-fold and 3- to 6-fold lower). The 462 genes outside the panel were searched with a second program, which excluded junctions found in the genome or in known transcripts. The expected spike-in count for each library was its scar rate in host mRNA multiplied by its number of spike-in read positions. A related motif served as the control motif in direct RNA reads. Predictions for the siRNA and CRISPRi data were specified in advance.
 - **Outputs** Scar sites per million gene-panel reads, with each site counted once per run. Fraction of *MITD1* mRNA left in each sample. Observed and expected scar counts in CRISPRi cells and spike-ins.
 
-### Fly RNA-seq shows that stocks with little *MITD1* mRNA almost entirely lack deletions in one long noncoding RNA, extending the association to whole animals.
+### Block `ev-flies`: Fly RNA-seq shows that stocks with little *MITD1* mRNA almost entirely lack deletions in one long noncoding RNA, extending the association to whole animals.
 
 Several laboratory stocks of *Drosophila* carry a retrotransposon in the first intron of the fly *MITD1* gene (*CG14985*). Homozygotes retain a median of about 9% of the spliced mRNA, so these low-*MITD1* flies allow the effect of MITD1 loss to be tested without siRNAs. The test used the long noncoding RNA *CR34335*, whose deletions lack the mammalian scar motif and were therefore counted regardless of sequence. In flies of other genotypes, 153 of 85,347 *CR34335* reads contained a deletion. At this rate, about 22 of the 12,433 reads from three low-*MITD1* libraries should have contained one, but none did. This deficit recurred in data from a second laboratory, and deletions decreased by a median of about 100-fold across nine projects (range 11-fold to over 600-fold). Low-*MITD1* flies also had at least fourfold fewer circular RNA junctions away from splice sites (canonical back-splices were excluded). At these junctions, an mRNA segment appears to have been cut out and closed into a circle. In a separate set of 197 inbred lines of the *Drosophila* Genetic Reference Panel, differences in the nucleotides flanking these cuts (the cut-site preference) mapped to *MITD1* coding changes, an association that persisted in a blinded check. The fly *MITD1* locus is thus associated with both the frequency of deletions in *CR34335* and the cut-site preference at circular RNA junctions.
 
@@ -40,7 +54,7 @@ Several laboratory stocks of *Drosophila* carry a retrotransposon in the first i
 - **Method** A custom program counted deletion junctions in *CR34335*, and the rate in other flies gave the count expected in stocks with the insertion. In the inbred lines, variation in the fly cut-site motif (U at position −2 from the inferred cut) was mapped against variants called from the same reads, followed by a blinded check of the association.
 - **Outputs** Deletion-containing and total *CR34335* reads in each group of flies. Fraction of *MITD1* mRNA left in stocks with the insertion. Cut-site nucleotides in each inbred line.
 
-### RNA-seq of cattle and hens shows that natural *MITD1* missense alleles are also associated with fewer scars and, in hens, with a shifted cut-site preference.
+### Block `ev-alleles`: RNA-seq of cattle and hens shows that natural *MITD1* missense alleles are also associated with fewer scars and, in hens, with a shifted cut-site preference.
 
 In cattle, the *MITD1* allele Lys247Gln (human numbering) was first associated with fewer scars in 203 cows and was then retested in 127 blood samples from four other studies. In this retest, the scar rate fell by about a third with each copy of the allele (rate ratio 0.67, 95% interval 0.57–0.80; Fig. 3a). This effect was larger than in any of 10,000 permutations and did not extend to control junctions, which are deletions without the scar motif (ratio 1.05). In hens, a blinded genome-wide scan of 393 birds mapped the scar rate to a 24-kb window containing *MITD1* (LOD score 11.6, threshold 7.0). Among 653 hens of the same flock, homozygotes for the *MITD1* allele Asp213Asn had four- to fivefold fewer scars in gut RNA than noncarriers, whereas *MITD1* mRNA and control junctions were unchanged. Hens with this allele also had a larger share of cuts after A instead of the usual G or U, so the decrease was smaller (about threefold) when cuts after any nucleotide were counted. This shift in preference suggests that the MITD1 protein takes part in selecting the cut site (Figs. 1a, 3b).
 
@@ -55,7 +69,7 @@ In cattle, the *MITD1* allele Lys247Gln (human numbering) was first associated w
 - **Method** A custom program counted scars. In cattle, the effect per allele copy was tested against 10,000 permutations within studies. In hens, the scar rate was mapped blind across the genome, with a LOD threshold of 7.0. In an exploratory analysis, the nucleotides on each side of the inferred cuts were tallied by genotype.
 - **Outputs** Scar rate and cut-site nucleotide frequencies for each genotype. Rate ratio per allele copy for cattle scars and control junctions. LOD score for each chicken locus.
 
-### Cross-species RNA-seq and protein alignments further show that, in most amniotes examined, the nucleotide after the cut varies with MITD1 residue 127.
+### Block `ev-species`: Cross-species RNA-seq and protein alignments further show that, in most amniotes examined, the nucleotide after the cut varies with MITD1 residue 127.
 
 The nucleotide after the inferred cut is A or C in human scars but mostly A in mouse scars. Near its putative active site, MITD1 also differs between the two species at one loop and five residues, one of which (residue 127) is histidine in humans and glutamine in mice. Across 21 mammals and birds, species with histidine shared the human preference, and those with glutamine (and chicken, with asparagine) shared the mouse preference, although the preference in cattle was mixed (Fig. 4a). In a separate and mostly blinded analysis, the preference at circular RNA junctions correctly predicted residue 127 in 24 of 25 vertebrates, not counting five that lacked part of the motif. However, related species share many residues by descent, so residue 127 was also compared with 2.57 million positions across the proteomes of 52 amniotes. It ranked first in predicting the preference of each of 33 clades from the other clades (correct for 95% of clades). This score narrowly exceeded the best obtained by chance (92%) in 2,000 random histories, in which switches in preference were placed randomly on the species tree (Fig. 4b). In this set of species, the association is consistent with a role for residue 127 in selecting the nucleotide after the cut.
 
@@ -70,12 +84,14 @@ In most amniotes examined, the nucleotide preferred after the inferred mRNA cut 
 - **Method** The five residues and one loop were specified in advance as candidates, from the human and mouse proteins. A custom program identified cut-site nucleotides, and five of the 21 species were classified post hoc. Each aligned position in the 52 amniotes was scored by leave-one-clade-out prediction and compared with the best positions in 2,000 random histories that had the same number of switches.
 - **Outputs** Preferred nucleotide after the cut and amino acid at position 127 in each species. Fraction of clades predicted by each aligned position. Best score in each random history.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a class of mRNA deletions in human T24 cells depends on MITD1…*
 
 1. **Does MITD1 restrict flaviviruses partly by directing cuts in their RNA?** Many RNA viruses replicate inside membrane compartments, so a defense that cuts RNA at those membranes could reach a sheltered target. Flaviviruses recruit membrane-remodeling ESCRT proteins to their replication sites [9], and human MITD1 inhibits flavivirus replication by sequestering ESCRT-III subunits [10]. The mRNA deletions are proposed to arise at cut sites that MITD1 selects, so its binding to ESCRT-III might bring that activity to viral RNA. An answer could show whether the deletions are by-products of an antiviral defense.
 2. **Are the deletions rare errors of a repair pathway that seamlessly reseals most MITD1-dependent cuts?** If cells routinely mend cut mRNAs, a message’s lifetime depends on repair as well as decay. Deletions record only events that remove sequence, so single MITD1-dependent cuts may be far more common yet leave no trace if resealed. Human cells can repair engineered breaks in transcripts [1] and have two candidate ligases: RTCB reseals *XBP1* mRNA [11], and RLIG1 appears to maintain RNA integrity under oxidative stress [12]. An answer could show how much cutting goes unseen, and which ligase reverses it.
+
+### Block `refs`
 
 1. Nemudraia et al. 2024, Science. “Repair of CRISPR-guided RNA breaks enables site-specific RNA excision in human cells.” Site-specific RNA breaks made by type III CRISPR-Csm complexes were repaired in human cells, yielding programmable deletions in transcripts. [Link](https://doi.org/10.1126/science.adk5518)
 2. Asanović & Martinez 2026, Cell Mol Life Sci. “Enzymology of the metazoan tRNA ligase complex: a lifetime in cycles.” This review of the metazoan tRNA ligase complex described SOS splicing as transposon excision from mRNAs by unknown endonucleases followed by RTCB-mediated ligation into functional transcripts. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13247085/)
@@ -90,19 +106,19 @@ In most amniotes examined, the nucleotide preferred after the inferred mRNA cut 
 11. Moncan et al. 2023, Cellular and Molecular Life Sciences. “Insights into the structure and function of the RNA ligase RtcB.” A review described RTCB as a human RNA ligase whose activity is essential for *XBP1* splicing and for the maturation of specific intron-containing tRNAs. [Link](https://doi.org/10.1007/s00018-023-05001-5)
 12. Schlor et al. 2025, Chemical Science. “Potent inhibitors of the human RNA ligase Rlig1 highlights its role in RNA integrity maintenance under oxidative cellular stress.” Human HEK293 cells deficient in RLIG1, which joins 5′-phosphate to 3′-hydroxyl RNA ends, showed reduced viability and RNA integrity under oxidative stress, suggesting a role in RNA repair. [Link](https://doi.org/10.1039/d4sc06542e)
 
-### T24 siRNA RNA-seq
+### Block `dat1`: T24 siRNA RNA-seq
 
 Human T24 bladder cancer cells with three *MITD1* siRNAs, control siRNA, and untransfected
 
 - [SRP278535](https://www.ncbi.nlm.nih.gov/sra/?term=SRP278535)
 
-### Amniote RNA-seq
+### Block `dat2`: Amniote RNA-seq
 
 Tissues and cell lines of mammals and birds for cut-site nucleotides
 
 - [DRP020215](https://www.ncbi.nlm.nih.gov/sra/?term=DRP020215)
 
-### Amniote genome assemblies
+### Block `dat3`: Amniote genome assemblies
 
 RefSeq and GenBank assemblies, e.g., rhesus, mouse, rat, and bats, for MITD1 residue 127
 
@@ -112,7 +128,7 @@ RefSeq and GenBank assemblies, e.g., rhesus, mouse, rat, and bats, for MITD1 res
 - [GCF_000147115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000147115.1/)
 - [GCA_964194185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964194185.1/)
 
-### Hen RNA-seq
+### Block `dat4`: Hen RNA-seq
 
 Duodenum of Rhode Island Red hens, broiler and Leghorn *Gallus gallus* gut
 
@@ -121,7 +137,7 @@ Duodenum of Rhode Island Red hens, broiler and Leghorn *Gallus gallus* gut
 - [SRP643172](https://www.ncbi.nlm.nih.gov/sra/?term=SRP643172)
 - [SRP692925](https://www.ncbi.nlm.nih.gov/sra/?term=SRP692925)
 
-### Cattle blood RNA-seq
+### Block `dat5`: Cattle blood RNA-seq
 
 Blood of *Bos taurus* from four studies, 127 samples
 
@@ -130,7 +146,7 @@ Blood of *Bos taurus* from four studies, 127 samples
 - [SRP744228](https://www.ncbi.nlm.nih.gov/sra/?term=SRP744228)
 - [SRP694078](https://www.ncbi.nlm.nih.gov/sra/?term=SRP694078)
 
-### Fly RNA-seq
+### Block `dat6`: Fly RNA-seq
 
 *Drosophila melanogaster* stocks with and without an insertion in *MITD1*
 

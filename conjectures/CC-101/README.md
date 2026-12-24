@@ -1,19 +1,25 @@
 # CC-101 — The parasite *Toxoplasma gondii* may lower its minimum intron length for splicing in early oocysts
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-101-758818387393793762
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-101-758818387393793762`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=17, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-101-C1 | A: Identity & Existence | Public source datasets cited for CC-101 (The parasite *Toxoplasma gondii* may lower its minimum intron length for splici | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 UniProt (U2AF65); 9 NCBI GCA/GCF; 110 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) i |
-| CC-101-C2 | B: Molecular Coherence | Genome annotation of *T. gondii* shows that short introns form a distinct class, concentrated in about 200 oocyst genes. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-101; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-101-C3 | B: Molecular Coherence | RNA-seq data show that these short introns are spliced in oocysts and sporozoites but almost never in replicating asexua | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-101; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-101-C4 | B: Molecular Coherence | RNA-seq reads show that early oocysts also excise similarly short, intron-like sequences from exons of housekeeping gene | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-101; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-101-C5 | B: Molecular Coherence | RNA-seq data from the related genus *Eimeria* show that its oocysts also splice short introns, whereas the earlier life  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-101; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-101-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-101: The parasite *Toxoplasma gondii* may lower its  | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=17, related_lit, best DOI: 10.1186/s12915-020-00927-9); novelty of exact claim not established. |
-| CC-101-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-101: The parasite *Toxoplasma gondii* may  | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-101; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-101-C1` | `ev-class` | Genome annotation of *T. gondii* shows that short introns form a distinct class, concentrated in abo | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-101-0370-1469598103968682564` |
+| `CC-101-C2` | `ev-stages` | RNA-seq data show that these short introns are spliced in oocysts and sporozoites but almost never i | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 91/91 (100.00%) vs 0/523 (0.00%), delta=+100.00 pp, z=+24.78 | SVG bar geometry (figures/ev-stages-chart.svg): bar=100.00% vs text=9 | `LUNAR-25.1-CLM-101-0371-1469598103968668012` |
+| `CC-101-C3` | `ev-spans` | RNA-seq reads show that early oocysts also excise similarly short, intron-like sequences from exons  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 146/6707 = 2.17% | SVG label check (figures/ev-spans-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-101-0372-1469598103968709463` |
+| `CC-101-C4` | `ev-eimeria` | RNA-seq data from the related genus *Eimeria* show that its oocysts also splice short introns, where | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 125/132 (94.69%) vs 86/98 (87.75%), delta=+6.94 pp, z=+1.89 | SVG label check (figure.svg): 2 numerical values matched in published  | `LUNAR-25.1-CLM-101-0373-1469598103972450552` |

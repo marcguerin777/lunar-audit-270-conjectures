@@ -1,20 +1,35 @@
-# CC-002: Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides
+# Original Conjecture CC-002 — Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides
 
-- Official URL: https://conjectures.claude.com/genome-gazing/2
-- Catalog version: 7 (2026-12-17T16:18:39Z)
-- Official content_sha256: db197b21dbaa7180277dccd3c210df97dbb44433d1d252114774afc2726a3d92
+- **Official URL**: https://conjectures.claude.com/c/2
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:39Z
+- **Content SHA-256**: `db197b21dbaa7180277dccd3c210df97dbb44433d1d252114774afc2726a3d92`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 51291 bytes | SHA-256 `23b6a9af12ab4855172f88275fe3851a719936c0995d298b36ca99dc4dfb4412` | https://conjectures.claude.com/data/c/2/v7/files/23b6a9af12ab4855172f88275fe3851a719936c0995d298b36ca99dc4dfb4412-51291/figure.svg
+- `figures/ev-paired-chart.svg` | HTTP 200 | 43363 bytes | SHA-256 `8d2d9dd3215f39e29ba8f97dbdaf161b87ecc3beacb9a3fea64cd2d9a12c9b23` | https://conjectures.claude.com/data/c/2/v7/files/8d2d9dd3215f39e29ba8f97dbdaf161b87ecc3beacb9a3fea64cd2d9a12c9b23-43363/figures/ev-paired-chart.svg
+- `figures/ev-transcriptases-chart.svg` | HTTP 200 | 38706 bytes | SHA-256 `9e6bcdcb6f9970c0c32fdc4293c98bdb6bd5f998895336c6f4d766598072c6ac` | https://conjectures.claude.com/data/c/2/v7/files/9e6bcdcb6f9970c0c32fdc4293c98bdb6bd5f998895336c6f4d766598072c6ac-38706/figures/ev-transcriptases-chart.svg
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 45170 bytes | SHA-256 `c3ac4c50796e0cfe16a6d2d3d4e6db49e75eb4ab1c57a9085c32258c23410ca8` | https://conjectures.claude.com/data/c/2/v7/files/c3ac4c50796e0cfe16a6d2d3d4e6db49e75eb4ab1c57a9085c32258c23410ca8-45170/figures/ev-junctions-chart.svg
+- `figures/ev-separate-chart.svg` | HTTP 200 | 47919 bytes | SHA-256 `da910ddf10893f9d8d44d0173b8f27e647eb2e72c4de058298327346adde7972` | https://conjectures.claude.com/data/c/2/v7/files/da910ddf10893f9d8d44d0173b8f27e647eb2e72c4de058298327346adde7972-47919/figures/ev-separate-chart.svg
+- `share.png` | HTTP 200 | 36442 bytes | SHA-256 `dad60e8b63bfbd1c1f735ff02b11dc551dbf6c2ccb4572d0d941f63791ad2535` | https://conjectures.claude.com/data/c/2/v7/files/dad60e8b63bfbd1c1f735ff02b11dc551dbf6c2ccb4572d0d941f63791ad2535-36442/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 An insertion that shifts a gene’s reading frame is normally copied into the mRNA and scrambles the rest of the protein. Some chloroplasts edit their mRNAs, but nearly all known edits are base substitutions, which cannot repair a frameshift. If the conjecture is correct, chloroplasts in certain *Cladophora* green algae and their close relatives would restore the frame by skipping the inserted nucleotides during transcription or by removing them afterward. A gene that looks broken in the genome could therefore still be functional.
 
+### Block `sum`
+
 RNA editing in organelles ranges from base conversion in land plants [1] to the insertion [2] and deletion [3] of nucleotides in slime mold mitochondria. In one dinoflagellate plastid, editing repairs a frameshift by adding two nucleotides that the gene lacks [4]. Public sequencing data from some *Cladophora* species and their relatives now show the opposite pattern, in which chloroplast photosynthesis genes carry short, usually frameshifting insertions that most RNA reads lack (Fig. 1a). In biofilms of unnamed relatives, insertions at 43 sites were present in about 94% of DNA reads but in only 1.5% of RNA reads from the same samples. This difference recurred in separately sampled DNA and RNA from *C. glomerata*, regardless of which of two kinds of reverse transcriptase had copied the RNA (Fig. 1c). In this species and several close relatives, including a marine *Cladophora*, the chloroplast mRNAs themselves may therefore lack the insertions and have intact reading frames (Fig. 1a).
+
+### Block `fig`
 
 ![An insertion copied from a typical gene shifts the reading frame and scrambles the protein, whereas most RNA reads from a Cladophora chloroplast gene lack the insertion, so its mRNA and protein may be intact, and bars show insertions in most DNA reads but few RNA reads, with either of two kinds of reverse transcriptase.](figure.svg)
 
 Chloroplast mRNAs of some *Cladophora* algae and relatives may lack their genes’ frameshifting insertions. (a) A typical insertion (left) is transcribed and scrambles the protein, whereas skipping or removing the insertion (right, where most RNA reads lack it) would restore the reading frame of a photosynthesis protein. Digits mark codon positions, and dashes mark proposed steps and products. (b) At sites selected because RNA lacks the insertions, RNA reads are compared with DNA reads from the same sites (DNA control). Insertions occur in about 94% of DNA reads versus 1.5% of RNA reads from biofilms of *Cladophora* relatives, and in 92% versus 5.3% from a marine relative (9.6% of RNA reads by another counting method). (c) In *C. glomerata*, insertions occur in all 8,515 reads at three of the sites in the separately sampled DNA control, but in only 26 of 1,833 reads from RNA copied by avian retroviral reverse transcriptase and 91 of 10,477 from RNA copied by murine-type enzymes (21 sites each). Reverse-transcription artifacts nevertheless remain possible.
 
-### DNA and RNA sequenced from the same biofilms show that chloroplast genes of *Cladophora* relatives carry short, usually frameshifting insertions that most RNA reads lack.
+### Block `ev-paired`: DNA and RNA sequenced from the same biofilms show that chloroplast genes of *Cladophora* relatives carry short, usually frameshifting insertions that most RNA reads lack.
 
 Public DNA and RNA-seq reads from three biofilms grown in laboratory reactors were compared at 43 sites where the chloroplast genes of unnamed *Cladophora* relatives carry insertions. If ribosomes corrected the resulting frameshifts, as they can in other chloroplasts [5], the insertions would be present in both DNA and RNA. Instead, they were present in about 94% of DNA reads but in only 1.5% of RNA reads from the same samples. Data from a second study gave a similar result at 18 sites in an unnamed marine relative. In this alga, 92% of DNA reads carried the insertions, whereas 94% of RNA reads lacked them (Figs. 1b, 2). In nine paired samples from a third study, all 556 DNA reads at 24 sites carried the insertions, and 97.8% of RNA reads lacked them (Fig. 2). Loss of the inserted nucleotides restores the reading frame in which the genes have evolved as coding sequences. Across variants of 12 genes, dN/dS in this frame was 0.054 (95% interval 0.036–0.083), indicating purifying selection. Together, these results suggest that the frameshifted genes yield in-frame mRNAs.
 
@@ -29,7 +44,7 @@ Chloroplast genes of *Cladophora* relatives carry insertions, usually frameshift
 - **Method** Reactor reads were aligned to 13 contigs assembled from one RNA library and were pooled over the three samples, separately for DNA and RNA. A position was counted as a site if at least 20% of DNA reads had an insertion there and at least 5 DNA and 20 RNA reads covered it. The pooled percentages are approximate, because they come from a read pileup (DNA insertion counts were capped at the estimated coverage of each site), and each read was counted at every site that it spanned. Sequence windows defined from DNA were used for the further reactor samples (38 windows) and for the marine count that gave 79%. The dN/dS ratio was estimated from a comparison of 12 genes across 123 public runs.
 - **Outputs** Numbers and percentages of DNA and RNA reads carrying or lacking the insertions, per site and pooled, and dN/dS in the restored frame.
 
-### Separately sampled DNA and RNA extend the finding to *Cladophora glomerata* and related species, in which most RNA reads also lack the insertions.
+### Block `ev-separate`: Separately sampled DNA and RNA extend the finding to *Cladophora glomerata* and related species, in which most RNA reads also lack the insertions.
 
 Insertions at 21 sites in *C. glomerata* chloroplast genes were missing from 95.5% of RNA-seq reads. Likewise, in an unnamed relative from a bay (the bay species), 96.1% of RNA reads lacked the insertions (Fig. 3a). The pattern recurred in another related alga (order Cladophorales), whose reads were present in an independent study of fern fronds. At 15 sites in this alga, all 45 DNA fragments carried the insertions, whereas 96 of 97 RNA fragments lacked them (Fig. 3a). If such insertion-free RNA came from intact copies of the genes, those copies should appear among the DNA reads. However, in one deep sequencing run of *C. glomerata* DNA, all 8,515 reads at three sites carried the insertions. At the same sites, 5,318 RNA reads from other samples lacked the insertions and only 97 carried them (Fig. 3a). If the RNA came instead from another strain, it would probably also differ from the DNA elsewhere in the gene. Yet one *psbC* mRNA sequence from a wild marine *Cladophora* was identical to the DNA of cultured *C. albida* over 1,335 nucleotides, except that it lacked the two inserted nucleotides (Fig. 3b). Together, these results argue against both an intact copy and another strain as the source of the insertion-free RNA.
 
@@ -44,7 +59,7 @@ Most RNA reads from *Cladophora glomerata* and relatives lack insertions found i
 - **Method** A custom program counted raw reads that exactly matched each site with or without its insertion. Read pairs from the fern fronds were aligned to algal chloroplast contigs assembled from DNA and from RNA, and each pair was counted as one fragment. The bound on intact copies came from 11 sites with 6,000 or more reads each in SRR21279724. The *psbC* library, deposited as a metagenome, was classed as RNA solely because it covers genes but not the spacers between them.
 - **Outputs** DNA and RNA read counts per species and site, and percentages of RNA reads lacking the insertions.
 
-### In RNA-seq libraries made with either of two kinds of retroviral reverse transcriptase, most reads lack the insertions, which makes an artifact of reverse transcription less likely.
+### Block `ev-transcriptases`: In RNA-seq libraries made with either of two kinds of retroviral reverse transcriptase, most reads lack the insertions, which makes an artifact of reverse transcription less likely.
 
 If the inserted nucleotides were chemically modified, reverse transcriptase could skip them and produce insertion-free reads from an mRNA that retains them. Because such skipping could differ between enzymes, public libraries made with two kinds of enzyme were compared at 21 *C. glomerata* sites. With the avian myeloblastosis virus (AMV) enzyme, 1,807 reads lacked the insertions and only 26 carried them. Enzymes of the Moloney murine leukemia virus (M-MLV) type gave a similar result, with 10,386 reads lacking the insertions and only 91 carrying them (Fig. 4a). This pattern held when the count was restricted to six insertions that do not consist of one repeated nucleotide, which argues against a homopolymer artifact. As a second test, reads from several of the algae were examined for mismatches, because modified bases often cause reverse transcriptase to misincorporate nucleotides. Known modified bases in rRNA, which served as a control, were rarely skipped (at most 0.5% of reads) but typically gave mismatches in 18–72% of reads. By contrast, 70 insertion sites in the same libraries gave mismatches in only about 0.14% of reads (Fig. 4b). The insertion sites therefore do not behave like these modified bases.
 
@@ -59,7 +74,7 @@ Two tests make it less likely, though still possible, that reverse transcriptase
 - **Method** The enzyme used for each library was taken from its record or, for AMV and several others, was inferred from the kit manual. Reads were counted by exact matching. To detect enzyme stalling, read ends at each site were compared with positions 2–17 nucleotides away. A library was counted as retaining an insertion if at least half of 30 or more reads carried it while libraries prepared by other methods lacked it in at least 95% of reads. The two signs of an artifact and the test of neighboring insertions, which predicted at least a fourfold difference in retention, were specified in advance, whereas the control regions were post hoc. Nanopore runs were screened with exact 20-mers outside the sites, and 122 runs were then searched for site-spanning sequences.
 - **Outputs** Percentage of reads lacking the insertions for each enzyme, rates of mismatches and skipping at insertion sites and modified rRNA bases, accumulation of read ends at each site, and the number of nanopore RNA runs that covered any site.
 
-### Sequences at the insertion sites fit ordinary transcriptional slippage poorly and leave open other mechanisms of loss, namely skipping by RNA polymerase and deletion editing.
+### Block `ev-junctions`: Sequences at the insertion sites fit ordinary transcriptional slippage poorly and leave open other mechanisms of loss, namely skipping by RNA polymerase and deletion editing.
 
 The insertions could be lost through transcriptional slippage, in which RNA polymerase adds or drops nucleotides at certain sequences [6], such as a run of nine Ts in mungbean *psbF* [7]. In one *Cladophora* relative (the bay species), however, about half of the 34 insertion sites did not lie in a run of even three identical nucleotides (Fig. 5a). A second possibility is that the polymerase skips ahead over each insertion without needing such a run. If the polymerase also slid back occasionally, it would copy some nucleotides twice. Such duplications were rare in RNA reads but were enriched at insertion sites over matched positions (11-fold in the bay species and 19-fold in the reactor biofilms; Fig. 5b). This enrichment argues against ordinary stutter during library preparation as the source of the duplications. Yet they could also reflect a third mechanism, deletion editing, in which the transcript is cleaved and rejoined without the insertion (Fig. 5b). Addition of an A to the cleaved end could mimic a duplication, and chloroplast mRNAs of the related alga *Pithophora* do receive poly(A) additions [8]. Indeed, some apparent duplications can equally be read as the gene sequence plus one A, and three sites had an added A that was not a duplication. The reads therefore do not distinguish skipping from editing.
 
@@ -74,11 +89,13 @@ Chloroplast gene insertions missing from most RNA reads fit ordinary transcripti
 - **Method** At insertion sites and at matched positions, a custom program counted the raw reads that exactly matched each possible duplication of one to four nucleotides. Ratios included a pseudocount of half a read per class, and sites were bootstrapped for 95% intervals, with a minimum lower bound specified in advance. The stricter count used fragments instead of reads and excluded DNA alleles. This count and the pooling across duplication lengths were exploratory.
 - **Outputs** Fold enrichment of duplications over matched positions, and numbers of sites in homopolymers or direct repeats.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If chloroplast mRNAs of some Cladophora algae lack frameshifting insertions present in their genes…*
 
 1. **Are insertion-free mRNAs copied back into chloroplast DNA, erasing insertions from the genes?** An mRNA more intact than its gene could become a template for repairing the genome. Reverse-transcribed mRNAs appear to have replaced some mitochondrial genes [9] in trypanosomatids and may erase RNA editing sites [10] in mitochondria of the plant *Silene*. A chance deletion could remove one *Cladophora* insertion, but the precise loss of several neighbors together would suggest an RNA template. Such losses could show what limits the buildup of insertions and whether dependence on RNA correction is reversible.
+
+### Block `refs`
 
 1. Small et al. 2019, The Plant Journal. “Plant organellar RNA editing: what 30 years of research has revealed.” Land-plant organellar RNA editing consisted of C-to-U base conversions, plus U-to-C in some plants, altering codons and specified by sequence-specific PPR proteins. [Link](https://doi.org/10.1111/tpj.14578)
 2. Byrne et al. 2002, The EMBO Journal. “Editing site recognition and nucleotide insertion are separable processes in *Physarum* mitochondria.” Editing site recognition and nucleotide insertion were shown to be separable processes in *Physarum* mitochondria. [Link](https://doi.org/10.1093/emboj/cdf610)
@@ -91,7 +108,7 @@ Chloroplast gene insertions missing from most RNA reads fit ordinary transcripti
 9. Simpson et al. 2000, Proceedings of the National Academy of Sciences. “Evolution of RNA editing in trypanosome mitochondria.” In trypanosomatid mitochondria, some genes whose transcripts needed extensive editing appeared to have been replaced by cDNA copies of partially edited RNA. [Link](https://doi.org/10.1073/pnas.97.13.6986)
 10. Sloan et al. 2010, Genetics. “Extensive Loss of RNA Editing Sites in Rapidly Evolving Silene Mitochondrial Genomes: Selection vs. Retroprocessing as the Driving Force.” In *Silene* mitochondria, editing sites changed far faster than synonymous sites, possibly through gene conversion with reverse-transcribed mRNA affecting one or two sites at a time. [Link](https://doi.org/10.1534/genetics.110.118000)
 
-### Reactor biofilm DNA, RNA
+### Block `dat1`: Reactor biofilm DNA, RNA
 
 Paired DNA and RNA runs from three laboratory algal-biofilm reactor samples
 
@@ -103,14 +120,14 @@ Paired DNA and RNA runs from three laboratory algal-biofilm reactor samples
 - [SRR37502585](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37502585)
 - [SRR37502586](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37502586)
 
-### C. glomerata river DNA
+### Block `dat2`: C. glomerata river DNA
 
 River-biofilm DNA run of *Cladophora glomerata*
 
 - [SRR21279724](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21279724)
 - [PRJNA872572](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA872572)
 
-### C. glomerata RNA
+### Block `dat3`: C. glomerata RNA
 
 *Cladophora glomerata* RNA runs from freshwater studies (river, stream mesocosm, and lake beach sediment) and the 1KP project
 
@@ -122,7 +139,7 @@ River-biofilm DNA run of *Cladophora glomerata*
 - [PRJEB21674](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB21674)
 - [ERR2041083](https://www.ebi.ac.uk/ena/browser/view/ERR2041083)
 
-### Marine Cladophora reads
+### Block `dat4`: Marine Cladophora reads
 
 DNA and RNA runs containing wild marine *Cladophora* (the RNA runs were deposited as kelp, another brown alga, coral, eelgrass, ascidian, plastic-surface or biofilm samples), including the library containing the 1,335-nucleotide mRNA
 
@@ -137,13 +154,13 @@ DNA and RNA runs containing wild marine *Cladophora* (the RNA runs were deposite
 - [SRR16068811](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16068811)
 - [SRR31646768](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31646768)
 
-### Cultured C. albida DNA
+### Block `dat5`: Cultured C. albida DNA
 
 DNA run of the cultured *Cladophora albida* strain Calb2
 
 - [SRR5500905](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5500905)
 
-### Reverse transcriptase libraries
+### Block `dat6`: Reverse transcriptase libraries
 
 RNA libraries made with AMV and M-MLV-type reverse transcriptases (SRP322938, SRP550201, SRP254590, SRP544838, SRP591657, and SRP170932 hold relatives’ sites only)
 
@@ -161,11 +178,11 @@ RNA libraries made with AMV and M-MLV-type reverse transcriptases (SRP322938, SR
 - [SRP311740](https://www.ncbi.nlm.nih.gov/sra/?term=SRP311740)
 - [SRP170932](https://www.ncbi.nlm.nih.gov/sra/?term=SRP170932)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Sequencing data behind the read counts
+### Block `dat8`: Sequencing data behind the read counts
 
 | Data | Accessions |
 |---|---|

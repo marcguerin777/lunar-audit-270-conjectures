@@ -1,20 +1,35 @@
-# CC-059: Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon
+# Original Conjecture CC-059 — Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon
 
-- Official URL: https://conjectures.claude.com/genome-gazing/59
-- Catalog version: 2 (2026-12-17T16:19:26Z)
-- Official content_sha256: 8d87804a98c298ab7d07c34651cee4b52eb5cf763ae5899ce43e52c8a514b788
+- **Official URL**: https://conjectures.claude.com/c/59
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:19:26Z
+- **Content SHA-256**: `8d87804a98c298ab7d07c34651cee4b52eb5cf763ae5899ce43e52c8a514b788`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 31086 bytes | SHA-256 `0faea5b62d31dfde07bb4436fe0d0e94a2ec778c763976c668e23f35c613bfa6` | https://conjectures.claude.com/data/c/59/v2/files/0faea5b62d31dfde07bb4436fe0d0e94a2ec778c763976c668e23f35c613bfa6-31086/figure.svg
+- `figures/ev-reader-chart.svg` | HTTP 200 | 22903 bytes | SHA-256 `69cad45759a35cc2f7d1770cdc02a75f74414c3031c213a6af94aace54158759` | https://conjectures.claude.com/data/c/59/v2/files/69cad45759a35cc2f7d1770cdc02a75f74414c3031c213a6af94aace54158759-22903/figures/ev-reader-chart.svg
+- `figures/ev-model-chart.svg` | HTTP 200 | 24436 bytes | SHA-256 `77c83617f7f9682204b31fb73c82132d086c058f1342701288982a333b0f9411` | https://conjectures.claude.com/data/c/59/v2/files/77c83617f7f9682204b31fb73c82132d086c058f1342701288982a333b0f9411-24436/figures/ev-model-chart.svg
+- `figures/ev-position-chart.svg` | HTTP 200 | 19836 bytes | SHA-256 `7f9d7b83e2220fa15fa8bc1f115dcc023e7b10860c33e6ae8f864edb91be24d6` | https://conjectures.claude.com/data/c/59/v2/files/7f9d7b83e2220fa15fa8bc1f115dcc023e7b10860c33e6ae8f864edb91be24d6-19836/figures/ev-position-chart.svg
+- `figures/ev-transfer-chart.svg` | HTTP 200 | 21693 bytes | SHA-256 `ab3afe5b3c9a702f0e0ac7d188792dcd37684a8a793155f3c407463c3272c4d6` | https://conjectures.claude.com/data/c/59/v2/files/ab3afe5b3c9a702f0e0ac7d188792dcd37684a8a793155f3c407463c3272c4d6-21693/figures/ev-transfer-chart.svg
+- `share.png` | HTTP 200 | 34434 bytes | SHA-256 `bc13bcaa753d347258080779223ca01d260a2266179bafdafe246285f762655c` | https://conjectures.claude.com/data/c/59/v2/files/bc13bcaa753d347258080779223ca01d260a2266179bafdafe246285f762655c-34434/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Zinc finger proteins and TAL effectors recognize DNA through tandem repeats, each of which specifies part of the target. Such a modular code is not known in homing endonucleases, which spread their genes by cutting alleles that lack them. If the conjecture is correct, some phage proteins that resemble these enzymes would use a loose code in which each repeat specifies one codon of a neighboring gene. The codon could thus be a unit of gene recognition by proteins, as it appears to be for some phage guide RNAs.
 
+### Block `sum`
+
 Many phage nuclease-like proteins contain tandem arrays of 23-residue DUF7487 repeats, whose function is unknown. Other repeat families are known to bind DNA [1][2], and in TAL effectors two residues per repeat specify one base [3]. Phage genomes and metagenomes now reveal a looser correspondence, in which a few residues of successive DUF7487 repeats partly predict successive codons of a neighboring gene (Fig. 1a). Using these residues, a model confidently identified a matching run of codons for 4,060 of 22,173 clusters of similar proteins, compared with 214 when the repeat order was shuffled (Fig. 1b). Among related proteins, repeats and their matched codons also tended to change together. Moreover, when the DUF7487 gene interrupted its neighbor, the repeats loosely matched codons near the insertion junction, where a homing endonuclease would cut. Each repeat may thus recognize one codon through a loose code, by reading either the bases or the encoded amino acid (Fig. 1a).
+
+### Block `fig`
 
 ![TAL effector repeats each point to one base, while phage DUF7487 repeats each point by a dashed arrow to one codon of the neighboring gene, above bars for real against shuffled repeat order and for the insertion site against two controls.](figure.svg)
 
 Tandem DUF7487 repeats of phage nuclease-like proteins may recognize a neighboring gene codon by codon. (a) Each TAL effector repeat specifies one base (solid arrows), whereas each DUF7487 repeat may loosely read one codon’s bases or amino acid (dashed arrows). The DUF7487 gene encodes the protein (upward arrow). Repeat numbers and sizes are illustrative. (b) Codons predicted from the repeats match the neighboring gene for 4,060 of 22,173 clusters of similar proteins, compared with 214 when repeat order is shuffled. (c) When the DUF7487 gene interrupts its neighbor (yellow), repeats loosely match codons near the insertion site, where a homing endonuclease would cut. Bars show how many standard deviations (z) 1,175 real repeat arrays score above shuffled arrays. Arrays match their own insertion sites (z = 4.8) and, more weakly, a downstream control site (2.8), but not control insertion sites from other genes (at most 1.2). Binding and cleavage have not been measured, and the matches could reflect shared descent with the sequences used to train the codon-predicting model.
 
-### Sequences from 22,173 protein clusters show that arrays of DUF7487 repeats match the codons of a neighboring gene far more often than shuffled arrays do.
+### Block `ev-model`: Sequences from 22,173 protein clusters show that arrays of DUF7487 repeats match the codons of a neighboring gene far more often than shuffled arrays do.
 
 A model was trained to predict one codon per repeat, mainly from four of its residues. This four-residue model converts each array into a run of codons, which can be sought in the neighboring gene. Of 22,173 protein clusters outside the training set, 4,060 gave a confident match, compared with 214 with the repeat order shuffled (Fig. 2), and this excess reappeared in newly released metagenomes. However, neither dataset excluded distant relatives of the training proteins, so the matches could merely reflect shared descent, with the model recalling arrays and genes inherited together. Two further lines of evidence bear on this possibility. First, a model retrained without detectable relatives of the matched gene still found matches for 258 of 2,797 arrays, compared with 10 after shuffling (Fig. 2). Second, residues that recognize a sequence should change with it, as they do among MmeI-family nucleases [4][5]. Indeed, when related DUF7487 proteins differed at a repeat’s two main predictive residues, the first two bases of the matched codon were more likely to differ too (odds ratio 2.5). These joint changes recurred in metagenomes not used for training and did not extend to adjacent codons or nine other residues. Together, these results argue against shared descent as the sole explanation.
 
@@ -29,7 +44,7 @@ Arrays of DUF7487 protein repeats match a neighboring gene’s codons far more o
 - **Method** A custom program applied the model unchanged to real and shuffled arrays. To count joint changes, each protein was paired with its nearest relative by the sequence outside the array, and each repeat’s matched codon was located from the other repeats alone. Odds ratios were stratified by divergence. The criteria for the newly released metagenomes and for the two bias checks were specified in advance.
 - **Outputs** Numbers of clusters and arrays with confident matches and percentages of correct amino acid predictions, for real and shuffled arrays, and odds ratios for joint changes.
 
-### In metagenome assemblies, a simpler model extends the match to genes unlike its training genes, but the match is weaker there and its support declines as possible homologs are removed.
+### Block `ev-transfer`: In metagenome assemblies, a simpler model extends the match to genes unlike its training genes, but the match is weaker there and its support declines as possible homologs are removed.
 
 A general code should hold for genes unrelated to those used in training, whereas shared descent should confine matches to related genes. These alternatives were tested with a model that pairs just two residues of each repeat with the first two bases of a codon (Asn with guanine, for example; Fig. 3a). This two-residue model was applied to 1,030 arrays beside unfamiliar genes, which profile searches did not link to the available training genes. Real arrays matched these genes better than shuffled arrays did (z = 3.82, *P* = 0.0002). The margin per array was nevertheless smaller (only 0.42 times as large, 95% interval 0.19–0.78) than for familiar genes, which resemble the training genes (Fig. 3a). The match required the correct reading frame and repeat order, and most controls for base composition did not reproduce it. Arrays still matched when the DUF7487 protein was itself under 40% identical to every training protein (z = 2.40). However, support for the match fell when a strict filter removed possible remote homologs of the training genes (z = 2.02; Fig. 3b). Under the strictest filter, the match was no longer detected (z = 0.69), although this test had little power. Much of this decline reflects smaller samples: fewer gene families alone (184 and 77) would lower z to about 2.6 and 1.7. The margin per array was similar under the strict filter (0.37 times that of familiar genes, 95% interval 0.05–0.82) and uncertain under the strictest (0.19, −0.36 to 0.87). Overall, the match appears to extend beyond close relatives of the training set, but only partly.
 
@@ -44,7 +59,7 @@ DUF7487 repeat arrays appear to partly match unfamiliar genes (neighboring genes
 - **Method** The model uses the third and fifth residues after each repeat’s conserved Gly. These positions, the pairings, the reading frame, the repeat order, and the search window were chosen on the discovery data. A custom program scored arrays of 5–12 repeats against the 450 nucleotides upstream of the DUF7487 gene, relative to 200 shuffles, with significance from sign flips by neighboring-gene family. Five GC-matched sets served as controls for base composition. Unfamiliar genes had at least 100 codons and Pfam or gene-family support but did not give an MMseqs hit (E < 0.001) against two reference sets or the available training genes (all but 305 of the 1,621). The strict filter (433 arrays retained) also removed weaker hits (E < 1) and links through INPHARED, Pfam or gene families, and the strictest (137 arrays) further removed BLASTP hits (E < 1) and BLASTN hits near the gene, with families merged by BLASTP links (352 in the full set). The main test was specified in advance, except for the use of a fixed rather than relearned model, and the filters were post hoc.
 - **Outputs** Score margin over shuffled arrays for each array, z and *P* for each set and control, and the ratio of margins beside unfamiliar and familiar genes with its bootstrap interval.
 
-### In genomes where the DUF7487 gene interrupts its neighbor, the repeats loosely match the codons at the insertion junction.
+### Block `ev-position`: In genomes where the DUF7487 gene interrupts its neighbor, the repeats loosely match the codons at the insertion junction.
 
 In about 1 in 20 genomes with a DUF7487 gene, this gene interrupts a neighbor that remains intact in related genomes. Because homing endonucleases cut near the sites where their genes are inserted [6], the insertion junction marks a candidate recognition site (Fig. 1c). Arrays from three partly overlapping sets of such interruptions were therefore compared with the intact gene under a model pairing two residues per repeat with the first two bases of a codon. In each set, arrays matched the coding strand within about ten codons of the junction (z = 3.5, 5.1, and 8.0 against shuffled arrays, counting each cluster of related interrupted genes once; for DUF7487 proteins with short C-terminal regions alone, 3.8, 6.7, and 9.4; Fig. 4a, b). The match persisted in a model relearned on four residues per repeat, with both the interrupted gene’s family and related DUF7487 proteins withheld from training. As a group, the 1,175 arrays in this test matched their own junctions (z = 4.8) but not those of other genes (z at most 1.2; Fig. 4b). In a separate test, arrays also preferred their own neighboring gene to the same gene beside an unrelated nuclease (121 of 197 families, z = 3.5), although ten families supplied most of this preference. Individual matches are loose, however, since an eight-repeat array matches by chance once every 600–3,000 bases. Indeed, across whole contigs, only 5 of 89 randomly chosen arrays matched best in the expected region just upstream of the DUF7487 gene (compared with 3 with the repeat order reversed). Of 90 arrays selected for a confident match there, 51 matched best in that region (compared with 4), which does not establish a general rule. The match at the junction nevertheless fits a role in homing.
 
@@ -59,7 +74,7 @@ DUF7487 repeats loosely match codons at the insertion junction, where their gene
 - **Method** Junctions were located by alignment to the intact genes of relatives. A custom program scored each intact gene by its log-likelihood under the residue–base pairings, minus the value for shuffled arrays, with related genes grouped. Controls were mock junctions, arrays from other families, and false interruptions. Thresholds for the three sets were specified in advance, but counting each cluster or site once was post hoc. DNA modifications were located from nanopore reads or inferred from peaks of Tn5 insertion.
 - **Outputs** Junction match (z) for each set of carriers, and the position of each array’s best match on its contig.
 
-### In silico swaps of synonymous codons favor a match to amino acids, but occasional matches in noncoding sequence lean toward DNA, leaving open which molecule the repeats read.
+### Block `ev-reader`: In silico swaps of synonymous codons favor a match to amino acids, but occasional matches in noncoding sequence lean toward DNA, leaving open which molecule the repeats read.
 
 A repeat could recognize either the bases of a codon (in DNA or mRNA) or the encoded amino acid (in a peptide). Swapping synonymous codons should weaken a match to bases but preserve a match to amino acids. Because the two-residue model scores just the first two bases of each codon, swaps were confined to Ser, Leu, and Arg, the only amino acids whose codons vary at those positions. The swaps weakened the match for arrays simulated to recognize DNA (z = 3.6 for the loss) but not for real arrays (z = −1.65; Fig. 5a). In further tests, repeats likewise matched the three amino acids regardless of the codon used, which argues against base recognition at these codons, although simulations overstated the power of these tests. Matches were also biased 5- to 13-fold toward the coding strand, favoring peptide or mRNA over double-stranded DNA. However, the four-residue model also found matches where peptide recognition should not produce any, both on the noncoding strand (656 protein clusters, against 159 after shuffling; Fig. 5b) and in noncoding DNA upstream of the DUF7487 gene. These noncoding matches give some support to DNA recognition but are not conclusive.
 
@@ -74,12 +89,14 @@ Two in silico tests leave open which molecule DUF7487 repeats read. (a) Synonymo
 - **Method** Within each search window, the synonymous codons for Ser, Leu, and Arg were permuted 12 times, and a custom program rescored the array with the fixed two-residue model. The loss of match was compared with that in 20 simulations each of DNA and peptide recognition. Further tests compared how closely real and simulated arrays tracked the synonymous codons used in the gene. To test for copying, repeat-coding DNA was aligned (Smith–Waterman) to both strands of the matched window and of four other windows. The copying test and an outline of the swap test were specified in advance, whereas the analysis of Asn by codon class, which included familiar genes, was exploratory.
 - **Outputs** Loss of match after swaps for real and simulated arrays, numbers of noncoding-strand matches, residue enrichment by codon class, and alignment scores per window.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If phage nuclease-like proteins use DUF7487 repeats to recognize a neighboring gene codon by codon…*
 
 1. **Do shared protein motifs, such as the ATP-binding P-loop, let DUF7487 genes jump between gene families?** Reading codons could let a selfish element reach new genes without changing its specificity. Some mobile elements favor functional motifs: the phage T4 endonuclease I-TevI recognizes DNA encoding active-site residues [7], and mycobacteriophage inteins, though mostly in phage-specific genes, occupy motifs shared with bacteria [8]. Any repeat array matching a P-loop could already fit many genes, so related DUF7487 proteins with different neighbors may match the same motif. An answer might explain why these arrays lie beside hundreds of gene families.
 2. **Does codon recognition let one nuclease spread among closely related phages but disable distant ones?** A selfish gene might determine whether coinfecting viruses exchange DNA or block each other’s reproduction. Homing endonucleases can cause either outcome: SegF of phage T4 spreads its gene as its cuts are repaired [9], whereas gp210 of phage ΦPA3 stops a rival from assembling progeny [10]. DUF7487 repeats may be insensitive to silent mutations, so a distant phage could remain a target yet differ too much for repair by recombination. An answer could show whether these proteins help keep phage species apart.
+
+### Block `refs`
 
 1. Hu et al. 2024, Nucleic Acids Research. “Systematic discovery of DNA-binding tandem repeat proteins.” A language-model-guided screen of 100 predicted tandem repeat proteins identified 11 novel DNA-binding repeat proteins, six binding DNA sequence-specifically, including STAR, MOON, and pTERF families. [Link](https://doi.org/10.1093/nar/gkae710)
 2. Yu et al. 2016, Nucleic Acids Research. “Structures of an all-α protein running along the DNA major groove.” Structures of silkworm STPR, four tandem 23-residue repeats, showed each repeat covering four base pairs of the DNA major groove, read mainly by shape. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4856987/)
@@ -92,32 +109,32 @@ Two in silico tests leave open which molecule DUF7487 repeats read. (a) Synonymo
 9. Belle et al. 2002, Genes & Development. “Intronless homing: site-specific endonuclease SegF of bacteriophage T4 mediates localized marker exclusion analogous to homing endonucleases of group I introns.” SegF of phage T4 preferentially cleaved gene *56* of the related phage T2, and repair of the break made T4 genes *56* and *segF* predominate among the progeny. [Link](https://doi.org/10.1101/gad.960302)
 10. Birkholz et al. 2024, Science. “An intron endonuclease facilitates interference competition between coinfecting viruses.” The homing endonuclease gp210 of phage ΦPA3 targeted a specific sequence in the coinfecting phage ΦKZ and prevented assembly of ΦKZ progeny. [Link](https://doi.org/10.1126/science.adl1356)
 
-### ENA metagenome assemblies
+### Block `dat1`: ENA metagenome assemblies
 
 Public assemblies holding DUF7487 nuclease loci scored against neighboring genes
 
 - [ERZ27252065](https://www.ebi.ac.uk/ena/browser/view/ERZ27252065)
 
-### Logan SRA contigs
+### Block `dat2`: Logan SRA contigs
 
 Contigs assembled from public sequencing runs, a source of scored phage nuclease loci
 
-### GenBank/RefSeq assemblies
+### Block `dat3`: GenBank/RefSeq assemblies
 
 Public genome assemblies with DUF7487 loci, including a *Paenibacillus polymyxa* carrier
 
 - [GCA_034321965.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_034321965.1/)
 
-### Pfam DUF7487 family
+### Block `dat4`: Pfam DUF7487 family
 
 Protein family of the 23-residue repeats; Pfam-A profiles used to type neighboring genes
 
 - [PF24308](https://www.ebi.ac.uk/interpro/entry/pfam/PF24308/)
 
-### INPHARED phage genomes
+### Block `dat5`: INPHARED phage genomes
 
 GenBank phage genomes used to exclude relatives of the training genes
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

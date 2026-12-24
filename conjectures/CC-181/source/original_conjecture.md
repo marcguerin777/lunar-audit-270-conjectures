@@ -1,20 +1,34 @@
-# CC-181: A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence
+# Original Conjecture CC-181 — A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence
 
-- Official URL: https://conjectures.claude.com/genome-gazing/181
-- Catalog version: 1 (2026-12-17T16:20:47Z)
-- Official content_sha256: f598711d5557fb25c3b59c0a53e73dc6a145ddc5113ab08a5a9a2c3f845d54c8
+- **Official URL**: https://conjectures.claude.com/c/181
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:47Z
+- **Content SHA-256**: `f598711d5557fb25c3b59c0a53e73dc6a145ddc5113ab08a5a9a2c3f845d54c8`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-match-chart.svg` | HTTP 200 | 24787 bytes | SHA-256 `2bb5a756b06a35e109909e0b5ade3bc3dcb61f7ee5ee8420bbfc430894c6e459` | https://conjectures.claude.com/data/c/181/v1/files/2bb5a756b06a35e109909e0b5ade3bc3dcb61f7ee5ee8420bbfc430894c6e459-24787/figures/ev-match-chart.svg
+- `figure.svg` | HTTP 200 | 32439 bytes | SHA-256 `4e959e68a8e2f17e9155c06360d0384a073df82e328a4064b096f909271b8a41` | https://conjectures.claude.com/data/c/181/v1/files/4e959e68a8e2f17e9155c06360d0384a073df82e328a4064b096f909271b8a41-32439/figure.svg
+- `share.png` | HTTP 200 | 54615 bytes | SHA-256 `c5e468dfbc76e69b0f8edb818d8742aac11b12a46b5f79175e4dd6c82ff8e7de` | https://conjectures.claude.com/data/c/181/v1/files/c5e468dfbc76e69b0f8edb818d8742aac11b12a46b5f79175e4dd6c82ff8e7de-54615/share.png
+- `figures/ev-cooccur-chart.svg` | HTTP 200 | 28875 bytes | SHA-256 `ed2f3c23db3e77c8f8592695ee49dab58086dfa84ef5490b69272e65add01c3d` | https://conjectures.claude.com/data/c/181/v1/files/ed2f3c23db3e77c8f8592695ee49dab58086dfa84ef5490b69272e65add01c3d-28875/figures/ev-cooccur-chart.svg
+- `figures/ev-genome-chart.svg` | HTTP 200 | 19996 bytes | SHA-256 `f36fd713219dfcb6f4406863ab73cee5662da29bc12a96905a4026b1fb56f7ed` | https://conjectures.claude.com/data/c/181/v1/files/f36fd713219dfcb6f4406863ab73cee5662da29bc12a96905a4026b1fb56f7ed-19996/figures/ev-genome-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Mitochondria and plastids descend from bacteria that became organelles by importing host proteins marked with a dedicated targeting sequence. Among more recent bacterial endosymbionts, certain cyanobacteria are known to receive proteins marked in this way. If the conjecture is correct, a marine ciliate would use such a sequence to send hundreds of proteins into an aerobic bacterium from another phylum, replacing enzymes that the bacterium has lost. A cell that already has mitochondria could thus gain another aerobic organelle.
 
+### Block `sum`
+
 Bacterial endosymbionts of ciliates [1][2] and other eukaryotes can lose much of their genome, and some receive proteins from their hosts [3][4][5][6]. Host proteins have been proposed to replace lost enzymes [2][7], including aminoacyl-tRNA synthetases [8][9] and DNA ligase [10]. One Black Sea metagenome now reveals an aerobic bacterium that lacks DNA ligase and eight synthetases. The same sample contains a ciliate in which about 570 genes encode a shared N-terminal sequence, termed the tag. This tag marks ciliate copies of the ligase and of seven of the missing synthetases, whereas ciliate copies of the synthetases that the bacterium retains are untagged wherever they could be examined. Wider marine surveys detect the bacterium far more often where the tag is present, and metatranscriptomes show that tagged genes are transcribed. The ciliate may thus have turned this bacterium into an organelle, using the tag as a targeting sequence to supply missing enzymes (Fig. 1a).
+
+### Block `fig`
 
 ![Inside a marine ciliate, a targeting sequence takes a protein into the mitochondrion, while dashed arrows take tagged DNA ligase and tRNA synthetases to matching empty places in a bacterium that lacks them, and bars show tagged copies for 7 of 8 missing against 0 of 12 retained synthetases and the bacterium in 56 of 95 sequencing runs with the tag against 32 of 1,052 without it.](figure.svg)
 
 A marine ciliate may supply enzymes that an aerobic bacterium, a possible organelle, lacks. (a) About 570 ciliate genes, including those for DNA ligase and seven tRNA synthetases, encode a shared N-terminal sequence, the tag (orange). The tag may direct protein import (colored arrows) into the bacterium, as targeting sequences direct proteins into mitochondria, although the bacterium has not been seen inside the ciliate. Solid outlines mark observed or known features, and dashed outlines mark proposed or missing ones. (b) Tagged ciliate copies were found for 7 of the 8 tRNA synthetases that the bacterium lacks but for none of the 12 that it retains (control). The ciliate copy’s N terminus could be examined for only 5 of these 12. (c) The bacterium was detected in 56 of 95 marine DNA sequencing runs with the tag, a marker of the ciliate, and in 32 of 1,052 runs without the tag (control).
 
-### A Black Sea metagenome reveals an aerobic bacterium whose nearly complete genome assembly lacks DNA ligase and eight tRNA synthetases.
+### Block `ev-genome`: A Black Sea metagenome reveals an aerobic bacterium whose nearly complete genome assembly lacks DNA ligase and eight tRNA synthetases.
 
 Metagenomic assembly recovered the genome of an unnamed, wall-less bacterium (order Opitutales, phylum Verrucomicrobiota), and raw reads joined its contigs into one circle of about 394 kb. This small genome encodes an aerobic respiratory chain but only 12 of the 20 tRNA synthetases (Fig. 2a), even though it still encodes the tRNAs that six of the missing synthetases would charge. To test whether the genes for these six enzymes and DNA ligase had simply been left out of the assembly, all seven were sought in the rest of the metagenome. They were found neither in unbinned contigs nor by a scan of the raw reads, although this scan did recover 9 of the 12 retained synthetases (Fig. 2b). A separate search, calibrated by classifying test sequences from retained genes, should have detected nearly all of the seven genes had they been present, but it detected none (Fig. 2b). Their absence is therefore better explained by gene loss than by incomplete assembly.
 
@@ -29,7 +43,7 @@ Gene loss explains a Black Sea bacterium’s missing enzymes better than incompl
 - **Method** Raw reads were used to join the contigs into a circular map, and the assembly was searched for tRNA synthetase and DNA ligase genes. With homologous proteins as queries, a custom program scanned the raw reads for the ligase, six missing synthetases (AspRS, GlyRS, LeuRS, PheRS, ThrRS, and TyrRS), and the 12 retained synthetases. For the separate search, the expected number of detections (6.8 of 7 genes) was calculated from the rate at which test proteins derived from retained genes passed the final classification step (they were not added to the metagenome). At the Arctic station (runs SRR24079692 and SRR24078311), genes adjoining the bacterial genome were sought in read pairs with one read aligned to it, and retained genes removed from the reference in turn served as controls.
 - **Outputs** Missing and retained genes, and expected and observed detections of the seven genes sought.
 
-### In the same metagenome, a ciliate encodes copies of the missing ligase and seven of the missing synthetases, each marked by a shared N-terminal tag.
+### Block `ev-match`: In the same metagenome, a ciliate encodes copies of the missing ligase and seven of the missing synthetases, each marked by a shared N-terminal tag.
 
 About 570 genes of one uncultured Black Sea ciliate (class Phyllopharyngea) encode the same N-terminal sequence, which five related ciliates lack. This sequence, the tag, is more than 100 residues long, with a predicted signal peptide followed by a positively charged region. The tag marks copies of DNA ligase and of 7 of the 8 tRNA synthetases that the co-occurring bacterium lacks, but no tagged copy was found for any of the 12 that it retains (Figs. 1b, 3a). This difference persisted when the retained synthetases were restricted to the five for which the ciliate copy’s N terminus was recovered (*P* = 0.005). The eighth missing synthetase, that for glutamine (GlnRS), could be bypassed by three proteins that the bacterium still encodes (GluRS, GatA, and GatB). The tagged ligase and synthetases all group with ciliate proteins in gene trees, and at least four of them are extra copies of enzymes that the ciliate also encodes without the tag. More broadly, tagged copies were found for 61 of 239 Pfam protein families that the bacterium lacks, compared with only 15 of 160 that it retains (Fig. 3b), a bias toward missing functions that recurred in a second set of families. Together, these results suggest that tagged ciliate proteins could supply functions missing from the bacterium.
 
@@ -44,7 +58,7 @@ A ciliate encodes copies of enzymes that a co-occurring bacterium lacks, and the
 - **Method** A profile HMM detected the tags, and a classifier trained on *Euplotes* predicted signal peptides. Raw reads were used to confirm tag–enzyme junctions and to search for tags on retained synthetases. Tagged and untagged genes were assigned to one ciliate lineage by their shared telomere repeat and variant genetic code (UAG encodes leucine), a code also inferred for three uncultured ciliates of this class [12]. Extra or signal-bearing copies of the ligase and six of the tagged synthetases (all except AsnRS) were predicted in advance, but three gene sets were searched, so the prediction was not a single blind test. A one-sided Fisher exact test compared missing with retained synthetases, and a small genome was counted as fitting the tagged families at p < 0.01.
 - **Outputs** The presence of a tagged copy for DNA ligase and each synthetase, and the fraction of missing and retained families with a tagged copy in each Pfam set.
 
-### DNA sequencing runs and marker-gene surveys from several seas detect the bacterium far more often where the ciliate or its tag is present.
+### Block `ev-cooccur`: DNA sequencing runs and marker-gene surveys from several seas detect the bacterium far more often where the ciliate or its tag is present.
 
 To test whether the bacterium accompanies the ciliate, assembled DNA sequencing runs from 13 studies were searched for both organisms, with the N-terminal tag as a marker of the ciliate. The bacterium was detected in 56 of 95 tag-positive runs but in only 32 of 1,052 tag-negative runs (Figs. 1c, 4). Although tag-positive runs had been sequenced more deeply, this association persisted in two analyses stratified by study and sequencing depth. One applied a stricter detection rule, and the other found a weaker association in raw reads drawn almost entirely from the same studies. Marker-gene surveys, which detect the ciliate without relying on the tag, showed the same pattern. Along the North American west coast, the bacterium was found in 17 of 53 samples with the ciliate but not in any of the 59 without it (Fig. 4). Likewise, off Sweden, the ciliate was found in all 8 samples with the bacterium but in only 5 of the 203 without it (Fig. 4), and then at low levels (the 8 samples come from six days in 2016, at three stations). The two organisms therefore tend to occur in the same waters.
 
@@ -59,7 +73,7 @@ The bacterium and the ciliate tend to occur in the same waters. In marine DNA se
 - **Method** A custom program scored public assemblies by exact sequence matching, and traces below a preset detection threshold were counted separately. The raw-read analysis used different markers, with exploratory thresholds. Mantel–Haenszel odds ratios were stratified by study and sequencing depth, and marker-gene surveys were searched as raw reads. The ciliate’s putative mitochondrial genome was identified to class level (Phyllopharyngea) by a phylogeny of eight proteins. The stricter detection rule was exploratory, and the ribosomal DNA comparison was exploratory.
 - **Outputs** A call of detected, trace or not detected for each run, joint presence in each marker-gene sample, and bacterial genomes per ciliate chromosome copy at each site.
 
-### Metatranscriptomes from Helgoland plankton tanks and Monterey Bay further show that the ciliate transcribes tagged genes in waters that also contain the bacterium.
+### Block `ev-rna`: Metatranscriptomes from Helgoland plankton tanks and Monterey Bay further show that the ciliate transcribes tagged genes in waters that also contain the bacterium.
 
 The ciliate, its tagged transcripts, and the bacterium were sought in raw RNA reads from 43 samples of Helgoland plankton kept in tanks. All 10 samples rich in the ciliate contained both tagged transcripts and the bacterium, whereas the other 33 contained at most traces of the bacterium. Tagged genes were also transcribed in open water, as shown by two ciliate mRNAs from Monterey Bay that encode the tag. Both organisms occurred in this bay, where the ciliate was found in assembled RNA from 51 of 83 samples and the bacterium in 16S reads from 25 of 84. In North Sea RNA, the most highly expressed tagged gene was predicted to encode a selenoprotein. Like most of its order, the bacterium lacks the genes needed to use selenocysteine, so the tag would again mark a protein that the bacterium could not make.
 
@@ -70,12 +84,14 @@ The ciliate, its tagged transcripts, and the bacterium were sought in raw RNA re
 - **Method** A custom program matched the tank reads and Monterey Bay contigs to ciliate, tag, and bacterial sequences, and tank samples rich in the ciliate were compared with the rest. The 60% expectation for Arctic samples was set in advance. Tagged genes were ranked by expression in North Sea RNA. The selenoprotein was inferred from a predicted selenocysteine insertion hairpin in 26 tagged genes of its family, and genes for using selenocysteine were sought in 96% of the bacterial genome.
 - **Outputs** Presence of the ciliate, the bacterium, and tagged transcripts in each sample, and the relative expression of each tagged gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a ciliate has turned a bacterium into an organelle that imports tagged host proteins…*
 
 1. **Did the ciliate’s programmed genome rearrangements spread one targeting sequence across hundreds of genes?** How hundreds of unrelated proteins acquire the same delivery address is a basic puzzle of organelle origins. Many ciliates assemble working genes by rearranging pieces of germline DNA, and in *Oxytricha* one piece can serve multiple genes [13]. Such alternative assembly also diversifies β-tubulin genes [14] in *Chilodonella*, from the same class as the Black Sea ciliate, so the tag may have reached about 570 genes as a reusable piece. The tag’s history could show whether some genome architectures make organelles easier to acquire.
 2. **Have the bacterium’s tRNAs adapted to the ciliate’s nonmitochondrial synthetases, or have the synthetases adapted to the tRNAs?** In a new organelle, host and bacterial molecules must cooperate after billions of years apart. Human and *Bacillus* tryptophanyl-tRNA synthetases rely on species-specific tRNA features [15], yet imported ciliate synthetases would encounter the Black Sea bacterium’s tRNAs for six other amino acids. Three tagged synthetases are of the mitochondrial type, but for the rest, the tRNAs may have gained host-like features, or the enzymes may have specialized, much as a human mitochondrial synthetase evolved to recognize divergent tRNAs [16]. An answer could reveal whose recognition rules prevail as an organelle forms.
+
+### Block `refs`
 
 1. Graf et al. 2021, Nature. “Anaerobic endosymbiont generates energy for ciliate host by denitrification.” *Candidatus* Azoamicus ciliaticola, a 0.29-Mb obligate ciliate endosymbiont genome, retained an electron transport chain and denitrification pathway, apparently supplying ATP to its anaerobic host. [Link](https://doi.org/10.1038/s41586-021-03297-6)
 2. Serra et al. 2020, Scientific Reports. “Morphology, ultrastructure, genomics, and phylogeny of Euplotes vanleeuwenhoeki sp. nov. and its ultra-reduced endosymbiont “Candidatus Pinguicoccus supinus” sp. nov.” The about 163 kbp genome of the *Euplotes vanleeuwenhoeki* endosymbiont lacked any DNA polymerase catalytic subunit, suggesting reliance on host proteins for genome replication. [Link](https://doi.org/10.1038/s41598-020-76348-z)
@@ -94,22 +110,22 @@ The ciliate, its tagged transcripts, and the bacterium were sought in raw RNA re
 15. Xu 2001, Nucleic Acids Research. “Species-specific differences in the operational RNA code for aminoacylation of tRNATrp.” Recognition elements in human and *Bacillus subtilis* tryptophan tRNAs contributed to species-specific charging, and sequence comparisons suggested that the synthetases and their tRNAs may have coadapted. [Link](https://doi.org/10.1093/nar/29.20.4125)
 16. Kuhle et al. 2023, Nature Communications. “Structural basis for a degenerate tRNA identity code and the evolution of bimodal specificity in human mitochondrial tRNA recognition.” Structural and functional comparisons showed that human mitochondrial seryl-tRNA synthetase had evolved to recognize two highly divergent tRNAs by features specific to each. [Link](https://doi.org/10.1038/s41467-023-40354-2)
 
-### SRA marine DNA runs
+### Block `dat1`: SRA marine DNA runs
 
 1,147 DNA runs from 13 studies (87 of the runs are sea ice, melt-pond, snow or sediment samples, all without tag or bacterium), scanned for the bacterium and the ciliate tag (PRJNA681031, PRJNA1233437, PRJEB14154, PRJEB9691, PRJEB9740, PRJNA776392, PRJNA950101, PRJEB33354, PRJEB76940, PRJNA649215, PRJNA833115, PRJNA846736, PRJNA853328; PRJEB76940 and PRJNA649215 both hold a 2013 Black Sea series of 15 depths from 50 to 2,000 m, at about 110 and 1.4 Gb per run). The ciliate’s chromosomes and the bacterial genome come from one Black Sea metagenome: assembly ERZ24794637 of run ERR13319359 (study PRJEB76940, European Nucleotide Archive)
 
-### Pfam protein families
+### Block `dat2`: Pfam protein families
 
 Protein families used to compare tagged copies for missing and retained bacterial genes
 
-### Swedish monitoring marker-gene reads
+### Block `dat3`: Swedish monitoring marker-gene reads
 
 211 Swedish coastal station samples, 2015–2017
 
-### North American west coast samples
+### Block `dat4`: North American west coast samples
 
 112 paired samples from northern California to British Columbia, and Monterey Bay RNA, April 2021
 
-### Helgoland plankton tank RNA
+### Block `dat5`: Helgoland plankton tank RNA
 
 43 tank samples from one Helgoland haul, read as raw RNA

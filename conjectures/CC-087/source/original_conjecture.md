@@ -1,20 +1,33 @@
-# CC-087: An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas
+# Original Conjecture CC-087 — An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas
 
-- Official URL: https://conjectures.claude.com/genome-gazing/87
-- Catalog version: 2 (2026-12-17T16:19:43Z)
-- Official content_sha256: 32776d8d3a95b9f39299cc5739c8fb4fd5eb0f43d11cad0b8d245b3587fec962
+- **Official URL**: https://conjectures.claude.com/c/87
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:19:43Z
+- **Content SHA-256**: `32776d8d3a95b9f39299cc5739c8fb4fd5eb0f43d11cad0b8d245b3587fec962`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 46716 bytes | SHA-256 `4a0168e6932ee20843c8beb710b2979f491b33dafd6594c56e099f1a8e5097da` | https://conjectures.claude.com/data/c/87/v2/files/4a0168e6932ee20843c8beb710b2979f491b33dafd6594c56e099f1a8e5097da-46716/share.png
+- `figures/ev-copyback-chart.svg` | HTTP 200 | 18462 bytes | SHA-256 `ac8530ae750a5b853740a46c6296784d3b6146d706639a67fb1e18e5b7ac9cdd` | https://conjectures.claude.com/data/c/87/v2/files/ac8530ae750a5b853740a46c6296784d3b6146d706639a67fb1e18e5b7ac9cdd-18462/figures/ev-copyback-chart.svg
+- `figures/ev-motif-chart.svg` | HTTP 200 | 18840 bytes | SHA-256 `cbd7b209e5e46db91918a6632a6956395954e1e2e60e66d991f438f5acdc6cb9` | https://conjectures.claude.com/data/c/87/v2/files/cbd7b209e5e46db91918a6632a6956395954e1e2e60e66d991f438f5acdc6cb9-18840/figures/ev-motif-chart.svg
+- `figure.svg` | HTTP 200 | 90851 bytes | SHA-256 `d12f950a2835b921c6d7d9f0aed3a22129f01a9ff184af825b1da7b82a1c9c28` | https://conjectures.claude.com/data/c/87/v2/files/d12f950a2835b921c6d7d9f0aed3a22129f01a9ff184af825b1da7b82a1c9c28-90851/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Plants edit their mitochondrial RNA with nuclear-encoded enzymes, each of which recognizes a short sequence and converts a nearby cytosine to uracil. These enzymes are thought to act only on RNA. If the conjecture is correct, one such enzyme in abaca (the fiber banana) and its close relatives would also have altered mitochondrial DNA, leaving inherited cytosine-to-thymine mutations at sites that resemble its RNA targets. A nuclear gene would thus specify where an organelle genome mutates.
 
+### Block `sum`
+
 Plant RNA-editing enzymes, or editors, recognize their targets through arrays of pentatricopeptide repeats (PPRs). Designed PPR proteins can recognize single-stranded DNA in the same way [1], raising the possibility that editors have collateral effects on the genome [2]. A comparison of banana mitochondrial genomes now shows that abaca and its relatives (*Musa* section Callimusa) have accumulated hundreds more C-to-T changes than expected at sites that nearly match one 14-nucleotide motif (Fig. 1a). In abaca mitochondrial DNA that was not used to derive the motif, one test found changes at 79 of the 120 best matches, compared with 5 expected (Fig. 1b). Nuclear DNA, by contrast, did not show an excess. The motif itself resembles the four known RNA targets of the *Arabidopsis* mitochondrial editor MEF100 [3], which has an ortholog in these bananas. An RNA editor may thus have directed these inherited DNA mutations, with MEF100 as the leading candidate.
+
+### Block `fig`
 
 ![The editor MEF100 turns C into U in Arabidopsis mitochondrial RNA, and an editor is proposed (dashed) to act at a similar motif in abaca mitochondrial DNA, where C became an inherited T, above bars showing excess changes in mitochondrial but not nuclear DNA and a ranking that puts all four MEF100 targets in the top five of 592 edited sites.](figure.svg)
 
 An RNA-editing enzyme (editor) may have directed inherited mutations in abaca mitochondrial DNA. Dashes mark proposed steps or expected counts. (a) The *Arabidopsis* editor MEF100 converts C to U in mitochondrial RNA. Abaca and its relatives carry C-to-T mutations at hundreds of sites resembling a 14-nucleotide motif (matches), although direct editor action on DNA is unproven. Y denotes C or T, and N denotes any base. (b) In one of two tests on abaca mitochondrial DNA not used to derive the motif, 79 of the 120 best matches changed, compared with 5 expected by chance given their neighboring nucleotides. Matches in nuclear DNA, the control, had 14 changes, compared with 17 expected. (c) Among 592 edited *Arabidopsis* mitochondrial sites, the four known MEF100 targets rank first, third, fourth, and fifth in similarity to the motif (1 = closest; other sites in gray). At most 0.16% of shuffled motifs ranked the targets of any of 33 known editors as high.
 
-### Mitochondrial genome sequences show that abaca and its close relatives have accumulated hundreds of excess C-to-T changes at sites resembling one 14-nucleotide motif.
+### Block `ev-motif`: Mitochondrial genome sequences show that abaca and its close relatives have accumulated hundreds of excess C-to-T changes at sites resembling one 14-nucleotide motif.
 
 A search of aligned banana mitochondrial genomes for unusually mutable sequence contexts identified the motif TTYGYYGNGYYY[C]G (Y is C or T, and brackets mark the changed cytosine). At near matches to this motif, abaca had over 500 more C-to-T changes than expected. In a test on parts of the abaca mitochondrial genome that had not been used to derive the motif, 79 of the 120 best matches had changed, compared with 5 expected given their neighboring nucleotides (Fig. 2). The count in this test was 78 of 118 after raw reads confirmed the changed sites as mitochondrial. A second such test found fewer changes (43 and 39 in two sets of 120 matches), but still far more than the 2.2 expected (Fig. 2). By contrast, an excess at the motif was not seen in nuclear DNA (14 changes, compared with 17 expected; Fig. 2) or in the mitochondria of 56 other plant families. Within the banana family, sequencing reads from about 45 species traced the excess to Callimusa, the section of the genus *Musa* that includes abaca. The excess began in the ancestor of Callimusa and is much smaller or absent in the section that includes dessert banana (section Musa). These results point to a sequence-specific process that has left inherited mutations in Callimusa mitochondria.
 
@@ -29,7 +42,7 @@ Abaca mitochondrial DNA carries excess C-to-T changes at sites resembling a 14-n
 - **Method** The motif was found with a custom program, in an exploratory search of alignments made with minimap2 (best one-to-one blocks) and megablast (word size 16, E-value 1e−15). The first held-out test compared abaca with five outgroups from section Musa and *Ensete* (megablast, word size 20, E-value 1e−25). Alternating 50-kb blocks of abaca DNA formed two halves, and each half was scored with a position weight matrix trained on the other. The second test counted its two halves separately. Expected counts allowed for the five-nucleotide context of each site and for single nucleotides up to ten positions away on either side. Reads were used to count the changes private to each branch, and an exploratory count of the 100 closest matches covered both sides of the split between *Musa* and *Ensete*.
 - **Outputs** The analysis gave ranked lists of the best matches (120 and 1,000 sites), and observed and expected changes by dataset and clade.
 
-### Known RNA-editing sites in *Arabidopsis* and predicted targets of banana editors link the 14-nucleotide motif to an RNA editor, with MEF100 as the leading candidate.
+### Block `ev-editor`: Known RNA-editing sites in *Arabidopsis* and predicted targets of banana editors link the 14-nucleotide motif to an RNA editor, with MEF100 as the leading candidate.
 
 Mutations directed by an editor should lie in sequences that resemble its RNA targets. Such targets have been mapped in *Arabidopsis*, so 592 edited sites in its mitochondria were ranked by their similarity to the motif. The four known targets of one editor, MEF100 [3], came first, third, fourth, and fifth (Fig. 1c). Ranks this high were rare by chance: no more than 0.16% of shuffled motifs placed the targets of any of 33 known editors as high. The link also held in reverse: a motif built only from *Arabidopsis* editing data predicted DNA changes in Callimusa (54 changes, compared with 12 expected), but not in the related section Musa. The comparison was extended to banana editors, whose targets were predicted from the PPR code, the residues that specify which nucleotide each repeat binds. When 130 of these editors were ranked by how well their predicted targets fit the Callimusa changes, MEF100 again came first. The sites most similar to its predicted target had 53 changes in Callimusa, compared with 21 expected, whereas in section Musa they changed about as often as expected. Together, these results suggest that the motif is the sequence that an editor recognizes.
 
@@ -40,7 +53,7 @@ Mutations directed by an editor should lie in sequences that resemble its RNA ta
 - **Method** PPR proteins were found with hmmsearch (Pfam PPR_2 model, E-value 1e−10), and a custom program expressed each editor’s predicted target as a position weight matrix. For one comparison, the PPR code was trained on editors and editing sites, without mutation data, and cross-validated fivefold over 294 editor families; the ranking of 130 editors used a fixed table of code preferences. For the 264 *M. beccarii* editors, a code was instead fitted to 70 published editors, excluding MEF100 [3]. Separately, the ranking of 130 editors was based on the C-to-T excess at each editor’s highest-scoring sites (top 1 in 300 and, for the counts given, top 1 in 2,000). Shifted registers, the opposite strand and shuffled repeats served as controls. The editing level at a match was the fraction of its RNA reads that were edited.
 - **Outputs** The analysis gave the ranks of the four known MEF100 targets, observed and expected changes by editor and clade, and the editing level at each match.
 
-### Banana RNA-seq indicates that the C-to-T changes arose even where RNA was not detected, making it less likely that they were copied from edited transcripts.
+### Block `ev-copyback`: Banana RNA-seq indicates that the C-to-T changes arose even where RNA was not detected, making it less likely that they were copied from edited transcripts.
 
 An editor could have caused the changes indirectly if the transcripts that it edited were copied back into DNA (copy-back), a route suggested to explain the loss of editing sites in plant mitochondria [4]. Editing has been linked to mutation before: edited cytosines are reported to mutate to T faster than unedited ones [5], although one study did not find a significant difference in most plant families tested [6]. An earlier comparison of monocot and dicot mitochondria found that edited sites had changed to T about four times as often as unedited synonymous cytosines; this difference did not appear to reflect a more mutable motif or reverse transcription of mature mRNA, and selection was suggested as one possible cause [7]. If copy-back produced the banana mutations, it should have left two signatures. First, the changes should favor transcribed sites (Fig. 3a). However, when the 1,157 best motif matches were classified by their coverage in stranded total RNA-seq of dessert banana, those without detected RNA had 33 changes in Callimusa, close to the 38 expected if transcription made no difference (Fig. 3b). A separate analysis gave a similar result for matches without abaca RNA reads on the motif strand (107 changes, compared with 105.9 expected; Fig. 3b). Second, ordinary RNA edits should also have entered the genome, yet of 595 sites that are strongly edited in dessert banana, 16 are T in abaca DNA (2.7%, compared with 1.6–2.0% of all aligned cytosines). In a separate count, sites edited in *Arabidopsis* changed about 2.8 times as often as unedited cytosines in genes, both in Callimusa (5 of 384 sites) and on the *Ensete* side (14 of 393). Thus, no extra copy-back was detected in Callimusa, although the counts are small. Together, these results weigh against copy-back, but they do not settle whether the editor acted on DNA or through RNA.
 
@@ -55,7 +68,7 @@ Mitochondrial C-to-T changes arose even where RNA was not detected, making copyi
 - **Method** Matches were assigned to four transcription classes (no detected RNA, mRNA strand only, template strand only, and both strands) by the strand of the RNA reads covering them. Expected counts assumed an even rate of change within each bin of motif score. Separately, the 1,000 best matches were grouped by abaca RNA read depth on the motif strand (0, 1–2, 3–9, 10–49, and 50 or more reads).
 - **Outputs** The analyses gave observed and expected changes for each transcription class, and the number of changed matches at each read depth.
 
-### Sequencing reads trace eight amino acid substitutions in MEF100 to the ancestor of Callimusa, in which the excess of C-to-T changes also began.
+### Block `ev-enzyme`: Sequencing reads trace eight amino acid substitutions in MEF100 to the ancestor of Callimusa, in which the excess of C-to-T changes also began.
 
 Abaca has a complete *MEF100* gene, but the related section Musa also has the gene and shows a much smaller excess or none. Because the presence of the gene is not enough to explain the changes, differences specific to Callimusa were sought. The dosage of *MEF100* does not seem to have increased, as every species examined appeared to have a single copy, and expression was not higher in Callimusa. Nor was a loss of DNA repair proteins or editing partners evident, because three Callimusa assemblies retained 45 genes for such proteins. The MEF100 protein itself, however, did change. The eight substitutions that it gained in the ancestor of Callimusa did not alter its predicted target, as its PPR code is the same in three Callimusa species and in *M. acuminata* of section Musa. One substitution, H654R (numbered from the first methionine of the *M. beccarii* gene), lies instead in the DYW deaminase domain, where it places an arginine immediately before the zinc-binding His-Ser-Glu sequence. Arginine was not found at this position in about 65 other MEF100 orthologs. The substitutions are therefore candidate causes of the excess, which the editor might have produced by deaminating exposed single-stranded DNA.
 
@@ -66,12 +79,14 @@ Abaca has a complete *MEF100* gene, but the related section Musa also has the ge
 - **Method** Abaca *MEF100*, which is missing from the genome assembly, was recovered from reads. Copy number was estimated by comparing the read depth of *MEF100* with that of other editor genes, and expression was compared among the 59 RNA-seq runs. Orthologs were aligned, and amino acid substitutions were counted on each branch. One test for direct action on DNA was based on hairpin protection, and prior work was sought in open-access papers.
 - **Outputs** The analysis gave the copy number and expression of *MEF100* in each species, and the amino acid substitutions on each branch.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an RNA-editing enzyme directed heritable mitochondrial DNA mutations in abaca and related bananas…*
 
 1. **Do plant RNA editors make themselves obsolete by writing their edits directly into DNA?** RNA editing has been declining in flowering plant mitochondria, and the editors themselves may be one cause. A site needs no editor once its cytosine becomes thymine, a change attributed to selection [8] or possibly to copying edited RNA into DNA. In *Silene*, any copying seems limited to one or two sites at a time [4], which would also fit occasional DNA editing. Excess mutations in untranscribed DNA resembling a former site could show that the site was erased by its editor, not by selection or copying.
 2. **Do RNA editors routinely mutate mitochondrial DNA in mature leaves, while repair protects reproductive tissue?** Most plant mitochondrial genes evolve very slowly, yet may be continually damaged by the enzymes that edit their transcripts. A cytosine deaminase introduced into *Arabidopsis* mitochondria increased DNA variants only in mature leaves [9], suggesting that reproductive tissue is better protected. Spontaneous mutation rates in *Arabidopsis* organelles depend strongly on flanking nucleotides [10]; if editors contribute, leaf mutations should favor sequences resembling editing sites. An answer could show whether abaca is unusual in suffering such damage or only in passing it on.
+
+### Block `refs`
 
 1. Spåhr et al. 2018, Nature Communications. “Modular ssDNA binding and inhibition of telomerase activity by designer PPR proteins.” Consensus designer PPR proteins bound ssDNA sequence-specifically using the RNA recognition code, and telomere-targeted versions blocked human telomerase activity in vitro. [Link](https://doi.org/10.1038/s41467-018-04388-1)
 2. Lesch et al. 2022, Nucleic Acids Research. “Plant mitochondrial RNA editing factors can perform targeted C-to-U editing of nuclear transcripts in human cells.” Moss PPR56 and PPR65 editing factors expressed in human cells edited native targets, PPR56 also hundreds of transcriptome off-targets, and possible genomic collateral effects were raised given PPR ssDNA binding. [Link](https://doi.org/10.1093/nar/gkac752)
@@ -84,13 +99,13 @@ Abaca has a complete *MEF100* gene, but the related section Musa also has the ge
 9. Wynn et al. 2020, Plants. “Mitochondrial DNA Repair in an Arabidopsis thaliana Uracil N-Glycosylase Mutant.” In a study of *Arabidopsis* uracil repair, mitochondrial expression of the deaminase APOBEC3G increased DNA variants only in mature leaves, implying effective DNA maintenance in reproductive tissue. [Link](https://doi.org/10.3390/plants9020261)
 10. Waneka et al. 2025, G3: Genes, Genomes, Genetics. “Disruption of recombination machinery alters the mutational landscape in plant organellar genomes.” High-fidelity sequencing of *Arabidopsis* organelle DNA found unexpected strand asymmetries and large effects of flanking nucleotides on mutation rates, in wild-type plants and *msh1* mutants. [Link](https://doi.org/10.1093/g3journal/jkaf029)
 
-### Abaca mitochondrial genome
+### Block `dat1`: Abaca mitochondrial genome
 
 Mitochondrial genome assembly of abaca, *Musa textilis*
 
 - [OZ184674.1](https://www.ncbi.nlm.nih.gov/nuccore/OZ184674.1)
 
-### Musaceae genome assemblies
+### Block `dat2`: Musaceae genome assemblies
 
 Genome assemblies of *Musa* species and relatives compared for mitochondrial changes
 
@@ -108,7 +123,7 @@ Genome assemblies of *Musa* species and relatives compared for mitochondrial cha
 - [GCA_964270695.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964270695.1/)
 - [GCF_036884655.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036884655.1/)
 
-### Banana mitochondrial records
+### Block `dat3`: Banana mitochondrial records
 
 Further *Musa* mitochondrial sequence records
 
@@ -116,7 +131,7 @@ Further *Musa* mitochondrial sequence records
 - [OZ185503.1](https://www.ncbi.nlm.nih.gov/nuccore/OZ185503.1)
 - [OZ184663.1](https://www.ncbi.nlm.nih.gov/nuccore/OZ184663.1)
 
-### Banana sequencing reads
+### Block `dat4`: Banana sequencing reads
 
 DNA and RNA reads of bananas used for gene recovery, editing, and strand classes
 
@@ -131,7 +146,7 @@ DNA and RNA reads of bananas used for gene recovery, editing, and strand classes
 - [SRP191922](https://www.ncbi.nlm.nih.gov/sra/?term=SRP191922)
 - [SRP194238](https://www.ncbi.nlm.nih.gov/sra/?term=SRP194238)
 
-### Musaceae species reads
+### Block `dat5`: Musaceae species reads
 
 Reads of about 45 Musaceae species used to date the changes
 

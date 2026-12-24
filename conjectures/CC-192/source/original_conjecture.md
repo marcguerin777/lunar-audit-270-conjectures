@@ -1,20 +1,33 @@
-# CC-192: A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements
+# Original Conjecture CC-192 — A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements
 
-- Official URL: https://conjectures.claude.com/genome-gazing/192
-- Catalog version: 1 (2026-12-17T16:20:54Z)
-- Official content_sha256: d1d9c0866b16f476021925246e6b016b63767506dc91018afde649a3e5bfd747
+- **Official URL**: https://conjectures.claude.com/c/192
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:54Z
+- **Content SHA-256**: `d1d9c0866b16f476021925246e6b016b63767506dc91018afde649a3e5bfd747`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 38296 bytes | SHA-256 `2bd951e03248315b5d1f881611f388cf2a69936732befb1c85fab549d4026c7f` | https://conjectures.claude.com/data/c/192/v1/files/2bd951e03248315b5d1f881611f388cf2a69936732befb1c85fab549d4026c7f-38296/share.png
+- `figures/ev-rna-chart.svg` | HTTP 200 | 30748 bytes | SHA-256 `359533af93f83787d9a423ba07621675ec75a744c3e38f1da2612002afe25cb6` | https://conjectures.claude.com/data/c/192/v1/files/359533af93f83787d9a423ba07621675ec75a744c3e38f1da2612002afe25cb6-30748/figures/ev-rna-chart.svg
+- `figure.svg` | HTTP 200 | 61077 bytes | SHA-256 `59edcba31bddb27cd3afac160b4a8eb4d95102eddd0e6aa2507fe340799bd4ec` | https://conjectures.claude.com/data/c/192/v1/files/59edcba31bddb27cd3afac160b4a8eb4d95102eddd0e6aa2507fe340799bd4ec-61077/figure.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 31046 bytes | SHA-256 `6d26f1df6ac416ee5e5db8602db3dd8089b8768cbfb0ebed95a8d24ddb6d52e6` | https://conjectures.claude.com/data/c/192/v1/files/6d26f1df6ac416ee5e5db8602db3dd8089b8768cbfb0ebed95a8d24ddb6d52e6-31046/figures/ev-genomes-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 LINE retrotransposons spread by copying their RNA back into DNA, using a reverse transcriptase that is normally encoded by a single gene. If the conjecture is correct, one such enzyme in the ciliates *Oxytricha* and *Tetmemena* would be assembled from two proteins, encoded on two DNA pieces that insert separately. Both pieces end in the same short sequence, or tail, which the assembled enzyme could use to recognize and copy their RNAs. A retrotransposon would thus not need to be one continuous stretch of DNA.
 
+### Block `sum`
+
 Retroelements are not always self-contained. Some LINEs are missing an entire gene [1][2], and some plant retroelements appear to have two-part genomes [3] or to work in groups [4]. Beyond retroelements, certain fungal RNA viruses split the polymerase gene itself between two genome segments [5][6]. Germline genome assemblies of *Oxytricha* and *Tetmemena* now reveal a similar split in a LINE reverse transcriptase (RT) gene, whose two halves lie on different short elements that bear signs of separate insertion. Consistent with this arrangement, five sequencing runs of *Oxytricha* germline DNA did not contain any read pair joining the halves, whereas 47,904 pairs spanned the equivalent junction in whole, undivided LINEs. Likewise, RNA-seq of mating *Oxytricha* detected transcripts of each half but none that joined the two. In both ciliates, the halves may instead come together as proteins, so that two separately inserting elements supply one working RT (Fig. 1a).
+
+### Block `fig`
 
 ![A typical LINE makes its reverse transcriptase from one gene, whereas in Oxytricha and Tetmemena two separate elements with the same tail each encode one half of an enzyme proposed to assemble and copy both RNAs into DNA, above bar charts showing no DNA read pair joining the halves and far more target-site duplications with real than with shuffled flanks.](figure.svg)
 
 The ciliates *Oxytricha* and *Tetmemena* may assemble a LINE reverse transcriptase (RT) from separately encoded halves. (a) A typical LINE retrotransposon encodes a whole RT that copies its RNA, whereas two separate ciliate elements each encode half. The assembled RT could recognize both RNAs (detected in *Oxytricha*) by their shared terminal sequence, or tail, and may copy both. Dashed lines mark proposed or undetected features. (b) In *Oxytricha* germline DNA, 47,904 read pairs span the equivalent junction in whole LINEs and 40,284 lie within one half (control), but none join the halves. (c) Target-site duplications, short flanking repeats left by insertion (arrow), were counted in one set (element families sharing a tail, including non-RT families) per ciliate. Duplications flank 271 element copies in *Oxytricha* and 29 in *Tetmemena*, compared with 1 each for shuffled flanks, a control that pairs flanks from different copies. This excess suggests that the elements insert separately, although one reanalysis could not confirm the excess.
 
-### Germline assemblies of *Oxytricha* and *Tetmemena* place the two halves of a reverse transcriptase gene on different short elements and suggest that such elements insert separately.
+### Block `ev-genomes`: Germline assemblies of *Oxytricha* and *Tetmemena* place the two halves of a reverse transcriptase gene on different short elements and suggest that such elements insert separately.
 
 Searches of germline genomes, which ciliates keep apart from their somatic genomes, revealed sets of short elements (1.2–1.8 kb). Each set comprises about ten families of elements that end in the same tail sequence, with one family encoding the N-terminal half of a LINE reverse transcriptase (RT) and another encoding the C-terminal half. Such sets, sometimes more than one per genome, occurred in *Oxytricha*, *Tetmemena* and their relative *Halteria*, but were not found in the germlines of *Euplotes woodruffi* or *Strombidium*, or outside ciliates. A second *Tetmemena* set, however, yielded N-terminal halves but no matching C-terminal half. If the elements of a set insert separately, individual copies should be flanked by target-site duplications (Fig. 2a). Indeed, duplications flanked 271 copies in one *Oxytricha* set, compared with 1 when flanks were shuffled between copies (Fig. 1c). The excess recurred in a second *Oxytricha* set (82 copies compared with 2) and in *Tetmemena* (29 copies compared with 1; Fig. 2b). Another sign of insertion is an empty site, a sequence that matches the flanks of a copy but lacks the element. Empty sites, mostly in related repeats, were found for 130 of 314 *Oxytricha* copies in germline-limited DNA, compared with 1 of 408 controls with swapped flanks. The 130 copies included 5 N-terminal and 10 C-terminal halves, so both halves show this sign of insertion.
 
@@ -29,7 +42,7 @@ Short germline elements of the ciliates *Oxytricha* and *Tetmemena* may insert s
 - **Method** A set was defined by its shared tail, and families were defined by single-linkage clustering (over 60 shared 11-mers). In the three plotted sets, TTA-repeat tails were located with a custom program, up to 170 bases after each set’s terminal motif. A target-site duplication was counted if the 11–22 bases after a tail recurred 1,200–1,800 bp upstream, excluding low-complexity sequence. A second search did not restrict element length. Loci with an undivided RT were counted with DIAMOND. The tests of DNA cleavage sites, non-RT proteins and similarity to whole LINEs were specified in advance.
 - **Outputs** Sets, families and undivided RT loci per genome. Copies with a target-site duplication per set, for real and shuffled flanks. The tail and duplication length of each copy.
 
-### Raw DNA reads from *Oxytricha* and *Tetmemena* support the split, as they almost always place elements of different families apart and do not show the two halves joined.
+### Block `ev-dna`: Raw DNA reads from *Oxytricha* and *Tetmemena* support the split, as they almost always place elements of different families apart and do not show the two halves joined.
 
 To test whether the two halves of the reverse transcriptase (RT) belong to one undivided or misassembled gene, short reads were searched for pairs that join one half to the other. Five runs from four *Oxytricha* germline libraries contained 40,284 pairs within a single half but none that joined the two. By contrast, 47,904 pairs spanned the equivalent junction in the undivided RT genes of whole LINEs (Fig. 1b). Long reads, which capture an element together with its surroundings, broadened the test to the other families in each set. In *Oxytricha*, 2,847 of 2,892 complete elements on these reads lay more than 2 kb from any element of another family. One count in *Tetmemena* gave a similar proportion (693 of 702 elements). Finally, the halves were not found joined into one gene either in a wider search of public reads and assemblies or in more limited data from six other ciliate genera that have both halves. Together, the results support a split in the genome itself rather than an error of assembly.
 
@@ -40,7 +53,7 @@ To test whether the two halves of the reverse transcriptase (RT) belong to one u
 - **Method** A custom program assigned a short read to an element family if they shared at least eight 19-mers, and a pair was counted as joining the halves if its two reads matched different halves. The five-run test was specified in advance. A second custom program located elements on long reads from collinear chains of 13-mers. A complete element had to cover at least 1,000 reference bases and have 2 kb of read on each side. The *Tetmemena* count came from another program, with thresholds of 1,100 reference bases for a complete element and 150 for a neighbor.
 - **Outputs** Read pairs within a single half and joining the halves, per DNA library. Fraction of complete elements on long reads without another family within 2 kb, per species.
 
-### RNA-seq of mating *Oxytricha* detects transcripts from both halves of the reverse transcriptase gene but none that join them.
+### Block `ev-rna`: RNA-seq of mating *Oxytricha* detects transcripts from both halves of the reverse transcriptase gene but none that join them.
 
 An RNA-seq time course was reanalyzed to follow the short elements through mating, when *Oxytricha* rearranges a copy of its transposon-rich germline genome [7] into a transposon-poor somatic genome [8]. Like LINE genes [9] and many germline-limited genes [9][10], the elements were transcribed at this stage. Their RNA was essentially undetected for the first 12 h but appeared at 18–24 h. It peaked at 48 h for most families and had fallen about 50-fold by 72 h. In a separate count at the 48 h peak, this RNA made up about 2,400 of every 10 million sequenced fragments. If one mRNA encoded both halves of the reverse transcriptase (RT), some of these fragments should extend from one half into the other. However, none did so, whereas a total of 751 fragments lay within a single half. Likewise, a search of nine runs did not find any fragment near the split point that joined the halves. Across all 27 runs, no read pair joined them, compared with about 90–124 pairs expected if the halves were joined (Fig. 3). By contrast, 160 pairs spanned the equivalent junction in whole LINEs. These results argue against a shared transcript for the two halves in the samples examined.
 
@@ -55,7 +68,7 @@ RNA-seq of mating *Oxytricha* detects transcripts of the N- and C-terminal halve
 - **Method** In the ten runs, a custom program assigned a read to an element family if they shared at least eight 19-mers, and counts at each time point were normalized to sequencing depth. Fragments (read pairs) that matched both halves were counted as joining them and were compared with those within a single half. Timing and joining pairs were analyzed separately across all 27 runs, and the search near the split point was specified in advance.
 - **Outputs** Read counts per time point. Numbers of fragments that lay within a single half or joined the two, at 48 h and near the split point.
 
-### Protein alignments from *Oxytricha* and its relatives show that the split falls between conserved motifs A and B of the reverse transcriptase.
+### Block `ev-enzyme`: Protein alignments from *Oxytricha* and its relatives show that the split falls between conserved motifs A and B of the reverse transcriptase.
 
 To locate the split, proteins predicted from the short elements were aligned with the undivided reverse transcriptases (RTs) of whole LINEs. In spirotrich ciliates such as *Oxytricha* and *Tetmemena*, the N-terminal half extends through motif A and the C-terminal half starts at motif B. In the litostome ciliate *Chaenea*, by contrast, the split falls before motif A. Phylogenetic tests left open whether these two positions reflect independent origins or one ancestral split that later shifted. Within the spirotrichs, trees built from each half alone agreed on how four sets of elements are related (branch support 99–100, with a fifth set unplaced), even though the halves are encoded separately. This separate encoding differs from the arrangements reported for other ciliate LINEs, which can encode their endonuclease and RT in one gene [1][11] or in adjacent genes [12]. Indeed, a split within the RT itself does not appear to have been described in any LINE, including those cataloged in *Oxytricha* [9]. The spirotrich split does, however, have a counterpart in one fungal virus, whose RNA polymerase is also divided between motifs A and B [13].
 
@@ -66,12 +79,14 @@ To locate the split, proteins predicted from the short elements were aligned wit
 - **Method** MAFFT alignments (local pairwise mode) were trimmed with trimAl (gap threshold 0.7), and a tree was inferred in IQ-TREE 3 (LG+F+G4, 1,000 ultrafast bootstraps). Approximately unbiased tests under two substitution models (LG+F+G4 and LG+C20+F+G4) compared this tree with one that forced spirotrich and litostome split RTs into a single clade. A third test, the only one specified in advance, used a separately compiled alignment of 78 sequences. Trees of each half were inferred separately. Values of dN/dS were estimated from up to ten genomic copies per family by a Nei–Gojobori-style method, with the ciliate genetic code and Jukes–Cantor correction.
 - **Outputs** Position of the split in each lineage, motif C residues in each sequence, trees with branch support, *P* values for a single origin, and dN/dS per family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Oxytricha and Tetmemena assemble a LINE reverse transcriptase from two separately encoded halves…*
 
 1. **Does the split reverse transcriptase assemble during translation, and so favor RNAs encoding working halves?** Cooperation between genetic elements is fragile when defective copies can use a shared enzyme without contributing. Human LINE-1 proteins mostly copy the RNA that encoded them [14], but a split enzyme comes from two RNAs. In budding yeast, finished proteins can bind partners still being translated [15], so a working half might recruit its partner on the ribosome, giving its own RNA priority. An answer could show whether selfish replication alone can keep both halves intact.
 2. **Does the enzyme’s N-terminal half select which RNAs are copied, leaving the C-terminal half interchangeable?** A two-part enzyme could change what it copies by exchanging just one part. In two zebrafish LINEs, a region N-terminal to the reverse transcriptase domain recognizes the element’s own RNA tail [16], and similarly placed motifs support RNA binding [17] in animal R2 elements. The ciliate halves seem to evolve together, but a *Tetmemena* N-terminal half with no detected partner might borrow one to copy its own RNA. Such borrowing could reveal retrotransposons that depend on other elements for only half of their reverse transcriptase.
+
+### Block `refs`
 
 1. Guérin et al. 2017, BMC Genomics. “Flow cytometry sorting of nuclei enables the first global characterization of *Paramecium* germline DNA and transposable elements.” Seven *Paramecium tetraurelia* germline solo ORF1 elements lacked ORF2 and were likely mobilized in trans; other non-LTR retrotransposons carried ORF2 with APE and RT domains. [Link](https://doi.org/10.1186/s12864-017-3713-7)
 2. Bao & Jurka 2010, Gene. “Origin and evolution of LINE-1 derived “half-L1” retrotransposons (HAL1).” Traced the origin and evolution of "half-L1" (HAL1) retrotransposons derived from LINE-1. [Link](https://doi.org/10.1016/j.gene.2010.06.005)
@@ -91,7 +106,7 @@ To locate the split, proteins predicted from the short elements were aligned wit
 16. Hayashi et al. 2014, Nucleic Acids Research. “Mechanism by which a LINE protein recognizes its 3′ tail RNA.” Proteins of two zebrafish LINEs strictly recognized their own 3′ tails, binding an RNA stem-loop through the region between the endonuclease and reverse transcriptase domains. [Link](https://doi.org/10.1093/nar/gku753)
 17. Jamburuthugoda and Eickbush 2014, Nucleic Acids Research. “Identification of RNA binding motifs in the R2 retrotransposon-encoded reverse transcriptase.” In the animal retrotransposon R2, mutating two motifs N-terminal to the reverse transcriptase domain greatly reduced RNA binding but preserved reverse transcription from an annealed primer. [Link](https://doi.org/10.1093/nar/gku514)
 
-### Ciliate germline assemblies
+### Block `dat1`: Ciliate germline assemblies
 
 Germline genome builds of *Oxytricha trifallax*, *Tetmemena*, and *Halteria*, and somatic or whole-cell builds of *Pseudokeronopsis flava* and *Entodinium longinucleatum*
 
@@ -101,14 +116,14 @@ Germline genome builds of *Oxytricha trifallax*, *Tetmemena*, and *Halteria*, an
 - [GCA_013420745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013420745.1/)
 - [GCA_023807305.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023807305.1/)
 
-### Long DNA reads
+### Block `dat2`: Long DNA reads
 
 Long genomic reads of *Tetmemena* and PacBio reads of *Oxytricha trifallax*
 
 - [SRR19632827](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19632827)
 - [PRJNA194431](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA194431)
 
-### Short DNA reads
+### Block `dat3`: Short DNA reads
 
 Germline and whole-cell DNA reads of *Oxytricha trifallax*, and whole-cell DNA of *Chaenea*
 
@@ -118,7 +133,7 @@ Germline and whole-cell DNA reads of *Oxytricha trifallax*, and whole-cell DNA o
 - [SRR12789869](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12789869)
 - [SRR30947018](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30947018)
 
-### Mating RNA reads
+### Block `dat4`: Mating RNA reads
 
 *Oxytricha trifallax* RNA time course through mating
 

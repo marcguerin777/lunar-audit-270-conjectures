@@ -1,20 +1,34 @@
-# CC-166: Most mosses and some hornworts may have an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin
+# Original Conjecture CC-166 — Most mosses and some hornworts may have an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin
 
-- Official URL: https://conjectures.claude.com/genome-gazing/166
-- Catalog version: 3 (2026-12-17T16:20:38Z)
-- Official content_sha256: 294c3db4022d831ef01c2d9544b10c6a72d46d02824a100716843266f40ada02
+- **Official URL**: https://conjectures.claude.com/c/166
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:38Z
+- **Content SHA-256**: `294c3db4022d831ef01c2d9544b10c6a72d46d02824a100716843266f40ada02`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-aspartate-chart.svg` | HTTP 200 | 25986 bytes | SHA-256 `15ad0fe1228c517177d0c524d427c79196d789e5037898b65e05f86a11f70753` | https://conjectures.claude.com/data/c/166/v3/files/15ad0fe1228c517177d0c524d427c79196d789e5037898b65e05f86a11f70753-25986/figures/ev-aspartate-chart.svg
+- `figures/ev-linkage-chart.svg` | HTTP 200 | 23824 bytes | SHA-256 `2d808c2da0d72c4416a941c58a7065bd5bbcf29ffe0e2b26ce5934fdeccda4ab` | https://conjectures.claude.com/data/c/166/v3/files/2d808c2da0d72c4416a941c58a7065bd5bbcf29ffe0e2b26ce5934fdeccda4ab-23824/figures/ev-linkage-chart.svg
+- `share.png` | HTTP 200 | 45791 bytes | SHA-256 `43709e5eaf3089ef689391f2e5733d646222ec9683021c71d97ff11f05ceef24` | https://conjectures.claude.com/data/c/166/v3/files/43709e5eaf3089ef689391f2e5733d646222ec9683021c71d97ff11f05ceef24-45791/share.png
+- `figure.svg` | HTTP 200 | 65666 bytes | SHA-256 `6978e295719cc036e73cfdded8ba2153473604411907a9458748e0b01f235db0` | https://conjectures.claude.com/data/c/166/v3/files/6978e295719cc036e73cfdded8ba2153473604411907a9458748e0b01f235db0-65666/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 40497 bytes | SHA-256 `77555ada4efcca4f4b7d1b711c3fc3c4877b871a25b4254d8a2d708ee4231199` | https://conjectures.claude.com/data/c/166/v3/files/77555ada4efcca4f4b7d1b711c3fc3c4877b871a25b4254d8a2d708ee4231199-40497/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Animals kill infected cells through the inflammasome pathway, in which an immune receptor activates a caspase. This protease cleaves the protein gasdermin, which then opens pores in the cell membrane. Plants are thought to lack this pathway. If the conjecture is correct, most mosses and some hornworts would have a version of it, with the receptor and the caspase joined in one protein. Pyroptosis, the cell death driven by gasdermin pores, would thus extend to some plants.
 
+### Block `sum`
+
 Caspases cut proteins after aspartate, and some mammalian caspases activate gasdermin D by cleaving the linker between its domains [1]. Proteases also cleave gasdermins in bacteria [2] and in fungi, where most gasdermin genes cluster with protease genes [3]. Plants have immune receptors of the NLR family [4], related to those of animals and bacteria [5]. However, plants were thought to lack caspases and had no known gasdermins [6], although a survey annotated a few integrated domains of moss NLRs as caspases [4]. Genomes of 193 moss species now show that most of these species encode an animal-type caspase fused to an NLR. A gasdermin gene neighbors 82% of moss caspase loci but only 0.1% of other moss NLR loci (Fig. 1a, b). This gasdermin has a conserved aspartate in its linker, and both the gene pair and the aspartate recur in two of five hornwort families. Most mosses and some hornworts may therefore have an inflammasome-like module in which the fused caspase cleaves gasdermin after this aspartate, opening membrane pores that kill infected cells (Fig. 1a, c).
+
+### Block `fig`
 
 ![In mammals an immune receptor activates a separate caspase that cleaves gasdermin to open pores and kill the cell, and in mosses and hornworts one fused receptor and caspase may do the same, with bars showing that a gasdermin gene usually neighbors this caspase and that the gasdermin's linker aspartate is conserved.](figure.svg)
 
 A caspase fused to an NLR immune receptor (caspase–NLR) may cleave gasdermin in most mosses and some hornworts. (a) In mammals, an NLR activates a caspase, which cleaves gasdermin after aspartate (Asp), opening lethal membrane pores. Neighboring plant genes may encode a similar pathway (dashed steps are proposed). In 147 of 193 moss species and 2 of 5 hornwort families, the fused caspase retains its catalytic and substrate-pocket residues. (b) A gasdermin gene lies within 30 kb of 138 of 168 moss caspase loci and all 5 hornwort caspase–NLR genes. Among control NLR loci, which lack a caspase, 19 of 17,037 in mosses and 0 of 45 in hornworts have a gasdermin neighbor. (c) In moss gasdermin, all 8 codon changes (9 of 10 in a separate count) keep the interdomain linker aspartate, the candidate cleavage site. By contrast, about 70 of 302 changes keep the control aspartates, pooled from elsewhere in the C-terminal tail (positions illustrative).
 
-### Genome assemblies show that most mosses encode a caspase fused to an NLR immune receptor, usually beside a gasdermin gene.
+### Block `ev-linkage`: Genome assemblies show that most mosses encode a caspase fused to an NLR immune receptor, usually beside a gasdermin gene.
 
 Among the genomes of 193 moss species, 147 encoded an intact caspase, with the catalytic histidine and cysteine and both substrate-pocket arginines of animal caspases. In all 147 species, the caspase preceded NB-ARC, the nucleotide-binding domain of plant NLRs, forming a caspase–NLR fusion (Fig. 2a). Moss genomes also encoded gasdermins, which resembled those of bacteria but had no comparable match among those of animals. When gene positions were compared, 138 of 168 caspase loci (82%), intact or not, had a gasdermin gene within 30 kb. By contrast, only 19 of 17,037 other NLR loci (0.1%) had such a neighbor (Fig. 2b). Across species, the caspase and the gasdermin subfamily found beside it also tended to be present or absent together. In a count restricted to near-complete genes, 136 species had both and 44 had neither, whereas only 13 had one without the other (at least two of the 44 have both: *Grimmia pulvinata* in a more complete assembly and *Pleurozium schreberi* in DNA reads). By analogy with the clustered gasdermin and protease genes of fungi [3], this close association makes the neighboring gasdermin a candidate substrate of the moss caspase.
 
@@ -29,7 +43,7 @@ Most mosses encode a caspase fused to an NLR immune receptor, usually beside a g
 - **Method** A custom program translated each assembly in six frames for searches with HMMER 3.4 (E ≤ 0.01), using profiles from MAFFT alignments of MMseqs2 clusters. Hits within 50 kb of each other formed one locus, which was counted if it had 30 kb of sequence on each side. Species were scored for Asp-type gasdermins (named for their linker aspartate), which had to reach 40 bits and exceed their score on an arginine-type profile by 10 bits. Near-complete genes had to cover 85% of a profile. The bacterial proteomes were searched with a gasdermin profile built only from plant sequences. The linkage, gene-order and co-occurrence tests were specified in advance, the last without a coverage cutoff.
 - **Outputs** Presence of a nearby gasdermin gene at each locus, and presence of each gene in each species.
 
-### Sequence comparisons show that the neighboring moss gasdermin has a conserved aspartate in its linker, at a site that often resembles those cleaved by mammalian caspases.
+### Block `ev-aspartate`: Sequence comparisons show that the neighboring moss gasdermin has a conserved aspartate in its linker, at a site that often resembles those cleaved by mammalian caspases.
 
 Moss gasdermins were examined for a conserved aspartate, because the moss caspase retains both arginines with which animal caspases bind this residue in their substrates. In all 147 species scored, at least one gasdermin had an aspartate at the same linker position, usually followed by a small residue (glycine, alanine, or serine). Across 136 of these species, all eight substitutions in the aspartate codon were synonymous, as were nine of ten in a separate count. By contrast, other aspartates in the surrounding C-terminal tail were often replaced, with about 70 synonymous and 232 nonsynonymous substitutions (Fig. 3a). The linker site was then scored for its resemblance to the sites cleaved by mammalian caspases. High scores occurred in 21 of 39 sequence clusters of Asp-type gasdermins, the plant and algal subfamily that includes these moss proteins. High scores were rarer in a control subfamily of plant gasdermins (7 of 118 clusters) and in bacterial gasdermins (9 of 138 clusters; Fig. 3b). Moreover, arginine and lysine, the residues after which plant metacaspases cleave [6], were not well conserved at any nearby position. Both conservation and sequence context thus mark the linker aspartate as a candidate cleavage site.
 
@@ -44,7 +58,7 @@ Moss gasdermin has a conserved linker aspartate (Asp) whose context often resemb
 - **Method** Conservation and substitutions were counted for each alignment column. Linker sites were scored with a weight matrix of mammalian caspase sites (positions P4 to P2′). The caspase and gasdermin of each pair were co-folded in two scored setups, and the aspartate counted as docked if its carboxylate came within 4 Å of a pocket arginine while its carbonyl carbon was within 5 Å of the catalytic sulfur. Two human pairs served as positive controls, and proven mammalian pairs were also modeled in a separate check. The conservation and docking tests were specified in advance, whereas the reported site ranking and one co-folding setup were not.
 - **Outputs** Conservation and substitution counts for each aspartate, a cleavage-site score for each sequence cluster, the substrate-pocket residues of each caspase, and the docking outcome for each protein pair.
 
-### Assembled DNA reads extend the gene pair and the linker aspartate beyond mosses, to two of five hornwort families.
+### Block `ev-reads`: Assembled DNA reads extend the gene pair and the linker aspartate beyond mosses, to two of five hornwort families.
 
 Hornworts were searched for the caspase–NLR and gasdermin genes, because linkage in a second plant lineage would be harder to explain by inherited gene order alone. The pair was present in the genome assemblies of two of four species, on contigs that resembled sequences of the hornwort *Nothoceros* more than those of mosses, which argues against moss contamination. In a wider survey of assembled reads from 11 species, five members of the families Notothyladaceae and Phymatocerotaceae had an intact caspase–NLR gene, always within 6 kb of a gasdermin gene (Fig. 4a). By contrast, none of the 45 other NLR genes or 21 other complete caspase genes had a gasdermin neighbor (6 of 160 caspase genes when incomplete ones were included; Fig. 4b). Moreover, the pair occupied three different genomic locations among these species, yet its two genes remained neighbors at each, a pattern shared by only 0.5% of 2,248 ordinary pairs of neighboring genes. Each linked gasdermin also had the aspartate motif, in which glycine, serine, alanine, or threonine follows the linker aspartate. The proposed cleavage could therefore occur in these hornworts as well as in mosses.
 
@@ -59,7 +73,7 @@ Two of five hornwort families share the moss gene pair, which encodes gasdermin 
 - **Method** HMMER was used to search reading frames of 40 codons or more. For the 11 species, gasdermins had to reach 35 bits, and caspases had to reach 50 bits and exceed their score on the Peptidase_C14 profile. A caspase counted as a caspase–NLR if it had both catalytic residues, both pocket arginines and an NB-ARC match (30 bits) within 10 kb downstream on the same strand. Each gene pair was checked against long reads (19–45 supporting reads). The aspartate motif was scored 11–15 residues after a conserved glycine. The linkage and motif tests in the 11 species were specified in advance, although gasdermin search scores had been seen for nine of them. The search of the four genome assemblies was exploratory, as was the tighter gene-order control.
 - **Outputs** Presence of the caspase–NLR and the gene pair in each species, the distance and supporting long reads for each pair, and linkage counts for the control genes.
 
-### Genome and RNA sequences suggest that the gene pair may also extend to one group of vascular plants, the quillworts.
+### Block `ev-quillworts`: Genome and RNA sequences suggest that the gene pair may also extend to one group of vascular plants, the quillworts.
 
 The genomes of two quillworts, *Isoetes taiwanensis* and *I. baodongii*, each had a caspase–NLR gene linked to a gasdermin gene of the Asp-type subfamily, which neighbors the caspase in mosses. Contigs from one quillwort were most similar to sequences of *Selaginella*, a fellow lycophyte, which argues against moss contamination. RNA-seq data revealed the caspase–NLR fusion in four further species, in which a single reading frame joined an intact caspase to the nucleotide-binding (NB-ARC) domain of the NLR. A caspase and an Asp-type gasdermin were both transcribed in five of seven deeply sequenced species, four of them with the fusion. The quillwort proteins also resembled their moss counterparts in two ways. First, 7 of 9 linkers from Asp-type gasdermins had the aspartate motif that marks the candidate cleavage site, compared with 3 of 40 linkers from a control subfamily. Second, in at least 149 of 150 moss genomes, the best match to one quillwort’s NB-ARC domain was the caspase–NLR rather than another NLR, as expected if the caspase and NLR fused only once.
 
@@ -70,12 +84,14 @@ The genomes of two quillworts, *Isoetes taiwanensis* and *I. baodongii*, each ha
 - **Method** The HMMER profiles from the moss search were applied to each assembly. The quillwort NB-ARC domain was matched against every NB-ARC reading frame in each of 150 moss genomes. The control subfamily comprised gasdermins of the type associated with CHAT proteases. The caspase dN/dS was estimated from 13 sequences, alongside a neutral control. The tests of NB-ARC match and selection were specified in advance, whereas the *I. taiwanensis* analysis was exploratory.
 - **Outputs** Gene positions in each assembly, transcription of each gene in each species, presence of the aspartate motif in each linker, and the caspase dN/dS.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a caspase fused to an immune receptor cleaves gasdermin in mosses and some hornworts…*
 
 1. **Do moss TIR immune receptors switch on the fused caspase with a nucleotide signal?** One caspase–gasdermin pair could counter diverse pathogens if a moss’s other immune receptors feed into it. Plant receptors with TIR enzyme domains make nucleotide signals that EDS1 proteins relay [7], yet TIR domains persist in species lacking EDS1 [8], hinting at other relays. In bacteria, a TIR-made nucleotide activates a caspase-like protease [9], so the moss caspase–receptor fusion might be one such relay, detecting host signals rather than pathogens. That link could show that some plants trigger defensive cell death much as bacteria do.
 2. **Does the moss caspase also generate an alarm peptide that exits through gasdermin pores?** Gasdermin pores could let an infected plant cell warn its neighbors before it dies. In mouse macrophages, caspase-1 cleaves both the cytokine interleukin-1β and gasdermin D, which promotes the cytokine’s release [1]. In wounded *Arabidopsis*, a metacaspase frees an immune peptide [10], and the moss caspase might likewise cut a peptide from its precursor while opening pores for the peptide’s exit. Because moss gasdermins resemble bacterial rather than animal ones, finding a caspase-cleaved alarm that exits this way could mean that signaling through these pores evolved twice.
+
+### Block `refs`
 
 1. Shi et al. 2015, Nature. “Cleavage of GSDMD by inflammatory caspases determines pyroptotic cell death.” Mouse macrophage CRISPR screens identified gasdermin D, whose interdomain linker was specifically cleaved by caspase-1 and caspase-4/5/11, releasing the pyroptosis-inducing N-terminal domain. [Link](https://doi.org/10.1038/nature15514)
 2. Johnson et al. 2022, Science. “Bacterial gasdermins reveal an ancient mechanism of cell death.” Bacterial gasdermin homologs defended against phages and were activated by dedicated caspase-like proteases that cleaved off an inhibitory C-terminal peptide, triggering membrane pore formation. [Link](https://doi.org/10.1126/science.abj8432)
@@ -88,7 +104,7 @@ The genomes of two quillworts, *Isoetes taiwanensis* and *I. baodongii*, each ha
 9. Rousset et al. 2025, Science. “TIR signaling activates caspase-like immunity in bacteria.” On recognizing phage invasion, a bacterial TIR protein produced a form of cyclic ADP-ribose that activated a caspase-like protease, which degraded cellular proteins and halted phage replication. [Link](https://doi.org/10.1126/science.adu2262)
 10. Hander et al. 2019, Science. “Damage on plants activates Ca2+-dependent metacaspases for release of immunomodulatory peptides.” In damaged *Arabidopsis thaliana*, a burst of calcium activated a metacaspase that released an immunomodulatory peptide from its precursor within 30 seconds. [Link](https://doi.org/10.1126/science.aar7486)
 
-### Moss genome assemblies
+### Block `dat1`: Moss genome assemblies
 
 GenBank genome assemblies of 193 moss species in 31 orders
 
@@ -101,7 +117,7 @@ GenBank genome assemblies of 193 moss species in 31 orders
 - [GCA_016097705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016097705.1/)
 - [GCA_950295325.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_950295325.2/)
 
-### Hornwort sequencing runs
+### Block `dat2`: Hornwort sequencing runs
 
 SRA DNA runs of 11 hornwort species in five families, assembled into contigs, with a moss control
 
@@ -118,7 +134,7 @@ SRA DNA runs of 11 hornwort species in five families, assembled into contigs, wi
 - [SRR25405056](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25405056)
 - [SRR34000584](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34000584)
 
-### Hornwort genome assemblies
+### Block `dat3`: Hornwort genome assemblies
 
 Genome assemblies of *Phaeoceros laevis* and *Notothylas yunnanensis*
 
@@ -126,7 +142,7 @@ Genome assemblies of *Phaeoceros laevis* and *Notothylas yunnanensis*
 - [GCA_049999925.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_049999925.1/)
 - [GCA_049999785.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_049999785.1/)
 
-### Quillwort genome assemblies
+### Block `dat4`: Quillwort genome assemblies
 
 Genome assemblies of *Isoetes taiwanensis*, *Isoetes baodongii*, and *Isoetes engelmannii*
 

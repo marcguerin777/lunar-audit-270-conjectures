@@ -1,20 +1,33 @@
-# CC-136: Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins
+# Original Conjecture CC-136 — Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins
 
-- Official URL: https://conjectures.claude.com/genome-gazing/136
-- Catalog version: 3 (2026-12-17T16:20:18Z)
-- Official content_sha256: e8c4a677c04bcdf0940f4df6c0baf250c01666faa78bf465362e72ab852643cc
+- **Official URL**: https://conjectures.claude.com/c/136
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:18Z
+- **Content SHA-256**: `e8c4a677c04bcdf0940f4df6c0baf250c01666faa78bf465362e72ab852643cc`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 43302 bytes | SHA-256 `00ead5b736d582734d074c5665ed037e79950788f52323d6dc0c42853cec372b` | https://conjectures.claude.com/data/c/136/v3/files/00ead5b736d582734d074c5665ed037e79950788f52323d6dc0c42853cec372b-43302/share.png
+- `figures/ev-seawater-chart.svg` | HTTP 200 | 20076 bytes | SHA-256 `64e100c98a4b309734ce2f874bffcdf638dbf3322dc9b008f4cb65fcc05326c2` | https://conjectures.claude.com/data/c/136/v3/files/64e100c98a4b309734ce2f874bffcdf638dbf3322dc9b008f4cb65fcc05326c2-20076/figures/ev-seawater-chart.svg
+- `figures/ev-pockets-chart.svg` | HTTP 200 | 325235 bytes | SHA-256 `795270451aeb79b53b9b8aa00fda27c8a5f4b2627253b8aef58f3886d9619095` | https://conjectures.claude.com/data/c/136/v3/files/795270451aeb79b53b9b8aa00fda27c8a5f4b2627253b8aef58f3886d9619095-325235/figures/ev-pockets-chart.svg
+- `figure.svg` | HTTP 200 | 45959 bytes | SHA-256 `e0772fc572be7314c98368ef2475506858a6c51857b7762b0afc30047ef13760` | https://conjectures.claude.com/data/c/136/v3/files/e0772fc572be7314c98368ef2475506858a6c51857b7762b0afc30047ef13760-45959/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Protein iodination is best known from the thyroid, which attaches iodine to the aromatic rings of tyrosines in thyroglobulin. Tryptophan and phenylalanine also have aromatic rings, but neither is established as a natural site of iodination in proteins. If the conjecture is correct, some bacteria would iodinate tryptophan, and possibly phenylalanine, at single residues of certain exported proteins. Natural proteins would thus be more chemically diverse than is now recognized.
 
+### Block `sum`
+
 Outside the thyroid, iodinated tyrosines and histidines have been found in plant proteins [1] and produced by peroxidases in vitro [2]. In bacteria, the known targets of iodination include small molecules [3][4] and a tryptophan of the peptide darobactin [5]. A 2020 grant report (17H03788) also describes iodotyrosine in a marine bacterium’s haloperoxidase-like protein. A reanalysis of public mass spectra from seawater, cultured bacteria, two soils, and one bog now reveals iodine, mostly on single residues, in bacterial binding proteins and transporters. Accidental iodination would be expected to spare some copies of a protein, yet many of these residues carried iodine whenever they were detected. In seawater, nine tryptophans or phenylalanines were iodinated in all 55 of their spectra, mostly from one dataset (Fig. 1a, b). In six cultures of the marine bacterium *Cellulophaga*, one tryptophan of the glycan-binding protein SusD was likewise always iodinated, whereas other detected tryptophans never were. Some bacteria may thus add the iodine themselves, to single tryptophans and phenylalanines in their exported binding proteins and transporters.
+
+### Block `fig`
 
 ![The thyroid adds iodine to tyrosines of thyroglobulin, whereas marine bacteria may add it to one tryptophan or phenylalanine of an exported binding protein or transporter, and bars show that nine residues in seawater always carried iodine, that artifacts often left copies unmodified and that one tryptophan carried iodine in six Cellulophaga cultures, whereas no other tryptophan detected in three of them did.](figure.svg)
 
 Some marine bacteria may iodinate single residues of exported proteins. (a) The thyroid iodinates tyrosines of thyroglobulin, whereas bacterial exported binding proteins and transporters carry iodine (I) on tryptophan (Trp) or phenylalanine (Phe). Sites are illustrative, and bacterial ring positions are unspecified. An unknown bacterial enzyme may add the iodine (dashed), although sample preparation remains a possible source. (b) Bars show the percentage of modified residues or peptides never detected unmodified. Nine of nine residues in seawater proteins were iodinated in all 55 of their mass spectra, mostly from one dataset. Artifacts often leave copies unmodified. In two artifact controls, 19 of 47 peptides with oxidized tryptophan (accidental oxidation) and 0 of 14 iodinated peptides (one is bovine aprotinin) of a horse cartilage sample (accidental iodination) were always modified. (c) In six cultures of the marine bacterium *Cellulophaga*, one tryptophan of the glycan-binding protein SusD was iodinated in all 28 of its spectra, whereas none of 1,552 other tryptophans detected in three of the cultures (control) carried iodine.
 
-### In seawater mass spectra, mostly from one dataset, nine residues of exported bacterial proteins always carried iodine.
+### Block `ev-seawater`: In seawater mass spectra, mostly from one dataset, nine residues of exported bacterial proteins always carried iodine.
 
 Public seawater metaproteomes were searched for halogenated peptides, because gene order in bacteria suggests that some exported binding proteins carry a halogen. The search found iodine at nine sites in ABC substrate-binding proteins, lectin-like proteins (LamG, PA14, and CBM9-like), and one TonB-dependent transporter. Fragment ions identified these sites as seven tryptophans and two phenylalanines. Six of the sites carried only iodine and were also recovered by a second search program, whereas the other three, all tryptophans, were inferred from mass alone to carry iodine plus a CH₂ or HNCO adduct. One spectrum, from a relative of one protein, instead fit two iodines. Four of the nine sites and 35 of the 55 spectra matched one order of Latescibacterota. Among the main dataset’s 162,674 spectra, immonium ions (single-residue fragments, counted without a database search) were more common for iodotryptophan (35 spectra) and iodophenylalanine than for iodohistidine and iodotyrosine. However, 26 of the 35 iodotryptophan spectra were not assigned to a peptide, and in a second laboratory’s seawater dataset only the iodotyrosine ion recurred (39 spectra). Iodine was not found on contaminating keratin in the main dataset or on 1,371 other tryptophan-containing peptides, which by definition exclude the iodinated sites. If iodination were accidental, like side reactions during sample preparation [6], some copies of an affected protein would be expected to escape it. Two artifacts examined for comparison behaved in this way. Of 47 peptides with an oxidized tryptophan, 28 were also detected unmodified (Fig. 2). Likewise, accidental iodination in a horse cartilage proteome, which affected 11 tryptophans and three tyrosines but no phenylalanines, always left unmodified copies. The nine sites, by contrast, were iodinated in all 55 of their spectra (29 peptide-run pairs; 50 spectra from one main dataset, 24 from one site), and this lack of a detected unmodified form sets them apart from both artifacts (Fig. 2).
 
@@ -29,7 +42,7 @@ Nine residues of exported bacterial proteins carried iodine (I) whenever detecte
 - **Method** A custom program matched spectra to tryptic peptides with one added mass, using decoy masses as controls. Cysteine alkylation, which some protocols omit [9], was treated as a fixed modification. A match required a precursor error within 5 ppm and a score of at least 15 (22 for ion traps), and the stricter cutoff was 30 (35 for ion traps). Sites were pooled from several exploratory searches without an overall false discovery rate (FDR), and Sage (1% FDR) served as the second program. The replication test was specified in advance and covered 181,908 spectra.
 - **Outputs** Counts of iodinated and unmodified spectra for each site, and of immonium ions for each residue type.
 
-### Mass spectra from *Cellulophaga* cultures, two soils, and one bog show that iodination, mostly of single residues, extends beyond seawater samples.
+### Block `ev-cultures`: Mass spectra from *Cellulophaga* cultures, two soils, and one bog show that iodination, mostly of single residues, extends beyond seawater samples.
 
 Public proteomes of the marine bacterium *Cellulophaga* covered only one of four tryptophans predicted to carry a halogen. This residue, in the glycan-binding protein SusD, was iodinated in all 28 of its spectra from six cultures, whereas 1,552 other tryptophans lacked iodine (Fig. 1c). Such restriction to a predicted site is consistent with iodination by the cells. In three runs of the same strain from a second laboratory, this site was again the only iodinated tryptophan found (six spectra, whose isotope ratios fit iodine, with one weak unmodified counterpart). Terrestrial samples also contained iodinated proteins: in one Dutch soil, five variants of the binding protein XylF carried iodine on a putative sugar-binding tryptophan, and a second sample of the same batch reproduced all five. In that soil (12 spectra) and in a prairie soil (PXD008895, one spectrum), however, a SusD peptide carried iodine on both of its tryptophans, so the mark is not always confined to a single residue. In one Minnesota bog, XylF was iodinated too, although in only 5 of 10 spectra. Iodination was more consistent in six kinds of TonB-dependent transporter from the bog’s Acidobacteriota (91 spectra, with no clearly unmodified counterpart). The iodine was assigned to phenylalanine, tyrosine or, on mostly indirect evidence, tryptophan. Accidental iodination would be expected to spread beyond these residues, yet 393 other peptides of the same transporters lacked iodine. In these transporters, as in the cultures, iodination was confined to particular sites.
 
@@ -40,7 +53,7 @@ Public proteomes of the marine bacterium *Cellulophaga* covered only one of four
 - **Method** Cultures, soil and bog were searched separately under different criteria, and the other peptides of each dataset served as controls. The further soil samples were tested indirectly, by counting unmodified forms in searches that did not allow iodine. The score cutoff for the second laboratory’s spectra, the soil replication, the criterion for iodinated sites in the bog and the deep-peat test were specified in advance. The cutoff for the targeted SusD search was exploratory, and three bog matches were excluded post hoc.
 - **Outputs** Counts of iodinated and unmodified spectra for each site in the cultures, soil and bog.
 
-### In protein models superposed on selected reference structures, five of the iodinated seawater tryptophans lie near predicted sugar-binding pockets.
+### Block `ev-pockets`: In protein models superposed on selected reference structures, five of the iodinated seawater tryptophans lie near predicted sugar-binding pockets.
 
 Six of the iodinated seawater sites (five tryptophans and one phenylalanine) were mapped onto structural models of close homologs. Each model was superposed on a reference structure of a related protein, whose bound sugar marked the likely binding pocket (Fig. 3a). All six sites lay within 6 Å of the sugar (range, 2.3–5.6 Å). Because iodination could simply favor surface residues, other tryptophans and phenylalanines with similar exposure served as controls, and only 3 of these 28 residues lay within the same distance (Fisher’s exact test, *P* = 6 × 10⁻⁵). The difference held for tryptophans alone (5 of 5 sites compared with 3 of 15 controls, *P* = 0.004; Fig. 3b), and it remained when only tryptophans in reliable models were counted. With these reference structures, the models thus suggest that the iodinated seawater tryptophans lie preferentially at binding pockets.
 
@@ -55,7 +68,7 @@ In models of close homologs, five tryptophans iodinated in seawater proteins lie
 - **Method** The sugar was transferred from each reference structure to the superposed model, and its distance from each aromatic ring was measured. The 6 Å cutoff was exploratory.
 - **Outputs** The distance of each residue from the sugar, and the fraction within 6 Å for the sites and for each control set.
 
-### Genomes that encode the iodinated seawater proteins often contain candidate genes for iodination but do not single out an enzyme.
+### Block `ev-genomes`: Genomes that encode the iodinated seawater proteins often contain candidate genes for iodination but do not single out an enzyme.
 
 Genomes matching the seawater peptides were examined for two protein families that could supply an iodinating enzyme. The first resembles haloperoxidases, which are known halogenating enzymes [10]. Of 11 genomes matched to iodinated peptides, 6 had a vanadium haloperoxidase-like gene (intact in 4). The second family, CRTAC1/UnbV, consists of exported β-propeller proteins. In a separate count, seven of eight genomes that encode an iodinated site had many β-propeller genes (8–45 each). By contrast, only 40 of 576 unmodified peptides came from genomes with eight or more such genes. Because the genes for an enzyme and its substrate could lie close together, gene neighborhoods were also analyzed. In each of two phyla, β-propeller genes were enriched beside genes for the iodinated protein families: Chloroflexota had 23 such neighbors where 1 was expected, and Verrucomicrobiota had 372 where 74 were expected. If these neighbors encode a residue-specific enzyme, they should preferentially accompany genes whose products have the target residue. In Verrucomicrobiota, genes for the lectin-like LamG proteins were indeed more likely to encode tryptophan at the iodinated position when they had such a neighbor. However, this association did not replicate at any of the seven iodinated sites tested. The iodinating enzyme remains unknown, as does the purpose of iodination.
 
@@ -66,12 +79,14 @@ Genomes matching the seawater peptides were examined for two protein families th
 - **Method** A β-propeller gene was counted as a neighbor if it lay up to two genes from a binding protein gene, or up to three from a transporter gene. Each alignment position was ranked for association with such a neighbor, with stratification by genus, and replication required a rank in the top 5%. These position tests were specified in advance, whereas the counts for whole gene families and the cutoff of eight genes were exploratory.
 - **Outputs** Gene counts for each genome, observed and expected neighbors for each phylum, and an association rank for each site.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some marine bacteria iodinate single tryptophans and phenylalanines in exported binding proteins and transporters…*
 
 1. **Do iodinated tryptophans form halogen bonds that help binding proteins tell similar glycans apart?** One iodine atom could let proteins recognize sugars through a bond no standard amino acid makes. Some structural models place five iodinated tryptophans near predicted sugar pockets, where halogens may matter: fluorinating tryptophans in a *Ralstonia solanacearum* lectin changed its glycan affinity [11]. Iodine can form halogen bonds, short directional contacts with oxygen [12], so an iodotryptophan stacked against one sugar might grip a particular hydroxyl on the neighboring sugar. Finding such bonds could reveal glycan preferences that protein sequences alone would miss.
 2. **Is iodine a micronutrient that some marine bacteria need for growth on dilute glycans?** The list of elements that bacteria need in nature may still be incomplete. Bromine had no known essential function in animals until it proved necessary for a collagen cross-link and for *Drosophila* survival [13]. One marine flavobacterium can accumulate iodine [14], and another, *Cellulophaga*, appears to carry it on a glycan-binding protein, where the iodine might tighten binding enough to capture dilute glycans. An answer could explain why such bacteria gather iodine, revealing a requirement that is hidden in sugar-rich cultures.
+
+### Block `refs`
 
 1. Kiferle et al. 2021, Frontiers in Plant Science. “Evidences for a Nutritional Role of Iodine in Plants.” Re-searching public *Arabidopsis thaliana* proteomic spectra identified 106 iodinated peptides, mostly at Tyr with five at His, in chloroplast photosynthetic proteins and root peroxidases. [Link](https://doi.org/10.3389/fpls.2021.616868)
 2. Jokumsen et al. 2024, Free Radical Biology and Medicine. “Elevated levels of iodide promote peroxidase-mediated protein iodination and inhibit protein chlorination.” Peroxidase/H2O2 systems with rising iodide iodinated anastellin and albumins in vitro, reaching over 20% modification at specific Tyr and His residues of BSA while suppressing chlorination. [Link](https://doi.org/10.1016/j.freeradbiomed.2024.04.230)
@@ -88,7 +103,7 @@ Genomes matching the seawater peptides were examined for two protein families th
 13. McCall et al. 2014, Cell. “Bromine Is an Essential Trace Element for Assembly of Collagen IV Scaffolds in Tissue Development and Architecture.” Bromide was a required cofactor for forming sulfilimine cross-links in collagen IV, and dietary bromine deficiency was lethal in *Drosophila*, whereas replenishment restored viability. [Link](https://doi.org/10.1016/j.cell.2014.05.009)
 14. Amachi et al. 2007, Applied and Environmental Microbiology. “Hydrogen Peroxide-Dependent Uptake of Iodine by Marine Flavobacteriaceae Bacterium Strain C-21.” The marine Flavobacteriaceae strain C-21 accumulated iodine in the presence of glucose and iodide, through uptake that depended on hydrogen peroxide. [Link](https://doi.org/10.1128/aem.01592-07)
 
-### Seawater metaproteomes
+### Block `dat1`: Seawater metaproteomes
 
 Public seawater metaproteome spectra from two laboratories (Sargasso Sea; Pacific, Atlantic and Southern Oceans), plus one Pacific set without sites and a South China Sea set from another laboratory
 
@@ -98,13 +113,13 @@ Public seawater metaproteome spectra from two laboratories (Sargasso Sea; Pacifi
 - [PXD030684](https://www.ebi.ac.uk/pride/archive/projects/PXD030684)
 - [PXD020896](https://www.ebi.ac.uk/pride/archive/projects/PXD020896)
 
-### Minnesota bog proteome
+### Block `dat2`: Minnesota bog proteome
 
 Public proteome spectra of one Minnesota peat bog
 
 - [PXD019912](https://www.ebi.ac.uk/pride/archive/projects/PXD019912)
 
-### Culture, soil and peat proteomes
+### Block `dat3`: Culture, soil and peat proteomes
 
 Public culture (*Cellulophaga*, *Ruegeria*), Dutch soil, prairie soil and Swedish peat proteome spectra
 
@@ -116,13 +131,13 @@ Public culture (*Cellulophaga*, *Ruegeria*), Dutch soil, prairie soil and Swedis
 - [PXD009096](https://www.ebi.ac.uk/pride/archive/projects/PXD009096)
 - [PXD008895](https://www.ebi.ac.uk/pride/archive/projects/PXD008895)
 
-### Horse cartilage proteome
+### Block `dat4`: Horse cartilage proteome
 
 Public cartilage proteome used as a reference for stray iodination
 
 - [PXD017153](https://www.ebi.ac.uk/pride/archive/projects/PXD017153)
 
-### Carrier genomes
+### Block `dat5`: Carrier genomes
 
 Genome assemblies holding the proteins with iodinated sites
 
@@ -136,7 +151,7 @@ Genome assemblies holding the proteins with iodinated sites
 - [GCA_965206595](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965206595/)
 - [GCA_002722645](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002722645/)
 
-### Reference structures
+### Block `dat6`: Reference structures
 
 Ligand-bound structures used to place modeled sites relative to a ligand
 
@@ -149,12 +164,12 @@ Ligand-bound structures used to place modeled sites relative to a ligand
 - [1KMP](https://www.rcsb.org/structure/1KMP)
 - [6ZAZ](https://www.rcsb.org/structure/6ZAZ)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [AF-A0A2E9RBD2](https://alphafold.ebi.ac.uk/entry/A0A2E9RBD2)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

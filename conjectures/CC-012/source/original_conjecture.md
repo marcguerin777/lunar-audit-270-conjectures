@@ -1,20 +1,34 @@
-# CC-012: A gut phage recombinase may shuffle nonidentical repeats within a gene
+# Original Conjecture CC-012 — A gut phage recombinase may shuffle nonidentical repeats within a gene
 
-- Official URL: https://conjectures.claude.com/genome-gazing/12
-- Catalog version: 7 (2026-12-17T16:18:48Z)
-- Official content_sha256: 8a35dcaf486c780460d90a5556747091de1739fdbdd4335f837b448994a4c7c4
+- **Official URL**: https://conjectures.claude.com/c/12
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:48Z
+- **Content SHA-256**: `8a35dcaf486c780460d90a5556747091de1739fdbdd4335f837b448994a4c7c4`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-element-chart.svg` | HTTP 200 | 19279 bytes | SHA-256 `24f809af5087dc0d903c85f3cb9e26cf7fa972efc2103dab8245bdf0ba260f93` | https://conjectures.claude.com/data/c/12/v7/files/24f809af5087dc0d903c85f3cb9e26cf7fa972efc2103dab8245bdf0ba260f93-19279/figures/ev-element-chart.svg
+- `figure.svg` | HTTP 200 | 36560 bytes | SHA-256 `4e3919960f39e0745831f5683b4a2ddb5efdcc7019cb3d33dc84c1e6099cfaa3` | https://conjectures.claude.com/data/c/12/v7/files/4e3919960f39e0745831f5683b4a2ddb5efdcc7019cb3d33dc84c1e6099cfaa3-36560/figure.svg
+- `figures/ev-livestock-chart.svg` | HTTP 200 | 23215 bytes | SHA-256 `5c195df58e769906cf5bb1f6f31a714f6ba6e593ca119b0e3a1a548ae3cb5cc7` | https://conjectures.claude.com/data/c/12/v7/files/5c195df58e769906cf5bb1f6f31a714f6ba6e593ca119b0e3a1a548ae3cb5cc7-23215/figures/ev-livestock-chart.svg
+- `figures/ev-molecules-chart.svg` | HTTP 200 | 33828 bytes | SHA-256 `b2aa22168984ee1b64622443ddcf83d299b5c95e7ccf5db16291f410ef79937d` | https://conjectures.claude.com/data/c/12/v7/files/b2aa22168984ee1b64622443ddcf83d299b5c95e7ccf5db16291f410ef79937d-33828/figures/ev-molecules-chart.svg
+- `share.png` | HTTP 200 | 47442 bytes | SHA-256 `c4f1a306515ba51b2ed1c15889917b72ca95bdb1f248781f9a9276a3c2c63d8e` | https://conjectures.claude.com/data/c/12/v7/files/c4f1a306515ba51b2ed1c15889917b72ca95bdb1f248781f9a9276a3c2c63d8e-47442/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some phages vary their host-binding proteins by DNA inversion, in which a recombinase switches a gene between a few alternative ends. If the conjecture is correct, a recombinase in certain gut phages would instead reorder short, nonidentical repeats inside a gene while preserving its reading frame. Because each additional repeat multiplies the possible orders, one gene could encode a vast number of protein variants. A protein would thus diversify through the order of its parts rather than through point mutation.
 
+### Block `sum`
+
 Programmed DNA inversions diversify genes in bacteria [1][2][3], plasmids [4][5][6], and viruses [7][8][9]. Recombination has also been reported to rearrange protein-coding repeats, both in the archaeal virus phiCh1 [10][11][12][13] and in an engineered system [14]. In phiCh1, the rearrangement occurs in two putative tail fiber genes [8][12] flanking a tyrosine recombinase gene, with circular intermediates [10]. Long reads from rodent and livestock guts now reveal phages in which tandem repeats vary widely in order. In one mouse-gut sample, copies of a prophage gene carried the same five repeats, each nine codons long, in 115 of their 120 possible orders (Fig. 1a, b). Short reads of this prophage from 127 studies link the variation to a tyrosine recombinase encoded beside the gene. In these reads, the order sometimes appeared fixed, with one repeat consistently last, but this was seen almost exclusively where the enzyme was mutated (Fig. 1c). The recombinase may therefore shuffle the repeats within one reading frame, allowing the phage to vary a protein without point mutations.
+
+### Block `fig`
 
 ![In typical phage inversion a recombinase swaps the ends of a gene, whereas in a mouse-gut prophage a tyrosine recombinase may shuffle five repeats inside one gene to give many protein variants, with bars below showing 115 orders observed against 112 expected at random, and a fixed order in 17 of 45 cases with a mutated recombinase but none of 96 with one unmutated within residues 1–369.](figure.svg)
 
 A tyrosine recombinase may shuffle repeats within one gut-phage gene. (a) Typical phage inversion switches a gene between alternative ends, whereas the recombinase of a mouse-gut prophage may reorder five nine-codon repeats to yield many protein variants. Solid lines mark observed features, dashed lines mark proposed ones, and the orders drawn are illustrative. (b) In one mouse-gut sample, 320 intact prophage DNA molecules carried 115 of 120 possible orders (vertical line, all possible), compared with 112 expected from uniform random sampling. (c) Bars show the percentage of prophage cases with a fixed order, inferred when one repeat was consistently last in short reads. Each case is one recombinase allele in one of 127 studies. Mutated alleles have an amino acid change or a disrupted reading frame, whereas unmutated alleles (control) have neither within residues 1–369. Order appeared fixed in 0 of 96 unmutated cases and 17 of 45 mutated cases, including 9 of the 12 with a disrupted frame.
 
-### Long reads from one mouse-gut sample reveal a prophage gene whose repeats vary in order, and short reads link this variation to a neighboring recombinase.
+### Block `ev-molecules`: Long reads from one mouse-gut sample reveal a prophage gene whose repeats vary in order, and short reads link this variation to a neighboring recombinase.
 
 In this Mu-like prophage (phage 1), a tail-region gene of unknown function contains nine-codon repeats that differ in sequence but meet at identical 9-bp junctions. The gene had four versions, with 3, 5, 7, or 15 repeats, and the five-repeat version occurred in 115 of 120 possible orders (Fig. 2a). Yet across all versions, 589 of 597 DNA molecules carried an intact gene, with its full set of repeats in frame. The other eight suggest one possible mechanism, because they retained every repeat but carried inversions, with all breakpoints inside junctions. A tyrosine recombinase encoded downstream, next to a reversed copy of the junction, could invert the DNA between this copy and a junction, displacing repeats from the gene. Further inversions would then return them in a new order (Fig. 1a). To assess the enzyme’s role, its alleles were identified in short reads of phage 1 from 127 studies, mostly of human guts, with each allele counted as one case per study. A fixed order, inferred when one repeat was consistently last, was seen in none of 96 cases with an unmutated recombinase. By contrast, it occurred in 17 of 45 mutant cases (*P* = 3 × 10⁻¹⁰), including 9 of the 12 with a disrupted recombinase reading frame (Fig. 2b). Four of the nine share one break region and one order and are probably one clone. With each distinct mutant allele counted once, 14 of 41 had a fixed order (*P* = 7 × 10⁻⁹). This association indirectly implicates the enzyme in shuffling.
 
@@ -29,7 +43,7 @@ Repeat order varies in a prophage gene, and fixed order is associated with mutat
 - **Method** A custom program identified repeats, junctions (TTCGGGAAC), and their orientations without using base qualities, and the counts were checked with independent programs. Molecules were assigned to host integration sites by their flanking sequence, and genes were annotated with pyrodigal and Pfam. The evenness of orders was tested by chi-square, and in the model of unbiased inversion, each inversion was as likely as its reverse. The prediction that at least 10% of molecules would carry inversions was specified in advance. In short reads, variation at the last repeat was compared among recombinase alleles, which counted as mutated if they had an amino acid change within residues 1–369 (of 385) or a disrupted reading frame. Disrupted frames were identified without full blinding to repeat order.
 - **Outputs** Counts of intact molecules, inverted molecules, and distinct orders for each version of the gene, with evenness statistics, and annotations of the locus, including the catalytic residues of the recombinase.
 
-### Long reads show that repeat order also varies in a related element but is nearly fixed in one lineage mutated at the proposed inversion site.
+### Block `ev-element`: Long reads show that repeat order also varies in a related element but is nearly fixed in one lineage mutated at the proposed inversion site.
 
 The guts of mice from another laboratory contained a second element that is organized like the first prophage (phage 1). The second element has the same 9-bp junction between repeats, a reversed copy of the junction downstream, and a similar recombinase (about 80% amino acid identity). Its repeats also varied widely in order: in one mouse (fecal samples pooled over time), 564 molecules had the same nine repeats in 285 different orders, although one order accounted for about a third of the molecules. As in phage 1, a few molecules carried inversions (17 of 1,348 across four libraries). Because the proposed inversions occur between a junction and the reversed copy, a mutation in this copy could hinder shuffling. One lineage of the element offered a natural test, as it carried a single-nucleotide substitution at this site but was otherwise unchanged across 11,900 bp and had an intact recombinase gene. Nearly all molecules of this mutant (57 of 59) shared one order (Fig. 3). By contrast, in a lineage without the substitution, the commonest order accounted for only one-quarter of the molecules (17 of 69). The nearly fixed order of the mutant could therefore reflect impaired inversion.
 
@@ -44,7 +58,7 @@ Repeat order varies in a prophage-like element from mouse gut but is nearly fixe
 - **Method** The custom program used for phage 1 identified repeats, junctions, and their orientations, and the counts were checked with independent programs. The share of molecules in the commonest order was compared between the two lineages, and flanking sequence was used to assign molecules to host integration sites.
 - **Outputs** Counts of intact and inverted molecules in each library, counts of orders in each lineage, and the main order at each scorable integration site of the mutant lineage.
 
-### Genomes and metagenome assemblies reveal a family of 242 putative gut-phage loci that have the same layout of repeats and recombinase.
+### Block `ev-family`: Genomes and metagenome assemblies reveal a family of 242 putative gut-phage loci that have the same layout of repeats and recombinase.
 
 To find relatives of the mouse-gut prophage (phage 1), the DNA around homologs of its recombinase was searched for repeats that meet at evenly spaced 9-bp junctions, with a reversed copy of the junction nearby. Loci with this layout were found in the rumen and in the guts of humans, pigs, and mice. These loci included 85 different full-length recombinases and 14 junction sequences, which were not paired at random. Instead, nearly every recombinase occurred with only one junction sequence. Related recombinases also tended to share a junction sequence, which changed less often along the recombinase tree than in any of 2,000 permutations. For several of the junction sequences, the resemblance to phage 1 went beyond layout, as the order of the repeats differed among single molecules. A screen of 7,226 genomes of cultured Bacteroidales also found one relative of phage 1, in the pig-gut bacterium *Sodaliphilus pleomorphus* DSM 108610. Reanalysis of its genome [15] revealed a prophage with 15 repeats and a recombinase that differs from that of phage 1 at a single residue (A211T). Together, these results place phage 1 in a diverse family of loci, at least some of which share its variable repeat order.
 
@@ -55,7 +69,7 @@ To find relatives of the mouse-gut prophage (phage 1), the DNA around homologs o
 - **Method** Homologs had at least 50% identity to the phage 1 recombinase over at least 300 residues. Each window was searched for the layout by a custom program, and the search was rerun with independent programs, using block-shuffled windows, other spacings, mock reversed sequences and other integrase genes as controls. Pairwise global identities (parasail) were used to build an average-linkage tree, on which changes of junction sequence were counted by Fitch parsimony and compared with 2,000 label permutations.
 - **Outputs** The junction sequence, junction count, and recombinase of each locus, changes of junction sequence on the observed and permuted trees, and the similarity of the *S. pleomorphus* prophage to phage 1.
 
-### Gut metagenome reads from livestock and other animals indicate that repeat order also varies in most of the related lineages examined.
+### Block `ev-livestock`: Gut metagenome reads from livestock and other animals indicate that repeat order also varies in most of the related lineages examined.
 
 Relatives of the mouse-gut prophage (phage 1) were examined in long reads, which show repeat order directly. In pig guts, nanopore reads revealed 16 different orders among just 17 full-length arrays of repeats. A wider long-read survey of mice, hamsters, pigs, cattle, sheep, and rumen fluid likewise found many orders in 10 of 11 lineages, but not in any of 220 controls simulated with a fixed order (Fig. 4). All ten of these lineages, one of which was phage 1 in other mice and several of which shared an element, sample or study, carried phage genes, and seven mostly kept a constant set of repeats. Because short reads cover only two to four repeats, variation in these data was instead inferred from the last repeat of each array. By this measure, 13 of 19 lineages from pigs, cattle, goats, and other animals had many orders, whereas four had a fixed order and two were intermediate. This count was limited to lineages that were unmutated at the proposed inversion site, a reversed copy of the junction between repeats. The short reads also showed more frequent inversion at this site in lineages with many orders (10 of 500 DNA fragments) than in those with one or few (1 of 472 fragments). The evidence for variable repeat order thus extends from mice to livestock.
 
@@ -70,11 +84,13 @@ Gut metagenomes indicate that repeat order varies in most examined relatives of 
 - **Method** Runs were selected with a 31-nucleotide sequence spanning the reversed copy and with 27 single-nucleotide variants. A custom program scored short-read lineages (variants of the locus within one run) with at least three kinds of repeat and 20 fragments before deduplication. A lineage had many orders if its commonest last repeat occurred in at most 75% of fragments, and a fixed order if it occurred in at least 90%. Subfamilies were defined by clustering recombinases at 90% identity. The family-wide and mechanism tests were specified in advance, whereas the count of 19 lineages and the inspection of recombinase genes were exploratory. Inversion counts, which were checked independently, did not include two amplified macaque samples, a pig lineage with an insertion at the reversed copy, a wild-boar lineage fixed in the inverted state or two separately analyzed cattle lineages (ERR3275112, SRR27608065).
 - **Outputs** The class of each lineage (many orders, fixed order or intermediate), the fraction of inverted fragments in each class and the fraction of subfamilies with many orders.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some gut phages use a tyrosine recombinase to shuffle repeats within one gene…*
 
 1. **Does reordering the repeats change which bacterial capsules a phage can bind?** Many gut bacteria continually change their surfaces, and reversible shuffling could let some phages keep pace. In *Bacteroides thetaiotaomicron*, a relative of these phages’ known hosts, switchable polysaccharide capsules dictate which phages can infect [17]. The shuffled gene, though uncharacterized, lies among tail genes, so its repeats might stack into a capsule-binding site, much as variable repeats form the sugar-binding surface [18] of a jawless vertebrate’s immune receptor. An answer could show whether the same parts, merely reordered, recognize different sugars.
+
+### Block `refs`
 
 1. Milman et al. 2023, Nucleic Acids Research. “Systematic identification of gene-altering programmed inversions across the bacterial domain.” Over 11,000 gene-altering programmed inversion loci were predicted across bacteria, including Type II restriction-modification targets, with long-read data confirming intra-population heterogeneity. [Link](https://doi.org/10.1093/nar/gkac1166)
 2. Manso et al. 2014, Nature Communications. “A random six-phase switch regulates pneumococcal virulence via global epigenetic changes.” In pneumococcal strain D39, inverted-repeat recombination among *hsdS* genes, presumed Cre-recombinase-mediated, generated six SpnD39III specificities altering methylation, gene expression, opacity, and virulence. [Link](https://doi.org/10.1038/ncomms6055)
@@ -95,13 +111,13 @@ Gut metagenomes indicate that repeat order varies in most examined relatives of 
 17. Porter et al. 2020, Nature Microbiology. “Phase-variable capsular polysaccharides and lipoproteins modify bacteriophage susceptibility in Bacteroides thetaiotaomicron.” In *Bacteroides thetaiotaomicron*, phase-variable capsular polysaccharides dictated host tropism for a collection of 71 phages, and phage predation selected for expression of nonpermissive capsules. [Link](https://doi.org/10.1038/s41564-020-0746-5)
 18. Han et al. 2008, Science. “Antigen Recognition by Variable Lymphocyte Receptors.” A jawless vertebrate’s antigen receptor, assembled combinatorially from leucine-rich repeats, bound a blood-group trisaccharide on the repeats’ concave surface, with a variable insert contributing to specificity. [Link](https://doi.org/10.1126/science.1162484)
 
-### Mouse-gut long reads
+### Block `dat1`: Mouse-gut long reads
 
 Long accurate reads of one mouse-gut sample spanning the phage 1 locus
 
 - [ERR12660948](https://www.ebi.ac.uk/ena/browser/view/ERR12660948)
 
-### Second-element long reads
+### Block `dat2`: Second-element long reads
 
 Long reads of mouse-gut samples from another laboratory (PRJDB39835), spanning the second element
 
@@ -112,7 +128,7 @@ Long reads of mouse-gut samples from another laboratory (PRJDB39835), spanning t
 - [DRR844398](https://www.ncbi.nlm.nih.gov/sra/?term=DRR844398)
 - [DRR844399](https://www.ncbi.nlm.nih.gov/sra/?term=DRR844399)
 
-### Cross-study short reads
+### Block `dat3`: Cross-study short reads
 
 Public gut metagenome runs scored for recombinase allele and last repeat, one per allele-study pair
 
@@ -258,13 +274,13 @@ Public gut metagenome runs scored for recombinase allele and last repeat, one pe
 - [SRR9128908](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9128908)
 - [SRR9699914](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9699914)
 
-### Prophage host genome
+### Block `dat4`: Prophage host genome
 
 Metagenome-assembled genome of *Lepagella* sp003979075, host of the phage 1 insertion site
 
 - [GCA_910578665.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910578665.1/)
 
-### Sodaliphilus strain genomes
+### Block `dat5`: Sodaliphilus strain genomes
 
 Complete and draft genomes of *Sodaliphilus pleomorphus* DSM 108610, carrying a 15-repeat relative
 
@@ -274,7 +290,7 @@ Complete and draft genomes of *Sodaliphilus pleomorphus* DSM 108610, carrying a 
 - [NZ_VULT01000012.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_VULT01000012.1)
 - [PRJNA561470](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA561470)
 
-### Animal-gut read runs
+### Block `dat6`: Animal-gut read runs
 
 Short-read and nanopore runs from guts of pigs, cattle, goats, sheep, and other animals
 
@@ -345,10 +361,10 @@ Short-read and nanopore runs from guts of pigs, cattle, goats, sheep, and other 
 - [SRR5786452](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5786452)
 - [SRR9184936](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9184936)
 
-### Pfam
+### Block `dat7`: Pfam
 
 Protein family profiles used to annotate the tail-region gene and recombinase
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

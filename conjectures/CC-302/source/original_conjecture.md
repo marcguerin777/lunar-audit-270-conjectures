@@ -1,20 +1,34 @@
-# CC-302: The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria
+# Original Conjecture CC-302 — The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/302
-- Catalog version: 1 (2026-12-17T16:22:02Z)
-- Official content_sha256: 20f9a855e53b8ae7500d323a8cedc965d4252d5cc8ff9bb2b04a6009eb475ed3
+- **Official URL**: https://conjectures.claude.com/c/302
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:02Z
+- **Content SHA-256**: `20f9a855e53b8ae7500d323a8cedc965d4252d5cc8ff9bb2b04a6009eb475ed3`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 43620 bytes | SHA-256 `6c8e51d8f277bf31b26db472b4f36aef450ee97c2626f707faa7a0825f2a1be9` | https://conjectures.claude.com/data/c/302/v1/files/6c8e51d8f277bf31b26db472b4f36aef450ee97c2626f707faa7a0825f2a1be9-43620/figure.svg
+- `figures/ev-sites-chart.svg` | HTTP 200 | 27327 bytes | SHA-256 `88dc1e72be63222e72e936dd3ccb735bf1f9530b7b40c771d2f18dfec5ff64ef` | https://conjectures.claude.com/data/c/302/v1/files/88dc1e72be63222e72e936dd3ccb735bf1f9530b7b40c771d2f18dfec5ff64ef-27327/figures/ev-sites-chart.svg
+- `figures/ev-tmrna-chart.svg` | HTTP 200 | 26011 bytes | SHA-256 `b082c5dea90a18c0121180458391bf1dfc4aa0304425a807e41c799ee02a6753` | https://conjectures.claude.com/data/c/302/v1/files/b082c5dea90a18c0121180458391bf1dfc4aa0304425a807e41c799ee02a6753-26011/figures/ev-tmrna-chart.svg
+- `share.png` | HTTP 200 | 35003 bytes | SHA-256 `c1b6f43dd2918263242ba8351a02d4139c42b89721c1262fda432369eef0be16` | https://conjectures.claude.com/data/c/302/v1/files/c1b6f43dd2918263242ba8351a02d4139c42b89721c1262fda432369eef0be16-35003/share.png
+- `figures/ev-ends-chart.svg` | HTTP 200 | 32663 bytes | SHA-256 `fe744262a70411855733fa1904a99e0405a6dee670bad4ac55e43933929aa51a` | https://conjectures.claude.com/data/c/302/v1/files/fe744262a70411855733fa1904a99e0405a6dee670bad4ac55e43933929aa51a-32663/figures/ev-ends-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The standard genetic code has three stop codons, but some bacteria have lost one by reassigning it to an amino acid. The opposite change, from sense codon to stop, is known mainly in organelles. If the conjecture is correct, the leucine codon UUA would serve as a fourth stop in one clade of myxobacteria, ending some core genes and even the peptide tag that tmRNA adds to proteins on stalled ribosomes. Bacteria could thus gain stop codons as well as lose them.
 
+### Block `sum`
+
 Sense codons have become stops in some plastids [1] and apparently in some archaea [2][3], but a large screen of bacterial genetic codes used a method that cannot detect such changes [4]. Unreviewed reports point to a possible bacterial case, a *Polyangiaceae* clade that appears to lack the tRNA for UUA and has this codon at gene ends [5][6] (Fig. 1a). Alignments with homologous proteins now reproduce this gene-end pattern in six genomes of the clade. Of the UUAs scored, 89% lie where the homologs end, as do 86–96% of standard stop codons (Fig. 1b). In each of two further clade genomes tested, UUA also lies at the ends of some core genes. Separate evidence comes from the tmRNA tag (Fig. 1c), whose reading frame ends on UUA in all 15 clade genomes counted but in none of 387 tags from relatives. UUA may therefore act as a stop codon in this clade, ending both the tag and those core genes.
+
+### Block `fig`
 
 ![A drawing contrasts relatives, where a tRNA reads UUA inside a gene as leucine, with one Polyangiaceae clade, where that tRNA was not found and UUA at the gene end is a proposed fourth stop codon, and bars show 89% of scored clade UUAs at gene ends against 0.4% in relatives, and UUA ending all 15 clade tmRNA tags but none of 387 from relatives.](figure.svg)
 
 The leucine codon UUA may be a fourth stop in one *Polyangiaceae* clade. (a) Most relatives outside the clade encode tRNA-Leu(UAA), which reads UUA inside genes as leucine (Leu). In the clade, this tRNA went undetected in all 18 genomes, and UUA lies at some gene ends. Dashed lines mark proposed or undetected features. (b) A codon is scored as a gene end where aligned homologous proteins end. Gene ends account for 86–96% (range, pale segment) of standard stop codons and 89% of scored UUAs in six clade genomes, compared with 0.4% of scored UUAs in 24 relatives’ genomes (control). (c) The tag that tmRNA adds to proteins on stalled ribosomes normally ends at a stop codon. The tag’s reading frame ends on UUA in 15 of 15 clade tags but in none of 387 tags from relatives. In eight newer clade genomes, represented at right, UUA follows the tag’s final two alanine (Ala) codons, where 13 relatives have UAA or UAG.
 
-### Alignments with homologous proteins place UUA at gene ends in one *Polyangiaceae* clade and, less consistently, in several groups of actinomycetes.
+### Block `ev-ends`: Alignments with homologous proteins place UUA at gene ends in one *Polyangiaceae* clade and, less consistently, in several groups of actinomycetes.
 
 Homologous proteins should end at the position of a stop codon but continue past a sense codon (Fig. 2a). When UUAs were scored on this basis, homologs ended at 89% of them in six clade genomes, compared with only 0.4% in 24 relatives outside the clade (Fig. 2b). The percentage in the clade is within the range for standard stop codons (86–96%), although UUA made up only about 5% of the gene ends scored in these six genomes. The scoring method used for actinomycetes gave a similar result in the clade, with homologs ending at 92% of scored UUAs and 98% of standard stop codons. Homologs also ended at nearly all scored UUAs in two further clade genomes. The genes ending on UUA included some core genes in both genomes, although core genes were significantly overrepresented among them in only one. Moreover, in four pairs of clade genomes, the sequence beyond UUA gene ends resembled that beyond standard stop codons, with about 20 frameshifting indels per kb, compared with 0.5 inside genes. Where the paired genome had another codon at a UUA gene end, that codon was a standard stop codon 97 times and a sense codon 13 times (3 of them leucine). Outside the clade, the gene-end pattern was found in several actinomycete groups and the *Chloroflexota* lineage QHBQ01, but not in 537 other *Polyangiaceae* genomes. Such a pattern could arise if the UUAs were merely mutated remnants of lost stop codons. In the genomes that show the pattern, however, the similar codons UCA, CUA, and UUG ended genes about 10–100 times less often than UUA, which argues against this explanation. Together, these results reproduce earlier, unreviewed reports of UUA gene ends [5][7] and suggest that UUA serves as a stop in the clade.
 
@@ -29,7 +43,7 @@ Alignments place UUA at gene ends in one *Polyangiaceae* clade and, less consist
 - **Method** Genomes were screened for fourfold enrichment of UUA in the final 20% of gene length. Each UUA-containing gene was then aligned to as many as five homologs (DIAMOND blastp, identity ≥30%; as many as 15 in the count that gave 89% and 0.4%, and 25 for NOSO6 and GCA_982529355.1), and a site was scored as a gene end or as internal if at least two-thirds of the homologs agreed. An alignment indicated a gene end if it stopped at the UUA, within five residues of the homolog’s C-terminus. At least one homolog per site was required (two for NOSO6 and GCA_982529355.1). Indels between paired genomes were counted from each gene end to the next in-frame standard stop codon (up to 60 codons). The boundaries of the six-genus *Trebonia* group and some comparisons with standard stop codons were exploratory.
 - **Outputs** Gene ends and internal sites were counted for UUA and standard stop codons in each genome and lineage. In NOSO6 and GCA_982529355.1, genes ending on UUA were counted separately among the 97 core genes and among the remaining genes.
 
-### tmRNA sequences also place UUA at the end of every tag identified in the *Polyangiaceae* clade but of none in its relatives.
+### Block `ev-tmrna`: tmRNA sequences also place UUA at the end of every tag identified in the *Polyangiaceae* clade but of none in its relatives.
 
 The short reading frame that encodes the tmRNA tag normally ends at a stop codon, so it offers a test of UUA that does not rely on protein alignments. Searches identified this frame in 15 of 18 clade genomes, and it ended on UUA in all 15 (Fig. 3a) but in none of 387 tags from relatives. Two more tags from the clade, which the automated search had missed, also ended on UUA. In eight newer clade genomes, UUA directly followed the two alanine codons that complete the tag, exactly where 13 of 13 relatives had the stop codon UAA or UAG (Fig. 3b). The tags thus provide a second line of evidence that the clade uses UUA as a stop.
 
@@ -44,7 +58,7 @@ The tmRNA tag reading frame, which normally ends at a stop codon, ends on UUA in
 - **Method** In the GTDB genomes, tmRNA genes were predicted with ARAGORN, and the position of the first UUA or standard stop codon in each tag reading frame was compared with the end of the tag in relatives. The newer genomes and their relatives were compared at the codon that follows the tag’s final two alanine codons. Under a criterion specified in advance, tags counted as support if at least half of those identified in a lineage ended on UUA.
 - **Outputs** For each genome with an identified tag, the analysis gave the codon on which the reading frame ends.
 
-### Searches of the *Polyangiaceae* clade’s genomes did not detect the tRNA that reads UUA as leucine, although most relatives retain it.
+### Block `ev-trna`: Searches of the *Polyangiaceae* clade’s genomes did not detect the tRNA that reads UUA as leucine, although most relatives retain it.
 
 UUA is read mainly by the leucine tRNA with the anticodon UAA, tRNA-Leu(UAA), as shown in *Streptomyces* [9], so a lineage without this tRNA would lack the usual means of translating the codon as leucine. The tRNA gene was not detected in any of the 18 clade genomes (Fig. 1a), although most of them, including three that are closed or nearly closed, encode the other four leucine tRNAs. By contrast, the gene was present in 370 of the 394 relatives that encode those four. It was also present in most actinomycetes that have UUA gene ends, including 28 of 29 *Glycomyces* genomes and the majority of *Trebonia* genomes. Together with the gene ends and tmRNA tags, the failure to detect this tRNA in the clade suggests that UUA acts as a stop there.
 
@@ -55,7 +69,7 @@ UUA is read mainly by the leucine tRNA with the anticodon UAA, tRNA-Leu(UAA), as
 - **Method** In the GTDB genomes, tRNA genes were predicted with ARAGORN. About 20 of the candidates, including the clade genomes GCA_020849655.1 and GCA_964605685.1, were also searched with tRNAscan-SE in bacterial mode. In the newer genomes, tRNA genes and their anticodons were identified by alignment to the Rfam model RF00005 with Infernal. Only relatives with the other four leucine tRNAs entered the comparison. Under a rule specified in advance, a lineage was considered to have lost the tRNA only if the gene went undetected in all genomes that were at least 95% complete (GTDB CheckM2 values).
 - **Outputs** The leucine tRNA genes detected in each genome were recorded.
 
-### Ortholog alignments suggest that UUA is still translated at some conserved sites in the actinomycetes, so a change in their genetic code is not proposed.
+### Block `ev-sites`: Ortholog alignments suggest that UUA is still translated at some conserved sites in the actinomycetes, so a change in their genetic code is not proposed.
 
 Several actinomycete groups that have UUA at gene ends also conserve it inside some genes. At these internal sites, the UUA is shared between species and the protein is conserved on both sides, which indicates that translation continues through the codon. The alignments contained 46 such sites in the *Trebonia* group, 41 in the lineage Bog-532, and 6 in *Glycomycetaceae* (Fig. 4a). At the clearest site, which lies in a forkhead-associated (FHA) domain, UUA was conserved in 94 of 95 orthologs from the *Trebonia* group and Bog-532. Nearly all reference proteins (25 of 27) had leucine at this position, which favors decoding of this UUA as leucine (Fig. 4b). In addition, UUA in the *Trebonia* group marked a gene end less often when the next base was A, a trend that the *Polyangiaceae* clade did not show. UUA therefore appears to end genes at only some sites in these actinomycetes.
 
@@ -70,12 +84,14 @@ Alignments suggest that three actinomycete groups still translate some UUA codon
 - **Method** A site was counted as conserved if at least three genomes had UUA in the same alignment column, flanked by conserved protein sequence. The test of isolates required at least ten internal UUAs, each with conserved flanks and two or more homologs, and a share of UUAs at gene ends below 70% of that for standard stop codons. The next base was examined across gene families in eight *Trebonia* genomes (UUAUG excluded), in the related genus Palsa-504 and, in a separate count, at individual sites. That count and the test of isolates were specified in advance, whereas the other comparisons were exploratory.
 - **Outputs** The analysis gave the number of conserved internal UUA sites in each lineage and the number of gene families that end on UUA, grouped by the next base.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the leucine codon UUA is a fourth stop codon in one clade of myxobacteria…*
 
 1. **Is the new stop codon driving the serine codon UCA out of the clade’s genes?** One change to the genetic code may make the next more likely. In *Escherichia coli*, a mutant release factor reads UAG as well as its usual UAA and UGA, apparently by losing selectivity [10]. If the clade’s factor likewise relaxed to accept UUA’s middle pyrimidine, it might sometimes truncate proteins at UCA, already a stop in some green algal mitochondria [11]. Comparison with relatives could show whether selection against such errors, not just base composition, can clear a codon for reassignment.
 2. **Was UUA a developmental switch in myxobacteria before this clade turned it into a stop?** Reserving a codon for regulation may free it to change meaning. An unambiguous new stop interrupts genes containing it, so reassignment would cost less if the clade’s ancestor already avoided UUA in essential genes. *Streptomyces coelicolor* offers a parallel: its UUA tRNA is needed for normal development but not for growth [12], and the mature form accumulates in older cultures [13]. Finding conserved UUAs in the fruiting-body regulators of other myxobacteria, beyond what base composition predicts, could show that two distant lineages evolved the same switch.
+
+### Block `refs`
 
 1. Barcytė et al. 2025, PLoS Genetics. “Expanded diversity of pedinophytes provides a window into the evolution of the genetic code in organelles.” Plastids of green dinoflagellates used UUA and UCA as stop codons, with pRF2 carrying a Ser204 substitution matching labyrinthulean mtRF2a, the first sense-to-stop change outside mitochondria. [Link](https://doi.org/10.1371/journal.pgen.1011901)
 2. Melnykov 2026, Proceedings of the National Academy of Sciences. “Alternative genetic codes in bacteria and archaea identified with a fast k-mer–based algorithm.” [Link](https://doi.org/10.1073/pnas.2610659123)
@@ -91,11 +107,11 @@ Alignments suggest that three actinomycete groups still translate some UUA codon
 12. Chater and Chandra 2008, The Journal of Microbiology. “The use of the rare UUA codon to define ‘Expression Space’ for genes involved in secondary metabolism, development and environmental adaptation in Streptomyces.” A review reported that *Streptomyces coelicolor* grew without the UUA tRNA, encoded by *bldA*, but developed abnormally, largely because of the UUA codon in the regulatory gene *adpA*. [Link](https://doi.org/10.1007/s12275-007-0233-1)
 13. Leskiw et al. 1993, Journal of Bacteriology. “Accumulation of bldA-specified tRNA is temporally regulated in Streptomyces coelicolor A3(2).” In *Streptomyces coelicolor*, the processed UUA tRNA was scarce in young cultures and more abundant in older ones, coinciding with more efficient translation of a UUA-containing mRNA. [Link](https://doi.org/10.1128/jb.175.7.1995-2005.1993)
 
-### GTDB Release 232
+### Block `dat1`: GTDB Release 232
 
 Bacterial taxonomy and representative genomes behind the R232 genome sets, and Prodigal gene calls behind some of them
 
-### Polyangiaceae clade genomes
+### Block `dat2`: Polyangiaceae clade genomes
 
 Six scored metagenome-assembled genomes of one *Polyangiaceae* clade (JADLFU01, JANWXX01, JAXLYQ01)
 
@@ -106,7 +122,7 @@ Six scored metagenome-assembled genomes of one *Polyangiaceae* clade (JADLFU01, 
 - [GCA_964605685.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964605685.1/)
 - [GCA_046351315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046351315.1/)
 
-### Actinomycete isolate genomes
+### Block `dat3`: Actinomycete isolate genomes
 
 Isolate genomes of *Stackebrandtia*, *Glycomyces*, *Trebonia*, *Salininema*, *Haloglycomyces*, and *Natronoglycomyces*
 
@@ -117,7 +133,7 @@ Isolate genomes of *Stackebrandtia*, *Glycomyces*, *Trebonia*, *Salininema*, *Ha
 - [GCF_000527155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000527155.1/)
 - [GCF_016925535.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016925535.1/)
 
-### Chloroflexota QHBQ01 genomes
+### Block `dat4`: Chloroflexota QHBQ01 genomes
 
 Three metagenome-assembled genomes of the *Chloroflexota* lineage QHBQ01
 
@@ -125,7 +141,7 @@ Three metagenome-assembled genomes of the *Chloroflexota* lineage QHBQ01
 - [GCA_038230695.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038230695.1/)
 - [GCA_038239995.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038239995.1/)
 
-### Control genomes
+### Block `dat5`: Control genomes
 
 Sister and control genomes including *Polyangium*, *Labilithrix*, *Streptosporangium*, and *Phytomonospora*
 
@@ -134,7 +150,7 @@ Sister and control genomes including *Polyangium*, *Labilithrix*, *Streptosporan
 - [GCF_014203795.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014203795.1/)
 - [GCF_040655735.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040655735.1/)
 
-### Stackebrandtia mass spectra
+### Block `dat6`: Stackebrandtia mass spectra
 
 Public mass spectra of *Stackebrandtia nassauensis* DSM 44728 from a multi-microbe proteomics library; not analyzed
 

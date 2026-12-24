@@ -1,22 +1,37 @@
-# CC-296: Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages
+# Original Conjecture CC-296 — Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages
 
-- Official URL: https://conjectures.claude.com/genome-gazing/296
-- Catalog version: 3 (2026-12-17T16:21:58Z)
-- Official content_sha256: 0028c3b56f682309533736727cddf23a4e64eb6ef47ae6f85166c7e059c8c68d
+- **Official URL**: https://conjectures.claude.com/c/296
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:58Z
+- **Content SHA-256**: `0028c3b56f682309533736727cddf23a4e64eb6ef47ae6f85166c7e059c8c68d`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 35221 bytes | SHA-256 `051d9d3a5fdc070539dd9b106d8ac6ce1b40afd6468e7037b152e5c3bbe85b99` | https://conjectures.claude.com/data/c/296/v3/files/051d9d3a5fdc070539dd9b106d8ac6ce1b40afd6468e7037b152e5c3bbe85b99-35221/share.png
+- `figures/ev-linkage-chart.svg` | HTTP 200 | 45463 bytes | SHA-256 `2dacde81da2b2b50b164307d9134152bd26cd0a8fe62c0f6be978745ad48985c` | https://conjectures.claude.com/data/c/296/v3/files/2dacde81da2b2b50b164307d9134152bd26cd0a8fe62c0f6be978745ad48985c-45463/figures/ev-linkage-chart.svg
+- `figure.svg` | HTTP 200 | 51636 bytes | SHA-256 `51fd763225596b42a72a082aede52b3759fcdf94cb76de89236dcc02c0fb91f2` | https://conjectures.claude.com/data/c/296/v3/files/51fd763225596b42a72a082aede52b3759fcdf94cb76de89236dcc02c0fb91f2-51636/figure.svg
+- `figures/ev-partial-chart.svg` | HTTP 200 | 16761 bytes | SHA-256 `7fbc0750ed6c7985c58e6ef720a5016165c2c9dee2b29259ee73e9d33fd455dd` | https://conjectures.claude.com/data/c/296/v3/files/7fbc0750ed6c7985c58e6ef720a5016165c2c9dee2b29259ee73e9d33fd455dd-16761/figures/ev-partial-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* the Institute of Evolutionary Biology (IBE), Spain
 
+### Block `sig`
+
 In many animals, genes that shared a chromosome in a distant ancestor remain together today. Loss of this ancestral linkage is usually attributed to chromosome breakage and rearrangement. However, single genes can also move by retrotransposition, in which a spliced mRNA is reverse-transcribed and inserted elsewhere. If the conjecture is correct, the resulting intronless copies would have replaced many conserved genes in several invertebrate lineages, scattering them across the chromosomes. Animal genomes could thus be reorganized through RNA as well as DNA.
 
+### Block `sum`
+
 Retrotransposition appears to move some invertebrate genes between chromosomes [1] and has been proposed to disrupt gene order in glass sponges [2]. Such moves would erase even ancient introns, which occupy the same positions in distantly related animals. A comparison of about 100 animal genomes now reveals five lineages in which genes without ancient introns are scattered, whereas genes that retain them often remain in their ancestral linkage groups [3][4] (Fig. 1a). In glass sponges, an estimated 90% of the conserved genes examined have left these groups and lost all or nearly all ancient introns, as have 87% in arrow worms. Such genes are also common in a copepod, comb jellies, and sea squirts but rare in lancelets, sea anemones, and starfish (1–10%). Moreover, some young gene copies in comb jellies and sea squirts bear signs of an mRNA origin. Retrotransposition may therefore have acted alongside chromosome breakage to erode ancestral linkage in the five affected lineages.
+
+### Block `fig`
 
 ![Three genes with ancient introns share a chromosome in starfish, whereas in a glass sponge two lie without them on other chromosomes, by a proposed route through spliced mRNA, and bar charts show that genes without ancient introns are rarely in place and that such moved genes reach an estimated 90% in glass sponges and 87% in arrow worms, against 1–10% in starfish, lancelets and sea anemones.](figure.svg)
 
 Retrotransposition, the insertion of reverse-transcribed mRNA, may have helped scatter ancestrally linked genes. (a) Three example genes remain linked in starfish and many other animals and retain ancient introns, whose positions are shared among distantly related animals. In glass sponges, intronless copies on other chromosomes would have replaced many originals. Dashes mark proposed steps and lost originals. (b) In glass sponges, 38–72% of conserved genes with ancient introns remain in place on their ancestral chromosome, compared with 2–7% of those without, the level expected from random placement. The corresponding arrow worm values are 31–62% and 7–11%. Pale bar segments in b and c span ranges. (c) The estimated share of conserved genes (1,500–3,000 per genome) that left their ancestral chromosome and lost all or nearly all ancient introns is 90% in glass sponges, 87% in arrow worms, 60% in *Tigriopus*, over half in comb jellies, and 30–54% in sea squirts and siphonophores. It is 1–10% in the controls (starfish, lancelets, and sea anemones), which retain ancestral linkage.
 
-### Genome assemblies of five animal lineages show that many genes with ancient introns remain linked, whereas genes without them are scattered.
+### Block `ev-linkage`: Genome assemblies of five animal lineages show that many genes with ancient introns remain linked, whereas genes without them are scattered.
 
 Conserved single-copy genes were scored for ancient introns and for whether they still lay on their ancestral chromosome, the one that carries their linkage group. In glass sponges, 38–72% of genes with ancient introns remained on that chromosome. By contrast, genes that had lost all ancient introns were scattered, with only 2–7% in place, as expected by chance (Fig. 1b). Arrow worm genes showed a similar difference (31–62% in place with ancient introns, compared with 7–11% without; Figs. 1b, 2), as did those of the copepod *Tigriopus* (Fig. 2), comb jellies, and a sea squirt. Animals varied widely in how many of the genes examined had both left their linkage group and lost all or nearly all ancient introns. In lancelets, sea anemones, and starfish, the estimated proportion was only 1–10% (Fig. 1c). It was much higher in sea squirts and siphonophores (30–54%), comb jellies (over half), and *Tigriopus* (60%). It reached 87% in arrow worms and 90% in glass sponges (Fig. 1c), a lineage previously judged too rearranged for chromosome comparisons [5]. Indeed, an analysis of all 3,007 genes scored in these sponges revealed only 8 of 27 linkage groups. However, remnants of 20 groups emerged when only the 301 genes with ancient introns were used. The scattered genes thus mask what survives of the ancestral chromosomes.
 
@@ -31,7 +46,7 @@ Many conserved genes with ancient introns (introns at positions shared by distan
 - **Method** Introns at the same nucleotide position in distantly related animals were counted as ancient, and newly gained introns were ignored. For genes with and without ancient introns, custom programs compared the fraction on the ancestral chromosome with that expected from random placement. In glass sponges, linkage groups were mapped using genes with ancient introns, and the map was tested on genes withheld from that step. Preset thresholds for the number of linkage groups detected were 20 in one glass sponge, 24 in several together, and 14 in one arrow worm.
 - **Outputs** Percentage of genes with and without ancient introns on their ancestral chromosome, estimated shares of relocated genes and of lost linkage, and a map of the linkage group remnants in glass sponges.
 
-### Comparisons of gene position tie this scattering to complete rather than partial loss of ancient introns, as expected for retrotransposition.
+### Block `ev-partial`: Comparisons of gene position tie this scattering to complete rather than partial loss of ancient introns, as expected for retrotransposition.
 
 Because a copy of fully spliced mRNA would lack every intron, genes that had lost all ancient introns (complete loss) were compared with genes that retained 20–65% of them (partial loss). In nine genomes of glass sponges, arrow worms, copepods, comb jellies, and sea squirts, genes with partial loss remained linked, sharing a chromosome with others from their linkage group at 4.2 times the chance rate. Genes with complete loss showed no such excess. The difference recurred in 22 pairs of related species, where most genes with partial loss (62%) but few with complete loss (7%) lay on corresponding chromosomes (Fig. 3). A third test, independent of linkage groups, asked whether genes in eight other lineages still lay near one of their ancestral neighbors. Had the 716 genes with complete loss stayed in place, 202 would be expected to have such a neighbor. Only 14 did, a count that matches chance. Finally, if genes had moved in blocks, members of a linkage group should still lie side by side. Instead, adjacent genes with complete loss came from the same group about as often as random pairs did (6.7% of 1,148 pairs, compared with 6.6%). Together, these results suggest that genes moved one at a time, each losing its introns in a single step.
 
@@ -46,7 +61,7 @@ Gene scattering is tied to complete rather than partial loss of ancient introns,
 - **Method** Genes were grouped by the fraction of ancient introns that they retained. Three separate analyses then scored whether two genes from one linkage group shared a chromosome, whether a gene lay on corresponding chromosomes in two related species, and whether it retained an ancestral neighbor. Adjacent and random gene pairs were also compared for membership of the same linkage group.
 - **Outputs** Rates of chromosome sharing after partial and complete loss, observed and expected numbers of genes with an ancestral neighbor, and the percentage of adjacent pairs from the same linkage group.
 
-### Genomic sequences of young gene copies and relocated insect genes reveal signs of the RNA intermediate that retrotransposition requires.
+### Block `ev-retrocopies`: Genomic sequences of young gene copies and relocated insect genes reveal signs of the RNA intermediate that retrotransposition requires.
 
 Gene copies were searched for two signs of an mRNA origin: a poly(A) tail and the short leader that some animals trans-splice onto their mRNAs. Young mRNA-derived copies (retrocopies) bearing this spliced leader were found in three lineages with many relocated genes but not in a glass sponge or a copepod, and none has been shown in arrow worms. Four genes in comb jellies and 12 in sea squirts had such copies, which lacked up to 11 of the parental gene’s introns. In the siphonophore *Nanomia*, copies of at least eight conserved genes carried the leader, in four cases with a poly(A) tail. A second test for an RNA intermediate used insects, in which retrocopies can replace their parental genes [6]. Some insect genes host another gene within an intron, and this nested gene would move with the DNA of its host gene but not with the spliced mRNA. Indeed, most host genes that moved with their introns took the nested gene along (77 of 95), whereas all 12 that moved without their introns left it behind. Of five further tests, one failed and four were too sparse to judge. In the ant *Formicoxenus*, a nested gene even remains beside four exons of its former host, *BRF1*, which survives elsewhere as an intronless copy. These cases support retrotransposition as a mechanism that both moves a gene and removes its introns.
 
@@ -57,7 +72,7 @@ Gene copies were searched for two signs of an mRNA origin: a poly(A) tail and th
 - **Method** Copies of conserved genes were searched for a spliced leader, a poly(A) tail, and missing introns. Each relocated insect host gene was scored for whether it retained its introns and whether its nested gene had moved with it, and the preset minimum was 15 intronless cases.
 - **Outputs** Numbers of genes with young retrocopies, numbers of nested genes taken along or left behind, and remnants of parental genes at their ancestral loci.
 
-### Genomes of two leeches and a crab are also scrambled but retain ancient introns, pointing to chromosome breakage as a separate mechanism.
+### Block `ev-breakage`: Genomes of two leeches and a crab are also scrambled but retain ancient introns, pointing to chromosome breakage as a separate mechanism.
 
 To test whether scrambling always involves intron loss, genes were scored for ancient introns in leeches, which lost the ancestral linkage groups through massive rearrangement [8][9]. In two leeches, as well as in a crab, genes were scattered even though at least 94% of them retained an ancient intron. A separate analysis showed that the leech *Whitmania pigra* differs from arrow worms and glass sponges in two ways. First, only 5% of its genes had lost every ancient intron, whereas most genes in arrow worms (56–71%) and glass sponges (82–85%) had done so. Second, this leech’s genes with ancient introns lay on their ancestral chromosome no more often than expected by chance. By contrast, more than half of such genes remained on that chromosome in the arrow worm *Paraspadella* (52–55%) and the glass sponge *Aphrocallistes* (54–62%), compared with less than 10% expected by chance. The scattering of leech genes together with their introns fits the chromosome fissions and fusions inferred in earlier work [8]. Ancient introns may therefore distinguish genomes scrambled by breakage from those scrambled in part by retrotransposition.
 
@@ -68,12 +83,14 @@ To test whether scrambling always involves intron loss, genes were scored for an
 - **Method** Each gene was scored for ancient introns and for ancestral linkage. In the separate analysis, a custom program grouped DIAMOND reciprocal best hits into about 4,700 gene families. Gene structures came from existing annotations or were predicted with Spaln.
 - **Outputs** Percentage of genes that lost all ancient introns, and percentage of genes with ancient introns on their ancestral chromosome, with the rate expected by chance.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If retrocopies replaced many conserved genes, eroding ancestral linkage groups in five animal lineages…*
 
 1. **Did the retrocopies that replaced their parents borrow promoters from new neighbors or evolve their own?** Retrocopies usually arrive without promoters, so widespread replacement would mean that many ancient genes had their regulation rebuilt. In humans, transcribed retrocopies are enriched near or within other genes [10], suggesting reliance on neighbors. Yet across mammals, most robustly expressed retrocopies evolved new promoters or recruited promoter-like sequences [11], and functional *Drosophila* retrocopies do not consistently share their neighbors’ expression patterns [12]. Knowing which route prevailed in glass sponges and arrow worms could show whether ready access to promoters let so many copies replace their parents.
 2. **Did replaced genes survive as noncoding hosts for the small nucleolar RNAs in their introns?** Retrotransposition could split one gene into two, because introns can encode products of their own. Across eukaryotes, many small nucleolar RNAs (snoRNAs) lie in introns [13], and in the *Candida albicans* yeast lineage, noncoding host genes lost exons but kept these RNAs [14]. A retrocopy supplies only the protein, so a parental gene hosting the sole copy of an essential, splicing-dependent snoRNA may remain transcribed and spliced. Finding such parents with decayed reading frames might reveal a recurrent origin of long noncoding RNAs.
+
+### Block `refs`
 
 1. Lamb et al. 2026, Genome Biology and Evolution. “Individual gene translocations during metazoan evolution.” Across 46 invertebrate genomes, 2,541 of 11,904 single-gene translocations between chromosomes were attributed to retrotransposition. [Link](https://doi.org/10.1093/gbe/evag251)
 2. Francis et al. 2023, Royal Society Open Science. “The genome of the reef-building glass sponge *Aphrocallistes vastus* provides insights into silica biomineralization.” Comparing *Aphrocallistes vastus* and *Oopsacas minuta* genomes found extensive microsynteny and many single-exon non-syntenic genes, suggesting retrotransposition may be a primary mechanism breaking synteny. [Link](https://doi.org/10.1098/rsos.230423)
@@ -90,11 +107,11 @@ To test whether scrambling always involves intron loss, genes were scored for an
 13. Hoeppner and Poole 2012, BMC Evolutionary Biology. “Comparative genomics of eukaryotic small nucleolar RNAs reveals deep evolutionary ancestry amidst ongoing intragenomic mobility.” Across 44 eukaryote genomes, many ancient snoRNAs lay in introns, but not at ancestral locations, suggesting ongoing movement between host genes. [Link](https://doi.org/10.1186/1471-2148-12-183)
 14. Mitrovich et al. 2010, Science. “Evolution of Yeast Noncoding RNAs Reveals an Alternative Mechanism for Widespread Intron Loss.” In the yeast lineage of *Candida albicans*, noncoding snoRNA genes showed extreme compaction and loss of exons, whereas the snoRNAs remained within introns. [Link](https://doi.org/10.1126/science.1194554)
 
-### Animal genome survey
+### Block `dat1`: Animal genome survey
 
 About 100 public genome assemblies, including those from the Darwin Tree of Life and Aquatic Symbiosis Genomics projects
 
-### NCBI glass sponge genomes
+### Block `dat2`: NCBI glass sponge genomes
 
 Assemblies of Oopsacas, Aphrocallistes, Asconema and an unnamed glass sponge
 
@@ -103,14 +120,14 @@ Assemblies of Oopsacas, Aphrocallistes, Asconema and an unnamed glass sponge
 - [GCA_965113215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965113215.1/)
 - [GCA_028753945.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028753945.1/)
 
-### NCBI arrow worm genomes
+### Block `dat3`: NCBI arrow worm genomes
 
 Assemblies of Flaccisagitta and Paraspadella
 
 - [GCA_965153355.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965153355.1/)
 - [GCA_051294375.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051294375.1/)
 
-### NCBI copepod, comb jelly and sea squirt genomes
+### Block `dat4`: NCBI copepod, comb jelly and sea squirt genomes
 
 Assemblies of Tigriopus, Bolinopsis, Clavelina and Styela
 
@@ -119,14 +136,14 @@ Assemblies of Tigriopus, Bolinopsis, Clavelina and Styela
 - [GCF_947623445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947623445.1/)
 - [GCF_964204865.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964204865.1/)
 
-### NCBI leech and gastrotrich genomes
+### Block `dat5`: NCBI leech and gastrotrich genomes
 
 Assemblies of Whitmania pigra and Lepidodermella
 
 - [GCA_041430665.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041430665.1/)
 - [GCA_047495785.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047495785.1/)
 
-### NCBI comparison genomes
+### Block `dat6`: NCBI comparison genomes
 
 Assemblies of Nematostella, Halichondria, Oscarella, Glandiceps, Rhopilema, Branchiostoma lanceolatum, Lineus and Hydractinia
 
@@ -139,6 +156,6 @@ Assemblies of Nematostella, Halichondria, Oscarella, Glandiceps, Rhopilema, Bran
 - [GCF_910592395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_910592395.1/)
 - [GCF_029227915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029227915.1/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 We thank the Darwin Tree of Life Project, the Aquatic Symbiosis Genomics Project and the Wellcome Sanger Institute Tree of Life Programme for genome assemblies.

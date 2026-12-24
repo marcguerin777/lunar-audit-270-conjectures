@@ -1,20 +1,34 @@
-# CC-141: Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription
+# Original Conjecture CC-141 — Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription
 
-- Official URL: https://conjectures.claude.com/genome-gazing/141
-- Catalog version: 1 (2026-12-17T16:20:23Z)
-- Official content_sha256: 4b03b90e4ede23bf5eee1700ebb28427808402ab943814f05d6970ecaf847ab8
+- **Official URL**: https://conjectures.claude.com/c/141
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:23Z
+- **Content SHA-256**: `4b03b90e4ede23bf5eee1700ebb28427808402ab943814f05d6970ecaf847ab8`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 46973 bytes | SHA-256 `1068ba33660a4f5c47f8fbdacd82e7cab53f75db48e971237afc40af67f6bbe3` | https://conjectures.claude.com/data/c/141/v1/files/1068ba33660a4f5c47f8fbdacd82e7cab53f75db48e971237afc40af67f6bbe3-46973/figure.svg
+- `figures/ev-truncation-chart.svg` | HTTP 200 | 29851 bytes | SHA-256 `2553d8254d641591b2e4b69d08e19e3e3769b3457be43e64b0a2b11323100dd2` | https://conjectures.claude.com/data/c/141/v1/files/2553d8254d641591b2e4b69d08e19e3e3769b3457be43e64b0a2b11323100dd2-29851/figures/ev-truncation-chart.svg
+- `figures/ev-halteria-chart.svg` | HTTP 200 | 36509 bytes | SHA-256 `4b72b9de3c0e05e19a59bf9f8e667732ec50bc832ba8dd2c90cebbe67495596b` | https://conjectures.claude.com/data/c/141/v1/files/4b72b9de3c0e05e19a59bf9f8e667732ec50bc832ba8dd2c90cebbe67495596b-36509/figures/ev-halteria-chart.svg
+- `figures/ev-molecules-chart.svg` | HTTP 200 | 19362 bytes | SHA-256 `6df641f99a890154963978f625d7d11225b5caee3ffd6a7db74b4fdc344a0733` | https://conjectures.claude.com/data/c/141/v1/files/6df641f99a890154963978f625d7d11225b5caee3ffd6a7db74b4fdc344a0733-19362/figures/ev-molecules-chart.svg
+- `share.png` | HTTP 200 | 31513 bytes | SHA-256 `9d3f2d61ade7e1887e210038b42aca9e4f6043b397f28de12f4cf4329f11a837` | https://conjectures.claude.com/data/c/141/v1/files/9d3f2d61ade7e1887e210038b42aca9e4f6043b397f28de12f4cf4329f11a837-31513/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 LINE retrotransposons are thought to reverse-transcribe their RNA using a host chromosome as the primer, so each new copy normally joins that chromosome. If the conjecture is correct, some ciliate LINEs would instead clip off a chromosome’s telomere-capped end to use as the primer, much as certain RNA viruses snatch caps from host mRNAs. The new copy would keep the telomere and remain a free molecule. A mobile element could thus become a chromosome rather than join one.
 
+### Block `sum`
+
 Several mobile elements act at chromosome ends. Mammalian LINE-1, which also rearranges chromosomes [1][2][3], can retrotranspose at dysfunctional telomeres [4], and certain bacterial DNA transposons can replace host telomeres [5]. Penelope-like retroelements that lack an endonuclease lie at telomeres in diverse eukaryotes and may prime reverse transcription on chromosome ends [6]. Ciliates create new chromosome ends as their somatic nucleus develops, by cutting germline chromosomes and adding telomeres [7][8]. Genomic reads from one clone of the ciliate *Halteria grandinella* now indicate that a LINE-associated element exists as free DNA segments with telomeres at both ends. A short sequence, termed the tip, usually lies between segment and telomere, and 152 of 515 distinct 3′ tips match host chromosome ends. Long reads also reveal free molecules with host-matching tips in two other ciliate LINE families. A few *Halteria* segments are truncated, all at the 5′ end, as expected from incomplete reverse transcription. The *Halteria* element may thus snatch its tips from newly cut, telomere-capped host ends and use them to prime reverse transcription (Fig. 1a).
+
+### Block `fig`
 
 ![A typical LINE copy joins the host chromosome that primes it, whereas the Halteria LINE may snatch a telomere-capped chromosome end as its primer and stay a free molecule, above bar charts showing that many tips match host chromosome ends and that both ends of the Halteria copies nearly always reach a telomere.](figure.svg)
 
 A LINE retrotransposon of the ciliate *Halteria* may snatch host chromosome ends to prime reverse transcription. (a) Typical LINE copies insert into chromosomes, whereas *Halteria* copies would gain a second end and remain free. Tips (orange) are short sequences between LINE and telomere that often match host ends (18–20 nucleotides). Dashes mark proposed steps. (b) Host chromosome ends match 152 of 515 *Halteria* 3′ tips, 54 of 98 tips from a second LINE family, and tips in 14 of 18 free molecules from a third family. The same tips read backward (reversed controls) give 0, 0, and 1 matches, respectively. (c) In one *Halteria* clone, the element comprises 30 DNA segments, and 94% of reads at 5′ ends (14 segments) and 97% at 3′ ends reach a telomere. Including two fixed loci (excluded here), which may not be copies, lowers the 3′ value to 87%. Insertion beside a telomere would give about 75%, rather than half, because telomere-capped ends yield more reads.
 
-### Genomic reads from one *Halteria* clone indicate that LINE-associated segments exist as free molecules with telomere-capped tips, some of which match host chromosome ends.
+### Block `ev-halteria`: Genomic reads from one *Halteria* clone indicate that LINE-associated segments exist as free molecules with telomere-capped tips, some of which match host chromosome ends.
 
 Reads were examined at both ends of the 30 DNA segments that make up the *Halteria* element. Two segments encode halves of the LINE enzyme, and the rest are grouped with them only by shared terminal motifs. Free segments would have a telomere at both ends, whereas segments inserted beside a telomere would be capped at only one. In the latter case, about 75% of the reads, rather than half, would reach a telomere, because capped ends yield more reads. Instead, 94% of reads at 5′ ends and 97% at 3′ ends (excluding two fixed loci) reached a telomere, which fits free segments (Figs. 1c, 2a). Between the segments and their telomeres lay over 900 different short sequences, termed tips. Of 515 distinct 3′ tips, 152 matched the sequence just inside the telomere of a host chromosome (the donor), whereas none did when read backward (reversed controls; Figs. 1b, 2b). Matches usually stopped after 18–20 nucleotides, marking where the donor would have been cut. Some donors also gain a telomere at an alternative site beyond the usual one, and a cut at a constant chromosomal position would then give longer tips (22–30 nucleotides). However, all 17 tips from such sites matched their donors for 18–22 nucleotides (tip lengths 15–21), which favors a cut at a set distance from the telomere.
 
@@ -29,7 +43,7 @@ LINE-associated DNA segments in one *Halteria* clone appear to be free molecules
 - **Method** Reads containing a terminal motif (at 5′ ends, a form of the motif found in 14 of the 30 segments) were scored for telomeric repeats. In a separate count across all 30 segments, 96% of reads at 5′ ends (3,121 of 3,239) reached a telomere. The expectation for insertion allows for capped ends yielding about three times as many reads as interior junctions. The preset cutoffs, chosen without this allowance, were at least 90% of reads for free copies and at most 60% for insertion. Custom programs found tips by k-mer search (31-nucleotide context), clustered them at a Hamming distance of up to 2, and mapped them by exact matching to both assemblies, excluding element contigs. In the read-based count of 515 tips, a match had to start at the same telomere junction, lie in the same orientation, and span at least 16 nucleotides, with reversed sequences as controls. Match lengths were measured separately, including at junctions with one to three extra nucleotides. Length and donor counts omitted tips of 9–12 nucleotides (9% of 3′ reads). To test for excision, tips were scored for their orientation in the host and, on the germline assembly, for an adjacent tip from the element’s other end.
 - **Outputs** The fraction of reads reaching a telomere was obtained for each end, as were the length, mapping location, and extent of donor identity of each distinct tip.
 
-### Long reads show that a second LINE family also forms free molecules with host-derived tips, as does a third family that mostly inserts into chromosomes.
+### Block `ev-molecules`: Long reads show that a second LINE family also forms free molecules with host-derived tips, as does a third family that mostly inserts into chromosomes.
 
 Long reads spanned 30 whole free molecules of a second LINE family, whose ciliate host is unidentified. The 5′ tip was traced to a host chromosome in 23 of these molecules, and the 3′ tip in 18. The two tips came from different chromosomes in all 12 molecules assessed. Short reads showed that nearly all of this family’s 3′ ends had a telomere (328 reads from 219 distinct ends, compared with 2 without one). As in *Halteria*, many tips matched telomere-capped host ends (54 of 98 in one sequencing run), whereas none of the reversed controls did (Figs. 1b, 3a). The family’s RNA was exclusively sense-strand and, unlike its DNA, did not include the 5′ tip (0 of about 25 reads at that end). Long reads were also used to compare free and inserted copies in a third family, which came from activated sludge and probably occurs in another class of ciliates (Fig. 3b). Of this family’s 18 free molecules, 14 likewise had tips that matched host ends, whereas only one reversed control did (Figs. 1b, 3a). At both tips of free copies, the match most often stopped 24–25 nucleotides inward from the host telomere. Inserted copies, by contrast, most often had their 3′ junction 14–15 nucleotides inward. The offset between these two positions fits a single staggered cut that can produce either kind of copy.
 
@@ -44,7 +58,7 @@ Two ciliate LINE retrotransposon families form free, telomere-capped molecules w
 - **Method** Custom programs identified element ends capped by telomeric repeats (C4A4 in the second family and C4A3 in the third). Each whole molecule was classified as free, inserted, or mixed, and tips were traced to host chromosomes, using reversed sequences as controls. RNA reads were scored for strand and for extension into tips. For the third family, recombination was assessed in the wider sludge dataset.
 - **Outputs** Counts of capped and uncapped ends were obtained for each family, as were the class and tip origins of each whole molecule and the strand of each RNA read.
 
-### DNA reads from *Halteria* and the second family reveal copies truncated only at the 5′ end, which suggests that the free molecules arise by reverse transcription.
+### Block `ev-truncation`: DNA reads from *Halteria* and the second family reveal copies truncated only at the 5′ end, which suggests that the free molecules arise by reverse transcription.
 
 The ends of the free molecules were examined for signs of reverse transcription. This process starts at the 3′ end of a LINE RNA, so unfinished copies lack the 5′ end. In *Halteria* and the second family, about 36 telomere-capped copies were 5′-truncated, and most still carried a tip of the usual length for their family (Fig. 4). By contrast, 3′ truncation was not found among 555 *Halteria* ends or 51 second-family ends. Similar 5′ truncation occurred in four related families whose copies are mostly inserted by target-primed reverse transcription (about 580 truncated copies next to a telomere). In *Halteria*, some 5′ junctions between tip and element also contained a single extra, untemplated G (17 of 168 junctions), which fits copying from an RNA with a 5′ guanosine cap, as reported for many 5′ junctions of full-length insertions (mostly of processed pseudogenes) made by human LINE-1 in cultured cells [10]. At 3′ junctions, an extra G was less common (7 of 160) and usually just continued the element’s terminal repeat. Together, these signs suggest that the free molecules derive from RNA, like the free circles made by a fungal LINE in yeast [11].
 
@@ -59,12 +73,14 @@ Copies of two ciliate LINE retrotransposon families were found truncated only at
 - **Method** For each family, a custom program counted full-length copies and telomere-capped copies that were missing the 5′ or 3′ terminus, and the tips of truncated copies were compared with the family’s typical tip length. The 51 second-family ends scored for 3′ truncation came from nanopore reads. Junctions with traced tips were examined for overlap with the donor, and single extra nucleotides were counted on the element’s sense strand.
 - **Outputs** Counts of full-length, 5′-truncated, and 3′-truncated copies were obtained for each family, as were the tip length of each truncated copy and the presence of an untemplated G at each traced junction.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a LINE retrotransposon in the ciliate Halteria snatches chromosome ends to prime reverse transcription…*
 
 1. **Can the LINE pass to sexual offspring as RNA, bypassing the germline nucleus?** Retrotransposons normally need a germline insertion to be inherited, but one that forms its own chromosomes might not. Ciliates rebuild their somatic nucleus from the germline after mating, yet *Oxytricha* offspring appear to inherit RNA copies of whole somatic chromosomes [12]. The *Halteria* LINE could use snatched ends to turn inherited RNA back into DNA, much as parental LINE-1 RNA can apparently retrotranspose [13] in offspring of transgenic rodents. An answer might reveal chromosomes remade from their own RNA after each mating.
 2. **Can end snatching turn host messenger RNAs into new single-gene chromosomes?** An enzyme that turns RNA into chromosomes could give its host a new way to duplicate genes. Human LINE-1 can copy cellular messenger RNAs [14] at low frequency, and a *Halteria* LINE doing so could yield spliced gene copies with snatched telomeres. These copies would resemble normal somatic chromosomes, which in *Halteria* are nearly all gene-sized, with extremely short nongenic regions [9]. The answer might reveal another way for RNA abundance to alter chromosome copy number [15], besides that seen in *Oxytricha* offspring.
+
+### Block `refs`
 
 1. Rodriguez-Martin et al. 2020, Nature Genetics. “Pan-cancer analysis of whole genomes identifies driver rearrangements promoted by LINE-1 retrotransposition.” This pan-cancer whole-genome analysis identified driver rearrangements promoted by LINE-1 retrotransposition in human tumors. [Link](https://doi.org/10.1038/s41588-019-0562-0)
 2. Zumalave et al. 2024, bioRxiv. “Synchronous L1 retrotransposition events promote chromosomal crossover early in human tumorigenesis.” Long-read sequencing of 10 high-retrotransposition tumors showed that L1-mediated reciprocal translocations between non-homologous chromosomes typically arose from two synchronous somatic L1 insertions. [Link](https://doi.org/10.1101/2024.08.27.596794)
@@ -82,20 +98,20 @@ Copies of two ciliate LINE retrotransposon families were found truncated only at
 14. Wei et al. 2001, Molecular and Cellular Biology. “Human L1 Retrotransposition: cis Preference versus trans Complementation.” In cultured human cells, LINE-1 proteins mainly mobilized their own RNA but, at much lower frequency, also mobilized cellular messenger RNAs, creating processed pseudogenes. [Link](https://doi.org/10.1128/mcb.21.4.1429-1439.2001)
 15. Nowacki et al. 2010, Proceedings of the National Academy of Sciences. “RNA-mediated epigenetic regulation of DNA copy number.” In *Oxytricha*, experimentally induced changes in RNA abundance during sexual reproduction could raise or lower the levels of corresponding DNA molecules in progeny. [Link](https://doi.org/10.1073/pnas.1012236107)
 
-### Halteria genomic reads
+### Block `dat1`: Halteria genomic reads
 
 Whole-genome reads of one *Halteria grandinella* clone
 
 - [SRR8270648](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8270648)
 - [PRJNA448784](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448784)
 
-### Halteria somatic assembly
+### Block `dat2`: Halteria somatic assembly
 
 Macronuclear genome assembly of *Halteria grandinella*
 
 - [GCA_006369765.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_006369765.1/)
 
-### Halteria germline data
+### Block `dat3`: Halteria germline data
 
 Germline assembly and single-cell reads of a second *Halteria grandinella* isolate
 
@@ -105,7 +121,7 @@ Germline assembly and single-cell reads of a second *Halteria grandinella* isola
 - [SRR26688619](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26688619)
 - [PRJNA1035826](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1035826)
 
-### Halteria RNA-seq
+### Block `dat4`: Halteria RNA-seq
 
 Poly(A)+ RNA reads of *Halteria grandinella*
 
@@ -114,7 +130,7 @@ Poly(A)+ RNA reads of *Halteria grandinella*
 - [SRR8282612](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282612)
 - [SRR8282613](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282613)
 
-### Second family reads
+### Block `dat5`: Second family reads
 
 Nanopore, short DNA and RNA reads carrying a second free element family
 
@@ -129,7 +145,7 @@ Nanopore, short DNA and RNA reads carrying a second free element family
 - [SRR32366127](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32366127)
 - [ERR14949530](https://www.ebi.ac.uk/ena/browser/view/ERR14949530)
 
-### Activated sludge reads
+### Block `dat6`: Activated sludge reads
 
 Long and short reads from activated sludge with an element of a probable phyllopharyngean ciliate
 

@@ -1,20 +1,35 @@
-# CC-261: Hypervariable box C/D snoRNA-like guides may target mRNAs of strain-variable genes in two marine algae
+# Original Conjecture CC-261 — Hypervariable box C/D snoRNA-like guides may target mRNAs of strain-variable genes in two marine algae
 
-- Official URL: https://conjectures.claude.com/genome-gazing/261
-- Catalog version: 1 (2026-12-17T16:21:35Z)
-- Official content_sha256: 407ee00655d80e83de412fb9120117dd92001107807404a96b0b9978ce858ee2
+- **Official URL**: https://conjectures.claude.com/c/261
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:35Z
+- **Content SHA-256**: `407ee00655d80e83de412fb9120117dd92001107807404a96b0b9978ce858ee2`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-rnai-chart.svg` | HTTP 200 | 18622 bytes | SHA-256 `01b345609a0faffb9d953240269a4e32b44a7ef289e638de98a3ccc4aad1b5ff` | https://conjectures.claude.com/data/c/261/v1/files/01b345609a0faffb9d953240269a4e32b44a7ef289e638de98a3ccc4aad1b5ff-18622/figures/ev-rnai-chart.svg
+- `share.png` | HTTP 200 | 36621 bytes | SHA-256 `09882bee9accea9a3bf482055ea4e3b408c57594e6188029c285806a0f89a3cf` | https://conjectures.claude.com/data/c/261/v1/files/09882bee9accea9a3bf482055ea4e3b408c57594e6188029c285806a0f89a3cf-36621/share.png
+- `figure.svg` | HTTP 200 | 43596 bytes | SHA-256 `306193971793c4ba0fad70905071addde819c36cef8812511b8b15a0ee12565a` | https://conjectures.claude.com/data/c/261/v1/files/306193971793c4ba0fad70905071addde819c36cef8812511b8b15a0ee12565a-43596/figure.svg
+- `figures/ev-heldout-chart.svg` | HTTP 200 | 29072 bytes | SHA-256 `471a74a8a448f309f5057f669af7da21182359c6eaa6c9a7b957134b3b47d6f8` | https://conjectures.claude.com/data/c/261/v1/files/471a74a8a448f309f5057f669af7da21182359c6eaa6c9a7b957134b3b47d6f8-29072/figures/ev-heldout-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 32823 bytes | SHA-256 `83152c26b4551f4388aaba3dbf09b3a38dce9d4dca0b916a1a626a0f66a8ca70` | https://conjectures.claude.com/data/c/261/v1/files/83152c26b4551f4388aaba3dbf09b3a38dce9d4dca0b916a1a626a0f66a8ca70-32823/figures/ev-rna-chart.svg
+- `figures/ev-matches-chart.svg` | HTTP 200 | 37413 bytes | SHA-256 `dd3570bb3e470528fffd5e00da7fce1b67269e9f111d286cb98bc99fcc06d91f` | https://conjectures.claude.com/data/c/261/v1/files/dd3570bb3e470528fffd5e00da7fce1b67269e9f111d286cb98bc99fcc06d91f-37413/figures/ev-matches-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Box C/D small nucleolar RNAs (snoRNAs) typically guide the methylation of ribosomal RNA by pairing with it at fixed sites. However, two marine algae have expanded one snoRNA-like gene into a library of diverse guides. If the conjecture is correct, some of these guides would target the mRNAs of genes that vary between strains. Because neither alga has detectable Argonaute, this targeting would be distinct from RNA interference. A housekeeping RNA could therefore give rise to a new RNA-guided targeting system.
 
+### Block `sum`
+
 Beyond ribosomal RNA, snoRNAs guide the methylation of certain mRNAs [1][2], and many more mRNAs are candidate targets [2][3][4]. Published genomes [5] and seawater sequencing reads now reveal libraries of hypervariable snoRNA-like guides in *Triparma columacea* and *Tetraparma gracilis*, two Parmales algae that lack detectable Argonaute. In both species, more guides than chance predicts are complementary to the mRNAs of strain-variable genes, which are present in a cultured strain but often absent or diverged in wild cells. Of 5,877 guides from *T. columacea* and close relatives, 217 matched such mRNAs (at most one mismatch in 17 nucleotides), compared with 35.9 by chance (Fig. 1a, b). In each alga, further guides, unrelated in sequence to the first set, converged on genes that the first set had matched (Fig. 1c). By contrast, expressed single-copy genes of *T. columacea* were depleted of matches, as expected if selection removes guides that pair with the mRNAs of these genes. Some guides in these libraries may therefore target the mRNAs of strain-variable genes.
+
+### Block `fig`
 
 ![A typical snoRNA pairs with ribosomal RNA and guides its methylation, whereas two Parmales algae have a library of differing guides, some of which may pair with mRNAs of genes present in a cultured strain but often absent or diverged in wild cells, and two bar charts compare the observed guide matches with chance.](figure.svg)
 
 Some guides resembling small nucleolar RNAs (snoRNAs) may target mRNAs of strain-variable genes, which are often absent or diverged in wild cells. (a) Typical snoRNAs guide ribosomal RNA methylation (Me), whereas the Parmales algae *Triparma columacea* and *Tetraparma gracilis* encode a library of hypervariable two-segment guides, some of which may pair with mRNAs. Stripes represent sequence, and dashes mark proposed pairing. (b) With at most one mismatch in 17 nucleotides, 217 guides from *T. columacea* and relatives and 178 from *Tetraparma* match strain-variable mRNAs, compared with 35.9 and 51.7 by chance. Chance is the mean count with the segments spaced apart instead of joined. (c) Guides unrelated in sequence to those in (b) match previously matched genes 92 times in *T. columacea* (118 genes, 69 strain-variable) and 28 times in *Tetraparma*, compared with 4.8 and 3.8 by chance. Copying of guides from mRNAs would also explain the matches. n, number of guides.
 
-### Culture and seawater reads from two Parmales algae reveal libraries of hypervariable snoRNA-like guides that match mRNAs of strain-variable genes more often than chance predicts.
+### Block `ev-matches`: Culture and seawater reads from two Parmales algae reveal libraries of hypervariable snoRNA-like guides that match mRNAs of strain-variable genes more often than chance predicts.
 
 In a reanalysis of published genome data [5], one box C/D snoRNA-like gene had about 435 copies in *Triparma columacea* and about 1,400 in *Tetraparma gracilis*. These copies encode hypervariable guides: between two *Tetraparma* strains only about 1% divergent, 224 of 480 guide alleles differed at six or more positions, whereas point mutation predicts no such alleles (Fig. 2a). Each guide is split into segments of about 12 and 5 nucleotides, an arrangement with parallels in prokaryotic DNA-targeting RNAs [6] and many snoRNAs [7]. To find possible targets, the two segments were joined, and mRNAs were searched for complementary sites with at most one mismatch. Of 5,877 guides from *Triparma columacea* and close relatives, mostly recovered from seawater, 217 matched strain-variable genes (those with low read depth in seawater DNA), compared with 35.9 by chance (Fig. 2b). *Tetraparma* also showed an excess (178 of 9,250 guides, compared with 51.7 by chance). In both species, shorter exact matches were likewise enriched in strain-variable genes but not in high-depth core genes. Moreover, in a larger set of *T. columacea* genes, 20 matches of a pooled set of 26,843 guides spanned exon–exon junctions, about as many as predicted for spliced mRNA and well above the 5.6 expected by chance. By contrast, exon–intron borders drew 15 matches (9.6 by chance, 35.9 predicted for DNA or pre-mRNA). The excess matches, which involve 1–3% of guides, thus appear to lie chiefly in spliced mRNA.
 
@@ -29,7 +44,7 @@ Hypervariable snoRNA-like guides of two Parmales algae match mRNAs of strain-var
 - **Method** In *Tetraparma*, gene copies were counted in culture reads, and guide alleles were compared at 13 positions. A custom program joined the two segments, which usually lie 53 nucleotides apart, and searched gene models for their reverse complement. Chance was the mean count at 20 other in-frame spacings of the segments. Genes were classed as strain-variable below 25% of the expected seawater DNA depth (50% for *T. columacea* one-mismatch counts; this cut and the one-mismatch allowance were chosen post hoc) and as core above 75%. Guides in the *Tetraparma* assembly were also tested on genes classed by homology, and the tests of *Triparma strigata* and *T. verrucosa* used orphan-like genes in place of strain-variable genes and assumed the register of the segments. Shorter exact matches covered 15 nucleotides, skipping two where the *Tetraparma* segments join (chosen post hoc). Junction matches were counted in 2,008 intron-containing genes without a *Tetraparma* homolog. The criteria for splicing and duplex stability were specified in advance.
 - **Outputs** Counts of matching guides and sites against controls, by species, gene class, and number of mismatches. Ratios of G-U to A-C mismatches. The computed stability of fully paired duplexes, compared between guides with two mismatches and guides with closer matches. Nucleotide differences per guide allele between the *Tetraparma* culture and a Southern Ocean clone.
 
-### Held-out guide sequences reproduce the excess of matches in *Triparma columacea*, even when they are unrelated to the guides used to select candidate targets.
+### Block `ev-heldout`: Held-out guide sequences reproduce the excess of matches in *Triparma columacea*, even when they are unrelated to the guides used to select candidate targets.
 
 A search with a guide set filtered more loosely than the first set (the 5,877 guides above) identified 118 candidate target genes in *T. columacea*, 69 of them strain-variable. If these genes had been matched only by chance, guides held out from that search should not favor them (Fig. 3a). However, held-out guides from this species and close relatives matched the genes 173 times, compared with 10 by chance. Because near-identical guides could inflate this count by matching the same sites, the test was also restricted to guides unrelated in sequence to the first set. These guides still gave 92 matches, compared with 4.8 by chance (Fig. 3b). In *Tetraparma gracilis*, held-out guides not used to select the candidate targets of that species also favored them (27 matches, compared with 4.2 by chance). In addition, 2,803 *Tetraparma* guides from further seawater runs, unrelated in sequence to the first and held-out sets, matched that alga’s 344 strain-variable genes 35 times, compared with 9.3 by chance (largest control 17), mostly at new sites. Moreover, the guides of each alga favored homologs of those strain-variable genes of the other alga that are matched by two or more of that alga’s own guides. In *Triparma columacea*, for example, these homologs were matched 24 times, whereas about 7 matches were expected for average strain-variable genes. Guides with unrelated sequences thus converge on the same genes within each alga, and on a few gene families that the two genera share.
 
@@ -44,7 +59,7 @@ Held-out snoRNA-like guides from *Triparma columacea* and close relatives match 
 - **Method** Candidate targets were genes whose sites within two mismatches of guides filtered more loosely than the first sets, weighted by closeness, exceeded chance by a fixed score. A custom program searched them with held-out guides, allowing one mismatch in 17 nucleotides, and estimated chance from the same segments at other in-frame spacings. The longer segment was scored as 12 nucleotides in all guides. It measured 12 nucleotides in 2,063 held-out guides and 11 or 13 in 2,651, and the excess held at each length (37, 57, and 42 matches at 11, 12, and 13 nucleotides, compared with 1.7, 3.3, and 2.3 by chance). Matches of the further 4,226 guides were split post hoc between strain-variable and other candidate targets. *Tetraparma* guides with unrelated sequences were tested on all 344 strain-variable genes of that alga. The 2,803 guides differ from every first-set and held-out guide at 4 or more of 17 nucleotides and 2 or more in the longer segment; the 1,526 that also passed the indel and shared-sequence criteria under Inputs gave 18 matches, compared with 4.5 (largest control 9). A minimum of 1,200 guides, twice the chance count and a count above the largest control were specified in advance; 425 pairs with adapter sequence were removed post hoc (before removal, 3,228 guides gave 36 matches, compared with 10.1). An earlier count of 700 guides, from runs that partly overlap the 3,506, gave 12 matches, compared with 2.1; the 1,812 of the 2,803 guides absent from its deep runs gave 17, compared with 6.5 (largest control 12). The first-set guides of each alga were also tested on its homologs of those strain-variable genes of the other alga that two or more of that alga’s first-set guides match within one mismatch (37 *Tetraparma* genes, 21 homologs; 64 *T. columacea* genes, 15 homologs).
 - **Outputs** Observed and control counts of matches for each species, guide set, and gene set.
 
-### Seawater RNA reads show that guides of *Triparma columacea* and close relatives occur as short RNAs, and suggest that these guides avoid expressed single-copy genes.
+### Block `ev-rna`: Seawater RNA reads show that guides of *Triparma columacea* and close relatives occur as short RNAs, and suggest that these guides avoid expressed single-copy genes.
 
 One rRNA-depleted metatranscriptome from the North Pacific contained 844 of the 5,877 guides from *T. columacea* and close relatives. In this sample, reads from the snoRNA-like gene came almost entirely from one strand and had the clustered ends expected of a discrete RNA. Nearly all reads covering a constant part of the gene (5,140 of 5,178) began within one 46-nucleotide window, whereas fewer than half did so in seawater DNA (Fig. 4a). Together with the lengths of fully sequenced fragments, these patterns support a short RNA. In libraries that retain 5′ ends, 127 of 315 molecules started at one position, four nucleotides before the box C-like motif, which indicates an RNA of about 120–125 nucleotides. If this RNA pairs with mRNAs, selection could remove guides that match the alga’s expressed single-copy genes, leaving a deficit of matches that neutral copying of guides from mRNAs does not predict. Indeed, held-out guides gave only 78 matches to *T. columacea* single-copy genes expressed above the median, compared with 140 by chance (Fig. 4b). A further set of guides reproduced this deficit (15 matches, compared with 46 by chance). By contrast, matches to the least expressed genes and to the antisense strand remained close to chance. The deficit thus suggests that, in *T. columacea*, the guides pair with mRNAs.
 
@@ -59,7 +74,7 @@ Guides of *Triparma columacea* and close relatives occur as short RNAs and may a
 - **Method** Two independent programs counted read starts around a constant 20-nucleotide sequence. Fragment lengths came from read pairs in which both mates reached the adapter; these fragments (about 113 nucleotides) lack about eight nucleotides at the 5′ end, as do U4, U6 and 5.8S RNA in the same project. The 5′ ends were read in template-switch libraries; 2 of 15 samples gave 98 of the 127 *T. columacea*-type starts. Genes were assigned to expression classes by their ratio of seawater RNA to DNA, and matches in each class were compared with those at other spacings and those of shuffled segments. The searches for 2′-O-methylation tested for a depletion of fragment starts just downstream of predicted sites, with rRNA methylation as the positive control.
 - **Outputs** Distributions of RNA lengths and ends in each run, ratios of observed to chance matches in each expression class, and fragment starts at each predicted methylation site.
 
-### Genome searches did not detect Argonaute or Piwi proteins in the two algae whose guides match mRNAs, or in five related species.
+### Block `ev-rnai`: Genome searches did not detect Argonaute or Piwi proteins in the two algae whose guides match mRNAs, or in five related species.
 
 Proteins of RNA interference were sought in seven published genomes [5] of bolidophytes, the algal group that includes the Parmales. Diatoms, the sister group of bolidophytes, retain this pathway and so provide a positive control. Sequence profiles for the Piwi domain of Argonaute and for RNA-dependent RNA polymerase (RdRP) scored far lower in every bolidophyte than in the diatom *Phaeodactylum tricornutum* (Fig. 5a). A wider panel of Argonaute-family, Dicer, and RdRP profiles likewise scored poorly in the six genomes tested (at most 20 bits). By contrast, fibrillarin, the methyltransferase guided by box C/D snoRNAs, was readily detected in these genomes (311–353 bits; Fig. 5b). Because assemblies can omit genes, contigs built from the reads of three cultures were also searched. These contigs yielded another box C/D protein, Snu13 (best E = 1 × 10⁻⁴⁷), but not a convincing Argonaute (best E = 0.011). Similarly, four RNA-seq runs of *Triparma pacifica* yielded transcripts of fibrillarin but not of Argonaute (Fig. 5b). The algae with guide libraries thus encode protein partners of box C/D snoRNAs but lack detectable Argonaute or Piwi.
 
@@ -74,12 +89,14 @@ Searches did not detect Argonaute in seven bolidophyte algae. (a) Similarity to 
 - **Method** Predicted proteins and six-frame translations of six genomes were searched with Pfam (release 39.0) profiles for Argonaute, Piwi, PAZ, Dicer, and RdRP and with three other Argonaute profiles. A separate Piwi and RdRP search covered all seven assemblies and *P. tricornutum*. Read contigs were searched by pairwise translated alignment with partial sequences of 11 eukaryotic and 5 prokaryotic-type Argonautes, and *T. pacifica* RNA was searched with human AGO2 and *Arabidopsis* AGO1 (E below 0.01). Fibrillarin and Snu13 were the internal positive controls. The criterion of mobile-gene enrichment in both genera was specified in advance.
 - **Outputs** The best bit score and E value for each profile or query in each genome or read set.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some snoRNA-like guides in Parmales algae target mRNAs of genes that vary between strains…*
 
 1. **Are guides generated at random, letting algal populations recognize foreign genes they have never encountered?** The guides might provide immunity by anticipating invaders, as antibodies do, instead of recording them, as CRISPR does. *Tetraparma* guides vary far more than point mutation predicts, perhaps through an enzyme like one that randomizes specific DNA sites [8] in a *Bordetella* phage. Like germline small RNAs proposed to scan for foreign sequences [9] in *Caenorhabditis elegans*, random guides could detect strain-variable genes from integrated viruses, which abound in some protists [10]. An answer might show whether natural selection alone turns chance matches into heritable resistance.
 2. **Do the guides direct a nuclease, rather than the usual methyltransferase, to their target mRNAs?** Having apparently lost RNA interference, these algae may have evolved another way to destroy chosen mRNAs. Box C/D snoRNAs are not limited to methylation: yeast snR4 and snR45 guide acetylation [11], and eukaryotic U3 helps cleave precursor ribosomal RNA [12]. The algal guides have two segments, as do those of phage and bacterial Tas proteins, one of which resembles snoRNA complexes but cuts DNA [6]. An mRNA-cutting algal counterpart could show that prokaryotes and eukaryotes each built RNA-guided nucleases on one ancient scaffold.
+
+### Block `refs`
 
 1. Elliott et al. 2019, Nature Communications. “Modification of messenger RNA by 2′-O-methylation regulates gene expression in vivo.” In human cells and mouse hearts, snoRNAs U32A and U51 with fibrillarin guided 2′-O-methylation of *Pxdn* mRNA, raising its abundance but inhibiting translation and PXDN protein. [Link](https://doi.org/10.1038/s41467-019-11375-7)
 2. Elliott et al. 2025, bioRxiv. “snoCLASH Reveals Extensive snoRNA-mRNA Interaction Networks.” A crosslinking-ligation-sequencing method identified thousands of box C/D snoRNA-associated mRNA regions, and one validated target showed snoRNA-dependent 2′-O-methylation affecting protein expression. [Link](https://doi.org/10.64898/2025.12.10.693487)
@@ -94,7 +111,7 @@ Searches did not detect Argonaute in seven bolidophyte algae. (a) Similarity to 
 11. Sharma et al. 2017, PLoS Genetics. “Specialized box C/D snoRNPs act as antisense guides to target RNA base acetylation.” The yeast box C/D snoRNAs snR4 and snR45 paired with 18S ribosomal RNA in two parts and guided its acetylation by Kre33. [Link](https://doi.org/10.1371/journal.pgen.1006804)
 12. Canzler et al. 2017, Non-Coding RNA. “Evolution of Fungal U3 snoRNAs: Structural Variation and Introns.” A survey of fungal U3 snoRNAs described this RNA, found throughout eukaryotes, as involved in cleavage of precursor ribosomal RNA rather than chemical modification. [Link](https://doi.org/10.3390/ncrna3010003)
 
-### Parmales genome assemblies
+### Block `dat1`: Parmales genome assemblies
 
 Genomes of *Triparma columacea*, *Tetraparma gracilis*, and four other bolidophyte strains (a seventh assembly, of *T. retinervis*, GCA_030267625.1, was also searched)
 
@@ -105,7 +122,7 @@ Genomes of *Triparma columacea*, *Tetraparma gracilis*, and four other bolidophy
 - [GCA_030267805.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030267805.1/)
 - [GCA_030267985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030267985.1/)
 
-### Culture DNA reads
+### Block `dat2`: Culture DNA reads
 
 Raw DNA reads of Parmales cultures, source of guide copies and allele comparisons
 
@@ -113,7 +130,7 @@ Raw DNA reads of Parmales cultures, source of guide copies and allele comparison
 - [DRR392342](https://www.ncbi.nlm.nih.gov/sra/?term=DRR392342)
 - [DRR392341](https://www.ncbi.nlm.nih.gov/sra/?term=DRR392341)
 
-### Seawater RNA and DNA runs
+### Block `dat3`: Seawater RNA and DNA runs
 
 North Pacific seawater RNA and DNA runs containing *T. columacea*-type short guide RNAs
 
@@ -124,19 +141,19 @@ North Pacific seawater RNA and DNA runs containing *T. columacea*-type short gui
 - [PRJNA1090899](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1090899)
 - [PRJNA1077380](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1077380)
 
-### Tetraparma run
+### Block `dat4`: Tetraparma run
 
 Seawater run filed as a metatranscriptome; its *Tetraparma*-type reads are apparently DNA by their strand balance
 
 - [SRR17562246](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17562246)
 
-### Diatom control genome
+### Block `dat5`: Diatom control genome
 
 *Phaeodactylum tricornutum* genome, positive control for Piwi and RdRP searches
 
 - [GCA_000150955.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000150955.2/)
 
-### Copia element contig
+### Block `dat6`: Copia element contig
 
 *T. columacea* contig carrying a copia retrotransposon matched by 11 guides
 

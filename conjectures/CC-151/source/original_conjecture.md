@@ -1,20 +1,34 @@
-# CC-151: Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE
+# Original Conjecture CC-151 — Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE
 
-- Official URL: https://conjectures.claude.com/genome-gazing/151
-- Catalog version: 1 (2026-12-17T16:20:30Z)
-- Official content_sha256: a781a9786c9a64063c939023cc4890c6806ecf78d3370215ee7141387c3c8504
+- **Official URL**: https://conjectures.claude.com/c/151
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:30Z
+- **Content SHA-256**: `a781a9786c9a64063c939023cc4890c6806ecf78d3370215ee7141387c3c8504`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-profiles-chart.svg` | HTTP 200 | 16045 bytes | SHA-256 `05466d557f622b5c97e111afc6697f6a4d5d7b7de3df6bd8d7bdd31fb8798a89` | https://conjectures.claude.com/data/c/151/v1/files/05466d557f622b5c97e111afc6697f6a4d5d7b7de3df6bd8d7bdd31fb8798a89-16045/figures/ev-profiles-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 639479 bytes | SHA-256 `25c1eaeb6bf0c154ada36d44690f199dc4f6d1870937d6872c51638627562a2a` | https://conjectures.claude.com/data/c/151/v1/files/25c1eaeb6bf0c154ada36d44690f199dc4f6d1870937d6872c51638627562a2a-639479/figures/ev-fold-structure.svg
+- `share.png` | HTTP 200 | 38833 bytes | SHA-256 `35457202b7388837dfa5cdc5970db690a7f49aea43cfb5e5efdef3157afcd15f` | https://conjectures.claude.com/data/c/151/v1/files/35457202b7388837dfa5cdc5970db690a7f49aea43cfb5e5efdef3157afcd15f-38833/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 30953 bytes | SHA-256 `73944c19b4f0db472cf97193ae17b3e6a43ffd0c9774c098d05bc3e0f8d68bfe` | https://conjectures.claude.com/data/c/151/v1/files/73944c19b4f0db472cf97193ae17b3e6a43ffd0c9774c098d05bc3e0f8d68bfe-30953/figures/ev-census-chart.svg
+- `figure.svg` | HTTP 200 | 45826 bytes | SHA-256 `b95d6028dd4022927f9c2735d9c75bff8677629af2ba7aceed68efbd09ba2e58` | https://conjectures.claude.com/data/c/151/v1/files/b95d6028dd4022927f9c2735d9c75bff8677629af2ba7aceed68efbd09ba2e58-45826/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria are thought to copy their chromosomes with a single kind of replicase, a family C DNA polymerase (DnaE or PolC), whereas their family A polymerases, such as Pol I, mainly repair DNA and process Okazaki fragments. If the conjecture is correct, some uncultured bacteria would be an exception, using a family A enzyme as their replicase while retaining the usual helicase, primase, and sliding clamp. Even the central enzyme of bacterial replication would thus be replaceable during evolution.
 
+### Block `sum`
+
 Surveys of complete bacterial genomes found a family C gene in every species examined [1][2]. However, DnaE is absent from two endosymbionts that presumably replicate with host proteins [3][4], and it is dispensable in *Escherichia coli* mutants that rely on Pol I [5]. One study also marked DnaE as underrepresented in the phylum Patescibacteria, without naming any lineage that lacks it [6]. Scans of near-complete genomes now single out two lineages of this phylum, Woykebacterales and Katanobacteria (Fig. 1a). A family C gene was nearly universal in their sister lineages but went undetected in all 23 Woykebacterales genomes and in 147 of 149 Katanobacteria genomes outside one *dnaE*-bearing subgroup (Fig. 1b). DnaE also remained undetected in single-cell genomes and in a more sensitive search of seven genomes. At the position where their relatives carry *dnaE*, both lineages usually encode a short family A polymerase instead (Fig. 1a, c). This enzyme may therefore replicate the chromosomes of sampled Woykebacterales and most Katanobacteria.
+
+### Block `fig`
 
 ![Matched gene maps and replication forks show the usual replicase DnaE in related bacteria and, dashed, a repair-type family A polymerase in its place in sampled Woykebacterales and most Katanobacteria, above bars showing that a family C gene is rarely detected in these lineages and that a family A gene usually holds its position.](figure.svg)
 
 A repair-type (family A) DNA polymerase may replicate the chromosomes of sampled Woykebacterales and most Katanobacteria, in which no *dnaE* was detected. (a) The family A gene usually lies between *gatB* and *rplS*, where related bacteria carry *dnaE*, which encodes the usual (family C) replicase, DnaE. Both Woykebacterales and Katanobacteria nearly always retain the helicase, primase, and sliding clamp. Solid outlines mark observed features, dashes mark the proposed role, and slashes mark intervening genes. (b) Among near-complete genomes, a family C gene was detected in 935 of 948 from related bacteria (sister lineages, control), 0 of 23 from Woykebacterales, and 2 of 149 from Katanobacteria outside one *dnaE*-bearing subgroup (9 if gene traces are counted). (c) The position between *gatB* and *rplS* contains *dnaE* in 102 of 107 related bacteria (other Microgenomatia, control), although a second count gave under 85%. This position contains a family A gene in 104 of 114 Woykebacterales and Katanobacteria species and *dnaE* in the other ten, all from the *dnaE*-bearing subgroup.
 
-### Genomes of sampled Woykebacterales and most Katanobacteria lack a detectable family C polymerase gene and usually carry a family A gene at the *dnaE* position.
+### Block `ev-census`: Genomes of sampled Woykebacterales and most Katanobacteria lack a detectable family C polymerase gene and usually carry a family A gene at the *dnaE* position.
 
 Near-complete genomes of Woykebacterales, Katanobacteria and their sister lineages were scanned for a family C polymerase gene. All 23 Woykebacterales genomes lacked a detectable copy, compared with only 13 of 948 genomes from sister lineages (Fig. 2a). Katanobacteria included a *dnaE*-bearing subgroup, but outside it the gene went undetected in 147 of 149 genomes (or in 140 if even traces of the gene were counted as copies; Fig. 2a). Nevertheless, members of both lineages nearly always retained the helicase, primase, sliding clamp, and clamp loader. Most also encoded a short family A polymerase, from a group of unknown role already described in Katanobacteria [7], and the position of its gene pointed to this enzyme as a possible substitute for DnaE. In the rest of Microgenomatia, the class that includes Woykebacterales, 102 of 107 relatives carried *dnaE* between *gatB* and *rplS* (a second count put this share below the expected 85%). In the two lineages, by contrast, this position held a family A gene in 104 of the 114 species in which it could be assessed (Figs. 1c, 2b). The other ten species, all from the *dnaE*-bearing subgroup, carried *dnaE* there. This subgroup is excluded from the conjecture, as is a related subgroup whose recently released genomes encode both polymerases. Outside these two subgroups, gene order is consistent with replacement of DnaE by the family A polymerase.
 
@@ -29,7 +43,7 @@ The family C polymerase gene *dnaE* goes undetected in sampled Woykebacterales a
 - **Method** GTDB genomes (species representatives and others) were searched in all six reading frames with PF07733, PF17657, TIGR00594, and TIGR01405, and a match of at least 40 bits counted as a family C gene. Predicted proteins of newer assemblies were searched with the Pfam profiles, and the 140 assemblies classified to the two lineages (by GatB, L19, and PheS) were searched again in all six frames. A genome was counted as near-complete if its CheckM2 completeness was at least 90%, and the main family C count also required at most 5% contamination. Predicted GTDB proteins were searched separately with hmmsearch 3.4 (E-value 0.01), requiring 50 bits for DnaE or 100 bits for family A. The *dnaE* position was assessed when *gatB* and *rplS* lay on one contig, usually with other genes intervening before *rplS*. Docking of the clamp loader’s tail on the short family A enzyme was predicted with OpenDDE, using an exploratory threshold. Homologs of the enzyme were sought in those genera of other phyla that lack detectable family C, and the genes that flank *dnaE* were examined. The rule that counted traces as copies was specified in advance, as were the expected frequencies of *dnaE* at its position (85%) and of a homolog in these genera (75%).
 - **Outputs** Each genome was scored for its polymerase families and, where assessed, for the gene at its *dnaE* position and for predicted docking of the tail.
 
-### Seven nearly closed genomes lack detectable DnaE even when searched with a more sensitive method.
+### Block `ev-profiles`: Seven nearly closed genomes lack detectable DnaE even when searched with a more sensitive method.
 
 Because standard scans could miss a highly diverged DnaE, it was also sought by profile–profile comparison. This more sensitive method recognized all 40 known DnaE proteins tested, as well as nearly all simulated copies that retained about 25% identity or more (seven of eight copies at 25% identity, compared with three of eight for Pfam profiles alone; Fig. 3). It was applied to five Katanobacteria and two Woykebacterales genomes of one to three contigs each, including the closed chromosome of the Katanobacterium RAAC2 [8]. All seven genomes had a gene for the short family A polymerase (598–615 amino acids), but none of the 3,809 proteins examined matched the DnaE catalytic core. Chromosomal contigs of at least 500 kb, newly assembled from public long-read metagenomes, gave a similar result. A family C gene was found on 34 of 37 such contigs from related Microgenomatia, but not on any of the 14 from the two lineages (most of them from one taxonomic family). For the seven genomes at least, these results argue against an overlooked chromosomal copy with more than about 25% identity to known DnaE.
 
@@ -44,7 +58,7 @@ A sensitive search (profile–profile comparison) detects no DnaE polymerase in 
 - **Method** Proteins were predicted with Prodigal 2.6.3, and those of at least 200 amino acids were aligned to homologs with MMseqs2 (two iterations, E-value 10⁻⁴). Each alignment was compared by HHsearch 3.3.0 with three custom family C profiles and with 58 polymerase-related and 400 random Pfam families. A match required 80 core columns and either an HHsearch probability of at least 50 or an E-value below 0.001, and probabilities of 50–90 were treated as inconclusive. Substitutions were simulated with BLOSUM62. Separately, unbinned long-read contigs were searched for family C. The screens for family X and for a replicase of unknown family used criteria specified in advance, whereas the design of the profile-profile search, the inspection of its inconclusive matches, and the long-read threshold were exploratory.
 - **Outputs** The searches gave the family C core matches of each protein, the DNA polymerase families of each genome, and the number of simulated DnaE sequences recovered at each identity.
 
-### Six predicted structures attributed to Katanobacteria match the catalytic core of family C polymerases, but most come from other lineages or from known carriers of *dnaE*.
+### Block `ev-structures`: Six predicted structures attributed to Katanobacteria match the catalytic core of family C polymerases, but most come from other lineages or from known carriers of *dnaE*.
 
 A diverged replicase might still be recognized by its fold, so AlphaFold models were compared with known family C structures. The structure of *E. coli* DnaE matched models from two control groups of Patescibacteria (51 hits in one group and 11 in the other), but it did not match any model labeled as Woykebacterales. Six models labeled as Katanobacteria, however, did match the catalytic core of DnaE or PolC (Fig. 4). These labels come from NCBI and can disagree with the Genome Taxonomy Database (GTDB) used for the genome scans, so the origins of the models were checked by sequence. Four of the six could each be traced to a GTDB genome, with at least 99.8% sequence identity. Two of these genomes lie outside both lineages, and a third genome belongs to the *dnaE*-bearing subgroup of Katanobacteria. The fourth is from a Katanobacterium in which the scans had already found *dnaE* on a phage-like contig, in addition to the family A gene. Thus, none of the four traced models pointed to a polymerase that the scans had overlooked.
 
@@ -59,7 +73,7 @@ A predicted structure labeled Katanobacteria matches the catalytic core of DnaE.
 - **Method** Foldseek was run against each taxon for one iteration (E-value cutoff 10, sensitivity 7.5 or 6, without TM-align), keeping up to 500 hits. A model that matched the family C core was traced through its most similar Patescibacteria DnaE sequence.
 - **Outputs** The searches gave the number of family C core matches in each taxon, an E-value and TM-score for each model, and the closest genome and sequence identity for each traced model. The phage-like contig is from genome GCA_001773295.1, and the probable DnaE fragment (model A0A955LVL1) is from genome GCA_020429845.1.
 
-### Single-cell genomes of both lineages and metagenomes of five Katanobacteria species do not reveal a family C gene left out during binning.
+### Block `ev-tracking`: Single-cell genomes of both lineages and metagenomes of five Katanobacteria species do not reveal a family C gene left out during binning.
 
 If *dnaE* lay on a second replicon, it could be left out when contigs are sorted (binned) into genomes. Single-cell genomes were therefore searched together with their unbinned DNA. A family C gene was detected in 71 of 97 control cells from other Patescibacteria, close to the 72 expected. By contrast, it was not detected in any of the 14 cells from Woykebacterales and Katanobacteria, although about nine detections would be expected if the gene were present. Metagenomes provided a second test, because an unbinned gene should still appear in nearly every sequencing run that contains its species. Such co-occurrence was assessed for family C contigs with at least half the sequencing depth of the species. All eight control species co-occurred with their *dnaE*, whereas five Katanobacteria species did not co-occur with any such contig tested. This result agrees with the single-cell data and argues against a detectable unbinned family C gene in the five species.
 
@@ -70,12 +84,14 @@ If *dnaE* lay on a second replicon, it could be left out when contigs are sorted
 - **Method** In single-cell genomes, a family C match had to span at least 100 amino acids. In metagenomes, family C contigs were collected by 598 translated searches with a custom program (E-value 10⁻⁵). A species was tested if it occurred in at least three runs at ≥97% nucleotide identity and ≥8× depth. A candidate contig needed at least half the species’ depth and a match of 60 bits over 40 amino acids, 30 of them in the catalytic core. It was counted as co-occurring if one of six 31-mers was present in at least 90% of the species’ runs, and it was assigned to a source at ≥95% amino acid identity. For some species, the co-occurrence threshold was calibrated against their own genes. An unexplained contig counted against the conjecture if it co-occurred in three runs from two studies within fourfold of the species’ depth. The required overlap with the core, the addition of further runs, and the grouping of species by location were exploratory.
 - **Outputs** Each candidate contig was scored for the fraction of a species’ runs that contained it, and each co-occurring contig was scored for its relative depth and closest taxon.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a repair-type DNA polymerase replicates the chromosomes of sampled Woykebacterales and most Katanobacteria…*
 
 1. **Did the polymerase become a replicase by acquiring DnaE’s contacts with the clamp loader?** What makes a polymerase a replicase may be its partners more than its catalytic core. *Escherichia coli* Pol I copies far longer stretches [9] when a grafted phage T7 domain recruits a partner protein, but native Pol I already interacts with the sliding clamp [10] without being the replicase. Woykebacterales and Katanobacteria nearly always retain the clamp and its loader, so their polymerase may have gained docking sites for the loader. Identifying these sites could show how few steps separate a repair enzyme from a replicase.
 2. **Does the polymerase that took DnaE’s place descend from a phage enzyme?** Cells may acquire even their most essential enzymes from viruses. In some Aquificae bacteria, a viral family A polymerase appears to have displaced Pol I [11], and some tailed phages have apparently swapped family A and C polymerase genes in place [12]. The family A gene of Woykebacterales and Katanobacteria likewise usually occupies the *dnaE* position. A phage ancestry could suggest how bacteria and archaea came to have unrelated replicases but related clamp loaders [13].
+
+### Block `refs`
 
 1. Timinskas et al. 2014, Nucleic Acids Research. “Comprehensive analysis of DNA polymerase III α subunits and their homologs in bacterial genomes.” Surveyed 1877 complete bacterial genomes and found every one encoded at least one C-family DNA polymerase III α homolog, implying universal use for replication. [Link](https://doi.org/10.1093/nar/gkt900)
 2. Timinskas et al. 2026, Nucleic Acids Research. “Diversity and distribution of bacterial DNA polymerases.” Surveyed DNA polymerase families across 3,070 complete representative bacterial genomes, finding C-family replicative polymerases in every species, A-family in about 96%, and Y-family in about 88%. [Link](https://doi.org/10.1093/nar/gkag133)
@@ -91,7 +107,7 @@ If *dnaE* lay on a second replicon, it could be left out when contigs are sorted
 12. Yutin et al. 2024, bioRxiv (Cold Spring Harbor Laboratory). “Jumping DNA polymerases in bacteriophages.” Four groups of tailed phages apparently swapped DNA polymerases repeatedly, in some cases between families A and C, without changing the organization of the surrounding genes. [Link](https://doi.org/10.1101/2024.04.26.591309)
 13. Leipe et al. 1999, Nucleic Acids Research. “Did DNA replication evolve twice independently?” Sequence comparisons classified the replicative polymerases of bacteria as nonhomologous to those of archaea and eukaryotes, whereas clamp-loader ATPases were orthologous and highly conserved. [Link](https://doi.org/10.1093/nar/27.17.3389)
 
-### Near-closed genomes
+### Block `dat1`: Near-closed genomes
 
 GTDB r232 representatives of Katanobacteria (WWE3) and Woykebacterales with 1–3 contigs, plus a dnaE control
 
@@ -104,7 +120,7 @@ GTDB r232 representatives of Katanobacteria (WWE3) and Woykebacterales with 1–
 - [GCA_040876265.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040876265.1/)
 - [GCA_965230915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965230915.1/)
 
-### Family C profiles
+### Block `dat2`: Family C profiles
 
 Pfam DNA polymerase III alpha families and, for family A, PF00476, used as search profiles
 
@@ -113,7 +129,7 @@ Pfam DNA polymerase III alpha families and, for family A, PF00476, used as searc
 - [PF14579](https://www.ebi.ac.uk/interpro/entry/pfam/PF14579/)
 - [PF00476](https://www.ebi.ac.uk/interpro/entry/pfam/PF00476/)
 
-### Query structures
+### Block `dat3`: Query structures
 
 Crystal structures of bacterial family C polymerases used as structure queries
 
@@ -121,7 +137,7 @@ Crystal structures of bacterial family C polymerases used as structure queries
 - [2HPI](https://www.rcsb.org/structure/2HPI)
 - [3F2B](https://www.rcsb.org/structure/3F2B)
 
-### WWE3 structure models
+### Block `dat4`: WWE3 structure models
 
 AlphaFold DB models labeled WWE3 matching the family C core
 
@@ -132,7 +148,7 @@ AlphaFold DB models labeled WWE3 matching the family C core
 - [A0A1F4X3X6](https://www.uniprot.org/uniprotkb/A0A1F4X3X6)
 - [A0A955LVL1](https://www.uniprot.org/uniprotkb/A0A955LVL1)
 
-### RAAC2 metagenome runs
+### Block `dat5`: RAAC2 metagenome runs
 
 Public Rifle aquifer sequencing runs in which the closed RAAC2 genome was tracked
 
@@ -153,12 +169,12 @@ Public Rifle aquifer sequencing runs in which the closed RAAC2 genome was tracke
 - [SRR3989307](https://www.ncbi.nlm.nih.gov/sra/?term=SRR3989307)
 - [SRR1658468](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1658468)
 
-### Counter-case run
+### Block `dat6`: Counter-case run
 
 Public run holding the unassigned family C contig that tracked a Katanobacterium
 
 - [SRR25435939](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25435939)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

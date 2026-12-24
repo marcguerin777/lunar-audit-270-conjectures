@@ -1,20 +1,35 @@
-# CC-122: Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns
+# Original Conjecture CC-122 — Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns
 
-- Official URL: https://conjectures.claude.com/genome-gazing/122
-- Catalog version: 4 (2026-12-17T16:20:08Z)
-- Official content_sha256: 84360c1d88f57cb0c44e2d5c5f8f165f11cd2cf30a6728324b0158decaec9329
+- **Official URL**: https://conjectures.claude.com/c/122
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:20:08Z
+- **Content SHA-256**: `84360c1d88f57cb0c44e2d5c5f8f165f11cd2cf30a6728324b0158decaec9329`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 43314 bytes | SHA-256 `0b984885e04d10f5deae096a951c9246b14fd2271e4eb354e2555d3c1e082f9d` | https://conjectures.claude.com/data/c/122/v4/files/0b984885e04d10f5deae096a951c9246b14fd2271e4eb354e2555d3c1e082f9d-43314/figure.svg
+- `figures/ev-uncut-chart.svg` | HTTP 200 | 21912 bytes | SHA-256 `79df3474956013e2140b9c71beb9e7080d6bc959de0f280d8e9b762e19ef31c3` | https://conjectures.claude.com/data/c/122/v4/files/79df3474956013e2140b9c71beb9e7080d6bc959de0f280d8e9b762e19ef31c3-21912/figures/ev-uncut-chart.svg
+- `figures/ev-lariats-chart.svg` | HTTP 200 | 39695 bytes | SHA-256 `85266ca0e0cef54cef44454a39de843eebad15787517ef1bcabe2e4cfa036f46` | https://conjectures.claude.com/data/c/122/v4/files/85266ca0e0cef54cef44454a39de843eebad15787517ef1bcabe2e4cfa036f46-39695/figures/ev-lariats-chart.svg
+- `figures/ev-range-chart.svg` | HTTP 200 | 48387 bytes | SHA-256 `bcc2cad1282e785dbb452b775134a8a1ea97cd7ed9528dd5785bac3d4a3ea4ce` | https://conjectures.claude.com/data/c/122/v4/files/bcc2cad1282e785dbb452b775134a8a1ea97cd7ed9528dd5785bac3d4a3ea4ce-48387/figures/ev-range-chart.svg
+- `share.png` | HTTP 200 | 44374 bytes | SHA-256 `c3f84438ce65e76d95dc88feee235995d80d19e021335ee161d6cca847df2f33` | https://conjectures.claude.com/data/c/122/v4/files/c3f84438ce65e76d95dc88feee235995d80d19e021335ee161d6cca847df2f33-44374/share.png
+- `figures/ev-pairing-chart.svg` | HTTP 200 | 23195 bytes | SHA-256 `f4a9d5835257796e9d6d97258a4bc5729915228bc479181e507749384a14cd6f` | https://conjectures.claude.com/data/c/122/v4/files/f4a9d5835257796e9d6d97258a4bc5729915228bc479181e507749384a14cd6f-23195/figures/ev-pairing-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Spliceosomes use small nuclear RNAs (snRNAs) to recognize introns and cut them out of messenger RNA precursors. Only two spliceosomes are known: the major one removes most introns, and the minor one removes a rare second class. If the conjecture is correct, corals, some early-diverging fungi, and social amoebae would have a third spliceosome that uses extra snRNAs to remove another rare class. Some eukaryotes would thus maintain separate splicing machinery for just a handful of introns.
 
+### Block `sum`
+
 In the major spliceosome, U2 snRNA pairs with an intron’s branch site, and U4 delivers U6, which pairs with the 5′ splice site and forms the active site [1]. Variant snRNAs have been reported but were assigned to the known spliceosomes [2][3][4][5][6], and minor-like and hybrid introns have been described across eukaryotes [5]. Genomes of corals, some early-diverging fungi, and social amoebae now reveal extra U2-, U4-, and U6-type snRNAs (Fig. 1a). These RNAs largely co-occur with rare introns whose distinctive splice and branch sites define a third class. RNA-seq shows that third-class introns are spliced even in *Chromosphaera*, a protist with the extra snRNAs but no detectable minor spliceosome. Moreover, the U6-type RNA conserves most of the U6 active site and has coevolved with the introns’ 5′ splice sites. On branches mostly outside animals, an estimated 10.6 compensatory changes kept RNA and intron base-paired, compared with 1.5–3.0 in shuffled controls (Fig. 1c). The extra snRNAs may therefore form a third spliceosome that binds these introns and cuts them out (Fig. 1a).
+
+### Block `fig`
 
 ![The major and minor spliceosomes each remove their introns, and a dashed third spliceosome of extra U2-, U4- and U6-type snRNAs in corals, some fungi and social amoebae may remove a rare intron that begins with ATACCA, above bars that show extra snRNA genes in stony corals, Mortierellaceae fungi and social amoebae but not sea anemones, and more compensatory changes between the U6-type RNA and the 5′ splice site than in shuffled controls.](figure.svg)
 
 Extra small nuclear RNAs (snRNAs) may form a third spliceosome that removes third-class introns, rare introns (1–16 per genome) with distinctive splice and branch sites. (a) Major and minor spliceosomes (domes) use snRNAs to pair with these two sites in their own introns (most and few introns, respectively), and the extra snRNAs may bind third-class introns similarly. Solid lines mark observed features, and dashed lines mark proposed ones. (b) Extra snRNA genes were found in 48 of 48 stony coral genomes, 29 of 30 Mortierellaceae fungal species, and 10 of 10 social amoeba genera (although not in two *Dictyostelium* clades), but in 0 of 29 sea anemone genomes, which largely lack third-class introns. (c) In compensatory changes, the U6-type snRNA and the intron’s 5′ splice site both change but remain base-paired. An estimated 10.6 such changes occurred on phylogenetic branches mostly outside animals (114 taxa searched), compared with 1.5 and 3.0 in controls that shuffle changes among branches or nucleotide positions.
 
-### Genomes of corals, some early-diverging fungi, and social amoebae encode extra snRNAs that largely co-occur with a rare third class of introns.
+### Block `ev-range`: Genomes of corals, some early-diverging fungi, and social amoebae encode extra snRNAs that largely co-occur with a rare third class of introns.
 
 A search of 299 animal genomes found extra U2-, U4-, and U6-type snRNA genes in corals, some of their relatives, and the placozoan *Trichoplax*, and a search of 516 animal genomes for the U2- and U6-type genes found them in no other animals. In the first search, all 48 stony corals examined had at least one such gene (48 assemblies of 47 species in 40 genera), compared with 0 of 29 sea anemones (Figs. 1b, 2). Among fungi, the U6-type gene occurred in 29 of 30 species of the early-diverging family Mortierellaceae. In social amoebae, U4- and U6-type genes were found in all ten genera searched, although not in two *Dictyostelium* clades, including that of *D. discoideum* (Figs. 1b, 2). Many eukaryotes have lost the minor spliceosome [3][7][8], and the lineages with the extra snRNAs include species both with and without a detectable one. In a third search, of 238 animal genomes (one per genus), 80 of the 81 with extra snRNA genes also encoded the minor snRNAs U6atac and U12. Outside animals, however, the extra snRNAs have persisted through seven inferred losses of the minor spliceosome in amoebae and one in the protist *Chromosphaera perkinsii*. Whether or not minor splicing remains, genomes with the extra snRNAs carry introns of a third class, which begin with ATACCA, GTACCA, or a close variant and number only 1–16 per genome. With few exceptions, these introns and the extra snRNAs have been kept or lost together (Fig. 2).
 
@@ -29,7 +44,7 @@ Extra small nuclear RNA (snRNA) genes largely co-occur with third-class introns,
 - **Method** The sets of 299 and 238 animal assemblies were searched with custom position-profile programs seeded partly on animal genes, and reversed genomes served as controls for the set of 299. In the set of 299, two single-gene hits outside corals, their relatives, and *Trichoplax* were discounted: one on a 500-nucleotide octocoral-like contig in a sponge assembly and one a point above the cutoff in a hydrozoan. The set of 516 was searched with a motif prefilter and HMMER profiles of the U2- and U6-type RNAs, without a U4-type profile or a reversed control. Other assemblies were searched with Infernal covariance models and HMMER profiles built either without the tested genus or without any amoeba or fungus, and reversed genomes served as controls. Known snRNAs were called at Rfam gathering thresholds. One assembly filed as a sea anemone (GCA_044327215.1), the only such assembly with extra snRNA genes, was excluded because its U12 genes match those of a corallimorph and not those of the other 29 sea anemone assemblies. The additional tests were specified in advance, with some thresholds based on known results.
 - **Outputs** Presence, bit score, and E-value of each snRNA gene and protein in each assembly, and inferred losses in each lineage.
 
-### RNA-seq reads show that third-class introns use a distinctive branch site and are spliced even in a protist without a detectable minor spliceosome.
+### Block `ev-lariats`: RNA-seq reads show that third-class introns use a distinctive branch site and are spliced even in a protist without a detectable minor spliceosome.
 
 Splicing of third-class introns was detected in RNA-seq data from stony corals, Mortierellaceae fungi, and six social amoebae. Like minor introns, these introns can have AT-AC rather than the usual GT-AG ends, but they carry a different branch sequence. In Mortierellaceae, this sequence occurred in 93 of 98 third-class introns, compared with 0 of 113 minor AT-AC introns. Reads from lariats, the looped introns that splicing releases, placed the branch point at an adenine within this sequence. In these fungi, 18 distinct lariat fragments mapped to this adenine, 11 to the sequence that U12 recognizes in minor introns, and 2 elsewhere. Far more read pairs mapped to this adenine than to control positions, both in stony corals (64 compared with 2) and in the protist *Chromosphaera* (14 compared with 0, from about ten distinct molecules; Fig. 3a). This protist has the extra snRNAs but no detectable minor snRNAs, so any intron that depends on the minor spliceosome should go unspliced. Accordingly, a test that recovered the three minor introns of two control amoebae did not detect splicing at any of 53,550 possible minor-type junctions in *Chromosphaera* (Fig. 3b). Yet the protist did splice a third-class AT-AC intron in the ribosomal protein gene *RPL27* (61,370 spliced reads; Fig. 3b). At least in this species, third-class introns therefore appear not to need the minor spliceosome.
 
@@ -44,7 +59,7 @@ Third-class introns use a distinctive branch site and, in *Chromosphaera*, appea
 - **Method** Introns were located by spliced protein alignment with a custom program. Possible minor-type junctions were built by joining every [AG]TATC start within a gene to every end 8–140 nucleotides downstream of a U12 branch sequence, and were counted in raw reads. About 480 ordinary introns per species and the minor introns of *Heterostelium album* and *Polysphondylium violaceum* served as controls. Lariats were sought as junctions between an intron’s first nucleotide and every possible branch position (113 control positions in *Chromosphaera*) or, in the 885 coral libraries, the third-class adenine, the U12-type adenine, and three control adenines per intron. Most cutoffs were specified in advance, but the form of the junction count was not, and the Mortierellaceae lariat search was exploratory.
 - **Outputs** Spliced and unspliced reads for each intron, reads for each possible minor-type junction, and lariat read pairs or distinct fragments at each branch position.
 
-### In RNA-seq libraries from corals, which have both known spliceosomes, the splicing of third-class introns varies in part independently of major and minor splicing.
+### Block `ev-uncut`: In RNA-seq libraries from corals, which have both known spliceosomes, the splicing of third-class introns varies in part independently of major and minor splicing.
 
 Intron retention, the fraction of transcripts left unspliced, was compared across 3,891 coral RNA-seq libraries, because introns that share a spliceosome tend to be retained together. The two known classes, major and minor [10], showed this tendency, with a correlation of 0.95–0.96 within each class but 0.76 between them (Fig. 4). If third-class introns were removed by a known spliceosome, they should track the corresponding class as closely as its own introns track one another. Instead, the correlation was only 0.77 with minor introns and 0.64 with major introns. By this measure, the third class is about as distinct from the two known classes as they are from each other. The small number of third-class introns does not explain their separation from the minor class, because equally small subsets of minor introns always had correlations of at least 0.87 with the rest of that class. Third-class introns were also sometimes retained preferentially: in 11 datasets from six genera, libraries selected for a rise in third-class retention did not show a comparable rise for major or minor introns. This partial independence is consistent with an unidentified splicing component that only third-class introns require.
 
@@ -59,7 +74,7 @@ In corals, splicing of third-class introns, which have distinctive splice and br
 - **Method** The unspliced fraction of each intron was calculated in each library and correlated across libraries, within and between intron classes. As a control, 300 subsets of minor introns were matched to third-class introns for number, retention, and read depth. Libraries were selected for high retention of either minor introns or half of the third-class introns, and retention of the other classes was measured in them. Retention of third-class introns was also compared with their predicted pairing to U1. The expectations were specified in advance, whereas the 300 matched subsets were exploratory.
 - **Outputs** Unspliced fraction for each intron and library, correlations between intron classes overall and by genus, and fold changes in retention in the selected libraries.
 
-### Sequence comparisons show that the U6-type RNA has coevolved with third-class introns and conserves most of the U6 active site, suggesting roles in binding and catalysis.
+### Block `ev-pairing`: Sequence comparisons show that the U6-type RNA has coevolved with third-class introns and conserves most of the U6 active site, suggesting roles in binding and catalysis.
 
 To test whether the extra snRNAs bind third-class introns, sequences from 114 taxa were searched for compensatory changes, in which RNA and intron both change but remain paired. On branches outside animals and on the two branches leading to animals and to corals and their relatives (other animal branches were left out), the U6-type RNA and the 5′ splice site underwent an estimated 10.6 such changes, compared with 1.5–3.0 in shuffled controls (7.7 compared with 0.8–2.5 in another count without nine taxa whose U6-type gene had been missed by a search with pairing masked; Figs. 1c, 5a). The U2-type RNA and the branch site likewise showed an excess, with a mean of 7.3 changes (an upper bound) compared with 0.9–1.4 (*P* = 0.0001 for both sites; Fig. 5a). Moreover, third-class AT-AC introns lack a signal that the major spliceosome recognizes: a G at position 5, which pairs with U1 and U6. In genomes with only the major spliceosome, 66 of 67 AT-AC introns with unambiguous boundaries had this G, as do the major AT-AC introns of sodium channel genes [11]. By contrast, all 76 AT-AC orthologs of the third-class *RPL27* intron had C at this position. Together, these results suggest that the extra snRNAs bind third-class introns. The U6-type RNA may also catalyze their removal, because 83 distinct U6-type genes conserve six of the eight nucleotides that form the U6 active site (Fig. 5b).
 
@@ -74,12 +89,14 @@ Sequence comparisons suggest that the U6-type RNA binds third-class introns and 
 - **Method** Ancestral nucleotides of introns and snRNAs were reconstructed separately by parsimony (400 solutions), and compensatory changes were compared with 10,000 shuffles among tree branches or among positions. Of the 83 U6-type genes, 75 were recovered with HMMER profiles (cutoff 17.8 bits) that excluded the tested genus and masked the intron-pairing and active-site nucleotides. The snRNA trees were built with IQ-TREE (partitioned GTR+F+G4) and assessed with 304 single-search bootstraps. Most cutoffs and predictions were specified in advance, when many of the sequences were already known, whereas the rule for ambiguous intron boundaries and the bootstraps were exploratory.
 - **Outputs** Compensatory changes in each reconstruction, substitutions at each U6-type position, the fifth nucleotide of each AT-AC intron, and support for each tree topology.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If corals, some fungi, and social amoebae use a third spliceosome to remove rare introns…*
 
 1. **Do cells use the third spliceosome to control ribosome production through *RPL27*?** Keeping a whole spliceosome for a few introns would make sense if it controlled something vital. A conserved third-class intron interrupts the ribosomal protein gene *RPL27*, and in budding yeast, inhibited splicing helps lower another ribosomal protein’s mRNA [12] during certain stresses. The minor spliceosome, relatively inefficient in human cells [13], suggests a mechanism: its unstable version of U6 limits expression [14] of many genes. A similarly limiting U6-type RNA could reveal a dedicated brake on growth in amoebae or corals.
 2. **Does the third spliceosome find its 5′ splice sites without any U1-like RNA?** A third spliceosome offers a natural test of which steps in splicing are indispensable. U1 snRNA normally finds the 5′ splice site before U6 takes over, yet the extra snRNAs include no known U1 counterpart. Perhaps none is needed: the intron-poor alga *Cyanidioschyzon merolae* appears to lack U1 [15], and in cell extracts, excess human splicing factors can sometimes bypass U1 [16]. Direct recognition by the U6-type RNA could show how one spliceosome serving few introns manages without this handover.
+
+### Block `refs`
 
 1. Turunen et al. 2012, Wiley Interdisciplinary Reviews: RNA. “The significant other: splicing by the minor spliceosome.” This review described two spliceosomes removing U2- and U12-type introns, with U12-dependent splicing repeatedly lost during evolution, e.g., in *Caenorhabditis elegans* and *Saccharomyces cerevisiae*. [Link](https://doi.org/10.1002/wrna.1141)
 2. Pagano et al. 2019, bioRxiv. “An alternative spliceosome defined by distinct snRNAs in early zebrafish embryogenesis.” Profiling zebrafish egg and adult snRNA variants by PCR-sequencing found embryogenesis-specific and somatic-specific variants of each major snRNA, differing often in loops, not mRNA-binding sites. [Link](https://doi.org/10.1101/858944)
@@ -98,7 +115,7 @@ Sequence comparisons suggest that the U6-type RNA binds third-class introns and 
 15. Stark et al. 2015, Proceedings of the National Academy of Sciences. “Dramatically reduced spliceosome in Cyanidioschyzon merolae.” No U1 snRNA candidate or predicted U1-associated proteins were found in *Cyanidioschyzon merolae*, a red alga reported to have only 26 intron-containing genes. [Link](https://doi.org/10.1073/pnas.1416879112)
 16. Crispino and Sharp 1995, Genes & Development. “A U6 snRNA:pre-mRNA interaction can be rate-limiting for U1-independent splicing.” In U1-depleted extracts, abundant human (HeLa) SR proteins promoted splicing of specific substrates, and greater complementarity between U6 and the 5′ splice site region could facilitate this splicing. [Link](https://doi.org/10.1101/gad.9.18.2314)
 
-### Coral genome assemblies
+### Block `dat1`: Coral genome assemblies
 
 Coral and sea anemone genomes searched for the extra snRNAs and third-class introns
 
@@ -109,7 +126,7 @@ Coral and sea anemone genomes searched for the extra snRNAs and third-class intr
 - [GCF_001417965.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001417965.1/)
 - [GCA_025960835.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025960835.2/)
 
-### Amoeba and protist genomes
+### Block `dat2`: Amoeba and protist genomes
 
 Genomes of social amoebae, early fungi, other protists, and the placozoan *Trichoplax* searched for the extra snRNAs
 
@@ -122,7 +139,7 @@ Genomes of social amoebae, early fungi, other protists, and the placozoan *Trich
 - [GCA_943704495.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_943704495.1/)
 - [GCA_004431415.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004431415.1/)
 
-### Minor spliceosome loss data
+### Block `dat3`: Minor spliceosome loss data
 
 *Chromosphaera* genome and lariat RNA run, social amoebae, *Ichthyophonus*, and Mortierellaceae RNA projects
 
@@ -140,7 +157,7 @@ Genomes of social amoebae, early fungi, other protists, and the placozoan *Trich
 - [PRJNA411401](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA411401)
 - [PRJNA818722](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA818722)
 
-### Paired-change data
+### Block `dat4`: Paired-change data
 
 Wild *Dictyostelium purpureum* isolates, *D. giganteum*, ichthyosporeans, early fungi, and major-only genomes
 
@@ -162,7 +179,7 @@ Wild *Dictyostelium purpureum* isolates, *D. giganteum*, ichthyosporeans, early 
 - [GCF_000147415.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000147415.1/)
 - [GCF_000002985.6](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/)
 
-### Proteomes
+### Block `dat5`: Proteomes
 
 Six social amoeba proteomes, including *D. discoideum* as the control without the extra snRNAs, and eight animal proteomes
 
@@ -181,7 +198,7 @@ Six social amoeba proteomes, including *D. discoideum* as the control without th
 - [GCF_964030605.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964030605.1/)
 - [GCF_000150275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000150275.1/)
 
-### Rfam snRNA models
+### Block `dat6`: Rfam snRNA models
 
 Covariance models of major and minor spliceosomal snRNAs
 
@@ -195,6 +212,6 @@ Covariance models of major and minor spliceosomal snRNAs
 - [RF00618](https://rfam.org/family/RF00618)
 - [RF00619](https://rfam.org/family/RF00619)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

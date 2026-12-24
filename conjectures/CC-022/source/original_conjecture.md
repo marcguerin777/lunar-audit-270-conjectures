@@ -1,22 +1,38 @@
-# CC-022: Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family
+# Original Conjecture CC-022 — Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family
 
-- Official URL: https://conjectures.claude.com/genome-gazing/22
-- Catalog version: 5 (2026-12-17T02:25:33Z)
-- Official content_sha256: e5d0f64b2165ca35e5de20dd227dff9a363dff200c5157412ce94d07bdb28468
+- **Official URL**: https://conjectures.claude.com/c/22
+- **Catalog Version**: v5 | **Released**: 2026-12-17T02:25:33Z
+- **Content SHA-256**: `e5d0f64b2165ca35e5de20dd227dff9a363dff200c5157412ce94d07bdb28468`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-count-chart.svg` | HTTP 200 | 26677 bytes | SHA-256 `57baa187bf10bd69089e8b076993cddeab0a14b8c797bc589e7beb4e41fb4dc4` | https://conjectures.claude.com/data/c/22/v5/files/57baa187bf10bd69089e8b076993cddeab0a14b8c797bc589e7beb4e41fb4dc4-26677/figures/ev-count-chart.svg
+- `figures/ev-cells-chart.svg` | HTTP 200 | 33334 bytes | SHA-256 `5feb8fe393b91f4724930b35f1ecb26a0ba7940cea507b88dea13d8bb9800ccf` | https://conjectures.claude.com/data/c/22/v5/files/5feb8fe393b91f4724930b35f1ecb26a0ba7940cea507b88dea13d8bb9800ccf-33334/figures/ev-cells-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 31404 bytes | SHA-256 `9a575f386abfdc97553e20de6343b36b6f4ce8f6430a97bc449d546954d8ecc6` | https://conjectures.claude.com/data/c/22/v5/files/9a575f386abfdc97553e20de6343b36b6f4ce8f6430a97bc449d546954d8ecc6-31404/figures/ev-rna-chart.svg
+- `share.png` | HTTP 200 | 37155 bytes | SHA-256 `e1e4c6f65165e71356a07634474ed10a003fca8892c8a638306f6b6c4d80e98b` | https://conjectures.claude.com/data/c/22/v5/files/e1e4c6f65165e71356a07634474ed10a003fca8892c8a638306f6b6c4d80e98b-37155/share.png
+- `figure.svg` | HTTP 200 | 27665 bytes | SHA-256 `f5c34dab7b22d5c4c6dd9375487a5b10733fd2e8fae3b30ee9b7e198828b42c3` | https://conjectures.claude.com/data/c/22/v5/files/f5c34dab7b22d5c4c6dd9375487a5b10733fd2e8fae3b30ee9b7e198828b42c3-27665/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* the University of Chicago
 
+### Block `sig`
+
 Although sharks are thought to have a keen sense of smell, they have unusually few genes for the classical olfactory receptors. Their noses, however, express a far larger gene family, which is related to the brain receptor GPR139. If the conjecture is correct, this family would supply most of a shark’s olfactory receptors and join the major olfactory gene families of vertebrates. Much of shark olfaction could thus depend on genes that receptor surveys have not counted.
 
+### Block `sum`
+
 Shark olfaction has been attributed mainly to vomeronasal type 2 receptors (V2Rs) [1][2][3] rather than to the other three classical families: odorant, trace amine-associated, and vomeronasal type 1 receptors [4][5][6]. Earlier genome studies nevertheless proposed a mechanism distinct from conventional olfactory receptors [6][7], and a white shark study that found few odorant receptor genes raised the possibility of another gene family but favored V2Rs [3]. Genome assemblies now point to a candidate, the GPR139-like family of G protein-coupled receptors, which is probably among the “elephant shark-specific CAPAR/GPR139-like families” included in a 2015 tree of neuropeptide receptors [8]. Sharks, rays, and chimaeras usually have hundreds to thousands of intact GPR139-like genes, most of them uncataloged. In public bulk RNA-seq of shark samples containing nose tissue, this family yielded far more transcripts than all classical families together, supplying 92–98% of the combined total in four species and about 97% in a fifth species (Fig. 1a, b). As expected for olfactory receptors, the family’s RNA was enriched in the noses of Greenland and zebra sharks and tracked the olfactory neuron marker *TRPC2* across catshark samples. This largely overlooked family may therefore encode most olfactory receptors in sharks (Fig. 1a).
+
+### Block `fig`
 
 ![A shark's few classical olfactory receptor genes, nose transcripts, and receptors stand beside its many GPR139-like genes, nose transcripts, and proposed receptors, above bar charts showing that the family supplies 92 to 98% of the combined transcripts and that it reaches 4,080 transcripts per million in the zebra shark nose against at most 147 in four organs other than gonads.](figure.svg)
 
 Most shark olfactory receptors may belong to the largely overlooked GPR139-like family, relatives of the brain receptor GPR139. (a) This family may encode odor receptors, and it exceeds the classical odor-detecting receptors on olfactory neurons in gene number per genome (usually, across sharks, rays, and chimaeras) and in shark nose expression. The classical receptors comprise vomeronasal type 2 receptors (V2Rs) and three other families. Solid lines mark observations, dashed lines mark proposals, and symbols do not represent counts. (b) In nose-containing samples, the family supplies 92–98% of GPR139-like and classical transcripts combined (top bar, four shark species, eight samples, drawn at 92%; bottom bar, two noses, about 97%). Counting MS4A-like genes, whose mouse relatives detect odors, can lower this share below half. (c) GPR139-like RNA is more abundant in the zebra shark nose (one sample, 4,080 transcripts per million) than in four nongonadal organs (≤147). This enrichment fits a role in smell, although testis expression (not shown) reached 10–45% of the nose level in two species.
 
-### Genome assemblies show that sharks, rays, and chimaeras usually have hundreds to thousands of intact GPR139-like genes.
+### Block `ev-count`: Genome assemblies show that sharks, rays, and chimaeras usually have hundreds to thousands of intact GPR139-like genes.
 
 An annotation-independent search of genome assemblies found 1,270 intact GPR139-like genes per haploid genome in the zebra shark (Fig. 2). The family was larger still in the Niger stingray (about 5,200 genes) and smaller in the elephant shark, a chimaera (about 300). Counts on this scale proved typical when 36 species were searched for uninterrupted copies of the family’s main exon, which encodes the transmembrane region. All but one species had 368–7,781 copies, whereas none had more than about 138 classical olfactory receptor genes. The GPR139-like family also stood apart from the classical receptors in five maximum-likelihood trees, which placed it closest to a single-copy gene of frogs, newts, and sturgeons. A more distant relative was GPR139 itself, a brain receptor activated by tryptophan and phenylalanine [9]. The family is probably the one named “CAPAR/GPR139-like” in the elephant shark [8], members were likely tabulated without a name in the whale shark [10], and gene catalogs list many members as “probable GPR139.” In RefSeq, however, these entries amounted to only 8–43% of the intact genes in six species (60% in a seventh species). Most of the family is therefore missing from the catalogs.
 
@@ -31,7 +47,7 @@ Sharks, rays, and chimaeras usually have hundreds to thousands of intact GPR139-
 - **Method** Assemblies, including their repeats, were translated in six frames and searched with a profile hidden Markov model (pyhmmer 0.12.3). A gene was counted as intact if it had splice sites, an uninterrupted main exon covering at least 88% of the core profile, and an in-frame first exon within 60 kb. In the 36-species search, each transmembrane exon was assigned to the best of 25 receptor profiles, and a first exon was not required. Copy number was also estimated from the depth of short reads, normalized to single-copy 28-mers, or from HiFi reads in the red stingray, whose best estimate was exploratory. Trees were built with IQ-TREE 3.1.4.
 - **Outputs** Intact genes per assembly and per haploid genome, main exons per species, gene counts estimated from reads, and trees with ultrafast bootstrap support.
 
-### In public bulk RNA-seq of nose-containing samples from five shark species, GPR139-like transcripts outnumber those of all classical olfactory receptors combined.
+### Block `ev-rna`: In public bulk RNA-seq of nose-containing samples from five shark species, GPR139-like transcripts outnumber those of all classical olfactory receptors combined.
 
 Receptor transcripts were counted in eight nose-containing samples from four species (the zebra shark, the frilled shark, and two catsharks), including published catshark data [12]. Many GPR139-like genes were expressed, and together they reached 821–4,080 transcripts per million (TPM), compared with only 23–141 TPM for all classical receptor genes (Fig. 3a). The GPR139-like family thus supplied 92–98% of the combined total (85–98% when GPRC6A-type receptors, whose fish relatives are olfactory receptors, were included). Spliced transcripts alone also gave 92–98%, which argues against contamination by genomic DNA. A fifth species, the Greenland shark, provided the only blind test, in which two noses gave a similar share of about 97% (Fig. 3b). GPR139-like RNA was also enriched in these noses, where it was 16–23 times as abundant as in myelin-rich brain tissue from the same animals (a control with four neuron genes failed in 4 of 8 comparisons). Likewise, it reached 4,080 TPM in the zebra shark nose but at most 147 TPM in four organs other than the gonads (Fig. 1c). This enrichment in the noses of both species fits a role in smell (Fig. 3b).
 
@@ -46,7 +62,7 @@ GPR139-like transcripts outnumber those of all classical olfactory receptors (od
 - **Method** Three of the eight samples were archived as other organs and were inferred from marker genes to contain nose tissue. A custom program assigned each translated contig to the best-scoring receptor profile, and abundance was normalized for length and calibrated on one sample. The classical total comprised odorant receptors, trace amine-associated receptors, V1Rs, V2Rs, and *V2R1*, the likely partner of V2Rs. Shares were also computed from spliced transcripts alone and after adding GPRC6A-type receptors or, in an exploratory analysis, MS4A-like genes. The share predicted from gene number assumed equal expression per gene. Thresholds were specified in advance for seven of the eight samples and for the blind test. The exclusion of two samples with little nose tissue was exploratory.
 - **Outputs** Approximate TPM for each receptor class and the GPR139-like share in each sample, GPR139-like RNA in other organs relative to the nose, and the number of distinct genes expressed.
 
-### Bulk RNA-seq of four catshark samples shows that GPR139-like expression varies in proportion to that of the olfactory neuron marker *TRPC2*.
+### Block `ev-cells`: Bulk RNA-seq of four catshark samples shows that GPR139-like expression varies in proportion to that of the olfactory neuron marker *TRPC2*.
 
 To test whether olfactory neurons express the GPR139-like family, its RNA was compared with *TRPC2* RNA across four nose-containing samples of small-spotted catshark, probably from three animals. RNAs from the same cell type were expected to keep a steady ratio, varying no more than 2.5-fold among samples. The observed ratio varied only 1.09- to 1.5-fold (depending on the counting method), which fits a neuronal source (Fig. 4a). *TRPC2* also provides a baseline for comparing species, because it is expressed by the neurons that use the classical vomeronasal receptors (V1Rs and V2Rs). Against this baseline, sharks showed a marked deficit of RNA for these receptors. Seven other vertebrates, including five bony fishes, had 7–34 vomeronasal receptor transcripts for every *TRPC2* transcript, whereas four shark species had only 0.05–0.4. Adding GPR139-like transcripts raised the shark ratios to 3–10, narrowing this deficit (Fig. 4b). The family could therefore be expressed in olfactory neurons that lack classical receptors.
 
@@ -61,7 +77,7 @@ Catshark GPR139-like RNA varies in proportion to RNA of the olfactory neuron mar
 - **Method** Transcripts of *TRPC2* and other markers were identified by sequences that are shared across species and absent from paralogs. The ratio of GPR139-like RNA to *TRPC2* RNA was calculated for each catshark sample from contigs and from two counts of raw reads. To compare species, the sum of V1R, V2R, and *V2R1* transcripts, with or without GPR139-like transcripts, was divided by the number of *TRPC2* transcripts. Thresholds for the tests of cell type were specified in advance.
 - **Outputs** GPR139-like and marker RNA levels in each sample, the fold variation of each ratio among samples, and the ratio of receptor transcripts to *TRPC2* transcripts.
 
-### Upstream sequences of many GPR139-like genes share a promoter element that often includes a motif like that of odorant receptor genes.
+### Block `ev-promoter`: Upstream sequences of many GPR139-like genes share a promoter element that often includes a motif like that of odorant receptor genes.
 
 A search of the 300 nucleotides upstream of annotated GPR139-like genes in four shark species identified a promoter element, made up of motifs that recur in the same order. This element was widespread in the family, occurring in complete form at 70–100% of predicted gene starts in 15 other sharks. It was also common in 11 rays and four chimaeras (48–76% of gene starts). By contrast, the element was rare in control receptor genes (1–4%) and in shark V2R genes (0–3.5%), which encode most classical olfactory receptors in the catshark [1]. One motif within the element, however, resembles a sequence typical of another classical family, the odorant receptor genes. On its own, this motif occurred in 17% of mouse odorant receptor genes but in only 4% of matched controls. The motif, which precedes the TATA box, is also of the type bound by EBF transcription factors. Because these factors act in mouse olfactory neurons, the EBF-type motif fits the proposal that shark olfactory neurons express GPR139-like genes.
 
@@ -72,12 +88,14 @@ A search of the 300 nucleotides upstream of annotated GPR139-like genes in four 
 - **Method** Motifs were learned from the upstream sequences by expectation-maximization, and their position weight matrices were compared with 879 JASPAR 2024 matrices to find similar transcription factor binding sites. Similar gene starts were merged before counting. An element was counted as complete if its combined motif score exceeded the 99th percentile of scores in background sequences taken 3 kb upstream. The analyses of predicted starts and matched mouse controls were exploratory.
 - **Outputs** For each species group and comparison set, the percentage of gene starts with a complete element or with the EBF-type motif. For zebra shark genes with complete or degenerate elements, the percentage of gene-specific 31-mers detected in the nose.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If most shark olfactory receptors belong to a GPR139-like family…*
 
 1. **Do shark olfactory neurons choose one GPR139-like receptor the way mouse neurons choose one odorant receptor?** Sharks and mammals might smell with different receptors yet share an ancient way of assigning them to neurons. In mice, the transcription factors Lhx2 and EBF help each neuron activate one odorant receptor gene [13], and Lhx2 also regulates another olfactory receptor family [14]. Many GPR139-like promoters carry an EBF-type motif, as do some mouse odorant receptor genes. An answer could show whether sharks have hundreds of neuron types or instead pool many receptors per neuron.
 2. **Does the family’s closest relative, found in frogs and sturgeons, detect odors or internal signals?** Vertebrates have few olfactory receptor families, and the GPR139-like family could reveal how one begins. Cartilaginous fishes may have repurposed an internal sensor like the brain’s GPR139, much as some rodent immune receptors reached the nose by hijacking vomeronasal receptor promoters [15]. Alternatively, an existing olfactory gene may have multiplied, like the one that apparently gave rise to most mammalian odorant receptors [16]. The single-copy relative’s role in frogs and sturgeons might indicate whether early jawed vertebrates already used such a receptor for smell.
+
+### Block `refs`
 
 1. Sharma et al. 2019, Genome Biology and Evolution. “The Chemosensory Receptor Repertoire of a True Shark Is Dominated by a Single Olfactory Receptor Family.” Mining the catshark *Scyliorhinus canicula* genome showed an olfactory repertoire dominated by V2R receptors, with 5–8 receptors in each OR, ORA, and TAAR family. [Link](https://doi.org/10.1093/gbe/evz002)
 2. Syed et al. 2023, Molecular Biology and Evolution. “Ancient and Nonuniform Loss of Olfactory Receptor Expression Renders the Shark Nose a De Facto Vomeronasal Organ.” In catshark olfactory epithelium, expression was dominated by a small *v2r/olfC* set, with *taar1a* neurons (2.76/mm) about half as dense as *v2r1* neurons (5.94/mm). [Link](https://doi.org/10.1093/molbev/msad076)
@@ -96,7 +114,7 @@ A search of the 300 nucleotides upstream of annotated GPR139-like genes in four 
 15. Dietschi et al. 2017, Proceedings of the National Academy of Sciences. “Evolution of immune chemoreceptors into sensors of the outside world.” Two gene shuffling events, involving a V1R and a V2R promoter, independently gave rodent immune formyl peptide receptors expression in vomeronasal sensory neurons. [Link](https://doi.org/10.1073/pnas.1704009114)
 16. Niimura and Nei 2005, Proceedings of the National Academy of Sciences. “Evolutionary dynamics of olfactory receptor genes in fishes and tetrapods.” A phylogeny of vertebrate odorant receptor genes suggested nine groups, each from one ancestral gene, and one group had expanded to about 90% of the mammalian family. [Link](https://doi.org/10.1073/pnas.0501922102)
 
-### Shark and ray assemblies
+### Block `dat1`: Shark and ray assemblies
 
 NCBI genomes of sharks, rays, and the elephant shark searched for intact family genes, and the Greenland shark genome
 
@@ -115,7 +133,7 @@ NCBI genomes of sharks, rays, and the elephant shark searched for intact family 
 - [GCF_018977255.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/)
 - [GCA_052327205.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_052327205.1/)
 
-### Jawless fish assemblies
+### Block `dat2`: Jawless fish assemblies
 
 Sea lamprey, Reissner’s lamprey, and brown hagfish genomes, in which the family was not detected
 
@@ -123,7 +141,7 @@ Sea lamprey, Reissner’s lamprey, and brown hagfish genomes, in which the famil
 - [GCF_015708825.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015708825.1/)
 - [GCA_035128595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_035128595.1/)
 
-### Shark nose RNA-seq
+### Block `dat3`: Shark nose RNA-seq
 
 Nose-containing samples of small-spotted catshark, cloudy catshark, zebra shark, frilled shark, Greenland shark, nurse shark, and two bamboo sharks
 
@@ -144,7 +162,7 @@ Nose-containing samples of small-spotted catshark, cloudy catshark, zebra shark,
 - [SRP374218](https://www.ncbi.nlm.nih.gov/sra/?term=SRP374218)
 - [DRP009596](https://www.ncbi.nlm.nih.gov/sra/?term=DRP009596)
 
-### Other vertebrate nose RNA
+### Block `dat4`: Other vertebrate nose RNA
 
 Olfactory organs of mouse, clawed frog, lungfish, sturgeon hybrid, gar, zebrafish, and eel
 
@@ -156,7 +174,7 @@ Olfactory organs of mouse, clawed frog, lungfish, sturgeon hybrid, gar, zebrafis
 - [SRR22273255](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22273255)
 - [ERR323404](https://www.ebi.ac.uk/ena/browser/view/ERR323404)
 
-### Ray DNA reads
+### Block `dat5`: Ray DNA reads
 
 Raw DNA reads of red stingray, Niger stingray, and a run archived as *Neotrygon leylandi*
 
@@ -164,10 +182,10 @@ Raw DNA reads of red stingray, Niger stingray, and a run archived as *Neotrygon 
 - [SRR35557154](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35557154)
 - [SRR34256196](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34256196)
 
-### Receptor proteins and profiles
+### Block `dat6`: Receptor proteins and profiles
 
 UniProt and RefSeq class A receptors and the Pfam 7tm_1 profile for trees
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 We thank the Vertebrate Genomes Project for GCF_030684315.1, GCF_036365525.1, GCA_036365495.1, GCF_020745735.1, GCA_020745765.1, GCF_030144855.1 and GCA_030144785.1, and the Squalomix consortium for GCF_047496885.1 and GCF_048418815.1. We would like to thank Minderoo Foundation for sequencing reads deposited in PRJNA1098793.

@@ -1,20 +1,34 @@
-# CC-137: Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes
+# Original Conjecture CC-137 — Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/137
-- Catalog version: 3 (2026-12-17T16:20:19Z)
-- Official content_sha256: eb9e828109e21e878dc28d1b19567304233b0cbf7d5d3e0c4bc2595287fe419c
+- **Official URL**: https://conjectures.claude.com/c/137
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:19Z
+- **Content SHA-256**: `eb9e828109e21e878dc28d1b19567304233b0cbf7d5d3e0c4bc2595287fe419c`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 55269 bytes | SHA-256 `3874f58b84261f3f2d3ae4153a24e592a5c4a5d52967aa6269f572f32d52ec8a` | https://conjectures.claude.com/data/c/137/v3/files/3874f58b84261f3f2d3ae4153a24e592a5c4a5d52967aa6269f572f32d52ec8a-55269/figure.svg
+- `figures/ev-covariation-chart.svg` | HTTP 200 | 31212 bytes | SHA-256 `52338a7be1e1b9db08d6b8d81d553e640fa105b09e93aaf18ed0768862ce2f58` | https://conjectures.claude.com/data/c/137/v3/files/52338a7be1e1b9db08d6b8d81d553e640fa105b09e93aaf18ed0768862ce2f58-31212/figures/ev-covariation-chart.svg
+- `figures/ev-outgroups-chart.svg` | HTTP 200 | 14857 bytes | SHA-256 `5704c3321af525bd550f827b12557b27c554901241bd931106cb2c3048237814` | https://conjectures.claude.com/data/c/137/v3/files/5704c3321af525bd550f827b12557b27c554901241bd931106cb2c3048237814-14857/figures/ev-outgroups-chart.svg
+- `figures/ev-prediction-chart.svg` | HTTP 200 | 18621 bytes | SHA-256 `597cc28d14830e232ea5225e51bf42fa63ee0d6c8576e7fd70411e74fb465a45` | https://conjectures.claude.com/data/c/137/v3/files/597cc28d14830e232ea5225e51bf42fa63ee0d6c8576e7fd70411e74fb465a45-18621/figures/ev-prediction-chart.svg
+- `share.png` | HTTP 200 | 39400 bytes | SHA-256 `7bb7eb85bbdef812ddd9390a3270605b2a8423866f97907b0336ce4703d5300b` | https://conjectures.claude.com/data/c/137/v3/files/7bb7eb85bbdef812ddd9390a3270605b2a8423866f97907b0336ce4703d5300b-39400/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many organisms use specific receptors to recognize short peptides. In some bacteria, the peptide is encoded next to its receptor, a repeat protein built from many similar structural modules. Such matched pairs have not been described in Asgard archaea. If the conjecture is correct, one Asgard family, the *Heimdallarchaeaceae*, would provide the first example, with repeat proteins that recognize the peptides encoded beside them. This form of peptide recognition would thus span two domains of life. Studying many such natural pairs could also reveal rules that govern how repeat proteins bind peptides.
 
+### Block `sum`
+
 In the RRNPP systems of *Firmicutes* bacteria, one gene encodes a small secreted propeptide, and its neighbor encodes the receptor, a repeat protein that binds the mature peptide [1]. *Heimdallarchaeaceae* genomes, mostly from one genus, now reveal similarly arranged units, each encoding a repeat protein and a predicted peptide of about 22 residues. The peptide varies between units, and the protein varies with it at particular positions, as expected of binding partners (Fig. 1a). Across 89 units, 8 of 9 variable positions in the peptide’s core segment covaried with the protein more than shared descent could explain under the main model of sequence evolution. The same was true of only 1 of 10 control sites, most of them synonymous (Fig. 1b). Moreover, a protein’s sequence was usually enough to distinguish its peptide from that of a related unit (Fig. 1c). Each repeat protein may thus recognize the peptide encoded beside it.
+
+### Block `fig`
 
 ![Adjacent Firmicutes genes encode a peptide bound by its receptor, covarying Heimdallarchaeaceae genes lead to dashed repeat proteins that may each hold their own peptide, and bars show that peptide core positions covary with the protein more often than control sites and that a score summed over both proteins of a pair usually favors the paired peptides over the swapped ones.](figure.svg)
 
 Repeat proteins of the Asgard archaeal family *Heimdallarchaeaceae* may recognize peptides encoded beside them. (a) Pairs of peptide and repeat-protein genes (units), mostly from one genus, resemble bacterial RRNPP peptide–receptor systems in layout. Triangles and squares represent sequence variants, and dashed outlines mark proposed, unmeasured binding. (b) Across 89 units, 8 of 9 variable sites in the peptide’s core segment covary with the protein beyond shared descent under the main evolutionary model, compared with 1 of 10 control sites (seven synonymous sites and three residues before the core). Under a second model, all nine core sites and four control sites covary. (c) A score based on selected protein positions, summed over both proteins of a pair of related units, favors the paired peptides over the swapped ones in 55 of 60 comparisons in the main test, 44 of 53 in a separate test, and 23 of 24 in metagenomes (n, pairs). A control score based on neighboring protein positions does so in 130 of 222 (59%, separate test, four draws of 57, 51, 57, and 57) and 21 of 24 (metagenomes).
 
-### Most of the representative *Heimdallarchaeaceae* genomes surveyed, chiefly those of one genus, contain the repeat-protein gene, often in several copies beside short peptide genes.
+### Block `ev-occurrence`: Most of the representative *Heimdallarchaeaceae* genomes surveyed, chiefly those of one genus, contain the repeat-protein gene, often in several copies beside short peptide genes.
 
 A search of 31 representative *Heimdallarchaeaceae* genomes found the repeat-protein gene in 25. This gene forms a unit with adjacent short genes, which are predicted to encode peptides of about 22 residues (range, 18–25). The basic unit has one peptide gene, but 173 of 421 units in a wider, redundant set of genomes had two or three, giving many repeat proteins more than one candidate partner. However, covariation was stronger for the nearest peptide (3 of 7 positions compared with none for a second peptide in 21 units; 8 of 9 compared with 4 of 9 in 102 units of a separate count). In gene layout, the basic unit resembles bacterial RRNPP systems, which encode a secreted peptide beside the intracellular repeat protein that binds it [1] (Fig. 1a).
 
@@ -25,7 +39,7 @@ A search of 31 representative *Heimdallarchaeaceae* genomes found the repeat-pro
 - **Method** Genomes were searched for repeat-protein genes and adjacent short peptide genes. The predicted peptides were then examined for signal or export sequences, and the repeat proteins were examined for output domains.
 - **Outputs** The survey recorded whether each representative genome contains the repeat-protein gene and how many peptide genes each unit has.
 
-### Sequences from 34 *Heimdallarchaeaceae* genomes show that the repeat proteins covary at particular positions with the peptides encoded beside them.
+### Block `ev-covariation`: Sequences from 34 *Heimdallarchaeaceae* genomes show that the repeat proteins covary at particular positions with the peptides encoded beside them.
 
 Peptide and repeat-protein sequences from 89 distinct units were tested for covariation, the coordinated substitutions expected of binding partners. These units, mostly from one genus, each comprise a repeat-protein gene and the nearest upstream peptide gene. Because adjacent genes are copied together, they would change together through shared descent alone, an effect for which the test corrected. Under the main model of sequence evolution, 8 of 9 variable positions in the peptide’s core segment still covaried with particular positions in the protein, whereas only 1 of 10 control sites did (Fig. 2a). Four of the units have distant repeat proteins; without them, 7 of 9 core positions passed the test in a separate count. Moreover, the most strongly covarying positions ran in reverse order along the two chains (Fig. 2b), with earlier positions in the peptide linked to later positions in the protein (Spearman correlation −0.92, *P* = 0.003). These results indicate that the two genes coevolve, most clearly at a few positions, in a pattern consistent with each repeat protein recognizing its peptide.
 
@@ -40,7 +54,7 @@ Repeat proteins covary with peptides encoded beside them. (a) Each unit comprise
 - **Method** Core positions and control sites underwent the same test for covariation with repeat-protein positions, corrected for shared descent, under two models of sequence evolution. The expected threefold difference was specified in advance. The permutation test shuffled peptides among related repeat proteins at three clade cutoffs. The order of positions along the two chains was assessed by Spearman correlation in three separate analyses. Covarying pairs of positions were also compared with matched pairs for frequency of joint change, and core positions were compared with matched repeat-protein positions. The latter comparison was exploratory, because its preset rule failed a control and was amended after inspection.
 - **Outputs** The test recorded which repeat-protein positions covary with each core position or control site, and each analysis of position order gave one correlation.
 
-### Repeat-protein sequences usually distinguish the peptides encoded beside them from those of related proteins, and they predict two of four peptide residues in a second genus.
+### Block `ev-prediction`: Repeat-protein sequences usually distinguish the peptides encoded beside them from those of related proteins, and they predict two of four peptide residues in a second genus.
 
 To test whether a repeat protein can be matched to its peptide by sequence alone, related peptide–protein units were compared two at a time. Selected positions in each protein were scored against the peptide encoded beside it (paired) and the peptide from the other unit (swapped). The score, which had been trained on other groups of units, favored the paired peptide in 55 of 60 comparisons (Fig. 3a). It did so again in 23 of 24 comparisons among additional sequences from metagenomes. In a separate analysis, the score’s success rate was lower (44 of 53 comparisons) but still exceeded that of a control score based on neighboring positions in the protein (59%; Fig. 3a). To extend the test across genera, rules that predict four peptide residues from the protein sequence were derived in one genus and applied to a second. For the best-predicted residue, these rules were correct in 8 of 9 test cases, whereas copying the residue from the nearest relative’s peptide was correct in 5 (Fig. 3b). Among related units, the sequence of a repeat protein thus carries information about its paired peptide, which further supports coevolution of the two genes.
 
@@ -55,7 +69,7 @@ Repeat-protein sequences carry information about their peptides. (a) Scores from
 - **Method** The score was trained without the groups being tested and was then used to compare paired with swapped peptides. The control score used neighboring repeat-protein positions, and the separate analyses were not pooled. Rules for four peptide residues were derived in one genus and applied to the second genus and to the diverged sequences, with the nearest relative’s peptide (two residues) or the commonest residue as the baseline.
 - **Outputs** The tests counted how often the paired peptide scored best and how often the best-predicted residue was correct.
 
-### Gene neighborhoods show that short peptides are also encoded beside a second, distant class of repeat proteins.
+### Block `ev-outgroups`: Gene neighborhoods show that short peptides are also encoded beside a second, distant class of repeat proteins.
 
 The search for adjacent peptide genes was extended to repeat proteins that are distant in sequence from the covarying *Heimdallarchaeaceae* proteins (the main class). In a second class, a short peptide gene lay beside the repeat-protein gene in all 21 groups of similar proteins examined and in 5 of 6 groups in a separate analysis (Fig. 4). By contrast, only 3 of 125 unrelated genes had an adjacent peptide gene (counted, as for the second class, as a reading frame of 12–32 codons that lies within 900 nt and ends in the family’s proline–aromatic motif). The peptide gene of the second class usually lies tail to tail with the repeat-protein gene, and the predicted peptide has 18–27 residues, compared with 18–25 in the main class. The association between the two kinds of gene therefore extends beyond the main class to one distant class.
 
@@ -70,12 +84,14 @@ Short peptides are also encoded beside a second repeat-protein class, distant fr
 - **Method** Repeat proteins were grouped at 70% identity. For the second class, the flanking regions were searched for short peptide genes, with unrelated genes as the baseline. For the other distant class, the flanking regions were searched by the same motif rule. The prediction rules from the main class and a sequence score like that used for related units were then applied to the second class.
 - **Outputs** The analysis recorded whether each group or unrelated gene has an adjacent peptide gene and how the predictions performed in the second class.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If repeat proteins of the Asgard archaeal family Heimdallarchaeaceae recognize short peptides encoded beside them…*
 
 1. **Do extra peptide genes let a repeat protein switch partners without losing recognition?** How new receptor–ligand pairs evolve is puzzling, because changing either partner alone can break the match. In *Bacillus*, the analogous Rap receptors appear to change specificity as their peptide genes duplicate and diverge [2], and in one phage-encoded version, duplicated peptides differ in affinity yet trigger identical responses [3]. Many *Heimdallarchaeaceae* repeat proteins are encoded beside two or three peptides but covary most with the nearest, which could preserve recognition while other peptides diverge. Tracing past switches might show whether peptides change first and receptors follow.
 2. **Do interchangeable repeats each read part of the peptide, forming a modular recognition code?** Reading peptides piece by piece would let a few reusable parts recognize many sequences. In *Heimdallarchaeaceae*, the most strongly covarying positions tend to run in opposite order along peptide and protein, as if the peptide lay across successive repeats. Eukaryotic armadillo-repeat proteins bind short peptide stretches, about two residues per repeat [4], and some nonself-recognition genes of the fungus *Podospora anserina* appear to exchange repeats [5]. Mosaic proteins with matching mosaic peptides could show that these archaea build new receptors by similar exchanges.
+
+### Block `refs`
 
 1. Bernard et al. 2023, Molecular Biology and Evolution. “Large-Scale Identification of Known and Novel RRNPP Quorum-Sensing Systems by RRNPP_Detector Captures Novel Features of Bacterial, Plasmidic, and Viral Coevolution.” Genome mining of *Firmicutes*, plasmids, and phages found RRNPP systems pairing a small secreted propeptide gene with an adjacent TPR receptor that binds the mature peptide. [Link](https://doi.org/10.1093/molbev/msad062)
 2. Even-Tov et al. 2016, PLoS Biology. “Transient Duplication-Dependent Divergence and Horizontal Transfer Underlie the Evolutionary Dynamics of Bacterial Cell–Cell Signaling.” Genome comparisons and experiments in *Bacillus* suggested that intralocus duplication and divergence of the *phr* peptide gene created the promiscuous intermediate needed for Rap–Phr specificity to diverge. [Link](https://doi.org/10.1371/journal.pbio.2000330)
@@ -83,14 +99,14 @@ Short peptides are also encoded beside a second repeat-protein class, distant fr
 4. Hansen et al. 2016, Journal of the American Chemical Society. “Structure and Energetic Contributions of a Designed Modular Peptide-Binding Protein with Picomolar Affinity.” Natural armadillo-repeat proteins were described as binding one dipeptide per repeat, imperfectly and over short stretches, and an engineered version proved truly modular. [Link](https://doi.org/10.1021/jacs.6b00099)
 5. Chevanne et al. 2010, BMC Evolutionary Biology. “WD-repeat instability and diversification of the Podospora anserina hnwd non-self recognition gene family.” In *Podospora anserina*, repeats controlling nonself recognition showed signs of recombination between related genes, and most spontaneous mutants with altered specificity had rearranged repeat arrays. [Link](https://doi.org/10.1186/1471-2148-10-134)
 
-### Heimdallarchaeaceae representative genomes
+### Block `dat1`: Heimdallarchaeaceae representative genomes
 
 31 representative genomes of the family *Heimdallarchaeaceae*, mostly of one genus
 
-### Closed Heimdallarchaeum genomes
+### Block `dat2`: Closed Heimdallarchaeum genomes
 
 The two closed genomes of the family, both *Heimdallarchaeum*
 
-### Draft Heimdallarchaeaceae genome
+### Block `dat3`: Draft Heimdallarchaeaceae genome
 
 A newer draft genome from a separate lineage of the family, carrying diverged peptide–repeat-protein pairs

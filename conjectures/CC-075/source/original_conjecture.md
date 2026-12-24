@@ -1,20 +1,34 @@
-# CC-075: Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan *Trichoplax*
+# Original Conjecture CC-075 — Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan *Trichoplax*
 
-- Official URL: https://conjectures.claude.com/genome-gazing/75
-- Catalog version: 3 (2026-12-17T16:19:36Z)
-- Official content_sha256: 5f01569902d75e536cb11044c664a8cefc59c80999e7e71558d88cc83a12eb33
+- **Official URL**: https://conjectures.claude.com/c/75
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:36Z
+- **Content SHA-256**: `5f01569902d75e536cb11044c664a8cefc59c80999e7e71558d88cc83a12eb33`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-microc-chart.svg` | HTTP 200 | 42778 bytes | SHA-256 `6564a0804504316ee0e91f7d07d67cc0de2a7519d73fb5d6221fa106cdaeb560` | https://conjectures.claude.com/data/c/75/v3/files/6564a0804504316ee0e91f7d07d67cc0de2a7519d73fb5d6221fa106cdaeb560-42778/figures/ev-microc-chart.svg
+- `share.png` | HTTP 200 | 39769 bytes | SHA-256 `ae8c81b43268b3d826a858333dcc25e6c8dad600c191395138f69933d1b59e35` | https://conjectures.claude.com/data/c/75/v3/files/ae8c81b43268b3d826a858333dcc25e6c8dad600c191395138f69933d1b59e35-39769/share.png
+- `figures/ev-crossovers-chart.svg` | HTTP 200 | 40132 bytes | SHA-256 `c224dd969eb04fd6a50606038aef4f3600222a993c8e7e945e993968f3a0df94` | https://conjectures.claude.com/data/c/75/v3/files/c224dd969eb04fd6a50606038aef4f3600222a993c8e7e945e993968f3a0df94-40132/figures/ev-crossovers-chart.svg
+- `figure.svg` | HTTP 200 | 52314 bytes | SHA-256 `f02fd50eb4b4616624ba39612a3de1b371358159366752179cce2bd3e14a8216` | https://conjectures.claude.com/data/c/75/v3/files/f02fd50eb4b4616624ba39612a3de1b371358159366752179cce2bd3e14a8216-52314/figure.svg
+- `figures/ev-molecules-chart.svg` | HTTP 200 | 42848 bytes | SHA-256 `f7928f5b450a95192c26c26edfb652c82f643f488687f3b605ff33e1b62d8fd2` | https://conjectures.claude.com/data/c/75/v3/files/f7928f5b450a95192c26c26edfb652c82f643f488687f3b605ff33e1b62d8fd2-42848/figures/ev-molecules-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Except at immune receptor loci, animal somatic cells are assumed to keep the DNA they retain in its germline order. If the conjecture is correct, large chromosome segments in the simple marine animal *Trichoplax* would follow one order in the soma and another in the haploid cells proposed to be its germ cells. This difference could arise if the soma rearranges its chromosomes after each sexual cross. A single animal would then use one arrangement of its genome and pass on another.
 
+### Block `sum`
+
 Programmed rearrangements reorder DNA in ciliates [1], a cyanobacterium [2], and human lymphocytes [3], and they eliminate DNA from the soma of lampreys [4][5] and ascarid nematodes [6]. In *Trichoplax*, which multiplies clonally but shows signs of sexual reproduction [7], a reanalysis of single-cell RNA-seq data [8] now identifies haploid cells. Within one clone, their genotypes yield a linkage map that joins chromosome segments differently from the reference genome (Fig. 1a). Markers are tightly linked across the map’s four new junctions (4% recombination) but only loosely linked across the corresponding reference junctions (25%; Fig. 1b). By contrast, the mostly somatic DNA of whole animals follows the reference, with only faint signs of the new junctions in sequencing reads and chromatin contacts. On two of the six chromosomes, megabase segments may thus be moved or inverted in the haploid cells relative to the soma (Fig. 1a).
+
+### Block `fig`
 
 ![A typical animal keeps one order of chromosome segments, whereas Trichoplax has A B C D in somatic cells and may pass on A C B′ D′ plus an 8.5-Mb inversion through haploid cells, above bars showing 25% recombination across reference junctions against 4% across new junctions, and somatic RNA mostly crossing reference junctions while RNA of the possible germ lineage enters germ-only DNA.](figure.svg)
 
 Megabase chromosome segments may be ordered differently in somatic and haploid (possibly germ) cells of *Trichoplax*. (a) Somatic chromosomes (two of six shown) follow the reference genome, whereas the proposed haploid order (dashed), which would pass to offspring, replaces four reference junctions between segments with four new junctions. Crossed lines mark moves, primes and circular arrows mark inversions. (b) In one clone’s haploid cells, markers recombined in 222 of 879 cases (25%, loosely linked) across reference junctions and 40 of 950 (4%, tightly linked) across new junctions. Each case is one marker pair in one cell. Control sites, comparable positions elsewhere in the genome, show 5–11% and 4–9% recombination, respectively. (c) Bars show single-cell RNA-seq molecules that either cross reference junctions or extend into germ-only DNA. Counts (n) are pooled across clones. Germ-only DNA is sequence that is absent from the reference and attributed to the proposed germ cells. In somatic cells, 11 molecules cross reference junctions and 2 enter germ-only DNA, compared with 0 and 12 in the possible germ lineage. No molecule spans a new junction.
 
-### Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megabase segments of two chromosomes are moved or inverted relative to the reference genome.
+### Block `ev-crossovers`: Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megabase segments of two chromosomes are moved or inverted relative to the reference genome.
 
 In a reanalysis of single-cell RNA-seq data [8], SNP genotypes indicated that about 415 cells from the Hawaii clone of *Trichoplax* sp. H2 were haploid. Although the sequencing was shallow, none of 2,762 clearly diploid control cells appeared haploid at the same depth. The haploid cells were then used to order about half of the genome by linkage between markers. The resulting map matched the reference (body order) on four chromosomes but placed segments of 1.6–8.5 Mb differently on the other two. In this proposed germ order, one chromosome runs A C B′ D′ instead of A B C D (primes mark inverted segments), and the second carries an 8.5-Mb inversion (Fig. 2). Recombination was measured at the four junctions where the two orders differ, with aneuploid cells excluded and cells with identical crossovers counted only once, which left 300 distinct crossover patterns. Across these patterns, marker pairs flanking the new junctions of the germ order recombined in only 4% of cases (40 of 950), in line with the 4–9% at comparable sites. By contrast, pairs flanking the junctions of the body order recombined in 25% of cases (222 of 879), well above the 5–11% at comparable sites (Fig. 2). In 229 haploid cells from a second clone, which recombined about four to five times as densely for unexplained reasons, both frequencies were higher (20% at new junctions and 45% at body-order junctions), but A C B′ D′ still ranked first of 192 possible orders. Thus, at least in the Hawaii clone, segments that lie far apart in the reference segregate as neighbors.
 
@@ -29,7 +43,7 @@ Linkage in haploid *Trichoplax* cells favors a proposed germ order of chromosome
 - **Method** Genotypes were used to divide the source study’s one H2 strain into two clones and to infer that the Hawaii clone is a hybrid. In an exploratory analysis, a custom program found the order of 250-kb bins that gave the fewest haplotype switches. Recombination frequencies were compared descriptively against gap-matched sites with the same flanks (up to five 100-kb bins within 1.5 Mb). Distinct crossover patterns were derived from the raw reads, after removal of aneuploid cells and duplicated markers, and each was counted once. In the second clone, the other ranking method used 247 haploid cells and was retuned on the four remaining chromosomes. This retuning was exploratory.
 - **Outputs** The best-supported segment order for each chromosome and the recombination frequency for each marker pair.
 
-### Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clones bridges one of the linkage map’s new junctions.
+### Block `ev-molecules`: Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clones bridges one of the linkage map’s new junctions.
 
 Public DNA reads from two animals of the Hawaii clone crossed all four body-order junctions at about full depth (Fig. 3a), which implies that both haplotypes carry these junctions and argues against a misassembled reference. In some libraries, however, rare reads ran from a segment end into extra, low-coverage sequence that the reference lacks. To find where this sequence leads, overlapping reads were chained from each end without assuming any order. At the highest of five stringencies, the end of segment A and the start of segment C connected only to each other, as in the germ order. Although these ends lie 1.6 Mb apart in body order, they were bridged by a chain of 33 molecules tiling just 7.0 kb of extra sequence (Fig. 3b). Such sequence, termed germ-only DNA, is attributed to the proposed germ cells. In single-cell RNA-seq pooled across clones, cells of the proposed germ lineage (only four typed as haploid) supplied 12 RNA molecules entering germ-only DNA, mostly at one junction, whereas somatic cells supplied just 2 (Figs. 1c, 3b). Conversely, all 11 molecules that crossed body-order junctions came from somatic cells (Figs. 1c, 3a). If the haploid cells had simply come from a subline of animals with rearranged chromosomes, the stock that yielded these cells should be rich in germ-only DNA. Instead, this DNA was scarce in libraries from the second clone’s stock, and traces of it were found inside single animals (16 molecules from one junction across five Hawaii animals [9]). Both findings argue against a rearranged subline.
 
@@ -44,7 +58,7 @@ Rare *Trichoplax* reads suggest an alternative order of chromosome segments. (a)
 - **Method** Reads that crossed body-order junctions or entered germ-only DNA were counted after duplicate read pairs were merged within each run. Single-cell RNA was counted by molecule (cell barcode and unique molecular identifier), and for 8 of the 25, including both epithelial ones, reads lay on either side of the segment end but none clearly crossed it. A custom program extended each segment end by chaining reads that shared 20-mers, at five stringency settings.
 - **Outputs** Numbers of reads crossing each body-order junction or entering germ-only DNA, and the tiled length and number of supporting molecules per new junction.
 
-### Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all four new junctions in a small minority of genome copies.
+### Block `ev-microc`: Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all four new junctions in a small minority of genome copies.
 
 If some nuclei carry the germ order, the segment ends that meet at each new junction should make excess chromatin contacts, even though they lie far apart in body order. Such contacts were sought in a reanalysis of Micro-C data from the Grell clone of *Trichoplax adhaerens* [10]. For each of six segment ends at the four junctions, more than 2,200 distant sites were ranked by their preference for contacting that end rather than its body-order neighbor. In every case, the top-ranked site was the partner predicted by the linkage map (Fig. 4a). The excess contacts between partners were faint, corresponding to about 1–3% of genome copies, but they appeared on both haplotypes. By two of three criteria, these contacts also decayed with distance as expected for linear junctions rather than chromatin loops. The junction between segments A and C allowed a further test, because its 7.0 kb of germ-only DNA had been tiled by overlapping reads. Within 300 kb of the segment ends, this DNA made 177 contacts with A and 222 with C, but only 1 with B (Fig. 4b). These contacts thus fit a position between A and C, as the germ order predicts.
 
@@ -59,7 +73,7 @@ Whole-animal Micro-C chromatin contacts in one *Trichoplax adhaerens* clone weak
 - **Method** Windows 150–400 kb away set the expected contact counts. A custom program ranked distant sites by the asymmetry of their contacts across each body-order junction, and contact strength was compared with that at 46 control windows (both sides of 23 sites). The three criteria for the decay of contacts with distance were specified in advance. Contacts of the tiled germ-only DNA were counted separately for segments A, B, and C.
 - **Outputs** Rank of the predicted partner per segment end, estimated fraction of genome copies per new junction, and contacts from the tiled germ-only DNA per segment.
 
-### Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed germ order is long-standing.
+### Block `ev-genomes`: Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed germ order is long-standing.
 
 If the germ order is long-standing and did not arise in culture, it could have left traces in genomes from other laboratories. In a reanalysis of one such genome, the 2008 *Trichoplax* reference [11], four chromosomes showed a steady centromere-to-tip gradient in the tetranucleotide frequencies of noncoding DNA. The other two followed this gradient better in germ order than in body order (CpG and TpA dinucleotides also favored the germ order, but GC content alone did not). For one of these two chromosomes, the germ order ranked third of 192 possible orders, whereas the body order ranked 89th. Related placozoans offered a separate test, because a nearly homozygous tract is inherited as one block and should be unbroken in the order present at meiosis. In reads from *Hoilungia* H25 [12], one such tract fell into two parts in body order. It ran from the end of segment A through B and C, stopped within about 100 nucleotides of the junction with D, and resumed at the far end of D. The germ order joins this far end to B and would therefore make the tract continuous. A tract in placozoan H19 similarly stopped at the body-order junction on the second of the two chromosomes. Only 0.02 such stops would be expected if tract edges were distributed uniformly. Across about 20 *Hoilungia* samples [12][13], sequence shared by descent was also inherited together across the new junctions of A with C and of C with B (*P* = 0.00002 for the four new junctions together compared with distant sites, by an exploratory score, and below 0.001 with any one sample removed), although reads from three deeply sequenced clones crossed the A–B and B–C junctions of the body order at full depth. In mostly somatic DNA of five Hawaii animals [9], two nearly homozygous tracts ended within 750 nucleotides of the two body-order junctions that are chromosome ends in germ order, which suggests that somatic DNA descends from that order. Together, the gradient and the tracts weigh modestly against the germ order having arisen in culture.
 
@@ -70,12 +84,14 @@ If the germ order is long-standing and did not arise in culture, it could have l
 - **Method** A custom program ranked 192 possible orders of one chromosome, under two rules, by their centromere-to-tip gradients in noncoding base composition. One rule and the SNP test were specified in advance, whereas the junctions came from exploratory analysis. In a partly exploratory analysis, edges of nearly homozygous tracts were compared with body-order junctions, against a null model of uniformly distributed edges.
 - **Outputs** Base-composition rank per candidate order, and positions of tract edges relative to body-order junctions in each relative.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Trichoplax orders chromosome segments differently in its soma and its haploid germ cells…*
 
 1. **Do adult *Trichoplax* cells reorder chromosomes as they differentiate, or is the germline kept separate?** Chromosome order could reveal when this simple animal separates germline from body, a clue to how germlines evolved. Adult stem cells of the cnidarian *Hydractinia* produce both soma and gametes [14], and similar cells in *Trichoplax* would make reordering recur throughout life. If instead reordering happens only in embryos, the cycling cells found in placozoans [8] should have the somatic order, apart from a dedicated germline. That outcome could mean that *Trichoplax* lineages apparently asexual for decades [15] carry separately evolving germline and somatic genomes.
 2. **Does the soma undo old germline inversions to restore an ancestral gene order?** If the body can undo chromosome rearrangements, the germline is freer to accumulate them. Somatic cells of the nematode *Ascaris* split chromosomes at inferred sites of past fusion [16], and the ciliate *Oxytricha* tolerates scrambled germline genes [17] by reordering their pieces. By analogy, *Trichoplax* may reverse old inversions, and its somatic junctions should then reassemble genes or gene clusters that remain unbroken in other animals. Such junctions could show that reordering persists by masking inherited damage, without adding a new function.
+
+### Block `refs`
 
 1. Chen et al. 2014, Cell. “The Architecture of a Scrambled Genome Reveals Massive Levels of Genomic Rearrangement during Development.” In *Oxytricha trifallax*, an RNA-mediated developmental pathway eliminated interrupting noncoding DNA and reordered germline gene fragments by inversions and permutations into functional somatic genes. [Link](https://doi.org/10.1016/j.cell.2014.07.034)
 2. Uesaka et al. 2024, Plant and Cell Physiology. “Restoration of the Functional nif Gene Cluster by Complex Recombination Events during Heterocyst Development in the Nitrogen-Fixing Cyanobacterium *Calothrix* sp. NIES-4101.” A cyanobacterium assembles four genes from 13 parts spread over 350 kb in one cell type, by a proposed seven excisions and two inversions. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11249958/)
@@ -95,7 +111,7 @@ If the germ order is long-standing and did not arise in culture, it could have l
 16. Estrem and Wang 2023, PLoS Pathogens. “Programmed DNA elimination in the parasitic nematode Ascaris.” This review reported that DNA elimination in *Ascaris* split many germline chromosomes in somatic cells, at sites where comparative genomics indicated earlier fusions. [Link](https://doi.org/10.1371/journal.ppat.1011087)
 17. Braun et al. 2018, G3: Genes, Genomes, Genetics. “Russian Doll Genes and Complex Chromosome Rearrangements in Oxytricha trifallax.” Several germline genes of *Oxytricha trifallax* were nested and highly scrambled, an arrangement tolerated because RNA-guided processes reordered the fragments as the somatic nucleus developed. [Link](https://doi.org/10.1534/g3.118.200176)
 
-### Single-cell RNA, haploid cells
+### Block `dat1`: Single-cell RNA, haploid cells
 
 Single-cell RNA of *Trichoplax* clones, source of haploid-cell genotypes
 
@@ -112,7 +128,7 @@ Single-cell RNA of *Trichoplax* clones, source of haploid-cell genotypes
 - [SRR24886421](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24886421)
 - [SRR24886422](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24886422)
 
-### Micro-C, Grell clone
+### Block `dat2`: Micro-C, Grell clone
 
 Whole-animal Micro-C of the *Trichoplax* Grell clone
 
@@ -126,7 +142,7 @@ Whole-animal Micro-C of the *Trichoplax* Grell clone
 - [SRR28164557](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164557)
 - [SRR28164558](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164558)
 
-### *Trichoplax* DNA runs
+### Block `dat3`: *Trichoplax* DNA runs
 
 Shotgun DNA of single animals, and bulk ATAC-seq and ChIP-seq
 
@@ -142,7 +158,7 @@ Shotgun DNA of single animals, and bulk ATAC-seq and ChIP-seq
 - [SRR24886399](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24886399)
 - [SRR24886400](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24886400)
 
-### Placozoan shotgun DNA
+### Block `dat4`: Placozoan shotgun DNA
 
 Shotgun DNA of related placozoans (H25, H13, H15, H19) and of H17, one of the five tiling clones
 
@@ -152,7 +168,7 @@ Shotgun DNA of related placozoans (H25, H13, H15, H19) and of H17, one of the fi
 - [SRR36689143](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36689143)
 - [SRR36483029](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36483029)
 
-### Placozoan genome assemblies
+### Block `dat5`: Placozoan genome assemblies
 
 *Trichoplax adhaerens* Grell reference (2008) and Panama clone H2 assembly (2018)
 

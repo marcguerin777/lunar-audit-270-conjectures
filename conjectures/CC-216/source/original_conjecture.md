@@ -1,20 +1,35 @@
-# CC-216: Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses
+# Original Conjecture CC-216 — Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses
 
-- Official URL: https://conjectures.claude.com/genome-gazing/216
-- Catalog version: 3 (2026-12-17T16:21:05Z)
-- Official content_sha256: 33cdbd21542cf89971a6db3d11f21a857cbf04f2d9b6a19b1f1f2e5abeea3400
+- **Official URL**: https://conjectures.claude.com/c/216
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:05Z
+- **Content SHA-256**: `33cdbd21542cf89971a6db3d11f21a857cbf04f2d9b6a19b1f1f2e5abeea3400`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-viruses-chart.svg` | HTTP 200 | 25413 bytes | SHA-256 `2dbca5a64e6f166e3bf5496da64a9445fbef93bbdcec40d427dcdfc511363b5e` | https://conjectures.claude.com/data/c/216/v3/files/2dbca5a64e6f166e3bf5496da64a9445fbef93bbdcec40d427dcdfc511363b5e-25413/figures/ev-viruses-chart.svg
+- `share.png` | HTTP 200 | 46321 bytes | SHA-256 `455545984741e35e7e203d50e8bafb6f7271b688a9b75a679ed9389fa97af04c` | https://conjectures.claude.com/data/c/216/v3/files/455545984741e35e7e203d50e8bafb6f7271b688a9b75a679ed9389fa97af04c-46321/share.png
+- `figures/ev-spacers-chart.svg` | HTTP 200 | 27425 bytes | SHA-256 `522d9e5e3a5ccfa3f282e35a98b8460870534b45e8022ccf041211c26a4b4cb4` | https://conjectures.claude.com/data/c/216/v3/files/522d9e5e3a5ccfa3f282e35a98b8460870534b45e8022ccf041211c26a4b4cb4-27425/figures/ev-spacers-chart.svg
+- `figure.svg` | HTTP 200 | 47433 bytes | SHA-256 `5b3644ba74c98b65989e71bab757fbf1823981eb45d68b0fb57d20ee332bbd24` | https://conjectures.claude.com/data/c/216/v3/files/5b3644ba74c98b65989e71bab757fbf1823981eb45d68b0fb57d20ee332bbd24-47433/figure.svg
+- `figures/ev-searches-chart.svg` | HTTP 200 | 19211 bytes | SHA-256 `bd2aac11b195c12d089f9dbe4b320006b53558bd5ac0d94383c9d99fb5d36df7` | https://conjectures.claude.com/data/c/216/v3/files/bd2aac11b195c12d089f9dbe4b320006b53558bd5ac0d94383c9d99fb5d36df7-19211/figures/ev-searches-chart.svg
+- `figures/ev-cooccurrence-chart.svg` | HTTP 200 | 14461 bytes | SHA-256 `d4880ed77728368196eeb447e127a48304cd4e7d4ee6bc83e265ebc5dc23b584` | https://conjectures.claude.com/data/c/216/v3/files/d4880ed77728368196eeb447e127a48304cd4e7d4ee6bc83e265ebc5dc23b584-14461/figures/ev-cooccurrence-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 RNA viruses infect bacteria and eukaryotes, but none has been isolated from an archaeon. Even in Asgard archaea, which are among the closest living relatives of eukaryotes, every virus described so far has a DNA genome. If the conjecture is correct, the first exceptions would be RNA viruses hosted by SOKP01, an uncultured Asgard family (class Lokiarchaeia) from marine and marsh sediments. The earliest eukaryotes could then have inherited RNA viruses from their archaeal ancestor.
 
+### Block `sum`
+
 Sequence data have tentatively linked RNA viruses to various archaeal hosts [1][2][3][4][5], but none of these hosts is an Asgard archaeon. Moreover, one reconstruction traces the viruses of the last eukaryotic common ancestor to bacterial rather than archaeal viruses [6]. However, sediment metagenomes now point to a candidate Asgard host, the uncultured family SOKP01 of the class Lokiarchaeia. Twenty-five CRISPR spacers, mostly from this family, match two lineages of RNA viruses (Fig. 1a). To test whether other microbes record these viruses, a blind search compared 1.2 million prokaryotic spacers with target sequences chosen on the basis of earlier matches to Asgard spacers. Lokiarchaeia supplied only 16% of the spacers searched but all 22 stringent matches to the viruses’ polymerase-encoding genome segments (Fig. 1b). The viruses also share a habitat with SOKP01, and their ribosome-binding motifs are more typical of archaea than of bacteria. SOKP01 may thus host both virus lineages (Fig. 1a).
+
+### Block `fig`
 
 ![DNA viruses infect Asgard archaea, whereas the genomes of two sediment RNA virus lineages match 25 CRISPR spacers, mostly from SOKP01, with dashed arrows for possible infection, above bars showing that Lokiarchaeia supply all 22 blind-search matches but only 16% of the spacers searched and that the viruses' ribosome-binding motifs lie nearer those of archaea than of bacteria.](figure.svg)
 
 CRISPR spacers, which record past exposure to viruses, suggest that the Asgard archaeal family SOKP01 (class Lokiarchaeia) may host two RNA virus lineages. (a) Known Asgard viruses have DNA genomes, but 25 spacers, mostly from SOKP01, match sediment RNA viruses, usually imperfectly. Solid lines mark observations, and dashed lines mark proposed, untested infection. (b) In a blind search, with source taxa concealed, Lokiarchaeia supplied all 22 stringent matches (those within mismatch limits) to the viruses’ polymerase-encoding segments but only 16% of the 1.2 million prokaryotic spacers searched (control). Targets were chosen from earlier matches to Asgard spacers. (c) Bars show the share of gene starts preceded by GGTGA among those preceded by GGTGA or an AGGAG-like motif (n, gene starts). The shares of lineage 1 (38%) and lineage 2 (72%) lie nearer the median of archaeal families (50%) than that of bacterial families (5%) but do not single out SOKP01 as the host.
 
-### Sediment metagenomes contain 25 CRISPR spacers, mostly from the Lokiarchaeia family SOKP01, that match two lineages of RNA viruses, usually with two to four mismatches.
+### Block `ev-spacers`: Sediment metagenomes contain 25 CRISPR spacers, mostly from the Lokiarchaeia family SOKP01, that match two lineages of RNA viruses, usually with two to four mismatches.
 
 A search of RNA contigs, mainly from sediment, found targets for 32 spacers from putative SOKP01 arrays. Most mismatches between the spacers and their targets (67 of 80) fell at third codon positions (Fig. 2b), a bias that argues against chance similarity and is expected if the spacers came from close relatives of the sampled viruses. Seven of the 32 spacers were set aside because their targets could not be assigned to a lineage, were duplicated, or were also present in DNA. Of the 25 that remained, 22 matched a lineage of segmented viruses (lineage 1), and 3 matched an unnamed family of *Durnavirales* (lineage 2; Fig. 2a). Together, the 25 cover 22 target sites, and two of the three lineage 2 matches are weaker (one weakly assigned spacer and one with four mismatches, all at third codon positions). The main array carrying these spacers lies in an RNA-targeting type III-D locus. To record RNA viruses, this locus would need to acquire spacers from RNA, as some CRISPR systems do with a reverse transcriptase fused to Cas1 [7]. An unfused reverse transcriptase gene does follow the array on two of nine long DNA contigs, and such a gene was previously found near *cas1* in one SOKP01 genome [8]. SOKP01 could therefore have obtained the spacers from viral RNA.
 
@@ -29,7 +44,7 @@ CRISPR spacers, mostly from the Lokiarchaeia family SOKP01, match two RNA virus 
 - **Method** In an exploratory search, a custom program aligned spacers without gaps to either strand of the contigs, and adapters were removed. The mismatch limit was one, two, or three for spacers of up to 28, 32, or 35 nucleotides, respectively, and four for longer spacers. Targets were classified with polymerase and capsid profiles (HMMER 3.4), phmmer, and hhsearch against Pfam. Arrays were assigned to taxa by their flanking genes, and contigs over 9 kb counted as long. Loci with the spacers’ repeats were tallied with and without an exploratory restriction to near-identical repeats, against a 90% threshold specified in advance.
 - **Outputs** For each spacer, the search gave the number and codon positions of mismatches and the lineage and segment of the target.
 
-### Searches of millions of bacterial and archaeal spacers show that most matches to these viruses come from Lokiarchaeia, whose spacers rarely match other RNA viruses.
+### Block `ev-searches`: Searches of millions of bacterial and archaeal spacers show that most matches to these viruses come from Lokiarchaeia, whose spacers rarely match other RNA viruses.
 
 A blind search of 1.2 million prokaryotic spacers, with source taxa concealed, tested whether other microbes record the same viruses. Lokiarchaeia supplied only 16% of the spacers searched but all 22 stringent matches to the viruses’ polymerase-encoding segments (Fig. 1b), and decoy sequences did not yield any stringent match. The targets of this search had been chosen on the basis of earlier matches to Asgard spacers, but Lokiarchaeia also predominated in two further searches that largely avoided this selection bias (Fig. 3a). In the first, which was limited to archaea, Lokiarchaeia supplied 5% of the spacers but all 21 matches to these viruses. In the second, which was larger and included bacteria, Lokiarchaeia supplied 14 matches (not all of them new), compared with 1 partial match from a methane-oxidizing archaeon. To test whether Lokiarchaeia record RNA viruses in general, their spacers were compared with viral polymerase contigs collected regardless of spacer matches. Sixteen spacers matched the two lineages, but only one matched the far larger pool of other RNA viruses, a roughly 800-fold difference in matches per megabase (Fig. 3b) (nine compared with one at sites not used to define the lineages). Lokiarchaeia thus do not simply record whichever RNA viruses surround them, although they could record those of an attached cell.
 
@@ -44,7 +59,7 @@ Most CRISPR spacer matches to two RNA virus lineages come from Lokiarchaeia, who
 - **Method** In the blind search, a custom program compared coded spacers with coded targets and with mirrored and shuffled decoys. A stringent match met the length-dependent mismatch limits outside the three nucleotides at each end and differed at no more than two of these six nucleotides. These rules and the comparison with other RNA viruses were specified in advance. The largest search required a score of at least 50 bits, and the protein-level search used six-frame translations of 14.8 million spacers. The separate count of blind-search matches used independent code, and its 90% threshold was set with the original counts known.
 - **Outputs** The searches gave the number of matches for each source taxon, target set, and control, and the share of Lokiarchaeia among the spacers searched.
 
-### Sediment RNA-seq libraries show that the viruses nearly always occur with SOKP01, but largely because of a shared habitat.
+### Block `ev-cooccurrence`: Sediment RNA-seq libraries show that the viruses nearly always occur with SOKP01, but largely because of a shared habitat.
 
 A virus should occur where its host does, so the viruses and SOKP01 were sought in 3,670 RNA-seq libraries from a collection enriched for Asgard archaea. SOKP01 was present (above 0.01% of rRNA) in 165 of the 168 virus-positive libraries but in only 42% of all libraries (Fig. 4). However, it was also present in 85% of virus-negative libraries from the same studies, and the association largely disappeared after libraries were matched by study. Moreover, other archaea (Thorarchaeia and methanogens) accompanied the viruses at least as often. To look beyond presence, microbial families were ranked by how closely their rRNA abundance tracked viral load within sample series. For the group of lineage 1 viruses with the most spacer matches, SOKP01 ranked first of 1,049 families but barely led the bacterial family Kosmotogaceae (rank correlations with viral load of 0.48 and 0.47). For lineage 2, it ranked second of 3,077 families, just behind a family of Dehalococcoidia bacteria. Thus, neither presence nor abundance shows whether the host is SOKP01 or another microbe of the same deep anoxic sediments.
 
@@ -59,7 +74,7 @@ Two lineages of sediment RNA viruses nearly always occur with their candidate ho
 - **Method** A library was counted as virus-positive if at least 20 viral k-mers (25 nucleotides, matched exactly) reached a depth of three or more. Four libraries that matched only one contig, all with SOKP01 below the presence cutoff, were excluded post hoc. The presence of SOKP01 was compared among library classes and with a study-matched expectation. Families were ordered by the rank correlation between their abundance and viral load, within sample series or studies.
 - **Outputs** The analysis gave presence counts for each class of library, as well as rank correlations and family ranks for each virus lineage and group.
 
-### RNA-seq reads and DNA assemblies suggest that both virus lineages have double-stranded RNA genomes, with ribosome-binding motifs more typical of archaea than of bacteria.
+### Block `ev-viruses`: RNA-seq reads and DNA assemblies suggest that both virus lineages have double-stranded RNA genomes, with ribosome-binding motifs more typical of archaea than of bacteria.
 
 As expected for double-stranded RNA, the minus strand supplied 40–59% of the reads from each viral segment in one strand-specific RNA-seq library, compared with 0.3% for 16S rRNA (Fig. 5a). Moreover, searches of 49 DNA assemblies from sediment did not find a copy of either lineage. The viral RNA appears to be translated in a prokaryote, because Shine–Dalgarno-type ribosome-binding motifs preceded over one-third of viral gene starts (48 of 129), compared with 8% of mirrored control frames. Among prokaryotes, the motif AGGAG is typical of bacteria, whereas GGTGA is common in archaea. Of gene starts preceded, above chance, by GGTGA or by an AGGAG-like motif (GGAG or GAGGA), those with GGTGA account for half in archaeal families (median share 0.50) but for few in bacterial families (0.05). Both virus lineages lay nearer the archaeal share, at 0.38 for lineage 1 and 0.72 for lineage 2 (Figs. 1c, 5b). However, only the lineage 1 share fell within the range expected for an SOKP01 virus, although this lineage’s share of starts with either motif exceeded that of SOKP01 by more than in any of the 18 archaeal virus–host genera compared. Lineage 1 also fit nearly half of archaeal families and a few bacterial ones, including Kosmotogaceae. Motif usage therefore leans toward an archaeal host without singling out SOKP01.
 
@@ -74,12 +89,14 @@ The viral RNA appears double-stranded, with ribosome-binding motifs more typical
 - **Method** RNA reads were counted by strand, and DNA assemblies were searched at the protein level. Motifs were counted at gene starts, with mirrored reading frames as controls. The GGTGA share was calculated post hoc from occurrences above chance at 1,008 starts in lineage 1 and 68 in lineage 2, and fit to a host was judged against known virus–host pairs. The first motif ranking was specified in advance, and the second pooled first and later operon genes. Codon usage was compared with that of 42 genomes and, for two lineage 1 groups, thousands of genera. Relatives were identified from ESMFold2 polymerase models (lineage 1) and polymerase trees (lineage 2).
 - **Outputs** The analysis gave minus-strand shares, matches in each DNA dataset, motif frequencies, GGTGA shares, and host ranks by motifs and by codon usage.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Asgard archaea of the Lokiarchaeia family SOKP01 host two lineages of RNA viruses…*
 
 1. **Do Lokiarchaeia silence their RNA viruses with Argonaute proteins guided by viral RNA?** RNA interference, a major antiviral defense of eukaryotes, may have begun in archaea. Its core enzyme, Argonaute, typically works with DNA in prokaryotes, yet a eukaryote-like version from the lokiarchaeon *Candidatus* Harpocratesius repetitus uses RNA guides to cut RNA [10]. Viruses like those of SOKP01 might supply such guides, as in the fungus *Colletotrichum higginsianum*, where an Argonaute carrying viral RNA represses an RNA virus [11]. Finding viral guides in Lokiarchaeia could help explain why eukaryotic Argonautes specialize in RNA.
 2. **Can these viruses spread between Asgard cells through cytoplasmic bridges, without killing their hosts?** Viruses that never leave the cytoplasm need no receptor and could have survived the remaking of the cell surface as eukaryotes arose. The SOKP01 viruses appear to have double-stranded RNA genomes, and in fungi most such viruses spread by cytoplasmic exchange [12]. The archaeon *Haloferax volcanii* forms cytoplasmic bridges [13], and the slow-growing lokiarchaeon *Candidatus* Lokiarchaeum ossiferum extends branched protrusions [14] that might act similarly. Viral traffic along such protrusions could show that Asgard cells use them to exchange cytoplasm, and perhaps genes.
+
+### Block `refs`
 
 1. Bolduc et al. 2012, Journal of Virology. “Identification of Novel Positive-Strand RNA Viruses by Metagenomic Analysis of Archaea-Dominated Yellowstone Hot Springs.” Metagenomic sequencing of archaea-dominated acidic Yellowstone hot springs recovered divergent RNA-dependent RNA polymerase contigs, suggesting that hyperthermophilic archaea are the likely hosts of previously unknown viruses with positive-strand RNA genomes; 46 CRISPR spacers, 44 with *Sulfolobus*-like repeats, matched the RNA metagenome exactly, though not its contigs resembling eukaryotic RNA viruses, and residual viral DNA, thought unlikely, could not be fully excluded. [Link](https://doi.org/10.1128/jvi.07196-11)
 2. Wang et al. 2015, SpringerPlus. “Diversity of putative archaeal RNA viruses in metagenomic datasets of a yellowstone acidic hot spring.” Nine contigs of putative archaeal RNA viruses assembled from a Yellowstone acidic hot spring lacked the Sulfolobales-associated CRISPR direct repeats, leaving whether *Sulfolobus* is the host undetermined. [Link](https://doi.org/10.1186/s40064-015-0973-z)
@@ -96,7 +113,7 @@ The viral RNA appears double-stranded, with ribosome-binding motifs more typical
 13. Sivabalasarma et al. 2021, Frontiers in Microbiology. “Analysis of Cell–Cell Bridges in Haloferax volcanii Using Electron Cryo-Tomography Reveal a Continuous Cytoplasm and S-Layer.” In the archaeon *Haloferax volcanii*, bridges connected mating cells through a continuous cytoplasm that contained ribosomes. [Link](https://doi.org/10.3389/fmicb.2020.612239)
 14. Rodrigues-Oliveira et al. 2022, Nature. “Actin cytoskeleton and complex cell architecture in an Asgard archaeon.” In an enrichment culture, the Asgard archaeon *Candidatus* Lokiarchaeum ossiferum divided every 7–14 days and had a single membrane and a network of branched protrusions. [Link](https://doi.org/10.1038/s41586-022-05550-y)
 
-### Viral target RNA runs
+### Block `dat1`: Viral target RNA runs
 
 Metatranscriptome runs holding the best viral target of 30 of the 32 spacers (the targets of the other two also occurred in DNA)
 
@@ -120,19 +137,19 @@ Metatranscriptome runs holding the best viral target of 30 of the 32 spacers (th
 - [DRR851383](https://www.ncbi.nlm.nih.gov/sra/?term=DRR851383)
 - [SRR25689500](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25689500)
 
-### Stranded marsh library
+### Block `dat2`: Stranded marsh library
 
 Strand-specific marsh sediment RNA library used for strand counts
 
 - [SRR11829260](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11829260)
 
-### Aarhus Bay sediments
+### Block `dat3`: Aarhus Bay sediments
 
 Aarhus Bay sediment cores with RNA and DNA libraries
 
 - [PRJNA1021937](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1021937)
 
-### Aarhus Bay DNA reads
+### Block `dat4`: Aarhus Bay DNA reads
 
 Raw DNA reads searched for DNA copies of lineage 1
 
@@ -140,13 +157,13 @@ Raw DNA reads searched for DNA copies of lineage 1
 - [SRR26215680](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215680)
 - [SRR26215685](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215685)
 
-### Spacer donor assemblies
+### Block `dat5`: Spacer donor assemblies
 
 A marine sediment metagenome assembly (GCA_004196275.1) and a Lokiarchaeia genome assembly (GCA_019057865.1) carrying matching spacers
 
 - [GCA_004196275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004196275.1/)
 - [GCA_019057865.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019057865.1/)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

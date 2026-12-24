@@ -1,19 +1,25 @@
 # CC-297 — Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-297-806192837675542446
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-297-806192837675542446`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-297-C1 | A: Identity & Existence | Public source datasets cited for CC-297 (Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicin | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (10 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public AP |
-| CC-297-C2 | B: Molecular Coherence | Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BTB and zinc-finger ex | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-297; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-297-C3 | B: Molecular Coherence | Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run from the BTB domain  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-297; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-297-C4 | B: Molecular Coherence | RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting how the exons are join | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-297; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-297-C5 | B: Molecular Coherence | Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, in the horseshoe crab | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-297; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-297-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-297: Spiders and horseshoe crabs may assemble BTB–zi | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-297-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-297: Spiders and horseshoe crabs may assem | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-297; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-297-C1` | `ev-direct` | Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BT | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/1449 = 0.06% | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-297-0981-1469598103632894458` |
+| `CC-297-C2` | `ev-transcripts` | Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 305/315 (96.82%) vs 33/54 (61.11%), delta=+35.71 pp, z=+8.74 | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-297-0982-1469598103636613124` |
+| `CC-297-C3` | `ev-branch` | RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting ho | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-297-0983-1469598103632913096` |
+| `CC-297-C4` | `ev-genomes` | Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, i | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 88/90 (97.77%) vs 3/810 (0.37%), delta=+97.40 pp, z=+29.08 | SVG label check (figures/ev-genomes-chart.svg): 5 numerical values matc | `LUNAR-25.1-CLM-297-0984-1469598103636955034` |

@@ -1,20 +1,34 @@
-# CC-067: Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria
+# Original Conjecture CC-067 — Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/67
-- Catalog version: 3 (2026-12-17T16:19:29Z)
-- Official content_sha256: b31beb7104492918ffaeaf1dbdaada40241dae3419f2cd8f42c7998cccf73e60
+- **Official URL**: https://conjectures.claude.com/c/67
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:29Z
+- **Content SHA-256**: `b31beb7104492918ffaeaf1dbdaada40241dae3419f2cd8f42c7998cccf73e60`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 32841 bytes | SHA-256 `14838ba9a5ac44c3edfb32feaadd3fe55fe2b64e11f8bbece790ca75e5a5279a` | https://conjectures.claude.com/data/c/67/v3/files/14838ba9a5ac44c3edfb32feaadd3fe55fe2b64e11f8bbece790ca75e5a5279a-32841/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 15572 bytes | SHA-256 `6f3232804eefe1286e2d413e9e481d95eebdab9f94bfa034618704462fc3d14c` | https://conjectures.claude.com/data/c/67/v3/files/6f3232804eefe1286e2d413e9e481d95eebdab9f94bfa034618704462fc3d14c-15572/figures/ev-reads-chart.svg
+- `figures/ev-alignment-chart.svg` | HTTP 200 | 21516 bytes | SHA-256 `86670e761b8233c7fb9832ba2afbe046407f165f5e9f7ef699ecdafdbfc9e321` | https://conjectures.claude.com/data/c/67/v3/files/86670e761b8233c7fb9832ba2afbe046407f165f5e9f7ef699ecdafdbfc9e321-21516/figures/ev-alignment-chart.svg
+- `share.png` | HTTP 200 | 43979 bytes | SHA-256 `b08e0e222caeee7a7574a72439d57ede11a4748d4a3c5185ac0309766da59010` | https://conjectures.claude.com/data/c/67/v3/files/b08e0e222caeee7a7574a72439d57ede11a4748d4a3c5185ac0309766da59010-43979/share.png
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 20414 bytes | SHA-256 `d85e2b0346ae82ff3c14ed6c55b2341ced15ce8b62542a848a84c896eef3401b` | https://conjectures.claude.com/data/c/67/v3/files/d85e2b0346ae82ff3c14ed6c55b2341ced15ce8b62542a848a84c896eef3401b-20414/figures/ev-genomes-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes normally read mRNA in triplets and release the protein at the first stop codon. If the conjecture is correct, a stop that follows valine in the mitochondria of some probable fungi would not end the protein. Instead, the valine tRNA would hop forward, and translation would resume in a new reading frame. Nearly every protein that these mitochondria encode would depend on such hops. The tRNA that reads one codon could thus decide the meaning of the next.
 
+### Block `sum`
+
 Frameshifting at stop codons is known in *Euplotes* ciliates [1], where it sometimes follows valine [2], and in bacteria with mutant valine tRNAs [3]. The normal *Escherichia coli* valine tRNA reads GUGUA as one valine at a low level [4]. Mitochondrial frameshifts have also been inferred in the protist *Perkinsus* [5][6], including a +2 shift at an in-frame UAG in *cob* [5][7], and proposed in a bivalve [8]. Three draft mitochondrial genomes of probable fungi from freshwater metagenomes now reveal hundreds of in-frame UAA or UAG stops directly after valine codons. The annotated genes continue only if the UA of each stop is skipped. Many of these sites read GUGUA, in which two valine codons, GUG and GUA, overlap. The valine peptidyl-tRNA may therefore hop two nucleotides forward and re-pair with the mRNA, so that five nucleotides encode one valine (Fig. 1a).
+
+### Block `fig`
 
 ![A typical ribosome ends the protein at a UAA stop after the valine codon GUG, whereas in mitochondria of probable fungi the valine tRNA may hop two nucleotides to GUA so that the protein continues, with bars showing UA skipped at 454 of 463 stops after valine but none of 56 sense codons, and GUG at 73% of valines before a stop against 47% of ordinary valines.](figure.svg)
 
 Mitochondrial ribosomes of probable fungi may hop past stop codons that follow valine. (a) A stop typically ends translation, but annotated genes in three mitochondrial genomes continue in a new frame if UA is skipped at 509 stops after valine (mRNA inferred from DNA). In the proposed hop (dashed), the valine tRNA would release GUG and re-pair on the overlapping valine codon GUA, so that five nucleotides encode one valine (Val). (b) DNA-to-protein alignments with frameshift penalties learned for each sequence context skipped UA at 454 of 463 stops (UAA, UAG) after valine (eight counted twice). The alignments skipped UA at none of 56 control sites, where valine precedes a sense codon that also begins with UA (UAU, UAC). (c) In two of the genomes, GUG encodes 73% of the 328 valines before skipped stops, compared with 47% of ordinary valines (control), which are read as triplets without a skip. This excess fits a hop onto GUA.
 
-### Metagenome assemblies reveal two probably fungal mitochondrial genomes whose annotated genes are interrupted by 328 stops after valine but resume two nucleotides later.
+### Block `ev-genomes`: Metagenome assemblies reveal two probably fungal mitochondrial genomes whose annotated genes are interrupted by 328 stops after valine but resume two nucleotides later.
 
 Stream biofilms in Utah and Massachusetts yielded two draft (unclosed) mitochondrial genomes, whose genes contain in-frame UAA or UAG stops after valine codons and continue only if the UA is skipped. Both genomes were annotated with a rule that always makes this skip, treats other stops as gene ends, and skips single nucleotides at certain triplets. Under this annotation rule, skipped stops interrupted 22 of the 23 genes (Fig. 2a) and followed about a quarter of all valines. Of the valines before a stop, 73% were encoded by GUG, compared with 47% of valines read as ordinary triplets (Figs. 1c, 2b). This excess fits a hop in which the peptidyl-tRNA would release GUG and re-pair on GUA, a second valine codon formed by the last G and the skipped UA (Fig. 2b). *Euplotes* shifts by +2 at stops after AUA and other codons ending in UA, and re-pairing on the overlapping codon was proposed for AUA [1][2]. Although an expanded anticodon can enhance such hops [4], the one valine tRNA found in each genome has an anticodon loop of ordinary size. One alternative to hopping is readthrough, but searches did not detect a UAA or UAG suppressor tRNA. Another is RNA editing that removes the UA, but the genes contain 170 out-of-frame copies of the valine-stop motif, where removal would disrupt the protein. These copies argue against editing that recognizes the motif alone.
 
@@ -29,7 +43,7 @@ Annotated genes in two probably fungal mitochondrial genomes resume if two nucle
 - **Method** The analysis was exploratory. A custom program annotated genes by skipping UA at stops after valine and UG where UGG followed GUG. It also skipped one nucleotide after GUU (unless UUA, GUA, or GUG followed) and at nearly unused triplets (ACU, ACC, UCU, UCC, AUU, AUC, CUU, CUC, GUC, AGC, CGG). UGA was translated as tryptophan and CUN as proline. Further custom programs counted out-of-frame valine-stop motifs (GUN-UAR) and identified tRNA genes, and suppressor tRNAs were sought with tRNAscan-SE 2 in organelle mode.
 - **Outputs** Skipped stops per gene and genome, the triplet on which a hop would land at each stop, counts of out-of-frame motifs, and tRNA anticodon loops.
 
-### DNA from independent samples shows the same pattern in a third genome, with 181 annotated stops after valine, and in further mitochondrial fragments.
+### Block `ev-reads`: DNA from independent samples shows the same pattern in a third genome, with 181 annotated stops after valine, and in further mitochondrial fragments.
 
 The annotation rule, which skips the UA of stops after valine, was tested on a mitochondrial genome that had not been used to build it. This draft genome came from the inlet water of a Bulgarian fish farm and represents a third species, whose proteins are 75–94% identical to those of the stream-biofilm species from Massachusetts. Applied unchanged, the rule translated 3,100 codons in 11 coding sequences and needed only six exceptions. Moreover, at 157 of the 181 stops that it skipped, the match to reference proteins continued with the frame shifted by two nucleotides (Fig. 3). The pattern recurred in nine other public sequencing runs, in which related fragments contained 97 stops after valine, many of them (42–62) shared with the three genomes. Raw DNA reads agreed with the assemblies, spanning 71 of the fish-farm stops without a gap and matching all 22 stops examined in three of the other runs (Fig. 3). Together, this read support and the recurrence in independent samples argue against sequencing or assembly error.
 
@@ -44,7 +58,7 @@ Stop codons after valine recur in independent samples, arguing against sequencin
 - **Method** For the fish-farm genome, the annotation rule was specified in advance. Reads that spanned stops after valine were counted and examined for gaps. An expected count of skipped stops after other amino acids (about 29) was calculated from the share of *E. octocarinatus* frameshift genes whose motif is not AAA followed by a stop [9]. In an exploratory count, a stop in the other runs was scored as shared with the three genomes if the sequences had at most one mismatch in 28 nucleotides.
 - **Outputs** Stops after valine per genome or run, exceptions to the annotation rule, read coverage across the stops, and the amino acid before each in-frame stop.
 
-### Sequence alignments partly reproduce the two-nucleotide skips without the annotation rule, and protein profiles favor a single valine at these sites.
+### Block `ev-alignment`: Sequence alignments partly reproduce the two-nucleotide skips without the annotation rule, and protein profiles favor a single valine at these sites.
 
 Because the annotation rule imposes a skip at every stop after valine, the three genomes were also aligned to homologous proteins without it. Such alignments shift frame only where the improved match outweighs a penalty. With penalties learned for each amino acid and following triplet, the alignments skipped two nucleotides at 454 of 463 stops after valine (eight counted twice; Fig. 1b). By contrast, they did not introduce this +2 frameshift at any of 56 sites where valine precedes UAU or UAC, sense codons that also begin with UA. An independent alignment without the rule found +2 frameshifts at 84 positions in the fish-farm genome and fragments from three other sequencing runs, but none in a sister genome used as a control (Fig. 4a). Most stops covered by a skip in this alignment followed valine (57 of 67), and those after other amino acids were no more common than expected by chance. Finally, the number of residues at each stop after valine can distinguish skipping from stop codon readthrough. Skipping UA would leave only the valine, whereas readthrough or a −1 frameshift would add a second residue. When such sites were scored against profiles of about 175 reference mitochondrial proteins per gene, most fit one valine better than zero residues (173 sites compared with 2; Fig. 4b). Most also fit one valine better than two residues (Fig. 4b), which argues against readthrough.
 
@@ -59,7 +73,7 @@ Alignments partly reproduce two-nucleotide skips (+2 frameshifts) without the an
 - **Method** Custom codon-aware programs aligned the DNA without the annotation rule, using equal or learned frameshift penalties. For the independent alignment, the 90% threshold and the UA-deletion test were specified in advance. The blinded alignment was made without knowledge of the expected result. Its thresholds (at least 200 stops and 90% for support, and fewer than 164 stops for weakening) were set with the annotated counts known. A custom program built protein profiles with Henikoff weights and BLOSUM62 pseudocounts (Biopython), and the alternative readings of each site were scored in bits. The count of skipped stops after valine in the independent alignment was exploratory.
 - **Outputs** Counts of +2 frameshifts per genome and sequence context, and the better-scoring reading at each site.
 
-### Public RNA-seq data are too sparse to show whether the two nucleotides are skipped by the ribosome or removed by RNA editing.
+### Block `ev-rna`: Public RNA-seq data are too sparse to show whether the two nucleotides are skipped by the ribosome or removed by RNA editing.
 
 RNA editing would remove the UA from each stop after valine, whereas a ribosomal hop would leave the mRNA unchanged, as frameshifting and translational bypassing do in some other mitochondria [7][10]. Transcripts were therefore sought in four public RNA-seq runs with rRNA assigned to the lineage of these probable fungi. However, this search did not find any coding read from a genome with stops after valine. Wider searches, which included about three terabases of public RNA reads, recovered only six sense-strand molecules that span the position of such a stop. All six molecules, five from a single plant metagenome study and one from a river, retained the UA. A related fungus, detected in RNA from phantom midge (*Chaoborus*) larvae, allowed the same test for single-nucleotide skips, which are also annotated in the three genomes. The genes of this fungus require an A to be skipped at five positions, and this A was present in all 17 reads from the four positions examined. One of these reads came from spliced *cox1* RNA, which suggests that the skipped nucleotide persists in the mature *cox1* mRNA of this relative.
 
@@ -70,12 +84,14 @@ RNA editing would remove the UA from each stop after valine, whereas a ribosomal
 - **Method** Reads and contigs were searched for mitochondrial coding sequence of the lineage and for sense-strand molecules that retain or lack the UA. Of these runs, 585 were searched to a mean depth of 3.6 Gb (at most 9.4 Gb). Assemblies were searched with 445 short sequences that span stops after valine, and the plant metagenome libraries were searched with 26-nucleotide sequences that span the 181 fish-farm stops, in each case with and without the UA. For the relative from phantom midges, raw reads of SRR28378164 were scored for the A at four single-nucleotide skips.
 - **Outputs** Coding reads or contigs per run, matches with and without the UA, and reads that retain the skipped A at each position in the relative.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If mitochondrial ribosomes of some probable fungi hop past stop codons that follow valine…*
 
 1. **Do skipped stops lock valines in place, causing these mitochondrial proteins to accumulate valine?** Some amino acids may be conserved for translation rather than for protein function. In two genomes, about a quarter of valines precede stops annotated as skipped, where valine replacements that prevent hopping should truncate the protein. Similar frameshift sites are accumulating by drift [1] in *Euplotes* ciliates, and the same trend could trap ever more valines, much as RNA editing apparently ratcheted up protein hydrophobicity [11] in kinetoplastid mitochondria. Excess valine at normally variable positions could show that decoding rules reshape proteins without improving them.
 2. **Do the skipped nucleotides shield mitochondrial genes from the homing endonucleases that spread introns?** A seemingly wasteful quirk of translation could double as a defense against parasitic DNA. Homing endonucleases can cut intron-free alleles despite minor sequence changes [12], but a hop’s two extra nucleotides could push the recognized bases apart without altering the protein. In phage T4, a longer insert that ribosomes hop over protects against the phage’s own homing endonuclease [13]. An excess of hops where introns usually invade fungal mitochondrial genes could show that genetic conflict helps maintain nontriplet decoding.
+
+### Block `refs`
 
 1. Gaydukova et al. 2023, Proceedings of the National Academy of Sciences. “Nontriplet feature of genetic code in *Euplotes* ciliates is a result of neutral evolution.” Transcriptomes of nine *Euplotes* species revealed 197 +1 and 16 +2 frameshift sites at internal stops, citing earlier work that AUA preceding UAR stops gives +2 shifts, presumably via tRNA re-pairing. [Link](https://doi.org/10.1073/pnas.2221683120)
 2. Lobanov et al. 2016, Nature Structural & Molecular Biology. “Position-dependent termination and widespread obligatory frameshifting in *Euplotes* translation.” Found widespread stop-codon frameshifting in *Euplotes crassus* and *Euplotes focardii*, with 47 different preceding codons yielding +1 or +2 frameshifts, and position-dependent termination. [Link](https://doi.org/10.1038/nsmb.3330)
@@ -91,20 +107,20 @@ RNA editing would remove the UA from each stop after valine, whereas a ribosomal
 12. Chevalier 2001, Nucleic Acids Research. “Homing endonucleases: structural and functional insight into the catalysts of intron/intein mobility.” A review described homing endonucleases as enzymes that spread introns or inteins by cutting alleles that lack them, and that tolerate minor changes in their long DNA targets. [Link](https://doi.org/10.1093/nar/29.18.3757)
 13. Bonocora et al. 2011, Proceedings of the National Academy of Sciences. “A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette.” In phage T4, the 50-nucleotide sequence that ribosomes bypass in gene *60* formed a mobile cassette with the homing endonuclease gene *mobA* and protected against self-cleavage. [Link](https://doi.org/10.1073/pnas.1107633108)
 
-### Stream-biofilm metagenome assemblies
+### Block `dat1`: Stream-biofilm metagenome assemblies
 
 Two mitochondrial genomes from stream-rock biofilms, Utah and Massachusetts (NEON samples) (Ga0673016_0005553 (scaffold of IMG metagenome 3300081962), Ga0673016_0010294 (scaffold of IMG metagenome 3300081962), Ga0673016_0022083 (scaffold of IMG metagenome 3300081962), Ga0671647_0002295 (scaffold of IMG metagenome 3300081626), Ga0671647_0002912 (scaffold of IMG metagenome 3300081626), Ga0671647_0009010 (scaffold of IMG metagenome 3300081626), Ga0671647_0013545 (scaffold of IMG metagenome 3300081626), Ga0671647_0019041 (scaffold of IMG metagenome 3300081626))
 
 - [3300081962](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300081962)
 - [3300081626](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300081626)
 
-### Fish-farm inlet run
+### Block `dat2`: Fish-farm inlet run
 
 DNA from inlet water of a Bulgarian fish farm containing the third genome
 
 - [SRR40322291](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40322291)
 
-### Further public DNA runs
+### Block `dat3`: Further public DNA runs
 
 River biofilm, surface water, sediment, and air-filter runs containing mitochondrial fragments of the lineage
 
@@ -118,7 +134,7 @@ River biofilm, surface water, sediment, and air-filter runs containing mitochond
 - [SRR27558848](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27558848)
 - [SRR35182501](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35182501)
 
-### Non-skipping relatives
+### Block `dat4`: Non-skipping relatives
 
 Mitochondrial DNA of related fungi without stop skips, Puerto Rico stream biofilm and Han River (Ga0654417_0003628 (scaffold of IMG metagenome 3300078831))
 
@@ -126,7 +142,7 @@ Mitochondrial DNA of related fungi without stop skips, Puerto Rico stream biofil
 - [SRR31616053](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31616053)
 - [SRR31616082](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31616082)
 
-### Phantom-midge RNA and DNA
+### Block `dat5`: Phantom-midge RNA and DNA
 
 Poly(A) RNA of *Chaoborus* larvae and DNA of male *Chaoborus*, each containing a related fungus
 
@@ -134,7 +150,7 @@ Poly(A) RNA of *Chaoborus* larvae and DNA of male *Chaoborus*, each containing a
 - [SRR28378175](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28378175)
 - [SRR1738213](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1738213)
 
-### RNA runs searched
+### Block `dat6`: RNA runs searched
 
 River-water, biting-midge, and creek RNA runs containing rRNA assigned to the lineage but no coding reads
 
@@ -144,7 +160,7 @@ River-water, biting-midge, and creek RNA runs containing rRNA assigned to the li
 - [SRR30127183](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30127183)
 - [SRR7109024](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7109024)
 
-### Plant-metagenome RNA libraries
+### Block `dat7`: Plant-metagenome RNA libraries
 
 Six RNA libraries of one study (PRJNA475012) containing coding reads of the fish-farm species
 
@@ -155,6 +171,6 @@ Six RNA libraries of one study (PRJNA475012) containing coding reads of the fish
 - [SRR7276862](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7276862)
 - [SRR7276863](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7276863)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

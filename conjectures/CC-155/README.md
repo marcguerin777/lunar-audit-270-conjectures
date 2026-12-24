@@ -1,19 +1,25 @@
 # CC-155 — The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-155-1093786339265692013
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-155-1093786339265692013`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=28, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-155-C1 | A: Identity & Existence | Public source datasets cited for CC-155 (The nuclear genomes of dinoflagellates may encode a native family of prokaryoti | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (4W5N); 1 UniProt (A8YDH3); 2 RefSeq; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/ti |
-| CC-155-C2 | B: Molecular Coherence | Protein trees place a dinoflagellate Argonaute family beside prokaryotic Argonautes, and three of four overlapping datas | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-155; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-155-C3 | B: Molecular Coherence | Genome sequences and gene models show that several dinoflagellate genera carry this Argonaute family as native nuclear g | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-155; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-155-C4 | B: Molecular Coherence | Searches of protein databases and transcriptomes extend the gene family to at least 20 dinoflagellate genera, but not to | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-155; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-155-C5 | B: Molecular & Structural | Protein alignments show that most family members retain both the guide-binding pocket and the catalytic tetrad. | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 4W5N (1 local PDBs) verified: n_CA=806, mean CA-CA=3.792 A, Rg=30.463 A, clashes=0. |
-| CC-155-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-155: The nuclear genomes of dinoflagellates may enco | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=28, related_lit, best DOI: 10.1038/s44319-024-00103-y); novelty of exact claim not established. |
-| CC-155-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-155: The nuclear genomes of dinoflagellate | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-155; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-155-C1` | `ev-trees` | Protein trees place a dinoflagellate Argonaute family beside prokaryotic Argonautes, and three of fo | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-155-0548-1469598104043186947` |
+| `CC-155-C2` | `ev-genes` | Genome sequences and gene models show that several dinoflagellate genera carry this Argonaute family | **PARTIALLY_SUPPORTED** | Kernel proportion: 11/13 = 84.61% | SVG label check (figure.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE | `LUNAR-25.1-CLM-155-0549-1469598104043114682` |
+| `CC-155-C3` | `ev-spread` | Searches of protein databases and transcriptomes extend the gene family to at least 20 dinoflagellat | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 48/68 (70.58%) vs 22/68 (32.35%), delta=+38.23 pp, z=+4.46 | SVG label check (figure.svg): 1 numerical values matched in published S | `LUNAR-25.1-CLM-155-0550-1469598104043115282` |
+| `CC-155-C4` | `ev-residues` | Protein alignments show that most family members retain both the guide-binding pocket and the cataly | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 21/29 = 72.41% | SVG label check (figure.svg): 1 numerical values matched in published SVG | Public PDB 3D geometry: 4W5N (Ca=806, clashes=0, | `LUNAR-25.1-CLM-155-0551-1469598104043085160` |

@@ -1,20 +1,35 @@
-# CC-113: The parasitic worm *Neoechinorhynchus agilis* may remove hairpin-forming introns from its mRNAs without the spliceosome
+# Original Conjecture CC-113 — The parasitic worm *Neoechinorhynchus agilis* may remove hairpin-forming introns from its mRNAs without the spliceosome
 
-- Official URL: https://conjectures.claude.com/genome-gazing/113
-- Catalog version: 3 (2026-12-17T16:20:01Z)
-- Official content_sha256: 65f2a0812afbccc00db7a4269991f2faa1e2821edd94a75d5f5b33cf43bb68a1
+- **Official URL**: https://conjectures.claude.com/c/113
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:01Z
+- **Content SHA-256**: `65f2a0812afbccc00db7a4269991f2faa1e2821edd94a75d5f5b33cf43bb68a1`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-lariats-chart.svg` | HTTP 200 | 32075 bytes | SHA-256 `0a25445450f24011230c6e2ada5c6010c3d2e08d868ec3bba1000fb09ad3d2b1` | https://conjectures.claude.com/data/c/113/v3/files/0a25445450f24011230c6e2ada5c6010c3d2e08d868ec3bba1000fb09ad3d2b1-32075/figures/ev-lariats-chart.svg
+- `figure.svg` | HTTP 200 | 52849 bytes | SHA-256 `23ec1f22fb34bcf47d32efb3605c70ad8ebeff63beaf375941f907c77dadfc84` | https://conjectures.claude.com/data/c/113/v3/files/23ec1f22fb34bcf47d32efb3605c70ad8ebeff63beaf375941f907c77dadfc84-52849/figure.svg
+- `figures/ev-census-chart.svg` | HTTP 200 | 40937 bytes | SHA-256 `86af2a13a19129c9eb4841e034f17c307d59abad76eb2de7b05e33cac90e04f3` | https://conjectures.claude.com/data/c/113/v3/files/86af2a13a19129c9eb4841e034f17c307d59abad76eb2de7b05e33cac90e04f3-40937/figures/ev-census-chart.svg
+- `figures/ev-skipping-chart.svg` | HTTP 200 | 45058 bytes | SHA-256 `941d6c3a72f98a72fafde757d6d4e73388c59287e0cff3f3989dfa4bc2bb5318` | https://conjectures.claude.com/data/c/113/v3/files/941d6c3a72f98a72fafde757d6d4e73388c59287e0cff3f3989dfa4bc2bb5318-45058/figures/ev-skipping-chart.svg
+- `share.png` | HTTP 200 | 40383 bytes | SHA-256 `c0a738ba8e13299ec47ddfd38928620268caf65434083542e6e36397739db511` | https://conjectures.claude.com/data/c/113/v3/files/c0a738ba8e13299ec47ddfd38928620268caf65434083542e6e36397739db511-40383/share.png
+- `figures/ev-ligation-chart.svg` | HTTP 200 | 37077 bytes | SHA-256 `da5bdc283acbbfe9220b19e72d1630fc991145e93988cddb66e01379194922fc` | https://conjectures.claude.com/data/c/113/v3/files/da5bdc283acbbfe9220b19e72d1630fc991145e93988cddb66e01379194922fc-37077/figures/ev-ligation-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In animals, the spliceosome removes nearly all introns from pre-mRNA. A different route, RNA cleavage followed by ligation, is known to splice *XBP1* mRNA and to excise transposons imprecisely from exons. If the conjecture is correct, such a route in a parasitic thorny-headed worm would also remove some introns that fold into hairpins, a large class that includes many transposon remnants. Splicing without the spliceosome could thus have helped some transposons become introns.
 
+### Block `sum`
+
 Splicing without the spliceosome is established for *XBP1* mRNA [1] and has been proposed for some short human introns [2] and for protist introns with base-paired ends [3][4]. Poly(A) RNA-seq of 74 wild thorny-headed worms (*Neoechinorhynchus agilis*) [5] now reveals thousands of introns that lack GT-AG ends yet are excised almost exactly. Most are hairpin introns, whose two ends are predicted to base-pair. In rare reads, an unrelated RNA (the whole intron of a tRNA) had been inserted between two exons in place of the original intron (Fig. 1a). Such inserts occurred at 47 non-GT-AG introns, with or without hairpins, but at only one GT-AG intron (Fig. 1b), although GT-AG introns yielded several times as many reads. The inserts indicate that both exons had free ends at once, a state that the spliceosome does not normally produce. The worm may therefore remove some hairpin introns without the spliceosome, by cleaving them at both ends and ligating the exons (Fig. 1a).
+
+### Block `fig`
 
 ![A spliceosome frees one exon end as it removes a GT-AG intron, whereas a worm hairpin intron may be cleaved at both ends and its exons ligated, rarely around a tRNA intron, and bars show tRNA-intron inserts at 47 non-GT-AG introns against one GT-AG intron, and predicted stems in 78% of non-GT-AG against 2.7% of GT-AG and GC-AG introns.](figure.svg)
 
 The parasitic worm *Neoechinorhynchus agilis* may remove some hairpin introns, whose ends are predicted to base-pair into a stem, without the spliceosome. (a) The spliceosome normally frees only the upstream exon as the intron forms a lariat. Cleavage at both ends of a hairpin intron would instead free both exons (gray boxes) for ligation to each other or, rarely, to an unrelated RNA. Solid lines mark observations, and dashed lines mark proposals or predictions. (b) Bars count introns replaced by a whole tRNA intron in rare poly(A) RNA reads from 74 worms. Such inserts replaced 47 non-GT-AG introns, with or without hairpins, but only one control GT-AG intron, although GT-AG introns yielded several times as many reads. (c) Stems were predicted in 78% of 5,063 non-GT-AG introns, which lack canonical ends (GT-AG, GC-AG, or AT-AC), compared with 2.7% of the 23,614 GT-AG and GC-AG introns that served as controls.
 
-### RNA and DNA reads show nearly exact excision of thousands of non-GT-AG introns, most of them hairpins, from *N. agilis* mRNAs.
+### Block `ev-census`: RNA and DNA reads show nearly exact excision of thousands of non-GT-AG introns, most of them hairpins, from *N. agilis* mRNAs.
 
 In poly(A) RNA-seq of 74 wild worms, 5,063 of 28,814 introns lacked canonical ends (GT-AG, GC-AG, or AT-AC). The two ends were predicted to base-pair into a stem in 78% of these non-GT-AG introns, compared with 2.7% of GT-AG and GC-AG introns (Figs. 1c, 2a) (the 136 AT-AC introns were not scored; at the same cutoff, 96 of them have such a stem). After further filtering, 2,447 of 3,037 non-GT-AG introns had such a stem and were counted as hairpin introns. Their excision varied little, with about 95.5% of spliced reads joining the exons at one position, the main junction. Two controls argue that the hairpins are truly removed from RNA. First, they are not simply missing from the genome: in a separate count, DNA reads showed the spliced junction for only 15 of 3,345 stem-forming candidate introns (Fig. 2b). Second, they are unlikely to be lost through template switching, in which reverse transcriptase jumps across a hairpin [6]. This artifact should also affect hairpins within exons, yet these were missing from only 0.02% of reads, compared with 94% for introns with similar stems (Fig. 2b). How hairpin introns are removed is unknown, but their origin suggests one possible route. Many are remnants of hAT DNA transposons (205 securely identified and about 1,100 estimated in a broader set). They could therefore be targets of SOS splicing, a spliceosome-independent pathway that imprecisely excises exonic DNA transposons from mRNA when their inverted repeats pair [7].
 
@@ -29,7 +44,7 @@ Most non-GT-AG introns of *Neoechinorhynchus agilis* are predicted hairpins that
 - **Method** Reads were aligned to the genome without assuming any splice-site sequence, and gaps of 20–50,000 nucleotides were detected with a custom program. A gap was counted as an intron if it had at least five reads in each of two or more worms, made up at least 20% of local reads, and was absent from two DNA runs (a filter omitted from the separate count). Further filters excluded near-canonical, multimapped, indel-associated, repeat-flanked, and low-DNA-coverage sites. Hairpins required a stem score above the 95th percentile of three null distributions, and 767 exonic hairpins served as controls. Removal from antisense RNA was scored at introns with at least 50 antisense reads, unspliced or spliced (ten times the strand leakage of these directional libraries), and required at least 20 antisense junction reads (five times the leakage). The stricter rule, which is closer to the one specified in advance, required 50 unspliced antisense reads at both borders; the wider rule was exploratory. In the broader set of 4,496 introns, Buster-type hAT remnants were identified by the transposon terminus, and their total was estimated with a mixture model. The intron criteria and main-junction threshold were specified in advance, and the length comparison was exploratory.
 - **Outputs** For each intron, its terminal dinucleotides, length, and stem score; its junction reads in RNA and DNA; and the share of spliced reads at its main junction.
 
-### Poly(A) RNA reads contain rare inserts of unrelated RNA that exactly replace hairpin introns, suggesting that some of these introns are cleaved at both ends.
+### Block `ev-ligation`: Poly(A) RNA reads contain rare inserts of unrelated RNA that exactly replace hairpin introns, suggesting that some of these introns are cleaved at both ends.
 
 In 74 *N. agilis* worms sequenced in one project with one kit, rare reads had a whole tRNA intron inserted between two exons. Such inserts replaced 47 non-GT-AG introns, with or without hairpins, but only one GT-AG intron (Fig. 1b), although GT-AG introns yielded several times as many reads. A second count, which also included pieces of the pre-rRNA spacer ITS2, found at least 38 exact inserts at hairpin introns. At this rate, matched GT-AG introns would have had 133 such inserts, but they had only the one already noted (Fig. 3b). The inserts indicate that both exons had free ends at once, whereas a spliceosome normally frees only the upstream exon (Figs. 1a, 3a). Free ends could also yield two other products. First, the ligase RTCB can join U6 snRNA to free 5′-hydroxyl ends in vitro [8], so U6 fusions could mark a freed downstream exon. Of 964 U6 fusions in the worm, 68 lay at the first nucleotide after a hairpin intron, compared with about one expected. Second, an intron or exon freed at both ends could be ligated into a circle, the form taken by nonconventional introns in one *Euglena* gene [9]. Reads from 23 of the 74 worms suggested such circles for 261 of 2,079 long non-GT-AG introns, with or without hairpins, but for none of 2,999 mostly stemless GT-AG controls and, in another count, for 4 of 889 GT-AG introns with stems (34 expected). Apparent exon circles occurred at 48 of 344 exons flanked by two hairpin introns, compared with 0 of 255 flanked by one and 1 of 275 flanked by none. In fish-gut RNA containing reads of another worm species (one library), 7 U6 fusions and 3 tRNA-intron inserts marked non-GT-AG introns, compared with 1 mark at GT-AG introns with five times the reads. By the main criteria, which took inserts of any sequence at hairpin introns only and counted each upload separately, the marks numbered 8 compared with 5, still at least an eightfold excess per spliced read. Inserts, fusions and apparent circles thus all fit the ligation of free ends.
 
@@ -44,7 +59,7 @@ Rare inserts of unrelated RNA exactly replace hairpin introns, whose ends are pr
 - **Method** Reads were searched for whole tRNA introns (13 or 18 nucleotides), ITS2 pieces or any short insert (9–34 nucleotides) between exons, and for fusions of the U6 snRNA 3′ end, whose partner RNAs were assigned to nuclear, mitochondrial or (in the fish-gut library) fish transcripts. The negative controls for tRNA-intron inserts were 870 exonic TA sites, the antisense strand and genomic DNA. Expected insert counts came from introns matched for retention and expression. Intron circles were inferred from reads that join an intron’s end to its start, and exon circles were inferred from back-splice junctions at randomly chosen exons. The count of all short inserts and the stop-codon test of tRNA-intron inserts were specified in advance, whereas the stop-codon count of ITS2 inserts, the count of stops completed by the next exon and the count of U6 fusions to mitochondrial RNA were exploratory. The exclusion of inserts from the same gene was exploratory.
 - **Outputs** Counts of inserts and U6 fusions per splice junction and of apparent circles per intron or exon.
 
-### The same poly(A) reads reveal lariats, the signature of a spliceosome, at GT-AG introns but not at hairpin introns, although few were expected there.
+### Block `ev-lariats`: The same poly(A) reads reveal lariats, the signature of a spliceosome, at GT-AG introns but not at hairpin introns, although few were expected there.
 
 A spliceosome releases each intron as a lariat, and reads that cross the lariat’s branch often have a mismatch at the branch point. In *N. agilis*, such mismatched reads occurred at 21 of 5,429 GT-AG introns but at none of 2,705 hairpin introns (Fig. 4). At the GT-AG rate, they would have occurred at 11–19 hairpin introns. However, a stem could hide the branch, and allowing for stems lowered this expectation to only 3–8 introns (Fig. 4). A second trace of the spliceosome, a short fragment from the end of the upstream exon, gave a similar result. This fragment appeared at 6 of 1,709 non-GT-AG introns, compared with 43 expected. Yet this expectation fell to 6–17 introns when it was based on the weakest canonical introns. Hairpin introns also lacked the terminal sequences that the minor spliceosome recognizes. Together, these results weigh against removal by a spliceosome, but only weakly.
 
@@ -59,7 +74,7 @@ Lariats, the branched introns that spliceosomes release, were not detected at *N
 - **Method** Two programs searched introns of at least 60 nucleotides for branch-like reads, which join the interior of an intron to its first nucleotide, and a mismatch at this junction was scored as evidence of a lariat. The hairpin introns were a separately selected, unfiltered set, and background was estimated at control positions. Expected counts were based on GT-AG introns of matched length and read depth. To allow for stems, they were reduced according to the detection rate at stem-forming introns of the control species. The end chemistry of small RNAs was inferred from the library adapter. The cutoffs for branch-like reads and for the stem controls were specified in advance, and the allowance for stems and two scoring rules were exploratory.
 - **Outputs** Branch-like reads, branch-point mismatches and short upstream-exon fragments per intron, and counts of small-RNA reads that begin or end at intron boundaries.
 
-### Spliced reads from two thorny-headed worm species further show that exon skipping, although rare, is more frequent between non-GT-AG introns than between canonical introns.
+### Block `ev-skipping`: Spliced reads from two thorny-headed worm species further show that exon skipping, although rare, is more frequent between non-GT-AG introns than between canonical introns.
 
 In a small share of *N. agilis* reads, the outer splice sites of two neighboring introns were joined, so that the exon between them was skipped. Over all 74 worms, skipping reads made up 1.26% of spliced reads at non-GT-AG pairs, compared with 0.07% at canonical pairs and 0.003% at mixed pairs (one non-GT-AG and one canonical intron). Across 62 tested worms, such reads occurred at 697 of 780 pairs of non-GT-AG introns. Had these introns behaved like matched canonical introns, only 63–91 pairs would have shown skipping (Fig. 5). The excess recurred in a second thorny-headed worm, *Heterosentis*, whose RNA was sequenced by another laboratory [10]: 107 of 318 non-GT-AG pairs showed skipping (59 on two or more distinct reads), compared with 5 predicted. By contrast, the excess was not found in the tunicate *Fritillaria*, which removes its non-GT-AG introns with a spliceosome [11][12]. Nor was it found in a tunicate presumed to do the same, *Oikopleura dioica* (7 of 566 pairs, compared with 8 predicted; Fig. 5). Among the introns compared, excess skipping therefore sets the worms’ non-GT-AG introns apart from those attributed to a spliceosome.
 
@@ -74,12 +89,14 @@ Exon skipping between non-GT-AG introns, although rare, exceeds predictions in t
 - **Method** Two introns were counted as a pair if they were neighbors on one strand, separated by an exon of 8–1,000 nucleotides. Predicted counts came from the share of canonical pairs with skipping reads, after matching by read depth alone (91 pairs) or also by exon length and reading frame (63 pairs). The tunicates were compared using one aligner. Pairs were defined in an exploratory analysis of 12 worms, and the test in the other 62 was specified in advance.
 - **Outputs** Exon-skipping and spliced reads per intron pair, and observed and predicted numbers of pairs with skipping for each pair class and species.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a parasitic worm removes some hairpin introns by cleavage and ligation, without the spliceosome…*
 
 1. **Does a transposon’s preferred insertion site double as an RNA cleavage site, creating ready-made introns?** Whether a transposon breaks a gene or becomes an intron may depend on the few bases it targets. Insertion usually duplicates these bases, and certain transposons in two algae take one splice site from the duplication [13]. Many of the worm’s hairpins derive from Buster-type hAT transposons, whose active insect members have their own target preference [14], so one motif may flank both hairpin ends. Cleavage and ligation there could restore the mRNA exactly and explain why this family yielded so many introns.
 2. **Can cleavage and ligation make one mRNA from a worm gene broken inside a hairpin intron?** Introns removed by cleavage and ligation could free a protein-coding gene from having to stay in one piece. Transfer RNA splicing, which also cuts and ligates, builds some tRNAs from separate transcripts [15] in the archaeon *Caldivirga maquilingensis* and can join two engineered mRNAs [16] in budding yeast. Rare reads show the worm’s exons joined to other RNAs, so the worm’s ligase may also link two transcripts held together by hairpin arms. Such splicing might show that transposon remnants let genes survive rearrangement or exchange exons.
+
+### Block `refs`
 
 1. Jurkin et al. 2014, The EMBO Journal. “The mammalian tRNA ligase complex mediates splicing of XBP1 mRNA and controls antibody secretion in plasma cells.” Showed that RTCB with its cofactor archease ligated IRE1-cleaved *XBP1* mRNA exon halves in unconventional cytoplasmic splicing, and RTCB-deficient mouse plasma cells lacked XBP1s and secreted fewer antibodies. [Link](https://doi.org/10.15252/embj.201490332)
 2. Abebrese et al. 2017, PLoS ONE. “Identification of human short introns.” RNA-Seq of ten human cell lines identified about 3,000 short introns, enriched for IRE1 sites; non-canonical ones were proposed to be excised by non-spliceosomal enzymes. [Link](https://doi.org/10.1371/journal.pone.0175393)
@@ -98,7 +115,7 @@ Exon skipping between non-GT-AG introns, although rare, exceeds predictions in t
 15. Fujishima et al. 2009, Proceedings of the National Academy of Sciences. “Tri-split tRNA is a transfer RNA made from 3 transcripts that provides insight into the evolution of fragmented tRNAs in archaea.” In the archaeon *Caldivirga maquilingensis*, separately transcribed tRNA fragments were spliced together, and their intervening sequences closely matched tRNA introns at the same positions in related species. [Link](https://doi.org/10.1073/pnas.0808246106)
 16. Segni et al. 2008, Proceedings of the National Academy of Sciences. “Cis- and trans-splicing of mRNAs mediated by tRNA sequences in eukaryotic cells.” In *Saccharomyces cerevisiae*, two pre-mRNAs, each fused to one half of a pre-tRNA, were spliced together at the predicted tRNA sites, producing a chimeric mRNA. [Link](https://doi.org/10.1073/pnas.0800420105)
 
-### Poly(A) RNA reads
+### Block `dat1`: Poly(A) RNA reads
 
 Poly(A) RNA-seq of 74 wild-caught *Neoechinorhynchus agilis*, one worm per run
 
@@ -177,13 +194,13 @@ Poly(A) RNA-seq of 74 wild-caught *Neoechinorhynchus agilis*, one worm per run
 - [SRR32341124](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32341124)
 - [SRR32341100](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32341100)
 
-### Genome assembly
+### Block `dat2`: Genome assembly
 
 Deposited 46-Mb genome assembly of *Neoechinorhynchus agilis*
 
 - [GCA_051530055.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051530055.1/)
 
-### Genomic DNA reads
+### Block `dat3`: Genomic DNA reads
 
 Genomic DNA sequencing of *Neoechinorhynchus agilis*
 
@@ -191,13 +208,13 @@ Genomic DNA sequencing of *Neoechinorhynchus agilis*
 - [SRR32677535](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32677535)
 - [SRR32648367](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32648367)
 
-### Small RNA reads
+### Block `dat4`: Small RNA reads
 
 Pooled small-RNA library of *Neoechinorhynchus agilis*
 
 - [SRR29530064](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29530064)
 
-### Heterosentis RNA reads
+### Block `dat5`: Heterosentis RNA reads
 
 Transcriptome of a second acanthocephalan, filed as *Heterosentis pseudobagri*
 

@@ -1,20 +1,34 @@
-# CC-198: Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases
+# Original Conjecture CC-198 — Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases
 
-- Official URL: https://conjectures.claude.com/genome-gazing/198
-- Catalog version: 1 (2026-12-17T16:20:57Z)
-- Official content_sha256: 51396eecb4654665d49334dee2586e2a72618cf6337b3db3ded9b2d64297d50a
+- **Official URL**: https://conjectures.claude.com/c/198
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:57Z
+- **Content SHA-256**: `51396eecb4654665d49334dee2586e2a72618cf6337b3db3ded9b2d64297d50a`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 39132 bytes | SHA-256 `15abd22254d3ae3796916e74a0769b3b64a960b240ff9c1138c93635ae494a8a` | https://conjectures.claude.com/data/c/198/v1/files/15abd22254d3ae3796916e74a0769b3b64a960b240ff9c1138c93635ae494a8a-39132/share.png
+- `figures/ev-scars-chart.svg` | HTTP 200 | 31649 bytes | SHA-256 `17ac237820b18328c079c0c7e98f46faf22f1d75ee2e905cc7ad838fa9993d9c` | https://conjectures.claude.com/data/c/198/v1/files/17ac237820b18328c079c0c7e98f46faf22f1d75ee2e905cc7ad838fa9993d9c-31649/figures/ev-scars-chart.svg
+- `figures/ev-tails-chart.svg` | HTTP 200 | 32801 bytes | SHA-256 `3ea36a4ffa7083540323beb22d3607eeb7f00b487faceca8f9ac011df26c0c8d` | https://conjectures.claude.com/data/c/198/v1/files/3ea36a4ffa7083540323beb22d3607eeb7f00b487faceca8f9ac011df26c0c8d-32801/figures/ev-tails-chart.svg
+- `figures/ev-fold-chart.svg` | HTTP 200 | 323067 bytes | SHA-256 `b11f0f844acdc5a37df80626ae08f9433899ee8c7326eccacce4b2da3eea744f` | https://conjectures.claude.com/data/c/198/v1/files/b11f0f844acdc5a37df80626ae08f9433899ee8c7326eccacce4b2da3eea744f-323067/figures/ev-fold-chart.svg
+- `figure.svg` | HTTP 200 | 197348 bytes | SHA-256 `ff3c04828395bbdfc22335f0abad119d79e590592ed7641219c6ecf3bda9c187` | https://conjectures.claude.com/data/c/198/v1/files/ff3c04828395bbdfc22335f0abad119d79e590592ed7641219c6ecf3bda9c187-197348/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Meiotic recombination begins at hot spots, which in most mammals are selected by one protein, PRDM9, and cut by another, Spo11. In the fungus *Neurospora*, three *rec* genes, previously likened to PRDM9, control particular hot spots by an unknown mechanism. If the conjecture is correct, the products of one of these genes and of candidates for the other two would resemble homing endonucleases, which spread selfish genes by recognizing and cutting specific DNA sequences, so a single protein could both select and cut a hot spot. Relatives of selfish genes would thus help determine where chromosomes recombine.
 
+### Block `sum`
+
 Programmed recombination does not always begin with Spo11. In yeast, a domesticated homing endonuclease starts mating-type switching [1], and in *Neurospora crassa*, a locus controlled by *rec-2* [2] still recombines without Spo11 [3]. The three *rec* genes were once proposed to protect hot spots from an endonuclease [4], but active *rec-2* instead raises recombination [2], and the *rec* genes have been suggested to initiate recombination themselves [5]. Genome reads of seven laboratory stocks now reveal just two complete homologs of *rec-2* that, like it, are absent from the reference strain. Their positions, in introns within the map intervals of *rec-1* and *rec-3*, make them candidates for these genes (Fig. 1a). REC-2 and both candidate proteins retain most catalytic residues of the GIY-YIG homing endonuclease I-TevI (Fig. 1c). Moreover, AlphaFold models of 14 other homologs have a median structural similarity (TM-score) of 0.76 to this enzyme but score 0.26–0.48 against unrelated folds (Fig. 1b). REC-2 and the two candidates may thus form one family with the fold of GIY-YIG homing endonucleases.
+
+### Block `fig`
 
 ![The phage homing endonuclease I-TevI cuts DNA to spread its gene, and the protein of Neurospora rec-2 or of either candidate gene is drawn dashed in the same shape on a meiotic recombination hot spot, above bars showing that predicted structures score about 0.76 against I-TevI and under 0.5 against controls, and an alignment in which four or five of five catalytic residues match, with one predicted structure superposed on a solved one.](figure.svg)
 
 *Neurospora* REC-2 and two candidate recombination regulators may fold like the GIY-YIG homing endonuclease I-TevI. Dashes mark proposals or predictions. (a) I-TevI spreads copies of its selfish gene by cutting a specific DNA site selected by its tail. Fungal REC-2 and the candidates, homologs encoded in introns within the *rec-1* and *rec-3* map intervals, may each similarly select and cut meiotic recombination hot spots, although both activities are untested. (b) Bars show structural similarity (TM-score), with values above 0.5 indicating a shared fold. Pale segments mark ranges. ESMFold2 models of the three proteins’ predicted nuclease domains score 0.75–0.77 against I-TevI but a median of 0.34 against 150 random proteins of similar length (control). AlphaFold models of 14 other REC-2 homologs score a median of 0.76 against I-TevI but 0.26–0.48 against five unrelated folds (control). One example of these 14 (orange, AlphaFold DB A0A072PFY4) is superposed on I-TevI (gray, PDB 1MK0, E75A mutant), with a TM-score of 0.77 normalized by the solved structure’s length. (c) Filled boxes mark matches to I-TevI’s five catalytic residues, of which the *rec-1* candidate retains all and the other two proteins retain four.
 
-### Genome reads of *N. crassa* stocks reveal two *rec-2* homologs in the map intervals of *rec-1* and *rec-3*, making them candidates for these genes.
+### Block `ev-intervals`: Genome reads of *N. crassa* stocks reveal two *rec-2* homologs in the map intervals of *rec-1* and *rec-3*, making them candidates for these genes.
 
 Because the reference strain [6] is inferred to lack all three active *rec* genes [2], homologs of *rec-2* were sought in DNA absent from its genome. Across seven laboratory stocks, this nonreference DNA contained *rec-2* itself and only two homologs with a complete predicted nuclease domain (at least one other of the 28 stocks examined, Mauriceville, carries a further homolog outside both intervals). One lies in an intron, absent from the reference, of the aconitase gene NCU04280, within the 216-kb interval to which *rec-1* maps. The other lies in an intron of the pyruvate carboxylase gene NCU02505, within the 1.27-Mb interval for *rec-3*. If two genes were placed at random, one would fall in each interval only about 0.03% of the time. Widening the search to 149 wild *N. crassa* genomes revealed complete nonreference genes of this family at eight loci: *rec-2* itself, the two candidates, and five others. Even so, the two candidates remained the only such homologs in the *rec-1* and *rec-3* intervals, and with all eight loci counted, the probability of a chance match was 0.8% (for the *rec-3* interval alone, 3% for one gene and 20% for any of seven). In addition, genetic crosses predict which parental strains should carry active *rec-1* or *rec-3*, and the corresponding candidate was present in stocks of these strains. The *rec-1* candidate is almost certainly the 4.7-kb *rec-2*-like insertion that an earlier report named, without a position, as one of three candidates [7], so that report has priority and is not an independent confirmation.
 
@@ -25,7 +39,7 @@ Because the reference strain [6] is inferred to lack all three active *rec* gene
 - **Method** Contigs from each stock were aligned to OR74A with minimap2, and unmatched regions longer than 150 nucleotides were counted as nonreference DNA. Homologs were detected with 5,072 eight-residue peptides from 216 complete copies of the predicted nuclease domain and were confirmed with its sequence profile. Insertion junctions were counted in raw reads as exact 16-nucleotide extensions. The probability of a chance match was calculated for 2, 5, or 20 uniformly placed genes, with the two intervals covering 0.53% and 3.1% of the 41-Mb genome. For the eight loci in wild genomes, the same calculation was used (intervals of these lengths placed at random gave 1.1%). The published *rec-3* interval [9], which already contains the candidate, was widened to run from *un-16* to *arg-3* after the candidate’s position was known.
 - **Outputs** The search gave the position and host gene of each candidate, its presence or absence in each stock, and the probability of a chance match for the pair.
 
-### Most AlphaFold models of 14 REC-2 homologs resemble the GIY-YIG homing endonuclease I-TevI, whose catalytic residues are largely conserved in REC-2 and both candidates.
+### Block `ev-fold`: Most AlphaFold models of 14 REC-2 homologs resemble the GIY-YIG homing endonuclease I-TevI, whose catalytic residues are largely conserved in REC-2 and both candidates.
 
 REC-2 and both candidate proteins consist of a shared domain and a tail, which contains C2H2 zinc fingers in the candidates but eight 15-residue helices in REC-2. Because AlphaFold DB does not include these three proteins, the fold of the shared domain was assessed from models of 14 other homologs, two of which UniProt already names GIY-YIG domain-containing proteins. Each model was compared with the catalytic domain of the phage enzyme I-TevI, the prototype of GIY-YIG homing endonucleases [10] (Fig. 2a). The models had a median TM-score of 0.76 against I-TevI but scored 0.26–0.48 against five unrelated folds and a median of 0.63 against the repair nuclease UvrC, the closest of four other GIY-YIG domains. Most of the models were closer to I-TevI than were four experimentally solved GIY-YIG domains, which scored 0.47–0.61. The similarity extends to the active site, as the sequences of REC-2 and both candidates retain four of the five catalytic residues of I-TevI (Tyr6, Tyr17, Arg27, and Glu75). The *rec-1* candidate also retains the fifth, Asn90, where the other two proteins have cysteine (Fig. 2c). Together, the predicted fold and conserved residues suggest that this protein family has a GIY-YIG nuclease domain, which in *Neurospora* is joined to a tail proposed to act like the DNA-binding domain of I-TevI [11] (Figs. 1a, 2b).
 
@@ -40,7 +54,7 @@ Most AlphaFold models of 14 REC-2 homologs resemble the GIY-YIG endonuclease I-T
 - **Method** TM-align (tmtools) was used to superpose Cα traces. The TM-score threshold for a shared fold (0.5, with unrelated folds below 0.4) was specified in advance. A 190-column sequence profile of the shared domain was built from three seed domains with phmmer and refined in five rounds of jackhmmer (pyhmmer). Catalytic positions were located by superposing the homologs on I-TevI and were mapped to REC-2 and the candidates through this profile. The level of glycine conservation that would indicate a dispensable nuclease was specified in advance and was reached among the 186 homologs, whereas the three other sets were counted post hoc.
 - **Outputs** The comparisons gave the TM-score of each model against I-TevI and, for REC-2 and each candidate, the conserved catalytic residues and type of tail.
 
-### Allele sequences show that in both candidates the proposed DNA-binding tail varies more than the predicted nuclease domain.
+### Block `ev-tails`: Allele sequences show that in both candidates the proposed DNA-binding tail varies more than the predicted nuclease domain.
 
 The nuclease domain and zinc-finger tail of each candidate were compared across alleles from genome assemblies and laboratory stocks. The comparison used 6 distinct sequences of the *rec-3* candidate and 12 of the *rec-1* candidate, the latter from four species. In the *rec-3* candidate, the ratio of nonsynonymous to synonymous polymorphism (pN/pS) was 0.49 in the tail but only 0.10 in the nuclease domain (Fig. 3a). The *rec-1* candidate showed a similar contrast, with a ratio of 1.37 in the tail and 0.42 in the nuclease domain. Variation was also uneven within the zinc fingers of the *rec-3* candidate: in a separate analysis of 29 alleles, amino acid diversity was greatest at the positions predicted to contact DNA (permutation test, *P* = 0.0001). These positions had 1.35 alternative amino acids per site, compared with 0.67 at adjacent positions and 0.31 elsewhere in the fingers (Fig. 3b). Overall, the nuclease domain of each candidate is more constrained than its tail, which is proposed to choose the DNA targets.
 
@@ -55,7 +69,7 @@ In both *Neurospora* candidate recombination regulators, the proposed DNA-bindin
 - **Method** After codon alignment of distinct sequences with parasail, a custom program pooled Nei–Gojobori estimates of nonsynonymous and synonymous differences per site over the pairs that had at least one difference of each kind. The 190 residues around the Tyr-x-Gly motif were counted as the nuclease domain, and the remainder was counted as the tail. Links to hot spots were sought at published target loci, which for *rec-3* are *am-1* and *his-2* [9][12]. The test of constraint on the nuclease domain in wild isolates was exploratory.
 - **Outputs** The analysis gave separate pN/pS values for the nuclease domain and the tail of each candidate.
 
-### Genome reads of wild *Neurospora* isolates show possible traces of DNA cutting by a homolog of the *rec-1* candidate during ordinary homing.
+### Block `ev-scars`: Genome reads of wild *Neurospora* isolates show possible traces of DNA cutting by a homolog of the *rec-1* candidate during ordinary homing.
 
 A homolog of the *rec-1* candidate occurs in relatives of *N. crassa*, where its insertion site was examined for traces of DNA cutting in 55 wild isolates (*Neurospora* sp. CHS-2018a, b, and c). The ancestral 33-nucleotide sequence at this site was altered in every isolate (Fig. 4a), whereas it was intact in all 49 isolates of two control species that lack the gene (*N. tetraspora* and *N. cerealis*). The alterations included substitutions, apparent deletions, telomere-repeat inserts, and insertion of the intron that hosts the gene. Of 18 isolates that clearly carry this intron (a 19th is uncertain), only 2 were found to have the core sequence of the nuclease. Other alterations involved the flanking exon, a recoded version of which accompanies the gene. Ten isolates had this recoded exon without the gene, and five more had just a short tract of the recoded sequence, from 6 to about 38 nucleotides long (Fig. 4a). These short tracts are consistent with the cutting and repair that occur during homing, when gene conversion copies flanking DNA from a chromosome that carries the gene (Fig. 4b).
 
@@ -70,12 +84,14 @@ Wild *Neurospora* isolates show possible traces of DNA cutting by a *rec-1* cand
 - **Method** Reads from each isolate were compared with the ancestral 33-nucleotide sequence to classify the insertion site, and one allele was scored per isolate. The two control species served as outgroups. In nine other genera, noncarrier chromosomes were searched for carrier-type tracts at 23 insertion sites of homologs.
 - **Outputs** The analysis gave the state of the insertion site in each isolate and the number of copying events among noncarrier chromosomes outside *Neurospora*.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Neurospora REC-2 and two candidate recombination regulators fold like GIY-YIG homing endonucleases…*
 
 1. **Do hot spots controlled by *rec-1* and *rec-3* resemble the sites where their candidates are inserted?** Some recombination hot spots may be side effects of selfish genes rather than adaptations. Because *Neurospora crassa* silences unpaired genes during meiosis [13], a candidate *rec* gene would act mainly when it already fills its insertion site on both chromosomes. Its protein might instead start recombination at sequences similar to that site, since one homing endonuclease can cut off-target sites in the human genome [14] and another can initiate meiotic crossovers in budding yeast [15]. Such resemblance could explain each candidate’s choice of hot spots and predict undiscovered ones.
 2. **Have *rec*-like genes spread nuclear introns that remain after the genes themselves are lost?** Introns interrupt most eukaryotic genes, yet how new ones spread is only partly understood. Transposons created many introns in two algae [16], but homing could also contribute, since a yeast mitochondrial nuclease gene appears to spread with its self-splicing intron and then degenerate [17]. The *rec-1* candidate occupies an optional nuclear intron, and in related species, a homolog’s intron usually lacks a detectable nuclease core, perhaps through similar decay. An answer might identify some ordinary fungal introns as remnants of homing elements.
+
+### Block `refs`
 
 1. Coughlan et al. 2020, eLife. “The yeast mating-type switching endonuclease HO is a domesticated member of an unorthodox homing genetic element family.” HO, which starts mating-type switching in yeast, was shown to be a domesticated member of the WHO family of homing elements. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282813/)
 2. Yeadon et al. 2024, Genetics. “Recombination hotspots in *Neurospora crassa* controlled by idiomorphic sequences and meiotic silencing.” The *rec-2* alleles proved to be idiomorphs, with dominance at all three *rec* genes due to meiotic silencing, and the predicted REC-2 sequence suggested a recombination mechanism unlike any known. [Link](https://doi.org/10.1093/genetics/iyad213)
@@ -95,7 +111,7 @@ Wild *Neurospora* isolates show possible traces of DNA cutting by a *rec-1* cand
 16. Huff et al. 2016, Nature. “Mechanism for DNA transposons to generate introns on genomic scales.” Short DNA transposons independently generated hundreds to thousands of introns in the algae *Micromonas pusilla* and *Aureococcus anophagefferens*. [Link](https://doi.org/10.1038/nature20110)
 17. Goddard and Burt 1999, Proceedings of the National Academy of Sciences. “Recurrent invasion and extinction of a selfish gene.” A survey of 20 yeast species for a homing endonuclease gene and its group I intron supported a cycle of invasion, degeneration, loss, and reinvasion. [Link](https://doi.org/10.1073/pnas.96.24.13880)
 
-### AlphaFold DB models
+### Block `dat1`: AlphaFold DB models
 
 Predicted structures of 14 fungal homologs of REC-2
 
@@ -114,7 +130,7 @@ Predicted structures of 14 fungal homologs of REC-2
 - [A0A7U2I2J0](https://www.uniprot.org/uniprotkb/A0A7U2I2J0)
 - [A0A1V8TNW7](https://www.uniprot.org/uniprotkb/A0A1V8TNW7)
 
-### Protein Data Bank structures
+### Block `dat2`: Protein Data Bank structures
 
 I-TevI and other GIY-YIG nuclease domains, plus unrelated folds as controls
 
@@ -129,14 +145,14 @@ I-TevI and other GIY-YIG nuclease domains, plus unrelated folds as controls
 - [1POH](https://www.rcsb.org/structure/1POH)
 - [1RIS](https://www.rcsb.org/structure/1RIS)
 
-### Neurospora genome assemblies
+### Block `dat3`: Neurospora genome assemblies
 
 *N. crassa* OR74A reference and an assembly carrying the *rec-3* candidate
 
 - [GCF_000182925.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182925.2/)
 - [GCA_000786625.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000786625.1/)
 
-### Laboratory stock reads
+### Block `dat4`: Laboratory stock reads
 
 Genome reads of *N. crassa* Emerson, TM429, Lindegren, Mauriceville, and other stocks
 
@@ -147,19 +163,19 @@ Genome reads of *N. crassa* Emerson, TM429, Lindegren, Mauriceville, and other s
 - [SRR31100579](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31100579)
 - [SRR1587466](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1587466)
 
-### Wild isolate reads
+### Block `dat5`: Wild isolate reads
 
 Genome reads of wild isolates of *Neurospora* species related to *N. crassa*
 
 - [PRJNA487060](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA487060)
 
-### Published rec-2 sequence
+### Block `dat6`: Published rec-2 sequence
 
 Coding sequence and protein of cloned *rec-2*
 
 - [OP763471](https://www.ncbi.nlm.nih.gov/nuccore/OP763471)
 - [WGW06475.1](https://www.ncbi.nlm.nih.gov/protein/WGW06475.1)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

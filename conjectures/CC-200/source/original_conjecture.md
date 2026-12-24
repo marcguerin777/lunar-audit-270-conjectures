@@ -1,20 +1,32 @@
-# CC-200: Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin
+# Original Conjecture CC-200 — Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin
 
-- Official URL: https://conjectures.claude.com/genome-gazing/200
-- Catalog version: 1 (2026-12-17T16:20:58Z)
-- Official content_sha256: 635c8cba3edfa685d1db11b205c9844f36d45af497d20fb1b84fd9799e20b2d0
+- **Official URL**: https://conjectures.claude.com/c/200
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:58Z
+- **Content SHA-256**: `635c8cba3edfa685d1db11b205c9844f36d45af497d20fb1b84fd9799e20b2d0`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 77542 bytes | SHA-256 `18556aa24678045826741f6b3ddd780a61aaf08acdcfdf19160bf1438124fb99` | https://conjectures.claude.com/data/c/200/v1/files/18556aa24678045826741f6b3ddd780a61aaf08acdcfdf19160bf1438124fb99-77542/figure.svg
+- `share.png` | HTTP 200 | 46791 bytes | SHA-256 `36d5406e72ec6210352e3f1a1069a0cd47fe459709e1d5ed7e0793029ad454cb` | https://conjectures.claude.com/data/c/200/v1/files/36d5406e72ec6210352e3f1a1069a0cd47fe459709e1d5ed7e0793029ad454cb-46791/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 31607 bytes | SHA-256 `b5828d926673f14d9a87e88c4a75679e7b586b3cdc64009c2869d4c28b11a87a` | https://conjectures.claude.com/data/c/200/v1/files/b5828d926673f14d9a87e88c4a75679e7b586b3cdc64009c2869d4c28b11a87a-31607/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A transfer RNA (tRNA) normally has one anticodon hairpin, which reads a codon and often also tells a synthetase which amino acid to attach. Some viral tRNA genes, however, have an alternative isoleucine anticodon and carry the sequence of the usual one on a second hairpin. If the conjecture is correct, selection would preserve this sequence, which the host’s synthetase could recognize as a cue to attach isoleucine. Such recognition would let a tRNA change its anticodon yet keep its amino acid.
 
+### Block `sum`
+
 A tRNA with a UAU anticodon can read the isoleucine codon AUA, but some isoleucyl-tRNA synthetases charge it poorly [1]. UAU tRNAs with a long variable region [2][3] or possible five-stem structures [4] are already known. In other tRNAs, features outside the anticodon can direct charging [2][4][5][6], and an artificial anticodon-like hairpin modestly enhanced charging by an engineered synthetase [7]. Scans of genomes and metagenomes have now uncovered natural UAU tRNA genes with an extra hairpin whose loop carries GAU, the usual isoleucine anticodon. These genes occur in viruses and in nearly all examined species of *Actinomyces*, bacteria that appear to lack the standard means of reading AUA. In metagenomes, 503 of 542 UAU genes with the hairpin have the GAU triplet, whereas genes with other anticodons rarely do. Moreover, between related viral UAU genes with the hairpin in the same position, the triplet changed only 0.17 times as often as other loop positions. Selection may thus conserve GAU in these viral tRNAs, where the host’s isoleucyl-tRNA synthetase is proposed to recognize it and attach isoleucine (Fig. 1a).
+
+### Block `fig`
 
 ![The usual isoleucine tRNA, whose GAU anticodon is held by a synthetase, stands beside a viral tRNA with a UAU anticodon and GAU on an extra hairpin, which a dashed host synthetase may recognize to attach isoleucine, above bars showing that most extra hairpins in UAU genes carry GAU and that this triplet changes less often than the rest of its loop.](figure.svg)
 
 Some viral tRNA genes carry a second isoleucine anticodon sequence, GAU, that may be conserved by selection. (a) Isoleucyl-tRNA synthetase recognizes the usual tRNA’s GAU anticodon and attaches isoleucine. The viral tRNA’s anticodon is UAU, which may read the isoleucine codon AUA, but the host synthetase may recognize GAU on a predicted extra hairpin and attach isoleucine. Dashed lines mark proposed steps. (b) Among metagenome tRNA genes with the extra hairpin, its loop carries GAU in 503 of 542 genes with a UAU anticodon, versus 18 of 886 control genes with other anticodons. (c) In 879 pairs of related viral UAU genes with identically placed hairpins, 88 of 2,637 positions changed in the GAU triplet, versus 694 of 3,516 in the rest of the loop (control). Triplet positions thus changed 0.17 times as often as control positions, although this ratio rises to 0.46 when pairs with differently placed hairpins are included.
 
-### In public virus DNA, some tRNA genes with a UAU anticodon carry an extra hairpin whose GAU triplet appears to be conserved.
+### Block `ev-census`: In public virus DNA, some tRNA genes with a UAU anticodon carry an extra hairpin whose GAU triplet appears to be conserved.
 
 Virus DNA in IMG/VR [8] and INPHARED was scanned for tRNA genes with an extra hairpin between the anticodon and T arms. Although the scan ignored the sequence of the hairpin’s loop, most such genes with a UAU anticodon had GAU, the usual isoleucine anticodon, at the loop’s center. This combination occurred in 1,934 distinct sequences, largely from one tRNA family (Fig. 2a). In a test set from a larger metagenome collection that includes the virus data, 503 of 542 UAU genes with the hairpin had GAU, compared with 18 of 886 control genes with other anticodons (Fig. 1b). The sequences flanking this triplet were able to pair into a stem far more often than flanks swapped between genes. The paired positions also covaried more strongly than any others tested, which supports a conserved hairpin. Moreover, in tRNA sequenced from seawater [9], a UAU family from unidentified hosts retained this hairpin in all 38 molecules that spanned its site. Between related viral UAU genes, the triplet itself changed only 0.22 times as often as other loop positions (*P* = 2.1 × 10⁻⁹⁶; Fig. 2b). A second analysis broadly agreed, and a third analysis, limited to gene pairs with the hairpin in the same position, gave 0.17 (*P* = 2 × 10⁻⁹³; Fig. 1c). Such slow change is expected if the triplet is under selection.
 
@@ -29,7 +41,7 @@ Some viral tRNA genes with a UAU anticodon carry an extra hairpin whose GAU trip
 - **Method** A custom program scanned virus DNA for anticodon arms followed by an extra hairpin, each with a seven-nucleotide loop closed by at least four of five base pairs. The score cutoff (45) was exploratory. To assess conservation, changes at the triplet and other loop positions were compared in nearest-neighbor gene pairs with 60–97% identity outside both hairpins (Fisher’s exact test). The third analysis used 2,058 distinct viral genes from a second scan and 424 distinct cellular genes from the genomes of 199,073 species, and paired only genes with equal spacer lengths on both sides of the extra hairpin. Its 879 viral pairs differed at 88 of 2,637 triplet positions and 694 of 3,516 others, and its 157 cellular pairs at 34 of 471 and 145 of 628 (p = 3 × 10⁻¹³). In the metagenome collection, genes found by a separate search were tested for flank pairing, A37, and covariation (ranked across 105 pairs of positions), and genes that this search missed were tested for triplet recurrence. CRISPR spacers linked phages to hosts. The conservation, recurrence, and A37 tests were preset, without a conservation threshold for cellular UAU genes. The equal-spacer condition was exploratory, set with the first counts known, and was defined without regard to loop sequences.
 - **Outputs** The analysis gave counts of distinct sequences for each anticodon and triplet, covariation for each pair of positions and a conservation ratio for each anticodon.
 
-### Genomes of nearly all *Actinomyces* species examined encode a similar tRNA, and all appear to lack *tilS*, which most bacteria use to read AUA codons.
+### Block `ev-actinomyces`: Genomes of nearly all *Actinomyces* species examined encode a similar tRNA, and all appear to lack *tilS*, which most bacteria use to read AUA codons.
 
 Beyond viruses, a genome survey found UAU genes with the GAU hairpin in 407 of 199,073 prokaryotic species, and 56 of the 57 *Actinomyces* species scanned encode a UAU tRNA with an extra hairpin. Most bacteria read the isoleucine codon AUA with tRNA-Ile2, which the enzyme TilS modifies for this purpose. A separate search did not detect the gene for this enzyme, *tilS*, in any of 58 *Actinomyces* species but found it in 64 of 66 closely related species. *Actinomyces* nevertheless uses AUA, about half as often as its relatives do, and a UAU anticodon can read this codon without modification [1][10]. At least one species, *A. graevenitzii*, expresses its UAU gene, as shown by tRNA sequencing of human tongue samples [11], in which all 128 molecules that spanned the hairpin’s site retained the hairpin. Like mature tRNAs, the full-length molecules also ended in CCA, which the gene almost never encodes. Together, these results make the UAU tRNA the candidate AUA reader in *Actinomyces*.
 
@@ -40,7 +52,7 @@ Beyond viruses, a genome survey found UAU genes with the GAU hairpin in 407 of 1
 - **Method** A custom program identified tRNA-Ile genes by their cloverleaf structure. For the *tilS* survey, *Actinomyces* was defined as in GTDB, that is, without *tilS*-bearing *A. mediterranea* and its relatives. Separately, 20 *Actinomyces* RefSeq assemblies and 46 relatives were checked for annotated *tilS* and searched in six frames with NCBIfam profile TIGR02432 (post hoc cutoff). From the tongue samples, 143 molecules were selected by their first 22 nucleotides. To test for enrichment, UAU genes with the GAU hairpin were compared with those without an extra hairpin in 1,912 *tilS*-positive genomes, by host family within phyla. This test had a preset minimum odds ratio of 3 and was repeated on new genes from the further genomes. The comparison in phages used inferred hosts.
 - **Outputs** Species were scored for *tilS* and the UAU gene, AUA was counted per 1,000 codons, and UAU genes with and without the hairpin were tallied by host synthetase type.
 
-### Public transposon sequencing shows that one *Xanthomonas hortorum* strain with a UAU tRNA gene tolerates disruption of *tilS*, as expected if this tRNA reads AUA.
+### Block `ev-tnseq`: Public transposon sequencing shows that one *Xanthomonas hortorum* strain with a UAU tRNA gene tolerates disruption of *tilS*, as expected if this tRNA reads AUA.
 
 UAU genes with the extra hairpin also occur in *Xanthomonadaceae* that retain *tilS*. In such bacteria, a UAU tRNA that reads AUA could make both TilS and its substrate, tRNA-Ile2, dispensable. Transposon sequencing (Tn-seq) libraries were therefore compared for three *X. hortorum* strains, one of which carries a UAU gene. This strain tolerated insertions at 12 of 13 sites in *tilS*, whereas its two sister strains had no insertions in this gene. If a second copy of *tilS* explained this tolerance, the strain would still depend on tRNA-Ile2, but unlike its sisters, it also had insertions at 3 of 4 sites in the tRNA-Ile2 gene. These results argue against a second copy as the cause and instead suggest that in this strain the UAU tRNA reads AUA through its anticodon.
 
@@ -51,7 +63,7 @@ UAU genes with the extra hairpin also occur in *Xanthomonadaceae* that retain *t
 - **Method** To compare the strains’ tolerance, 13 sites in *tilS* and 4 sites in the tRNA-Ile2 gene were scored for transposon insertions in each strain.
 - **Outputs** Sites with insertions were counted for each gene and strain.
 
-### Protein alignments at recoded stop codons do not resolve whether the extra hairpin determines which amino acid a viral tRNA inserts.
+### Block `ev-stops`: Protein alignments at recoded stop codons do not resolve whether the extra hairpin determines which amino acid a viral tRNA inserts.
 
 Because both triplets of a UAU tRNA correspond to isoleucine, the hairpin’s effect was instead tested in suppressor tRNAs, which read the stop codons that some phages recode [12]. A reanalysis of a published screen [13] found the extra hairpin in some of the suppressors active in *Escherichia coli* extract. In viruses, a minority of suppressor genes encode this hairpin, often with a glutamine or tryptophan anticodon in place of GAU. As expected if a synthetase recognizes it, this triplet predicted the inserted amino acid (inferred from homologous proteins) in 35 of 37 tRNA families. However, the true anticodon and the rest of the tRNA (its body) nearly always made the same prediction, so their effects could not be separated. Among suppressors whose bodies resemble tryptophan tRNA, two comparisons pointed in opposite directions. At UAG codons, tryptophan was inferred at 12 of 18 sites when the triplet specified tryptophan, but at none of 61 when it specified glutamine. At UGA codons, tryptophan was inferred whether the hairpin was present (12 of 13 families) or absent (20 of 21). The UAG comparison thus favors a role for the hairpin, but these UGA suppressors do not appear to need it.
 
@@ -62,12 +74,14 @@ Because both triplets of a UAU tRNA correspond to isoleucine, the hairpin’s ef
 - **Method** To infer inserted amino acids, six-frame translations were aligned to at least three homologs (MMseqs2, E ≤ 10⁻⁵, 25–95% identity). Masked CAG and UGG codons were positive controls. A family was assigned an amino acid that reached three sites, 40% of sites, and twice the count of the runner-up. The anticodon was taken to predict glutamine at UAG and tryptophan at UGA, and a custom naive Bayes classifier assigned bodies to glutamine, tryptophan, or glycine. Three families whose triplet appeared to override the body were excluded, because similar bodies without the hairpin often gave the same amino acid. The UGA comparison used identical acceptor ends, whereas the UAG comparison set one tryptophan-triplet family (any acceptor end) against three glutamine-triplet families (tryptophan-type end). Decision thresholds and families at 80% body identity were preset, whereas the UAG comparison and the reported finer families (85%) were exploratory.
 - **Outputs** Each family’s inferred amino acid was scored for agreement with the triplet, body, and anticodon.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some viral tRNAs conserve a second isoleucine anticodon for the host’s synthetase to recognize…*
 
 1. **Does the tRNA switch folds, showing GAU to the synthetase and UAU to the ribosome?** A tRNA that alternates between two folds would break the rule that one L shape serves both synthetase and ribosome. To reach the synthetase’s anticodon-binding site, the GAU hairpin might trade places with the UAU hairpin. Refolding is plausible, since a tRNA mimic from brome mosaic virus rearranges to bind a synthetase [14] and since an archaeal modifying enzyme holds tRNA in an alternative fold [15]. An answer could show whether the tRNA refolds after every charging or can decode with either anticodon.
 2. **Does the GAU hairpin let phages switch anticodons to escape a tRNA-cutting host defense?** Unusual viral genes can be the first sign of an undiscovered host defense. Phage T5 makes a variant tRNA that resists an antiphage nuclease [16], but phages typically avoid encoding tRNAs targeted in the anticodon itself [17], which cannot mutate freely. If a nuclease recognized the host’s TilS-modified anticodon for AUA, phages might escape by switching to UAU, with the GAU hairpin preserving charging. Finding such a nuclease could show that conflict with hosts produces new tRNA architectures.
+
+### Block `refs`
 
 1. Taniguchi et al. 2013, Nucleic Acids Research. “Decoding system for the AUA codon by tRNAIle with the UAU anticodon in *Mycoplasma mobile*.” In *tilS*-lacking *Mycoplasma mobile*, an unmodified UAU-anticodon tRNA-Ile2 was charged by a specialized IleRS and read AUA but not AUG on native ribosomes. [Link](https://doi.org/10.1093/nar/gks1344)
 2. Hamashima et al. 2015, PLoS ONE. “Analysis of Genetic Code Ambiguity Arising from Nematode-Specific Misacylated tRNAs.” Leucine-charged, V-arm-containing nematode tRNAs matured and were exported in *C. elegans*, yet proteomics detected no leucine misincorporation at their GGG codons. [Link](https://doi.org/10.1371/journal.pone.0116981)
@@ -87,21 +101,21 @@ Because both triplets of a UAU tRNA correspond to isoleucine, the hairpin’s ef
 16. Burman et al. 2024, Nature. “A virally encoded tRNA neutralizes the PARIS antiviral defence system.” The nuclease of the antiphage system PARIS blocked infection by cleaving host lysine tRNA, and phage T5 restored infection by expressing a variant that was not cleaved. [Link](https://doi.org/10.1038/s41586-024-07874-3)
 17. Berg et al. 2023, eLife. “Phage tRNAs evade tRNA-targeting host defenses through anticodon loop mutations.” Anticodon-loop mutations were predicted to make phage tRNAs insensitive to host nucleases, and phages typically avoided encoding tRNAs that are targeted in the anticodon itself. [Link](https://doi.org/10.7554/elife.85183)
 
-### IMG/VR v4.1
+### Block `dat1`: IMG/VR v4.1
 
 Uncultivated virus genomes scanned for two-hairpin tRNA genes and residues at stop codons
 
-### INPHARED phage genomes
+### Block `dat2`: INPHARED phage genomes
 
 GenBank phage genomes scanned with the same method
 
 - [OL539447.1](https://www.ncbi.nlm.nih.gov/nuccore/OL539447.1)
 
-### UniRef90 and Swiss-Prot
+### Block `dat3`: UniRef90 and Swiss-Prot
 
 Protein homologs (release 2026_03) used to call residues at in-frame stop codons
 
-### Actinomyces RefSeq assemblies
+### Block `dat4`: Actinomyces RefSeq assemblies
 
 *Actinomyces* genomes checked for *tilS* and the long tRNA-Ile gene
 
@@ -126,17 +140,17 @@ Protein homologs (release 2026_03) used to call residues at in-frame stop codons
 - [GCF_900637295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900637295.1/)
 - [GCF_900637165.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900637165.1/)
 
-### Xanthomonas Tn-seq libraries
+### Block `dat5`: Xanthomonas Tn-seq libraries
 
 Public transposon insertion libraries of three *Xanthomonas hortorum* strains and one *X. citri* strain
 
-### tRNA sequencing
+### Block `dat6`: tRNA sequencing
 
 Public tRNA sequencing of seawater and human tongue samples
 
 - [PRJNA1201851](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1201851)
 - [GSE304916](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304916)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

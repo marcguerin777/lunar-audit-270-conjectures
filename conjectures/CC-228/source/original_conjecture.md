@@ -1,20 +1,35 @@
-# CC-228: A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats
+# Original Conjecture CC-228 — A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats
 
-- Official URL: https://conjectures.claude.com/genome-gazing/228
-- Catalog version: 1 (2026-12-17T16:21:12Z)
-- Official content_sha256: 52f785b1ffbac8bf3930d735551d484fc1d01e6e5985efc71b93a7c464aa31e9
+- **Official URL**: https://conjectures.claude.com/c/228
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:12Z
+- **Content SHA-256**: `52f785b1ffbac8bf3930d735551d484fc1d01e6e5985efc71b93a7c464aa31e9`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 29958 bytes | SHA-256 `02f8ac1a44488da1270bd43a89f0ba18e1ba8e68c039c829adf4d33dd9038842` | https://conjectures.claude.com/data/c/228/v1/files/02f8ac1a44488da1270bd43a89f0ba18e1ba8e68c039c829adf4d33dd9038842-29958/share.png
+- `figures/ev-junction-chart.svg` | HTTP 200 | 15617 bytes | SHA-256 `15dc8d94d2cffeae2a2bd8620625e86ace2f618e9f6a3f5d36fbd71f116e7c9a` | https://conjectures.claude.com/data/c/228/v1/files/15dc8d94d2cffeae2a2bd8620625e86ace2f618e9f6a3f5d36fbd71f116e7c9a-15617/figures/ev-junction-chart.svg
+- `figures/ev-codons-chart.svg` | HTTP 200 | 19792 bytes | SHA-256 `55fe77e99c1021ecc459d41de16a8bcd6db6261f1421cb007481db6bad063ea8` | https://conjectures.claude.com/data/c/228/v1/files/55fe77e99c1021ecc459d41de16a8bcd6db6261f1421cb007481db6bad063ea8-19792/figures/ev-codons-chart.svg
+- `figures/ev-background-chart.svg` | HTTP 200 | 15778 bytes | SHA-256 `84679e8c5512a972ace965a969a36ed6d52b1fcf0422244fde9fc8a23402fc21` | https://conjectures.claude.com/data/c/228/v1/files/84679e8c5512a972ace965a969a36ed6d52b1fcf0422244fde9fc8a23402fc21-15778/figures/ev-background-chart.svg
+- `figures/ev-length-chart.svg` | HTTP 200 | 19779 bytes | SHA-256 `b114fb496521c0f5f7a16c8107395f58aba3c154bb0a59774dc56d2124199c70` | https://conjectures.claude.com/data/c/228/v1/files/b114fb496521c0f5f7a16c8107395f58aba3c154bb0a59774dc56d2124199c70-19779/figures/ev-length-chart.svg
+- `figure.svg` | HTTP 200 | 26298 bytes | SHA-256 `c43058ac0e1cbe3a61f7eda305a6b9ed96cbda553037c866a8d0b1d03625e101` | https://conjectures.claude.com/data/c/228/v1/files/c43058ac0e1cbe3a61f7eda305a6b9ed96cbda553037c866a8d0b1d03625e101-26298/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Simple sequence repeats switch or tune bacterial genes by gaining or losing repeat units, changes thought to arise mainly from replication slippage. If the conjecture is correct, a predicted nuclease in some bacteria would bind beside specific repeats, mostly near its own gene, and make them change more often. Because these repeats usually lie in or near genes for sensor proteins, the changes could alter the sensors or their expression. A single protein would thus help determine where a genome varies.
 
+### Block `sum`
+
 Bacteria have highly mutable loci [1] and undergo phase variation [2], which in *Campylobacter jejuni* arises mainly from slippage at repeats [3], but nucleases can also affect repeat length. For example, RNase III is reportedly required for changes in one *Haemophilus* repeat [4], and in yeast, targeted DNA nicks beside long GAA repeats can drive their expansion [5]. Genomes from many bacterial phyla now link simple repeats to a predicted GIY-YIG nuclease with a sigma-54-like DNA-binding domain. The predicted nuclease gene usually lies near an AAG (equivalently, GAA) or AAGC repeat, except in the phylum Campylobacterota. These repeats often vary in length, as similar repeats do elsewhere, but are distinguished by an adjacent “half-site” (TTGC or TTGA) that resembles the −12 half of a sigma-54 promoter (Fig. 1a). This half-site precedes 177 of 181 AAG or AAGC repeats near the gene, compared with 25 of 138 in related genomes lacking the gene (Fig. 1b). The predicted nuclease may thus bind the half-site and, from there, promote length changes in the adjoining repeat (Fig. 1a).
+
+### Block `fig`
 
 ![A typical DNA repeat changes length by slippage, whereas a predicted sigma-54-like nuclease, drawn dashed, may bind a TTGC half-site beside a repeat near its gene and make it change more often, above bars showing the half-site at almost all AAG or AAGC repeats near the gene but few in relatives without it, and such repeats in most genomes with the gene but few without it.](figure.svg)
 
 A predicted bacterial nuclease may promote length changes in DNA repeats near its gene. (a) Typical repeats (left) gain or lose units (yellow boxes, AAG) through replication slippage. Near the gene (right), the nuclease’s sigma-54-like domain may bind a half-site (orange boxes), a TTGC or TTGA sequence resembling half of a sigma-54 promoter. The nuclease would then make the adjoining repeat change length more often (triple arrows), although whether these repeats change faster than others is unresolved. Dashed parts are proposed, and repeats are shortened. (b) A half-site precedes 177 of 181 AAG or AAGC repeats within 5 kb of the gene, compared with 25 of 138 anywhere in control genomes, which are relatives lacking the gene. (c) Of 165 genomes with the gene, 123 have an AAG or AAGC repeat of at least 20 nucleotides near the gene, whereas 107 of 2,057 control genomes have one anywhere.
 
-### Genome sequences around the predicted nuclease gene show that a promoter-like half-site abuts simple repeats far more often than expected by chance.
+### Block `ev-junction`: Genome sequences around the predicted nuclease gene show that a promoter-like half-site abuts simple repeats far more often than expected by chance.
 
 The predicted nuclease gene usually lay within 5 kb of an AAG or AAGC repeat (57 of 66 loci with complete flanks), except in the phylum Campylobacterota (0 of 5 loci). These repeats were mostly in or near genes for sensor proteins, including histidine kinases and chemotaxis receptors. The predicted nuclease itself combines a GIY-YIG domain with a sigma-54-like DNA-binding domain, a fusion not addressed by a study of domain gain in sigma-70 factors [6]. This DNA-binding domain could recognize sequences like those that sigma-54 binds in promoters, namely a GG at −24 and a TTGC at −12. In sigma-54, however, these elements are contacted by different parts of the protein, the C-terminal RpoN domain at −24 and the ELH-HTH at −12 [7]. One such sequence, a −12-like half-site (TTGC or TTGA), abutted a simple repeat near the gene in 231 of 316 groups of close homologs, compared with 26 in shuffled controls (Fig. 2). These half-sites were found in 25 of the 32 phyla surveyed, mainly on the gene’s strand. In a stricter test, with longer repeats and broader groups, half-sites were again enriched over shuffled controls, both alone and with the upstream GG. Moreover, this GG tracked the conservation of two basic residues that contact it in sigma-54 [8]: among 680 nonredundant predicted nucleases with a half-site beside a repeat, the GG occurred at the loci of 92% of those that retain both residues, compared with 25% of the others. The predicted nuclease may therefore bind the sequence beside the repeat.
 
@@ -29,7 +44,7 @@ Promoter-like half-sites (TTGC or TTGA) abut simple repeats near the predicted n
 - **Method** A hidden Markov model identified proteins of 280–700 amino acids, and those with the activator-interacting or polymerase core-binding domain of sigma-54 were excluded. In the exploratory survey (316 groups), proteins were grouped at 85% identity, and custom programs searched up to 8 kb of the gene’s strand for pure repeats of at least 15 nt with units of 2–6 nt. Repeats on the opposite strand were counted separately. The stricter test, which was specified in advance, grouped proteins at 40% identity (MMseqs2), used repeats of at least 20 nt with units of 2–12 nt, and required a site at half or more of a group’s loci. It scored the half-site alone and with the upstream GG (GG-N8-TTG[CA]) on both strands of the gene and of 3 kb downstream, allowed offsets of 3 nt, and used 200 shuffles. AAG and AAGC repeats and their positions were counted in separate scans of GTDB, and sequence contexts were defined by single-linkage clustering of the flanks.
 - **Outputs** Groups with a site were counted for each test and its controls. The strand of each repeat, the phylum of each locus, and the flank homology and sensor proximity of each group were also recorded.
 
-### Genome comparisons show that the half-site precedes almost all AAG and AAGC repeats near the gene, but only a minority where the gene is absent.
+### Block `ev-background`: Genome comparisons show that the half-site precedes almost all AAG and AAGC repeats near the gene, but only a minority where the gene is absent.
 
 To test whether the half-site is a general feature of AAG and AAGC repeats, genomes with the predicted nuclease gene were compared with relatives that lack it. The half-site preceded 177 of 181 such repeats within 5 kb of the gene, but only 25 of 138 in the relatives (Fig. 3). The repeats themselves also accompanied the gene, much as other repeats accompany certain transposase [9][10] and GIY-YIG nuclease genes [11]. Of 165 genomes with the predicted nuclease gene, 123 had an AAG or AAGC repeat near it, whereas only 107 of 2,057 relatives had one anywhere (Fig. 1c). In principle, the combination of half-site and repeat could be a general property of the repeat-bearing sensor genes, but in genomes without the predicted nuclease, only 16 of 4,529 regions around homologs of these sensors had this combination. Finally, if the half-site were part of an ordinary sigma-54 promoter, it would not be expected in genomes without sigma-54 itself. Yet in draft genomes where the sigma-54 gene (*rpoN*) was not found, 21 of 24 loci outside Campylobacterota still had the site, which argues against this possibility. Overall, in the genomes examined, the combination of half-site and repeat was associated with the predicted nuclease locus rather than with the sensor family.
 
@@ -44,7 +59,7 @@ The half-site (TTGC or TTGA) precedes almost all AAG and AAGC repeats near the p
 - **Method** The counts in genomes and in sensor regions used repeats of at least 20 nt. Sensor genes were defined as Prodigal open reading frames with a Pfam signaling domain (such as PAS, GAF, GGDEF, EAL, or HisKA), and their homologs were identified with DIAMOND blastx (30% identity over at least 60% of their length). Each region extended 1.5 kb to either side of a homolog, and both of its strands were scored.
 - **Outputs** Half-sites were counted per repeat and per sensor region, in genomes with and without the gene. Genome-wide motif counts were compared with chance expectation.
 
-### Codon usage and noncoding repeats suggest that the half-site is a signal in the DNA and not merely a by-product of sensor protein conservation.
+### Block `ev-codons`: Codon usage and noncoding repeats suggest that the half-site is a signal in the DNA and not merely a by-product of sensor protein conservation.
 
 Within sensor genes, the AAG repeats are read as GAA codons and encode runs of glutamate that begin in the amino acid motif G-x-x-[LIVF]-A-E-E. The codon before the alanine supplies the TT of the half-site and the alanine codon supplies the GC, so conservation of the sensor protein alone could produce the site. To test this possibility, synonymous codons were permuted within each repeat-bearing gene, which changes the DNA but preserves the protein and its codon usage. Permutation removed most of the sites, lowering the mean share of coding repeats with a half-site from 0.83 to 0.33. Moreover, the codon before the alanine ended in the required TT at all 521 glutamate runs examined, whereas only 29% of codons for the same amino acids had this ending elsewhere in these genes (Fig. 4a). Repeats outside predicted open reading frames offered a separate test, because the protein motif cannot supply their sites. The mean share of these noncoding repeats with a half-site was 0.76, compared with 0.12 in shuffled controls (Wilcoxon *P* = 1.5 × 10⁻⁵; Fig. 4b). Together, the codon bias and the noncoding half-sites argue that conservation of the sensor protein is not the whole explanation.
 
@@ -59,7 +74,7 @@ Codon usage and noncoding repeats suggest that the half-site (TTGC or TTGA prece
 - **Method** Custom programs permuted the synonymous codons outside each coding repeat 100 times and rescored the sites. TT-ending codons before the alanine were compared with codons for the same amino acids elsewhere in the open reading frame. Noncoding repeats were compared with dinucleotide-preserving shuffles of their flanks by Wilcoxon tests across groups. All three tests were designed after the protein motif had been seen.
 - **Outputs** Each group gave an observed and a randomized site frequency, with coding and noncoding repeats treated separately. The codon before the alanine was recorded for each repeat.
 
-### Sequences of near-identical loci show that the repeats often differ in length, but leave unresolved whether they change faster than similar repeats elsewhere.
+### Block `ev-length`: Sequences of near-identical loci show that the repeats often differ in length, but leave unresolved whether they change faster than similar repeats elsewhere.
 
 If the predicted nuclease alters its locus, as the phage GIY-YIG nuclease SegB does by tandem amplification [12], repeat length could differ between otherwise near-identical copies of that locus from separate samples. Lengths did differ in 88 of 147 pairs of such copies (60%; Fig. 5a), much as simple repeats are known to vary between *Arcobacter butzleri* strains [13]. At lengths of 18–36 nt, differences were more frequent in repeats at a half-site than in other repeats near the gene (80 of 138 versus 9 of 37 pairs; odds ratio 4.1, 95% CI 1.8–9.3), but the latter mostly had different repeat units. Among AAG repeats alone, the two frequencies were similar (57 of 89 versus 5 of 8 pairs), so this comparison, in which most of the other repeats keep a one-letter variant of the site, does not show that the half-site adds variability. If the gene itself adds variability, repeats near it would be expected to differ in length markedly more often than similar repeats in genomes that lack it. In an additional set of loci, such an excess was found between copies without flanking substitutions (mean share of differing comparisons per locus, 38% versus 18%; Fig. 5b), most clearly for AAG repeats. However, in the main analysis of this set, which used copies with at least one flanking substitution and up to 1% divergence, the excess was smaller than expected (44% versus 34%; Fig. 5b). These results leave open whether the protein promotes local variation, a role that was sought but not clearly found for a predicted exonuclease in *Campylobacter jejuni* [14].
 
@@ -74,12 +89,14 @@ Repeats near the predicted nuclease gene often differ in length, but whether the
 - **Method** Custom programs paired copies from different samples if their flanks (150 nt on each side) had one to nine mismatches, and one pair was taken from each 97% identity cluster. Repeats at half-sites were compared with other nearby repeats by Fisher test, and faster change was defined as an odds ratio of at least 3 with *P* below 0.01. Both comparisons at the additional loci and the test within cultures were specified in advance, although the copies came from a wider search than planned, fixed before lengths were compared. The comparison of more divergent copies (0.3–1% flank divergence) was exploratory, and that of more closely related strains (under 1% genome distance) was post hoc.
 - **Outputs** Length differences were recorded for each pair and summarized by group. The proportion of differing pairs was calculated for all repeats and for AAG repeats alone.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a bacterial nuclease resembling sigma-54 promotes length changes in DNA repeats near its gene…*
 
 1. **Can the nuclease build a new repeat beside its binding site, making a stable gene variable?** Mutable repeats help bacteria adapt, but how genes acquire them is less clear. AAG or AAGC repeats usually accompany the nuclease gene but are rare in related bacteria lacking it. A repeat could begin as a tandem duplication, like those formed during repair of adjacent DNA nicks [15] in *Arabidopsis* or caused by a mutant topoisomerase [16] in *Escherichia coli*. New repeats at previously bare binding sites might show that acquiring the nuclease changes how nearby genes evolve.
 2. **Does the nuclease diversify a population’s sensory thresholds by lengthening and shortening glutamate runs in sensors?** Populations whose cells differ in sensitivity to a signal could be prepared for several environments at once. In sensor genes, each AAG unit (read as GAA) adds a charged glutamate that may bias the protein toward its active or inactive state. Repeat length can tune a transcriptional regulator [17] in yeast, and simulations of *Escherichia coli* suggest that varied environments can favor diverse chemotactic behaviors [18]. Thresholds that track repeat length might show that bacteria use an enzyme to renew heritable differences in sensing.
+
+### Block `refs`
 
 1. Moxon et al. 1994, Current Biology. “Adaptive evolution of highly mutable loci in pathogenic bacteria.” Argued that bacterial genomes contain highly mutable 'contingency’ loci alongside low-mutation ‘housekeeping’ genes, and that this coexistence results from adaptive evolution. [Link](https://doi.org/10.1016/s0960-9822%2800%2900005-1)
 2. van der Woude & Bäumler 2004, Clinical Microbiology Reviews. “Phase and Antigenic Variation in Bacteria.” This review surveyed bacterial proteins under phase or antigenic variation and the molecular mechanisms producing it, with roles in pathogenesis, immune evasion, and diagnostics. [Link](https://doi.org/10.1128/cmr.17.3.581-611.2004)
@@ -100,11 +117,11 @@ Repeats near the predicted nuclease gene often differ in length, but whether the
 17. Gemayel et al. 2015, Molecular Cell. “Variable Glutamine-Rich Repeats Modulate Transcription Factor Activity.” In yeast, incremental changes in the number of glutamine-rich repeats in the transcriptional regulator Ssn6 produced systematic, length-dependent changes in the expression of target genes. [Link](https://doi.org/10.1016/j.molcel.2015.07.003)
 18. Frankel et al. 2014, eLife. “Adaptability of non-genetic diversity in bacterial chemotaxis.” Simulations of *Escherichia coli* chemotaxis indicated that different environments selected for different behaviors, so populations facing diverse environments would ideally diversify when time for navigation was limited. [Link](https://doi.org/10.7554/elife.03526)
 
-### GTDB release 232
+### Block `dat1`: GTDB release 232
 
 Representative bacterial genomes, 163 carrying the gene and 707 gene-less relatives of the same families or orders, and in a separate count 165 and 2,057
 
-### Seed genome records
+### Block `dat2`: Seed genome records
 
 INSDC records carrying seed family genes, including a *Euphemobacter frigidus* contig
 
@@ -115,18 +132,18 @@ INSDC records carrying seed family genes, including a *Euphemobacter frigidus* c
 - [JAVCDH010000003.1](https://www.ncbi.nlm.nih.gov/nuccore/JAVCDH010000003.1)
 - [GCA_030765805.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030765805.1/)
 
-### INSDC and JGI contigs
+### Block `dat3`: INSDC and JGI contigs
 
 Genome and metagenome contigs around family genes from NCBI, ENA, and JGI
 
-### Logan assemblies
+### Block `dat4`: Logan assemblies
 
 Contigs assembled from public sequencing runs in the Sequence Read Archive
 
-### Pfam
+### Block `dat5`: Pfam
 
 Protein domain models for sigma-54 DNA-binding, GIY-YIG, and sensor domains
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

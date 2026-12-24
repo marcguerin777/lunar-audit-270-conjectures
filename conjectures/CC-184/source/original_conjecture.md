@@ -1,20 +1,35 @@
-# CC-184: The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons
+# Original Conjecture CC-184 — The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/184
-- Catalog version: 1 (2026-12-17T16:20:50Z)
-- Official content_sha256: 792cb310ac8e61da0373642705c3c2d5a7e1e0a835b46987853c8dc231071b46
+- **Official URL**: https://conjectures.claude.com/c/184
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:50Z
+- **Content SHA-256**: `792cb310ac8e61da0373642705c3c2d5a7e1e0a835b46987853c8dc231071b46`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 47953 bytes | SHA-256 `356941cc5977ea39d608df3791161d15ed6ce7b6a12cf5312a1c57696e0df016` | https://conjectures.claude.com/data/c/184/v1/files/356941cc5977ea39d608df3791161d15ed6ce7b6a12cf5312a1c57696e0df016-47953/share.png
+- `figures/ev-rna-chart.svg` | HTTP 200 | 37176 bytes | SHA-256 `42897097d96d141dcf6a7067c8d736755b55f062c5de5d0386ade132a7e49e46` | https://conjectures.claude.com/data/c/184/v1/files/42897097d96d141dcf6a7067c8d736755b55f062c5de5d0386ade132a7e49e46-37176/figures/ev-rna-chart.svg
+- `figures/ev-corals-chart.svg` | HTTP 200 | 38046 bytes | SHA-256 `604bc82144d29ef444c37d3bcc1508c5597e6bd3233da05b43b92ff0c5564484` | https://conjectures.claude.com/data/c/184/v1/files/604bc82144d29ef444c37d3bcc1508c5597e6bd3233da05b43b92ff0c5564484-38046/figures/ev-corals-chart.svg
+- `figures/ev-guppy-chart.svg` | HTTP 200 | 25578 bytes | SHA-256 `6661b0953b21c614b3236c2c39fea1e1d6013cd49d2fe9c57970574bf38df47c` | https://conjectures.claude.com/data/c/184/v1/files/6661b0953b21c614b3236c2c39fea1e1d6013cd49d2fe9c57970574bf38df47c-25578/figures/ev-guppy-chart.svg
+- `figures/ev-screen-chart.svg` | HTTP 200 | 47427 bytes | SHA-256 `a074a623ded0e79adc10919f3c0c3d3d78a0bda43af3ad1d2cba81edbcc067e4` | https://conjectures.claude.com/data/c/184/v1/files/a074a623ded0e79adc10919f3c0c3d3d78a0bda43af3ad1d2cba81edbcc067e4-47427/figures/ev-screen-chart.svg
+- `figure.svg` | HTTP 200 | 47730 bytes | SHA-256 `ba6d595e33129e888a57204f6c525937b7086ca26a6d80ee0471cbc6584463fa` | https://conjectures.claude.com/data/c/184/v1/files/ba6d595e33129e888a57204f6c525937b7086ca26a6d80ee0471cbc6584463fa-47730/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Animals commonly edit adenines in RNA but are not known to do so in the DNA that their offspring inherit. If the conjecture is correct, the swamp guppy would be an exception, converting adenine to guanine in some of the short retrotransposons (SINEs) already inserted in its genome. A SINE’s RNA could guide the editing enzyme back to the DNA from which that RNA was transcribed. RNA made in one generation would then direct where some mutations appear in the next.
 
+### Block `sum`
+
 ADAR enzymes, which make A-to-G edits in RNA, can also edit the DNA strand of RNA:DNA hybrids [1][2] and have been linked to somatic mutations [3], with editing of the template strand proposed in cancers [4][5]. Although inherited A-to-G hypermutation occurs in an alga [6], adenine editing in animal germline DNA has only been proposed [7][8]. Genome assemblies now reveal clusters of five or more A-to-G changes, termed tracts, in evolutionarily young SINEs of the swamp guppy, fire corals, and some other animals. In the swamp guppy, most tracts lie on the template strand, which can form a hybrid with the SINE’s transcript (Fig. 1a, b). Tracts occur in 203 of 5,106 young full-length SINE copies but in only 1 of 641 young truncated copies, which lack a complete promoter (Fig. 1c). Moreover, some tracts are confined to one allele, as expected if they arose after SINE insertion. The swamp guppy may thus edit some full-length SINEs already present in its germline DNA, leaving inherited A-to-G tracts on the template strand (Fig. 1a).
+
+### Block `fig`
 
 ![A typical animal edits A to G in RNA and its offspring’s DNA is unchanged, whereas a proposed RNA-guided enzyme in the swamp guppy leaves a tract of Gs in SINE DNA that offspring may inherit, and bars show that tracts favor the template strand and are rare in copies lacking a complete promoter.](figure.svg)
 
 Swamp guppies may make heritable A-to-G edits in some short retrotransposons (SINEs). (a) In typical animals, ADAR enzymes edit RNA, so offspring inherit no edits. In swamp guppies, a SINE’s RNA (yellow/gold) could pair with its template strand in germline DNA and guide an unidentified enzyme to leave a tract, a cluster of five or more A-to-G changes. Solid outlines mark observations, dashed outlines mark proposals, and base positions are illustrative. (b) Among young (near-consensus) swamp guppy SINE copies with an intact 5′ end, 178 have a tract on the template strand, whereas 9 have one on the opposite, sense strand (control). The tract region contains more template-strand than sense-strand adenines (45 vs. 23). (c) In a separate swamp guppy analysis, tracts occur in 203 of 5,106 young full-length copies (4.0%) but in only 1 of 641 young truncated copies (0.16%), which lack a complete promoter (green) and serve as the control. Other counts gave smaller contrasts (3.5–4.3% vs. 0.6–0.9%).
 
-### Genome assemblies of the swamp guppy reveal tracts of A-to-G changes on the template strand of young SINEs, but rarely in copies truncated at the promoter end.
+### Block `ev-guppy`: Genome assemblies of the swamp guppy reveal tracts of A-to-G changes on the template strand of young SINEs, but rarely in copies truncated at the promoter end.
 
 SINEs of the swamp guppy (*Poecilia picta*) were searched for clustered mutations, a possible sign of editing [9], and a cluster of five or more A-to-G changes on the same strand was counted as a tract. If a SINE’s transcript guides editing, tracts should lie on the complementary (template) strand and should require the SINE’s internal promoter. Among young copies with an intact 5′ end, pooled over four SINE families of one assembly, 178 had a tract on the template strand, whereas only 9 had one on the sense strand (Fig. 2a). In a separate analysis, tracts occurred in 203 of 5,106 young full-length copies but in only 1 of 641 young truncated copies, which are missing at least part of the promoter (Fig. 2b). Other counts gave smaller contrasts (3.5–4.3% compared with 0.6–0.9% in three assemblies), and in those counts the truncated copies with a tract all belonged to the more diverged part of the young class. Alleles can reveal when tracts form, because a tract already present at insertion would be shared by every allele of the inserted copy. Template-strand tracts were instead confined to one allele at 113 loci, compared with 5 loci for sense-strand tracts. Likewise, of 2,460 SINE insertions shared with the related fish *Micropoecilia bifurca*, 43 had a tract of 8–24 changes specific to one species, whereas none did in a shuffled control. Both comparisons suggest that SINEs gain tracts after insertion.
 
@@ -29,7 +44,7 @@ In swamp guppies, young (near-consensus) SINE retrotransposons carry tracts, clu
 - **Method** Insertions were paired between alleles or species by their flanking sequence, ancestral bases were inferred using related copies and an outgroup, and changes were then counted on each strand. Several custom programs were used, with different pairing rules, masks and definitions of a young copy. The comparison of full-length and truncated copies covered bases 90–200 of the SINE, and shuffles and odds ratios were matched for copy age. The test of tract gain after insertion was exploratory in the swamp guppy but was specified in advance for the five further pairs of genomes, as were the tests of promoter mutations, gene conversion and wild-fish reads.
 - **Outputs** The strand and position of each tract were recorded, along with the differences between paired insertions. Odds ratios were estimated for each type of promoter defect.
 
-### RNA-seq of swamp guppy tissues shows that the ovary transcribes SINEs and that the edits in SINE RNA match the DNA tracts poorly.
+### Block `ev-rna`: RNA-seq of swamp guppy tissues shows that the ovary transcribes SINEs and that the edits in SINE RNA match the DNA tracts poorly.
 
 The swamp guppy ovary expressed the SINE’s own transcript, which spanned the region where A-to-G tracts mainly occur (Fig. 3a). This transcript could guide an enzyme to edit the DNA, as has been proposed for transposon RNAs [12], although none of 4,061 ovary fragments came from the 709 copies with tracts (copies with as many other changes were similarly scarce). Alternatively, tracts could arise by reverse transcription of edited RNA, because clusters of A-to-G edits are widespread in RNA from repeats [13]. Heavily edited SINE RNA was indeed found, mostly from copies that lie antisense to a surrounding gene (32 RNA fragments, versus 2 from sense-oriented copies) and can thus yield double-stranded RNA, the usual substrate of ADARs. If this edited RNA were the source of the tracts, antisense copies would be expected to carry at least three times as many tracts as sense-oriented copies, but they carried fewer (age-matched odds ratio 0.56, 95% CI 0.41–0.77). Moreover, per-site rates of change correlated only weakly between the tracts and the edited antisense RNA (r = 0.33–0.38, or 0.57 after correction for noise in an independent count of stranded libraries), but strongly between two sets of DNA tracts (r = 0.96; Fig. 3b). Together, these results argue against edited antisense RNA as the source of the swamp guppy’s tracts.
 
@@ -44,7 +59,7 @@ Edited SINE retrotransposon RNA poorly matches swamp guppy DNA tracts (clusters 
 - **Method** Read pairs were mapped to SINE copies with custom programs, and the strand of the ovary transcript was inferred from unstranded libraries. Pearson correlation was used to compare RNA edits with tracts site by site, and the edited regions of the SINE were located separately, in 55 stranded libraries. An exploratory test of reinsertion counted rare variants within and outside tracts.
 - **Outputs** Heavily edited RNA fragments and tracts were compared between antisense and sense-oriented copies, and each site was assigned a rate of change in DNA and in RNA.
 
-### Haplotype assemblies of fire corals contain similar template-strand tracts, which often lie just downstream of a promoter motif.
+### Block `ev-corals`: Haplotype assemblies of fire corals contain similar template-strand tracts, which often lie just downstream of a promoter motif.
 
 Fire corals (*Millepora*), which are colonial hydrozoans, showed the same strand bias as the swamp guppy: in *M. dichotoma*, 37 young 5′-intact SINE copies had an A-to-G tract on the template strand, whereas 7 had one on the sense strand (Fig. 4a). Separate analyses linked the coral tracts to a promoter motif found in repetitive elements. Tracts were rarer where this motif was disrupted than where it was intact (odds ratios of 0.10 and 0.18 in two species). Moreover, of 108 tracts identified by comparing alleles, 56 lay just downstream of the motif, compared with 2–6 in controls (Fig. 4b). The tracts extended beyond the element that carries the motif, so their position could be set either by the downstream sequence or by distance from the promoter. These possibilities were tested at 14 loci where an indel had shifted the downstream sequence relative to the motif. At 7 of these loci, the tract maintained its usual distance from the motif, whereas 1 locus showed the opposite pattern. This indel test therefore provides partial evidence that coral tracts form at a set distance from the promoter.
 
@@ -59,7 +74,7 @@ In fire corals, A-to-G tracts (clusters of five or more A-to-G changes) favor th
 - **Method** In *M. alcicornis* and *M. dichotoma*, elements with disrupted and intact motifs were compared after matching for repeat family, age, and local divergence. Custom programs measured how far each changed base lay from the motif. The analyses were exploratory, although the failed test of disrupted motifs had a threshold specified in advance.
 - **Outputs** Tracts were counted by species, strand, and motif state, and their distance from the motif was recorded for each allele.
 
-### Genome assemblies of other fishes and of some distantly related animals, including a spider, also contain more tracts than expected by chance.
+### Block `ev-screen`: Genome assemblies of other fishes and of some distantly related animals, including a spider, also contain more tracts than expected by chance.
 
 A broader screen for A-to-G tracts covered young SINEs with tRNA-derived promoters in 2,279 genome assemblies. Ray-finned fishes as a group had 2,057 tracts, compared with 213 expected by chance (Fig. 5a), and amphibians, insects, and spiders also had an excess. In a stricter count that masked CpG and variable sites, the excess persisted in the frog *Mantella aurantiaca*, the stick insect *Dryococelus australis*, and the spider *Leviellus thorelli* (Fig. 5b). As in the swamp guppy, tracts in all three animals lay mostly on the template strand and favored adenines that follow another adenine. The overall preferences of these tracts for neighboring bases also correlated with those in the swamp guppy (r = 0.49–0.84, compared with about 0–0.20 for isolated changes). Part of the swamp guppy pattern thus recurs in an animal as distantly related as the spider.
 
@@ -74,12 +89,14 @@ Ray-finned fishes and some distantly related animals have more tracts (clusters 
 - **Method** A custom program used tRNA-like promoters as seeds to find SINE copies in at most the first 1.0 or 1.3 Gb of each assembly. Changes in each copy were scored against its subfamily consensus and then shuffled to estimate the number of tracts expected by chance. The stricter count allowed transitions in the seeds, and a site was masked as variable if it differed in more than 5% of copies. Strand bias was scored separately, and preferences for neighboring bases (trinucleotides) were compared using Pearson correlation. To find deaminase genes, six assemblies were translated in all frames and searched with 34 domain profiles. The screen and the search for large tracts (ten or more changes) were exploratory.
 - **Outputs** Observed and expected tracts were totaled by species and group. Strand bias, preferences for neighboring bases, and deaminase genes were recorded by species.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If swamp guppies make heritable A-to-G edits in the DNA of some SINE retrotransposons…*
 
 1. **Does editing disable active SINE copies or turn them into founders of new subfamilies?** Even rare edits could steer transposon evolution by striking the transcribed copies that seed new insertions. A defense that mutates repeats has inactivated a retrotransposon in most strains [14] of the fungus *Neurospora*, and mutations inside human *Alu* SINEs can alter their mobility [15]. Yet an eel SINE can be mobilized through its 3′ tail [16], so swamp guppy copies edited between promoter and tail might still multiply. An answer could reveal whether A-to-G editing of already inserted copies parallels the fungal defense or diversifies the host’s parasites.
 2. **Could tRNA genes escape editing simply by being shorter than the SINEs derived from them?** A genome that mutates its transposons risks damaging the essential genes they resemble. Many SINEs took their promoters from tRNA genes, which in fruit flies are associated with RNA:DNA hybrids [17], the proposed substrate of SINE editing. In fire corals, A-to-G tracts may form at a set distance from the promoter, so edits could land beyond a short tRNA gene, where transcription tends to continue in humans [18]. Finding tracts just past tRNA genes might show that length alone separates transposon from host gene.
+
+### Block `refs`
 
 1. Zheng et al. 2017, Nucleic Acids Research. “DNA editing in DNA/RNA hybrids by adenosine deaminases that act on RNA.” Human ADARs deaminated 2'-deoxyadenosines in the DNA strand of DNA/RNA hybrids, including guide-RNA-targeted sites in M13 phage ssDNA, with sequence-dependent efficiency. [Link](https://doi.org/10.1093/nar/gkx050)
 2. Tang et al. 2022, Nature. “Breakage of cytoplasmic chromosomes by pathological DNA base excision repair.” RNA–DNA hybrids in micronuclei were edited by ADARs, generating deoxyinosine that the glycosylase MPG converts into abasic sites, whose cleavage fragments the chromosomes. [Link](https://doi.org/10.1038/s41586-022-04767-1)
@@ -100,7 +117,7 @@ Ray-finned fishes and some distantly related animals have more tracts (clusters 
 17. Stanek et al. 2022, PLoS Genetics. “Sex-specific variation in R-loop formation in Drosophila melanogaster.” In *Drosophila melanogaster*, R-loops, which contain an RNA:DNA hybrid, were associated with tRNA genes, small nuclear RNA genes, and highly expressed genes, among other sites. [Link](https://doi.org/10.1371/journal.pgen.1010268)
 18. Orioli et al. 2011, Nucleic Acids Research. “Widespread occurrence of non-canonical transcription termination by human RNA polymerase III.” Human RNA polymerase III tended to run into the DNA downstream of tRNA genes, as expected from extensive read-through of their termination signals. [Link](https://doi.org/10.1093/nar/gkr074)
 
-### Poeciliid and fish assemblies
+### Block `dat1`: Poeciliid and fish assemblies
 
 Genome assemblies of *Poecilia picta*, *Micropoecilia bifurca*, morays, pygmy seahorse, platyfish, and *Poeciliopsis gracilis*
 
@@ -116,7 +133,7 @@ Genome assemblies of *Poecilia picta*, *Micropoecilia bifurca*, morays, pygmy se
 - [GCF_002775205.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002775205.1/)
 - [GCA_911649635.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_911649635.1/)
 
-### Fire coral assemblies
+### Block `dat2`: Fire coral assemblies
 
 Two haplotype assemblies each of *Millepora dichotoma*, *M. alcicornis*, and *M. complanata*
 
@@ -127,7 +144,7 @@ Two haplotype assemblies each of *Millepora dichotoma*, *M. alcicornis*, and *M.
 - [GCA_964656905.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964656905.1/)
 - [GCA_964656815.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964656815.1/)
 
-### Other animal assemblies
+### Block `dat3`: Other animal assemblies
 
 Assemblies of a frog, a stick insect, spiders, a cockroach, and the silk moth
 
@@ -139,7 +156,7 @@ Assemblies of a frog, a stick insect, spiders, a cockroach, and the silk moth
 - [GCA_053541225.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053541225.1/)
 - [GCF_030269925.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030269925.1/)
 
-### Long and wild reads
+### Block `dat4`: Long and wild reads
 
 PacBio HiFi reads of fire corals and one male swamp guppy; raw reads of six wild fish
 
@@ -149,7 +166,7 @@ PacBio HiFi reads of fire corals and one male swamp guppy; raw reads of six wild
 - [SRR36097914](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36097914)
 - [PRJNA528814](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA528814)
 
-### Swamp guppy RNA-seq
+### Block `dat5`: Swamp guppy RNA-seq
 
 *Poecilia picta* RNA-seq from ovary, testis, head, and liver
 
@@ -165,7 +182,7 @@ PacBio HiFi reads of fire corals and one male swamp guppy; raw reads of six wild
 - [SRR21715850](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21715850)
 - [SRR21715853](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21715853)
 
-### ADAR cell data
+### Block `dat6`: ADAR cell data
 
 Yeast expressing ADARs, zebrafish hybrid pull-downs, mouse ADAR mutants, and fly *Adar* mutants
 

@@ -1,20 +1,33 @@
-# CC-206: A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes
+# Original Conjecture CC-206 — A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/206
-- Catalog version: 1 (2026-12-17T16:21:01Z)
-- Official content_sha256: 3a432a65c2ac9ed4803698f0205bb783f02066158981cbddd7f8040262a74acc
+- **Official URL**: https://conjectures.claude.com/c/206
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:01Z
+- **Content SHA-256**: `3a432a65c2ac9ed4803698f0205bb783f02066158981cbddd7f8040262a74acc`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-census-chart.svg` | HTTP 200 | 20575 bytes | SHA-256 `4bb08489b88333dff34f42eeba7c8a7c615a37501cd240f2b19e9b596a470e58` | https://conjectures.claude.com/data/c/206/v1/files/4bb08489b88333dff34f42eeba7c8a7c615a37501cd240f2b19e9b596a470e58-20575/figures/ev-census-chart.svg
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 16585 bytes | SHA-256 `7a26d4a8980d11843d33584f514e17df2ad8b8d0973566ec1e919adba030a80e` | https://conjectures.claude.com/data/c/206/v1/files/7a26d4a8980d11843d33584f514e17df2ad8b8d0973566ec1e919adba030a80e-16585/figures/ev-junctions-chart.svg
+- `share.png` | HTTP 200 | 53413 bytes | SHA-256 `891852947b802c10dd05edf48eb71eb08d2ee997e2064cec28ecc860055cc2d4` | https://conjectures.claude.com/data/c/206/v1/files/891852947b802c10dd05edf48eb71eb08d2ee997e2064cec28ecc860055cc2d4-53413/share.png
+- `figure.svg` | HTTP 200 | 29576 bytes | SHA-256 `f69f8f26c754a5540616b79da056d26902653861150fd7a1de363d7564a9d6e1` | https://conjectures.claude.com/data/c/206/v1/files/f69f8f26c754a5540616b79da056d26902653861150fd7a1de363d7564a9d6e1-29576/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria and archaea belong to separate domains of life, yet they have exchanged many genes. Genes can travel between cells on integrative mobile elements, which typically use a single integrase to insert into a host chromosome. An element found in groundwater instead encodes two integrases. If the conjecture is correct, it would use one to insert into bacterial chromosomes and the other to insert into archaeal ones. Such elements could carry whole sets of genes from one domain to the other.
 
+### Block `sum`
+
 Bacteria and archaea share integrons [1], families of mobile elements [2][3][4], some mobile-element genes [5][6], and even an individual element, found in *Bacteroides* and *Methanosarcina* [7]. Viral DNA has also been linked to cells of both domains but was not reported to integrate in both [8][9][10]. Groundwater metagenomes from Olkiluoto, Finland, now reveal a 62-kb element joined to tRNA genes of two hosts, a bacterium (Desulfobacterota) and a DPANN archaeon (Pacearchaeales; Fig. 1a). In one sample, 34–52 read pairs (20–37 distinct fragments) spanned each junction between element and host DNA (Fig. 1b). Both hosts appear to carry the same complete element, which encodes two integrases. It is joined to bacterial DNA at an attachment site within its serine integrase gene and to archaeal DNA at a second site just upstream of its tyrosine integrase gene. The element may thus use the serine integrase to insert into bacterial chromosomes and the tyrosine integrase to insert into archaeal chromosomes (Fig. 1a).
+
+### Block `fig`
 
 ![A typical mobile element inserts into its host with one integrase, whereas a 62-kb groundwater element may use a serine integrase in a bacterium and a tyrosine integrase in a DPANN archaeon, above bars showing 34 to 52 read pairs at four host junctions against none at five decoys, and essentially the whole element, without fixed differences, in mostly bacterial and mostly archaeal copies.](figure.svg)
 
 A 62-kb groundwater mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes. (a) Whereas typical elements encode one integrase, this element (orange) encodes two. Its attachment sites, where it recombines with host DNA, join it to tRNA genes of a Desulfobacterota bacterium (diamonds) and a Pacearchaeales archaeon (circles). Downward arrows show insertion. Dashes mark proposed features, including gene transfer, which could be one-way. (b) In one sample, 52 and 42 read pairs span the element’s junctions with bacterial DNA, and 38 and 34 span those with archaeal DNA (20–37 distinct fragments each). None span decoy control junctions, which join halves of different sites. (c) Reads cover 61,668 bp of the element in a sample with about 90% of copies in the bacterium, and all 61,763 bp in one with about 90% in the archaeon. The two consensus sequences differ at 20 positions, but reads show mixed bases at each, so no difference is fixed in the 59,371 bp compared.
 
-### Metagenomic reads from one groundwater sample show a 62-kb element joined to both bacterial and archaeal tRNA genes through two attachment sites, each at a different integrase gene.
+### Block `ev-junctions`: Metagenomic reads from one groundwater sample show a 62-kb element joined to both bacterial and archaeal tRNA genes through two attachment sites, each at a different integrase gene.
 
 Raw reads from one Olkiluoto sample were searched for the left and right junctions that form when an attachment site on the element recombines with host DNA. Both junctions were found at the tRNA-Asn gene of a bacterium (Desulfobacterota) and again at the tRNA-Glu gene of a DPANN archaeon (Pacearchaeales; Fig. 2). Each of these four junctions was spanned by 34–52 read pairs, whereas none spanned any of five decoy junctions (negative controls, which join halves of different sites; Figs. 1b, 2). About a third of these pairs were library duplicates, leaving 20–37 distinct fragments per junction. In a separate count, 25 of 26 fragments at the right bacterial junction carried one rare flank, and none carried any of four commoner flanks that share the same core. When one sequence variant of each was counted, the same tRNA genes without the element (empty sites) were spanned by 25 archaeal and 101 bacterial read pairs, the latter mostly from a related species. With the variants of all close relatives, these counts were about 62 and 250 read pairs, respectively. Ten further sequencing runs also supported the left archaeal junction, because 75 of the 77 fragments that extended past the tRNA gene continued into archaeal DNA. The bacterial junctions derive from an attachment site within the 3′ region of a large serine integrase gene, whereas the archaeal junctions derive from a second site just upstream of a tyrosine integrase gene. If one element carries both sites, the site used in the bacterium should remain intact in copies joined to archaeal DNA. This site was indeed more often intact in runs with a larger share of such copies (r = 0.58 across 15 runs from Olkiluoto boreholes). These results suggest that a single element uses its serine integrase in the bacterium and its tyrosine integrase in the archaeon.
 
@@ -29,7 +42,7 @@ Metagenomic reads from one groundwater sample show a 62-kb element joined to bac
 - **Method** A custom program searched both strands of the raw reads for exact matches to junctions, intact attachment sites, and empty sites. Decoy junctions were counted separately as negative controls. Fragments at the left archaeal junction were scored when they extended at least 30 nucleotides beyond the tRNA gene at 90% identity. Äspö nanopore reads were mapped with minimap2 (map-ont), whereas the wider screen of elements used exact 22-nt matches. Fractions of copies were compared across runs by Pearson correlation. The expected correlation was specified in advance, as was the rule that junction reads count as contrary evidence where the median archaeal depth is below 1×, whereas the tracing of those reads to fragments was exploratory.
 - **Outputs** Read pairs for each junction, intact attachment site, and empty site. Fractions of copies joined or intact at each attachment site in each run, and their correlation.
 
-### Assembled contigs link the element to archaeal DNA well beyond the tRNA gene, supporting an insertion in the archaeon’s chromosome.
+### Block `ev-contigs`: Assembled contigs link the element to archaeal DNA well beyond the tRNA gene, supporting an insertion in the archaeon’s chromosome.
 
 The element was assembled as a 61,763-bp circle in which most classifiable genes (34 of 41) have their nearest relatives in bacteria. Nevertheless, separate contigs show archaeal DNA on both sides of its insertion at an archaeal tRNA-Glu gene. On the left, a deposited Pacearchaeales contig passes through this gene and then matches the element exactly for 9,252 bp. The host portion of this contig has archaeal features, including the translation initiation factor gene *eIF2γ* and an intron in the tRNA gene. On the right, other contigs contain 9.3 kb of archaeal flanking DNA. In addition, one 23-kb contig extends from an archaeal junction to the element’s other attachment site, which is used in the bacterium but is intact here. The element therefore appears to lie in the archaeal chromosome while retaining this site.
 
@@ -40,7 +53,7 @@ The element was assembled as a 61,763-bp circle in which most classifiable genes
 - **Method** Contigs were aligned with blastn, and alignments longer than 300 bp were retained. ARAGORN and Infernal cmsearch with an archaeal model identified tRNA genes. Protein-coding genes were predicted with pyrodigal and searched against Pfam-A with pyhmmer hmmsearch (score threshold 24).
 - **Outputs** Length of contiguous host and element DNA in each contig. An annotated circular assembly of the element (61,763 bp).
 
-### Read coverage and consensus sequences from two metagenomic runs suggest that both hosts carry the complete element, without fixed differences between their copies.
+### Block `ev-identity`: Read coverage and consensus sequences from two metagenomic runs suggest that both hosts carry the complete element, without fixed differences between their copies.
 
 Two Olkiluoto runs were compared: a mostly archaeal run, in which about 90% of element copies were joined to archaeal DNA, and a mostly bacterial run, in which about 90% were joined to bacterial DNA. If the archaeon carried only a small part of the element, coverage of the rest would fall sharply in the mostly archaeal run. Instead, reads from this run covered the entire element without a gap (146× depth; Fig. 1c). Reads from the mostly bacterial run likewise covered all but 95 nucleotides (41× depth, but with about six reads per distinct fragment, so only 5–9× in distinct molecules). For a base-by-base comparison, the bacterial and archaeal copies were each represented by the consensus sequence of the run in which they predominated. The two sequences differed at only 20 of 59,371 positions, and none of these differences was fixed, because the reads had mixed bases at all 20 positions (Fig. 1c). In the run with about half of the copies in each host (SRR11548473), separate counts also found no host-fixed difference. The bacterium and the archaeon thus appear to carry the same element.
 
@@ -51,7 +64,7 @@ Two Olkiluoto runs were compared: a mostly archaeal run, in which about 90% of e
 - **Method** The share of copies in each host was estimated from reads at junctions and intact attachment sites. A custom program recorded read depth and base frequencies along the element. To find fixed differences, majority bases were compared wherever both runs had a depth of at least 10 reads.
 - **Outputs** Depth and breadth of coverage in each run. Numbers of fixed differences and mixed positions in the 59,371 bp compared.
 
-### A genome census shows that other bacteria encode related tyrosine integrases whose attachment sites match DPANN tRNA genes, and that a second integrase gene often lies nearby.
+### Block `ev-census`: A genome census shows that other bacteria encode related tyrosine integrases whose attachment sites match DPANN tRNA genes, and that a second integrase gene often lies nearby.
 
 Beyond Olkiluoto, bacterial DNA was surveyed for an archaeal family of integrases related to the element’s tyrosine integrase. The attachment site upstream of an integrase gene can indicate the host in which the enzyme acts, because the site matches the 3′ end of the target tRNA gene. In one set of 244 archaeal-family genes, 41% had an upstream 12-nt match to the 3′ end of a DPANN tRNA gene, compared with 4% of other integrase genes (Fig. 3a). The two-integrase arrangement seen at Olkiluoto also recurred: most archaeal-family loci with identifiable bacterial flanks (25 of 30) had a second integrase gene within 80 kb, compared with 31–39% of other integrase loci (Fig. 3b). Two further results argue that the archaeal-family genes are not simply decaying in bacteria. First, eight independent pairwise comparisons of these genes showed purifying selection (dN/dS 0.09). Second, 28 of 105 archaeal-family genes had a predicted archaeal promoter (a BRE-TATA motif), compared with 1.2 genes expected by chance. The same motif precedes the tyrosine integrase gene of the Olkiluoto element, consistent with a role for this enzyme in the archaeon.
 
@@ -66,12 +79,14 @@ In bacterial DNA, archaeal-family tyrosine integrases (relatives of the Olkiluot
 - **Method** The DNA upstream of each integrase gene was compared with the 3′ ends of DPANN tRNA genes, and the attachment-site repeats of complete DPANN elements served as the positive control for the second set. A BRE-TATA motif was sought 26–33 nucleotides upstream. Integrases in the 2026 assemblies were identified by their catalytic motif and clustered at 90% identity, and dN/dS was pooled over pairs of bacterial copies with shared neighboring genes (dS 0.02–0.5). The thresholds for 12-nt matches in the second set (30%), promoters (40%), disruptions (20%), and DPANN elements with a bacterial integrase (five) were specified in advance, whereas the 10-nt matches were an exploratory measure.
 - **Outputs** For each set, the fraction of integrase genes with an upstream match to a DPANN tRNA gene end, a second integrase gene nearby, a disruption, or a predicted archaeal promoter. Pooled dN/dS.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If one mobile element uses separate integrases to insert into bacterial and archaeal chromosomes…*
 
 1. **Does the DPANN archaeon live attached to the bacterium that carries the same element?** Shared mobile DNA may reveal the unknown partners on which many uncultured microbes depend. The tiny DPANN archaea grown in culture live on other archaea [11], yet some members of Pacearchaeota, this archaeon’s group, encode proteins that may bind bacterial cell walls [12]. By analogy with the way exchanged core genes can point to known DPANN host lineages [13], the Desulfobacterota bacterium with an apparently identical element is a candidate partner. Such a pairing could extend DPANN symbiosis across domains and identify other bacteria carrying related archaeal integrases as possible hosts.
 2. **Does the element carry cargo genes that switch on only in the archaeon?** Bacteria may carry genes that do their work only inside archaea. Cargo aimed at another domain of life has a precedent in *Agrobacterium*, which delivers functional genes to plants [14]. The element’s tyrosine integrase gene has a predicted archaeal promoter motif that may also mark such cargo, much as shared promoter sequences revealed candidate anti-defense genes [15] in archaeal viruses. Identifying that cargo could show whether the element merely protects itself on arrival or also alters the archaeon to the bacterium’s advantage.
+
+### Block `refs`
 
 1. Ghaly et al. 2022, Science Advances. “Discovery of integrons in Archaea: Platforms for cross-domain gene transfer.” Integrons were found in 75 archaeal genomes, and *Escherichia coli* carrying a class 1 integron recruited archaeal *attC* cassettes at frequencies comparable to bacterial cassettes. [Link](https://doi.org/10.1126/sciadv.abq6376)
 2. Jalasvuori et al. 2010, Journal of Bacteriology. “A Unique Group of Virus-Related, Genome-Integrating Elements Found Solely in the Bacterial Family Thermaceae and the Archaeal Family Halobacteriaceae.” Analysis of five genome-integrated elements sharing core genes with viruses SH1 and P23-77 extended this lineage across archaeal *Halomicrobium* and bacterial *Meiothermus*. [Link](https://doi.org/10.1128/jb.00124-10)
@@ -89,14 +104,14 @@ In bacterial DNA, archaeal-family tyrosine integrases (relatives of the Olkiluot
 14. Kyndt et al. 2015, Proceedings of the National Academy of Sciences. “The genome of cultivated sweet potato contains Agrobacterium T-DNAs with expressed genes: An example of a naturally transgenic food crop.” Cultivated sweet potato carried DNA transferred from *Agrobacterium* in its genome and expressed these foreign genes in different tissues. [Link](https://doi.org/10.1073/pnas.1419685112)
 15. Bhoobalan-Chitty et al. 2024, Nature Communications. “Regulatory sequence-based discovery of anti-defense genes in archaeal viruses.” Conserved regulatory sequences, including a strong promoter, were used to identify 354 potential anti-defense genes in archaeal viruses and metagenome-assembled genomes, and experiments confirmed inhibitors of two immune systems. [Link](https://doi.org/10.1038/s41467-024-48074-x)
 
-### Pacearchaeales host contig
+### Block `dat1`: Pacearchaeales host contig
 
 Pacearchaeales genome and contig running through the intron-bearing tRNA-Glu gene into the element
 
 - [GCA_018898425.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_018898425.1/)
 - [JAHIHG010000023.1](https://www.ncbi.nlm.nih.gov/nuccore/JAHIHG010000023.1)
 
-### Olkiluoto groundwater metagenomes
+### Block `dat2`: Olkiluoto groundwater metagenomes
 
 Short-read runs used for depth, identity, and cross-run junction shares
 
@@ -116,7 +131,7 @@ Short-read runs used for depth, identity, and cross-run junction shares
 - [SRR9644742](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9644742)
 - [SRR9644739](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9644739)
 
-### Further element hosts
+### Block `dat3`: Further element hosts
 
 Bacterial genomes and runs with elements joined in reads to archaeal-type tRNA genes
 
@@ -130,22 +145,22 @@ Bacterial genomes and runs with elements joined in reads to archaeal-type tRNA g
 - [SRR16110271](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16110271)
 - [SRR22388196](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22388196)
 
-### Bacteroidota element reads
+### Block `dat4`: Bacteroidota element reads
 
 Long reads joining a 41.9-kb Bacteroidota element to an Aenigmatarchaeota tRNA gene
 
 - [ERR17627415](https://www.ebi.ac.uk/ena/browser/view/ERR17627415)
 
-### Äspö long reads
+### Block `dat5`: Äspö long reads
 
 Nanopore R9 groundwater reads (23 Gb) used for the long-read junction test
 
 - [SRR27925880](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27925880)
 
-### Reference genome collections
+### Block `dat6`: Reference genome collections
 
 GTDB genomes and 2026 environmental GenBank metagenome-assembled genomes searched for related integrases
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

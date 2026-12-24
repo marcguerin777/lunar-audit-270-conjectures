@@ -1,20 +1,35 @@
-# CC-065: Repeated RSEΦR motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria
+# Original Conjecture CC-065 — Repeated RSEΦR motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/65
-- Catalog version: 3 (2026-12-17T16:19:28Z)
-- Official content_sha256: 18e9a0eaa9141a673a538a6e7db3e968608f62b8200898d889f49d4fb54a199d
+- **Official URL**: https://conjectures.claude.com/c/65
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:28Z
+- **Content SHA-256**: `18e9a0eaa9141a673a538a6e7db3e968608f62b8200898d889f49d4fb54a199d`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 37858 bytes | SHA-256 `13d9b9f926e7180d9119bddd4be23044ff1c3c532df77fb2864a19d05108981c` | https://conjectures.claude.com/data/c/65/v3/files/13d9b9f926e7180d9119bddd4be23044ff1c3c532df77fb2864a19d05108981c-37858/figure.svg
+- `figures/ev-codons-chart.svg` | HTTP 200 | 18522 bytes | SHA-256 `2a8b4441f260b2060976320a0a9e669f68954521837ac3eb34b79fb01073a3cc` | https://conjectures.claude.com/data/c/65/v3/files/2a8b4441f260b2060976320a0a9e669f68954521837ac3eb34b79fb01073a3cc-18522/figures/ev-codons-chart.svg
+- `figures/ev-count-chart.svg` | HTTP 200 | 30183 bytes | SHA-256 `7955a3af3247699d542f37c9e7fabb702b6d15afd697cbc0dd417dbf50abf53e` | https://conjectures.claude.com/data/c/65/v3/files/7955a3af3247699d542f37c9e7fabb702b6d15afd697cbc0dd417dbf50abf53e-30183/figures/ev-count-chart.svg
+- `figures/ev-spread-chart.svg` | HTTP 200 | 29288 bytes | SHA-256 `b61d434afce57d713a0eac2256dc89176b1e2007fb8c91b801fb33cd25f2ba0e` | https://conjectures.claude.com/data/c/65/v3/files/b61d434afce57d713a0eac2256dc89176b1e2007fb8c91b801fb33cd25f2ba0e-29288/figures/ev-spread-chart.svg
+- `figures/ev-domains-chart.svg` | HTTP 200 | 30565 bytes | SHA-256 `d56215a4104bcace7e24e8a367e42d0ff66cdda8c031f58d4de41f31c2876b98` | https://conjectures.claude.com/data/c/65/v3/files/d56215a4104bcace7e24e8a367e42d0ff66cdda8c031f58d4de41f31c2876b98-30565/figures/ev-domains-chart.svg
+- `share.png` | HTTP 200 | 32309 bytes | SHA-256 `e22c3e4202a6f21433151f2939239f63722b6e9136c9215c5df072c0080be33d` | https://conjectures.claude.com/data/c/65/v3/files/e22c3e4202a6f21433151f2939239f63722b6e9136c9215c5df072c0080be33d-32309/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria usually make one protein from each gene, whereas viruses often make polyproteins that a protease cuts at short recognition sequences. In the bacterial order *Omnitrophales*, many unusually large proteins carry multiple copies of one short motif. If the conjecture is correct, this motif would divide them into segments. As a linker, the motif would hold these segments together, but as a cleavage site it would allow a protease to release them. A single bacterial gene could then yield many separate proteins.
 
+### Block `sum`
+
 Most giant genes surveyed in prokaryotes encode surface proteins or polyketide and nonribosomal peptide synthetases [1]. Giant proteins of *Omnitrophota*, the phylum that includes *Omnitrophales*, have likewise been interpreted as single-chain adhesins, multienzymes or repeat scaffolds [2][3][4], although cleavage has been proposed for the very largest [5]. Predicted proteomes now show that many large *Omnitrophales* proteins (at least 2,000 residues) carry multiple copies of the motif RSEΦR, where Φ is a hydrophobic residue. One such protein has 33 copies, compared with 0.08 expected by chance (Fig. 1a). Proteins rich in the motif, mostly from one bacterial family, occur in 77 of 95 *Omnitrophales* genomes that encode large proteins (Fig. 1c), but in only 1 of 839 such genomes from the phylum’s other orders. Within these proteins, the motif avoids recognizable domains, as expected for a junction between segments. Given its recurrence and placement, RSEΦR may mark uncut linkers or protease cleavage sites in large *Omnitrophales* proteins.
+
+### Block `fig`
 
 ![A drawing compares a typical large bacterial protein with an Omnitrophales protein whose 33 RSEΦR motifs may link its segments or let a protease cut them apart, above charts showing that the motif is rare inside domains and that motif-rich proteins are nearly confined to Omnitrophales.](figure.svg)
 
 Repeated RSEΦR motifs (Φ, hydrophobic residue) may mark linkers or protease cleavage sites in large *Omnitrophales* proteins (at least 2,000 residues). (a) A typical large bacterial protein is a single chain. One predicted protein (11,695 residues), an extreme case, carries 33 copies (spacing illustrative), compared with a mean of 0.08 in shuffled sequences. Dashed outlines show two untested proposals, in which the segments between copies stay linked or a protease separates them. (b) In nine RSEΦR-rich proteins (large proteins with at least five copies and tenfold enrichment over chance) from one genome, 3 of 187 copies lie inside domain cores, defined as end-trimmed alignments to homologs. Random placement predicts 32.1 copies (dashed bar). This 11-fold depletion falls to 3.9-fold with wider domain borders. (c) Among genomes that encode large proteins, RSEΦR-rich proteins occur in 77 of 95 from *Omnitrophales*, mostly in one family, but in only 1 of 839 from related orders (the rest of the phylum *Omnitrophota*).
 
-### Predicted *Omnitrophales* proteomes show that RSEΦR recurs far beyond chance in some large proteins, and that stretches resembling export signals are enriched just after the motif.
+### Block `ev-count`: Predicted *Omnitrophales* proteomes show that RSEΦR recurs far beyond chance in some large proteins, and that stretches resembling export signals are enriched just after the motif.
 
 In one uncultured *Omnitrophales* bacterium, nine large, RSEΦR-rich proteins contained 187 copies of the motif, whereas the rest of the proteome contained only 14. One of the nine, an 11,695-residue protein, carried 33 exact copies, compared with a mean of 0.08 in shuffled versions of its sequence (Fig. 2a). These copies divide the protein into 34 segments, which do not appear to be products of separate genes, because they share one complete open reading frame and their junctions are not enriched for ribosome-binding (Shine-Dalgarno-like) sequences. The junctions could instead be linkers left by gene fusion, or cleavage sites like those of RNA virus polyproteins [6] and the self-cleaving MARTX toxin of *Vibrio cholerae* [7] (Fig. 1a). In either case, a segment would begin at a former or newly created N terminus, where export signals normally lie. Across a wider set of RSEΦR-rich proteins, 36 of 6,458 copies were closely followed by a stretch resembling a twin-arginine export signal, compared with 5.2 expected by chance (Fig. 2b). By contrast, lysine variants of this signal, which are poorly recognized for export, followed only 8 copies, although the number expected was the same. Thus, a few segments, mostly from one *Omnitrophales* family, begin with sequences that resemble the start of an exported protein.
 
@@ -29,7 +44,7 @@ RSEΦR motifs (Φ, hydrophobic residue) recur in some predicted *Omnitrophales* 
 - **Method** Custom programs counted exact matches to RSE[AVILMFWYC]R, a motif chosen for its frequency. The gene for the 11,695-residue protein was scanned for in-frame stop codons (translation table 11), and its junctions were scanned for Shine-Dalgarno-like sequences (AGGAG, GGAGG or AGGA) near a potential start codon (ATG, GTG or TTG). Twin-arginine-like stretches were found by pattern matching and had to begin within 25 residues after a copy (for the nine pooled motifs, a different pattern lying within 35 residues). Spectra were searched at a 1% error cutoff. The shuffle and ordering controls, gene and junction scans, membrane topology test and spectra search were specified in advance. The direction of signal enrichment was known before testing, and comparisons with lysine variants were exploratory.
 - **Outputs** Exact copies per protein, per shuffle and per motif ordering. Shine-Dalgarno-like sequences per junction. Observed and expected numbers of stretches resembling export signals after the motif.
 
-### Homology searches of nine RSEΦR-rich proteins from one *Omnitrophales* genome show that the motif is depleted about 4- to 11-fold inside recognizable domains.
+### Block `ev-domains`: Homology searches of nine RSEΦR-rich proteins from one *Omnitrophales* genome show that the motif is depleted about 4- to 11-fold inside recognizable domains.
 
 If RSEΦR separates domains, it should be rare inside them. To test this prediction, domains were mapped independently of the motif, by aligning the nine proteins to homologs of ordinary length. When the ends of these alignments were trimmed, the remaining homology cores contained only 3 of the 187 RSEΦR copies, compared with 32.1 expected by chance (11-fold depletion; Fig. 1b). By contrast, control motifs that recur in the same nine proteins did not avoid the cores. When the domain borders were widened to the union of all alignments, RSEΦR was still depleted 3.9-fold (Fig. 3). Moreover, of 17 pairs of domains within 250 residues of each other, 13 had an exact or imperfect RSEΦR copy between them (13 of 19 before two split matches to one family were set aside, and 6 of 11 within 120 residues; no chance rate was calculated). Nor was the depletion limited to this genome: in a larger set of *Omnitrophota* proteins with repeated motifs, only 4 of 5,219 RSEΦR copies fell inside Pfam domains, compared with 386 expected. RSEΦR thus lies largely outside recognizable domains, as either an uncut linker or a cleavage site would.
 
@@ -44,7 +59,7 @@ The RSEΦR motif (Φ, a hydrophobic residue) is depleted inside recognizable dom
 - **Method** Domains were identified with DIAMOND (ultra-sensitive, E ≤ 1e−5, covering at least 70% of an ordinary-length protein) or with hmmsearch against Pfam (independent E ≤ 1e−5). Custom programs derived the counts expected in homology cores from circular shifts (10,000 for the 11,695-residue protein). For the 17 pairs of neighboring domains, a copy was counted if it lay in the gap or within 15 residues of it. Imperfect copies differed at one fixed residue. The test with homology cores was specified in advance for the 11,695-residue protein, whereas the pooled count in nine proteins (5,000 shifts), the 17 pairs, the wider borders and the Pfam count in 899 proteins were exploratory.
 - **Outputs** Observed and expected copies inside domains, and fold depletion, for each definition of the borders. Motif presence per pair of neighboring domains, and database matches per segment.
 
-### Genomes from across the phylum *Omnitrophota* show that RSEΦR-rich proteins are common in *Omnitrophales*, mostly in one family, but nearly absent from the other orders.
+### Block `ev-spread`: Genomes from across the phylum *Omnitrophota* show that RSEΦR-rich proteins are common in *Omnitrophales*, mostly in one family, but nearly absent from the other orders.
 
 In the Genome Taxonomy Database (GTDB), 77 of the 95 *Omnitrophales* genomes that encode large proteins had an RSEΦR-rich protein (Fig. 4), compared with 1 of 839 such genomes from the phylum’s other orders. In those orders, the motif otherwise occurred only at chance level, and newer GenBank assemblies did not add any RSEΦR-rich protein. A DNA search of more than half a million bacterial and archaeal genomes outside *Omnitrophales* likewise found only rare, short clusters of copies. Within *Omnitrophales*, by contrast, 554 of 1,883 large proteins were RSEΦR-rich. These proteins, many of them truncated by a contig end, carried a median of eight copies, so one with 33 copies is an extreme case. The RSEΦR-rich proteins spanned four of the order’s ten families, but most (478) came from *Aquincolibacteriaceae*. To test whether the motif’s position is conserved, domain borders that carry the motif in one genome were mapped onto homologs. In the other orders, RSEΦR was present at only 1 of 365 homologous borders. In *Omnitrophales*, however, it was present at 38% of 156 such borders, compared with 8% of random sequence windows. These positions therefore appear to be partly conserved within *Omnitrophales*.
 
@@ -59,7 +74,7 @@ Within the phylum *Omnitrophota*, RSEΦR-rich proteins are nearly confined to th
 - **Method** Large proteins were counted as RSEΦR-rich if they had at least five copies and at least tenfold enrichment. Custom programs scored each order in which at least three genomes encoded large proteins. Motifs of any sequence required six copies, flank identity below 35% and tenfold enrichment (Bonferroni-corrected Poisson *P* below 1e−6). GenBank assemblies were searched in six frames and classified using 25 ribosomal proteins. In the DNA search, clusters required four in-frame copies, each within 700 codons of the next, and counted as short below 1,200 codons, a limit set after the hits were seen. Borders from the nine RSEΦR-rich proteins of genome GCA_022711115.1 were mapped onto homologs with at least 70% domain coverage. The tests across orders were specified in advance, whereas the repeat filter, the random-window comparisons and the count at motif-bearing borders were exploratory.
 - **Outputs** RSEΦR-rich proteins per genome, family and order. Proteins with any repeated motif in *Omnitrophota* and in control phyla. Motif presence per homologous border and per random window.
 
-### Coding sequences show that variants at the motif’s glutamate and last arginine are rare, at roughly chance level, and that its serine is almost always encoded by TCN codons.
+### Block `ev-codons`: Coding sequences show that variants at the motif’s glutamate and last arginine are rare, at roughly chance level, and that its serine is almost always encoded by TCN codons.
 
 In the *Omnitrophales* family *Aquincolibacteriaceae*, genes for RSEΦR-rich proteins contained the motif’s DNA consensus 1,390 times in frame but only 4 times in other frames, indicating that the motif is translated. Across 696 RSEΦR-rich proteins, the encoded peptide varied mainly at two positions (Fig. 5a). Alanine replaced the serine 1,281 times, compared with 56 expected by chance, so RAEΦR belongs to the same pattern. Variants at the hydrophobic position were also strongly enriched, whereas those at the glutamate or either arginine occurred only at chance level overall. If selection acts only on the peptide, even exact copies should vary freely in their synonymous codons, although less so between serine’s TCN and AGY sets, which are two substitutions apart [8]. In one genome, however, TCN codons encoded the serine in 186 of 192 copies, compared with only about half of control RSE tripeptides and, in a separate count, 66% of other serines (70% in other control tripeptides) in the same proteins (Fig. 5b). All 16 other *Omnitrophales* genera examined shared this bias, and several families also had biased codons at other motif positions. Copies descended from one DNA sequence would share codons in this way, but 185 of the 192 copies lacked the similar flanks that recent duplication would leave. The bias therefore fits either older copying or a constraint on the DNA or RNA sequence.
 
@@ -74,12 +89,14 @@ Coding sequences show limited variation in the RSEΦR motif (Φ, hydrophobic res
 - **Method** Custom programs counted the DNA consensus in each frame of both strands and compared amino acid variants with chance expectations. Codon identity between copies was compared with that expected from genome-wide codon usage (translation table 11), both in the 11,695-residue protein and across all 192 copies. In the 16 other genera, motif serine codons were compared with genome-wide usage. Codon differences between species were counted for the wider pattern R-[SAP]-E-x-R in three families. Flanks (30 residues on each side of the motif) were compared all against all with blastp and counted as duplicates at E ≤ 1e−3 or at least 40% identity over 60 residues. These thresholds and a limit of 0.10 on excess codon identity were specified in advance, whereas scoring the codons of the four fixed residues both separately and as a mean was exploratory.
 - **Outputs** Consensus matches per reading frame. Observed and expected amino acid variants, codon frequencies and excess codon identity per motif position. The share of TCN serine codons per genus, and flank duplication per copy.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If repeated RSEΦR motifs mark linkers or cleavage sites in large Omnitrophales proteins…*
 
 1. **Do *Omnitrophales* genes gain and swap whole segments by recombining at their RSEΦR junctions?** A repeated junction might let bacteria build new proteins much as eukaryotes shuffle exons. In *Peptostreptococcus magnus*, linker-encoding DNA was proposed to promote domain shuffling [9], and in *Helicobacter pylori*, DNA-recognition domains appear to move by recombination at flanking repeats [10]. RSEΦR largely avoids recognizable domains, so recombination between copies could move domains intact and might explain the motif’s biased codons. Swaps precisely at this 15-nucleotide site, which offers little homology for ordinary recombination, could reveal a dedicated mechanism for assembling giant genes.
 2. **If RSEΦR is cut, have other *Omnitrophota* lineages evolved their own motifs with matching proteases?** Bacterial polyproteins could be common yet overlooked if each lineage marks its junctions differently. RSEΦR-rich proteins are nearly confined to one order, but the phylum’s other repeated motifs also avoid domains and might have dedicated proteases. Similarly, one C-terminal motif in *Vibrio* and other bacteria almost always co-occurs with a protease [11] that cleaves it [12] in *Vibrio cholerae*, and certain *Verrucomicrobia* appear to have their own motif–enzyme pair [13]. Comparing such proteases across *Omnitrophota* could show whether polyproteins arose repeatedly or one ancestral enzyme coevolved with its many sites.
+
+### Block `refs`
 
 1. Reva & Tümmler 2008, Environmental Microbiology. “Think big – giant genes in bacteria.” Across 580 prokaryotic genomes, more than 90% of the 80 giant genes over 20 kb encoded surface proteins or polyketide/nonribosomal peptide synthetases. [Link](https://doi.org/10.1111/j.1462-2920.2007.01500.x)
 2. Seymour et al. 2023, Nature Microbiology. “Hyperactive nanobacteria with host-dependent traits pervade Omnitrophota.” Giant ORFs >20 kb occurred in 20/23 *Omnitrophia* genomes, often with adhesion domains; one *Aquincolibacterium lacustre* ORF carried nine dockerin domains, possibly adhesins. [Link](https://doi.org/10.1038/s41564-022-01319-1)
@@ -95,29 +112,29 @@ Coding sequences show limited variation in the RSEΦR motif (Φ, hydrophobic res
 12. Gadwal et al. 2018, PLoS Pathogens. “C-terminal processing of GlyGly-CTERM containing proteins by rhombosortase in Vibrio cholerae.” The rhomboid-like protease rhombosortase cleaved the *Vibrio cholerae* protein VesB at its C-terminal GlyGly-CTERM motif and was required for VesB localization at the cell surface. [Link](https://doi.org/10.1371/journal.ppat.1007341)
 13. Haft et al. 2011, Journal of Bacteriology. “Archaeosortases and Exosortases Are Widely Distributed Systems Linking Membrane Transit with Posttranslational Modification.” Comparative genomics paired variant C-terminal sorting signals with distinct exosortases, putative processing enzymes of one superfamily, in certain *Verrucomicrobia* and several proteobacteria. [Link](https://doi.org/10.1128/jb.06026-11)
 
-### Source genome
+### Block `dat1`: Source genome
 
 Uncultured *Omnitrophales* genome carrying the 11,695-residue protein
 
 - [GCA_022711115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_022711115.1/)
 - [PRJNA797519](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA797519)
 
-### GTDB R232 representatives
+### Block `dat2`: GTDB R232 representatives
 
 Genomes and predicted proteins of 1,030 *Omnitrophota*, 1,050 control, and 569 other representatives
 
-### GenBank Omnitrophota assemblies
+### Block `dat3`: GenBank Omnitrophota assemblies
 
 646 assemblies named *Omnitrophota* or its clades, released Sep 4, 2025, to Dec 3, 2026
 
-### Swiss-Prot
+### Block `dat4`: Swiss-Prot
 
 Reviewed proteins used to define ordinary-length protein modules
 
-### Pfam-A
+### Block `dat5`: Pfam-A
 
 Protein domain families used to draw domain borders
 
-### UniRef100 and NR
+### Block `dat6`: UniRef100 and NR
 
 Protein sequences used for deeper homology borders

@@ -1,22 +1,36 @@
-# CC-043: A natural glycine tRNA may read four-base codons in an order of gut bacteria
+# Original Conjecture CC-043 — A natural glycine tRNA may read four-base codons in an order of gut bacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/43
-- Catalog version: 1 (2026-12-17T16:19:13Z)
-- Official content_sha256: 9cb45b12ccebac18ce384256de66baa6ed5ec767f30efa67f49dd2572ad3873e
+- **Official URL**: https://conjectures.claude.com/c/43
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:13Z
+- **Content SHA-256**: `9cb45b12ccebac18ce384256de66baa6ed5ec767f30efa67f49dd2572ad3873e`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 65665 bytes | SHA-256 `16d6b5c67bba5c88272a019317f5979c41087ea533057c298337f15ea11dd423` | https://conjectures.claude.com/data/c/43/v1/files/16d6b5c67bba5c88272a019317f5979c41087ea533057c298337f15ea11dd423-65665/figure.svg
+- `figures/ev-insertions-chart.svg` | HTTP 200 | 28228 bytes | SHA-256 `25decb1d71a305ff3569bf1fca90bfb701a77838e34794d4b659127cb814aaaa` | https://conjectures.claude.com/data/c/43/v1/files/25decb1d71a305ff3569bf1fca90bfb701a77838e34794d4b659127cb814aaaa-28228/figures/ev-insertions-chart.svg
+- `share.png` | HTTP 200 | 49682 bytes | SHA-256 `62947745d9c15f85dbdd0e983470259e81cd3203eca56580f4b2b0e9538626ca` | https://conjectures.claude.com/data/c/43/v1/files/62947745d9c15f85dbdd0e983470259e81cd3203eca56580f4b2b0e9538626ca-49682/share.png
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Anthropic
 
+### Block `sig`
+
 Ribosomes normally read mRNA in codons of three bases, so one extra base shifts the rest of a gene out of frame. Only mutant or engineered tRNAs have been shown to prevent this shift by reading four bases as one codon. If the conjecture is correct, a natural tRNA in one order of gut bacteria would do the same, allowing thousands of apparently broken genes to yield complete proteins. A natural genetic code would thus contain codons of different lengths.
 
+### Block `sum`
+
 Some ciliates and mitochondria translate genes across breaks in the reading frame [1][2][3][4][5], and four-base reading like that of engineered tRNAs [6][7] has been proposed to explain a few cases [8][9]. In glass-sponge mitochondria, the breaks are extra Ts, or rarely Cs, directly before GGA glycine codons [3]. Such breaks have also been reported at the arginine codon CGG in TANB77, an uncultured order of gut Clostridia [10][11][12]. Genome assemblies now reveal these breaks in 871 of 879 sampled species, and DNA methylation signals suggest that some methyltransferase genes interrupted in this way still yield active enzymes. At each break, an extra C directly before a glycine codon (GGN) creates the CGG codon. Nearly all sampled species lack the arginine tRNA for CGG, but most encode a second glycine tRNA with G instead of the usual A beside its anticodon. This G may pair with the extra C, allowing the tRNA to read CGGA, the most common site, as one four-base glycine codon (Fig. 1a), although skipping the C would yield the same protein and is judged more likely.
+
+### Block `fig`
 
 ![Three readings side by side: a usual glycine tRNA pairs with GGA, an extra C read in threes puts a TANB77 gene out of frame, and a second glycine tRNA with G37 may pair with all four bases of CGGA to give a complete protein, above bar charts of the extra Cs and of the tRNA.](figure.svg)
 
 A second glycine tRNA may read four-base codons in TANB77, an order of gut Clostridia. (a) An extra C before a glycine codon (GGN, where N is any base) interrupts the reading frame. Interrupted genes occur in 871 of 879 TANB77 species, and the arginine tRNA for CGG is nearly always missing. The second glycine tRNA has G instead of the usual A at position 37 (G37), beside its UCC anticodon (shown 3′ to 5′). G37 may pair with the extra C and preserve the frame, although the ribosome could instead skip the C. Solid outlines mark observed features, and dashed outlines mark proposed or missing ones. (b) In comparisons between related species, 12,078 Cs inserted before GG precede a glycine codon, compared with 5 in the control, which combines the two reading-frame phases where GG does not begin a codon. (c) The second glycine tRNA is encoded in 691 of 879 TANB77 assemblies (one per species), whereas G37 occurs in only 7 of the 4,858 actinomycete tRNA-Gly(UCC) genes that serve as a control.
 
-### Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is interrupted by an extra C directly before a glycine codon.
+### Block `ev-insertions`: Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is interrupted by an extra C directly before a glycine codon.
 
 Thousands of TANB77 genes, including the replicative DNA polymerase genes of some species, have an intact reading frame only if the C of an in-frame CGG is left out (Fig. 2a). A search of one assembly per species found 38,536 such extra Cs in 871 of the 879 species sampled (Fig. 2a). RNA-seq of mouse feces showed that transcripts of one species retain the C, in agreement with a public report that also found the C retained in RNA and found glycine at such sites [12]. Separate comparisons between related species likewise tied the extra C to glycine codons. A C inserted before GG could fall in any of the three reading-frame phases, but in only one of them does the GG begin a glycine codon (GGN). This phase accounted for 12,078 insertions, compared with just 5 in the other two (Figs. 1b, 2b). The sites therefore take the form C-GGN and, like ordinary glycine codons, most often end in A (CGGA). If one of these sites inactivated a gene, the rest of that gene would be free to decay. Instead, where species shared an extra C, the pattern of substitutions at third codon positions indicated purifying selection both upstream and downstream of that C. This constraint suggests that the sequence beyond these shared Cs still encodes protein. In 129 further species, a codon-blind search of 70 essential genes found an in-frame CGG within six codons of 554 of 587 +1 breaks, and in none of 39,171 random windows of the same genes. Only 8 of the 406 genes broken at CGG had an intact second copy (2.0%; unbroken genes, 2.6%).
 
@@ -31,7 +45,7 @@ Nearly all sampled species of TANB77, an order of gut Clostridia, have genes int
 - **Method** A custom program identified extra Cs without using homologs, and other CGG codons were counted under several gene-calling rules. Cs inserted before GG were assigned a phase by comparison with related species. Purifying selection was assessed from third-position substitutions on either side of shared Cs. The 129 further species (GTDB release 232) were searched with frameshift-aware DIAMOND. The eight tests of the conjecture had preset thresholds, but six were later amended, so all are treated as exploratory.
 - **Outputs** Numbers of extra Cs per species and per phase, third-position substitutions on each side of shared Cs, and numbers of other CGG codons under each gene-calling rule.
 
-### Methylation signals in nanopore reads suggest that some DNA methyltransferase genes yield active enzymes despite carrying an extra C.
+### Block `ev-methylation`: Methylation signals in nanopore reads suggest that some DNA methyltransferase genes yield active enzymes despite carrying an extra C.
 
 Although TANB77 bacteria are uncultured, the methylation of their DNA offers an indirect test of whether an interrupted gene yields a working protein. An active methyltransferase modifies its recognition motif, and the modification can be detected as errors and low-quality base calls in nanopore reads of native (unamplified) DNA. In 16 genomes or large genome fragments from gut samples, these signals suggested methylation of the motif assigned to an interrupted methyltransferase gene. Together, these genes contain nine independent extra Cs, some shared between genomes. An active enzyme could form either if translation crossed such a C or if the rest of the gene were translated as a separate polypeptide. A separate polypeptide would require its own start codon, but no suitable one was found for three of the nine Cs, nor for a fourth C in one of the two genomes that carry it. In these cases, the methylation suggests that translation continues across the extra C.
 
@@ -42,7 +56,7 @@ Although TANB77 bacteria are uncultured, the methylation of their DNA offers an 
 - **Method** Methylation was inferred from nanopore read errors and low-quality base calls at the motif assigned to each interrupted methyltransferase, compared with control motifs. Each gene was searched for start codons from which the part downstream of the extra C could be translated separately.
 - **Outputs** Methylation of the assigned motif in each genome, and presence of an alternative start codon for each independent extra C.
 
-### Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.
+### Block `ev-trna`: Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.
 
 An extra C presents the ribosome with CGG, an arginine codon that is predicted [13] or known [14] to be reassigned to other amino acids in some low-GC Firmicutes. The arginine tRNA for CGG persists in the earliest-branching TANB77 family but was missing from nearly all of the 879 species sampled from the other families, as a public report also found [12]. By contrast, the assemblies of 691 of these species (709 in another search; 753 species when other assemblies are included) encoded a second glycine tRNA (Fig. 1c), which is transcribed in mouse gut samples. This tRNA has G in place of the usual A at position 37 (G37), directly beside its UCC anticodon. The anticodon loop is thus complementary to all four bases of CGGA, with UCC matching the glycine codon and G37 matching the extra C (Fig. 1a). Such a G37–C pair has been seen in *E. coli* ribosomes, formed by a proline tRNA that lacked its usual G37 methylation and had already left the decoding (A) site and shifted frame [15]. The same pairing has been proposed to allow four-base reading in the mitochondria of some yeasts, whose cysteine tRNA also has G37 in place of A [8]. In TANB77, pairing with all four bases would let the ribosome insert one glycine and continue in the correct frame.
 
@@ -53,12 +67,14 @@ An extra C presents the ribosome with CGG, an arginine codon that is predicted [
 - **Method** tRNA genes were called with a custom program that predicts cloverleaf structures and, in the wider searches, with ARAGORN. Representatives of the branch were also searched with Infernal (Rfam model RF00005; threshold, 20 bits). Outside the branch, absence of the second glycine tRNA was assessed against a preset criterion in the 394 species in which most other tRNA genes were called.
 - **Outputs** Presence of the arginine tRNA for CGG and of the second glycine tRNA in each genome, and the proposed pairing of the anticodon loop with CGGA.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a natural glycine tRNA reads four-base codons in gut Clostridia of the order TANB77…*
 
 1. **Do ordinary glycine tRNAs read four bases at tryptophan codons when tryptophan runs short?** Four-base reading may be latent in many organisms, surfacing during starvation. If a G beside the anticodon lets the TANB77 tRNA read CGGA, the usual A might let other glycine tRNAs read UGGA while ribosomes wait at UGG for tryptophan. Two mitochondrial genes of a glass sponge appear to shift frame from UGG to a glycine codon [16], and ribosomes in tryptophan-depleted human melanoma cells stall at UGG and make frameshifted peptides [17]. An answer could show whether four-base codons evolve from errors that standard tRNAs already make.
 2. **Does the four-base codon exclude foreign plasmids and prophages, even those carrying the missing arginine tRNA?** A private genetic code could isolate a lineage from its neighbors’ genes. In recoded *Escherichia coli*, deleting tRNAs did not stop mobile elements that brought their own [18], but locking in a new code blocked such invaders [19]. TANB77 may have a natural lock, because reading four bases at CGG would garble foreign genes, whereas an imported arginine tRNA reading three bases would garble essential host genes. An answer might show whether such protection helps a new codon persist.
+
+### Block `refs`
 
 1. Gaydukova et al. 2023, Proceedings of the National Academy of Sciences. “Nontriplet feature of genetic code in *Euplotes* ciliates is a result of neutral evolution.” Sequenced transcriptomes of nine *Euplotes* species (eight by its abstract) and showed that internal stop codons specifying +1 or +2 frameshifting accumulate by neutral evolution. [Link](https://doi.org/10.1073/pnas.2221683120)
 2. Haen et al. 2014, Gene. “Eight new mtDNA sequences of glass sponges reveal an extensive usage of +1 frameshifting in mitochondrial translation.” Sequenced glass-sponge mitochondrial genomes and favored out-of-frame pairing at their +1 frameshift sites. [Link](https://doi.org/10.1016/j.gene.2013.10.041)
@@ -80,19 +96,19 @@ An extra C presents the ribosome with CGG, an arginine codon that is predicted [
 18. Nyerges et al. 2023, Nature. “A swapped genetic code prevents viral infections and gene transfer.” Mobile tRNAs enabled gene transfer and viral replication in *Escherichia coli* despite the genome-wide removal of three codons and the corresponding tRNA and release factor genes. [Link](https://doi.org/10.1038/s41586-023-05824-z)
 19. Zürcher et al. 2022, Science. “Refactored genetic codes enable bidirectional genetic isolation.” Locking rewritten genetic codes into synthetic *Escherichia coli* blocked invasion by mobile genetic elements, including viruses, that carried their own translation factors. [Link](https://doi.org/10.1126/science.add8943)
 
-### TANB77 species assemblies
+### Block `dat1`: TANB77 species assemblies
 
 GenBank assemblies, one per species, of 879 TANB77 species from GTDB
 
-### GTDB release 232
+### Block `dat2`: GTDB release 232
 
 Genome taxonomy listing 1,017 TANB77 species and 2,765 genomes
 
-### OpenGenome2
+### Block `dat3`: OpenGenome2
 
 Public genome collection holding the GTDB species genomes analyzed
 
-### Branch assemblies
+### Block `dat4`: Branch assemblies
 
 Genomes of 15 of the 16 species of the TANB77 branch and, last, of a 17th species grouped with it
 
@@ -113,12 +129,12 @@ Genomes of 15 of the 16 species of the TANB77 branch and, last, of a 17th specie
 - [GCA_949106495.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949106495.1/)
 - [GCA_051886195.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051886195.1/)
 
-### Rfam tRNA model
+### Block `dat5`: Rfam tRNA model
 
 Covariance model for tRNA genes used to search branch genomes
 
 - [RF00005](https://rfam.org/family/RF00005)
 
-### Disclosure
+### Block `disclosure`: Disclosure
 
 A patent application related to this conjecture has been filed.

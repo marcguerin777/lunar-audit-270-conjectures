@@ -1,20 +1,35 @@
-# CC-121: The mitochondria of some parasitoid wasps may read CU as a two-base codon for threonine
+# Original Conjecture CC-121 — The mitochondria of some parasitoid wasps may read CU as a two-base codon for threonine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/121
-- Catalog version: 3 (2026-12-17T16:20:08Z)
-- Official content_sha256: df995d1665bbfed2957f97f1601b2334a9b9bdae8c99ed8660b2445f503bc325
+- **Official URL**: https://conjectures.claude.com/c/121
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:08Z
+- **Content SHA-256**: `df995d1665bbfed2957f97f1601b2334a9b9bdae8c99ed8660b2445f503bc325`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-rule-chart.svg` | HTTP 200 | 41442 bytes | SHA-256 `097d25597cf53976e905d53fc629d249f72c1f721dd32f271e81724ab83acf57` | https://conjectures.claude.com/data/c/121/v3/files/097d25597cf53976e905d53fc629d249f72c1f721dd32f271e81724ab83acf57-41442/figures/ev-rule-chart.svg
+- `share.png` | HTTP 200 | 40517 bytes | SHA-256 `368ebb7f105f60cb30ee555f95f2873d5110f54e78be14ee1dc69fb698209411` | https://conjectures.claude.com/data/c/121/v3/files/368ebb7f105f60cb30ee555f95f2873d5110f54e78be14ee1dc69fb698209411-40517/share.png
+- `figures/ev-residue-chart.svg` | HTTP 200 | 43306 bytes | SHA-256 `53f9afda0d005d867d6b4570097506c5d7a8fc862ddb679b0da682b49eb298d5` | https://conjectures.claude.com/data/c/121/v3/files/53f9afda0d005d867d6b4570097506c5d7a8fc862ddb679b0da682b49eb298d5-43306/figures/ev-residue-chart.svg
+- `figures/ev-slip-chart.svg` | HTTP 200 | 26936 bytes | SHA-256 `8e5ead9f551ff33085e9c47587d6dc37c1c5fc8342a17117c646459c95587bcd` | https://conjectures.claude.com/data/c/121/v3/files/8e5ead9f551ff33085e9c47587d6dc37c1c5fc8342a17117c646459c95587bcd-26936/figures/ev-slip-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 57888 bytes | SHA-256 `933dfb30138802cf5bd5da25509a732b83f94c21bf2ca5fa7cc1421524a20ee6` | https://conjectures.claude.com/data/c/121/v3/files/933dfb30138802cf5bd5da25509a732b83f94c21bf2ca5fa7cc1421524a20ee6-57888/figures/ev-reads-chart.svg
+- `figure.svg` | HTTP 200 | 59840 bytes | SHA-256 `f144a8a2ec43fc3264a737bf3d10de4d005ecf4b5f186ff90b0206fcba7c83b2` | https://conjectures.claude.com/data/c/121/v3/files/f144a8a2ec43fc3264a737bf3d10de4d005ecf4b5f186ff90b0206fcba7c83b2-59840/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes read mRNA in triplets, so deleting one nucleotide normally shifts the reading frame and inactivates a gene. However, some agathidine parasitoid wasps have such deletions in apparently functional mitochondrial genes. If the conjecture is correct, a threonine codon shortened from ACU to CU would still be read as threonine, keeping these genes in frame. Two-base and three-base codons would then coexist in an animal genetic code. Evolution could thus change a codon’s length as well as its meaning in animal mitochondria, as once proposed for those of the protist *Perkinsus*.
 
+### Block `sum`
+
 Earlier studies proposed that RNA editing corrects the agathidine deletions or that ribosomes regain the reading frame by slipping back one nucleotide [1][2][3]. A third possibility, two-base decoding, has been shown for one bacterial tRNA in vitro and proposed for a second tRNA [4], but only inferred for mutant tRNAs in living bacteria [5][6] (Fig. 1a). Mitochondrial gene sequences from ten agathidine specimens now place 89% of the deletions within two codons of an in-frame CU, compared with 21% of simulated random deletions (Fig. 1b). This CU would normally begin a leucine triplet, but reading it as a complete codon removes nearly every frameshift (Fig. 1a). At positions conserved in at least 90% of other insects, CU almost always corresponds to threonine, even after a U, where a slip would give serine (UCU). Moreover, RNA from all three species tested still contains the deletions. Rather than editing their RNA, the mitochondria of some agathidines may thus routinely read CU as a two-base threonine codon.
+
+### Block `fig`
 
 ![The threonine codon ACU of other insects is shortened to CU in the mitochondrial mRNA of some agathidine wasps and may still be read as threonine, keeping the frame, above bars showing that 89% of deletions lie near CU against 21% of random ones and that all 23 deletions after U at conserved sites match threonine rather than serine.](figure.svg)
 
 Mitochondria of some agathidine wasps may read CU as a two-base threonine codon. (a) A one-nucleotide deletion, probably from the three-base codon ACU, leaves CU in the mRNA. Two-base decoding would keep the reading frame, whereas triplet decoding would give leucine and then out-of-frame residues (crosses). N is any base, and dashes mark proposed or predicted decoding. (b) Of 181 agathidine deletions, 161 (89%) lie within two codons of an in-frame CU, one that begins a codon, compared with 40 of 192 random deletions (21%) simulated in other braconid wasps. (c) Where CU follows U, a ribosome slipping back one nucleotide would read UCU as serine. Yet at conserved positions, where at least 90% of other insects share one residue, all 23 such deletions (at 11 positions) match threonine and none match serine. Both bars score the same deletions against other insects’ residue. A slip remains possible after UUU, where other insects favor serine at 7 of 14 positions, conserved or not.
 
-### Mitochondrial gene sequences from ten agathidine specimens place most one-nucleotide deletions near an in-frame CU.
+### Block `ev-rule`: Mitochondrial gene sequences from ten agathidine specimens place most one-nucleotide deletions near an in-frame CU.
 
 Frameshifts were common in the mitochondrial genes of agathidines but almost absent from those of 33 other species of braconid wasp (3 frameshifts in 108,593 codons). The position of each underlying deletion in the agathidines was estimated by alignment to protein profiles, without any assumption about CU. Of 181 deletions, 161 (89%) lay within two codons of an in-frame CU, that is, a CU that begins a codon. By contrast, only 40 of 192 random deletions (21%) simulated in the genes of other braconids lay this close (Fig. 2). In agathidine sequences assembled from insect trap samples, most deletions were also near CU (19 of 21). To test whether a two-base codon could restore the reading frame, each of the 16 dinucleotides was tried in turn. Of these, CU gave the best alignment in all 74 frameshifted gene fragments, although the next best dinucleotide matched 72.5% as many codons (under 70% was expected). In the ten specimens, CU hardly ever aligned as the start of a normal leucine triplet (CUN). Reading CU instead as a complete codon removed nearly every frameshift across 27,274 codons from these specimens and did not leave any premature stop codons.
 
@@ -29,7 +44,7 @@ Most one-nucleotide deletions in the mitochondrial genes of agathidine wasps lie
 - **Method** Custom programs aligned protein profiles to DNA, with the same penalty for a frameshift at any position. The second aligner used a profile built from other braconids’ *cox1* barcodes for the trap contigs and barcodes, and MAFFT profiles seeded from Swiss-Prot for whole mitochondrial genes. Random deletions in intact sequences provided the baselines, in which at most 38% of deletions lay near CU. Trap contigs needed at least 93% identity to an agathidine barcode over 200 nucleotides and were clustered at 97% identity. Thresholds were specified in advance, except for a 92% barcode-identity cutoff for the other public sequences. The trap data were chosen after other results were known.
 - **Outputs** Frameshifts, deletions, and CUN triplets were recorded for each specimen, gene, and alignment position, with positions numbered on honey bee proteins.
 
-### Raw DNA reads almost always contain the deletions, and so do RNA reads, which argues against RNA editing in the three species tested.
+### Block `ev-reads`: Raw DNA reads almost always contain the deletions, and so do RNA reads, which argues against RNA editing in the three species tested.
 
 The agathidine deletions are unlikely to be assembly errors, because they were present in all but one of about 3,800 DNA reads from seven specimens (Fig. 3). The deletions also appear to lie in functional genes rather than nuclear pseudogenes, which would coexist with an intact copy. Such a copy could not be found for 176 of 177 deletions, and dN/dS remained low downstream of the *cox1* deletions (0.04–0.21), as expected under purifying selection. The transcripts of these genes could still be corrected by RNA editing [1][2], which would add the missing nucleotide. However, in the agathidine *Liragathis javana*, an exact-match search did not detect an added nucleotide in any of 7,927 RNA-seq reads spanning 16 deletions (Fig. 3). A wider version of this search (an added nucleotide counted at any of 14 positions beside the match, not 3) readily detected editing in the slime mold *Physarum* (1,137 of 1,146 reads). When the whole *L. javana* library was aligned, insertions were rare both near the deletions (0.19% of reads) and elsewhere (0.10%). In two further agathidine species, the deletions were present in all 75 distinct RNA reads spanning them. Most mRNAs of these three species thus appear to remain uncorrected.
 
@@ -44,7 +59,7 @@ Agathidine wasp reads almost always contain the mitochondrial deletions, arguing
 - **Method** Reads were retrieved from both strands by exact matches to 13–16 nucleotides beside each deletion, with complete ACU codons and out-of-frame CU as negative controls. A custom program aligned the whole *L. javana* library and counted insertions within four nucleotides of a deletion in 84,439 reads. Contigs of any depth were searched for intact gene copies. The criterion for rejecting editing (insertions in under 1% of reads) and the dN/dS cutoffs were specified in advance. The 0.5 cutoff was set aside post hoc, after an exploratory comparison with species lacking deletions.
 - **Outputs** Intact gene copies and reads with or without an added nucleotide were counted for each deletion, and dN/dS was recorded for each species pair.
 
-### Insect protein alignments show that CU nearly always corresponds to threonine at strictly conserved positions, even where a ribosomal slip would give serine.
+### Block `ev-residue`: Insect protein alignments show that CU nearly always corresponds to threonine at strictly conserved positions, even where a ribosomal slip would give serine.
 
 The amino acid that CU would encode was inferred at strictly conserved positions, where at least 90% of 396 other insects share one residue. In 11 agathidine specimens, this residue was threonine for 74 of 75 deletions (Fig. 4). In addition, CU and the ordinary threonine codons (ACN) replaced each other between species, as expected if they encode the same amino acid. However, a ribosome could also regain the frame by skipping CU or by slipping back one nucleotide (a −1 slip). Skipping is unlikely, because the protein would lose a conserved residue, which is missing from other insects in only 2 of 17,593 cases. A slip would reread the nucleotide before CU, giving threonine (ACU) after A but serine (UCU) after U, whereas a two-base codon would give the same residue after either. Yet at strictly conserved positions, the shared residue was threonine for all 23 deletions in which CU follows U (Figs. 1c, 4). This result argues against a slip at these positions.
 
@@ -59,7 +74,7 @@ In agathidine wasp mitochondria, CU at one-nucleotide deletions nearly always co
 - **Method** The residues of the reference insects were counted at the alignment position of each deletion. The looser cutoff was 70% conservation among ichneumonoids. The more common of threonine and serine was counted as favored at a position, unless both were under 10%. One of the other aligners, a custom program, allowed two-nucleotide steps anywhere on MAFFT profiles of the arthropod proteins. The comparison of threonine with serine after U was specified in advance, whereas the analyses of UUU and of skipped residues were exploratory.
 - **Outputs** The reference residue, the preceding nucleotide, and the preceding codon were recorded for each deletion.
 
-### Sequences upstream of CU mostly do not permit a conventional ribosomal slip, and the nucleotide that a slip would reread varies between species.
+### Block `ev-slip`: Sequences upstream of CU mostly do not permit a conventional ribosomal slip, and the nucleotide that a slip would reread varies between species.
 
 The agathidine sequences were tested against two predictions of a conventional −1 ribosomal slip, a response to tRNA shortage that is known in bacteria [8] and debated in human mitochondria [9][10]. First, the P-site tRNA on the codon before CU must be able to re-pair one nucleotide upstream [8], but only 44 of 112 distinct sequence contexts (39%) allowed this re-pairing (Fig. 5a). Second, the nucleotide before CU should be constrained, because a slip would reread this third codon position as a first position. Yet this nucleotide differed between the closest species at 7 of 39 shared deletions (18%). This rate is closer to that of third codon positions (13.9%) than to that of first positions (3.9%; Fig. 5b). Such variation fits a two-base codon, although the tRNA that would read it is unidentified. A leucine tRNA normally reads CUN, but its gene was missing from the usual locus in all nine deletion-bearing specimens that could be checked, as it was in three relatives without deletions; a survey of mitochondrial genomes had also not recovered this gene in three agathidines [11]. Instead, a bacterial precedent makes the threonine tRNA a candidate. A frameshifting *Escherichia coli* tRNA [12] needs U36 in its anticodon to read two bases [4], and in the wasp mitochondria, only the threonine tRNA combines U36 with a G35 that could pair with the C of CU.
 
@@ -74,12 +89,14 @@ Agathidine wasp sequences before CU mostly do not permit a conventional −1 rib
 - **Method** Each context, defined as the codon before CU and one further upstream nucleotide, was counted once per position. A custom program tested whether the first two positions of that codon could both re-pair, allowing G·U pairs. The cutoffs, specified in advance, were re-pairing in at least 60% of contexts to support a slip and in under 35% to reject one. Changes in the nucleotide before CU were counted in species pairs under 10% divergence, and the stricter comparisons used matched codons or excluded conserved threonine positions. The analyses of conserved positions and of A before CU were exploratory. Contigs were searched for the leucine tRNA gene upstream of *nad1*.
 - **Outputs** The analysis recorded the pairing class of each context, the observed and expected changes before CU in each comparison, and the presence of the tRNA gene in each specimen.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If mitochondria of some agathidine wasps read CU as a two-base codon for threonine…*
 
 1. **Can other codons beginning with A shrink to two bases once a competing tRNA is lost?** The triplet code may contain a two-base code, normally hidden by competition among tRNAs. In isolated *Escherichia coli* ribosomes, an rRNA adenine can mimic a codon’s first base [4], letting one tRNA read GC as AGC. Reading CU as ACU fits this pattern, and the wasps may lack the competing leucine tRNA, a kind of loss implicated in mitochondrial code changes [14] in other eukaryotes. Finding CG read as threonine (ACG) where the competing arginine tRNA is missing could reveal a general route to two-base codons.
 2. **Have the wasps’ mitochondrial proteins evolved through short frameshifts that a downstream CU corrects?** Mixing codon lengths could make a genetic code partly self-correcting. After a one-base deletion, a two-base step at the first CU in the shifted frame would restore the original frame, much as certain words resynchronize some variable-length digital codes [15]. Unless a stop codon intervened, one mutation could thus rewrite several amino acids, as paired frameshifts apparently did in a few human genes [16]. Short rewritten stretches, each ending in threonine, might show that normally destructive mutations now supply protein variation.
+
+### Block `refs`
 
 1. Sharkey et al. 2022, ZooKeys. “More discussion of minimalist species descriptions and clarifying some misconceptions contained in Meier et al. 2021.” Agathidine *cox1* barcodes with one-base deletions were argued to be functional, carrying a subfamily-wide −1 frameshift possibly removed by unknown RNA editing, not pseudogenes. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC9848685/)
 2. Hrcek et al. 2011, Molecular Ecology Resources. “Molecular detection of trophic links in a complex insect host–parasitoid food web.” DNA barcoding of hosts, parasitoids, and tissue remnants revealed a caterpillar–parasitoid food web; frequent one-base deletions in agathidine barcodes were suggested to be corrected by RNA editing or −1 frameshifting. [Link](https://pubmed.ncbi.nlm.nih.gov/21535428/)
@@ -98,7 +115,7 @@ Agathidine wasp sequences before CU mostly do not permit a conventional −1 rib
 15. Ferguson and Rabinowitz 1984, IEEE Transactions on Information Theory. “Self-synchronizing Huffman codes (Corresp.).” Some variable-length binary codes were shown to contain a codeword that resynchronized the decoder regardless of the slippage before that codeword. [Link](https://doi.org/10.1109/tit.1984.1056931)
 16. Biba et al. 2022, Molecular Biology and Evolution. “Pairs of Mutually Compensatory Frameshifting Mutations Contribute to Protein Evolution.” A screen of vertebrate and insect genomes for pairs of mutually compensating frameshift mutations found six genes that passed stringent filtering, three of them human. [Link](https://doi.org/10.1093/molbev/msac031)
 
-### Agathidine sequencing runs
+### Block `dat1`: Agathidine sequencing runs
 
 DNA capture runs of seven agathidine genera, *Liragathis javana* RNA, and moth larvae carrying an agathidine
 
@@ -117,7 +134,7 @@ DNA capture runs of seven agathidine genera, *Liragathis javana* RNA, and moth l
 - [SRR26527548](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26527548)
 - [SRR26527566](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26527566)
 
-### Other wasp runs
+### Block `dat2`: Other wasp runs
 
 *Therophilus tumidulus*, *Sigalphus*, *Acampsis alternipes*, the fairyfly *Chrysoctonus*, and braconid control projects
 
@@ -128,7 +145,7 @@ DNA capture runs of seven agathidine genera, *Liragathis javana* RNA, and moth l
 - [PRJNA1254093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1254093)
 - [PRJNA1513666](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1513666)
 
-### Insect trap runs
+### Block `dat3`: Insect trap runs
 
 Public trap metabarcoding runs whose contigs match agathidine barcodes
 
@@ -144,11 +161,11 @@ Public trap metabarcoding runs whose contigs match agathidine barcodes
 - [SRR36021619](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36021619)
 - [SRR35990242](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35990242)
 
-### Barcode libraries
+### Block `dat4`: Barcode libraries
 
 BIOSCAN-5M and CanadianInvertebrates-ML insect *cox1* barcodes, and published agathidine barcodes
 
-### Editing and flatworm controls
+### Block `dat5`: Editing and flatworm controls
 
 RNA of the editing slime mold *Physarum* and of *Macrostomum* flatworms
 

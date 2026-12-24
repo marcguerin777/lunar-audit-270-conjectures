@@ -1,20 +1,35 @@
-# CC-221: Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages
+# Original Conjecture CC-221 — Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages
 
-- Official URL: https://conjectures.claude.com/genome-gazing/221
-- Catalog version: 1 (2026-12-17T16:21:08Z)
-- Official content_sha256: 8c4cd2bb7427b2195b9712d5078a2609b3e049c7dd1fa7407fe8203107caabb1
+- **Official URL**: https://conjectures.claude.com/c/221
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:08Z
+- **Content SHA-256**: `8c4cd2bb7427b2195b9712d5078a2609b3e049c7dd1fa7407fe8203107caabb1`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 61439 bytes | SHA-256 `1a7791b11fc46d7f979cdff78ef24cad47c10a39f909ed907e2aa1bd378cce4c` | https://conjectures.claude.com/data/c/221/v1/files/1a7791b11fc46d7f979cdff78ef24cad47c10a39f909ed907e2aa1bd378cce4c-61439/share.png
+- `figures/ev-genes-chart.svg` | HTTP 200 | 446412 bytes | SHA-256 `2a1f7daf1c2389973e12edc9ea1eaa6d31265f5a2473cedb146cecefc4540d05` | https://conjectures.claude.com/data/c/221/v1/files/2a1f7daf1c2389973e12edc9ea1eaa6d31265f5a2473cedb146cecefc4540d05-446412/figures/ev-genes-chart.svg
+- `figure.svg` | HTTP 200 | 37808 bytes | SHA-256 `64af2739768478e1a4c6cf78c0b7e9b936e43016978938e2fa4c85d31788d5b8` | https://conjectures.claude.com/data/c/221/v1/files/64af2739768478e1a4c6cf78c0b7e9b936e43016978938e2fa4c85d31788d5b8-37808/figure.svg
+- `figures/ev-strand-chart.svg` | HTTP 200 | 21399 bytes | SHA-256 `7463cd67f3073c115f3c68924f052e81f177d7ea088dccf8699941099debe2e0` | https://conjectures.claude.com/data/c/221/v1/files/7463cd67f3073c115f3c68924f052e81f177d7ea088dccf8699941099debe2e0-21399/figures/ev-strand-chart.svg
+- `figures/ev-nanopore-chart.svg` | HTTP 200 | 19614 bytes | SHA-256 `c3d7bdbada1797a8a36876c0b9a59aec06c531b03e46afb45f0bc6b7b1cbec9b` | https://conjectures.claude.com/data/c/221/v1/files/c3d7bdbada1797a8a36876c0b9a59aec06c531b03e46afb45f0bc6b7b1cbec9b-19614/figures/ev-nanopore-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 19325 bytes | SHA-256 `d10b742256320a3633076eb0f8e5439f8072f1de4bfe140ed23ee26025f9ac69` | https://conjectures.claude.com/data/c/221/v1/files/d10b742256320a3633076eb0f8e5439f8072f1de4bfe140ed23ee26025f9ac69-19325/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some phages protect their DNA from bacterial restriction enzymes by replacing guanine with a modified base. If the conjecture is correct, certain circular mobile elements in the infected cell would acquire this base too, at a cost to their replication or repair. They would limit this cost by keeping one strand almost free of guanine, even though this restricts the amino acids that some of their genes can encode. The chemical defense of one genome could thus reshape the sequence of another.
 
+### Block `sum`
+
 Enzymes that modify phage DNA can also act on plasmids [1] and perhaps on satellites [2], two kinds of mobile element that phages can package [3][4]. Public metagenomes now reveal a mostly aquatic family of circular elements (rings) that are likely hosted by flavobacteria and have almost no guanine (G) on one strand, largely regardless of the direction of transcription (Fig. 1a). The other strand is correspondingly poor in cytosine, and at the extreme a polymerase-like gene has none and so encodes only 15 kinds of amino acid. In a less extreme ring from Arctic brine, nanopore sequencing read only 44% of guanines correctly, compared with 94–95% of other bases, suggesting that G is modified. G was also misread in large phages from this brine and in many free rings, but rarely in rings integrated into chromosomes (Fig. 1b, c). The rings may thus acquire a large phage’s modified G and keep one strand nearly G-free to ease replication or repair rather than transcription (Fig. 1a).
+
+### Block `fig`
 
 ![A large phage’s proposed modified G would land on both strands of an ordinary DNA circle but mostly on one strand of a ring, whose nearly G-free strand may ease replication or repair, above bars showing that G is often misread in a ring and in large phages, and in end-joining reads rather than integrated rings.](figure.svg)
 
 Circular mobile elements (rings), likely hosted by flavobacteria, may acquire an unidentified modified guanine (G) from large phages. (a) A nearly G-free strand (0.5–5.0% G) would carry little modified G, which may ease replication or repair relative to ordinary elements, if these were modified on both strands. Solid outlines mark observations, dashed outlines mark proposals, and G positions are illustrative. (b) Nanopore sequencing often misreads modified bases. In one Arctic brine ring, it misread 56% of guanines, compared with 5–6% of other bases (control). It also misread 62% of guanines in large phages from this brine, compared with 13% in other viruses (control, excluding one read with 65% of guanines misread). (c) Among estuary rings and their relatives, G was misread (generally at least 35% of guanines wrong) in 54 of 108 nanopore reads that join the ring ends (free rings among them), compared with 9 of 182 other reads that continue into flanking DNA (integrated rings, control).
 
-### Sequences in a virus database reveal a family of mobile DNA rings, likely hosted by flavobacteria, with almost no guanine (G) on the template strand.
+### Block `ev-strand`: Sequences in a virus database reveal a family of mobile DNA rings, likely hosted by flavobacteria, with almost no guanine (G) on the template strand.
 
 A search of IMG/VR for sequences containing less than 5% of one base recovered a mostly aquatic family of 52 species-level groups. Thirteen of its sequences assembled as closed rings of 6–10 kb, whereas other copies were integrated in 30 genomes, nearly all from Flavobacteriales. Hi-C likewise linked rings to a flavobacterium, *Formosa*. As in some mitochondria [5][6], nearly all ring genes lie on a coding strand poor in cytosine (C), and the complementary template strand contains only 0.5–5.0% G (Fig. 2a). Substitutions were similarly biased, with the coding strand gaining C only about a quarter as often as the template (a ratio of 0.23 across 42 groups, compared with 1.27 in relatives of ordinary composition; Fig. 2b). However, rings did not lose C faster than their relatives, which argues against cytosine deamination as the cause. Another possible cause is transcription, which a G-poor template could aid because some modified forms of G hinder RNA polymerase (mainly at the promoter) [7]. The compositional bias would then switch strands at oppositely oriented genes, one of which occurs in 44 of 52 representative rings. When these genes were pooled, the bias instead continued across them, making transcription a less likely cause than replication or strand cleavage and repair. Finally, the rings were associated with the large phages proposed to supply a modified G. Close relatives of these phages occurred in 54 of 145 ring-containing samples, compared with 22.9 expected, a greater excess than for distantly related phages.
 
@@ -29,7 +44,7 @@ Mobile DNA rings, likely hosted by flavobacteria, have almost no guanine (G) on 
 - **Method** Custom programs computed the base composition of each strand. The family, which encodes two serine recombinases, was drawn from the 640 records with one base below a chosen cutoff of 5%, and its relatives were collected with HMMER. Sequences with joined ends were counted as closed rings. In four groups, the direction of each substitution was inferred from trios of sequences. Across 42 groups, substitutions were counted at silent third positions and intergenic sites of contigs with at least 97% identity to a group representative, and the ratio shown uses differences fixed between sister groups. The expectation for oppositely oriented genes was specified in advance. Hi-C mates were mapped by exact 27-mer matches. Phages were counted as close relatives at an exploratory cutoff of 66% terminase identity. The association of phages with rings was assessed from co-occurrence (Mantel-Haenszel odds ratio) and from sequencing depth across sample series (rank correlation).
 - **Outputs** Strand composition of each group, ratios for gain and loss of C, genomes with an integrated copy, Hi-C link counts, and observed and expected co-occurrence of rings and phages.
 
-### Metagenome assemblies show that some copies of the rings’ polymerase-like gene have lost cytosine (C) entirely, yet are under purifying selection in the three lineages measured.
+### Block `ev-genes`: Metagenome assemblies show that some copies of the rings’ polymerase-like gene have lost cytosine (C) entirely, yet are under purifying selection in the three lineages measured.
 
 A search of public assemblies for the ring family’s polymerase-like gene recovered 131 C-free loci (81 distinct genes) in five lineages, and protein trees indicate at least two independent losses of C. Because every codon for Ala, Pro, Thr, His, and Gln contains C, the encoded proteins use only 15 kinds of amino acid across their 515–561 residues (Fig. 3b). Among proteins of at least 400 residues, the same reduced amino acid alphabet was not found in six viromes or, apart from low-complexity sequences, in UniRef90. Despite this unusual composition, the ring proteins still resemble polymerases. They belong to the TV-Pol family of predicted primase-polymerases [8], and ESMFold2 modeled one of them with an A-family polymerase fold (Fig. 3a) (mean confidence, pLDDT, of 80.7, compared with 33.9 for a shuffled sequence). This fold also occurs in known and putative primases of other mobile elements [9][10]. Moreover, within the three lineages measured, the C-free genes had a ratio of nonsynonymous to synonymous variation (pN/pS) of only 0.11–0.26, compared with a median of 1.26 when read out of frame (Fig. 3c). These low ratios indicate that selection maintains the proteins.
 
@@ -44,7 +59,7 @@ Cytosine-free (C-free) polymerase-like genes of circular mobile elements show pu
 - **Method** In a nonexhaustive search, proteins that scored 200 bits or more against HMMER profiles of the family were grouped into lineages by single-linkage clustering at 80% identity (DIAMOND). A gene was examined for C only if its protein lacked all five amino acids that require this base, and loci were counted across projects that share reads. Protein trees were inferred with FastTree (LG model). To estimate pN/pS, a custom program pooled changes among A, G, and T in MAFFT codon alignments of up to eight genes per lineage. Intervals came from codon bootstraps, and the upper bound of 0.5 was specified in advance. Low-complexity sequences were recognized by their entropy and 3-mer diversity. One 528-residue protein was modeled with ESMFold2, and the models were searched against PDB and BFVD with Foldseek. Metatranscriptome read pairs that matched genes with few or no cytosines were scored for gene coverage and strand.
 - **Outputs** Numbers of C-free loci and distinct genes in each lineage, their placement on the trees, in-frame and out-of-frame pN/pS, counts of C-requiring residues, and confidence of the structure models.
 
-### Raw sequencing reads from one of these polymerase-like genes likewise contain almost no C, which argues against an artifact of assembly.
+### Block `ev-reads`: Raw sequencing reads from one of these polymerase-like genes likewise contain almost no C, which argues against an artifact of assembly.
 
 If the gene were C-free only in assemblies, the underlying reads would contain C (Fig. 4a). However, in 121 reads from sorted cells, drawn about equally from the two strands, C made up only 0.10% of the bases in the gene, far below the overall mismatch rate of about 2% (Fig. 4b). Reads of the gene from three other studies gave similar values, whereas C content was normal elsewhere in those runs. In addition, a single PacBio molecule contained an entire C-free reading frame of 527 codons. Even when PacBio molecules were collected by flanking sequence rather than by the gene itself, 14 of 41 from one lineage and its nearest neighboring lineage had a C-free gene (6 of 15 distinct genes), compared with 0 of 617 from other relatives. The sequencers themselves could have miscalled C, but ring sequences occur in runs from 12 Illumina and 2 PacBio instrument models. Moreover, miscalling C as G would give the coding strand 28.4% G between genes, whereas the most C-poor rings had a median of 17.5%. Miscalling would also break the reading frame, because replacing every C in 13 related genes did not leave any of them open beyond 255 codons. A systematic sequencing error is therefore a poor explanation for the missing C.
 
@@ -59,7 +74,7 @@ Raw reads of a polymerase-like gene from a ring (circular mobile element) contai
 - **Method** Exact matches to the C-free gene were used to recruit reads from the sorted cells and the three other studies. PacBio HiFi molecules were instead recruited by a 24-base match in each flank, within 2 kb of the gene and with T and C treated as equivalent. Custom programs tallied C by position and by read direction. Instrument models were recorded for the runs found by a k-mer search with nine rings. The intergenic composition expected if C were miscalled as G was predicted from a *Polaribacter* genome. To simulate miscalling in related genes, every C was replaced with T, G, or A, and the reading frames that stayed open were measured.
 - **Outputs** C content of reads at the gene (by study and strand), single molecules with a C-free reading frame, the instrument used for each run, and intergenic composition of each ring.
 
-### Nanopore reads of unamplified DNA suggest that many free rings and co-occurring large phages carry a modified G, whereas most chromosomal copies of the rings do not.
+### Block `ev-nanopore`: Nanopore reads of unamplified DNA suggest that many free rings and co-occurring large phages carry a modified G, whereas most chromosomal copies of the rings do not.
 
 Nanopore sequencing often misreads modified bases, and in one ring from Arctic brine it read only 44% of guanines correctly (Fig. 1b), compared with 94–95% of other bases. If rings acquire a modified G during phage infection, this base should occur in free rings, whose ends are joined, but not in chromosomal copies. Accordingly, among pooled estuary rings and their relatives, G was misread in half of the end-joining reads (54 of 108), but rarely in other reads that continued into flanking DNA (9 of 182; Fig. 5a). One chromosomal copy with a C-free gene was also read normally, suggesting that the errors do not arise from the sequence itself. In virus particles from the North Pacific, relatives of the rings formed concatemers, as marine satellites do [3], so misreading could be detected as disagreement between repeats. The repeats disagreed mainly at G in 17 of 22 such concatemers, compared with 42 of 11,228 concatemers overall. Finally, large phages from the brine are a candidate source of the modified G, as only 38% of their guanines were read correctly, compared with 87% in 38 reads of other viruses (a 39th, with 65% of its guanines misread, was excluded; Fig. 5b). The large phages also matched the brine ring’s error profile across sequence contexts more closely than ordinary DNA did. A related *Flavobacterium* phage, immuto_2-6A, replaces every G with a 7-deazaguanine [11], and 85 of 104 related phage genomes carry genes for making such bases. These genes were not found in rings, which may therefore obtain a modified G from a helper phage.
 
@@ -74,12 +89,14 @@ Nanopore errors suggest that many end-joining reads of rings (circular mobile el
 - **Method** Reads were recruited by exact k-mer matches and aligned with minimap2, and custom programs tallied the base calls. A read was generally counted as misread if at least 35% of its guanines were wrong. The brine ring was found by selecting G-poor reads, but the set of 58 reads and its controls were collected by matches without G. Concatemers were required to have repeats of at least 3 kb. Phage accuracy came from 7,941 brine reads aligned to another strain’s genome record of about 130 kb, and errors at G were compared between rings and phages across sequence contexts. Pathway genes were sought with DIAMOND and Pfam in phage genomes (*queC* with *folE* or *queD*) and, by comparison with cultured phages, in ring reading frames. Rings of different C content were compared by phylogenetically independent contrasts. The threshold for these contrasts, the prediction for free rings, the criterion for rejecting the link to related phages and the separate test in 16 further studies were specified in advance. The split of reads by pathway genes over ten studies was exploratory.
 - **Outputs** Accuracy at each base (by molecule, strand and ring form), counts of reads with misread G, errors at G by sequence context, agreement between concatemer repeats, and pathway genes in each genome.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If mobile DNA rings with one nearly guanine-free strand acquire modified guanine from large phages…*
 
 1. **Does the guanine-poor strand let rings colonize bacteria whose defenses attack the phage’s modified guanine?** Mobile DNA that survives defenses fatal to its carrier phage could bring genes into phage-resistant bacteria. Expressed in *Escherichia coli*, the defense enzyme Brig1 excises phage T4’s modified cytosines [13], and any counterpart for modified guanine would damage both phage strands but mainly one ring strand. The less damaged strand might restore the ring, much as *E. coli* rejects a uracil-containing strand [14] of phage M13 but uses its complement. An answer could show whether concentrating guanine on one strand helps evade bacterial immunity.
 2. **Did the rings’ polymerase-like proteins adapt convergently to losing five kinds of amino acid?** By making guanine costly, phages may have run a natural experiment on which amino acids proteins need. A guanine-free template strand cannot encode alanine, proline, threonine, histidine, or glutamine, and the polymerase-like gene apparently reached this extreme at least twice. A laboratory-simplified *Escherichia coli* enzyme worked without histidine or glutamine [15], and a mammalian enzyme that repeatedly lost selenocysteine acquired convergent changes in its catalytic domain [16]. Similar convergence in rings, beyond the replaced residues, could show how proteins adapt to a smaller alphabet.
+
+### Block `refs`
 
 1. Hutinet et al. 2019, Nature Communications. “7-Deazaguanine modifications protect phage DNA from host restriction systems.” Expressing phage 9g *dpdA* (with *gat-queC*) in *Escherichia coli* inserted 7-deazaguanines into plasmid DNA, conferring EcoRI resistance; phage CAjan lacking *dpdA* carried no modifications. [Link](https://doi.org/10.1038/s41467-019-13384-y)
 2. Dziewit and Radlinska 2016, PLoS ONE. “Two Inducible Prophages of an Antarctic *Pseudomonas* sp. ANT_H14 Use the Same Capsid for Packaging Their Genomes – Characterization of a Novel Phage Helper-Satellite System.” DNA of a putative satellite of an Antarctic *Pseudomonas* phage resisted the restriction digestion that the helper’s methyltransferase blocks. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4936722/)
@@ -98,7 +115,7 @@ Nanopore errors suggest that many end-joining reads of rings (circular mobile el
 15. Akanuma et al. 2002, Proceedings of the National Academy of Sciences. “Combinatorial mutagenesis to restrict amino acid usage in an enzyme to a reduced set.” A simplified *Escherichia coli* orotate phosphoribosyltransferase functioned in vivo without seven kinds of amino acid, including histidine and glutamine, but still contained alanine, proline, and threonine. [Link](https://doi.org/10.1073/pnas.222243999)
 16. Rees et al. 2024, Genome Biology and Evolution. “Ancient Loss of Catalytic Selenocysteine Spurred Convergent Adaptation in a Mammalian Oxidoreductase.” Glutathione peroxidase 6 independently exchanged selenocysteine for cysteine in several mammalian lineages, lost its classic activity, and acquired additional, convergent changes in its catalytic domain. [Link](https://doi.org/10.1093/gbe/evae041)
 
-### IMG/VR v4.1
+### Block `dat1`: IMG/VR v4.1
 
 Virus-like sequences containing the ring family, its references, and three 528-codon genes without C
 
@@ -108,21 +125,21 @@ Virus-like sequences containing the ring family, its references, and three 528-c
 - [3300018036_002496](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300018036)
 - [3300000128_000384](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300000128)
 
-### Arctic brine nanopore runs
+### Block `dat2`: Arctic brine nanopore runs
 
 Native nanopore reads of sea-ice brine, with a Tara Oceans assembly as ring reference
 
 - [PRJNA1227241](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1227241)
 - [ERR2762146](https://www.ebi.ac.uk/ena/browser/view/ERR2762146)
 
-### Estuary nanopore runs
+### Block `dat3`: Estuary nanopore runs
 
 Native nanopore reads of San Francisco estuary and sea water (the 11 estuary runs come from one sample and form seven read sets)
 
 - [PRJNA998863](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA998863)
 - [PRJNA1435553](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1435553)
 
-### Station ALOHA particle runs
+### Block `dat4`: Station ALOHA particle runs
 
 Nanopore reads, Illumina reads (SRR20299298, SRR20299299), and assemblies of virus, tailed-phage, and vesicle fractions of the North Pacific
 
@@ -133,7 +150,7 @@ Nanopore reads, Illumina reads (SRR20299298, SRR20299299), and assemblies of vir
 - [SRR20299301](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20299301)
 - [SRR20299303](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20299303)
 
-### Raw reads at gene
+### Block `dat5`: Raw reads at gene
 
 Short and long reads covering the polymerase-like gene without C
 
@@ -149,7 +166,7 @@ Short and long reads covering the polymerase-like gene without C
 - [PRJNA1220791](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1220791)
 - [PRJNA1220805](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1220805)
 
-### Metatranscriptome runs
+### Block `dat6`: Metatranscriptome runs
 
 Reads filed as RNA, searched for transcripts of the polymerase-like gene without C
 
@@ -157,7 +174,7 @@ Reads filed as RNA, searched for transcripts of the polymerase-like gene without
 - [PRJNA816919](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA816919)
 - [PRJNA1198199](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1198199)
 
-### Genomes and chromosome pieces
+### Block `dat7`: Genomes and chromosome pieces
 
 *Flavobacterium* phage immuto_2-6A, strain LSUCC0859, a Flavobacteriaceae piece, a *Polaribacter* genome, and *Formosa* sp. Hel3_A1_48
 
@@ -167,12 +184,12 @@ Reads filed as RNA, searched for transcripts of the polymerase-like gene without
 - [GCA_943846595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_943846595.1/)
 - [GCF_001735715.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001735715.1/)
 
-### Structures shown
+### Block `dat8`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [3KTQ](https://www.rcsb.org/structure/3KTQ)
 
-### Acknowledgment
+### Block `dat9`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

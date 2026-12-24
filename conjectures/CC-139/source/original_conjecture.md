@@ -1,20 +1,34 @@
-# CC-139: Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria
+# Original Conjecture CC-139 — Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/139
-- Catalog version: 3 (2026-12-17T16:20:21Z)
-- Official content_sha256: 8c94516841e3713d45ee1ed1735177b17d842dad31dcbf4265856dd5e3cb51d8
+- **Official URL**: https://conjectures.claude.com/c/139
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:21Z
+- **Content SHA-256**: `8c94516841e3713d45ee1ed1735177b17d842dad31dcbf4265856dd5e3cb51d8`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 65470 bytes | SHA-256 `26461de221fb1e4f297de7246492e64f987c20747647bb7a1d2c6f54e5a46f34` | https://conjectures.claude.com/data/c/139/v3/files/26461de221fb1e4f297de7246492e64f987c20747647bb7a1d2c6f54e5a46f34-65470/figure.svg
+- `share.png` | HTTP 200 | 45367 bytes | SHA-256 `2c55e1643fdf0bb6bb8b6f9abe31ebbf7c98c88f6cf95bb21561defd92f305e0` | https://conjectures.claude.com/data/c/139/v3/files/2c55e1643fdf0bb6bb8b6f9abe31ebbf7c98c88f6cf95bb21561defd92f305e0-45367/share.png
+- `figures/ev-homology-chart.svg` | HTTP 200 | 33792 bytes | SHA-256 `8331b6a71d176bbaddbd6f01552289bd7897e798051fa007c4002674159e8808` | https://conjectures.claude.com/data/c/139/v3/files/8331b6a71d176bbaddbd6f01552289bd7897e798051fa007c4002674159e8808-33792/figures/ev-homology-chart.svg
+- `figures/ev-dna-chart.svg` | HTTP 200 | 27309 bytes | SHA-256 `ad515dbf1199c0d08eee2f08feb7add93f1ec11e2e4a85a960cb67315403b897` | https://conjectures.claude.com/data/c/139/v3/files/ad515dbf1199c0d08eee2f08feb7add93f1ec11e2e4a85a960cb67315403b897-27309/figures/ev-dna-chart.svg
+- `figures/ev-cassette-chart.svg` | HTTP 200 | 27171 bytes | SHA-256 `f7a11d3cb2d050bd57d5309dd18321d036301b6b48d7d0260e6ac66e7e590aca` | https://conjectures.claude.com/data/c/139/v3/files/f7a11d3cb2d050bd57d5309dd18321d036301b6b48d7d0260e6ac66e7e590aca-27171/figures/ev-cassette-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Notch receptors carry a short sugar chain on their epidermal growth factor-like (EGF) repeats. This chain tunes Notch signaling and is built by an enzymatic pathway described only in animals, although some of their single-celled relatives encode homologs of its three enzymes. If the conjecture is correct, a soil acidobacterium and some of its relatives would also carry this pathway. They encode candidates for all three enzymes, the clearest being the final one, XXYLT1, and could use them to build the same chain on bacterial EGF repeats. This form of protein glycosylation would then span two domains of life.
 
+### Block `sum`
+
 One of the sugar chains on Notch begins with a glucose, which the enzyme POGLUT1 attaches to EGF repeats at a consensus sequence, the O-glucosylation motif [1][2]. GXYLT then adds a xylose [1][3], and XXYLT1 completes the chain with a second xylose [4][5] (Fig. 1a). The genome assembly of a soil acidobacterium, DASYKS01 sp040005235, now reveals part of a gene whose predicted product is 52–54% identical to three vertebrate XXYLT1 proteins (Fig. 1b). Although this gene resembles animal genes, its neighbors and codon composition indicate that it lies in bacterial DNA. Moreover, raw sequencing reads place the gene in a cassette with POGLUT1-like, GXYLT-like and EGF-repeat genes, and some related bacteria carry similar cassettes. The EGF repeats encoded by such cassettes are candidate substrates, because 31 of 35 contain the O-glucosylation motif, compared with 7 of 72 repeats encoded elsewhere (Fig. 1c). The acidobacterium may therefore encode the whole pathway, building a glucose–xylose–xylose chain on bacterial EGF-repeat proteins, with the strongest sequence support for its XXYLT1 ortholog (Fig. 1a).
+
+### Block `fig`
 
 ![Animal XXYLT1 adds the final xylose of a three-sugar chain on Notch EGF repeats, and a soil acidobacterium with a cassette of similar genes may build the same chain (dashed) on its own EGF repeats, above bars of protein identity and of how often the repeats carry the O-glucosylation motif.](figure.svg)
 
 A soil acidobacterium may encode an ortholog of XXYLT1, the animal enzyme that completes a sugar chain on Notch epidermal growth factor-like (EGF) repeats. (a) In animals, POGLUT1 attaches glucose (circle), and then GXYLT and XXYLT1 each add a xylose (star). Raw DNA reads place the acidobacterium’s partly assembled *XXYLT1*-like gene in a cassette whose products may build the same chain. Pointed boxes are genes. One fused gene encodes a GXYLT-like and POGLUT1-like protein (699 residues), and a second EGF gene (219 residues) lies between the fused gene and the *XXYLT1*-like gene. Solid lines mark observed features, and dashed lines mark proposed ones. Repeat numbers and, in part, gene order are illustrative. (b) The predicted bacterial protein fragment is 54% identical to chicken XXYLT1 and 52% to shrew and shark XXYLT1, compared with 24% (over 145 residues) to the control, the related enzyme mouse GXYLT2. (c) The O-glucosylation motif is the sequence in which POGLUT1 attaches glucose (circle) to serine (S), with x denoting any residue. This motif occurs in 31 of 35 EGF repeats encoded near cassettes in related bacteria, compared with 7 of 72 control repeats encoded elsewhere in Acidobacteriota genomes.
 
-### Sequence alignments show that a predicted protein fragment from a soil acidobacterium is closer to animal XXYLT1 than to any other known enzyme.
+### Block `ev-homology`: Sequence alignments show that a predicted protein fragment from a soil acidobacterium is closer to animal XXYLT1 than to any other known enzyme.
 
 The genome assembly of the soil acidobacterium DASYKS01 sp040005235 contains a gene that is cut short by the end of a contig and encodes a 273-residue protein fragment. This fragment appears to be the C-terminal part of a longer protein, because a metagenome encodes a complete, 339-residue counterpart (98% identical where they overlap). Among proteins of known structure, the fragment’s best sequence match by far was mouse XXYLT1, to which it aligned across almost the entire catalytic domain (E = 5.2 × 10⁻⁹³, compared with 4.3 × 10⁻⁸ for the next match, LARGE1; Fig. 2b). In pairwise alignments, the fragment was 52–54% identical to three vertebrate XXYLT1 proteins (a separate comparison gave 50.7% identity to the mouse and human enzymes). By contrast, mouse GXYLT2, a relative of XXYLT1 in glycosyltransferase family GT8 [6], aligned over only 145 residues and was 24% identical (Fig. 2a). The resemblance to XXYLT1 also held at the active site, where the DxD motif and other presumed catalytic residues were conserved. Likewise, XXYLT1-like proteins from the acidobacterium’s taxonomic family shared 7 of 8 tested active-site residues with mouse XXYLT1. Both the overall sequence and the active site therefore point to the bacterial protein as a candidate XXYLT1 ortholog.
 
@@ -29,7 +43,7 @@ A predicted protein fragment from a soil acidobacterium most closely resembles t
 - **Method** The translated fragment was searched against PDB sequences with phmmer, and pairwise identities were calculated with BLASTP. The fragment was also scored against NCBIfam and the Pfam GT8 model (gathering cutoff, 24.3 bits). Its conservation was inspected at presumed metal-binding and donor-binding positions (mouse D225, D227, L327, Q330 and H382).
 - **Outputs** E-value, bit score and aligned range for each match, percent identity for each protein pair, and conservation of each inspected residue.
 
-### Genome assemblies indicate that the XXYLT1-like gene lies in bacterial DNA, despite its resemblance to animal genes.
+### Block `ev-dna`: Genome assemblies indicate that the XXYLT1-like gene lies in bacterial DNA, despite its resemblance to animal genes.
 
 To test for contamination with animal DNA, the XXYLT1-like gene of the soil acidobacterium was compared with its neighbors and was sought in other genomes. The gene is free of introns, and the GC content of its third codon positions (0.87) lies within the range of four neighboring genes (0.73–0.92). Human XXYLT1 has a similar value (0.88), so this measure alone does not exclude a vertebrate source, but in separate counts the gene’s choices among synonymous codons matched its own genome and not human genes. The neighbors are themselves typical bacterial genes, with products that include an IS200-like transposase, an M14 carboxypeptidase and a hydrolase (Fig. 3a). The carboxypeptidase and hydrolase genes also accompany the XXYLT1-like gene in another member of the acidobacterium’s genus, where their order and orientation are conserved (Fig. 3a). A wider search, covering one genome from each prokaryotic species, found ten close homologs of the XXYLT1-like gene (81–95% amino acid identity; Fig. 3b). All ten lie in metagenome-assembled genomes of Acidobacteriota, and two are embedded in long sequences (a 7.66-Mb chromosome and an 8.38-Mb contig). Thus, the codon composition, neighbors and distribution of the gene all argue against contamination.
 
@@ -44,7 +58,7 @@ The neighbors and distribution of a soil acidobacterium’s *XXYLT1*-like gene a
 - **Method** A custom program calculated GC content at each codon position, and neighboring genes were annotated with Pfam [8]. Homologs were sought in the genomes, plasmids and phages, and gene order was compared with that of a relative from the same genus. Direct and inverted repeats were located near the gene, and continuity across them was checked with metagenomic contigs and read pairs.
 - **Outputs** GC content by gene and codon position, domain matches of neighboring genes, protein identity and contig length for each homologous locus, and the aligned span of each metagenomic contig.
 
-### Genomes of related bacteria show that the XXYLT1-like gene usually lies in a cassette with candidate genes for the rest of the animal pathway.
+### Block `ev-cassette`: Genomes of related bacteria show that the XXYLT1-like gene usually lies in a cassette with candidate genes for the rest of the animal pathway.
 
 Because XXYLT1 acts on EGF repeats that POGLUT1 and GXYLT have already modified, genes for these two enzymes and for EGF-repeat proteins were sought near the bacterial XXYLT1-like gene. Of 12 loci in related bacteria, all but one encoded a POGLUT1-like domain upstream (directly upstream at six loci; another gene lies in between at five loci), and most also encoded a GXYLT-like domain (nine loci) and EGF-repeat proteins (ten loci; Fig. 4). In several genomes, the three enzyme domains are fused into one predicted protein. By contrast, the assembly of the soil acidobacterium itself, although 100% complete as judged by marker genes, did not yield the POGLUT1-like, GXYLT-like or EGF-repeat genes. Raw DNA reads from two samples nevertheless placed all three just upstream of the XXYLT1-like gene (Fig. 1a), and 30 read pairs joined this gene to the rest of the cassette. Across the acidobacterium’s taxonomic family (UBA5704), the cassette is patchily distributed, with the XXYLT1-like gene found in only 11 of 92 species. Where the cassette does occur, its EGF repeats usually contain the O-glucosylation motif, at which animals attach the sugar chain [1]. This motif was present in 31 of 35 repeats encoded near cassette genes in 12 genomes, compared with only 7 of 72 repeats not encoded near such genes (Fig. 1c). The latter repeats were sought across Acidobacteriota, and all seven with the motif lie in family UBA5704. The 12 genomes do not include that of the soil acidobacterium itself, and two of them lack the XXYLT1-like gene. The cassettes thus encode candidates both for the three enzymes and for their substrates.
 
@@ -59,7 +73,7 @@ In relatives of the soil acidobacterium, the *XXYLT1*-like gene usually lies in 
 - **Method** A custom program predicted genes from GC content at third codon positions. Domains were assigned by Pfam and PDB searches, and EGF repeats were scored for the motif. The assembly of the soil acidobacterium was searched for cassette genes with protein queries, the Pfam GT90 model, TBLASTN and six-frame motif scans. Species were counted with release 232 of the Genome Taxonomy Database [9].
 - **Outputs** Gene content of each locus, best matches for each domain, presence of the motif in each EGF repeat, and the number of species with the gene.
 
-### Gene trees place the bacterial homologs within the XXYLT1 clade but leave their origin unresolved.
+### Block `ev-tree`: Gene trees place the bacterial homologs within the XXYLT1 clade but leave their origin unresolved.
 
 To trace the origin of the bacterial XXYLT1-like proteins, a maximum-likelihood tree of 48 sequences was built and rooted on the related enzyme GXYLT. In this tree, all 13 bacterial proteins formed a single group within the XXYLT1 clade (100/100 on two measures of branch support). An ancient bacterial lineage should branch outside the animal sequences, but this group was instead sister to the vertebrate enzymes (support 100/99) and nested among bilaterian sequences (95/89), as expected for a gene acquired from an animal. Database searches likewise suggested a eukaryotic source, because the closest matches from named species were animal proteins, and the nearest protein clusters in the ESM Metagenomic Atlas [10] were entirely eukaryotic. However, the gene does not appear to be a recent acquisition, given that the bacterial proteins have diverged into two subclades that share only about 60% amino acid identity. The position and divergence of the bacterial group are therefore consistent with an old transfer from an animal.
 
@@ -70,12 +84,14 @@ To trace the origin of the bacterial XXYLT1-like proteins, a maximum-likelihood 
 - **Method** Invertebrate sequences were chosen for taxonomic spread from 120 search matches. Near-duplicate bacterial sequences, partial or redundant metagenomic sequences and three vertebrate sequences were excluded. Maximum-likelihood trees were inferred under the LG+C20+F+G4 model, with nesting within Metazoa as the preset test of transfer from an animal. The approximately unbiased (AU) topology test was used to compare the best XXYLT1 tree with one in which the animal sequences were constrained to form a clade.
 - **Outputs** The topology of each tree, two support values for each branch, and the log-likelihood difference and AU p-value of the constrained tree.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a soil acidobacterium’s XXYLT1 ortholog completes a Notch-type sugar chain on bacterial EGF repeats…*
 
 1. **Does the acidobacterium export nucleotide sugars to its periplasm to glycosylate folded EGF repeats?** To run an animal glycosylation pathway, a bacterium may have to use its periplasm like an endoplasmic reticulum. Mammalian POGLUT1, which starts the chain, distinguishes folded from unfolded EGF repeats [11], so the bacterial enzymes may work in the periplasm, where these disulfide-bonded repeats should fold. Bacteria normally deliver sugars there on lipid carriers, but human XXYLT1 uses the nucleotide sugar UDP-xylose [5]. An answer could reveal a bacterial counterpart of the human transporter that moves UDP-xylose into a different compartment, the Golgi [12].
 2. **Does the sugar chain stand in for stabilizing amino acids in the bacterial EGF repeats?** A sugar chain that tunes signaling in animals may have a structural role in bacteria. Individual sugars on mammalian Notch1 can act as surrogate amino acids [13] in ligand binding, and the three-sugar chain fills a groove on an animal EGF repeat [14], apparently stabilizing the repeat. Acidobacterial repeats that lack the chain’s attachment motif may instead fill that groove with bulky amino acids. Comparing repeats with and without the motif could show how evolution trades amino acids for sugars.
+
+### Block `refs`
 
 1. Lee et al. 2013, PLoS Genetics. “Negative Regulation of Notch Signaling by Xylose.” Studied xylosylation of *Drosophila* Notch, using the C1-X-S-X-(P/A)-C2 *O*-glucosylation consensus; *O*-glucose occupied predicted sites, while Shams-added xylose on EGF16–20 inhibited signaling. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3675014/)
 2. Li et al. 2017, Nature Communications. “Structural basis of Notch O-glucosylation and O–xylosylation by mammalian protein–O-glucosyltransferase 1 (POGLUT1).” POGLUT1 recognized and glucosylated Notch EGF repeats, and it co-evolved with them in animals. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC5543122/)
@@ -92,20 +108,20 @@ To trace the origin of the bacterial XXYLT1-like proteins, a maximum-likelihood 
 13. Luca et al. 2015, Science. “Structural basis for Notch1 engagement of Delta-like 4.” In a crystal structure of Notch1 bound to its ligand DLL4, O-fucose and O-glucose acted as surrogate amino acids, making specific and essential contacts with the ligand. [Link](https://doi.org/10.1126/science.1261093)
 14. Takeuchi et al. 2017, Journal of Biological Chemistry. “O-Glycosylation modulates the stability of epidermal growth factor-like repeats and thereby regulates Notch trafficking.” O-glucose stabilized a single EGF repeat against unfolding, and a crystal structure showed the full trisaccharide filling a surface groove and making multiple contacts with the protein. [Link](https://doi.org/10.1074/jbc.m117.800102)
 
-### Acidobacterial genome
+### Block `dat1`: Acidobacterial genome
 
 Genome of the soil acidobacterium DASYKS01 sp040005235 containing the 273-codon XXYLT1-like fragment
 
 - [GCA_040005235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040005235.1/)
 - [JBDTZG010000109.1](https://www.ncbi.nlm.nih.gov/nuccore/JBDTZG010000109.1)
 
-### Mouse XXYLT1 structure
+### Block `dat2`: Mouse XXYLT1 structure
 
 Crystal structure of *Mus musculus* XXYLT1, the best match to the bacterial fragment
 
 - [4wlg](https://www.rcsb.org/structure/4WLG)
 
-### Partner enzyme structures
+### Block `dat3`: Partner enzyme structures
 
 Human POGLUT1, *Drosophila* Rumi and EOGT structures matched by cassette domains
 
@@ -113,12 +129,12 @@ Human POGLUT1, *Drosophila* Rumi and EOGT structures matched by cassette domains
 - [5f84](https://www.rcsb.org/structure/5F84)
 - [9wjk](https://www.rcsb.org/structure/9WJK)
 
-### Pfam GT8 family
+### Block `dat4`: Pfam GT8 family
 
 Glycosyltransferase family 8 profile; the bacterial fragment scores below its cutoff
 
 - [PF01501](https://www.ebi.ac.uk/interpro/entry/pfam/PF01501/)
 
-### GTDB taxonomy
+### Block `dat5`: GTDB taxonomy
 
 Genome taxonomy placing the acidobacterium in family UBA5704, release 232

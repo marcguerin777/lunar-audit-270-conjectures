@@ -1,20 +1,35 @@
-# CC-019: A freshwater myxobacterium may restore dozens of interrupted kinase genes by precisely excising DNA elements
+# Original Conjecture CC-019 — A freshwater myxobacterium may restore dozens of interrupted kinase genes by precisely excising DNA elements
 
-- Official URL: https://conjectures.claude.com/genome-gazing/19
-- Catalog version: 6 (2026-12-17T16:18:54Z)
-- Official content_sha256: 88ecbf2b7c65853e2690b4ccc79fc2dc55abb39dd95957e50bc8a4748337d637
+- **Official URL**: https://conjectures.claude.com/c/19
+- **Catalog Version**: v6 | **Released**: 2026-12-17T16:18:54Z
+- **Content SHA-256**: `88ecbf2b7c65853e2690b4ccc79fc2dc55abb39dd95957e50bc8a4748337d637`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-relatives-chart.svg` | HTTP 200 | 19681 bytes | SHA-256 `07e35c855607284870bcd28cf9ba5865cde40e28bafd471f1abb2b6c8adfcc54` | https://conjectures.claude.com/data/c/19/v6/files/07e35c855607284870bcd28cf9ba5865cde40e28bafd471f1abb2b6c8adfcc54-19681/figures/ev-relatives-chart.svg
+- `figures/ev-joints-chart.svg` | HTTP 200 | 16682 bytes | SHA-256 `462772356153be13202f89df2891d34bf579d7617cb3e8cab3859fdceeaaecd9` | https://conjectures.claude.com/data/c/19/v6/files/462772356153be13202f89df2891d34bf579d7617cb3e8cab3859fdceeaaecd9-16682/figures/ev-joints-chart.svg
+- `figures/ev-genes-chart.svg` | HTTP 200 | 16401 bytes | SHA-256 `8008522d9dcdeff047297b88b319e9ec8ccb39f02a709009f017001858892ff5` | https://conjectures.claude.com/data/c/19/v6/files/8008522d9dcdeff047297b88b319e9ec8ccb39f02a709009f017001858892ff5-16401/figures/ev-genes-chart.svg
+- `figures/ev-linkage-chart.svg` | HTTP 200 | 18362 bytes | SHA-256 `832027efb9b573d41b900e44880a17a62d64c7eccd7f24d5d4b04b7e40a83e63` | https://conjectures.claude.com/data/c/19/v6/files/832027efb9b573d41b900e44880a17a62d64c7eccd7f24d5d4b04b7e40a83e63-18362/figures/ev-linkage-chart.svg
+- `figure.svg` | HTTP 200 | 37510 bytes | SHA-256 `9eeca7363a6a77be749b9591dc10cd76a5cfd5d39b1c2f9812b0cd0f769448d8` | https://conjectures.claude.com/data/c/19/v6/files/9eeca7363a6a77be749b9591dc10cd76a5cfd5d39b1c2f9812b0cd0f769448d8-37510/figure.svg
+- `share.png` | HTTP 200 | 42899 bytes | SHA-256 `fc57651eeecd6d7b325d656b1ab9c7b8fdb1a4063612ea81847b09e790a60a61` | https://conjectures.claude.com/data/c/19/v6/files/fc57651eeecd6d7b325d656b1ab9c7b8fdb1a4063612ea81847b09e790a60a61-42899/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some genes become intact only when a DNA element that interrupts them is excised. Ciliates keep many such genes interrupted in the germline and restore them in the somatic genome, but bacteria are known to restore relatively few. If the conjecture is correct, a freshwater myxobacterium would be an exception, restoring many genes in some chromosome copies while leaving them interrupted in others. Like ciliates and some cyanobacteria, this bacterium could then maintain two versions of its genome, which in its case would differ at many genes.
 
+### Block `sum`
+
 Bacteria excise gene-interrupting elements mainly in specialized cells, such as spore mother cells [1] and the nitrogen-fixing cells of some filamentous cyanobacteria [2]. These cyanobacteria have up to a dozen reported elements per genome [3][4], or 39 if unconfirmed candidates are included [2], whereas the ciliate *Paramecium* has some 45,000 [5]. Short metagenomic reads from a laboratory freshwater biofilm now reveal signatures of excision at about 150 sites assigned to an uncultured myxobacterium. At a typical site, about half of the chromosome copies carry an element. In the other half, the element is missing and its flanks are joined, often completing the coding sequence of a kinase domain. Closely spaced elements are usually retained or lost together, and long reads from several related myxobacteria show the same linkage and also capture lost elements as free DNA rings. The freshwater myxobacterium may thus precisely excise about 150 elements, restoring dozens of interrupted genes, most of which encode kinases (Fig. 1a).
+
+### Block `fig`
 
 ![A drawing compares cyanobacteria, with up to 12 DNA elements, and a myxobacterium, with about 150 whose proposed excision would restore 60–70 genes, mostly kinases, above bars showing excision junctions at 149 of 190 sites and unbroken domains at 83 of 150 element-free junctions, against none in controls.](figure.svg)
 
 A freshwater myxobacterium may restore dozens of genes by excising the DNA elements that interrupt them. (a) Some cyanobacteria carry up to 12 elements (39 including unconfirmed candidates), whereas the myxobacterium carries about 150. One typical site is enlarged; about half of chromosome copies carry the element (orange) and the other half lack it. Dashes mark proposed steps and products, and tick positions and stack heights are illustrative. (b) Two border junctions connect an element to its flanks, and excision would join the flanks (mended junction) and circularize the element (ring junction). Biofilm DNA reads show all three forms (four junctions) at 149 of 190 candidate sites (177 with weaker read support). None of 760 shuffled-end controls, which pair ends from different sites, was found. (c) Unbroken protein domains span 83 of 150 mended junctions (65 kinase, 18 other) but none of 450 with-element controls (border and ring junctions).
 
-### Short DNA reads from a freshwater biofilm show the junctions expected of precise excision at about 150 sites assigned to an uncultured myxobacterium.
+### Block `ev-joints`: Short DNA reads from a freshwater biofilm show the junctions expected of precise excision at about 150 sites assigned to an uncultured myxobacterium.
 
 Public metagenomes of a laboratory biofilm were searched for DNA elements that are integrated in some chromosome copies and excised from others. Such an element should give rise to four junctions: two border junctions connect the integrated element to its flanks, a mended junction joins the flanks after excision, and a ring junction forms when the excised element circularizes (Fig. 1b). The assembly of one sample yielded 190 candidate sites with at least three of these junctions, and the mended junction could be assigned at 150 of the sites, where raw reads from two samples crossed it and both borders at 149. An independent search of the reads agreed, finding all four junctions at 149–177 of the candidates, depending on the read support required. The same search did not find any of 760 control junctions, which paired ends from different sites. For most of the 150 sites with an assigned mended junction, the ratio of mended to border junctions indicated that about half of the chromosome copies lacked the element. Pooled over sites, this fraction was 53% in one sample and 51% in the other (Fig. 2). These results suggest that excision is both widespread in the myxobacterium’s genome and common in its population.
 
@@ -29,7 +44,7 @@ Biofilm DNA reads show junctions expected of precise excision in a myxobacterium
 - **Method** A custom program searched assembly graphs for sets of four junctions with shared ends. Candidate sites were assigned to a relative of JAXLYE01, a placeholder genus in the Genome Taxonomy Database (GTDB). Raw reads were aligned to each junction, and the fraction of copies with the mended junction was calculated as mended reads divided by the sum of mended reads and mean border reads. The independent search used separate code, was blind to junction type, and required two fragments per junction (177 sites) or five (149 sites), each with exact 15-nucleotide matches on both sides. A second analysis called sites anew and used raw reads to trace elements from end to end at ambiguous sites, where the assembly did not give the element’s length. Some thresholds outside the independent search were exploratory.
 - **Outputs** Reads across each junction at each site, the fraction of copies with the mended junction per site and per sample, and element lengths.
 
-### Protein domain searches indicate that these excisions would restore split domains in 60–70 genes, most of which encode kinases.
+### Block `ev-genes`: Protein domain searches indicate that these excisions would restore split domains in 60–70 genes, most of which encode kinases.
 
 Precise excision would rejoin any protein domain that an element splits, so the four junction sequences of each site were translated and searched for unbroken domains. In the freshwater myxobacterium, such domains spanned 83 of 150 mended junctions but did not span any of the 450 border and ring junctions (Figs. 1c, 3). A separate search likewise found unbroken domains at 72 sites, spread over 60–70 genes. At 57 of these sites, the domain belonged to a protein kinase (Fig. 3), a class of enzyme that is abundant in myxobacteria [6]. Genes split in this way can remain under purifying selection: in related myxobacteria from wastewater sludge, the halves of 21 such genes were as conserved as whole genes (dN/dS 0.10–0.13). Restoring a split gene requires an enzyme to excise the element, and comparable elements in cyanobacteria can encode their own recombinase [3]. In the freshwater myxobacterium, however, 122 of 139 partly assembled elements did not contain a detectable recombinase gene. Most elements may therefore depend on enzymes encoded elsewhere, much as integron cassettes depend on a separately encoded integrase to recognize [7] and excise them [8].
 
@@ -44,7 +59,7 @@ In a freshwater myxobacterium, excising DNA elements would restore split domains
 - **Method** Each junction was translated in all frames and searched for Pfam domains that span it. The separate search used an exploratory 25-residue cutoff and included 16 sites at which the mended junction was inferred. Elements were searched for recombinase domains. The 10 elements examined further had serine-integrase-type ends, and an element counted as recombinase-free only if it lacked the gene along its whole length. RNA and DNA fragments that crossed each junction were counted by exact matching and by alignment.
 - **Outputs** Spanning domains for each junction type, completeness of each reading frame, recombinase genes per element and RNA fragments per junction.
 
-### Read pairs from the freshwater myxobacterium show that closely spaced elements are usually retained or lost together, and read depth tentatively suggests that the excised DNA persists.
+### Block `ev-linkage`: Read pairs from the freshwater myxobacterium show that closely spaced elements are usually retained or lost together, and read depth tentatively suggests that the excised DNA persists.
 
 Where two elements lay within 300 nucleotides of each other, read pairs showed whether a single DNA molecule retained both, one, or neither. Only 6 of 224 molecules retained just one, compared with 98–112 expected under independent excision (Fig. 4a). This linkage could mean that neighboring elements are excised together, or that the biofilm contains a separate, element-free strain. Such a strain, if long established, should carry distinctive sequence variants in the DNA flanking the sites, and even a 99.9% identical strain would give about 43 such variants in the regions examined. However, two searches did not find any variant linked to element loss. An element-free strain should also roughly halve read depth inside the elements. Instead, depth inside 83 elements was close to that of the chromosome (median ratios of 0.83–1.00 in four samples), suggesting that the missing DNA remains in the biofilm (Fig. 4b). As expected if this DNA circularizes, ring junctions were common (0.64 per mended junction). Such rings could be inherited like plasmids rather than newly excised, but searches of 123 elements did not find any replication, partition, or transfer domains. The sequence, depth, and ring data thus favor recent excision over an established element-free strain.
 
@@ -59,7 +74,7 @@ In a freshwater myxobacterium, neighboring elements (excisable DNA segments) are
 - **Method** Each molecule was classed as retaining both elements, lacking both, or mixed, and expected counts assumed independent excision at the frequency measured for each site. Adding five site pairs of unclear layout gave 19 mixed molecules among 260 (10 in a separate count). Depth inside each element was divided by matched chromosomal depth, and the blinded analysis compared depths without knowledge of which ends belong to the element. The two searches of flanking DNA phased read pairs at 42,849 and 48,438 positions, with junctions of neighboring elements masked (post hoc in one search). Three further tests counted flanking variants, genome-wide variants and isolated assembly differences. Their cutoffs and an expected depth ratio of 0.85 were specified in advance, whereas the main depth threshold and the assignment of ends were exploratory.
 - **Outputs** Observed molecules in each class, expected mixed molecules, relative depth per element and sample, ring junctions per mended junction, and variants linked to element loss.
 
-### Long reads from several related myxobacteria capture excised elements as free rings and show that elements up to about 15 kb apart are usually excised together.
+### Block `ev-relatives`: Long reads from several related myxobacteria capture excised elements as free rings and show that elements up to about 15 kb apart are usually excised together.
 
 Because the freshwater myxobacterium is known only from short reads, free rings were sought in long reads from its relatives in wastewater sludge. Excised rings, such as those of *Bordetella petrii* [10], have the same junction as tandem repeats, but only repeats continue into flanking DNA. Of 1,252 reads across ring junctions, just 4 entered the flanks. By contrast, 296 had the length of a whole ring, compared with 48 expected by chance (Fig. 5a). Long reads also revealed linkage, the joint loss of neighboring elements, over several kilobases. In a Virginia sludge species with 78 elements (at least 9 nested inside others) and dozens of interrupted genes, a typical element was missing from only 19% of chromosome copies. Yet molecules that lacked at least one of two neighbors usually lacked both (84% of 616 observations in two runs; in a separate count of one run, 84% of 489, compared with about 10% expected under independent excision but just short of the 85% required; Fig. 5b). Nearly all of these neighbors lay within 10 kb of each other, but pooled reads from three other species showed linkage at 10–15 kb. If linkage came from an established element-free strain, element loss would be confined to one lineage. In Utrecht sludge, however, two clonal lineages of the Virginia species each had copies with and without the element at 41 of 44 sites, arguing against such a strain in that population.
 
@@ -74,12 +89,14 @@ Long reads from sludge myxobacteria capture excised DNA elements as free rings a
 - **Method** Long reads were aligned to draft genomes, and deletions with exact ends were called without a prior list of sites. Matches between read length and element length were compared with the number expected by chance. Molecules that lacked just one of two neighboring elements were counted by distance and compared with the number expected under independent excision. A sister species (JAEUKA01 sp016794465) and a Nannocystales relative were each tested alone, and the pooled count combined the sister species with two others. Hi-C contacts were compared with those expected under independent and all-or-none excision. Nanopore reads were sorted into groups by strain similarity, with exploratory bounds, and classed by the presence of each element and by nearby alleles. Thresholds for the ring, linkage (85% in Virginia) and Nannocystales tests were specified in advance.
 - **Outputs** Full-length ring reads compared with chance, elements and ring junctions per population, the fraction of copies lacking each element, linkage by distance, and sites at which both lineages show both states.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a freshwater myxobacterium restores dozens of interrupted genes by precisely excising DNA elements…*
 
 1. **Do the excised rings return to their own sites, making dozens of kinase genes reversible switches?** Germline and somatic genomes usually occupy separate cells or nuclei, but one bacterial chromosome might alternate between these roles. A *Streptococcus pyogenes* prophage toggles DNA repair by excising and reintegrating [11], and in a mycobacterial phage, one protein controls whether a serine integrase inserts or excises [12]. Some myxobacterial elements have serine-integrase-type ends, and reinsertion could explain why excised DNA seems to persist without detectable replication genes. An answer could reveal cells that set and reset their combinations of working kinases.
 2. **Did the elements spread through kinase genes by targeting DNA that encodes conserved catalytic motifs?** A whole gene family could come under common control because mobile DNA recognizes what its members share. Most restored genes encode protein kinases, which are unusually numerous in some myxobacteria [13] and whose conserved motifs could offer one integrase many similar targets. Likewise, animal *Dada* transposons target conserved sites in multicopy RNA genes [14], and self-splicing inteins surveyed across the tree of life tend to occupy conserved protein regions [15]. The answer might show whether expanded gene families predispose bacteria to ciliate-like genomes.
+
+### Block `refs`
 
 1. Mageeney et al. 2020, Nucleic Acids Research. “New candidates for regulated gene integrity revealed through precise mapping of integrative genetic elements.” Mapping integrative elements across 2168 genomes recovered known regulated-gene-integrity cases, including excision restoring *sigK*/*spsM* in spore mother cells, though the known heterocyst cases (*nifD*/*hupL*/*fdxN*) were not fully recovered, and found 19 new candidates. [Link](https://doi.org/10.1093/nar/gkaa156)
 2. Qiu et al. 2019, bioRxiv. “Developmentally Regulated Genome Editing in Terminally Differentiated N2-Fixing Heterocysts of *Anabaena cylindrica* ATCC 29414.” Heterocyst genome sequencing of *Anabaena cylindrica* revealed at least six DNA elements (about 0.12 Mbp) deleted during differentiation, restoring interrupted *nifH1*, *nifD*, and *hupL*, and named 33 further potential deletions. [Link](https://doi.org/10.1101/629832)
@@ -97,7 +114,7 @@ Long reads from sludge myxobacteria capture excised DNA elements as free rings a
 14. Kojima and Jurka 2013, PLoS ONE. “A Superfamily of DNA Transposons Targeting Multicopy Small RNA Genes.” *Dada* DNA transposons targeted well-conserved sequences in multicopy small nuclear RNA and transfer RNA genes, with one family found in fishes and several invertebrates. [Link](https://doi.org/10.1371/journal.pone.0068260)
 15. Swithers et al. 2009, BMC Evolutionary Biology. “Conservation of intron and intein insertion sites: implications for life histories of parasitic genetic elements.” In a survey across the three domains of life, inteins and most group I introns lay preferentially in conserved regions of their host proteins. [Link](https://doi.org/10.1186/1471-2148-9-303)
 
-### Freshwater biofilm DNA
+### Block `dat1`: Freshwater biofilm DNA
 
 Short-read DNA of laboratory freshwater biofilms containing the uncultured myxobacterium, plus one control sample
 
@@ -110,7 +127,7 @@ Short-read DNA of laboratory freshwater biofilms containing the uncultured myxob
 - [SRR10663367](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10663367)
 - [SRR10663368](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10663368)
 
-### Biofilm RNA
+### Block `dat2`: Biofilm RNA
 
 RNA of six biofilm libraries from the same kind of reactor
 
@@ -122,7 +139,7 @@ RNA of six biofilm libraries from the same kind of reactor
 - [SRR12835387](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12835387)
 - [SRR12835388](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12835388)
 
-### Virginia sludge long reads
+### Block `dat3`: Virginia sludge long reads
 
 Long accurate reads of pilot-plant sludge and the draft genome of JAEUKA01 sp044228505
 
@@ -130,7 +147,7 @@ Long accurate reads of pilot-plant sludge and the draft genome of JAEUKA01 sp044
 - [SRR30545107](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30545107)
 - [GCA_044228505.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_044228505.1/)
 
-### Utrecht sludge reads
+### Block `dat4`: Utrecht sludge reads
 
 Nanopore DNA reads and RNA reads of a Dutch treatment plant, and nanopore reads of other activated sludge
 
@@ -139,7 +156,7 @@ Nanopore DNA reads and RNA reads of a Dutch treatment plant, and nanopore reads 
 - [PRJNA1422168](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1422168)
 - [PRJEB83983](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB83983)
 
-### Other relatives’ reads
+### Block `dat5`: Other relatives’ reads
 
 Reads of CALFML01, two JACKDW01 species, JAEUKA01 sp016794365, cultured strain MRC-1, and close relatives of the freshwater strain in five projects; fosmid pools of San Jose sludge
 
@@ -158,6 +175,6 @@ Reads of CALFML01, two JACKDW01 species, JAEUKA01 sp016794365, cultured strain M
 - [SRR37993752](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37993752)
 - [SRR19038524](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19038524)
 
-### Pfam
+### Block `dat6`: Pfam
 
 Protein domain models used to call domains across junctions and recombinases in elements

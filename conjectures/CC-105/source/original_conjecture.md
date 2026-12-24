@@ -1,20 +1,35 @@
-# CC-105: A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes
+# Original Conjecture CC-105 — A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/105
-- Catalog version: 2 (2026-12-17T16:19:57Z)
-- Official content_sha256: 83729555dab46151013ff41b5dedb46cf9f1641d2510c78c4a9da4325794248e
+- **Official URL**: https://conjectures.claude.com/c/105
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:19:57Z
+- **Content SHA-256**: `83729555dab46151013ff41b5dedb46cf9f1641d2510c78c4a9da4325794248e`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-mark-chart.svg` | HTTP 200 | 38535 bytes | SHA-256 `4394c839b132b5b171eecb8939d0a218194b5924d14474b99ef66bf2f9342991` | https://conjectures.claude.com/data/c/105/v2/files/4394c839b132b5b171eecb8939d0a218194b5924d14474b99ef66bf2f9342991-38535/figures/ev-mark-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 210622 bytes | SHA-256 `5ac80fffbb6c1e0186ac046ef4ddf53182746d23386632c11f7d0858135394ad` | https://conjectures.claude.com/data/c/105/v2/files/5ac80fffbb6c1e0186ac046ef4ddf53182746d23386632c11f7d0858135394ad-210622/figures/ev-fold-structure.svg
+- `figures/ev-stops-chart.svg` | HTTP 200 | 35541 bytes | SHA-256 `c34c48537eab8988d917bed75dae0b76959b7a30486d842f0a256812896cbd66` | https://conjectures.claude.com/data/c/105/v2/files/c34c48537eab8988d917bed75dae0b76959b7a30486d842f0a256812896cbd66-35541/figures/ev-stops-chart.svg
+- `figure.svg` | HTTP 200 | 50442 bytes | SHA-256 `ced434a92dde4fbcfb96372cb8f5b5e09ee8e0e9df09fd742229f6d1eff96710` | https://conjectures.claude.com/data/c/105/v2/files/ced434a92dde4fbcfb96372cb8f5b5e09ee8e0e9df09fd742229f6d1eff96710-50442/figure.svg
+- `share.png` | HTTP 200 | 37665 bytes | SHA-256 `ec9417beade0caf0b5d6ae6aa0250a27c76a14a18827463467ba01abc6d103fe` | https://conjectures.claude.com/data/c/105/v2/files/ec9417beade0caf0b5d6ae6aa0250a27c76a14a18827463467ba01abc6d103fe-37665/share.png
+- `figures/ev-control-chart.svg` | HTTP 200 | 36858 bytes | SHA-256 `eec1351ffb2151d9de7a48d9becf58a1bb994d3c5047f4b53524553ec02780d2` | https://conjectures.claude.com/data/c/105/v2/files/eec1351ffb2151d9de7a48d9becf58a1bb994d3c5047f4b53524553ec02780d2-36858/figures/ev-control-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 CRISPR arrays store fragments of foreign genetic material, called spacers. Some bacteria acquire spacers by reverse-transcribing RNA, a process not known to involve the ribosome. If the conjecture is correct, spacers in one cyanobacterial CRISPR lineage would come from mRNA that was cleaved while being translated. Such spacers would mark where ribosomes once stood on a small set of transcripts from other bacteria. The translation of one species’ genes could leave a lasting record in another’s genome.
 
+### Block `sum`
+
 Reverse transcriptase–Cas1 fusions (RT-Cas1) acquire spacers from largely unknown natural sources [1] and are proposed to capture RNA cut or trimmed by ribonucleases [2][3]. The ribonuclease RelE cuts mRNA on ribosomes, leaving ends that follow the reading frame [4], and a related enzyme strongly prefers codons ending in adenine [5]. Public genomes and metagenomes show that spacer ends from one *Microcystis* RT-Cas1 array also tend to follow the frame (Fig. 1a). Of 2,850 spacers matching predicted genes of other bacteria, 801 started five nucleotides after an in-frame codon ending in adenine, compared with 452 expected from local sequence alone (Fig. 1b). Two laboratory RT-Cas1 systems lacked this signature, but some relatives of the *Microcystis* system shared its frame preference. Many loci of this cyanobacterial RT-Cas1 lineage also encode a protein predicted to fold like RelE. These findings suggest that the lineage may store fragments of foreign mRNA cleaved on translating ribosomes (Fig. 1a).
+
+### Block `fig`
 
 ![Unlike Marinomonas spacers, Microcystis spacers tend to start five nucleotides after a codon ending in adenine, where a nuclease may cut foreign mRNA on a ribosome, and bar charts show this start in 28% of spacers against 16% expected and a predicted RelE-like gene near cas genes in 51% of the lineage's genomes against 1% of controls.](figure.svg)
 
 *Microcystis* may acquire CRISPR spacers from foreign mRNA cleaved on translating ribosomes. (a) Spacers of its reverse transcriptase–Cas1 fusion (RT-Cas1) preferentially start five nucleotides (nt) after an in-frame codon ending in adenine, a signature that spacers of the *Marinomonas* lab system lack. Cleavage by a relative of the ribonuclease RelE would leave this gap only after trimming or incomplete reverse transcription. Dashes mark proposed steps, and N denotes any base. (b) Of 2,850 *Microcystis* spacers matching predicted genes of other bacteria, 801 (28%) show the signature, compared with 452 (16%) expected from local sequence. (c) The gene for DUF11026, a predicted RelE relative untested for nuclease activity, lies near *cas1* or *cas2* in 179 of 351 cyanobacterial genomes (51%) with *Microcystis*-type RT-Cas1, compared with 5 of 463 control genomes (1%) with other reverse transcriptase systems. Within clades, however, this gene was not significantly associated with a preferred reading frame in spacers.
 
-### Sequence matches to foreign genes show that spacers of one *Microcystis* RT-Cas1 array preferentially start five nucleotides after an in-frame codon ending in adenine.
+### Block `ev-mark`: Sequence matches to foreign genes show that spacers of one *Microcystis* RT-Cas1 array preferentially start five nucleotides after an in-frame codon ending in adenine.
 
 Public sequences were searched for the sources of spacers in *Microcystis* array A, which lies beside an RT-Cas1 gene. In a narrower search, nearly all spacers matching a gene were antisense to its mRNA, and most of these traced to one uncultured alphaproteobacterial order (JAJTHO01) or to contigs sharing its sequences. The source genes were few (39 of the 9,783 genes in six JAJTHO01 genomes), and across all sources the spacers of a wider search (below) fell in 347 gene families, 40 of which contained half of these spacers. Of the 549 antisense spacers in the narrower search, 255 (46%) started at codon position 2, compared with one-third expected by chance. In a wider search, 801 of 2,850 spacers matching predicted genes of other bacteria started five nucleotides after an in-frame codon ending in adenine (the codon signature), compared with 452 expected from local sequence (Fig. 2a). If RT-Cas1 simply favored certain bases, as a *Vibrio* homolog does [6], adenine five nucleotides upstream of the start (position −5) would be equally enriched in every frame. Instead, enrichment was stronger when this position ended a codon, with an odds ratio of 3.1 after correction for local sequence (interval 2.7–3.5; unadjusted, 2.7, or 2.1 with one spacer per gene family; Fig. 2b). This odds ratio (the codon ratio) was only 1.0 for *Microcystis* array B, which targets many of the same genes but has a separate reverse transcriptase and Cas1. The link to the reading frame in array A could arise if RT-Cas1 captures downstream fragments of mRNAs cleaved on translating ribosomes (Fig. 1a).
 
@@ -29,7 +44,7 @@ Spacers of *Microcystis* CRISPR array A, which adjoins a reverse transcriptase�
 - **Method** A custom program matched spacers with up to two mismatches, once per site. The wider search matched spacer ends (31 nucleotides with up to two mismatches, or 25 exactly). Genes were predicted with Prodigal, and local sequence comprised bases −7 to −3. The five-nucleotide gap, an exploratory choice, ranked first among 492 combinations of frame, base, and distance. Base preference was modeled without frame in 994 matches pooled from the narrower search and an overlapping one, using cross-validated, ridge-penalized conditional logistic regression against starts shifted by up to 24 nucleotides. Fold-back ends, which resemble those of self-primed cDNA [2], were scored as a sign of copying by the reverse transcriptase.
 - **Outputs** The codon position and flanking bases of each matched spacer. The 549 antisense spacers of the narrower search cover 547 sites, 216 genes, and 123 protein families.
 
-### Reanalyzed laboratory data show that two other RT-Cas1 enzymes, one in *Marinomonas* and one expressed in *Escherichia coli*, acquire spacers without this codon signature.
+### Block `ev-control`: Reanalyzed laboratory data show that two other RT-Cas1 enzymes, one in *Marinomonas* and one expressed in *Escherichia coli*, acquire spacers without this codon signature.
 
 Public amplicon data from *Marinomonas mediterranea* were reanalyzed to test whether acquisition from RNA is enough to produce the codon signature, a start five nucleotides after an in-frame codon ending in adenine. This bacterium is known to acquire spacers from RNA in vivo [7], using a Cas6-RT-Cas1 fusion from outside the lineage of *Microcystis* array A. However, across 9,959 spacer ends from the wild-type enzyme, adenine five nucleotides upstream (position −5) was not linked to the reading frame. The codon ratio, which exceeds 1 when there is such a link, was 0.96, whereas array A gave 3.4 in the same analysis (3.1 in the wider search; Fig. 3a). The signature was also absent from 2,128 gene-matched spacers acquired in *E. coli* by a second laboratory RT-Cas1 system, Record-seq [8]. Among the 798 that start at codon position 2, where the signature would lie, adenine occupied −5 in 19% and 21% (442 and 356 starts in the two orientations), compared with a background of 22% (Fig. 3b). Acquisition by RT-Cas1 and its partner Cas2, which both laboratory systems include, is therefore not sufficient to produce the signature in these hosts. A role for the ribosome is accordingly proposed only for the lineage of array A.
 
@@ -44,7 +59,7 @@ Two laboratory reverse transcriptase–Cas1 (RT-Cas1) enzymes acquire spacers wi
 - **Method** The odds that −5 is the last base of a codon were calculated separately for starts with adenine and with other bases at this position. Each value was normalized to the expectation from the five bases centered on −5 in the same genes, and the quotient of the two gave the codon ratio. One custom program scored *Marinomonas* and both *Microcystis* arrays. Record-seq spacers were scored by the frequency of adenine at −5 among starts at codon position 2, against its frequency at the other third codon bases from −14 to −1.
 - **Outputs** A codon ratio and interval for each system, and the frequency of adenine at −5 in Record-seq spacers.
 
-### Stop codon counts in the spacers themselves reveal a preferred reading frame in the *Microcystis* array and in some of its cyanobacterial relatives.
+### Block `ev-stops`: Stop codon counts in the spacers themselves reveal a preferred reading frame in the *Microcystis* array and in some of its cyanobacterial relatives.
 
 To detect a reading frame without knowing the source genes, stop codon triplets were counted in all three frames of each spacer. Because coding sequence lacks in-frame stop codons, spacers that start at a preferred codon position should contain few stop triplets in one frame. The stop ratio, which divides the count in that frame by the mean of all three, then falls below 1. In public assemblies, the spacers of *Microcystis* array A showed this frame signal, with ratios of 0.73–0.80, compared with 0.95–0.97 expected from base composition (Fig. 4). The signal persisted in spacers without a known source and, more weakly, in spacers from raw reads (ratio 0.88), but it was absent from array B (0.99–1.03). Other cyanobacterial loci of the same RT-Cas1 lineage were then grouped by the gene downstream of *cas2*. Loci with ParE_like or DUF11026, two predicted relatives of the ribonuclease RelE, showed the signal, whereas loci with the flavodoxin-like DUF2325 did not (Fig. 4). However, the signal also appeared at loci without any of these genes downstream, nearly all in genomes that encode ParE_like elsewhere. The preference for one reading frame thus extends beyond array A to part of its lineage.
 
@@ -59,7 +74,7 @@ CRISPR spacers of *Microcystis* array A and some cyanobacterial relatives show a
 - **Method** A custom program extracted spacers, merged near-duplicates and counted stop triplets in each frame from the spacer start. The lineage was defined as RT-Cas1 proteins more than 50% identical to that of array A, and its phylogeny was built with FastTree. Loci were classified with HMMER, and the ratio for each class pooled spacers from public assemblies with those from SRA runs and their contigs. Intervals came from resampling repeats or genomes.
 - **Outputs** A stop ratio for each repeat family and each class of loci, with the ratio expected from base composition.
 
-### Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein predicted to fold like RelE toxins, which cleave mRNA on ribosomes.
+### Block `ev-folds`: Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein predicted to fold like RelE toxins, which cleave mRNA on ribosomes.
 
 Structure models of two small proteins encoded in the *Microcystis* RT-Cas1 lineage, DUF11026 and ParE_like, matched the RelE-family toxin YoeB (TM-scores 0.64–0.75, where 0.5 marks a shared fold; Fig. 5). Several members of this family cleave mRNA in the ribosomal A site, including RelE [4], the CRISPR effector Cami1 [10], and *Mycobacterium tuberculosis* HigB, which strongly prefers codons ending in adenine [5]. Such a nuclease could supply RT-Cas1 with fragments whose ends follow the reading frame. Gene neighborhoods fit this role for DUF11026, which one survey linked to CRISPR systems [11]. Its gene lay near *cas1* or *cas2* in 179 of 351 cyanobacterial genomes with this lineage, against 5 of 463 with other reverse transcriptase systems (Fig. 1c). In *Microcystis*, it occupied this position in 8 of 17 assemblies with array A but was absent from the array B locus. Within the lineage, most genomes without DUF11026 encoded ParE_like (111 of 172). This gene, too, often lay near *cas2* in cyanobacteria outside the order Cyanobacteriales (30 of 47 copies), but none of the 352 copies within that order, which includes *Microcystis*, did so. Judged by predicted fold, gene position, and lineage alone, both proteins are candidates for the unknown enzyme that produces the spacer ends.
 
@@ -74,12 +89,14 @@ The predicted fold of a DUF11026 protein resembles the RelE-family protein YoeB.
 - **Method** DUF11026 was sought only in the 1.5 kb around *cas1* and *cas2*, using jackhmmer on six-frame translations and starting from the Pfam model. A ParE_like gene was counted as near *cas2* if it lay within 3 kb. ESMFold2 models of three DUF11026 proteins (pLDDT 75–79) and seven ParE_like proteins (pLDDT 81–95) were compared with known structures using Foldseek and TM-align.
 - **Outputs** TM-scores for each model, and the presence and position of each gene in each genome.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some cyanobacteria acquire CRISPR spacers from foreign mRNA cleaved on translating ribosomes…*
 
 1. **Do neighboring bacteria send selected mRNAs into *Microcystis* to be made into working proteins?** Exporting mRNA would let one bacterium direct protein synthesis in another without transferring genes. *Vibrio cholerae* releases vesicles enriched for certain mRNAs [12], and *Arabidopsis* vesicles deliver mRNAs that a fungal pathogen translates, reducing infection [13]. *Microcystis* may likewise translate imported messages: it carries spacers antisense to a small set of alphaproteobacterial mRNAs, and some strains encode a predicted RelE-like protein that might cut the mRNAs on ribosomes. An answer could show whether CRISPR, besides fighting viruses, guards against manipulation by other cells.
 2. **Does recognizing a previously recorded mRNA switch on the cleavage that supplies new spacers?** Immune systems that learn from mRNA could limit autoimmunity by sampling mainly when invaders are present. In *Pectobacterium atrosepticum*, spacers matching plasmids stimulate further acquisition [14], and antisense spacers in *Microcystis* might do likewise on meeting an mRNA. Type III CRISPR systems signal such matches using cyclic oligoadenylate, which activates a ribonuclease [15] from the cyanobacterium *Synechocystis* and might also trigger the cleavage proposed to supply spacers in *Microcystis*. An answer could show whether one cut both stops a foreign message and updates immune memory.
+
+### Block `refs`
 
 1. Silas et al. 2017, mBio. “On the Origin of Reverse Transcriptase-Using CRISPR-Cas Systems and Their Hyperdiverse, Enigmatic Spacer Repertoires.” Deep sequencing of *Arthrospira platensis* RT-linked type III-B spacers found very few traceable matches, and few matches among RT-associated spacers genome-wide, mostly DNA phages. [Link](https://doi.org/10.1128/mbio.00897-17)
 2. Mohr et al. 2024, Science Advances. “Mechanisms used for cDNA synthesis and site-specific integration of RNA into DNA genomes by a reverse transcriptase–Cas1 fusion protein.” *Marinomonas mediterranea* RT-Cas1/Cas2 added short untemplated, mainly A, DNA tails to RNA 3′ ends, enabling integration; acquired spacers were uniformly distributed across source genes, with RNase-generated fragments proposed. [Link](https://doi.org/10.1126/sciadv.adk8791)
@@ -97,7 +114,7 @@ The predicted fold of a DUF11026 protein resembles the RelE-family protein YoeB.
 14. Richter et al. 2014, Nucleic Acids Research. “Priming in the Type I-F CRISPR-Cas system triggers strand-independent spacer acquisition, bi-directionally from the primed protospacer.” In the type I-F CRISPR system of *Pectobacterium atrosepticum*, existing spacers that matched plasmids stimulated the acquisition of up to nine new spacers, a process called priming. [Link](https://doi.org/10.1093/nar/gku527)
 15. Ding et al. 2022, Frontiers in Microbiology. “Enzymatic properties of CARF-domain proteins in Synechocystis sp. PCC 6803.” Purified Csx1 from *Synechocystis* was a ribonuclease dependent on cyclic tetraadenylate, one of the second messengers that type III CRISPR systems make on recognizing target RNA. [Link](https://doi.org/10.3389/fmicb.2022.1046388)
 
-### Public genome assemblies
+### Block `dat1`: Public genome assemblies
 
 GTDB, JGI IMG, and GenBank genomes of *Microcystis*, related cyanobacteria, and JAJTHO01 targets
 
@@ -113,7 +130,7 @@ GTDB, JGI IMG, and GenBank genomes of *Microcystis*, related cyanobacteria, and 
 - [GCA_947458235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947458235.1/)
 - [GCF_032813545.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_032813545.1/)
 
-### SRA raw reads
+### Block `dat2`: SRA raw reads
 
 *Microcystis* culture, colony, and lake reads, bloom metatranscriptomes, and *Arthrospira* amplicons
 
@@ -127,7 +144,7 @@ GTDB, JGI IMG, and GenBank genomes of *Microcystis*, related cyanobacteria, and 
 - [SRR8256175](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8256175)
 - [GSE153497](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153497)
 
-### Marinomonas amplicon runs
+### Block `dat3`: Marinomonas amplicon runs
 
 Spacer amplicons of *Marinomonas mediterranea* MMB-1 arrays and contigs of the strain
 
@@ -135,7 +152,7 @@ Spacer amplicons of *Marinomonas mediterranea* MMB-1 arrays and contigs of the s
 - [SRP142733](https://www.ncbi.nlm.nih.gov/sra/?term=SRP142733)
 - [SRR2914031](https://www.ncbi.nlm.nih.gov/sra/?term=SRR2914031)
 
-### Pfam 39.0 families
+### Block `dat4`: Pfam 39.0 families
 
 Protein families DUF11026, ParE_like, DUF2325, and a four-helix bundle used to type loci
 
@@ -144,7 +161,7 @@ Protein families DUF11026, ParE_like, DUF2325, and a four-helix bundle used to t
 - [PF10087](https://www.ebi.ac.uk/interpro/entry/pfam/PF10087/)
 - [PF05635](https://www.ebi.ac.uk/interpro/entry/pfam/PF05635/)
 
-### PDB toxin structures
+### Block `dat5`: PDB toxin structures
 
 Known RelE-superfamily toxin structures used for fold comparison
 
@@ -159,6 +176,6 @@ Known RelE-superfamily toxin structures used for fold comparison
 - [5CZF](https://www.rcsb.org/structure/5CZF)
 - [6XRW](https://www.rcsb.org/structure/6XRW)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

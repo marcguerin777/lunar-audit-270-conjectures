@@ -1,20 +1,35 @@
-# CC-143: Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription
+# Original Conjecture CC-143 — Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription
 
-- Official URL: https://conjectures.claude.com/genome-gazing/143
-- Catalog version: 1 (2026-12-17T16:20:25Z)
-- Official content_sha256: c2f7d327d193d5271fcf880e535a8fabe1dc5dfd2270c060a5ef3abe3466c4db
+- **Official URL**: https://conjectures.claude.com/c/143
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:25Z
+- **Content SHA-256**: `c2f7d327d193d5271fcf880e535a8fabe1dc5dfd2270c060a5ef3abe3466c4db`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-runs-chart.svg` | HTTP 200 | 16347 bytes | SHA-256 `0131dcaefb625f2452bda17e45e716527755d019ed40e5527a1ebc4831679b45` | https://conjectures.claude.com/data/c/143/v1/files/0131dcaefb625f2452bda17e45e716527755d019ed40e5527a1ebc4831679b45-16347/figures/ev-runs-chart.svg
+- `share.png` | HTTP 200 | 43173 bytes | SHA-256 `48b0e3ad992e6ef33c922afc241d7b1d970e7908a9eec069362c9d6af77fc8c4` | https://conjectures.claude.com/data/c/143/v1/files/48b0e3ad992e6ef33c922afc241d7b1d970e7908a9eec069362c9d6af77fc8c4-43173/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 16989 bytes | SHA-256 `92c1ae8fb66713f2275c40abe789fbf01da5c721aafc912b1a64b3b2eeabcd72` | https://conjectures.claude.com/data/c/143/v1/files/92c1ae8fb66713f2275c40abe789fbf01da5c721aafc912b1a64b3b2eeabcd72-16989/figures/ev-census-chart.svg
+- `figure.svg` | HTTP 200 | 54893 bytes | SHA-256 `9ce30d65b30970031e12172c0a470e3daf0b5866b0201cf18b8a37c300a36f94` | https://conjectures.claude.com/data/c/143/v1/files/9ce30d65b30970031e12172c0a470e3daf0b5866b0201cf18b8a37c300a36f94-54893/figure.svg
+- `figures/ev-motif-chart.svg` | HTTP 200 | 22360 bytes | SHA-256 `e125b71565294e9e12e69e6c8836fdc8db70b405f1a21fbd2db2f52e23cc3d81` | https://conjectures.claude.com/data/c/143/v1/files/e125b71565294e9e12e69e6c8836fdc8db70b405f1a21fbd2db2f52e23cc3d81-22360/figures/ev-motif-chart.svg
+- `figures/ev-rings-chart.svg` | HTTP 200 | 18434 bytes | SHA-256 `f1c53a60a67b369ab0c756355bcc1e4032c0ad8c9608089741e948a864477f97` | https://conjectures.claude.com/data/c/143/v1/files/f1c53a60a67b369ab0c756355bcc1e4032c0ad8c9608089741e948a864477f97-18434/figures/ev-rings-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes contain a small RNA, 5S rRNA, that is ordinarily linear, with two free ends. However, many Asgard archaea, the closest archaeal relatives of eukaryotes, turn out to encode this RNA with its second half before its first. If the conjecture is correct, joining the end of the transcript to its start would put the halves back in order, but would also close the RNA into a circle. Some ribosomes could therefore work with a 5S rRNA that has no free ends.
 
+### Block `sum`
+
 Some archaea circularize their 16S and 23S rRNA precursors [1][2], and circular 23S rRNA can persist in ribosomes [3]. By contrast, Asgard 5S rRNA was reported not to need processing [4], and its gene could not always be identified [5]. A search of the Genome Taxonomy Database now shows that this gene is often permuted, with its 3′ half first (Fig. 1a). The permutation occurs in 235 of 347 Asgard genomes with a detected 5S gene (Fig. 1b), but in none of 3,198 such genomes from other archaea. In two cultured Asgard strains (order Hodarchaeales), RNA-seq reads run from the end of the permuted sequence back into its start, and some continue for more than one full turn, as expected of a circle. Such end-to-start junctions recur across public sequencing data, mainly in RNA rather than DNA. In at least some Asgard archaea, the permuted 5S rRNA may thus be circularized after transcription (Fig. 1a).
+
+### Block `fig`
 
 ![Other archaea make a linear 5S rRNA with two free ends, whereas many Asgard archaea carry the gene with its halves swapped and may join the transcript into a circle that ribosomes could use, above bars showing the permuted gene in two-thirds of Asgard genomes but no others, and that most RNA-seq fragments of at least 150 nucleotides from permuted 5S, but few from ordinary 5S, pass one full turn.](figure.svg)
 
 Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription. (a) An ordinary 5S gene yields a linear RNA with two free ends. In a permuted gene, the 3′ half (dark) precedes the 5′ half (light), so joining the transcript’s end to its start would restore the order of the halves and close a circle with no free ends. The junction, positioned as in two cultured Asgard strains, has been sequenced (solid), whereas the circle and its folding and use in ribosomes are proposed (dashed). (b) Among genomes with a detected 5S gene, the permutation occurs in 235 of 347 from Asgard archaea but in none of 3,198 from other archaea, the control. (c) Bars show the percentage of RNA-seq fragments of at least 150 nucleotides, longer than a linear 5S rRNA, that continue around the 5S sequence for more than one full turn, as expected of a circle. In 23 environmental RNA sequencing runs chosen for abundant permuted 5S, 1,240 of 1,308 such fragments matching permuted 5S did so (duplicates included), compared with 35 of 1,114 matching ordinary 5S, the control. The bars do not measure the circular fraction.
 
-### Genome searches show that the 5S rRNA gene is circularly permuted in many Asgard archaea, but not in the other archaea examined.
+### Block `ev-census`: Genome searches show that the 5S rRNA gene is circularly permuted in many Asgard archaea, but not in the other archaea examined.
 
 Archaeal genomes in the Genome Taxonomy Database (GTDB) were searched for permuted 5S genes, in which the 3′ half precedes the 5′ half (Fig. 2a). Two-thirds of Asgard genomes with a detected 5S gene (235 of 347) carried this form (Fig. 2b), compared with none of 3,198 such genomes from other archaea. Within Asgard, the carriers were unevenly distributed: they accounted for all 80 genomes with a 5S gene in the Heimdall branch, the lineage closest to eukaryotes, but were not found in Thorarchaeia, Hermodarchaeia, Sifarchaeia, or Promethearchaeaceae. Among newer GenBank genomes, the permutation recurred in 507 of the 837 that were labeled Asgard and had a 5S gene. The permutation was also found in 164 of the 32,498 archaeal genomes without this label. However, all of these apparent exceptions were placed in Asgard, 159 by conserved proteins and the remaining five by the 5S gene alone (Fig. 2b). Among the archaea searched, the permutation thus appears to be confined to Asgard.
 
@@ -29,7 +44,7 @@ Among the archaea searched, permuted 5S rRNA genes appear confined to Asgard. (a
 - **Method** A tandemly duplicated profile of Asgard 5S genes was used to search the GTDB genomes (nhmmer in pyhmmer, E ≤ 0.05). Hits scoring at least 25 bits were counted as permuted when 40 profile positions from the 3′ part came before 8 of the first 19 positions, and one carrier was assigned by inspection. GenBank genomes were screened with RF00001 and four permuted profiles, and then with covariance models. Genomes that did not yield a whole gene were searched again with three profiles of the newly found 5S genes.
 - **Outputs** Each genome’s form of the 5S gene (permuted, ordinary, both, or not detected), and the number of carriers in each lineage.
 
-### RNA-seq reads from two cultured strains of one Asgard order show end-to-start junctions for all four of their permuted 5S RNAs, supporting a circular form.
+### Block `ev-rings`: RNA-seq reads from two cultured strains of one Asgard order show end-to-start junctions for all four of their permuted 5S RNAs, supporting a circular form.
 
 In a reanalysis of whole-cell RNA-seq data [6], the Hodarchaeales strains HC1 and SC1 each expressed two permuted 5S RNAs. Reads from all four RNAs assembled into circles of 112–114 nucleotides, with the end of each RNA joined to its start in loop C of the 5S structure (Fig. 3a). Of 983 sense reads sampled from the main 5S RNA of HC1, 675 crossed this junction (Fig. 3b), and at least 171 continued around the 5S sequence for more than one full turn. The junctions are absent from both strains’ complete genome assemblies, and three unjoined controls argue against a library artifact (Fig. 3b). The ordinary 5S rRNA of a co-cultured methanogen was not joined in any of 239 read pairs reaching its 3′ end. RNase P RNA was not joined in either strain, nor was the signal recognition particle RNA in HC1 (0 junctions beside 46,496 read pairs near its end). Because each strain’s two 5S genes lie in tandem, splicing of a read-through transcript could also create a junction, by joining the first gene to the second. However, this product was not found, and all but 1 of 28,741 sequenced junctions instead linked the end of a gene to its own start, as expected if each RNA closes on itself.
 
@@ -44,7 +59,7 @@ RNA-seq reads support a circular form for all four permuted (3′ half first) 5S
 - **Method** In 2 million read pairs, a custom program counted the sense reads that crossed each of three sites in the 5S structure: loop C, the GAA bulge, and the loop linking the ordinary 5S ends (the closing loop). For the main HC1 RNA and both SC1 RNAs, a circle was called if the lowest count reached one-quarter of the highest and at most one-fifth of reads started within 2 nucleotides of the closing loop’s 3′ side. Joining in under 2% of the sense reads that reached the 3′ end of the methanogen’s 5S rRNA counted against a library artifact. These cutoffs were specified in advance. Exact junctions within 15 nucleotides of either end were also counted over both complete runs for the 5S, RNase P, and signal recognition particle RNAs.
 - **Outputs** The length and junction position of all four circles, and for three of them, the numbers of reads that cross each site or exceed one full turn. The numbers of junctions within each 5S or control RNA and between the tandem 5S genes.
 
-### Public sequencing runs also contain end-to-start junctions for 43 permuted 5S genes, mainly in RNA rather than DNA, indicating that joining follows transcription.
+### Block `ev-runs`: Public sequencing runs also contain end-to-start junctions for 43 permuted 5S genes, mainly in RNA rather than DNA, indicating that joining follows transcription.
 
 If the ends of a permuted 5S RNA are joined after transcription, the junction should occur mainly in RNA, whereas DNA should retain the uncut flank, the sequence spanning the edge of the gene. Contigs from public runs were therefore searched for the predicted junctions and uncut flanks of 92 permuted genes. Junctions were found in RNA for 43 genes and solely in DNA for one more. Summed over the 43 genes, junctions occurred in 1,329 RNA runs but only 142 DNA runs. Conversely, uncut flanks occurred in 4,125 DNA runs but only 14 RNA runs (Fig. 4). This reversal argues against both a genomic source for the junctions and an assembly artifact. In an independent count, 144 of the 169 gene-and-run pairs with a junction in runs labeled DNA traced to RNA libraries filed as DNA, and raw reads of 199 true DNA runs gave 0 matches to a genome’s own junction and 14,061 uncut matches. Raw reads from Hong Kong seawater showed the same contrast between RNA and DNA for a permuted 5S sequence identical to that of the Asgard archaeon *Kariarchaeum pelagium*. The predicted junction was crossed by 3,153 reads (including duplicates) in one RNA run, but by none of 40 distinct DNA fragments from the same sampling site. Moreover, 1,517 reads in that RNA run continued around the 5S sequence for more than one full turn, as expected of a circle. In 23 environmental RNA runs, long inserts likewise ran past one full turn for permuted 5S (1,240 of 1,308) but rarely for ordinary 5S (35 of 1,114; Fig. 1c). The evidence for joining thus extends beyond the cultured strains.
 
@@ -59,7 +74,7 @@ End-to-start junctions of permuted 5S rRNA, whose gene has swapped halves, occur
 - **Method** A custom program searched the contigs for three 31-mers per gene, counting each run once per gene and grouping runs by library source (RNA: transcriptomic, metatranscriptomic, or viral RNA; DNA: genomic, metagenomic, or single-cell genomic). The first 31-mer spanned the predicted junction, with 11 nucleotides before it and 20 after it. The second, for the uncut flank, had the same 20 nucleotides but began with 11 from the flank. The third covered the closing loop of helix I, which links the ordinary 5S ends. For closed circles, this loop was expected in at least half as many RNA runs as the junction. A sequence was counted as occurring mainly in RNA or DNA if at least 80% of matching libraries were of that type, and each expected pattern had to hold in at least four Asgard classes. Raw reads from seawater were matched against the predicted junction and against a continuous repeat of the circular sequence.
 - **Outputs** The number of runs that match the junction, the uncut flank, or the closing loop, by gene and library type. For seawater, the numbers of RNA reads and DNA fragments that cross the junction and of reads that exceed one full turn.
 
-### Predicted RNA structures suggest a route to joining, in which the permuted transcripts of most genera examined are cut as in tRNA splicing.
+### Block `ev-motif`: Predicted RNA structures suggest a route to joining, in which the permuted transcripts of most genera examined are cut as in tRNA splicing.
 
 Permuted 5S transcripts might be cut by the tRNA-splicing endonuclease EndA and joined by the ligase RtcB, as proposed for the permuted signal recognition particle RNA of *Thermoproteus* [7] (Fig. 5a). This route would require a bulge-helix-bulge (BHB) motif, the RNA structure that EndA cuts. To form the motif, the two flanks of the transcript would have to pair with each other beside a short central helix, the core. This pairing was modeled at the likeliest cut sites and counted as strong if the real flanks paired better than 99 of 100 shuffled versions. By this measure, 33 of 50 genera with permuted genes had strong pairing in at least one genome, compared with only 1 of 28 Asgard genera with ordinary genes (Fig. 5b). Pairing remained strong in 26 of the 50 genera when each was scored by the median of its genomes. A separate analysis of individual genes gave the same contrast, with strong pairing for 93 of 144 permuted genes but none of 81 ordinary Asgard genes (Fig. 5b). Moreover, the 5S transcript from Hong Kong seawater that matches *Kariarchaeum pelagium* is predicted to form a complete BHB motif, and the junction observed in its reads lies exactly where the motif would be cut.
 
@@ -74,12 +89,14 @@ Predicted structures suggest that permuted 5S transcripts, whose 3′ half comes
 - **Method** Candidate cut sites were scored with Infernal. At each of the 14 loci, the pair of cuts that gave the best match to 5S rRNA was chosen from 625 pairs within 12 nucleotides of the gene ends. Custom programs then scored the pairing of the flanks beside the 4-bp BHB core and ranked it against that of shuffled flanks. Genomes were also searched for genes encoding EndA, RtcB and ligases of the same type as the *Pyrococcus* enzyme (Pab1020).
 - **Outputs** The presence of a BHB core at each locus, the length of the helix beside it and the fraction of shuffled flanks that paired equally well. The numbers of genes and genera with strong pairing, for the permuted and ordinary forms.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If many Asgard archaea circularize a permuted 5S rRNA after transcription…*
 
 1. **Did the linear 5S rRNA of eukaryotes descend from a permuted, circular one?** The origin of eukaryotes may have involved undoing archaeal innovations as well as inheriting them. The permutation is common in Asgard archaea, especially the Heimdall branch, and some phylogenies place eukaryotes within that branch [8] or beside it [9]. If an ancestor of eukaryotes carried tandem permuted genes, as two cultured Asgard strains do, one deletion could have joined adjacent halves into an ordinary gene. Finding such reversals in Asgard lineages could suggest that eukaryotes regained, rather than retained, linear 5S rRNA.
 2. **Does circularization evolve first and then free archaeal RNA genes to become permuted?** A circular RNA has no fixed beginning, so evolution may be free to rearrange its gene. Signal recognition particle (SRP) RNA may show both stages: it appears circular but unpermuted in one Asgard strain, and is circular and permuted [7] in the archaeon *Thermoproteus tenax*. If the Asgard 5S gene took this path, so might the 23S gene, whose RNA is already circular in *Methanosarcina acetivorans* ribosomes [3]. An answer could show whether circularization enables gene rearrangements or merely compensates for them.
+
+### Block `refs`
 
 1. Tang et al. 2002, Nucleic Acids Research. “RNomics in Archaea reveals a further link between splicing of archaeal introns and rRNA processing.” In *Archaeoglobus fulgidus* and *Sulfolobus solfataricus*, cleavage at BHB motifs released pre-16S and pre-23S rRNAs, spacers were religated, and evidence indicated circularized pre-rRNA intermediates. [Link](https://doi.org/10.1093/nar/30.4.921)
 2. Birkedal et al. 2020, Frontiers in Microbiology. “The 23S Ribosomal RNA From *Pyrococcus furiosus* Is Circularly Permuted.” *Pyrococcus furiosus* LSU rRNA, transcribed from a conventionally organized gene, was circularized at a BHB motif and linearized by helix 98 excision, yielding a circularly permuted molecule. [Link](https://doi.org/10.3389/fmicb.2020.582022)
@@ -91,7 +108,7 @@ Predicted structures suggest that permuted 5S transcripts, whose 3′ half comes
 8. Eme et al. 2023, Nature. “Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes.” Phylogenomic analyses placed eukaryotes within Asgard archaea, as the sister lineage of Hodarchaeales, an order within Heimdallarchaeia. [Link](https://doi.org/10.1038/s41586-023-06186-2)
 9. Liu et al. 2021, Nature. “Expanded diversity of Asgard archaea and their relationships with eukaryotes.” Depending on the species and genes chosen, phylogenomic analysis supported an origin of eukaryotes either as sister to the Heimdallarchaeota–Wukongarchaeota branch or deeper within archaea. [Link](https://doi.org/10.1038/s41586-021-03494-3)
 
-### GTDB R232 archaeal genomes
+### Block `dat1`: GTDB R232 archaeal genomes
 
 The 14 carrier genomes whose loci were examined in detail
 
@@ -110,13 +127,13 @@ The 14 carrier genomes whose loci were examined in detail
 - [GCA_029856045.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029856045.1/)
 - [GCA_030606485.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030606485.1/)
 
-### Rfam 5S rRNA family
+### Block `dat2`: Rfam 5S rRNA family
 
 Covariance model and alignment of 5S ribosomal RNA
 
 - [RF00001](https://rfam.org/family/RF00001)
 
-### Hodarchaeales culture sequencing
+### Block `dat3`: Hodarchaeales culture sequencing
 
 Stranded RNA runs and genomes of two Hodarchaeales co-cultures and their *Methanocalculus* partner
 
@@ -126,7 +143,7 @@ Stranded RNA runs and genomes of two Hodarchaeales co-cultures and their *Methan
 - [GCA_055394625.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055394625.1/)
 - [GCA_055384915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055384915.1/)
 
-### Port Shelter seawater
+### Block `dat4`: Port Shelter seawater
 
 Coastal Hong Kong RNA and DNA runs containing a permuted 5S that matches *Kariarchaeum pelagium*
 
@@ -139,11 +156,11 @@ Coastal Hong Kong RNA and DNA runs containing a permuted 5S that matches *Kariar
 - [SRR28326299](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28326299)
 - [GCA_002728275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002728275.1/)
 
-### Newer GenBank archaeal genomes
+### Block `dat5`: Newer GenBank archaeal genomes
 
 33,602 archaeal genomes released Sep 4, 2025 to Dec 2, 2026
 
-### Other public runs
+### Block `dat6`: Other public runs
 
 Wetland RNA run with a ringed *Atabeyarchaeum* 5S; MK-D1 run (labeled RNA-seq, but it behaves as DNA); *L. ossiferum* RNA runs
 

@@ -1,9 +1,15 @@
 {
   "cc_id": "CC-161",
-  "qc1_data_integrity": "PASS",
-  "qc2_computation_integrity": "PASS",
-  "qc3_scientific_integrity": "PASS",
-  "qc4_editorial_integrity": "PASS",
-  "maturity_level": "E0",
-  "n_atomic_claims": 6
+  "qc_1_data_integrity": "PASS",
+  "qc_2_computation_determinism": "PASS",
+  "qc_3_scientific_criteria": "PASS",
+  "qc_4_editorial_parity": "PASS",
+  "figures_downloaded": 4,
+  "claims_total": 3,
+  "claims_confrontable": 3,
+  "claims_insufficient": 0,
+  "statuses": [
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
+  ]
 }

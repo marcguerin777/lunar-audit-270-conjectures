@@ -1,20 +1,34 @@
-# CC-070: A sea-floor euglenid may edit cytidine to uridine at about 90 conserved positions in nuclear rRNA
+# Original Conjecture CC-070 — A sea-floor euglenid may edit cytidine to uridine at about 90 conserved positions in nuclear rRNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/70
-- Catalog version: 3 (2026-12-17T16:19:32Z)
-- Official content_sha256: 8aba8eb6711b8b0beb3b99c7bc4facbe2d11de8757153b5ff2cff8d309adb9a4
+- **Official URL**: https://conjectures.claude.com/c/70
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:32Z
+- **Content SHA-256**: `8aba8eb6711b8b0beb3b99c7bc4facbe2d11de8757153b5ff2cff8d309adb9a4`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 55104 bytes | SHA-256 `504e2cbfe2920a7b900859898869ebb735000e1c5b4b820b65e8e37a74ad43a4` | https://conjectures.claude.com/data/c/70/v3/files/504e2cbfe2920a7b900859898869ebb735000e1c5b4b820b65e8e37a74ad43a4-55104/share.png
+- `figure.svg` | HTTP 200 | 58823 bytes | SHA-256 `5308a424351cb3caf9c2ab8b6fc8f09ec615fffcc46e7146494e870de3fae224` | https://conjectures.claude.com/data/c/70/v3/files/5308a424351cb3caf9c2ab8b6fc8f09ec615fffcc46e7146494e870de3fae224-58823/figure.svg
+- `figures/ev-kin-chart.svg` | HTTP 200 | 27433 bytes | SHA-256 `da1fdf9bf11ae61d335121af353abb692f0ce50fda6e401dcd9b06e40581547f` | https://conjectures.claude.com/data/c/70/v3/files/da1fdf9bf11ae61d335121af353abb692f0ce50fda6e401dcd9b06e40581547f-27433/figures/ev-kin-chart.svg
+- `figures/ev-rrna-chart.svg` | HTTP 200 | 25437 bytes | SHA-256 `e12ecac43721576c03c38998eb5b34808344c3cec400209204a42aefe66c4d4a` | https://conjectures.claude.com/data/c/70/v3/files/e12ecac43721576c03c38998eb5b34808344c3cec400209204a42aefe66c4d4a-25437/figures/ev-rrna-chart.svg
+- `figures/ev-snrna-chart.svg` | HTTP 200 | 18603 bytes | SHA-256 `f29e4bddecd6dfda149e279989b4bc474839cf74182eec91292b724fa1a5ba64` | https://conjectures.claude.com/data/c/70/v3/files/f29e4bddecd6dfda149e279989b4bc474839cf74182eec91292b724fa1a5ba64-18603/figures/ev-snrna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomal RNAs (rRNAs) form the core of the ribosome, and those encoded in the nucleus are expected to be faithful copies of their genes. If the conjecture is correct, one sea-floor lineage of euglenids, a group of single-celled flagellates, would be an exception, converting many cytidines in these RNAs to uridines after transcription. Its ribosome assembly would thus include an RNA editing step. More generally, the rRNA genes used to classify an organism would not always predict the RNA in its ribosomes.
 
+### Block `sum`
+
 C-to-U editing of rRNA is known in the mitochondria of the plant *Selaginella* [1] and of diplonemids [2], which are relatives of euglenids. Outside mitochondria, C-to-U changes have been reported at a few positions in tRNAs [3][4], 7SL RNA [5], and human precursor rRNA [6]. However, DNA and RNA reads from microbial mats in Bonaire now reveal about 90 positions at which the nuclear rRNA of one uncultured euglenid lineage differs from the corresponding DNA. In reads otherwise identical to one reference sequence, these positions were C in 96.1% of DNA base calls but U in 99.7% of RNA base calls (Fig. 1a, b). A wider scan found very few differences of other types, and some related lineages showed a similar bias toward C-to-U differences. The Bonaire lineage may thus transcribe its 18S and 28S rRNAs with C at these conserved positions and then edit the C to U (Fig. 1a).
+
+### Block `fig`
 
 ![On the way from gene to ribosome, yeast copies T into U without editing, whereas a sea-floor euglenid has C in the gene but U in the rRNA, joined by a dashed step that edits cytidine to uridine, and bars show 96.1% C in DNA against 99.7% U in rRNA and 81 C-to-U differences against one each of two other types.](figure.svg)
 
 A sea-floor euglenid may edit cytidine (C) to uridine (U) in nuclear ribosomal RNA (rRNA). (a) Yeast, a typical eukaryote, transcribes U from gene-encoded T, whereas the euglenid may transcribe C, which an unknown enzyme would convert to U. Euglenid 18S and 28S rRNAs differ from the DNA at about 90 conserved positions (4 drawn). Editing would restore the yeast base at 36 of 39 alignable 18S positions. Solid outlines mark observations, and dashed outlines mark proposed steps. (b) Bars pool base calls (n) at 92 candidate editing positions (91 covered in rRNA) from reads otherwise identical to one reference sequence. DNA calls were 96.1% C and 3.9% T, whereas rRNA calls were 0.3% C and 99.7% U. Because DNA and RNA came from different cells, T-encoding gene copies could still supply the U. (c) Of about 6,750 unselected positions scanned, 81 had C in DNA but U in rRNA. Other types of difference served as the control and comprised one U-to-C (T in DNA) and one A-to-G difference.
 
-### Metagenomes and metatranscriptomes of Bonaire microbial mats reveal about 90 rRNA positions at which one euglenid lineage has mostly C in DNA but U in RNA.
+### Block `ev-rrna`: Metagenomes and metatranscriptomes of Bonaire microbial mats reveal about 90 rRNA positions at which one euglenid lineage has mostly C in DNA but U in RNA.
 
 DNA and RNA were compared in exact-match fragments, which are identical to one reference rDNA unit except at 92 candidate editing positions (all but one in 18S and 28S). At these positions, 96.1% of 1,991 DNA base calls were C, whereas 99.7% of 164,666 RNA base calls were U (Fig. 2). A wider scan of about 6,750 unselected positions likewise found 81 C-to-U differences but only 1 U-to-C and 1 A-to-G difference (majority bases of at least 70% in both DNA and RNA, in fragments with at most one purine–pyrimidine mismatch, a filter that limits transversions; Fig. 1c). Several tests addressed whether the U simply comes from gene copies that encode T. First, such copies should yield DNA fragments that are all T at the candidate positions, yet none of the 221 exact-match DNA fragments spanning four or more positions was all T (Fig. 2). This result limits T-encoding copies to under 1.5% of exact-match DNA. Second, although exact matching combines different strains, the 28S RNA that could be traced to C-encoding strains still had U in 1,011 base calls and C in 4. Third, precursor rRNA that retained its 5′ spacer had U in 38 of 40 closely matching fragments, whereas the corresponding DNA almost always had C. The positions are conserved in the sense that yeast encodes T at 36 of the 39 alignable 18S positions, so U restores the usual base (Fig. 1a). These results favor editing and suggest that, at the few 5′-most 18S positions examined, U appears before the spacer is removed.
 
@@ -29,7 +43,7 @@ One Bonaire euglenid lineage has mostly C in DNA but U in rRNA at 92 candidate e
 - **Method** A custom program mapped both reads of each fragment with purine/pyrimidine seeds, retained exact matches, and removed duplicates (median DNA depth, 23-fold). The 92 positions included one in the spacer ITS1. Looser matching also allowed differences at the other candidate positions of this euglenid clade. RNA was traced to C-encoding strains through strain-specific 28S variants whose DNA fragments had C at the candidate positions (66 of 145 variants, 50 of them covered by RNA). Fragments with the 5′ spacer were selected by 31-mers, allowing at most 2% other differences. The limit without exact matching was calculated from 47 fragments of one spacer family. The random-primer control compared the bases read by the primers at 83 candidate positions with those at gene-encoded U. The subsample comprised 1% of mature RNA, and the held-out test chose positions in two mats and assessed them in the other two.
 - **Outputs** Counts of C and T (DNA) or C and U (RNA) at each position, the pattern of these bases along each fragment, and an upper limit on the frequency of T-encoding copies.
 
-### DNA and RNA reads from other sequencing projects show similar C-to-U differences in the rRNA of related lineages.
+### Block `ev-kin`: DNA and RNA reads from other sequencing projects show similar C-to-U differences in the rRNA of related lineages.
 
 In a coral-dwelling relative of the Bonaire lineage, rRNA had U at 68 of 70 candidate positions. The DNA, by contrast, had a mixture of C and T across these positions, with C in half to three-quarters of reads. If this mixture included a strain that encodes T at every position, that strain could supply the U without editing. However, none of 79 DNA fragments spanning six or more positions was all T, whereas 15 of 17 such RNA fragments were all U (Fig. 3b). An all-T strain would therefore account for less than about 4% of DNA fragments. Across a wider range of related lineages, some encoded C and others T at a given position, even in the 18S gene, which is used to classify euglenids [7]. The number of C-to-U positions varied as well, from zero to about 100 per lineage in one analysis. Nevertheless, DNA and RNA differed mainly in the same direction as in Bonaire, with C-to-U outnumbering U-to-C differences in each of three pairs of near-identical sequences (Fig. 3a).
 
@@ -44,7 +58,7 @@ Euglenids related to the Bonaire lineage show similar C-to-U differences (C in D
 - **Method** Positions in the coral-dwelling lineage were selected where the reference had C but run SRR31924843 had at least 90% U, and reads from three RNA projects and three other DNA projects were counted post hoc. The search of public runs, specified in advance, counted index matches to k-mers of 25–31 nucleotides with either C or T at two or more C-to-U positions. Power for the test across projects was assessed in advance. In 13 deep-sea cores, DNA was paired where possible with an inferred cDNA library, which was expected to reach 99% T in 80% of the pairs.
 - **Outputs** Counts of C and T (DNA) or C and U (RNA) at each position, and C-to-U and U-to-C differences in each pair.
 
-### DNA and RNA reads from the Bonaire mats also show C-to-U differences outside rRNA, at 37 positions in one cluster of small nuclear RNA (snRNA) genes.
+### Block `ev-snrna`: DNA and RNA reads from the Bonaire mats also show C-to-U differences outside rRNA, at 37 positions in one cluster of small nuclear RNA (snRNA) genes.
 
 The reads were mapped to a gene cluster that encodes U1, U2, and U4, three snRNAs of the spliceosome. At the candidate positions in this cluster, 350 of 351 DNA base calls were C, but 361 of 364 RNA base calls were U (Fig. 4). A second analysis covered 30 positions, including some in another lineage’s U2 gene, and likewise found U in nearly all RNA base calls, whereas the RNA retained C at 97 other positions. Moreover, none of 55 DNA fragments spanning three or more positions had the all-T pattern expected from a T-encoding gene copy. To infer which organism carries the cluster, the cluster’s sequencing depth was followed across 12 mat samples, because the depths of sequences from one genome should rise and fall together. Of 49 rDNA segments compared, the spacers of the Bonaire lineage tracked the cluster most closely (Spearman’s rho 0.96). This correlation tentatively places the snRNA and rRNA differences in the same euglenid.
 
@@ -59,7 +73,7 @@ Preliminary data from Bonaire microbial mats show C-to-U differences in one smal
 - **Method** Bases were counted at each position after reads had been mapped to the snRNA genes with custom programs. The second analysis chose positions by a different rule and included closely similar gene copies. The DNA depth of the cluster was compared with that of each rDNA segment by Spearman correlation, and the link in RNA was tested in the eight runs that had not been used to define the positions.
 - **Outputs** Counts of C and T (DNA) or C and U (RNA) at each position, and the depth correlation for each rDNA segment.
 
-### Single-cell RNA-seq shows U at candidate rRNA positions in two related euglenid cells of unknown genotype, but searches did not identify a responsible enzyme or guide RNA.
+### Block `ev-cells`: Single-cell RNA-seq shows U at candidate rRNA positions in two related euglenid cells of unknown genotype, but searches did not identify a responsible enzyme or guide RNA.
 
 A single-cell RNA-seq run from the coral *Oculina* captured two cells of a euglenid related to the Bonaire lineage. Their rRNA had U at all 47 candidate positions covered, without any C in 1,082 base calls. The cells also expressed DYW deaminases (about 20), which are potential editing enzymes but were not tested against rRNA. One deaminase of this type contributes to mitochondrial C-to-U editing in the related flagellate *Diplonema papillatum* and carries an array of RNA-binding pentatricopeptide repeats (PPRs) [8]. If such arrays selected positions for editing in euglenids, their predicted targets should match rRNA. However, the targets of 16 arrays from another related euglenid, *Gaulosia striata*, did not match rRNA better than those of shuffled arrays. Searches for antisense guide RNAs did not find a match either, so nuclear C-to-U editing remains a proposed mechanism.
 
@@ -70,12 +84,14 @@ A single-cell RNA-seq run from the coral *Oculina* captured two cells of a eugle
 - **Method** The rRNA bases of each cell were counted, and 18S sequences were compared, with custom programs. After a search for the cells’ own DNA, bases at the candidate positions were counted in the closest DNA from other projects. PPR arrays and shuffled arrays were scored against rRNA, and guide RNAs were sought through antisense 12-mers and box C/D guide windows. The threshold for rejection was T at half or more of the positions read. It was specified in advance, as were the base-pairing and pseudouridine tests and the further predictions.
 - **Outputs** Counts of C and U in each cell’s rRNA, pairwise 18S identities, and PPR and guide matches relative to controls.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a seafloor euglenid edits C to U at conserved positions in its nuclear rRNA…*
 
 1. **Is nuclear editing confined to compartments like the nucleolus, away from the euglenid’s mRNAs?** Editing that restores conserved bases is known mostly from mitochondria and chloroplasts, and a nuclear exception could reveal why. Large nuclear transcriptomes may invite too many off-target edits [9]; in human cells, a plant mitochondrial editing factor altered over 900 unintended sites [10]. Confinement would suit the euglenid’s apparent targets (precursor rRNA and possibly spliceosomal RNAs), which other eukaryotes modify using nucleolar and Cajal body guide RNAs [11]. An answer could show whether nuclear compartments make editing tolerable by excluding mRNAs.
 2. **Do some editing sites shield the rRNA genes from mobile introns that target conserved DNA?** Regulatory roles aside, restoring a base by editing seems no better than encoding it, unless the altered DNA is itself useful. Group I introns occupy conserved sites in slime mold rRNA genes [12], and some spread selfishly using DNA-cutting enzymes. Yeast can resist one such enzyme through target-site point mutations [13], and editing might let the euglenid carry protective T-to-C mutations without altering its ribosomes. Edits favoring intron targets over other conserved sites could show that editing, which may originate neutrally [14], can become a defense.
+
+### Block `refs`
 
 1. Hecht et al. 2011, Genome Biology and Evolution. “Extreme RNA Editing in Coding Islands and Abundant Microsatellites in Repeat Sequences of *Selaginella moellendorffii* Mitochondria: The Root of Frequent Plant mtDNA Recombination in Early Tracheophytes.” *Selaginella moellendorffii* mitochondria showed 13 C-to-U editing sites in the two rRNAs, alongside 2,139 C-to-U sites in mRNAs. [Link](https://doi.org/10.1093/gbe/evr027)
 2. Valach et al. 2017, Scientific Reports. “Keeping it complicated: Mitochondrial genome plasticity across diplonemids.” Across four *Diplonema*/*Rhynchopus* species, mt-SSU rRNA underwent clustered C-to-U and A-to-I editing, leveling A+T content from a 16% to 7% cross-species difference. [Link](https://doi.org/10.1038/s41598-017-14286-z)
@@ -92,7 +108,7 @@ A single-cell RNA-seq run from the coral *Oculina* captured two cells of a eugle
 13. Muscarella and Vogt 1993, Molecular and Cellular Biology. “A Mobile Group I Intron from Physarum polycephalum can Insert Itself and Induce Point Mutations in the Nuclear Ribosomal DNA of Saccharomyces cerevisiae.” Expressing a mobile *Physarum polycephalum* intron killed *Saccharomyces cerevisiae* by breaking its rDNA, but some resistant survivors carried point mutations at the cleavage site, apparently in every repeat. [Link](https://doi.org/10.1128/mcb.13.2.1023)
 14. Gray 2012, Biochemistry. “Evolutionary Origin of RNA Editing.” A review proposed that editing systems originate by constructive neutral evolution, with the machinery in place before it is needed and then allowing otherwise harmful mutations to persist. [Link](https://doi.org/10.1021/bi300419r)
 
-### Bonaire mat runs
+### Block `dat1`: Bonaire mat runs
 
 DNA and RNA sequencing runs of Bonaire microbial mats holding the *Gaulosia*-related lineage
 
@@ -130,7 +146,7 @@ DNA and RNA sequencing runs of Bonaire microbial mats holding the *Gaulosia*-rel
 - [SRR37433735](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37433735)
 - [SRR37433736](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37433736)
 
-### Coral-dwelling lineage runs
+### Block `dat2`: Coral-dwelling lineage runs
 
 DNA and RNA runs of a coral-dwelling lineage related to the Bonaire euglenids
 
@@ -147,7 +163,7 @@ DNA and RNA runs of a coral-dwelling lineage related to the Bonaire euglenids
 - [SRR28002475](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28002475)
 - [DRR551162](https://www.ncbi.nlm.nih.gov/sra/?term=DRR551162)
 
-### Outside DNA-RNA pairs
+### Block `dat3`: Outside DNA-RNA pairs
 
 Near-identical DNA and RNA runs from different labs compared position by position
 
@@ -158,13 +174,13 @@ Near-identical DNA and RNA runs from different labs compared position by positio
 - [SRR29432014](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29432014)
 - [SRR31924842](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31924842)
 
-### Coral single-cell run
+### Block `dat4`: Coral single-cell run
 
 *Oculina* coral 10x single-cell RNA run holding two cells of the clade
 
 - [SRR29367137](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29367137)
 
-### *Gaulosia striata* cell
+### Block `dat5`: *Gaulosia striata* cell
 
 Single picked-cell transcriptome of *Gaulosia striata*
 

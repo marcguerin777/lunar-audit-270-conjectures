@@ -1,18 +1,24 @@
 # CC-180 — The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-180-287043856788551398
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 1/3
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-180-287043856788551398`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=182, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (6 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-180-C1 | A: Identity & Existence | Public source datasets cited for CC-180 (The threonine codon ACA may encode the noncanonical amino acid cysteate in some | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (2 PRIDE PXD (PXD009096, PXD019912)) resolve with verified content metadata (organism, length/resolution/title) in official public  |
-| CC-180-C2 | D: Physical & Chemical | Mass spectra from one bog show that the residue at one ACA-encoded position in a repeat protein has the mass of cysteate | **COMPUTATIONALLY_SUPPORTED** | Bare-metal IUPAC monoisotopic mass: Cysteate C3H5NO4S = 150.9938 Da vs claimed 150.994 Da (1 ppm <= 10 ppm); Thr C4H7NO2 = 101.0475 Da (1 ppm). Formula-mass com |
-| CC-180-C3 | D: Physical & Chemical | Genomes from one clade of RAAP-2 bacteria also suggest that ACA encodes an anionic residue and show that the codon is en | **INSUFFICIENT_EVIDENCE** | Cited PRIDE/genome metadata resolved (2 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key |
-| CC-180-C4 | D: Physical & Chemical | Genome comparisons within the family RAAP-2 identify candidate genes for making cysteate and loading it onto tRNA. | **INSUFFICIENT_EVIDENCE** | Cited PRIDE/genome metadata resolved (2 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key |
-| CC-180-C5 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-180: The threonine codon ACA may encode the noncanon | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=182, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-180-C6 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-180: The threonine codon ACA may encode th | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-180; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (3 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-180-C1` | `ev-spectra` | Mass spectra from one bog show that the residue at one ACA-encoded position in a repeat protein has  | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-180-0623-1469598104017495739` |
+| `CC-180-C2` | `ev-codons` | Genomes from one clade of RAAP-2 bacteria also suggest that ACA encodes an anionic residue and show  | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-codons-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-180-0624-1469598104017639239` |
+| `CC-180-C3` | `ev-genes` | Genome comparisons within the family RAAP-2 identify candidate genes for making cysteate and loading | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-180-0625-1469598104017644171` |

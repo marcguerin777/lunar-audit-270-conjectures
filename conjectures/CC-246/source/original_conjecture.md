@@ -1,20 +1,33 @@
-# CC-246: An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA
+# Original Conjecture CC-246 — An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/246
-- Catalog version: 1 (2026-12-17T16:21:26Z)
-- Official content_sha256: 72efa75e0f2f396a96ebf86b0993eb1b56ef076db6a20cb2cdcff4af11de065c
+- **Official URL**: https://conjectures.claude.com/c/246
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:26Z
+- **Content SHA-256**: `72efa75e0f2f396a96ebf86b0993eb1b56ef076db6a20cb2cdcff4af11de065c`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-hairpin-chart.svg` | HTTP 200 | 31103 bytes | SHA-256 `05add86a9cd4431278495be3855e2d91a1603f8cb7f3f3ad22f2f07b13af0807` | https://conjectures.claude.com/data/c/246/v1/files/05add86a9cd4431278495be3855e2d91a1603f8cb7f3f3ad22f2f07b13af0807-31103/figures/ev-hairpin-chart.svg
+- `figure.svg` | HTTP 200 | 50429 bytes | SHA-256 `11b676c9c5af02a916a563f855e8fa525b1a3ccf78216c4cbb533418ab88676e` | https://conjectures.claude.com/data/c/246/v1/files/11b676c9c5af02a916a563f855e8fa525b1a3ccf78216c4cbb533418ab88676e-50429/figure.svg
+- `share.png` | HTTP 200 | 36884 bytes | SHA-256 `125d8d3c2442765db19b98534f4ec6ea95c155a74542e676bba588cc0a9c3895` | https://conjectures.claude.com/data/c/246/v1/files/125d8d3c2442765db19b98534f4ec6ea95c155a74542e676bba588cc0a9c3895-36884/share.png
+- `figures/ev-pairing-chart.svg` | HTTP 200 | 32672 bytes | SHA-256 `44ae36d873e0c534298a5885aa56ffb30af1f6a1a7909bfd4d9a241a1bc5bc20` | https://conjectures.claude.com/data/c/246/v1/files/44ae36d873e0c534298a5885aa56ffb30af1f6a1a7909bfd4d9a241a1bc5bc20-32672/figures/ev-pairing-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes can read the stop codon UGA as the amino acid selenocysteine. This recoding depends on a hairpin, the selenocysteine insertion sequence (SECIS), that normally lies in the same mRNA. If the conjecture is correct, the *fwuB* mRNA in the archaeon *Methanocaldococcus indicus* would obtain this hairpin by pairing with a separate RNA. A selenoprotein mRNA would then not need to carry its own SECIS. Cells could thus use one RNA to change the meaning of a codon in another.
 
+### Block `sum`
+
 Mammalian and archaeal selenoprotein mRNAs typically carry their selenocysteine insertion sequence (SECIS) in the 3′ untranslated region [1][2]. However, a SECIS engineered into bacterial ribosomal RNA can recode a separate mRNA [3], and a SECIS supplied on a separate molecule weakly restored expression of a UGA-containing mRNA in mammalian cells and frog oocytes [1]. Viral mRNAs have also been proposed to capture a host SECIS by antisense pairing [4][5][6]. A comparison of *Methanocaldococcus* genomes shows that the formylmethanofuran dehydrogenase gene *fwuB* is usually followed by a short element containing the gene’s probable SECIS. In *M. indicus*, this element instead lies 41 kb away, and no SECIS was detected on *fwuB* or its same-strand neighbors. Part of the distant element is complementary to *fwuB* and, more strongly, to another selenoprotein gene, *hdrA*, just past their UGA codons. This pairing region is conserved in the closest relative of *M. indicus*, differing at only 1 of 43 nucleotides, whereas the adjacent sequence has diverged. The element may therefore produce a separate RNA that base-pairs with the *fwuB* mRNA to supply a SECIS in trans (Fig. 1a).
+
+### Block `fig`
 
 ![In most Methanocaldococcus the probable SECIS hairpin lies on the fwuB mRNA, whereas in M. indicus an element 41 kb away may make a separate RNA that pairs just past the UGA codon and supplies the hairpin, above bar charts showing no SECIS detected on fwuB where the element is distant and the element matching hdrA and fwuB best.](figure.svg)
 
 A separate RNA may supply the selenocysteine insertion sequence (SECIS), a hairpin that recodes the UGA stop codon as selenocysteine (Sec), for *fwuB* in *Methanocaldococcus indicus*. (a) A SECIS-like element usually follows *fwuB* on the same mRNA but lies 41 kb away in *M. indicus*, where the element’s RNA may pair with the *fwuB* mRNA and recode UGA. Dashes mark proposed or undetected features. (b) A SECIS was detected on all 22 *fwuB* genes in 21 assemblies from three related genera but in none of four species with a detached element, although choosing these species selects for that absence. In the same four species, a SECIS was detected on all 17 controls, which are the other selenoprotein genes except *hdrA*, another possible target of the element. (c) Pairing scores measure predicted duplex strength between the element and the sequence just past UGA. Among 124 conserved UGA sites in *M. indicus*, *hdrA* and *fwuB* (both selenoprotein genes) score 59.5 and 43.5, respectively, compared with 25.5 for the best other UGA site (control).
 
-### Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors.
+### Block `ev-hairpin`: Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors.
 
 In most *Methanocaldococcus* genomes examined, *fwuB* is followed by a short element containing the gene’s probable SECIS. However, two closed assemblies of one *M. indicus* strain place this element 41 kb away (Fig. 1a). The element is also detached from *fwuB* in the closest relative (a draft genome from the same lineage) and in two other species, *M. villosus* and *M. infernus*. In these four species, covariance models detected a SECIS on all 17 control selenoprotein genes but not on *fwuB* (Figs. 1b, 2a). By contrast, the same models recovered the *fwuB* hairpin on all 22 *fwuB* genes in 21 assemblies from three related genera (Fig. 1b). Because *fwuB* could share an mRNA with its same-strand neighbors, these genes were also scanned in *M. indicus*, but no SECIS was detected on any of them (Fig. 2a). A separate, broad search scored the hairpins across *fwuB* and these neighbors for their resemblance to a SECIS. The best hairpin scored only 15.5, the median for random windows, whereas 71 of 72 known *fwuB* hairpins scored 20.5–39 (Fig. 2b). Taken together, these results argue against an ordinary SECIS on the *fwuB* mRNA in *M. indicus*, as expected if the SECIS is supplied in trans.
 
@@ -29,7 +42,7 @@ No selenocysteine insertion sequence (SECIS) was detected on *Methanocaldococcus
 - **Method** DIAMOND identified selenoprotein genes by homology on both sides of an in-frame UGA. Each gene and its 500-nt flanks were searched on the coding strand with Infernal covariance models trained without the tested family or the *fwuB*, *hdrA*, and element hairpins. The threshold (5.7–6.3 bits) allowed hits in 5% of 1,324 decoy windows around cysteine codons. This search was specified in advance, with gene positions known; its window, its uncalibrated bit scores, and the positive control were exploratory. For the neighboring genes, nondetection means that no whole-model (glocal) alignment reached 3 bits between 3.5 kb upstream and 3.69 kb downstream of *fwuB*. Controls for the broad search were 1,500 random windows. The rival hairpin (in *pyrE*) met a rule set in advance, and its stability at 80 °C was predicted with ViennaRNA 2.7.2 (Lorenz et al. 2011; Institute for Theoretical Chemistry, University of Vienna).
 - **Outputs** Detection, score, and position of a SECIS for each selenoprotein gene, and the fraction of hairpins recovered in each genus.
 
-### In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to *fwuB* and *hdrA* just past their UGA codons.
+### Block `ev-pairing`: In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to *fwuB* and *hdrA* just past their UGA codons.
 
 The distant element in *M. indicus* is about 100 nt long and ends in a SECIS-like hairpin. Because base pairing could guide this hairpin to the correct UGA in trans, the element was tested for complementarity to each conserved UGA-containing site that a search found in the genome (not *frhA* or *selD*). The pairing score, a measure of predicted duplex strength, was highest for two selenoprotein genes: the heterodisulfide reductase gene *hdrA*, at 59.5 points, and *fwuB*, at 43.5 points (Fig. 1c). The next-best frame scored only 25.5 points. A second analysis gave *fwuB* a similar score of 42.5 points, compared with 30 for the best of 5,000 random genomic windows (Fig. 3b). The complementarity also extends beyond *M. indicus*. In all four tested species whose element is detached from *fwuB*, the sequences just past the UGA codons of both *fwuB* and *hdrA* outscored all equivalent sequences past cysteine codons, which served as controls. For *fwuB*, the same was true in 20 of 21 *Methanocaldococcus* assemblies. Within one mRNA, pairing past a UGA can bring a SECIS close to this codon, as engineered in *E. coli* [8] and proposed for *fdhA1* in Methanococcales, although in a reporter such pairing cut mRNA about threefold and did not significantly change activity [9]. In *M. indicus*, the predicted duplex would likewise place the distant element’s hairpin near the *fwuB* UGA (Fig. 3a).
 
@@ -44,7 +57,7 @@ A distant *Methanocaldococcus indicus* element is complementary to *hdrA* and *f
 - **Method** A custom program scored the best helix, without gaps or mismatches, between the 75 nt before the element’s hairpin and positions +4 to +75 after each UGA (3 points per GC pair, 2 per AU, and 0.5 per GU). Controls included 4,184–6,725 equivalent windows past cysteine codons per genome and 5,000 random genomic windows. The cysteine-codon comparison (*P* below 0.01 for both genes) was specified in advance, with gene positions known. The 124 sites (in at most 107 reading frames) were ranked in a separate search, and the *fwuB* score was also compared with the second-best matches of 12 random genomic stretches.
 - **Outputs** Pairing score, rank, and *P* value for each gene in each assembly, and pairing score for each conserved UGA-containing frame in *M. indicus*.
 
-### In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached element is nearly identical, whereas the adjacent sequence has diverged.
+### Block `ev-descent`: In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached element is nearly identical, whereas the adjacent sequence has diverged.
 
 Among 15 *Methanocaldococcus* genomes with the hairpin-containing element, 11 carry it 52–210 nt downstream of *fwuB*, where related genera encode the SECIS of this gene. Indeed, the reported *fwuB* SECIS of *M. jannaschii* [2][10] is probably the element’s hairpin. The same locus has also been predicted to encode a small RNA, cnr16 [11], and has a reported transcription start site [12]. In the other four genomes, the element is detached from *fwuB* and could be merely a decaying relic of the gene’s 3′ untranslated region. However, the part of the element that is complementary to *fwuB* and *hdrA* (the pairing region) differs at only 1 of 43 nucleotides between *M. indicus* and its closest relative. By comparison, the sequence linking this region to the hairpin differs at 8 of 19 aligned positions (four substitutions and four gaps). Only 12 of the 43 nucleotides pair with *fwuB* alone, and the one substitution lies among them and is offset by a compensatory change in *fwuB*. Similarly, visual inspection showed that three species differ in the sequence past the *fwuB* UGA, yet each retains a match to its own element. Complementarity has thus persisted in these genomes despite changes in sequence.
 
@@ -55,7 +68,7 @@ Among 15 *Methanocaldococcus* genomes with the hairpin-containing element, 11 ca
 - **Method** Orthologs of the element were identified with BLAST and located relative to *fwuB*. In separate analyses, differences were counted in the 43-nt pairing region and in a global alignment of the sequence between that region and the hairpin. Compensatory changes were identified by aligning elements to their matching sites with fitted offsets. The post hoc analysis accounted for the phylogeny and used positions chosen after inspection.
 - **Outputs** Distance of the element from *fwuB* in each genome, differences in each region, and the number and timing of compensatory changes.
 
-### Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the *fwuB* UGA, leaving the gene’s need for a SECIS uncertain.
+### Block `ev-reads`: Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the *fwuB* UGA, leaving the gene’s need for a SECIS uncertain.
 
 The cultured strain of *M. indicus* retains the UGA in its single copy of *fwuB*, and the conjecture assumes that this codon is read as selenocysteine. An allele with a cysteine codon at this position, however, would not need a SECIS. In two wild samples of *M. indicus*, both from hydrothermal vents, such alleles accounted for 20% and 36% of the reads covering this site (28% and 35% in a separate count). By comparison, a cysteine codon occupied the selenocysteine site of *hdrA* in 0 of 148 reads from one sample and 2 of 649 reads from the other. In these populations, cysteine alleles are thus common in *fwuB*, which lacks a detectable cis SECIS, but rare in *hdrA*, which is followed by the SECIS of its neighbor *vhuD*. The counts cannot distinguish among three explanations for this difference: the distant element could supply its SECIS inefficiently in trans, *fwuB* could have a weak, undetected cis hairpin, or this gene could generally tend to acquire cysteine.
 
@@ -66,12 +79,14 @@ The cultured strain of *M. indicus* retains the UGA in its single copy of *fwuB*
 - **Method** Codons at the selenocysteine sites of *fwuB* and *hdrA* were counted in the reads with a custom program, and the two genes were compared by their fraction of cysteine codons.
 - **Outputs** Fraction of reads with a cysteine codon at the selenocysteine site of each gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a separate RNA supplies the selenocysteine insertion sequence (SECIS) for fwuB in Methanocaldococcus indicus…*
 
 1. **Does *hdrA* mRNA withhold the separate RNA from *fwuB* when selenium is scarce?** Competition for one RNA could decide which proteins receive a cell’s limited selenium. The separate RNA is predicted to pair even better with *hdrA*, a selenoprotein gene already followed by a SECIS. Like a *Salmonella* transcript that binds a small RNA and promotes its degradation [13], *hdrA* mRNA may act as a decoy until selenium lets ribosomes pass the UGA and thereby block pairing. An answer could show whether FwuB synthesis waits for HdrA, coordinating two enzymes that share a complex [14] in *Methanococcus maripaludis*.
 2. **Does the separate RNA let *fwuB* evolve back and forth between selenocysteine and cysteine?** Dropping and regaining selenocysteine could let a lineage adapt as its selenium supply changes. Losses and gains both occur: vertebrates repeatedly replaced selenocysteine with cysteine [15], whereas bacterial replacements appear to run mostly the other way [16]. An unused SECIS should decay, but the separate one may persist if it also aids *hdrA* recoding, so natural cysteine alleles of *fwuB* could revert with one mutation. Recurrent reversals might show that a surviving SECIS can make selenocysteine loss temporary.
+
+### Block `refs`
 
 1. Berry et al. 1993, The EMBO Journal. “Functional characterization of the eukaryotic SECIS elements which direct selenocysteine insertion at UGA codons.” Mutational analysis of rat selenoprotein P, deiodinase, and glutathione peroxidase SECIS elements identified critical conserved nucleotides; downstream-linked SECIS elements directed selenocysteine insertion at UGAs in any position; in COS-7 cells and *Xenopus* oocytes, a SECIS on a separate plasmid or RNA weakly restored expression of a UGA-containing mRNA, which the authors judged probably too inefficient to matter in vivo. [Link](https://doi.org/10.1002/j.1460-2075.1993.tb06001.x)
 2. Wilting et al. 1997, Journal of Molecular Biology. “Selenoprotein synthesis in archaea: identification of an mRNA element of *Methanococcus jannaschii* probably directing selenocysteine insertion.” Identified seven *Methanococcus jannaschii* selenoproteins and a conserved mRNA element, mostly in 3′ untranslated regions, that was exclusively linked to selenoprotein genes and proposed to direct selenocysteine insertion. [Link](https://doi.org/10.1006/jmbi.1996.0812)
@@ -90,27 +105,27 @@ The cultured strain of *M. indicus* retains the UGA in its single copy of *fwuB*
 15. Mariotti et al. 2012, PLoS ONE. “Composition and Evolution of the Vertebrate and Mammalian Selenoproteomes.” A comparison of 44 sequenced vertebrates traced 12 replacements of selenocysteine with cysteine, and found that glutathione peroxidase 6 lost selenocysteine several times independently. [Link](https://doi.org/10.1371/journal.pone.0033066)
 16. Zhang et al. 2006, Genome Biology. “Dynamic evolution of selenocysteine utilization in bacteria: a balance between selenoprotein loss and evolution of selenocysteine from redox active cysteine residues.” Comparative genomics of bacteria suggested that replacement of cysteine with selenocysteine was a general trend for most selenoproteins, and detected few replacements in the reverse direction. [Link](https://doi.org/10.1186/gb-2006-7-10-r94)
 
-### *M. indicus* genome
+### Block `dat1`: *M. indicus* genome
 
 Closed genome assembly of cultured *Methanocaldococcus indicus* carrying the element
 
 - [GCF_049554935.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049554935.1/)
 - [NZ_CP186926.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP186926.1)
 
-### *M. indicus* lineage draft
+### Block `dat2`: *M. indicus* lineage draft
 
 Draft assembly of a *Methanocaldococcus* relative in the *M. indicus* lineage
 
 - [GCA_024278985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_024278985.1/)
 
-### GTDB release 232
+### Block `dat3`: GTDB release 232
 
 Genome taxonomy set; 95 Methanococcales and Methanopyrales assemblies used
 
-### UniProt Swiss-Prot
+### Block `dat4`: UniProt Swiss-Prot
 
 Reviewed selenoprotein sequences used as homology queries
 
-### NCBI Methanococci assemblies
+### Block `dat5`: NCBI Methanococci assemblies
 
 60 Methanococci assemblies released September 2025 to December 2026, scanned for *fwuB*

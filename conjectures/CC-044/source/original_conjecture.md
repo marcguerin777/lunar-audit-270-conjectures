@@ -1,22 +1,39 @@
-# CC-044: Long zinc-finger arrays in some giant viruses may direct fused nucleases to specific DNA sequences
+# Original Conjecture CC-044 — Long zinc-finger arrays in some giant viruses may direct fused nucleases to specific DNA sequences
 
-- Official URL: https://conjectures.claude.com/genome-gazing/44
-- Catalog version: 4 (2026-12-22T02:57:06Z)
-- Official content_sha256: 6db0a20ebfe2ebd4426e9040bbf362ccb822e5100fd5b1b79f3eb0d313f98c39
+- **Official URL**: https://conjectures.claude.com/c/44
+- **Catalog Version**: v4 | **Released**: 2026-12-22T02:57:06Z
+- **Content SHA-256**: `6db0a20ebfe2ebd4426e9040bbf362ccb822e5100fd5b1b79f3eb0d313f98c39`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 42703 bytes | SHA-256 `1282f24b9c20aaf04bd671546e9c671d49bf49de8c68782986c6cff444d2f50a` | https://conjectures.claude.com/data/c/44/v4/files/1282f24b9c20aaf04bd671546e9c671d49bf49de8c68782986c6cff444d2f50a-42703/share.png
+- `figures/ev-models-chart.svg` | HTTP 200 | 17270 bytes | SHA-256 `2da9c4d06366743084458bc8fcd6436d9fcb88578f9c7caff6bd8d0143314dae` | https://conjectures.claude.com/data/c/44/v4/files/2da9c4d06366743084458bc8fcd6436d9fcb88578f9c7caff6bd8d0143314dae-17270/figures/ev-models-chart.svg
+- `figures/ev-census-chart.svg` | HTTP 200 | 19889 bytes | SHA-256 `7f365c6646ae2efc1e26629c806584a683769a493f3b1003a6735eb7be0127c5` | https://conjectures.claude.com/data/c/44/v4/files/7f365c6646ae2efc1e26629c806584a683769a493f3b1003a6735eb7be0127c5-19889/figures/ev-census-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 251480 bytes | SHA-256 `8b5b1f0db890ca1df7e509b150ff8d4d483d2e29d419d65c438969818bc9d93d` | https://conjectures.claude.com/data/c/44/v4/files/8b5b1f0db890ca1df7e509b150ff8d4d483d2e29d419d65c438969818bc9d93d-251480/figures/ev-fold-structure.svg
+- `figures/ev-joint-chart.svg` | HTTP 200 | 33967 bytes | SHA-256 `bc58e3974a3bffd2b2149dd2117d150d677fc3b6c1e3d5cb4a3d94b04f29a4ce` | https://conjectures.claude.com/data/c/44/v4/files/bc58e3974a3bffd2b2149dd2117d150d677fc3b6c1e3d5cb4a3d94b04f29a4ce-33967/figures/ev-joint-chart.svg
+- `figure.svg` | HTTP 200 | 39771 bytes | SHA-256 `f2ee1da5d3e29e3f24d53eee8bb94db4525b0bf768d7d6016f7bb1e88290375d` | https://conjectures.claude.com/data/c/44/v4/files/f2ee1da5d3e29e3f24d53eee8bb94db4525b0bf768d7d6016f7bb1e88290375d-39771/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 Arrays of Cys2His2 zinc fingers can recognize specific DNA sequences, with each finger binding a few bases. Early gene-editing enzymes called zinc-finger nucleases were built by fusing such arrays to the nuclease domain of a restriction enzyme. If the conjecture is correct, a long array in some giant viruses would likewise direct a fused nuclease to its DNA target. These viruses could then acquire new targets by duplicating or mutating fingers. An enzyme design known mainly from engineered enzymes would also have evolved in nature.
 
+### Block `sum`
+
 Like engineered zinc-finger nucleases [1], the proteins of R2 retrotransposons combine Cys2His2 zinc fingers with a restriction-type nuclease domain, and related retrotransposon clades also pair zinc fingers with this domain [2]. However, R2 proteins have only one to three or possibly four fingers [3][4][5]. Genome and metagenome databases now reveal other such fusions, whose arrays can be much longer. At least 247 genes join about 3–16 fingers, mostly of the Cys2His2 type, to a predicted restriction-type nuclease. Although most of these genes come from metagenomes, some belong to giant viruses and others lie in algal genomes, sometimes within viral insertions. DNA reads and contigs confirm the fusion, and RNA reads from one giant virus cover both the array and the nuclease. The nuclease usually retains its catalytic motif, whereas the fingers vary at the positions that normally contact DNA. In giant viruses, the array may thus direct the nuclease to a specific DNA target that changes as the fingers evolve (Fig. 1a).
+
+### Block `fig`
 
 ![An R2 retrotransposon joins one to three zinc fingers to a nuclease, whereas a giant-virus gene joins a longer array to a predicted nuclease that may be directed to a specific DNA target, or to a new one when fingers mutate, above bar charts showing giant-virus markers on 27% of contigs with a fusion against 3% of controls and faster change at DNA-contact positions than at other variable finger positions.](figure.svg)
 
 Long zinc-finger arrays in some giant viruses may direct a predicted nuclease to specific DNA sequences. (a) R2 retrotransposons join 1–3 fingers (Zn, ovals) to a nuclease (gray) that cuts DNA (scissors), whereas at least 247 mostly metagenomic genes fuse about 3–16 fingers to a predicted nuclease. Dashes mark proposals and slashes mark omitted domains. Finger mutations could change the target, but binding and cutting are untested, and binding-site searches did not support targeting. (b) Genes typical of giant viruses (markers) occur on 13 of 48 contigs with a fused gene and 12 of 413 controls matched for sequencing run, length, and GC content. Markers are no more frequent with fused genes than with unfused nuclease homologs (not plotted). (c) Across 17 gene pairs, the ratio of amino acid-changing to silent substitution rates (dN/dS) is 0.41 at finger sites that normally contact DNA and 0.24 at other variable finger sites. This excess, also seen in ordinary duplicated zinc-finger arrays, could reflect changing targets or weaker constraint.
 
-### Genome and metagenome databases contain at least 247 genes, some from giant viruses, that fuse a zinc-finger array to a predicted nuclease.
+### Block `ev-census`: Genome and metagenome databases contain at least 247 genes, some from giant viruses, that fuse a zinc-finger array to a predicted nuclease.
 
 Homology searches recovered genes that encode an array of about 3–16 zinc fingers, mostly of the Cys2His2 type, followed by the predicted nuclease domain. In one gene lineage the array joins the nuclease directly, whereas in another a four-cysteine zinc module lies between them (Fig. 2a); repeated four-cysteine zinc ribbons on giant-virus Vsr-like nucleases were suggested to bind DNA [6]. Although some of these fused genes belong to named giant viruses, such as Emiliania huxleyi virus, most come from metagenomes. Metagenomic contigs of unknown source were therefore searched for marker genes typical of giant viruses. These markers were nine times as frequent on contigs with a fused gene (13 of 48) as on control contigs (12 of 413; Figs. 1b, 2b), or about eight times as frequent among the 45 that had matched controls (10 of 45). However, the markers were no more frequent than on contigs with an unfused homolog of the nuclease. Comparisons among the fused genes further showed that their two parts evolve differently. The nuclease retains its catalytic motif in 86–98% of fused genes, depending on the dataset, compared with 99.5% in one set of unfused homologs. The fingers, by contrast, vary at the positions that normally contact DNA, and across 17 gene pairs these positions changed faster than other variable finger positions (dN/dS 0.41 versus 0.24; Fig. 1c). This excess variation could reflect either changing targets or weaker constraint.
 
@@ -31,7 +48,7 @@ At least 247 genes, some from giant viruses, fuse zinc fingers to a predicted nu
 - **Method** Nuclease domains were identified with jackhmmer (four iterations, E-value 1e-5, top 500 hits per database). The 247 genes were required to encode three or more fingers closely followed by a domain with the catalytic motif (E-x-D-E-x-x-H). Motif retention was scored separately, in five gene sets under different rules. The 48 contigs (Logan, at least 10 kb, one per cluster) and the 97 clusters with models came from a third search, which found 885 fused proteins with three or more fingers, not from the 247 genes or the census of 585. Markers were Pfam families. All 13 marked contigs carry a major capsid gene (10, against 1 control) or the late transcription factor VLTF3 (3). Leaving out two marker families that smaller viruses also encode (a packaging ATPase and a D5 helicase) keeps all 13 and cuts the controls to 3 of 413. Control contigs were matched for sequencing run, length, and GC content. A custom program computed dN/dS, with finger positions −1, +2, +3, and +6 taken as DNA contacts. Binding sites were predicted from the canonical zinc-finger recognition code and sought in Emiliania huxleyi virus genomes and at the position of the fused gene in related contigs that lack it, with codon-shuffled DNA or scrambled finger orders as controls. A literature search for similar fusions covered human ZNF451, which joins 11 predicted fingers to a potential nuclease of another fold [7]. It also covered phage homing nucleases whose repeats of other finger types were suggested to set and diversify the target or to regulate cleavage [8].
 - **Outputs** Finger count, junction, catalytic motif, and source taxon were recorded per gene, and dN/dS was recorded per class of positions.
 
-### Raw DNA reads from one alga and contigs from other sources confirm that the finger array and the nuclease belong to a single gene.
+### Block `ev-joint`: Raw DNA reads from one alga and contigs from other sources confirm that the finger array and the nuclease belong to a single gene.
 
 Because merged gene models or chimeric assembly can mimic a fusion, the junction between the last finger and the nuclease domain was sought in raw reads from *Tribonema minus*, an alga known to carry integrated giant-virus DNA [9], within which some fused genes lie. The fusion was confirmed in all six genes examined, including four with long arrays (seven or eight fingers). Each junction was crossed by 132–186 Illumina reads, about as many as covered comparable sites inside the array or nuclease (127–223 reads; Fig. 3a). Longer PacBio reads agreed, as 130 of the 132 that matched near a junction ran from the array to beyond the catalytic motif. Contigs from other sequencing runs spanned the junctions of further genes, including four in a second alga, *Klebsormidium nitens*. Among the 247 mostly metagenomic fused genes, 120 had a junction that recurred in two or more sequencing studies. In the Logan contig collection, junctions recurred about as often as control sequences from the array or nuclease. Moreover, when a contig extended upstream from the nuclease of a fused gene, it almost always continued into the finger array (203 of 204 contigs; Fig. 3b). Together, the reads and contigs largely exclude an artifact of gene prediction or assembly.
 
@@ -46,7 +63,7 @@ Reads and contigs place the zinc-finger array and predicted nuclease in one gene
 - **Method** Exact 40-mers centered on each junction were counted in Illumina reads, and a custom program located junction 31-mers in contigs, with array, nuclease, and mock-junction sequences as controls. PacBio reads were aligned with blastn (E-value 1e-20). A contig was counted as spanning if it matched in one uninterrupted frame with at least 90% identity. Upstream continuation was examined for 115 clusters of related genes, in contigs that contained the first 100 nucleotides of the nuclease and 60 nucleotides upstream. The spanning, continuation, and recurrence tests were specified in advance, but recurrence was scored with exploratory parameters (exact 31-mers in place of 120 nucleotides at 95% identity).
 - **Outputs** Read counts and the SRA studies containing the junction were recorded per gene. Contigs that continued into the array or elsewhere were counted per cluster.
 
-### Predicted structures show that all 24 confidently modeled nuclease domains match the PD-(D/E)xK fold of many restriction enzymes.
+### Block `ev-models`: Predicted structures show that all 24 confidently modeled nuclease domains match the PD-(D/E)xK fold of many restriction enzymes.
 
 Among 97 ESM Atlas models of fused proteins with three or more fingers, 24 had a confidently predicted nuclease domain. Each of these domains was more similar to PD-(D/E)xK nucleases than to any of 375 unrelated structures (Fig. 4). The similarity extended in part to the active site: in every domain, the Glu and Asp of the catalytic motif aligned with the active-site residues of at least 6 of 12 reference nucleases. However, this alignment held for the best-scoring reference in only half of the domains, and an acidic residue replaced the Lys (K) typical of the fold. An AlphaFold model of a protein with only two fingers, from the alga *Tribonema minus*, was also examined. Its nuclease domain, predicted with moderate confidence, matched two PD-(D/E)xK structures: a homolog without Cys2His2 fingers (TM-score 0.66) and the repair endonuclease Vsr (0.53; Fig. 5). By comparison, 300 *E. coli* control proteins scored at most 0.49, so the matches point to the same fold in the two-finger protein.
 
@@ -65,7 +82,7 @@ A two-finger protein’s predicted nuclease domain resembles the repair endonucl
 - **Method** A domain was counted as confidently modeled if its mean pLDDT was at least 70. These domains were compared with PD-(D/E)xK structures and 375 unrelated structures (225 shorter than the references and 150 chosen post hoc). Catalytic residues were counted as aligned if they lay within 3.5 Å after superposition. The domain of the two-finger model was superposed on its comparators with TM-align and US-align. The path of DNA was estimated by superposing the last finger of two directly joined proteins (one and two fingers) on 45 solved finger–DNA pairs.
 - **Outputs** A TM-score was recorded per structure pair, and the positions and confidence of the catalytic-motif residues were recorded per model.
 
-### RNA-seq reads cover a seven-finger fused gene in one giant virus but do not show expression of long arrays in the algae examined.
+### Block `ev-rna`: RNA-seq reads cover a seven-finger fused gene in one giant virus but do not show expression of long arrays in the algae examined.
 
 To test whether the array and the nuclease are expressed as one mRNA, public RNA data were searched for transcripts across the junction between them. Unstranded RNA-seq during infection with Emiliania huxleyi virus 99B1 yielded reads from the array, junction, and nuclease of a seven-finger viral gene. In two strand-specific datasets, most reads over this gene were in the sense orientation (2,848 of 3,033 small-RNA reads and 176 of 202 RNA-seq reads), and these sense reads covered every finger as well as the nuclease. In four algae, by contrast, RNA was detected for 49 of 78 random control genes but not across the junction of any of 17 fused genes. In *Tribonema minus*, however, genes beside the fused genes were nearly as silent (RNA for 5 of 124, compared with 44 of 121 host genes), so this silence may reflect the inserted DNA as a whole. In two further species, the brown algae *Macrocystis pyrifera* (kelp) and *Scytosiphon promiscuus*, the RNA over a six-finger fused gene was mostly antisense. Sense reads predominated only in some kelp runs (5 of 24), and even these runs do not show expression of a long array, because splicing had removed the start codon and all six fingers.
 
@@ -76,12 +93,14 @@ To test whether the array and the nuclease are expressed as one mRNA, public RNA
 - **Method** Proteins were aligned to the contigs of each run, and a custom program searched for junction k-mers. A spanning transcript had to run in one frame from the last finger through the catalytic motif with at least 90% identity. Junction reads had to cover 20 nucleotides on each side, and strand was assigned relative to the open reading frame. The algal test, which required spanning transcripts in at least two of the three genera, was specified in advance.
 - **Outputs** Spanning contigs and junction reads were recorded per RNA run, and the predominant strand was recorded per strand-specific run.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If long zinc-finger arrays in some giant viruses direct a nuclease to specific DNA sequences…*
 
 1. **Do giant viruses aim these nucleases at rival viruses that infect the same cell?** Viruses sharing a cell may compete through direct attack as well as faster replication. Among viruses of the alga *Emiliania huxleyi*, some of which encode these predicted nucleases, a faster strain outcompeted a slower one [10] in culture. Yet a single array-directed cut might disable even a fast rival, much as a nuclease of bacteriophage ΦPA3 blocks assembly of a coinfecting phage [11]. An answer could show whether such attacks, retargeted as fingers evolve, help keep viral populations diverse.
 2. **Do long zinc-finger arrays read a target gene codon by codon, ignoring silent mutations?** Recognizing what a gene encodes, not its exact sequence, would make a nuclease hard to evade. One *Bacillus* phage nuclease, whose fold the giant virus nucleases may share, tolerates most single-base changes [12] in its long target. Fingers that each contact about three bases [13], as in the mouse protein Zif268, could align with codons and focus such tolerance on third positions, where most silent mutations fall. Finding this periodicity might show that long arrays evolved to tolerate mutations rather than add precision.
+
+### Block `refs`
 
 1. Kim et al. 1996, Proceedings of the National Academy of Sciences. “Hybrid restriction enzymes: zinc finger fusions to Fok I cleavage domain.” Fusing zinc finger proteins to the Fok I cleavage domain created active hybrid nucleases that cleaved DNA sequence-specifically near predetermined sites. [Link](https://doi.org/10.1073/pnas.93.3.1156)
 2. Mahbub et al. 2017, Mobile DNA. “Globular domain structure and function of restriction-like-endonuclease LINEs: similarities to eukaryotic splicing factor Prp8.” The early-branching LINEs, of which R2 is a well-studied example, encode a single protein with N-terminal zinc finger and Myb motifs, a reverse transcriptase and a type II restriction-like endonuclease. [Link](https://doi.org/10.1186/s13100-017-0097-9)
@@ -97,7 +116,7 @@ To test whether the array and the nuclease are expressed as one mRNA, public RNA
 12. Taylor et al. 2011, Nucleic Acids Research. “Activity, specificity and structure of I-Bth0305I: a representative of a new homing endonuclease family.” A *Bacillus thuringiensis* phage homing endonuclease with a Vsr-like fold covered about 60 base pairs of *recA*, and single base-pair substitutions seldom reduced cleavage significantly. [Link](https://doi.org/10.1093/nar/gkr669)
 13. Pavletich and Pabo 1991, Science. “Zinc Finger-DNA Recognition: Crystal Structure of a Zif268-DNA Complex at 2.1 Å.” In a crystal structure, each of three zinc fingers from the mouse protein Zif268 made its primary DNA contacts within three base pairs. [Link](https://doi.org/10.1126/science.2028256)
 
-### Algal genome assemblies
+### Block `dat1`: Algal genome assemblies
 
 Genomes of *Tribonema minus*, *Klebsormidium nitens*, and *Tetrabaena socialis*
 
@@ -105,7 +124,7 @@ Genomes of *Tribonema minus*, *Klebsormidium nitens*, and *Tetrabaena socialis*
 - [GCA_000708835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000708835.1/)
 - [GCA_002891735.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002891735.1/)
 
-### Tribonema minus runs
+### Block `dat2`: Tribonema minus runs
 
 Illumina and PacBio DNA reads and RNA-seq runs of *Tribonema minus*
 
@@ -116,7 +135,7 @@ Illumina and PacBio DNA reads and RNA-seq runs of *Tribonema minus*
 - [SRR13708678](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13708678)
 - [SRR29150326](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29150326)
 
-### Other algal runs
+### Block `dat3`: Other algal runs
 
 DNA and RNA runs of *Klebsormidium*, *Tetrabaena socialis*, and *Tribonema gayanum*
 
@@ -130,7 +149,7 @@ DNA and RNA runs of *Klebsormidium*, *Tetrabaena socialis*, and *Tribonema gayan
 - [SRR6260814](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6260814)
 - [SRR7470091](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7470091)
 
-### Libraries filed as RNA
+### Block `dat4`: Libraries filed as RNA
 
 Libraries filed as metatranscriptomic or RNA-seq, containing spanning contigs of three gene clusters
 
@@ -138,7 +157,7 @@ Libraries filed as metatranscriptomic or RNA-seq, containing spanning contigs of
 - [ERP137753](https://www.ncbi.nlm.nih.gov/sra/?term=ERP137753)
 - [SRP680628](https://www.ncbi.nlm.nih.gov/sra/?term=SRP680628)
 
-### Proteins and structures
+### Block `dat5`: Proteins and structures
 
 Named fused proteins, fingerless homologs, giant-virus member, and nuclease crystal structures
 
@@ -155,12 +174,12 @@ Named fused proteins, fingerless homologs, giant-virus member, and nuclease crys
 - [3HRL](https://www.rcsb.org/structure/3HRL)
 - [1CW0](https://www.rcsb.org/structure/1CW0)
 
-### Virus and contig catalogs
+### Block `dat6`: Virus and contig catalogs
 
 IMG/VR v4.1, Logan contigs v1.2, and a metagenomic bin carrying eight related nuclease genes that lack Cys2His2 arrays
 
 - [GCA_027485595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027485595.1/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

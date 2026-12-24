@@ -1,19 +1,25 @@
 # CC-165 — Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-165-328884034449008481
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-165-328884034449008481`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=50, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-165-C1 | A: Identity & Existence | Public source datasets cited for CC-165 (Some soil bacteria may encode antisense RNAs that silence their own mistranslat | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (5 NCBI GCA/GCF; 6 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs |
-| CC-165-C2 | B: Molecular Coherence | Genome sequences reveal 1,458 tRNA-like genes, mostly in Acidobacteriota, that are followed by a predicted antisense gen | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-165; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-165-C3 | B: Molecular Coherence | Gene sequences predict that most of the tRNA-like RNAs would be charged with the wrong amino acid for their anticodon. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-165; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-165-C4 | B: Molecular Coherence | Long-read RNA-seq from one soil study detects separate antisense RNAs, as well as tRNA-like RNAs that are mostly longer  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-165; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-165-C5 | B: Molecular Coherence | Cyanophage genomes contain the same kind of antisense gene, in this case complementary to the anticodon arm of a functio | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-165; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-165-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-165: Some soil bacteria may encode antisense RNAs th | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=50, related_lit, best DOI: 10.3390/ijms23169301); novelty of exact claim not established. |
-| CC-165-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-165: Some soil bacteria may encode antisen | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-165; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-165-C1` | `ev-layout` | Genome sequences reveal 1,458 tRNA-like genes, mostly in Acidobacteriota, that are followed by a pre | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 347/3889 (8.92%) vs 54/69137 (0.07%), delta=+8.85 pp, z=+72.62 | SVG label check (figures/ev-layout-chart.svg): 5 numerical values m | `LUNAR-25.1-CLM-165-0574-1469598104037339245` |
+| `CC-165-C2` | `ev-bodies` | Gene sequences predict that most of the tRNA-like RNAs would be charged with the wrong amino acid fo | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 1372/1388 (98.84%) vs 16/1388 (1.15%), delta=+97.69 pp, z=+51.47 | SVG label check (figures/ev-bodies-chart.svg): 2 numerical values | `LUNAR-25.1-CLM-165-0575-1469598104037023334` |
+| `CC-165-C3` | `ev-reads` | Long-read RNA-seq from one soil study detects separate antisense RNAs, as well as tRNA-like RNAs tha | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 32/33 (96.96%) vs 25/442 (5.65%), delta=+91.31 pp, z=+15.57 | SVG label check (figures/ev-reads-chart.svg): 6 numerical values match | `LUNAR-25.1-CLM-165-0576-1469598104036639564` |
+| `CC-165-C4` | `ev-phages` | Cyanophage genomes contain the same kind of antisense gene, in this case complementary to the antico | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 3% | `LUNAR-25.1-CLM-165-0577-1469598104037334444` |

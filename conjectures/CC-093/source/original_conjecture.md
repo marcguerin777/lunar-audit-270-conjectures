@@ -1,20 +1,35 @@
-# CC-093: Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA
+# Original Conjecture CC-093 — Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/93
-- Catalog version: 1 (2026-12-17T16:19:47Z)
-- Official content_sha256: 15046e6a66e90ce663ce717923eee8cf71f60970213826a82d094e97558aee7f
+- **Official URL**: https://conjectures.claude.com/c/93
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:47Z
+- **Content SHA-256**: `15046e6a66e90ce663ce717923eee8cf71f60970213826a82d094e97558aee7f`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-relatives-chart.svg` | HTTP 200 | 19151 bytes | SHA-256 `2a3a41774b0334fc8b6cb7483e91da30f9424f43681459720457833e5395d8a5` | https://conjectures.claude.com/data/c/93/v1/files/2a3a41774b0334fc8b6cb7483e91da30f9424f43681459720457833e5395d8a5-19151/figures/ev-relatives-chart.svg
+- `figure.svg` | HTTP 200 | 58039 bytes | SHA-256 `3a980083970fc95cef590934288f61d9a27b98a35f923fe8b863c2825fa94f9c` | https://conjectures.claude.com/data/c/93/v1/files/3a980083970fc95cef590934288f61d9a27b98a35f923fe8b863c2825fa94f9c-58039/figure.svg
+- `figures/ev-placement-chart.svg` | HTTP 200 | 31871 bytes | SHA-256 `3b6bc0789d3a0a309316e9700f3a4d1d9842190ef899e9111193c6463e487663` | https://conjectures.claude.com/data/c/93/v1/files/3b6bc0789d3a0a309316e9700f3a4d1d9842190ef899e9111193c6463e487663-31871/figures/ev-placement-chart.svg
+- `figures/ev-refit-chart.svg` | HTTP 200 | 17978 bytes | SHA-256 `61a72e31ccacb1aff7d47c82be6143aa4a06ae147f5725e49d78b746d3d1aa06` | https://conjectures.claude.com/data/c/93/v1/files/61a72e31ccacb1aff7d47c82be6143aa4a06ae147f5725e49d78b746d3d1aa06-17978/figures/ev-refit-chart.svg
+- `figures/ev-family-chart.svg` | HTTP 200 | 33097 bytes | SHA-256 `afe519ae9f9af46cb371ee7e262ec1919e6658d2739938cec615e1f5730c789b` | https://conjectures.claude.com/data/c/93/v1/files/afe519ae9f9af46cb371ee7e262ec1919e6658d2739938cec615e1f5730c789b-33097/figures/ev-family-chart.svg
+- `share.png` | HTTP 200 | 35470 bytes | SHA-256 `f4f856eb0a52702f2b1f1617f4251fc2201074a10e7a03a6ea7523860cefaaa4` | https://conjectures.claude.com/data/c/93/v1/files/f4f856eb0a52702f2b1f1617f4251fc2201074a10e7a03a6ea7523860cefaaa4-35470/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Slime molds and some amoebae edit mitochondrial RNA by inserting nucleotides, but how they find the right sites without guide RNAs is unknown. Plants solve this problem for C-to-U editing with pentatricopeptide repeat (PPR) proteins, whose helical repeats mark each site by binding at a fixed distance upstream. If the conjecture is correct, a different, nuclease-linked family of helical-repeat proteins would likewise mark some insertion sites in the amoeba *Arcella intermedia*. Distinct kinds of RNA editing would thus share a strategy for finding some of their sites.
 
+### Block `sum`
+
 PPR proteins have been suggested as editing factors in the slime mold *Physarum* [1]. Testate (shelled) amoebae also show signs of mitochondrial editing [2][3], as inferred for *A. intermedia* itself [4], but in these amoebae the proteins involved are unknown. RNA-seq data from *A. intermedia* now reveal candidate proteins that contain arrays of 15-residue helices, often linked to a nuclease-like domain (Fig. 1a). A recognition code trained on phage nucleases predicts the nucleotide sequence that each array would bind. For 8 of 90 arrays, the best match to this sequence lies 16–18 nucleotides upstream of a site where editing doubles an adenosine, whereas scrambled arrays give only about one such match (Fig. 1b). In pooled data from five uncultured relatives, the unchanged code likewise matches arrays to sequences upstream of editing sites. Some of the nuclease-linked proteins may thus mark a small subset of editing sites in *A. intermedia* (since identified as *A. uspiensis*) by recognizing sequences 16–18 nucleotides upstream, much as PPR proteins mark sites in plants [5] (Fig. 1a).
+
+### Block `fig`
 
 ![A plant PPR protein binds RNA upstream of a C that becomes U, and an amoeba helical-repeat array with a nuclease-like domain may bind 16–18 nucleotides upstream of an A that editing doubles, above bars showing 8 of 90 arrays matching there against about one in each of two controls, and a match above the support threshold in five pooled relatives but not in Cyclopyxis.](figure.svg)
 
 Helical-repeat proteins, often nuclease-linked, may mark some mitochondrial RNA editing sites in the shelled amoeba *Arcella intermedia*. (a) Plant pentatricopeptide repeat (PPR) proteins mark C-to-U sites by binding upstream. *Arcella* repeat arrays may likewise bind mitochondrial DNA or RNA 16–18 nucleotides (nt) upstream of adenosine insertions. Dashes indicate untested proposals, and repeat numbers and spacing are illustrative. (b) A recognition code predicts each array’s target sequence. For 8 of 90 arrays, the target matches best in this window, which was fitted to this species. Controls that substitute unedited sites or scramble the arrays each give about one match. A second-scorer test pooling all four inserted nucleotides was significant at this window (*P* < 0.001). (c) Bars show how well targets predicted by the unchanged code match upstream of editing sites, compared with control sites shifted in position. The match exceeds the support threshold (z = 3) at inferred sites in five pooled relatives (z = 7.7) but, against expectation, not in the amoeba *Cyclopyxis* (z = 1.4).
 
-### DNA and RNA reads from *A. intermedia* reveal hundreds of mitochondrial editing sites and a family of helix-array proteins, many with a nuclease motif.
+### Block `ev-family`: DNA and RNA reads from *A. intermedia* reveal hundreds of mitochondrial editing sites and a family of helix-array proteins, many with a nuclease motif.
 
 A comparison of RNA-seq reads from *A. intermedia* cultures with DNA reads from environmental samples confirmed 408 mitochondrial editing sites, at which a nucleotide that is single in the genome is doubled in the transcript. Nearly all RNA reads had the doubled form (144,127 occurrences, compared with 325 of the single form), whereas nearly all reads in one DNA run had the single form (Fig. 2a). The DNA reads also suggested a break in the template strand at most sites (367 of 408), because reads from this strand repeatedly started on the nucleotide that is doubled. The same rule suggested no breaks four and five nucleotides away, but it did suggest a break at 11 of 40 listed sites that RNA showed to be unedited. The RNA data, in turn, yielded candidate proteins for marking the sites: transcriptome assemblies from three sequencing projects contained about 120 genes, presumed to be nuclear, that encode arrays of 15-residue helices. Although most of these genes were only partly assembled, at least 70 of the 116 proteins examined had a nuclease motif, and at least 20 had a ligase motif (Fig. 2b). Many of the arrays are thus linked to a nuclease-like domain, an arrangement already known from another helical-repeat family, the RAP proteins [6].
 
@@ -29,7 +44,7 @@ Reads from the amoeba *Arcella intermedia* reveal 408 mitochondrial RNA editing 
 - **Method** A site was counted as confirmed if at least two RNA reads covered it and the doubled form outnumbered the single form. In one DNA run, both forms were counted at 587 listed sites, confirmed or not. A break was inferred where at least four DNA reads started at positions −1 and −2. Proteins were searched for the nuclease motif E[LMIVF]D[IVL] or [ALIV][FILVM]E[YF][QNHD]G. The three cleavage tests were specified in advance.
 - **Outputs** Counts of doubled forms, single forms, and template-strand read starts at each site, and presence of the nuclease motif in each protein.
 
-### In scans of mitochondrial sequence, a recognition code matches a minority of these arrays to positions 16–18 nt upstream of sites where editing doubles an A.
+### Block `ev-placement`: In scans of mitochondrial sequence, a recognition code matches a minority of these arrays to positions 16–18 nt upstream of sites where editing doubles an A.
 
 The target sequence of each helix array was predicted with a recognition code, a network model that was trained on phage nucleases and assigns three nucleotides to each helix. Matches to each target were then sought around *A. intermedia* editing sites. For 8 of 90 arrays, the best match lay in a window 16–18 nt upstream of a confirmed doubled-A site, whereas scrambled arrays gave only about one such placement, as did matched unedited sites (1.0). When each array’s top four matches were counted, there were 15 placements, compared with 4.3 at unedited sites with a similar sequence context (Fig. 3a). This excess persisted at known doubled-A sites that were confirmed in further sequencing runs, and it extended to 129 additional doubled-A sites. A separate analysis of 106 arrays scored how well the targets as a whole fit the sequences upstream of editing sites. By this measure of fit, the real code outperformed 240 scrambled codes, and *A. intermedia* arrays outperformed seven sets of foreign arrays. However, another count, which covered doubled U, G, and C as well as doubled A, found placements at only 30 of 534 editing sites (Fig. 3b). The code thus points to a small subset of sites and leaves most unexplained.
 
@@ -44,7 +59,7 @@ A recognition code predicts targets of *Arcella intermedia* helix arrays, a mino
 - **Method** A custom program averaged four networks that were fixed before testing. Ninety arrays, each with at least five helices and a 20–33-residue linker, were scored at 48,307 same-strand positions within 200 nt of listed sites. For the top-four comparison, unedited sites were matched for upstream nucleotide and codon frame. Known sites that were confirmed in 386 further public runs were scored with the unchanged code. A separate program scored 91 arrays at the 129 additional sites, with the code and window specified in advance. The count across 534 sites used top-four placements. The window, doubled-A class, array-to-site alignment, and top-four rule were exploratory, as was the scoring in one pooled analysis.
 - **Outputs** The best and top-four positions of each array, observed and expected placements in the window for each doubled nucleotide, and z scores against the controls.
 
-### In pooled metagenome assemblies of five uncultured relatives from one clade, the unchanged code again matches arrays to sequences upstream of editing sites.
+### Block `ev-relatives`: In pooled metagenome assemblies of five uncultured relatives from one clade, the unchanged code again matches arrays to sequences upstream of editing sites.
 
 For a test outside *A. intermedia*, the recognition code and the 16–18-nt window were applied unchanged to 421 helix-array proteins from five uncultured relatives. In an approximate *cox1* tree, these amoebae form a clade beside the described Arcellinida, the testate amoebae that include *Arcella*. All five were selected for having an unambiguous mitochondrial genome with apparent breaks on one strand, from which editing sites were inferred. In the pooled data, the fit between predicted targets and the sequences upstream of these sites was better than for any of 198 control lists of shifted sites (z = 7.7; Figs. 1c, 4). If the fit reflected only a motif common to all sites, it would survive the swapping of helices between proteins. Instead, the real proteins outscored helix-swapped controls (z = 8.5; Fig. 4), so the fit depends on the combination of helices in each protein. Moreover, the result did not rest on the strongest genome, because the other four together still gave a z score of about 5.8. When the upstream distance was free to vary, the best fit (z = 11.2) lay 2 nt closer to the sites than in *A. intermedia*. The pooled results thus support a similar upstream placement of helix arrays in this clade.
 
@@ -59,7 +74,7 @@ Targets predicted for helix arrays by the unchanged recognition code match seque
 - **Method** A custom program scored the five relatives and *Cyclopyxis* with the code, window and array-to-site alignment used for *A. intermedia*, against 198 shifted site lists and swaps of helices at the same array position. Under thresholds specified in advance, support required z ≥ 3 against both controls and a score above every shifted list, and rejection required z below 2 with at least 80% power (estimated from 200 draws). The test of whether different genes match different sites was also specified in advance. The four weaker genomes were combined by Stouffer’s method. The other species and the partial site lists were scored in separate analyses.
 - **Outputs** The z score against each control, for each genome and for the pooled relatives, and the distance from the editing site that gave the best fit.
 
-### In nine environmental genomes from this clade, a retrained code pinpoints an observed or inferred editing site for about one helix-array protein in seven.
+### Block `ev-refit`: In nine environmental genomes from this clade, a retrained code pinpoints an observed or inferred editing site for about one helix-array protein in seven.
 
 The recognition code was also assessed protein by protein in nine genomes of the uncultured clade, including those of four of the five relatives. The code was first retrained on the 1,025 helix-array proteins assigned to these genomes together with those of the fifth relative, *A. intermedia*, *A. vulgaris*, and *Netzelia*, with the lineage to be tested always left out. For 149 of the proteins, the best match then pointed exactly to a doubled-A site (137 distinct sites in all; Fig. 5). Such exact predictions were far rarer when helices were swapped between proteins (16.2 predictions on average) or when the sites were replaced by positions with a similar sequence context (12–16 predictions; Fig. 5). These controls argue against base composition or a shared motif as the explanation in this clade. Alternatively, the retrained code could have memorized protein–site pairs that related lineages inherited. However, most of the exact predictions (136 of 149) came from the 990 proteins without an identical helix in another lineage. Moreover, the total did not fall when whole gene families were left out of training (166 predictions). Even without retraining, the phage-trained code made 79 exact predictions, compared with 10.8 with helix swaps. Together, these three results argue against memorization.
 
@@ -74,12 +89,14 @@ In an exploratory test, a retrained recognition code, which predicts the sequenc
 - **Method** A custom program retrained the code, leaving out one lineage at a time. Controls were ten draws in which helices of the same length and array position were swapped among each genome’s proteins, positions matched for sequence context, and the chance expectation. To leave out whole gene families, reciprocal best hits with at least 62% identity were kept in the same cross-validation fold. A threshold for success was not specified in advance.
 - **Outputs** Each protein’s best-matching position, whether it pointed to an editing site, and the number of exact predictions for each code and control.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If nuclease-linked helical-repeat proteins mark some sites of insertional RNA editing in Arcella intermedia…*
 
 1. **Do the repeat proteins nick mitochondrial DNA so that RNA polymerase copies one nucleotide twice?** Editing factors typically bind the transcript, but some might change an RNA by cutting its DNA template. Most *A. intermedia* editing sites show apparent template-strand breaks, some perhaps made by these nuclease-linked proteins, much as engineered nucleases can nick human mitochondrial DNA [9]. Mitochondria of some slime molds add extra nucleotides during transcription [10], and in *Arcella* a nick might make the polymerase slip back one position. DNA breaks, usually counted as damage, could then prove necessary for reading some genes correctly.
 2. **Do the proteins lock in editing by marking a site even after mutation corrects the gene?** The persistence of RNA editing is puzzling, because simple mutations could make it unnecessary. Mustard-family plants have repeatedly lost chloroplast editing sites [11] through mutations that correct the gene, leaving nothing to edit. But a corrected *Arcella* gene would retain the target adenosine, which a protein might keep marking by position, much as a phage T4 nuclease can cut at a fixed distance [12]. Doubling that adenosine would now cause a frameshift, so the proteins could preserve the defects that make them necessary.
+
+### Block `refs`
 
 1. Schaap et al. 2015, Genome Biology and Evolution. “The *Physarum polycephalum* Genome Reveals Extensive Use of Prokaryotic Two-Component and Metazoan-Type Tyrosine Kinase Signaling.” The *Physarum polycephalum* genome encoded about 100 PPR proteins, 16 with plant-like DYW deaminase domains, which were speculated to participate in its extensive mitochondrial RNA editing. [Link](https://doi.org/10.1093/gbe/evv237)
 2. Oliverio et al. 2015, Royal Society Open Science. “Are microbes fundamentally different than macroorganisms? Convergence and a possible case for neutral phenotypic evolution in testate amoeba (Amoebozoa: Arcellinida).” COI sequences from hyalosphenid testate amoebae showed clade-consistent single-nucleotide gaps at seven sites, mostly C or T, suggesting possible mitochondrial RNA editing. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4807447/)
@@ -94,7 +111,7 @@ In an exploratory test, a retrained recognition code, which predicts the sequenc
 11. Hayes et al. 2012, BMC Evolutionary Biology. “Molecular evolution of pentatricopeptide repeat genes reveals truncation in species lacking an editing target and structural domains under distinct selective pressures.” In a study of six chloroplast editing sites in Brassicaceae, some were lost several times independently, frequently because a genomic T replaced the edited C. [Link](https://doi.org/10.1186/1471-2148-12-66)
 12. Dean et al. 2002, Proceedings of the National Academy of Sciences. “Zinc finger as distance determinant in the flexible linker of intron endonuclease I-TevI.” Phage T4 endonuclease I-TevI used both sequence and distance to place its cut, and defaulted to a fixed distance when its cleavage site was shifted out of range. [Link](https://doi.org/10.1073/pnas.082253699)
 
-### *A. intermedia* RNA
+### Block `dat1`: *A. intermedia* RNA
 
 Culture RNA-seq runs filed as *Arcella intermedia*, a culture since identified as *A. uspiensis* [8], used to call editing sites and assemble helix-array genes
 
@@ -103,20 +120,20 @@ Culture RNA-seq runs filed as *Arcella intermedia*, a culture since identified a
 - [SRR5396453](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5396453)
 - [SRR8447778](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8447778)
 
-### *A. intermedia* DNA
+### Block `dat2`: *A. intermedia* DNA
 
 Metagenome runs used for read starts and nuclear coverage of the genes
 
 - [SRR30507790](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30507790)
 - [SRR14932599](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14932599)
 
-### Mitochondrial genome source
+### Block `dat3`: Mitochondrial genome source
 
 Activated-sludge metagenome yielding the 62.7-kb *A. intermedia* mitochondrial genome
 
 - [SRR38145046](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38145046)
 
-### Uncultured relatives
+### Block `dat4`: Uncultured relatives
 
 Metagenome runs behind genomes of uncultured arcellinid relatives in one clade
 
@@ -133,17 +150,17 @@ Metagenome runs behind genomes of uncultured arcellinid relatives in one clade
 - [SRR22388035](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22388035)
 - [SRR22387785](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22387785)
 
-### Comparison arcellinids
+### Block `dat5`: Comparison arcellinids
 
 Runs of *Cyclopyxis impressa* and a third *Arcella* scored with the unchanged code
 
 - [SRR8447779](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8447779)
 - [SRR33745826](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33745826)
 
-### Phage nuclease loci
+### Block `dat6`: Phage nuclease loci
 
 Phage nuclease sequences from IMG/VR and environmental assemblies used to train the code
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

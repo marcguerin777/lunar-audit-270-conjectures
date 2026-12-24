@@ -1,20 +1,35 @@
-# CC-255: Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA
+# Original Conjecture CC-255 — Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/255
-- Catalog version: 1 (2026-12-17T16:21:31Z)
-- Official content_sha256: 0cb3db99b63878dd04416d74b90f34e121b0b2450bfe8f20be4fb297db0f057e
+- **Official URL**: https://conjectures.claude.com/c/255
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:31Z
+- **Content SHA-256**: `0cb3db99b63878dd04416d74b90f34e121b0b2450bfe8f20be4fb297db0f057e`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-kinetics-chart.svg` | HTTP 200 | 17439 bytes | SHA-256 `16ea9ca0f72027bb1603400acccee68dec703ebfb17889080b3057ec5ca92fa6` | https://conjectures.claude.com/data/c/255/v1/files/16ea9ca0f72027bb1603400acccee68dec703ebfb17889080b3057ec5ca92fa6-17439/figures/ev-kinetics-chart.svg
+- `figures/ev-assemblies-chart.svg` | HTTP 200 | 23940 bytes | SHA-256 `41f2d09dac6fa1b0afd81017dd559c54a43be8d61b96e95e1ecb485e3dbd6789` | https://conjectures.claude.com/data/c/255/v1/files/41f2d09dac6fa1b0afd81017dd559c54a43be8d61b96e95e1ecb485e3dbd6789-23940/figures/ev-assemblies-chart.svg
+- `share.png` | HTTP 200 | 40597 bytes | SHA-256 `4da4a6bf330881864075ce584a570f3f8b4086937abf8662749bd32c3d5dc0c8` | https://conjectures.claude.com/data/c/255/v1/files/4da4a6bf330881864075ce584a570f3f8b4086937abf8662749bd32c3d5dc0c8-40597/share.png
+- `figures/ev-hic-chart.svg` | HTTP 200 | 22080 bytes | SHA-256 `53ecd44f67da8e7730b2d716cc8464341b5b5f3609c79330b61def2159a3fde5` | https://conjectures.claude.com/data/c/255/v1/files/53ecd44f67da8e7730b2d716cc8464341b5b5f3609c79330b61def2159a3fde5-22080/figures/ev-hic-chart.svg
+- `figures/ev-rawreads-chart.svg` | HTTP 200 | 27302 bytes | SHA-256 `588cc5b2b199a41a8d623bf8fff24f81afd1c2d35363d4c33c81e383e05e0b45` | https://conjectures.claude.com/data/c/255/v1/files/588cc5b2b199a41a8d623bf8fff24f81afd1c2d35363d4c33c81e383e05e0b45-27302/figures/ev-rawreads-chart.svg
+- `figure.svg` | HTTP 200 | 40907 bytes | SHA-256 `a766086177a270b9e5ec18afa98069fac9dc2ba4135e4d0671c377da5fd2b702` | https://conjectures.claude.com/data/c/255/v1/files/a766086177a270b9e5ec18afa98069fac9dc2ba4135e4d0671c377da5fd2b702-40907/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many phages modify their DNA bases to resist restriction enzymes, but most known examples come from cultured phages. The Gubaphage family is common in the human gut yet remains uncultured. If the conjecture is correct, several of its branches would carry a dense cytosine modification that largely spares certain sequences, a pattern that a phage enzyme could create after replication. By causing Nanopore sequencing errors, the modification would deplete these phages from some metagenome assemblies. DNA chemistry could thus make a common virus appear rare.
 
+### Block `sum`
+
 Modified bases impair Nanopore sequencing of some cultured phages [1] and are suspected of doing so in gut viromes [2], where Gubaphages (Flandersviridae) are abundant [3][4]. Public Nanopore reads of native (unamplified) DNA now show that cytosine is often miscalled in several Gubaphage branches (Fig. 1a). In six libraries, mostly sequenced on R9.4.1 pores, the error rate per Gubaphage cytosine is 0.36–0.45, compared with 0.05–0.12 in control (non-Gubaphage) contigs. However, this excess of errors largely disappears in the trinucleotide GCA and, on these pores, in one AT-rich region. Polymerase kinetics in pooled PacBio data independently flag a median of 27.6% of Gubaphage cytosines as modified, compared with 0.6% in other gut phages (Fig. 1c). Alkaline deamination data from one library suggest a modification at carbon 5, but bisulfite data, mainly from one strain, argue against a methyl group there. Several Gubaphage branches may thus carry a dense cytosine modification, probably not 5-methylcytosine, that largely spares GCA and the AT-rich region (Fig. 1a).
+
+### Block `fig`
 
 ![Unlike the DNA of other gut phages, Gubaphage DNA is drawn with a proposed group on each cytosine outside a GCA site and an AT-rich region and with frequent Nanopore miscalls at those cytosines, above bar charts that show high Nanopore error at Gubaphage cytosines but much less in GCA or controls, and far more cytosines flagged by PacBio in Gubaphages than in other gut phages.](figure.svg)
 
 Several Gubaphage branches may carry a dense cytosine modification that largely spares the trinucleotide GCA and one AT-rich region. (a) An unidentified group, perhaps at carbon 5 but probably not 5-methyl, would explain why Nanopore sequencing miscalls cytosines (crosses) more often in Gubaphages than in other gut phages. Solid outlines mark observed features, and dashed outlines mark proposed ones. Positions and lengths are illustrative. (b) In six libraries of native DNA, the Nanopore error rate is 0.36–0.45 across all Gubaphage cytosines, compared with 0.09–0.16 at Gubaphage cytosines in GCA and 0.05–0.12 at cytosines in control (non-Gubaphage) contigs. Bar tips span the minimum and maximum rates. (c) In pooled PacBio data, a median of 27.6% of cytosines are flagged (called as modified from polymerase kinetics) in 127 Gubaphage genomes, compared with 0.6% in 5,934 genomes of other gut phages from the same survey, which serve as the control.
 
-### Nanopore reads of native DNA from several Gubaphage branches are often miscalled at cytosines outside GCA, and deamination data suggest a modification at carbon 5.
+### Block `ev-rawreads`: Nanopore reads of native DNA from several Gubaphage branches are often miscalled at cytosines outside GCA, and deamination data suggest a modification at carbon 5.
 
 In six public libraries, mostly sequenced on R9.4.1 pores, the error rate per cytosine was 0.36–0.45 in Gubaphages, compared with 0.05–0.12 in control (non-Gubaphage) contigs (Fig. 1b). The complementary guanines were miscalled less often, pointing to cytosine as the modified base (Fig. 2a). The miscalls were not uniform, however: in R9.4.1 reads from two stools, one 1-kb AT-rich region usually appeared unmodified, unlike its flanks. Cytosines in GCA were also largely spared (error rate 0.09–0.16; Fig. 1b), and one genome of another branch showed a similar contrast on the newer R10.4.1 pores. Further evidence that GCA is mostly unmodified came from a reanalysis of sewage DNA treated with enzymes that cleave at cytosine unless a modification protects it [5]. Gubaphage fragments without GCA survived better than those of other phages, but each GCA lowered survival. Public data from two chemical assays helped characterize the modification. The first, alkaline deamination, reveals 5-methylcytosine (5mC), but not N4-methylcytosine, through occasional conversion to thymine [6]. In one stool library [7], alkali also converted cytosines in a Gubaphage genome, although GCA and the AT-rich region were again largely spared, as were cytosines preceded by C. Elsewhere, cytosines were converted at 0.46–0.85 times the rate of 5mC, suggesting a group at carbon 5 (Fig. 2b). The second assay, bisulfite treatment, would not convert cytosine if this group were methyl or hydroxymethyl. Yet bisulfite converted all but about 1% of the cytosines in a closely related, apparently modified phage strain from mouse gut, while leaving 95.5–98% of the 5mC in sequencing adapters intact. Carbon 5 therefore probably carries a different group that bisulfite converts, such as a carboxyl group (5-carboxylcytosine, untested in the alkaline assay). A cyanophage methyltransferase homolog adds another group, carboxymethyl, to cytosine in DNA [8], but the resulting base resists bisulfite. Of 178 good-quality Gubaphage genomes, 176 encode a C5-methyltransferase-fold protein with an altered SAM-binding motif and 177 encode a thymidylate synthase homolog, so a precursor of the group could also come from the nucleotide pool [5].
 
@@ -29,7 +44,7 @@ Gubaphage cytosines are often miscalled outside GCA and may be modified at carbo
 - **Method** After k-mer screening of part of each run, Nanopore reads were aligned to short-read contigs of the same sample (for SRR16329083, of another sample of that cohort, SRR17827811) with minimap2. In the R10.4.1 reads, a custom program counted exact 20-mer matches, which were expressed as ratios to those of cytosine-free 20-mers. In the sewage libraries, the survival of fragments from two pooled Gubaphage genera was compared with that of other phage fragments matched for cytosine count. Conversion by alkali was calculated as the C-to-T rate in read 1 minus that in read 2 and was compared with the rates for bacterial 5mC (two read samples) and for the 5mC of phage XP12 (two libraries). Modification of the mouse gut strain was assessed, post hoc, by counting fragment ends next to cytosines. The R10.4.1 tests were specified in advance, as was the measure of conversion outside GCA, with same-library XP12 reads as its intended control. The exclusion of these reads as the reference, the rule for cytosines preceded by C, and the 20-mer ratios were post hoc.
 - **Outputs** Error rate per base and trinucleotide on the sequenced strand; counts of reads spanning the AT-rich region and its flanks; and 20-mer matches, fragment survival, and conversion per sequence context.
 
-### In public Nanopore assemblies of 47 stool samples, most contigs of five Gubaphage branches are poorly recovered, as expected if the miscalls are widespread.
+### Block `ev-assemblies`: In public Nanopore assemblies of 47 stool samples, most contigs of five Gubaphage branches are poorly recovered, as expected if the miscalls are widespread.
 
 Frequent miscalls would prevent a native Nanopore assembly from exactly matching short-read contigs of the same stool (Fig. 3a). A contig was therefore counted as poorly recovered if its 31-mers were almost all missing from the assembly or reached under one-tenth of the depth expected from short reads. In two cohorts sequenced on R9.4.1 pores, this was true of nearly all Gubaphage contigs (177 of 183) but of few other phage contigs (0.85% or 8.0%, depending on cohort; Fig. 3b). Newer R10.4.1 pores gave similar results: in one stool, Nanopore recovered at most 5.3% of the 31-mers in four Gubaphage contigs, but PacBio HiFi recovered virtually all of them. In a blind test with these pores on a commercial stool standard, all three contigs from distant Gubaphage relatives were also poorly recovered, as predicted, whereas nearly all other contigs were recovered normally. On R9.4.1 pores, the 1-kb AT-rich region that appeared unmodified in Nanopore reads was again an exception. In three lineages, it was recovered from 22 of 23 stools with sufficient depth, although recovery was only partial in two other lineages. Base composition alone does not explain this exception, because a different, similarly AT-rich kilobase in another lineage was not recovered. The assemblies thus give indirect evidence of miscalls outside the AT-rich region.
 
@@ -44,7 +59,7 @@ Most contigs from five Gubaphage branches are poorly recovered in Nanopore assem
 - **Method** Short-read contigs of at least 5 kb with an expected depth of at least 10 were split into 31-mers, and a custom program searched the Nanopore assembly for exact matches. Recovery of under 2% of the 31-mers was counted as poor at any depth, and normal recovery required at least 80% of the 31-mers and half the expected depth. Branches were defined by 60% protein identity to five reference genomes from the two cohorts. The wider definitions of the branches (40% identity) and the family were specified in advance, as was the blind test, which used PacBio HiFi contigs and depths. The AT-rich region was assessed in stools with at least 20 expected copies. The primary definitions of the branches (60% identity) and of the family were exploratory.
 - **Outputs** Share of 31-mers found for each contig and each 100-nt window, ratio of observed to expected depth, and numbers of poorly and normally recovered contigs in each cohort.
 
-### Pooled PacBio kinetic data give independent evidence of modification, flagging about a quarter of cytosines in Gubaphages but far fewer in most other gut phages.
+### Block `ev-kinetics`: Pooled PacBio kinetic data give independent evidence of modification, flagging about a quarter of cytosines in Gubaphages but far fewer in most other gut phages.
 
 PacBio sequencing does not use a pore and instead reveals modified bases through their effect on polymerase kinetics. A published PacBio survey linked methylation in gut phages to phage-encoded methyltransferases but did not report excess methylation in any family [9]. In a reanalysis of its data, however, the Gubaphages stood out, with 15.1–33.8% of cytosines flagged as modified in each of the 127 genomes assigned to the family (Fig. 4). Only 40 of the 5,934 other genomes reached 15%. The survey also gave the positions of some flagged bases, which, like the Nanopore miscalls, were scarcer in the 1-kb AT-rich region. In 20 of 22 genomes from three lineages, the region contained none of these flagged positions, although about 240 were expected there in total. By contrast, a different but similarly AT-rich kilobase in another lineage was both densely flagged and missing from Nanopore assemblies. In the three lineages, PacBio and Nanopore thus single out the same region, although they sampled related genomes from different stools.
 
@@ -59,7 +74,7 @@ Pooled PacBio data show that about a quarter of Gubaphage cytosines are flagged,
 - **Method** The fraction of cytosines flagged was computed for each genome and compared between phage groups. Flagged bases with published positions were tallied by region and, in a separate comparison of five lineages, mapped onto stool contigs through exact 10-mers. The quantitative predictions for the AT-rich region were specified in advance, whereas the three lineages were grouped post hoc.
 - **Outputs** Fraction of cytosines flagged as modified in each genome, and numbers of flagged bases with published positions in each region.
 
-### Public stool Hi-C libraries suggest that restriction enzymes rarely cut Gubaphage DNA at the cytosine-containing sites GATC and GANTC, except in the apparently unmodified AT-rich region.
+### Block `ev-hic`: Public stool Hi-C libraries suggest that restriction enzymes rarely cut Gubaphage DNA at the cytosine-containing sites GATC and GANTC, except in the apparently unmodified AT-rich region.
 
 Hi-C ligates the DNA ends made by restriction enzymes, so a modification that blocks cutting would appear as missing ligation junctions. Libraries from five stools had been prepared with both Sau3AI, which cuts GATC but is blocked by modified cytosine, and the control enzyme MluCI, which cuts the cytosine-free site AATT. On Gubaphage contigs, Sau3AI did not leave any junctions, although normal cutting would have left them at about 100 restriction-site ends (Fig. 5a). By contrast, MluCI did cut in three of these stools, albeit weakly, and thus appears to have been less impeded than Sau3AI (*P* ≤ 0.006). Libraries from seven other carriers of Gubaphages or related phages had instead been prepared with the Arima kit, whose two enzymes cut GATC and GANTC. Junctions on these phages were again scarce (30 of 6,326 site ends) outside the 1-kb AT-rich region that appeared unmodified in Nanopore reads. Inside this region, however, junctions occurred at 11 of 53 site ends (Fig. 5b), roughly as often as in other phages. This regional contrast held not only for the kit’s GANTC enzyme, which dense 5-methylcytosine (5mC) could block, but also for its GATC enzyme (junctions at 4 of 9 site ends in the region, against 17 of 1,727 elsewhere), which might tolerate 5mC. A group larger than methyl would explain why both Arima enzymes appear to be blocked.
 
@@ -74,12 +89,14 @@ Hi-C ligation junctions, which mark restriction cuts, suggest that Gubaphage GAT
 - **Method** Logan assemblies of the Hi-C runs were searched with a custom program for ligation junctions at both ends of each restriction site. MluCI counts used AATT-to-AATT junctions, alone or together with AATT-to-GATC junctions. The AT-rich region was compared with other phages at similar Hi-C depth, matched for library and enzyme. The MluCI prediction (at least half the expected count, for both junction types together) was specified in advance, whereas the comparison of Sau3AI with MluCI was exploratory.
 - **Outputs** For each enzyme, the number of site ends with a junction and the number expected, inside and outside the AT-rich region.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If several Gubaphage branches densely modify cytosine, largely sparing GCA sites and one AT-rich region…*
 
 1. **Is the spared AT-rich region a protein-bound landmark for starting DNA replication or packaging?** Gaps in a dense DNA modification could record what an uncultured virus does inside its host. If modification follows replication, a large protein complex could shield the spared kilobase, since bound proteins can block methylation [10] in *Escherichia coli*. Replication and packaging complexes are candidates: in phage P1, an AT-rich region is implicated in replication [11], and methylation controls the start of packaging [12]. An answer might show whether the gap is a passive footprint or a signal the phage reads.
 2. **Do some Gubaphages use their isoprenoid-pathway enzymes to decorate DNA rather than make lipids?** Metabolic genes in phages are usually thought to reprogram the host, but some may instead build unusual DNA bases. Several Gubaphages encode enzymes of the isoprenoid pathway [4], whose nucleotide-linked, sugar-like intermediates might be added to already modified cytosines. Such additions have precedents: relatives of phage T4 attach different sugars to modified cytosines [13], and a *Synechococcus* phage enzyme joins glycine to another modified cytosine [8]. The answer could reveal whether related gut phages vary one shared modification to evade different host defenses.
+
+### Block `refs`
 
 1. Nielsen et al. 2023, Molecular Ecology. “Detection of nucleotide modifications in bacteria and bacteriophages: Strengths and limitations of current technologies and software.” This article reviewed detection of nucleotide modifications by PacBio and Nanopore and reported that reads of some hypermodified cultured phages fall below a default quality cutoff and would be missing from metagenomic assemblies. [Link](https://doi.org/10.1111/mec.16679)
 2. Cook et al. 2024, Microbial Genomics. “Nanopore and Illumina sequencing reveal different viral populations from human gut samples.” Comparing Illumina and Nanopore sequencing of three human fecal viromes found platform-specific viral clusters and families, with phage DNA modification suggested as possibly impairing Nanopore base calling. [Link](https://doi.org/10.1099/mgen.0.001236)
@@ -95,7 +112,7 @@ Hi-C ligation junctions, which mark restriction cuts, suggest that Gubaphage GAT
 12. Sternberg and Coulby 1990, Proceedings of the National Academy of Sciences. “Cleavage of the bacteriophage P1 packaging site (pac) is regulated by adenine methylation.” Cleavage of the phage P1 packaging site, the step that initiates DNA packaging, depended on adenine methylation both in vivo and in vitro. [Link](https://doi.org/10.1073/pnas.87.20.8070)
 13. Thomas et al. 2018, Viruses. “The Odd ‘RB’ Phage—Identification of Arabinosylation as a New Epigenetic Modification of DNA in T4-Like Phage RB69.” Phage RB69 carried arabinose on modified cytosines, where related T4-like phages carried glucose; the arabinose was proposed to protect its DNA from some restriction enzymes. [Link](https://doi.org/10.3390/v10060313)
 
-### Singapore stool cohort
+### Block `dat1`: Singapore stool cohort
 
 Paired short-read, native R9.4.1 Nanopore, and Hi-C libraries of human stools
 
@@ -103,7 +120,7 @@ Paired short-read, native R9.4.1 Nanopore, and Hi-C libraries of human stools
 - [ERR7625372](https://www.ebi.ac.uk/ena/browser/view/ERR7625372)
 - [ERR7625319](https://www.ebi.ac.uk/ena/browser/view/ERR7625319)
 
-### Yogurt-trial stool cohort
+### Block `dat2`: Yogurt-trial stool cohort
 
 Human stool time series with native R9.4.1 PromethION and short-read libraries
 
@@ -112,7 +129,7 @@ Human stool time series with native R9.4.1 PromethION and short-read libraries
 - [SRR16329083](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16329083)
 - [SRR17827811](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17827811)
 
-### Three-platform stool
+### Block `dat3`: Three-platform stool
 
 One human stool read by short reads, native R10.4.1 Nanopore, and PacBio HiFi
 
@@ -120,24 +137,24 @@ One human stool read by short reads, native R10.4.1 Nanopore, and PacBio HiFi
 - [ERR15468882](https://www.ebi.ac.uk/ena/browser/view/ERR15468882)
 - [ERR15463326](https://www.ebi.ac.uk/ena/browser/view/ERR15463326)
 
-### Stool Hi-C cohort
+### Block `dat4`: Stool Hi-C cohort
 
 Arima Hi-C and shotgun libraries of stools from 17 people
 
 - [PRJNA1169674](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1169674)
 
-### Deamination and bisulfite libraries
+### Block `dat5`: Deamination and bisulfite libraries
 
 RIMS-seq2 reads of the D6323 stool standard and bisulfite libraries of mouse gut (also human colon, PRJNA693028, and Arabidopsis, PRJNA1153060)
 
 - [SRR30863583](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30863583)
 - [PRJNA809037](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA809037)
 
-### Gut phage PacBio census
+### Block `dat6`: Gut phage PacBio census
 
 Published PacBio kinetic calls for 6,061 gut phage genomes (Sun 2023, Table S1)
 
-### UHGV catalog
+### Block `dat7`: UHGV catalog
 
 Human gut virus genomes, including Gubaphage references labeled Flandersviridae (UHGV-1368950, UHGV-0169522)
 

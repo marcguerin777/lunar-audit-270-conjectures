@@ -1,20 +1,35 @@
-# CC-077: Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays
+# Original Conjecture CC-077 — Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays
 
-- Official URL: https://conjectures.claude.com/genome-gazing/77
-- Catalog version: 3 (2026-12-17T16:19:38Z)
-- Official content_sha256: 7a9f253a724d6145e5e50d815b16227d1953c03d4eb07a9c9839d7cb12d5e2b0
+- **Official URL**: https://conjectures.claude.com/c/77
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:38Z
+- **Content SHA-256**: `7a9f253a724d6145e5e50d815b16227d1953c03d4eb07a9c9839d7cb12d5e2b0`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-polintons-chart.svg` | HTTP 200 | 42133 bytes | SHA-256 `0099c9b3d4c6cb7e12e4beb68c5fe9a5c786fb66ee1cbae36c3e74ddc42f1f95` | https://conjectures.claude.com/data/c/77/v3/files/0099c9b3d4c6cb7e12e4beb68c5fe9a5c786fb66ee1cbae36c3e74ddc42f1f95-42133/figures/ev-polintons-chart.svg
+- `figures/ev-frame-chart.svg` | HTTP 200 | 37114 bytes | SHA-256 `0dc8282742065c08efb4733241787cf46150d1ae4ddb54d29ff4e173b66c0c63` | https://conjectures.claude.com/data/c/77/v3/files/0dc8282742065c08efb4733241787cf46150d1ae4ddb54d29ff4e173b66c0c63-37114/figures/ev-frame-chart.svg
+- `figure.svg` | HTTP 200 | 47791 bytes | SHA-256 `592ea99f467c4a46b23edbcf16033cbee1eef901e4d041a911520392ef54e686` | https://conjectures.claude.com/data/c/77/v3/files/592ea99f467c4a46b23edbcf16033cbee1eef901e4d041a911520392ef54e686-47791/figure.svg
+- `share.png` | HTTP 200 | 37984 bytes | SHA-256 `939737d74954533f28184c6cc0f0d07f35a02a0ab8e374b0973baad5e996ced1` | https://conjectures.claude.com/data/c/77/v3/files/939737d74954533f28184c6cc0f0d07f35a02a0ab8e374b0973baad5e996ced1-37984/share.png
+- `figures/ev-rna-chart.svg` | HTTP 200 | 36083 bytes | SHA-256 `b5763090e7655aa7bee370d2737fe656b24e21f1f25acc172c943599123770d5` | https://conjectures.claude.com/data/c/77/v3/files/b5763090e7655aa7bee370d2737fe656b24e21f1f25acc172c943599123770d5-36083/figures/ev-rna-chart.svg
+- `figures/ev-targets-chart.svg` | HTTP 200 | 466261 bytes | SHA-256 `c120eaeca02303d7f570d9072feff116b644ec6d7d7469fdb6c9390b6c227171` | https://conjectures.claude.com/data/c/77/v3/files/c120eaeca02303d7f570d9072feff116b644ec6d7d7469fdb6c9390b6c227171-466261/figures/ev-targets-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many prokaryotes defend themselves by storing fragments of invading DNA, called spacers, between the repeats of CRISPR arrays. Such arrays occur in some phages but are not known in animal viruses. If the conjecture is correct, inherited DNA viruses called Polintons in a planktonic tunicate would carry similar arrays, with some spacers copied from host genes or mobile elements. The viruses could use these spacers against their host. CRISPR would then be one example of a wider strategy in host–virus conflict.
 
+### Block `sum`
+
 Phages can use CRISPR arrays to evade host immunity [1], and some archaeal viruses carry spacers against one another [2]. Nine genome assemblies of *O. dioica* now reveal repeat–spacer arrays inside its Polintons. These viruses occupy only about 1% of the genome, yet they contain one-third to two-thirds of its long arrays (five or more repeat–spacer units), depending on how an array is defined. Most viral spacers lack a known match, but some have antisense matches to coding sequence outside the virus (Fig. 1a). Of the three possible reading frames, these matches favor the one in which the spacer begins at a codon boundary. In a confirmatory test, 28 of 244 families of similar viral spacers matched in this frame, compared with 0 and 1 in the other two (Fig. 1c). The Polintons may thus carry CRISPR-like arrays whose spacers include antisense fragments of host or mobile genes, stored in one reading frame (Fig. 1a, b).
+
+### Block `fig`
 
 ![A prokaryote’s CRISPR array, whose spacer matches invading DNA, is compared with a Polinton virus array whose antisense spacer matches a host or mobile gene and may act against the tunicate host, above bars showing that long arrays concentrate in Polintons and that viral spacer matches favor one antisense reading frame.](figure.svg)
 
 Polinton viruses of the tunicate *Oikopleura dioica* may store antisense gene fragments in CRISPR-like arrays. (a) Prokaryotes copy invading DNA into spacers, the sequences between CRISPR repeats, to defend against phages. Polintons, which are inherited DNA viruses, carry similar arrays. Most viral spacers lack a known match (pale orange), but some (one enlarged) match genes outside the virus. Dashed lines mark proposed copying and action against the host. (b) Polintons make up about 1% of genome DNA (control) but contain 20 of 32 long arrays (five or more repeat–spacer units; two genomes), or 134 of 373 under a looser array definition (nine genomes). (c) Of 244 families of similar viral spacers (upper arrows), 28 match coding sequence (yellow codons) in antisense and in frame, meaning that the spacer begins at a codon boundary. By comparison, 0 and 1 match in the two control frames shifted by one base, and 0–3 match in the three sense-strand control frames. Control bars show the highest counts.
 
-### Genome sequences of *O. dioica* reveal repeat–spacer arrays in which a few percent of spacers match coding sequence in antisense, mostly in one reading frame.
+### Block `ev-frame`: Genome sequences of *O. dioica* reveal repeat–spacer arrays in which a few percent of spacers match coding sequence in antisense, mostly in one reading frame.
 
 Genome assemblies of animals from Bergen [3] and Okinawa [4] contained arrays in which the repeat TAAAATGA alternates with spacers, and each genome had 60–130 more of these arrays than expected by chance. Spacers from both assemblies and from public sequencing runs were then searched for antisense matches to coding sequence, scored at the first two positions of each codon. A spacer could match in any of three reading frames, but most matches shared one frame, in which the spacer begins at a codon boundary. Of 1,903 spacers, 136 matched in this favored frame (52 of them to unannotated open reading frames), compared with only 26 and 29 in the other two frames, which served as controls (Fig. 2). This frame bias persisted when the Okinawa assembly was analyzed alone and when the third codon position was also scored. At this third position, mismatches tended to be synonymous. Among 723 codons in which the third position determines the amino acid, spacers preserved that amino acid in 76%, compared with 56% expected by chance. Transition bias does not explain this excess: the third nucleotide kept its purine or pyrimidine class in 74% of these codons but in only 59% of 385 fourfold-degenerate codons in the same matches, about as often as in matches of control sequences (57%). Because base pairing with a gene does not require amino acids to be preserved, this excess suggests that the matching spacers originated as copies of coding sequence.
 
@@ -29,7 +44,7 @@ A few percent of spacers match *Oikopleura dioica* coding sequence in antisense,
 - **Method** A custom program identified arrays of two or more units with 30–150 bp from a unit’s C (defined next) to the next repeat, outside satellite and low-complexity sequence. A unit comprised TAAAATGA (one outer mismatch allowed, but none in two-unit arrays, whose gap could not exceed 100 bp), 2–5 nucleotides, a C, and a spacer whose first nucleotide (A or T) is the fourth after the C. The first 33 nucleotides of each spacer were searched exhaustively, and near-identical hits (nine or more matching third positions) and hits with fewer than six distinct position 1–2 pairs were excluded. Chance agreement of amino acids was estimated by shuffling third positions within codon boxes. In each assembly, 45 other eight-nucleotide sequences served as control motifs. The prediction of a fivefold bias in Bergen was preset.
 - **Outputs** Matching spacers were counted by reading frame and population, and amino acid agreement was recorded for each codon.
 
-### Genome assemblies place one-third to two-thirds of the long arrays inside Polintons, where spacer matches favor the same reading frame.
+### Block `ev-polintons`: Genome assemblies place one-third to two-thirds of the long arrays inside Polintons, where spacer matches favor the same reading frame.
 
 Polintons with intact ends made up only about 1% of the Okinawa and Bergen assemblies, yet they contained 20 of the 32 long arrays (five or more repeat-spacer units; Fig. 3a). Three-unit arrays, by contrast, rarely lay inside these viruses. In seven further individuals from all three *O. dioica* lineages, Polintons again contained nearly two-thirds of the long arrays (86 of 137). Under a looser definition of an array, however, this share fell to about a third across the nine genomes (134 of 373; Fig. 3a). The viral spacers also showed the frame bias: in Okinawa and Bergen, 22 of 213 families of similar spacers matched coding sequence outside the virus in the favored frame, compared with 2–5 in control frames. The bias recurred in the seven individuals and among families that had not been used to discover it. Of 244 such families in the nine genomes (summed over the three lineages; 241 distinct), 28 matched in the favored frame. By comparison, 0 and 1 matched in the two shifted frames, 0–3 in the three sense-strand frames, and 3–4 when the codons of each spacer were shuffled (Fig. 3b). Of the 244, the 48 families found only in three individuals held out for a further test gave 5 matches (0 and 1 in the shifted frames; 1–2 with shuffled codons), fewer than the 12 required. In addition, the best-conserved spacers of three related Polintons showed the periodicity of coding sequence, differing most at nucleotides that would pair with codon position 3. Together, these results suggest that some viral spacers are antisense gene fragments stored in one frame.
 
@@ -44,7 +59,7 @@ Polinton viruses contain many long repeat–spacer arrays in *Oikopleura dioica*
 - **Method** A custom program identified Polintons as 8–70 kb elements with inverted terminal repeats (at least 54 of 60 nucleotides identical) and target-site duplications (5 of 6), and an independent program repeated the search. Core viral genes were identified with Pfam profiles. Spacers were matched by the rule of the first evidence item. In the seven individuals and in the nine-genome count, each spacer was matched within its own genome, and a family counted if any of its spacers matched. In these analyses, only targets in stop-free frames aligned to Okinawa or Bergen proteins counted. With every frame of 100 or more codons added, 32 of the 244 families matched, compared with 2 and 2. The preset confirmatory test used only families absent from the 1,903 spacers. Tests of acquisition included a search of 47 sequencing runs for new spacers and a preset comparison of in-frame stop codons in leading, inner, and last units.
 - **Outputs** Location and number of units were recorded for each array, and matching viral spacer families were counted by reading frame.
 
-### Gene annotations at the few matched sites suggest that arrays inside and outside Polintons match different classes of genes.
+### Block `ev-targets`: Gene annotations at the few matched sites suggest that arrays inside and outside Polintons match different classes of genes.
 
 Arrays were assigned to Polintons (viral arrays) or to the rest of the genome (host arrays) using the Okinawa and Bergen assemblies and long reads from additional males. Transposon genes were matched mainly by spacers of host arrays (13 sites, compared with 1 for viral arrays; Fig. 4b). By contrast, one dispersed family of kinase genes was matched mainly by viral arrays (15 sites, compared with 3 for host arrays). Viral arrays also accounted for most matches to genes involved in silencing or DNA sensing, including *RAD50*, *MRE11*, and *SAMHD1* (14 sites, compared with 4 for host arrays; *P* = 0.002; Fig. 4a, b). Such matches have a precedent in rice, where transposons encode a miRNA against the host silencing gene *OsDRM2* [5]. One hypothesis is therefore that *O. dioica* directs its spacers against transposons, whereas its viruses direct theirs against host genes.
 
@@ -59,7 +74,7 @@ Repeat–spacer arrays outside Polinton viruses (host arrays) and inside them (v
 - **Method** A site had to match at least 20 of 22 nucleotides at codon positions 1 and 2. Structural alignment identified SAMHD1, and flanking sequence was used to pair spacer alleles. The significance threshold for silencing and DNA-sensing genes (*P* < 0.01) was preset. The gene list was fixed after the matches were seen but before viral and host arrays were compared. The kinase class and the exclusion of the retroelement-like (RNase H-fold) family were post hoc.
 - **Outputs** Distinct matched sites or spacer families were counted by gene class and array location. Substitutions between spacer alleles were counted by codon position, and amino acid changes were counted at matched sites.
 
-### RNA-seq data show that some of the arrays are transcribed, but reveal only five candidate small-RNA sequences from spacers.
+### Block `ev-rna`: RNA-seq data show that some of the arrays are transcribed, but reveal only five candidate small-RNA sequences from spacers.
 
 Because spacers could act as guides only if transcribed, public RNA-seq data were searched for array transcripts. Polintons as a whole were nearly silent in both cultured animals and wild plankton. In Okinawan cultures, however, one viral array, shared by two related Polintons, was transcribed mainly from one strand (Fig. 5a), at three times the level of the viral capsid gene. Array transcripts also appeared in a developmental series from Osaka, where one analysis showed a roughly tenfold rise in juveniles and a low level at maturity. If such transcripts are processed into small RNAs, the products should begin at a common 5′ position. Among small-RNA reads from Red Sea plankton, five distinct sequences of 28–34 nucleotides shared such a position, the first nucleotide of the spacer (Fig. 5b). These sequences mark candidate small-RNA ends on three spacers.
 
@@ -74,12 +89,14 @@ Some repeat–spacer arrays are transcribed, but only five candidate small RNAs 
 - **Method** Reads were assigned to strands by exact 22-mer matches, and a plankton run was treated as stranded if at least 90% of its host-gene reads lay on one strand. A small-RNA read was accepted if two programs aligned it to an array unit at 88% identity or more, and reversed units served as decoys. The transcription and footprint thresholds were preset, whereas the developmental analysis was exploratory and the start position of the small RNAs was chosen post hoc.
 - **Outputs** Reads were counted by array, strand, and developmental stage. The length and 5′ position of each small-RNA read were recorded.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Polinton viruses of Oikopleura dioica store in-frame antisense gene fragments in CRISPR-like arrays…*
 
 1. **Do spacer RNAs recognize genes by pairing with only the first two bases of each codon?** Genes can escape guide RNAs through silent mutations, so guides that ignored such changes would be harder to evade. The parasitic plant *Cuscuta* compensates for silent variation in host mRNAs [6] by making multiple small-RNA variants. The spacers’ shared frame could instead let one protein skip all third codon positions, much as an *Escherichia coli* CRISPR complex leaves every sixth base unpaired [7] and tolerates mutations at six-base intervals [8]. An answer could reveal guides that recognize a gene largely by the amino acids it encodes.
 2. **Are new spacers copied from mRNA, with the ribosome setting their reading frame?** Spacers taken from mRNA would give a virus a heritable record of its host’s active genes. Two steps have bacterial precedents: the *Escherichia coli* nuclease RelE cuts ribosome-bound mRNA after a codon’s second base [9], and *Marinomonas mediterranea* can acquire CRISPR spacers from RNA [10]. If mRNAs were cut instead at codon boundaries, then retrotransposons, which help reverse-transcribe viral RNA [11] in *Aedes* mosquito cells, could copy those mRNAs into in-frame antisense spacers, some of which should span exon junctions. Tracing this route might show that ribosomes help choose what is written into genomes.
+
+### Block `refs`
 
 1. Seed et al. 2013, Nature. “A bacteriophage encodes its own CRISPR/Cas adaptive response to evade host innate immunity.” A bacteriophage encodes its own CRISPR/Cas adaptive response, which it uses to evade host innate immunity. [Link](https://doi.org/10.1038/nature11927)
 2. Medvedeva et al. 2019, Nature Communications. “Virus-borne mini-CRISPR arrays are involved in interviral conflicts.” CRISPRome sequencing of Sulfolobales showed portogloboviruses SPV1 and SPV2 carry leader-preceded mini-CRISPR arrays lacking *cas* genes, with spacers targeting each other, suggesting superinfection exclusion. [Link](https://doi.org/10.1038/s41467-019-13205-2)
@@ -93,7 +110,7 @@ Some repeat–spacer arrays are transcribed, but only five candidate small RNAs 
 10. Silas et al. 2016, Science. “Direct CRISPR spacer acquisition from RNA by a natural reverse transcriptase–Cas1 fusion protein.” In the marine bacterium *Marinomonas mediterranea*, a reverse transcriptase fused to Cas1 enabled the acquisition of CRISPR spacers from RNA. [Link](https://doi.org/10.1126/science.aad4234)
 11. Tassetto et al. 2019, eLife. “Control of RNA viruses in mosquito cells through the acquisition of vDNA and endogenous viral elements.” In *Aedes aegypti* cells, endogenous retrotransposons directed reverse transcription of viral sequences, and viral DNA copies integrated in the host genome produced antisense piRNAs. [Link](https://doi.org/10.7554/elife.41244)
 
-### Genome assemblies
+### Block `dat1`: Genome assemblies
 
 *O. dioica* Okinawa and Bergen assemblies, an allelic Bergen build, and *O. longicauda*
 
@@ -102,7 +119,7 @@ Some repeat–spacer arrays are transcribed, but only five candidate small RNAs 
 - [GCA_000209555.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000209555.1/)
 - [GCA_004367895.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004367895.1/)
 
-### Assembled sequencing runs
+### Block `dat2`: Assembled sequencing runs
 
 Public runs of *O. dioica*, an unnamed *Oikopleura*, and plankton, assembled into contigs
 
@@ -127,7 +144,7 @@ Public runs of *O. dioica*, an unnamed *Oikopleura*, and plankton, assembled int
 - [SRR15216800](https://www.ncbi.nlm.nih.gov/sra/?term=SRR15216800)
 - [SRR30429256](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30429256)
 
-### Male reads
+### Block `dat3`: Male reads
 
 Illumina reads of the reference *O. dioica* male and long reads of two other males, for empty sites and read depth
 
@@ -135,7 +152,7 @@ Illumina reads of the reference *O. dioica* male and long reads of two other mal
 - [ERR15172616](https://www.ebi.ac.uk/ena/browser/view/ERR15172616)
 - [ERR10180433](https://www.ebi.ac.uk/ena/browser/view/ERR10180433)
 
-### RNA reads
+### Block `dat4`: RNA reads
 
 Red Sea plankton small RNA, ribosome footprints with total RNA, and a developmental series
 
@@ -144,7 +161,7 @@ Red Sea plankton small RNA, ribosome footprints with total RNA, and a developmen
 - [PRJNA474431](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA474431)
 - [PRJDB5668](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB5668)
 
-### Structures shown
+### Block `dat5`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

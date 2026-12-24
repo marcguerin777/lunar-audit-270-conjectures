@@ -1,20 +1,33 @@
-# CC-279: The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria
+# Original Conjecture CC-279 — The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/279
-- Catalog version: 3 (2026-12-17T16:21:48Z)
-- Official content_sha256: 4c7321be4ab79779184de132c12fe194f9fd28213c330bbacdc20be557e7926d
+- **Official URL**: https://conjectures.claude.com/c/279
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:48Z
+- **Content SHA-256**: `4c7321be4ab79779184de132c12fe194f9fd28213c330bbacdc20be557e7926d`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 54959 bytes | SHA-256 `28d0d33142487f139a556eb05478a635d28aac85e4234b0b00a105f84ba38374` | https://conjectures.claude.com/data/c/279/v3/files/28d0d33142487f139a556eb05478a635d28aac85e4234b0b00a105f84ba38374-54959/figure.svg
+- `share.png` | HTTP 200 | 42534 bytes | SHA-256 `2b1e82b02b01031d3fd4af007ee596176b4f69e5a996ab3e3ba02580aaf7aeb1` | https://conjectures.claude.com/data/c/279/v3/files/2b1e82b02b01031d3fd4af007ee596176b4f69e5a996ab3e3ba02580aaf7aeb1-42534/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 23630 bytes | SHA-256 `7d019dc632f21323255c7a8b3e0af6b4ac2dd41a86c256cb6fd8dca53f4dcfe3` | https://conjectures.claude.com/data/c/279/v3/files/7d019dc632f21323255c7a8b3e0af6b4ac2dd41a86c256cb6fd8dca53f4dcfe3-23630/figures/ev-census-chart.svg
+- `figures/ev-structure-chart.svg` | HTTP 200 | 449460 bytes | SHA-256 `ce14c3db411ce6ca2b67c0a77eb132db1b4af7ec33f482e1fd7b8e347d05f5be` | https://conjectures.claude.com/data/c/279/v3/files/ce14c3db411ce6ca2b67c0a77eb132db1b4af7ec33f482e1fd7b8e347d05f5be-449460/figures/ev-structure-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Mouse cells respond to interferon by making immunity-related GTPases (IRGs), which rupture the vacuoles that enclose pathogens such as *Toxoplasma*. The IRG family has been described mainly in chordates, yet diverse bacteria encode similar proteins. If the conjecture is correct, IRGs would have descended from such proteins and would join cGAS and STING as components of animal immunity that came from bacteria. Present-day bacteria could then reveal what these GTPases did before they defended animals.
 
+### Block `sum`
+
 Several components of eukaryotic immunity have bacterial counterparts [1][2][3][4], and some originated in bacteria [5][6]. A bacterial origin has also been proposed [7][8][9] for the immunity-related GTPases (IRGs) of chordates [10], but their relationship to bacterial proteins described or annotated as IRG-like [11][12] has remained unclear. A search of bacterial genomes now identifies at least 317 proteins, from 15 phyla, whose sequences match full-length IRGs. The predicted structures of a sample of these proteins likewise match the crystal structure of a mouse IRG. Most phylogenetic trees of whole-protein sequences nest the IRGs of chordates and other eukaryotes among the bacterial proteins, as expected after gene transfer from bacteria. Moreover, nearly all the bacterial proteins lack a five-residue insertion shared by most eukaryotic IRGs, an absence that argues against transfer to bacteria from living animal lineages with this insertion. IRGs may thus form a family that occurs in diverse bacteria, predates chordates, and passed from bacteria to eukaryotes (Fig. 1a).
+
+### Block `fig`
 
 ![A dashed gene-transfer arrow runs from the two-domain IRG of diverse bacteria to the matching animal IRG, which has a five-residue insertion and in mice ruptures a Toxoplasma vacuole, above bar charts showing that most bacterial IRGs match the animal helical domain and nearly all lack the insertion.](figure.svg)
 
 Animal immunity-related GTPases (IRGs) may descend from bacterial proteins. (a) Bacterial IRGs (at least 317 found in 15 phyla) share the GTPase and helical domains of animal IRGs, which in mice rupture vacuoles enclosing *Toxoplasma*. Solid lines mark observations, and the dashed arrow marks proposed gene transfer to eukaryotes. Most whole-protein phylogenies fit this transfer, but its direction remains unresolved. (b) A sequence profile of the animal helical domain detects 265 of 317 bacterial IRGs but none of 298 related bacterial GTPases, which are two-domain non-IRG controls. (c) A five-residue insertion in the GTPase domain occurs in 158–160 of 184 animal IRGs across two alignments (158 plotted) but is absent from 332 of 333 bacterial IRGs (those in b plus 16 more). The remaining bacterial IRG has three extra residues (plotted as 0.3%). The insertion is absent from all 37 outgroup GTPases, which are controls from the nearest other bacterial GTPase family. The insertion’s rarity in bacterial IRGs argues against transfer to bacteria from living animal lineages with the insertion.
 
-### Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match full-length IRGs.
+### Block `ev-census`: Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match full-length IRGs.
 
 A search of the Genome Taxonomy Database (GTDB) identified 279 genomes, from 129 genera, that encode proteins with both the GTPase domain and the helical domain of an IRG. These 317 proteins, termed bacterial IRGs, formed two sequence groups, each named for a characteristic residue: the Glu type (121 proteins), which is closer to animal IRGs, and the more distant Asp type (196 proteins). Because many protein families share the GTPase domain, homology was tested more specifically with sequence profiles of the animal and bacterial helical domains. The animal profile detected 265 of the 317 bacterial IRGs but none of 298 related two-domain GTPases from bacteria (Figs. 1b, 2). The match was reciprocal, as the bacterial profile detected 1,799 of 2,556 animal IRGs (Fig. 2). In a search of Swiss-Prot, the bacterial profile also ranked IRGs first and did not detect six control GTPases from other families. Together, these comparisons support placing the bacterial proteins in the IRG family. UniProt (release 2026_01) already lists 67 bacterial entries with the Pfam IRG domain, and InterPro notes that the family includes some uncharacterized proteins from bacteria, fungi, and invertebrates.
 
@@ -29,7 +42,7 @@ Proteins from 15 bacterial phyla, termed bacterial IRGs, reciprocally match anim
 - **Method** A custom program filtered the lists of GTDB hits, which were capped at 160 and 500 hits. Structural matches required a coverage of at least 70% for the GTPase domain and 50% for the helical domain. The helical-domain profiles were applied at an E-value threshold of 0.001, and the control GTPases in Swiss-Prot were Era, Der, EngB, GBP1, EHD2, and dynamin. The short proteins (UniRef50 sequences under 260 residues) were scored with the animal profile, and the proteins without a GTPase domain were found with a eukaryotic profile. A custom reimplementation of PADLOC rules identified phage defense systems within ten genes of each IRG locus or control gene, and all genera had equal weight in this comparison.
 - **Outputs** Profile scores and sequence group for each protein, protein and genus counts for each phylum, and whether each locus lies near a phage defense system.
 
-### Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.
+### Block `ev-structure`: Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.
 
 The IRG of *Vibrio parahaemolyticus* aligned with hundreds of animal proteins over 90% of its length but was only 23–31% identical to them. Nevertheless, its predicted structure matched the crystal structure of Irga6 with a DALI-type Z-score of 28, compared with 13 for a non-IRG control GTPase (Fig. 3b). The match also held for a template-free model of a *Caldimonas* IRG from the more distant Asp-type sequence group (whole-protein TM-score 0.68 or 0.77, depending on the length used for normalization; Fig. 3a). When this protein and a close relative were compared with the isolated GTPase domains of several families, they fit Irga6 best (TM-score 0.775, compared with 0.64 for EngB, the next best; Fig. 3c). Beyond the fold, bacterial IRGs conserve the P-loop and G3 motif, which bind and hydrolyze GTP. The Glu type, the sequence group closer to animal IRGs, also retains the catalytic Glu106 and dimer-interface Arg159 of Irga6, whereas the Asp type has the similar residues Asp and Lys at or next to these positions. Although bacterial IRGs lack the lipid anchor and two N-terminal helices of Irga6, their conserved residues support membership in the IRG family. Of these, the acidic residue at position 106 is the most specific: none of the 37 bacterial outgroup GTPases in the phylogenetic trees has Glu or Asp there (five have one at an adjacent position). By contrast, the P-loop, G3 motif, and Arg159 occur in 37, 36, and 30 of these GTPases, respectively.
 
@@ -44,7 +57,7 @@ Predicted structures of sampled bacterial immunity-related GTPases (IRGs) match 
 - **Method** Predicted structures came from ESMFold2 or AlphaFold DB. ESMFold2, which also modeled the EngB and Ypt1 references, was run without alignments or templates, in some cases on two-protein inputs. The AlphaFold DB model of A0A1M7MKD6 used Irga6 crystals as templates. Foldseek gave approximate TM-scores, tmtools gave exact ones, and a custom program calculated DALI-type Z-scores from TM-align alignments. TM-scores of whole models were normalized by the length of either the crystal chain or the model. Pfam scores were computed with pyhmmer for whole proteins and for their GTPase domains alone. The GTPase-domain tree included 18 other families in all. Residue conservation was examined at the positions that align with the catalytic site and dimer interface of Irga6.
 - **Outputs** TM-scores, Z-scores, and aligned lengths for each structural comparison, Pfam bit scores for each protein, and the residues at the catalytic and dimer-interface positions.
 
-### Most whole-protein phylogenetic trees nest eukaryotic IRGs within bacterial IRGs, as a bacterial origin predicts, although an outgroup-free method favors a different root.
+### Block `ev-trees`: Most whole-protein phylogenetic trees nest eukaryotic IRGs within bacterial IRGs, as a bacterial origin predicts, although an outgroup-free method favors a different root.
 
 To infer the direction of gene transfer, trees were rooted on an outgroup, the nearest other bacterial GTPase family. In six such trees, eukaryotic IRGs branched from within the bacterial IRGs, beside one of the two bacterial sequence groups, the Glu type. This nesting reached 99–100% ultrafast bootstrap support in separate analyses with a site-heterogeneous substitution model, two alternative aligners, or the GTPase domain alone. Under the C60 model, nesting recurred in seven of eight tree searches (76–91% ultrafast bootstrap support), but the eighth placed the root on the branch leading to animal IRGs, outside the bacterial IRGs. An outgroup-free method, minimal ancestor deviation, chose this animal-branch root in all 1,000 bootstrap trees. This could be the true root, but the method could also choose it if animal IRGs were nested and evolved more than 1.35 times as fast as bacterial IRGs. Because the rate estimated for animal IRGs under nesting was 1.55 times that of bacterial IRGs, the method does not distinguish the two histories. All six likelihood comparisons of these histories favored nesting, although not significantly (*P* = 0.09–0.37). Finally, fixed-tree tests rejected both the *Vibrio* lineage and the Glu-type IRGs of cyanobacteria as the source. The GTPases behind earlier proposals of a cyanobacterial donor [7][9] are different proteins that do not match full-length IRGs. Most outgroup-rooted trees thus fit a bacterial origin, but a living donor group was not identified.
 
@@ -55,7 +68,7 @@ To infer the direction of gene transfer, trees were rooted on an outgroup, the n
 - **Method** The three aligners were MAFFT L-INS-i (with trimming at a gap threshold of 0.5), FAMSA, and hmmalign. IQ-TREE was run under LG+G4 (the simpler model), LG+C20+G4 (the site-heterogeneous model), and LG+C60+G4 (the C60 model), the last two in the posterior mean site frequency (PMSF) approximation, with site profiles from guide trees. The smaller trees used MAFFT and FAMSA alignments, each under LG+G4 and LG+C60+G4. Branch support came from SH-aLRT and from standard and ultrafast bootstraps, and only two LG+C20+G4 runs corrected the ultrafast values for model violation. Approximately unbiased tests compared topologies, fixed-tree Shimodaira–Hasegawa tests compared candidate donors, and a custom program computed minimal ancestor deviation. The outgroup tests and ultrafast bootstrap thresholds were specified in advance, whereas the comparisons of alignment columns were exploratory.
 - **Outputs** The root, the position of eukaryotic IRGs, and branch support for each tree, and the log-likelihood difference and *P* value for each alternative topology.
 
-### In sequence alignments, nearly all bacterial IRGs lack an insertion shared by most eukaryotic IRGs, arguing against transfer to bacteria from living animal lineages with this insertion.
+### Block `ev-insertion`: In sequence alignments, nearly all bacterial IRGs lack an insertion shared by most eukaryotic IRGs, arguing against transfer to bacteria from living animal lineages with this insertion.
 
 Most animal IRGs in the phylogenetic trees (158–160 of 184, across two alignments) had five extra residues after the P-loop helix (Fig. 1c), and this insertion occurred in every animal group represented. If bacteria had acquired one of these IRGs, they would have received the insertion with it. However, 332 of the 333 bacterial IRGs in the trees lacked the insertion, as did all 37 GTPases of the bacterial outgroup (Fig. 1c). Outside animals, all 24 protist IRGs of the smaller trees had five or more extra residues at this site (exactly five in the 18 from dictyochophyte algae, dinoflagellates, and euglenids). So did 39 of 40 related GTPases with no detectable IRG helical domain, from fungi, a moss, a fern, dinoflagellates, and other algae and protists. Three of the dictyochophyte IRGs were in the main trees. The three dictyochophyte IRGs and one dinoflagellate IRG grouped with animal IRGs in nearly all of the main outgroup-rooted trees, a pattern that fits a single entry of the family into eukaryotes. Among animals, full-length IRGs were found not only in chordates but also in mollusks, cnidarians, brachiopods, and rotifers, extending earlier reports of homologs in clams [14], a coral [15], and a nematode [16][17]. This range suggests that the family predates chordates.
 
@@ -66,12 +79,14 @@ Most animal IRGs in the phylogenetic trees (158–160 of 184, across two alignme
 - **Method** The sequences were aligned once with MAFFT and once with FAMSA. Insertion length was measured in each sequence of the main trees as the number of residues between the positions that align with residues 91 and 97 of Irga6, and it was compared across animal, algal, bacterial, and outgroup proteins. The analysis of the three other sites (switch I, a hairpin, and the loop after the G4 motif) was exploratory.
 - **Outputs** Insertion length for each sequence in each alignment, and the number of sequences in each group that have the insertion.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the immunity-related GTPases (IRGs) of animals descend from a bacterial protein family…*
 
 1. **Do bacterial IRGs rupture the vesicles in which some jumbo phages hide their genomes?** Breaking open a pathogen’s hiding place may be an immune strategy older than animals. Mouse IRGs help disrupt the vacuole that shelters *Toxoplasma* [18], and bacterial IRGs share their GTPase and helical domains. Inside bacteria, some jumbo (large-genome) phages form a membrane-bound vesicle [19] that similarly shelters their DNA, and the defense protein Avs5 detects infection there [20]. Finding that IRGs rupture this vesicle could mean that their original job was to expose phage DNA to CRISPR nucleases and restriction enzymes.
 2. **Is the IRG helical domain an older membrane-disrupting module that a GTPase came to control?** The smallest working part of an immune protein can reveal its mechanism and origin. In some nucleotide-binding immune receptors from pepper plants, one domain alone can reach the plasma membrane and trigger cell death [21]. The mouse IRG Irgb6 may have a comparable part, because the protein binds membranes through helical regions [22] and deforms artificial membranes without GTP [23], and some bacterial proteins resemble the IRG helical domain but lack a GTPase. If these bacterial proteins damage membranes, the GTPase might have been added to control an older rupture mechanism.
+
+### Block `refs`
 
 1. Cury et al. 2024, Cell Host & Microbe. “Conservation of antiviral systems across domains of life reveals immune genes in humans.” The study examined conservation of antiviral defense systems across domains of life, and the title reports that this conservation revealed immune genes in humans. [Link](https://doi.org/10.1016/j.chom.2024.08.002)
 2. Kranzusch 2026, Nature. “Shared principles of human and bacterial antiviral immunity.” This review described principles of antiviral immunity shared by humans and bacteria. [Link](https://doi.org/10.1038/s41586-026-10756-5)
@@ -97,34 +112,34 @@ Most animal IRGs in the phylogenetic trees (158–160 of 184, across two alignme
 22. Saijo-Hamano et al. 2021, Life Science Alliance. “Structural basis of membrane recognition of Toxoplasma gondii vacuole by Irgb6.” In crystal structures of the mouse IRG Irgb6, N- and C-terminal helical regions formed the membrane-binding interface, which changed conformation when GTP bound. [Link](https://doi.org/10.26508/lsa.202101149)
 23. Yamada et al. 2022, Frontiers in Cellular and Infection Microbiology. “Recruitment of Irgb6 to the membrane is a direct trigger for membrane deformation.” Recombinant Irgb6 deformed liposomes into tubules without guanine nucleotide, and most tubules disappeared when added GTP or GDP detached the protein from the membrane. [Link](https://doi.org/10.3389/fcimb.2022.992198)
 
-### GTDB bacterial genomes
+### Block `dat1`: GTDB bacterial genomes
 
 Species genomes searched for whole-length bacterial IRG-family GTPases
 
-### Mouse Irga6 crystal structure
+### Block `dat2`: Mouse Irga6 crystal structure
 
 Reference structure of mouse Irga6 used to score predicted bacterial structures
 
 - [5FPH](https://www.rcsb.org/structure/5FPH)
 - [1TPZ](https://www.rcsb.org/structure/1TPZ)
 
-### Flavobacterium IRG protein
+### Block `dat3`: Flavobacterium IRG protein
 
 *Flavobacterium saccharophilum* IRG-family GTPase of 371 residues
 
 - [WP_072976126.1](https://www.ncbi.nlm.nih.gov/protein/WP_072976126.1)
 - [A0A1M7MKD6](https://www.uniprot.org/uniprotkb/A0A1M7MKD6)
 
-### Caldimonas tepidiphila genome
+### Block `dat4`: Caldimonas tepidiphila genome
 
 Type-strain genome of *Caldimonas tepidiphila* carrying a whole-length IRG
 
 - [GCF_003569765.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003569765.1/)
 
-### AlphaFold DB models
+### Block `dat5`: AlphaFold DB models
 
 Predicted protein structures, version 4, for bacterial IRG-family proteins
 
-### UniProt Swiss-Prot
+### Block `dat6`: UniProt Swiss-Prot
 
 Reviewed IRG entries used to test search profiles

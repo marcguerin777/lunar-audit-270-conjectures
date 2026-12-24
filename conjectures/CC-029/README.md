@@ -1,19 +1,25 @@
 # CC-029 — Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PRIOR_ART_FOUND | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-029-794544037918277673
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-029-794544037918277673`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PRIOR_DESCRIBED (patent_disclosure; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-029-C1 | A: Identity & Existence | Public source datasets cited for CC-029 (Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (34 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-029-C2 | B: Molecular Coherence | Alignments of two viral structural genes reveal recurrent inserts of 8 or 9 nt at positions where related viruses nearly | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-029; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-029-C3 | B: Molecular Coherence | On one metagenomic contig, the two ends of a 15-nt insert are complementary to two anticodon-like loops of a predicted t | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-029; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-029-C4 | B: Molecular Coherence | Metagenomic contigs from several lineages link long inserts to predicted tRNAs with a second anticodon-like loop, which  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-029; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-029-C5 | B: Molecular Coherence | Raw DNA reads confirm the lengths of the inserts examined on assembled contigs and link the tRNA gene to the insert in o | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-029; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-029-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-029: Viral tRNAs with two anticodon-like loops may r | **PRIOR_ART_FOUND** | Prior description identified before 2026-12-17: patent_disclosure (best DOI: N/A, title: ). |
-| CC-029-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-029: Viral tRNAs with two anticodon-like l | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-029; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-029-C1` | `ev-sites` | Alignments of two viral structural genes reveal recurrent inserts of 8 or 9 nt at positions where re | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 13/14 (92.85%) vs 38/217 (17.51%), delta=+75.34 pp, z=+6.59 | SVG label check (figures/ev-sites-chart.svg): 5 numerical values match | `LUNAR-25.1-CLM-029-0106-1469598103912975504` |
+| `CC-029-C2` | `ev-fifteen` | On one metagenomic contig, the two ends of a 15-nt insert are complementary to two anticodon-like lo | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 4 numerical values matched in published SVG | Written limitations in source block: SMALL_SAMPLE | `LUNAR-25.1-CLM-029-0107-1469598103913138685` |
+| `CC-029-C3` | `ev-loops` | Metagenomic contigs from several lineages link long inserts to predicted tRNAs with a second anticod | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 5/5 (100.00%) vs 5/7 (71.42%), delta=+28.58 pp, z=+1.31 | SVG bar geometry (figures/ev-loops-chart.svg): bar=100.00% vs text=100.00% | `LUNAR-25.1-CLM-029-0108-1469598103912696926` |
+| `CC-029-C4` | `ev-reads` | Raw DNA reads confirm the lengths of the inserts examined on assembled contigs and link the tRNA gen | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 9/55 = 16.36% | SVG label check (figures/ev-reads-chart.svg): 8 numerical values matched in published SVG | `LUNAR-25.1-CLM-029-0109-1469598103913354152` |

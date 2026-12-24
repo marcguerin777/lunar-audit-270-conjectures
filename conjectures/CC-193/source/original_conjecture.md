@@ -1,20 +1,35 @@
-# CC-193: A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine
+# Original Conjecture CC-193 — A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/193
-- Catalog version: 1 (2026-12-17T16:20:55Z)
-- Official content_sha256: 4a2def5639349cbfd5b57ca55280a0c0898da3e2a4636e64bdd40291c45c3848
+- **Official URL**: https://conjectures.claude.com/c/193
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:55Z
+- **Content SHA-256**: `4a2def5639349cbfd5b57ca55280a0c0898da3e2a4636e64bdd40291c45c3848`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-glycine-chart.svg` | HTTP 200 | 20227 bytes | SHA-256 `4db7b8e691ee70f34c7d2918a72ab0a6786068b5867e50ce5c15659bf83cfa43` | https://conjectures.claude.com/data/c/193/v1/files/4db7b8e691ee70f34c7d2918a72ab0a6786068b5867e50ce5c15659bf83cfa43-20227/figures/ev-glycine-chart.svg
+- `share.png` | HTTP 200 | 40367 bytes | SHA-256 `95214dde08ea373011a0fc3e0ac97ffa26e2bbb1c2befa3529bf62ace3f20808` | https://conjectures.claude.com/data/c/193/v1/files/95214dde08ea373011a0fc3e0ac97ffa26e2bbb1c2befa3529bf62ace3f20808-40367/share.png
+- `figure.svg` | HTTP 200 | 50776 bytes | SHA-256 `a402d8845cec0528168279c3d307584fb955d6cd48ae2d8320ce352e7a26d93f` | https://conjectures.claude.com/data/c/193/v1/files/a402d8845cec0528168279c3d307584fb955d6cd48ae2d8320ce352e7a26d93f-50776/figure.svg
+- `figures/ev-kin-chart.svg` | HTTP 200 | 32972 bytes | SHA-256 `adca58345fc527f2622603a841471185da6dac9f556b5969d17158b782771235` | https://conjectures.claude.com/data/c/193/v1/files/adca58345fc527f2622603a841471185da6dac9f556b5969d17158b782771235-32972/figures/ev-kin-chart.svg
+- `figures/ev-tryptophan-chart.svg` | HTTP 200 | 30688 bytes | SHA-256 `dfe7b0b76c818c4eee58ca92d2a2c3410b8e138f6b3dbfcd3dc60614f1cbf778` | https://conjectures.claude.com/data/c/193/v1/files/dfe7b0b76c818c4eee58ca92d2a2c3410b8e138f6b3dbfcd3dc60614f1cbf778-30688/figures/ev-tryptophan-chart.svg
+- `figures/ev-locus-chart.svg` | HTTP 200 | 33429 bytes | SHA-256 `f7f7340265840e41437bfec5a6465e3794b7bf5007d9cddfee2dc2a3625ad173` | https://conjectures.claude.com/data/c/193/v1/files/f7f7340265840e41437bfec5a6465e3794b7bf5007d9cddfee2dc2a3625ad173-33429/figures/ev-locus-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The codon UGA normally ends translation, but certain bacteria, including *Absconditabacteria*, have reassigned it to glycine throughout their genomes. If the conjecture is correct, some members of the phylum *Bacteroidota* would instead use both meanings in the same cell, reading UGA as a stop in most genes but as glycine in a few, much as selenocysteine insertion already reads UGA as an amino acid in only some genes. Such dual reading could let a bacterium translate genes acquired from species with a different genetic code.
 
+### Block `sum`
+
 Bacteria that have reassigned UGA to glycine [1][2] decode it with a dedicated tRNA whose anticodon is UCA [3]. If such a tRNA served only a few genes, the reassignment could escape screens that infer one code per organism [4][5]. Genome and metagenome assemblies now show that some bacteria with the standard code, mainly *Bacteroidota*, also carry a gene for a predicted glycine tRNA with this anticodon (Fig. 2a), frequently beside genes with many in-frame UGA codons. In alignments of these UGA-rich genes, largely from one gene family, standard-code homologs most often had glycine in place of UGA. Glycine occupied 82 of the 175 UGA positions where at least half of the homologs agreed, compared with 16 for the next most common residue (Fig. 1b). Likewise, at positions where only one of two related gene copies had an in-frame UGA, the other had a glycine codon in most cases. Some standard-code *Bacteroidota* may thus translate UGA as glycine in a few UGA-rich genes (Fig. 1a).
+
+### Block `fig`
 
 ![In one Bacteroidota cell UGA ends translation in most genes, while a predicted tRNA may read it as glycine in a few UGA-rich genes, and two bar charts show that homologs and related gene copies most often have glycine where in-frame UGA is changed.](figure.svg)
 
 Some *Bacteroidota* may read the stop codon UGA as glycine in a few genes. (a) In most genes, UGA ends translation. A predicted glycine tRNA (anticodon 5′-UCA-3′) is often encoded beside genes with many in-frame UGA codons (UGA-rich genes) and may insert glycine at those codons. Solid outlines mark observed features and dashed outlines mark proposed ones. (b) Bars count UGA positions in UGA-rich genes by consensus residue, the amino acid shared by at least half of standard-code homologs. Of 175 positions with a consensus, 82 match glycine, mostly in one gene family, and 16 match threonine, the next most common residue. (c) Where only one of two related gene copies has an in-frame UGA (changed UGA), the other has a glycine codon (GGN) in 48 of 82 cases (59%), compared with 10 of 187 (5%) with a GGN triplet for changed out-of-frame UGA, the same triplet in another reading frame (control).
 
-### Genome and metagenome assemblies show that some standard-code bacteria, mainly *Bacteroidota*, carry a gene for a tRNA whose UCA anticodon is complementary to UGA.
+### Block `ev-locus`: Genome and metagenome assemblies show that some standard-code bacteria, mainly *Bacteroidota*, carry a gene for a tRNA whose UCA anticodon is complementary to UGA.
 
 A search of public contigs found 2,001 copies of the UCA-anticodon tRNA gene, 1,723 of which were predicted to encode a glycine tRNA. Most contigs with this gene also carried a second tRNA gene, with a UCG or CCG anticodon. This pair of tRNA genes was examined further in 20 species of *Bacteroidales* from ruminants, and in 18 of these species the pair lay within 6 kb of a gene with many in-frame UGA codons (a UGA-rich gene). By contrast, control tRNA genes had such a neighbor in only 14–33% of cases. In principle, a UCA-anticodon tRNA gene with UGA-rich neighbors could have come from contaminating *Absconditabacteria* DNA, which accounted for some localized UGA reassignments in an earlier screen [6]. However, *Absconditabacteria* do not use UGA as a stop, whereas 28% of the ordinary genes within about 10 kb of the locus ended in UGA (Fig. 2b). One caveat is that the gene finder chose the genetic code itself, and recoded genes predicted under the standard code would also end at UGA. Separately, the tRNA gene was flanked on both sides by genes of the standard-code host in 220 genomic regions. The same locus also recurred in 40 BioProjects and in at least nine closed genomes, some outside *Bacteroidota*. Together, these results argue against contamination and place the tRNA gene within standard-code genomes.
 
@@ -29,7 +44,7 @@ Some standard-code bacteria encode a predicted tRNA whose UCA anticodon is compl
 - **Method** tRNA genes and their isotypes were predicted with tRNAscan-SE. A UCA-anticodon tRNA gene was counted as a locus if it lay within 1.5 kb of the RNase III-like gene from which the search started. Closed genomes and GTDB taxonomy were used to assign hosts. The contamination test required contigs with the locus, a UGA-rich gene, and five or more ordinary genes from a standard-code phylum. Such contigs had to come from two independent BioProjects and from a closed chromosome or an isolate, and at least 4% of their ordinary genes had to end in UGA. The need for the tRNA was tested in copies of the largest gene family that lacked a nearby RNase III-like gene. Both tests were specified in advance.
 - **Outputs** The anticodon and predicted isotype of each tRNA gene. For each contig, the host phylum, BioProject, flanking genes, and share of ordinary genes ending in UGA.
 
-### Protein alignments show that UGA most often matches glycine in UGA-rich genes beside the UCA-anticodon tRNA gene, although most matches come from one gene family.
+### Block `ev-glycine`: Protein alignments show that UGA most often matches glycine in UGA-rich genes beside the UCA-anticodon tRNA gene, although most matches come from one gene family.
 
 The UGA-rich genes were aligned with standard-code homologs to test whether UGA lies at conserved glycine positions, as it often does in bacteria that read it as glycine [3]. At 175 UGA positions, at least half of the homologs agreed on one residue. This consensus residue was glycine at 82 positions (47%) and threonine, the next most common, at 16 (Fig. 3a). The match to glycine was not confined to the largest gene family: in a separate analysis of closely spaced UGA codons in 11 other families, glycine occupied 40 of 64 consensus positions (Fig. 3a). UGA nevertheless matched glycine less often than ordinary glycine codons did. When positions without a consensus were included, glycine occupied 26% of UGA positions in the main analysis (15% in another count), compared with about 50% of positions with ordinary glycine codons (Fig. 3b). A second line of evidence came from 26 pairs of related gene copies (32–99% identical, each copy with two or more UGAs, from families with a type IX secretion domain). At positions where only one copy had an in-frame UGA, the other had a glycine codon in 48 of 82 cases (direction of change not determined), compared with only 10 of 187 for the same triplet out of frame (Fig. 1c). Gene families in genomes where the tRNA gene was not found showed the same pattern, so these changes do not show which tRNA reads the codon. Both the alignments and the substitutions thus fit the use of UGA as a glycine codon in these genes.
 
@@ -44,7 +59,7 @@ In UGA-rich genes, UGA most often aligns with glycine in standard-code homologs,
 - **Method** In the main analysis, a custom program identified reading frames of at least 150 codons that overlapped ordinary open reading frames by at most 20%. A frame was counted as UGA-rich if it had at least five UGAs and at least 1.5 per 100 codons. Homologs were found with DIAMOND (E ≤ 10⁻⁵, 25–80% identity, at least 80 aligned positions), with UGA and arginine codons masked. A position was scored if it had at least two homologs and 30% identity over the five positions on either side (319 UGA positions in 27 families, and 956 positions of ordinary glycine codons). With two homologs, one residue counted as the consensus even if they disagreed. Glycine had to occupy 40% or more of consensus positions and to outnumber every other residue at least threefold. A contig’s other genes were used to confirm its host. The main analysis and the tests on further loci were specified in advance, apart from the choice of GTDB for homologs.
 - **Outputs** The consensus residue of the homologs at each position, tallied by codon, gene family and contig set.
 
-### Protein searches show that the UGA-rich genes have close homologs in *Absconditabacteria* as well as in *Bacteroidota*, but leave open which group is nearer.
+### Block `ev-kin`: Protein searches show that the UGA-rich genes have close homologs in *Absconditabacteria* as well as in *Bacteroidota*, but leave open which group is nearer.
 
 Nearest homologs were identified to assess whether the genes beside the UCA-anticodon tRNA gene could have come from *Absconditabacteria*, which already use UGA at glycine positions [3]. Of 36 such genes in *Bacteroidota*, 16 were nearest to an *Absconditabacteria* protein and 20 to another *Bacteroidota* protein (Fig. 4a). Among the 23 genes that were UGA-rich, however, *Absconditabacteria* supplied most of the nearest homologs (13), as they did in a larger search of UGA-rich genes. In GC-rich hosts, base composition also set the UGA-rich genes apart from the surrounding DNA: their GC fraction at third codon positions was only 0.24–0.46, compared with 0.60–0.69 in the flanking genes (Fig. 4b). This shift was in the direction of *Absconditabacteria*, whose copies of the largest gene family had still lower values (0.14–0.21). These observations are consistent with acquisition of the UGA-rich genes from bacteria that read UGA as glycine.
 
@@ -59,7 +74,7 @@ UGA-rich genes of *Bacteroidota* have close homologs in both *Bacteroidota* and 
 - **Method** The clusters were searched against GTDB proteins with DIAMOND, and the best hit of at most 75% identity was counted as the nearest homolog. The test of third-position GC, which required a correlation (rho) of at least 0.5 with the host, was specified in advance, as was one of the two strain comparisons. dN/dS was estimated over 485 differing codons in five pairs of UGA-rich genes. The two copies in each pair shared a *Bacteroidota* contig and were nearer to each other than to any copy known from *Absconditabacteria* or their relatives.
 - **Outputs** The taxon that supplied the nearest homolog of each gene or cluster, GC fractions at third codon positions and dN/dS values.
 
-### Protein alignments of the UGA-rich genes also show an excess of tryptophan matches at the arginine codon CGA, but do not settle whether this codon is reassigned.
+### Block `ev-tryptophan`: Protein alignments of the UGA-rich genes also show an excess of tryptophan matches at the arginine codon CGA, but do not settle whether this codon is reassigned.
 
 CGA was examined because *Absconditabacteria* are predicted to read it as tryptophan instead of arginine [6]. This codon is also complementary to the UCG anticodon of the second tRNA encoded at many *Bacteroidota* loci. When the UGA-rich genes were aligned with standard-code homologs, CGA matched tryptophan at 10 of 77 positions (13%; Fig. 5). By comparison, four other arginine codons did so at only 2 of 507 positions (Fisher’s exact test, *P* = 5 × 10⁻⁸). The excess did not extend to ordinary neighboring genes, where CGA matched arginine at 328 of 604 positions and tryptophan at only 3. Even in the UGA-rich genes, however, CGA matched arginine (14 positions) more often than it matched tryptophan (Fig. 5). The alignments therefore neither establish nor exclude a reassignment of this codon.
 
@@ -74,12 +89,14 @@ In genes rich in in-frame UGA codons (striped), the arginine codon CGA shows exc
 - **Method** UGA and arginine codons were masked for alignment, and the consensus was the residue shared by at least half of the homologs. To support reassignment, CGA had to meet both expected rates over ten or more positions from three families, with *P* < 0.01 for each residue (Fisher’s exact test). The other four codons had to match arginine at 25% or more of positions and match tryptophan at no more than 3%. Reassignment was to be rejected if CGA matched tryptophan at no more than 5% of positions and matched arginine at least half as often as those codons did. This test was specified in advance. In the assemblies from ruminants, CGA was counted together with the remaining arginine codon, CGG.
 - **Outputs** The consensus residue at each position of CGA and of four other arginine codons, with *P* values for the differences between them.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some Bacteroidota read the stop codon UGA as glycine in a few genes…*
 
 1. **Does the UGA-reading tRNA promote glycine insertion by curbing production of its competitor, release factor 2?** The genetic code might change more readily if a new tRNA also weakened a codon’s old meaning. To make release factor 2, which stops translation at UGA, *Escherichia coli* ribosomes bypass a premature UGA in the factor’s mRNA [7] by an autoregulatory frameshift broadly conserved in bacteria [8]. Where *Bacteroidota* keep this control, inserting glycine at that UGA could preempt the frameshift and deplete the factor. This shortage might explain how UGA-rich genes are translated, at the cost of leakier stops elsewhere.
 2. **Can glycine codons in ordinary genes drift to UGA, making the UGA-reading tRNA indispensable?** A new codon meaning could become permanent without ever benefiting the cell. One mutation turns the glycine codon GGA into UGA, and a tRNA masking that change in an essential gene would itself become essential. Such drift is plausible, because UGA interchanges with standard glycine codons [3] in oral *Absconditabacteria*, and bacteria engineered to read through UAG stops evolved new UAGs within genes [9]. Affected *Bacteroidota* genes, easily mistaken for pseudogenes, might show how reassignment spreads while UGA still means stop.
+
+### Block `refs`
 
 1. Rinke et al. 2013, Nature. “Insights into the phylogeny and coding potential of microbial dark matter.” Single-cell genomes from 201 uncultivated archaeal and bacterial cells across 29 mostly uncharted lineages revealed a novel amino acid assignment for the opal (UGA) stop codon. [Link](https://doi.org/10.1038/nature12352)
 2. Hanke et al. 2014, Frontiers in Microbiology. “Recoding of the stop codon UGA to glycine by a BD1-5/SN-2 bacterium and niche partitioning between Alpha- and Gammaproteobacteria in a tidal sediment microbial community naturally selected in a laboratory chemostat.” Proteomics of a chemostat-enriched tidal-sediment BD1-5/SN-2 bacterium found 97 peptides unique to UGA-as-glycine translation versus 3 for tryptophan and none for stop, confirming glycine recoding. [Link](https://doi.org/10.3389/fmicb.2014.00231)
@@ -91,11 +108,11 @@ In genes rich in in-frame UGA codons (striped), the arginine codon CGA shows exc
 8. Prince et al. 2025, mBio. “Conservation and evolution of the programmed ribosomal frameshift in prfB across the bacterial domain.” A survey of over 12,000 bacterial genomes found the autoregulatory frameshift motif of the release factor 2 gene broadly conserved and suggested that the motif was ancestral. [Link](https://doi.org/10.1128/mbio.01055-25)
 9. Tack et al. 2018, Scientific Reports. “Evolving Bacterial Fitness with an Expanded Genetic Code.” In bacteria engineered to depend on reading UAG as nitrotyrosine, the codon remained ambiguous after 2,000 generations, but improved fitness allowed new UAG codons to populate protein-coding sequences. [Link](https://doi.org/10.1038/s41598-018-21549-w)
 
-### GTDB release r232
+### Block `dat1`: GTDB release r232
 
 Genomes and proteins of *Bacteroidota*, *Campylobacterota*, *Gracilibacteria*, and *Absconditabacterales* used to find standard-code and nearest homologs
 
-### NCBI genome assemblies
+### Block `dat2`: NCBI genome assemblies
 
 Bacterial assemblies carrying the UCA-anticodon tRNA and UGA-rich genes, including closed chromosomes
 
@@ -110,10 +127,10 @@ Bacterial assemblies carrying the UCA-anticodon tRNA and UGA-rich genes, includi
 - [GCA_027019175.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027019175.1/)
 - [CM134218](https://www.ncbi.nlm.nih.gov/nuccore/CM134218)
 
-### Public metagenome contigs
+### Block `dat3`: Public metagenome contigs
 
 Assembled contigs from Logan, ENA/MGnify, and JGI IMG carrying the RNase III-like gene and tRNA locus
 
-### Acknowledgment
+### Block `dat4`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

@@ -1,19 +1,25 @@
 # CC-254 — *Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system
 
 - **Domain**: mobile-dna | **Campaign**: FLSHclust / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-254-580568417474516444
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-254-580568417474516444`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-254-C1 | A: Identity & Existence | Public source datasets cited for CC-254 (*Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a b | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (6J0B); 32 NCBI GCA/GCF; 30 SRA/ENA runs; 1 PRIDE PXD (PXD003240)) resolve with verified content metadata (organism, length/ |
-| CC-254-C2 | C: Biological Context | Genome assemblies of *Mortierellaceae* place needle genes among fungal genes and away from other eCIS genes, sometimes a | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-254; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-254-C3 | C: Biological Context | Bulk RNA-seq shows that the needle genes are transcribed in four species and that the transcripts are spliced in all fou | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-254; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-254-C4 | B: Molecular & Structural | Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still encode the bacterial f | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 6J0B (1 local PDBs) verified: n_CA=6000, mean CA-CA=3.801 A, Rg=59.806 A, clashes=0. [Key figures in block: pLDDT 83] |
-| CC-254-C5 | C: Biological Context | Genomes of five *Linnemannia elongata* strains show that nonsynonymous differences are unusually frequent in the shorter | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-254; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-254-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-254: *Mortierellaceae* soil fungi may inherit and tr | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-254-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-254: *Mortierellaceae* soil fungi may inhe | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-254; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-254-C1` | `ev-loci` | Genome assemblies of *Mortierellaceae* place needle genes among fungal genes and away from other eCI | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 22/22 (100.00%) vs 0/83 (0.00%), delta=+100.00 pp, z=+10.25 | SVG bar geometry (figures/ev-loci-chart.svg): bar=100.00% vs text=100. | `LUNAR-25.1-CLM-254-0827-1469598104075390521` |
+| `CC-254-C2` | `ev-rna` | Bulk RNA-seq shows that the needle genes are transcribed in four species and that the transcripts ar | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-254-0828-1469598104076074797` |
+| `CC-254-C3` | `ev-protein` | Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still en | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-protein-chart.svg): 4 numerical values matched in published SVG | Public PDB 3D geometry: 6J0B (Ca=6000, clashes=0, Rg=59.806 A) | W | `LUNAR-25.1-CLM-254-0829-1469598104076082714` |
+| `CC-254-C4` | `ev-variation` | Genomes of five *Linnemannia elongata* strains show that nonsynonymous differences are unusually fre | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 56/330 (16.96%) vs 8/90 (8.88%), delta=+8.08 pp, z=+1.89 | SVG label check (figures/ev-variation-chart.svg): 5 numerical values matc | `LUNAR-25.1-CLM-254-0830-1469598104075642130` |

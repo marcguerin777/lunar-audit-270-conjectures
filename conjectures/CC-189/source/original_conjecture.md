@@ -1,20 +1,35 @@
-# CC-189: CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein
+# Original Conjecture CC-189 — CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein
 
-- Official URL: https://conjectures.claude.com/genome-gazing/189
-- Catalog version: 3 (2026-12-17T16:20:52Z)
-- Official content_sha256: 718ee5152c5a2e78abe013f538b224b1e0b3ed8c13237e96be36c65a825cea93
+- **Official URL**: https://conjectures.claude.com/c/189
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:52Z
+- **Content SHA-256**: `718ee5152c5a2e78abe013f538b224b1e0b3ed8c13237e96be36c65a825cea93`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 44345 bytes | SHA-256 `004061de91e7e8ad06489ef52ad8677173eeb6fcc8b989845d8628475ee10260` | https://conjectures.claude.com/data/c/189/v3/files/004061de91e7e8ad06489ef52ad8677173eeb6fcc8b989845d8628475ee10260-44345/share.png
+- `figures/ev-ruvc-chart.svg` | HTTP 200 | 20893 bytes | SHA-256 `45621266bb5b70f89d5c5ae6a2dd897a850e250eba1f7e39e404c6098054fc71` | https://conjectures.claude.com/data/c/189/v3/files/45621266bb5b70f89d5c5ae6a2dd897a850e250eba1f7e39e404c6098054fc71-20893/figures/ev-ruvc-chart.svg
+- `figures/ev-pairing-chart.svg` | HTTP 200 | 16605 bytes | SHA-256 `5a2e96a48874e8677c3a80d7cfd330ef3f6a89bc9388dc88bc61229b8db2d63f` | https://conjectures.claude.com/data/c/189/v3/files/5a2e96a48874e8677c3a80d7cfd330ef3f6a89bc9388dc88bc61229b8db2d63f-16605/figures/ev-pairing-chart.svg
+- `figures/ev-renewal-chart.svg` | HTTP 200 | 17542 bytes | SHA-256 `9bd02f13ea4304e87f1f1466f9b96a1895a71de5cdc50d7e80266bdaa3aa53e9` | https://conjectures.claude.com/data/c/189/v3/files/9bd02f13ea4304e87f1f1466f9b96a1895a71de5cdc50d7e80266bdaa3aa53e9-17542/figures/ev-renewal-chart.svg
+- `figures/ev-frame-chart.svg` | HTTP 200 | 18262 bytes | SHA-256 `bd1e72c2f44cacca67fc3ecf7ddedd97c21ba993b751aa3431b932affa0925ac` | https://conjectures.claude.com/data/c/189/v3/files/bd1e72c2f44cacca67fc3ecf7ddedd97c21ba993b751aa3431b932affa0925ac-18262/figures/ev-frame-chart.svg
+- `figure.svg` | HTTP 200 | 56144 bytes | SHA-256 `f10d987f8775bb2f904c0bff31e74de8ffccaf7dc29fdcfc6afad8f546b15d73` | https://conjectures.claude.com/data/c/189/v3/files/f10d987f8775bb2f904c0bff31e74de8ffccaf7dc29fdcfc6afad8f546b15d73-56144/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 CRISPR arrays store fragments of foreign DNA, called spacers, between short repeats. The arrays are transcribed into guide RNAs for Cas proteins but are not thought to be translated. However, one family of phage genes contains CRISPR-like arrays. If the conjecture is correct, these arrays would be translated as part of a Cas-like protein. In these genes, each new spacer would lengthen the protein and have to preserve the reading frame. The same nucleotides could thus encode both a protein and the RNAs that guide it.
 
+### Block `sum`
+
 Some protein-coding genes also specify a noncoding RNA [1]. For example, the guide RNA of TnpB, the likely ancestor of Cas12 [2], can overlap the end of the *tnpB* gene [3] or be cut from its mRNA [4]. Likewise, the genes of Cas12n, a TnpB-derived nuclease, overlap much of their tracrRNA [5]. In another RNA-guided system, TIGR-Tas, some phage genes contain whole guide arrays in frame, and coupling of these arrays to translation has been proposed [6]. Metagenomic phage contigs now reveal cassettes of repeats and spacers inside 68 of 191 genes from one TnpB/Cas12f-like family (Fig. 1a). These CRISPR-like cassettes differ in their spacers and often have a predicted guide-like structure, yet nearly all keep the reading frame open. In a wider, overlapping sample, none of 355 spacers has a stop codon in the gene’s frame, whereas many have one in other frames (Fig. 1c). Moreover, the coding sequence around the cassettes remains under purifying selection. Ribosomes may therefore translate these repeats and spacers as part of the protein.
+
+### Block `fig`
 
 ![A typical CRISPR array lies beside its cas gene and yields guide RNAs but is not thought to be translated, whereas a phage array lies inside a TnpB/Cas12f-like gene and may yield both guide RNAs and a stretch of the protein chain, above bars showing that 67 of 72 cassettes are open in the gene’s frame against 2 to 14 in other frames and that none of 355 spacers has an in-frame stop codon against 83 and 99 in other frames.](figure.svg)
 
 CRISPR-like arrays inside one family of phage genes may encode part of a TnpB/Cas12f-like protein. (a) Typical CRISPR arrays (left) yield guide RNAs but are presumed untranslated. Cassettes, inserts of alternating repeats and spacers, lie inside 68 of the 191 genes with both N- and C-terminal halves detected (right) and may encode both guide RNAs (hairpins) and, via mRNA, amino acids (beads). Dashed lines mark proposed steps and products, and shapes and repeat numbers are illustrative. (b) Of 72 cassettes with their flanking sequence, 67 are open in the gene’s reading frame. The five other frames serve as the control, with a highest count of 14 and a lowest of 2. (c) In a wider, overlapping sample, none of 355 spacers has a stop codon in the gene’s frame, whereas 83 and 99 have one in the two other forward frames (control). Bars show these counts as percentages.
 
-### Metagenomic phage contigs show that CRISPR-like cassettes inside one family of TnpB/Cas12f-like genes nearly always preserve the reading frame.
+### Block `ev-frame`: Metagenomic phage contigs show that CRISPR-like cassettes inside one family of TnpB/Cas12f-like genes nearly always preserve the reading frame.
 
 A search of the contigs recovered 191 genes that encode both the N-terminal and C-terminal halves of the protein. In 68 of these genes, conserved protein blocks (in 63 genes, the two halves) were separated by at least one cassette, an insert in which repeats alternate with distinct spacers (71 cassettes; a 72nd lay in a gene whose N-terminal half was not detected). These halves nevertheless remain under purifying selection (dN/dS 0.25), which argues against the genes being pseudogenes. Although the search did not require an intact reading frame, 67 of the 72 cassettes, with their flanking sequence, were open in the gene’s frame, compared with only 2–14 in each of the other five frames (Fig. 1b). These counts cover the sequence between the conserved protein blocks on either side. Over the repeats and spacers alone, 71 of 72 cassettes were open, compared with 9–47 in the other frames (Fig. 2). The 67 in-frame cassettes included 25 of the 26 strictly defined arrays, which had at least four repeats or were detected by CRISPR-finding programs. Likewise, none of 135 individual spacers had a stop codon in the gene’s frame, whereas on average 29 had one in each of the other frames (*P* = 9 × 10⁻¹⁵). In-frame stops were also absent from a wider, overlapping sample of 355 spacers and from the 41 spacers seen at least three times in RNA from one lineage of the family. Nor did in-frame stops occur in 78 further spacers found through their repeats alone, mostly on assembly fragments too short for gene prediction (15 and 24 of these spacers had stops in the other two forward frames). Together, these results suggest that ribosomes translate the cassettes as part of the protein.
 
@@ -29,7 +44,7 @@ CRISPR-like cassettes, inserts of alternating repeats and spacers, nearly always
 - **Method** To recover genes with or without an intact frame, a custom program searched 560 windows of contig sequence in all six frames, reading stop codons as unknown residues. It located each half separately, without gene prediction, and used profiles of the helix-turn-helix domain, the N-terminal half (WED and RuvC-I), the C-terminal half, and a small downstream partner protein (thresholds, 16–40 bits per profile; a member needed 100 bits for the C-terminal half or a hit to the partner protein). The wider sample was instead identified from predicted proteins of the family. The 78 further spacers (19 lineages) lay between two family repeats on Logan contigs of any length, shared no 16-nt word with the family’s contigs of 900 nt or more, and were read in the frame that their repeat has in its lineage’s gene. A sequence was counted as a cassette if it had two or more 36-nt repeats, repeat-plus-spacer lengths of 54–80 nt, and no ambiguous bases. The CRISPR-finding programs (minced and PILER-CR) used default settings, and dN/dS was estimated from 11 gene pairs that were at least 58% identical. All contig analyses were exploratory, and their rules and cutoffs were chosen after initial observations.
 - **Outputs** Each cassette was scored for repeat number and frame continuity, and each spacer was scored for stop codons in each reading frame.
 
-### Sequence comparisons between related genes suggest that repeats and spacers are renewed after a cassette has entered the gene.
+### Block `ev-renewal`: Sequence comparisons between related genes suggest that repeats and spacers are renewed after a cassette has entered the gene.
 
 If a cassette had been inactive since its insertion, its repeats would have drifted apart as the gene diverged. Instead, the first two repeats of a cassette shared on average 32.3 of 36 nucleotides, whereas repeats from the most closely related genes shared only 22.1 (Fig. 3). Spacers likewise differed between genes, with none shared among the 68 cassette-bearing genes. Even in one pair of related genes (69% identical, two cassettes each), cassettes at the same positions had different repeats and spacers, which suggests renewal after the pair diverged. The cassettes also resemble CRISPR arrays that acquire spacers at one end, beside a leader sequence. A motif similar to the integration host factor (IHF) site of such leaders ended 10–11 nt before the repeats in 57 of 72 cassettes, compared with about 3 after shuffling. In six lineages from a separate sample, near-identical genes differed close to the leader but shared the spacer farthest from it, and the reverse was not found. In addition, 95 of 237 spacers matched DNA outside their arrays in public sequencing runs, compared with 1 when the spacers were reversed. These features are consistent with CRISPR-like spacer turnover inside the gene.
 
@@ -44,7 +59,7 @@ Repeat identity suggests that cassettes (arrays of repeats and spacers) are rene
 - **Method** Between genes, repeats were compared in the closest relatives with the same insertion position, repeat length and spacer length. A Mantel test related repeat divergence to protein divergence. Spacer sharing was assessed in 8,927 pairs of spacers from different loci. The IHF motif WATCAANNNNTTR was sought with up to three mismatches. Spacer targets could have up to three mismatches in the family’s contigs and up to two in the full contig set, where matches beside repeats were excluded and reversed spacers served as controls.
 - **Outputs** Identical nucleotides were counted for each pair of repeats. Each cassette was scored for the position of the IHF-like motif, and each spacer was scored for sharing between loci and for candidate targets.
 
-### Many cassette sequences also contain a hairpin that is predicted to pair with the repeat, as in a guide RNA scaffold.
+### Block `ev-pairing`: Many cassette sequences also contain a hairpin that is predicted to pair with the repeat, as in a guide RNA scaffold.
 
 A hairpin was found upstream of the repeats in 61 of 72 cassettes. In one analysis, 79% of hairpin loops were complementary to the repeat of the same cassette, compared with 9% after shuffling (Fig. 4). Loop and repeat also covaried across cassettes, as expected if selection preserves their pairing. Where this pairing or the hairpin stem was imperfect, G–U wobbles outnumbered A–C mismatches (combined *P* = 0.002). This bias, which would be reversed on the opposite strand, fits pairing on the mRNA strand. As a coding sequence, by contrast, the repeat appears weakly constrained. It can begin at any codon position, and its dN/dS is 0.62, compared with 0.25 for the gene’s conserved halves. These patterns suggest that the repeat is conserved as RNA. Public RNA-seq also revealed a sense-strand RNA from the cassette region in two lineages, one from sludge and one from iron-rich lake aggregates. This RNA had 5′ ends about 100 nt before the first repeat and was far more abundant than RNA from the flanking halves. It continued through the repeats and spacers in one lineage but consisted mostly of the presumed upstream scaffold in the other. This abundant RNA could derive from the mRNA and is proposed to supply guides.
 
@@ -59,7 +74,7 @@ Hairpins in phage cassettes (arrays of repeats and spacers) may pair with the re
 - **Method** A search that ignored the repeat sequence located hairpins with 5-nt loops 55–115 nt upstream of the repeats. A loop was counted as complementary if its nucleotides 2–5 all paired with repeat nucleotides 31–34. The plotted frequency inside genes was compared with 1,000 shuffles, and each separate analysis had its own shuffled control. To assess coding constraint, dN/dS was estimated between neighboring repeats. RNA-seq reads were aligned to family loci by strand, and depth near the first repeat was compared with depth over the halves. For the sludge lineage, DNA runs from the same study served as controls. The criterion for library strandedness was exploratory. The count of arrays elsewhere on the contig was exploratory.
 - **Outputs** Each cassette was scored for hairpin position, loop–repeat pairing and the codon position at which its repeat begins.
 
-### Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease domain appears inactive.
+### Block `ev-ruvc`: Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease domain appears inactive.
 
 In genes with a cassette, the sequence between the two conserved halves was up to 627 nt long, compared with a median of 51 nt in genes without repeats. To assess whether the folded protein could accommodate so much extra sequence, the cassettes were mapped by alignment onto a TnpB structure. They occupied four positions, all in predicted surface turns, which fits a protein that tolerates long inserts. Of the 60 in-frame cassettes at the main position, at least 55 mapped to TnpB residues 200–204, just after the first segment of the RuvC domain (Fig. 5a). TnpB needs the active site of this domain for RNA-guided DNA cleavage [8], and one purified TnpB also needs it to cut a guide from its own mRNA [4]. However, only 2 of the 68 cassette-bearing proteins had the site’s usual catalytic glutamate, and the zinc finger of TnpB was not found in any of them (Fig. 5b). The glutamate was also rare in a separate set of lineages (2 of 23), most of which lack arrays. If RuvC is inactive in this family, host RNases could be needed to process any guides.
 
@@ -74,12 +89,14 @@ Alignments with the TnpB nuclease place cassettes (inserts of repeats and spacer
 - **Method** Each insertion position was mapped onto TnpB through the 29 proteins without an insert (317 alignment columns), and its exposure was estimated from Cα atoms within 10 Å. To assess the active site, residues were counted at and near the position of the RuvC-II glutamate.
 - **Outputs** Each insertion position was assigned a TnpB residue and an estimated exposure. Each protein was scored for its RuvC-II residue and for a zinc finger.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If CRISPR-like arrays inside some phage genes are translated as part of a Cas-like protein…*
 
 1. **Do these phages gain spacers mainly in hosts whose Cas1–Cas2 integrase adds whole codons?** Storing CRISPR memory inside a gene could limit the hosts in which a phage learns new targets. The arrays examined seem to lack their own spacer-inserting integrase, so they may borrow one, as suggested for a *Haloferax* provirus [10]. Only repeat–spacer units in multiples of three nucleotides keep the reading frame, and in *Escherichia coli*, the array templates the new repeat [11], whereas the integrase sets spacer length [12]. An answer could show that one-nucleotide differences in insertion length determine where protein-coding arrays evolve.
 2. **Are some ordinary CRISPR arrays also translated, protecting them from premature transcription termination?** Translating a CRISPR array could benefit immunity even when the resulting peptide does nothing. In bacteria, the factor Rho terminates untranslated transcripts and, unless opposed, can cut array transcription short [13]. Because translation hinders Rho-dependent termination [14] upstream of one *Salmonella* gene, ribosomes might protect any short array that, like most in these phages, stays in frame after a start codon. Finding ordinary arrays that avoid stop codons could show that the genetic code constrains which immune memories cells keep.
+
+### Block `refs`
 
 1. Mukai 2021, International Journal of Molecular Sciences. “Bioinformatic Prediction of an tRNASec Gene Nested inside an Elongation Factor SelB Gene in Alphaproteobacteria.” Bioinformatic analysis found complete tRNASec genes nested within *selB* ORFs across Alphaproteobacteria and hypothesized that tRNA processing makes SelB and tRNASec expression mutually alternative. [Link](https://doi.org/10.3390/ijms22094605)
 2. Altae-Tran et al. 2021, Science. “The widespread IS200/IS605 transposon family encodes diverse programmable RNA-guided endonucleases.” Showed that TnpB, encoded by IS200/IS605 transposons and the likely ancestor of Cas12, is an RNA-guided nuclease, alongside the Cas9-ancestral IscB. [Link](https://doi.org/10.1126/science.abj6856)
@@ -96,24 +113,24 @@ Alignments with the TnpB nuclease place cassettes (inserts of repeats and spacer
 13. Stringer et al. 2020, eLife. “Transcription termination and antitermination of bacterial CRISPR arrays.” Rho could prematurely terminate transcription of bacterial CRISPR arrays, and a widespread antitermination mechanism opposed it. [Link](https://doi.org/10.7554/elife.58182)
 14. Ben-Zvi et al. 2019, PLoS Genetics. “mRNA dynamics and alternative conformations adopted under low and high arginine concentrations control polyamine biosynthesis in Salmonella.” In *Salmonella*, translation of a short open reading frame in the *speF* leader interfered with Rho-dependent transcription termination. [Link](https://doi.org/10.1371/journal.pgen.1007646)
 
-### IMG/M metagenomes
+### Block `dat1`: IMG/M metagenomes
 
 Metagenomic contigs containing 19 of the array-bearing TnpB/Cas12f-like genes (ENA supplied 18 and NCBI 5)
 
-### Logan SRA assemblies
+### Block `dat2`: Logan SRA assemblies
 
 Assembled public sequencing runs, source of 25 of the array-bearing genes and of separate counts
 
-### TnpB structure
+### Block `dat3`: TnpB structure
 
 TnpB structure used to map insert positions
 
 - [8H1J](https://www.rcsb.org/structure/8H1J)
 
-### Rfam 14.1
+### Block `dat4`: Rfam 14.1
 
 RNA family models searched against the cassettes
 
-### Acknowledgment
+### Block `dat5`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

@@ -1,20 +1,35 @@
-# CC-133: Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats
+# Original Conjecture CC-133 — Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats
 
-- Official URL: https://conjectures.claude.com/genome-gazing/133
-- Catalog version: 1 (2026-12-17T16:20:16Z)
-- Official content_sha256: 8f2f6c49dde3e190b420f9b30318c0b02320cf76a8dae406ca9ab98221459336
+- **Official URL**: https://conjectures.claude.com/c/133
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:16Z
+- **Content SHA-256**: `8f2f6c49dde3e190b420f9b30318c0b02320cf76a8dae406ca9ab98221459336`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-match-chart.svg` | HTTP 200 | 26136 bytes | SHA-256 `389be77a2de5f5074c483da9f89fe4e26702f0adaf8c9ea6f8a31f09d9483c4c` | https://conjectures.claude.com/data/c/133/v1/files/389be77a2de5f5074c483da9f89fe4e26702f0adaf8c9ea6f8a31f09d9483c4c-26136/figures/ev-match-chart.svg
+- `figure.svg` | HTTP 200 | 35266 bytes | SHA-256 `3a1e5e472509d0d16287820977536f98caf4c93ef59b0e97058f26ce7941770b` | https://conjectures.claude.com/data/c/133/v1/files/3a1e5e472509d0d16287820977536f98caf4c93ef59b0e97058f26ce7941770b-35266/figure.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 447396 bytes | SHA-256 `9faf7b35c12265f4bc692de77dc063cbae2b4d3504ef5b05e03da4b57f2afeed` | https://conjectures.claude.com/data/c/133/v1/files/9faf7b35c12265f4bc692de77dc063cbae2b4d3504ef5b05e03da4b57f2afeed-447396/figures/ev-fold-structure.svg
+- `figures/ev-moves-chart.svg` | HTTP 200 | 25484 bytes | SHA-256 `b3670787feb727bfec74ff4377573f3bbefcb878ff7474660fd6306691885323` | https://conjectures.claude.com/data/c/133/v1/files/b3670787feb727bfec74ff4377573f3bbefcb878ff7474660fd6306691885323-25484/figures/ev-moves-chart.svg
+- `share.png` | HTTP 200 | 32466 bytes | SHA-256 `ba1cc2979ef8c70e3350cb1b1c251da5a39574f79d14657a924ebb57e3ea0799` | https://conjectures.claude.com/data/c/133/v1/files/ba1cc2979ef8c70e3350cb1b1c251da5a39574f79d14657a924ebb57e3ea0799-32466/share.png
+- `figures/ev-alleles-chart.svg` | HTTP 200 | 19014 bytes | SHA-256 `f09a39fce7d35b33843caff8efd06a3117598f2add7d470cc6245a8229193fa5` | https://conjectures.claude.com/data/c/133/v1/files/f09a39fce7d35b33843caff8efd06a3117598f2add7d470cc6245a8229193fa5-19014/figures/ev-alleles-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A typical homing gene encodes a nuclease that cuts one fixed DNA site, and the gene spreads by being copied into the break. By contrast, copies of some plankton mobile genes occupy different sites and encode different arrays of protein repeats. If the conjecture is correct, many arrays would specify part of their own site, one base per repeat, by a code like that of bacterial transcription activator-like (TAL) effectors. A mobile gene could thus evolve new targets by changing its repeats.
 
+### Block `sum`
+
 The DNA target of a TAL effector can be predicted from its array of repeats by rules known as the TAL code [1][2]. Such arrays can direct the homing of engineered genes in flies [3], but natural mobile elements of *Mycoplasma* with predicted TAL-like repeats appear to insert nonspecifically [4]. Long-read seawater metagenomes now show that mobile genes of a diatom, a probable cryptophyte, and the flagellate MAST-4 encode variable TAL-like arrays fused to a putative enzyme. Within each lineage, most insertion sites share a short DNA motif but differ in the bases just upstream of it, and many arrays partly match these bases when read by the TAL code (Fig. 1a). Across 43 insertions, 60% of repeats predicted the correct base at their own site (Fig. 1b), compared with 33% at other sites of the same lineage. Many gene copies may thus encode part of their own insertion site in their repeats.
+
+### Block `fig`
 
 ![A typical homing gene’s nuclease targets one fixed site, whereas two copies of a plankton gene carry different TAL-like repeats that partly match different insertion sites, and bars show that repeats match their own site more often than swapped sites in three lineages and that seven of nine moved copies match their new site better.](figure.svg)
 
 Some plankton mobile genes may partly encode their insertion sites through repeats resembling those of transcription activator-like (TAL) effectors. (a) A typical homing gene’s nuclease guides insertion at one fixed site, whereas plankton gene copies differ in repeats and DNA site bases (gold). Repeats may change and may guide insertion. Each repeat predicts one base by the TAL code, and checks mark illustrative matches upstream of the motif that diatom sites share. Dashes mark proposed proteins and steps. (b) Bars compare the percentage of repeats matching their own site with the percentage matching sites swapped within the lineage (control); n counts sites. Values are 56% compared with 32% in a diatom, 65% compared with 34% in a probable cryptophyte, and 65% compared with 45% in the flagellate MAST-4. (c) Of nine moved copies, seven match their new site better, two match both sites equally, and none matches its old site better. However, repeats remaining at old sites match new sites near chance (44% compared with 36%), so the moves do not show that repeats guide insertion.
 
-### In long-read seawater metagenomes, many TAL-like repeat arrays from three plankton lineages partly match the DNA at their own insertion sites.
+### Block `ev-match`: In long-read seawater metagenomes, many TAL-like repeat arrays from three plankton lineages partly match the DNA at their own insertion sites.
 
 A target sequence was predicted for each array by the bacterial TAL code, in which residue 13 of a repeat specifies one base (aspartate, for example, specifies C) [5]. These predictions were tested at 43 insertions in a diatom, a probable cryptophyte, and the flagellate MAST-4. Within each lineage, the insertion sites share a short motif or a variant of it. When the repeats were aligned with the bases just upstream of this motif (Fig. 2a), 202 of 337 (60%) matched their own site (Fig. 2b), compared with 33% at other sites of the same lineage. The match reached 74% of repeats at the 29 sites with an exact motif 8–16 bases from an insertion junction but was weak at the remaining sites. Shuffling the repeat order, or shifting the alignment (the register) by one base, lowered the overall match to about chance. A retest at 12 further sites from the same sequencing runs reproduced the match (59% of repeats, compared with 38% for arrays from other sites; *P* < 0.001). Finally, a code learned de novo from any two lineages predicted sites in the third, but the prediction for MAST-4 missed the 0.01 significance cutoff. Thus, although the motif supplies most of the specificity, many arrays may encode part of their own site.
 
@@ -29,7 +44,7 @@ Many TAL-like repeat arrays partly match their own insertion sites. (a) Each rep
 - **Method** A custom program detected repeats and, without using the arrays, located junctions by alignment to reads that lacked the gene (mappy). Loci without the motif were not scored, and six apparent duplicates were excluded. The last variable repeat was aligned just upstream of the motif copy whose distance from the junction was closest to 12 bases. Asp–C, Gly–T, Asn–G/A, and Arg–G pairs counted as matches, and other residues were not scored. For the pooled control, each array was scored at the other sites of its lineage (20,000 draws). For the controls by lineage, arrays were swapped among the lineage’s sites (100,000 permutations, in which an array can keep its own site). Arrays were also shuffled, shifted, or reversed. Other tests aligned arrays from the junction, scanned for both motif and register, or scored the further sets without a motif. The code, the cutoffs, the rule for the retest and the tests on new samples were specified in advance, whereas the register was exploratory.
 - **Outputs** The analysis gave match and control rates for each insertion and lineage, a residue-by-base table learned without assuming the TAL code, and a junction-based z score for each further set of copies.
 
-### Flanking DNA retained from earlier sites reveals gene copies that have moved, most of which match their new site better than their old one.
+### Block `ev-moves`: Flanking DNA retained from earlier sites reveals gene copies that have moved, most of which match their new site better than their old one.
 
 Nine gene copies in the diatom, the cryptophyte, and MAST-4 could be traced to an earlier site, because each still carried a piece of that site’s flanking DNA (Fig. 3a). By the TAL code, seven of these copies matched the new site better than the old one, and the other two matched both equally (Fig. 3b). The array of each moved copy was then compared, repeat by repeat, with the array that remains at the old site (the old array). Where the two arrays differed, the sites matched their own array at 39 repeats but matched the other array at only 4. This ratio is about 10 to 1, compared with about 3 to 1 for closely related copies in general, so arrays tend to change along with their sites. If the old array had guided the move, it should also match the new site, but only 26 of 59 repeats (44%) in the old arrays matched the new sites, compared with 36% by chance (Fig. 1c). The moves therefore do not support guidance by the old array, and they leave open whether an array changes before or after its gene moves.
 
@@ -44,7 +59,7 @@ Most moved gene copies match their new insertion site better than their old one.
 - **Method** DNA carried within each insertion was compared with the flanks of other insertions, and only moves found by two independent analyses were counted. The old and new arrays were each aligned from the lineage’s shared motif and scored on both sites by the TAL code. The set of moves was exploratory, whereas the search for precursors (donor arrays one step away) was specified in advance.
 - **Outputs** For each move, matching repeats were counted for the old and new arrays on both sites.
 
-### Allele comparisons show that arrays also partly match bases removed by insertion, weakly suggesting that the arrays recognize alleles lacking the gene.
+### Block `ev-alleles`: Allele comparisons show that arrays also partly match bases removed by insertion, weakly suggesting that the arrays recognize alleles lacking the gene.
 
 At 30 sites where both insertion junctions were sequenced, alleles that carry the gene were compared with empty alleles, which lack it. To guide homing, an array would have to recognize the empty allele, much as the RNA-guided nucleases of some transposons recognize vacated sites [6]. Bases removed by insertion provide a test of such recognition, because they survive only in the empty allele (Fig. 4a). Of the 49 repeats that aligned with removed bases, 27 (55%) matched them by the TAL code, compared with 36% for arrays swapped among sites (site-level *P* = 0.01; Fig. 4b). Empty alleles were also searched for the small indels that cutting and repair would leave. Such indels lay 4–30 bases upstream of the shared motif at 27 of 39 insertion sites, but at only 1 of 20 unoccupied motifs, where no allele carried the gene. The excess was smaller, about threefold, when measured against adjacent DNA at the same insertion sites. Although these indels are consistent with repaired breaks, the main evidence that arrays could guide homing is the match to removed bases.
 
@@ -59,7 +74,7 @@ Repeat arrays partly match bases removed by gene insertion, weakly suggesting th
 - **Method** Junctions were located by gapped alignment of each molecule, and removed bases were scored by the TAL code in the register of the main analysis. Reads that lacked the gene were aligned to the most common empty allele, and an indel was counted if it occurred in at least two reads and was not attributable to repeat slippage. An insertion was counted as common if more than 15% of a site’s long reads carried it. The indel and rare-insertion tests were specified in advance, whereas the comparison with unoccupied motifs was exploratory. The rule for the short-read comparison replaced one under which the test was void, and it was fixed before it was applied.
 - **Outputs** The analysis gave match rates for removed bases and for each frequency class, and the presence and position of indels at each site.
 
-### Protein sequences and structure models indicate that the arrays are fused to putative enzymes resembling Vsr nucleases or, faintly, DNA glycosylases.
+### Block `ev-fold`: Protein sequences and structure models indicate that the arrays are fused to putative enzymes resembling Vsr nucleases or, faintly, DNA glycosylases.
 
 The predicted plankton proteins contain an array of four or more variable repeats fused to another domain, and each part was compared with known proteins. The repeats share some features with those of TAL effectors: in a model of a related protein from a xanthophyte alga, for example, ten repeats formed a coil that superposed on the TAL effector dHax3 (TM-score 0.67; Fig. 5). The fused domain takes one of two forms. In the cryptophyte, its catalytic residues resembled those of Vsr nucleases, whose relatives include a predicted family of homing endonucleases [7]. In the diatom, MAST-4, and a golden alga, the fused domain’s sequence instead matched a domain known from cultured species, and a model of that domain, also from a xanthophyte, resembled uracil-DNA glycosylases (TM-score 0.57–0.67). The fused domain is proposed to start homing, either by cutting DNA as a nuclease or by excising a base as a glycosylase.
 
@@ -74,12 +89,14 @@ A predicted *Tribonema minus* protein (orange, AlphaFold DB A0A835YZ04) resemble
 - **Method** The xanthophyte models were superposed on solved structures, using Foldseek for the fused domain (TM-align mode, scores normalized by domain length) and TM-align for the repeat coil. Sequence profiles were compared with HHsearch. Plankton proteins were co-folded with their own sites in OpenDDE (three seeds), and a model was counted as in register if successive repeats placed residue 13 on their predicted bases. The DNA-free model was built with ESMFold2 and fitted to the twist of TAL-bound DNA. Two thresholds were specified in advance: three of six proteins in register, and 9.5 Å between residue 13 and the coil axis.
 - **Outputs** The comparisons gave a fold assignment and TM-score for each domain or coil, and co-folding showed whether each protein lay in register.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some plankton mobile genes partly encode their insertion sites through TAL effector-like repeats…*
 
 1. **Do these genes gain or lose repeats to recapture sites that have become resistant to homing?** Some natural homing genes may have solved the problem of targets that evolve resistance, which can stall engineered gene drives. One such drive in caged mosquitoes declined as cleavage-resistant mutations spread [9], whereas some *Xanthomonas* TAL effectors adapted to a mismatched target [10] through repeat changes. In plankton, some alleles lacking the mobile gene carry small indels that may block recognition, but arrays might offset a deleted base by losing the matching repeat. Such paired changes could reveal an arms race that favors unstable repeats.
 2. **Did bacterial TAL effectors inherit their DNA-reading repeats from mobile genes like these?** The code that some bacteria use to switch on plant genes may have originated in selfish DNA. CRISPR offers a precedent: TnpB, the likely ancestor of Cas12, records a bacterial transposon’s insertion site [11] in its guide RNA. Repeats from two marine bacterial proteins follow the TAL code [12], and related bacterial arrays might still guide a homing enzyme, as proposed in plankton. Such intermediates could show whether TAL effectors arose by trading that enzyme for a gene-activating domain.
+
+### Block `refs`
 
 1. Boch et al. 2009, Science. “Breaking the Code of DNA Binding Specificity of TAL-Type III Effectors.” Showed that two hypervariable residues in each repeat of *Xanthomonas* TAL effectors recognize one DNA base pair, enabling target prediction and design of artificial specificities. [Link](https://doi.org/10.1126/science.1178811)
 2. Moscou & Bogdanove 2009, Science. “A Simple Cipher Governs DNA Recognition by TAL Effectors.” Studied *Xanthomonas* TAL effector repeats and found that a repeat-variable residue pair specifies one target nucleotide each, with no apparent context dependence. [Link](https://doi.org/10.1126/science.1178817)
@@ -94,40 +111,40 @@ A predicted *Tribonema minus* protein (orange, AlphaFold DB A0A835YZ04) resemble
 11. Mears et al. 2025, bioRxiv (Cold Spring Harbor Laboratory). “RNA-guided nucleases enable a gene drive of insertion sequences in plasmids.” In bacteria, TnpB, the likely ancestor of Cas12, recorded its transposon’s insertion site in a guide RNA and spread the transposon by cutting plasmids that lacked it. [Link](https://doi.org/10.1101/2025.02.20.638934)
 12. Lange et al. 2015, Nucleic Acids Research. “DNA-binding proteins from marine bacteria expand the known sequence diversity of TALE-like repeats.” Repeats from two marine bacterial proteins bound DNA according to the TAL code despite low sequence similarity to TAL effector repeats. [Link](https://doi.org/10.1093/nar/gkv1053)
 
-### Tara seawater long reads
+### Block `dat1`: Tara seawater long reads
 
 PacBio HiFi seawater metagenome runs holding most diatom insertions
 
 - [ERR16662437](https://www.ebi.ac.uk/ena/browser/view/ERR16662437)
 - [ERR16662438](https://www.ebi.ac.uk/ena/browser/view/ERR16662438)
 
-### Helgoland long reads
+### Block `dat2`: Helgoland long reads
 
 PacBio HiFi seawater metagenomes from the North Sea off Helgoland, 2018 and 2020
 
 - [PRJEB67502](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB67502)
 - [PRJEB52999](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB52999)
 
-### Lake long reads
+### Block `dat3`: Lake long reads
 
 Nanopore lake metagenome run used in the freshwater test where the code failed
 
 - [ERR14822403](https://www.ebi.ac.uk/ena/browser/view/ERR14822403)
 
-### Other-sea and lagoon long reads
+### Block `dat4`: Other-sea and lagoon long reads
 
 Long-read metagenomes from a brackish lagoon and another sea where the code did not fit
 
 - [ERR14822400](https://www.ebi.ac.uk/ena/browser/view/ERR14822400)
 - [SRR32280806](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32280806)
 
-### Cultured algae reads
+### Block `dat5`: Cultured algae reads
 
 Reads of cultured algae whose seven insertions matched at chance
 
 - [ERR16714162](https://www.ebi.ac.uk/ena/browser/view/ERR16714162)
 
-### Solved protein structures
+### Block `dat6`: Solved protein structures
 
 Uracil-DNA glycosylase structures, and TAL effectors and BurrH with and without DNA, used for fold comparison and control
 
@@ -142,12 +159,12 @@ Uracil-DNA glycosylase structures, and TAL effectors and BurrH with and without 
 - [3V6P](https://www.rcsb.org/structure/3V6P)
 - [4CJ9](https://www.rcsb.org/structure/4CJ9)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [AF-A0A835YZ04](https://alphafold.ebi.ac.uk/entry/A0A835YZ04)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

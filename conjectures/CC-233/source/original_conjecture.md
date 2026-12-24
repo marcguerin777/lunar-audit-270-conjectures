@@ -1,20 +1,42 @@
-# CC-233: Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves
+# Original Conjecture CC-233 — Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves
 
-- Official URL: https://conjectures.claude.com/genome-gazing/233
-- Catalog version: 4 (2026-12-22T18:04:25Z)
-- Official content_sha256: 435d32fae5fd1a6b7d14acf21452fd029918e5eee0a2dd6673d910a6d67a53b5
+- **Official URL**: https://conjectures.claude.com/c/233
+- **Catalog Version**: v4 | **Released**: 2026-12-22T18:04:25Z
+- **Content SHA-256**: `435d32fae5fd1a6b7d14acf21452fd029918e5eee0a2dd6673d910a6d67a53b5`
 
-## Verbatim Catalog Text
+## Official Published Figures (13 files, SHA-256 verified)
+
+- `figures/ev-when-chart.svg` | HTTP 200 | 192244 bytes | SHA-256 `03d072a7942a68be92791378c48cf236928e5a14be3e388634e73b6fd7585488` | https://conjectures.claude.com/data/c/233/v4/files/03d072a7942a68be92791378c48cf236928e5a14be3e388634e73b6fd7585488-192244/figures/ev-when-chart.svg
+- `figures/ev-where-chart.svg` | HTTP 200 | 287791 bytes | SHA-256 `08f2f7d433e4926b6015a74342581603f4865e0da04b214afd2887a8a5d8cc69` | https://conjectures.claude.com/data/c/233/v4/files/08f2f7d433e4926b6015a74342581603f4865e0da04b214afd2887a8a5d8cc69-287791/figures/ev-where-chart.svg
+- `share.png` | HTTP 200 | 42732 bytes | SHA-256 `287528a720aad02681b7e4ed06d95d251e00a2c2a10413fe51813556ce2d6cd9` | https://conjectures.claude.com/data/c/233/v4/files/287528a720aad02681b7e4ed06d95d251e00a2c2a10413fe51813556ce2d6cd9-42732/share.png
+- `figures/ev-bold-chart.svg` | HTTP 200 | 54489 bytes | SHA-256 `2e7e0307f3831293f98372d380edfbda7a35c4b4dbfac6122829faacb2cdddf5` | https://conjectures.claude.com/data/c/233/v4/files/2e7e0307f3831293f98372d380edfbda7a35c4b4dbfac6122829faacb2cdddf5-54489/figures/ev-bold-chart.svg
+- `figures/ev-method-chart.svg` | HTTP 200 | 612931 bytes | SHA-256 `2f0de9c2a8ca79801a0e272ae6b709f42319e6063208ddedab7db72eaa0050e7` | https://conjectures.claude.com/data/c/233/v4/files/2f0de9c2a8ca79801a0e272ae6b709f42319e6063208ddedab7db72eaa0050e7-612931/figures/ev-method-chart.svg
+- `figures/ev-phase-chart.svg` | HTTP 200 | 7852 bytes | SHA-256 `31e985c48d60ecba5de5b29b2c9a389dce9d1b6ea19e27af20e40819bf86167f` | https://conjectures.claude.com/data/c/233/v4/files/31e985c48d60ecba5de5b29b2c9a389dce9d1b6ea19e27af20e40819bf86167f-7852/figures/ev-phase-chart.svg
+- `figures/ev-networks-chart.svg` | HTTP 200 | 12356 bytes | SHA-256 `5d60f5d700606392f9cd668cb06626f9c3925fd4c568488eaf893a8ab8844d8c` | https://conjectures.claude.com/data/c/233/v4/files/5d60f5d700606392f9cd668cb06626f9c3925fd4c568488eaf893a8ab8844d8c-12356/figures/ev-networks-chart.svg
+- `figures/ev-controls-chart.svg` | HTTP 200 | 15280 bytes | SHA-256 `8fce3108bbd148890b40ca7b4b5871fb62318884c0636360e3f4a8dbdb66fc2e` | https://conjectures.claude.com/data/c/233/v4/files/8fce3108bbd148890b40ca7b4b5871fb62318884c0636360e3f4a8dbdb66fc2e-15280/figures/ev-controls-chart.svg
+- `figures/ev-flow-chart.svg` | HTTP 200 | 5931 bytes | SHA-256 `a8da5c35e279d8b62edf205258b44649f7f29c9ec7b2014875ce31241d228862` | https://conjectures.claude.com/data/c/233/v4/files/a8da5c35e279d8b62edf205258b44649f7f29c9ec7b2014875ce31241d228862-5931/figures/ev-flow-chart.svg
+- `figures/ev-movement-chart.svg` | HTTP 200 | 10024 bytes | SHA-256 `ad18a3cbc14677b2233c97fd1f65263bc3e99873eb4d6ab4c28e9a3447779721` | https://conjectures.claude.com/data/c/233/v4/files/ad18a3cbc14677b2233c97fd1f65263bc3e99873eb4d6ab4c28e9a3447779721-10024/figures/ev-movement-chart.svg
+- `figure.svg` | HTTP 200 | 22681 bytes | SHA-256 `add19d32913b35658ff6a8c9a7806acffc261436ff27cfb71fed0e06ac0cba6c` | https://conjectures.claude.com/data/c/233/v4/files/add19d32913b35658ff6a8c9a7806acffc261436ff27cfb71fed0e06ac0cba6c-22681/figure.svg
+- `figures/ev-size-chart.svg` | HTTP 200 | 7578 bytes | SHA-256 `f423c9f6fbf4ebef9623f131e8621d40ba8aa5c9bc219e6f0df577e33583a417` | https://conjectures.claude.com/data/c/233/v4/files/f423c9f6fbf4ebef9623f131e8621d40ba8aa5c9bc219e6f0df577e33583a417-7578/figures/ev-size-chart.svg
+- `figures/ev-breathing-chart.svg` | HTTP 200 | 6776 bytes | SHA-256 `f5d1a9a64a5da4b2e14374eefb93e25d2f1f276ec56c5324c2f3e7cbfc18fed4` | https://conjectures.claude.com/data/c/233/v4/files/f5d1a9a64a5da4b2e14374eefb93e25d2f1f276ec56c5324c2f3e7cbfc18fed4-6776/figures/ev-breathing-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Functional MRI is thought to detect neuronal activity only indirectly, through delayed changes in blood flow. However, neuronal currents also generate a weak magnetic field. If the conjecture is correct, this field would instantly shift image phase, an angle that MRI records alongside brightness, during the slow electrical waves of sleep. This faint shift would emerge when hours of scans are aligned to EEG and averaged. An ordinary MRI sequence could thus capture a direct trace of slow neuronal currents in the sleeping brain.
 
+### Block `sum`
+
 The search for neuronal magnetic fields with MRI goes back decades, to experiments on current-carrying wires [1] and cultured brain tissue [2], and perhaps the best evidence yet [3] comes from the isolated turtle cerebellum [4]. A model suggested that spontaneous activity might be detectable in humans [5]. Studies have reported fields from delta and theta waves [6], signal changes during epileptic spikes [7], and suggestive spin-lock results (reviewed in [3]), but findings for alpha waves conflict [8][9]. A public dataset of simultaneous EEG and 3-tesla MRI now shows that, during non-REM sleep, the phase (angle) of the MRI signal tracks the magnetic field predicted from EEG slow waves. The phase shift appeared in ten sleepers and, with the analysis unchanged, in five additional sleepers from the same dataset (Fig. 1b). The shift has no measurable delay and reaches about 0.01° (20 picotesla), the order of magnitude expected from physiology. The neuronal currents of slow waves may thus shift MRI phase directly, through their magnetic field (Fig. 1a).
+
+### Block `fig`
 
 ![Usual functional MRI sees neuronal activity seconds later as a brightness change caused by blood flow, whereas sleep slow waves may turn the MRI phase angle at zero delay through their magnetic field, and bars show that phase tracks the predicted field in ten original and five additional sleepers while brightness does not and that phase does not track swapped EEG, which argues against an artifact that is the same in every heartbeat or breath.](figure.svg)
 
 The neuronal magnetic field of frontal sleep slow waves may shift MRI phase (signal angle). Dashed: proposed or expected. (a) Functional MRI (fMRI) usually detects neuronal activity through blood flow that changes brightness seconds later; the neuronal field would shift phase instantly (angle exaggerated, traces idealized). (b) Phase, unlike brightness (−0.03), tracks the frontal model’s EEG-predicted field (regression slopes ± standard error; the error for brightness covers random noise only). (c) Reanalyzed with another source model, the shift (95% interval) vanishes with EEG from the same point of another heartbeat and breath (0.01 ± 0.02, standard error), whereas artifacts identical in every heartbeat or breath should persist.
 
-### Simultaneous EEG and MRI show that MRI phase tracks the magnetic field predicted from slow waves in ten original sleepers and, with the analysis unchanged, in five additional sleepers.
+### Block `ev-phase`: Simultaneous EEG and MRI show that MRI phase tracks the magnetic field predicted from slow waves in ten original sleepers and, with the analysis unchanged, in five additional sleepers.
 
 MRI phase during non-REM sleep tracked the magnetic field predicted from the EEG by two main *source models*, which specify where the currents lie (Fig. 2). The *frontal model* uses one fixed sheet of cortex, scaled to the frontal EEG. The *detailed model* uses all EEG channels and assumes that the currents follow the brain’s functional networks. Across all 15 sleepers, regressing phase on the predicted field gave a *slope* of 0.65 with the frontal model and 1.37 with the detailed model (each ± 0.11 standard error). A slope of 1 is expected only with exact modeling of the currents and head. Cleaned phase was also regressed on frontal EEG, with no source model, to give a measured map pooled over 52 hours. In the slice with the strongest predicted field, this map showed peaks partly similar to those predicted and an unexplained patch at the left rear. The slopes were fitted over all slices to each sleeper’s own images, not to the pooled maps.
 
@@ -37,7 +59,7 @@ Bars show the final analysis’s slopes of MRI phase on the predicted field. Err
 - **Method** Timing MRI to EEG delta waves had been proposed before [11]. A whole-brain image took 3 seconds, but each of its 50 slices (60 milliseconds apart, in the order 2, 4, …, 50, 1, 3, …, 49 from the bottom) was matched to the EEG at its own time, counted from the first scanner trigger. Slice timing correction erases the effect, as does aligning by the sleep scores’ MRIon column, which is 30 seconds off. The frontal model is a uniform current perpendicular to each sleeper’s superior frontal, middle frontal, and frontal pole cortex, scaled to F3, Fz, and F4 relative to the mastoids. The detailed model is a minimum-norm estimate on cortical patches, with correlations from other adults’ denoised resting fMRI. Fields include return currents, in a three-layer head model fitted to each sleeper. Heartbeat, breathing, and head motion were regressed out of both phase and EEG. Within each slice, the fit removed the mean and linear gradients and weighted phase by the inverse of its noise covariance. The sign was checked independently of slow waves. The six held-out tests and 570 further tests were specified in advance. In the held-out sleepers, the first analysis gave 0.46 before an error in reading the images was corrected. The final analysis added post hoc corrections to the head model, image alignment, EEG cleaning, and noise weights. The appendix gives the full steps for reproducing the main result.
 - **Outputs** The 570 further tests reused data already seen, and about 170 of them failed wholly or partly. In subsets of the sleepers, separately written analyses gave slopes of 0.46–0.85 (frontal model) and 0.44–2.06 (detailed model). One analysis with a much cruder head model found no match between phase and the frontal model’s field.
 
-### Simultaneous EEG and MRI show a phase shift that partly matches the predicted frontal pattern, peaks at the slow wave’s trough, and has the expected order of magnitude.
+### Block `ev-where-when`: Simultaneous EEG and MRI show a phase shift that partly matches the predicted frontal pattern, peaks at the slow wave’s trough, and has the expected order of magnitude.
 
 Regressing phase on frontal EEG, with no source model, showed that the shift is strongest in the frontal lobes, at about 0.01° (20 picotesla, pT), and has the four predicted frontal peaks (Fig. 4). The match to the frontal model was partial: *r* was 0.56 overall and 0.38 in the five additional sleepers, compared with up to 0.30 for noise. The detailed model’s match was similar (*r* = 0.53 and 0.32, respectively). Neither model explains a left rear patch, which was nearly as strong as the frontal shift and recurred in the five additional sleepers.
 
@@ -63,7 +85,7 @@ Bars compare the shift’s measured and expected sizes. The fitted part is the f
 - **Method** The maps and curves describe the same data as the main result and are not a separate test of it. Only the five additional sleepers test the match independently. Maps were fitted by ridge regression on Gaussians (standard deviation 8 millimeters, 12 millimeters apart). The second pattern was found in a post hoc analysis. The fitted part’s expected typical level (root mean square) is assumed to be one-fifth of the whole field’s. The new physiological estimates were made after the result, without the result’s size being seen.
 - **Outputs** In the five additional sleepers, the match was not significant in the rear half of the brain. Both models’ peaks were 19 pT without two sleepers who supplied nearly half the waves. The frontal model’s curve looks better than its slope implies. The maps and curves also largely miss other delayed patterns comparable in size to the shift.
 
-### Sleep EEG and MRI show a model-dependent phase shift: brightness and swapped-EEG controls behave as expected, the frontal model fails six other controls, and the detailed model passes most.
+### Block `ev-replication`: Sleep EEG and MRI show a model-dependent phase shift: brightness and swapped-EEG controls behave as expected, the frontal model fails six other controls, and the detailed model passes most.
 
 In the ten original sleepers, the frontal model’s slope was −0.03 ± 0.04 for image brightness at 0.3–2.5 Hz, compared with 0.67 ± 0.15 for phase (Fig. 1b). This contrast is expected of a weak neuronal field.
 
@@ -85,7 +107,7 @@ In all 15 sleepers, a control that combined many artifact corrections was inconc
 - **Method** The brightness slope pools all data, and its error covers only random noise. The reanalysis shares some of the original code, but its source model and fit differ, so the closeness of 0.59 to the frontal model’s slope is partly coincidence. The detailed model was tuned on seven of the ten original sleepers. The six controls were devised after the main result was known. Control 6 is a separately written analysis whose planned version ignores differences between sleepers.
 - **Outputs** In the five additional sleepers, the detailed model’s controls 4 and 6 were inconclusive. In the held-out sleepers, the strictest combination of artifact corrections left none of the frontal model’s slope when first run and was inconclusive in the final analysis. Control 5, a test for head displacement, could miss tissue moving inside the skull. The reanalysis’s test for movement was inconclusive. With another model, the positive half-wave’s slope fell from 0.74 to 0.15 once smooth patterns were removed from the images, although the detailed model’s did not. With the frontal model, brightness tracked waves below 0.3 Hz (slope 0.29 ± 0.12). When differences between sleepers were ignored, the frontal model gave *P* = 0.002 in control 6. Above the analyzed frequencies, the shift vanished near 4 Hz, the detailed model’s slope reversed at 8.5–11 Hz, and both models gave probably false slopes at 11–15 Hz.
 
-### Simultaneous EEG and MRI suggest that heartbeat, tissue conductivity, blood oxygenation, and breathing are unlikely causes of the phase shift and that flow, movement, and permittivity remain possible causes.
+### Block `ev-bold`: Simultaneous EEG and MRI suggest that heartbeat, tissue conductivity, blood oxygenation, and breathing are unlikely causes of the phase shift and that flow, movement, and permittivity remain possible causes.
 
 Heartbeat [9] is an unlikely cause of the phase shift: a correction that removed 80% of the average beat’s artifact removed at most 6% of the shift. Changes in tissue conductivity [20][21] are an unlikely cause too, because their predicted pattern explained almost nothing. Changes in permittivity are not ruled out: they fitted as well as currents did in one test.
 
@@ -119,7 +141,7 @@ The phase shift is shown (a) after two corrections and (b) across thirds of the 
 - **Method** Most tests used all 15 sleepers and were devised after the main result was known. The permittivity argument was post hoc, and the broader correction’s limit was planned. The upper limit for flow assumes no flow in white matter.
 - **Outputs** Permittivity changes seem unrealistic by a rough argument. A reproducible part of the shift (13 ± 9% of its power) had the same sign in both hemispheres. The frontal model’s slope was 1.02 near deep breaths and 0.60 away. In the upper brain, that model kept 58% of its slope (almost none for small waves). Simulated currents typically lost 27–63% to the broader correction.
 
-### Sleep and waking fMRI give mixed evidence both that the phase shift follows each sleeper’s own functional networks and that a related shift appears after waking adults see letters.
+### Block `ev-x3`: Sleep and waking fMRI give mixed evidence both that the phase shift follows each sleeper’s own functional networks and that a related shift appears after waking adults see letters.
 
 In the ten original sleepers, each sleeper’s own functional networks predicted the phase shift better than average networks did (Fig. 12a). The currents of slow waves may follow functional networks [26].
 
@@ -136,7 +158,7 @@ Bars show slopes for functional networks in sleepers and the fold pattern’s st
 - **Method** The network test, chosen post hoc, predicted the field’s fine detail from the EEG and each sleeper’s own networks. For the letter task, the field was predicted from the folds of the cortex whose brightness responded to letters.
 - **Outputs** The own-network advantage was unclear for frontal waves.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If the magnetic field of slow waves in the sleeping human brain shifts MRI phase…*
 
@@ -144,6 +166,8 @@ Bars show slopes for functional networks in sleepers and the fold pattern’s st
 2. **Does the shift recur on another scanner, with cleaner EEG?** The same study should use the detailed model, a preplanned analysis, sensors for the EEG’s movement artifacts, and a known current in a phantom [28] to check sign and timing. At this dataset’s noise level, scanning roughly ten sleepers for two whole nights each should detect the shift.
 3. **Does the shift reverse in a magnet that points the other way?** Displaced tissue, blood, and breathing also change the field, so they could pass the tests above. If the same sleepers are scanned in an opposite magnet, a current’s effect should reverse and the effects of displaced tissue, blood, and breathing should not, although leftover EEG artifacts would reverse too. The conjecture fails unless part of the shift reverses.
 4. **Could phase locate the currents behind slow waves?** Different sources can give the same EEG but different fields inside the head, so many nights of scans might tell large regions apart. So far, the best-fitting fixed source is the frontal model’s, in upper frontal cortex, although it fails several controls. One study with implanted electrodes also found the largest waves there [29], but another found the smallest at that region’s front [13]. Existing recordings from more patients, aligned to scalp waves, could test this. Weak frontal currents would undermine the source models.
+
+### Block `refs`
 
 1. Bodurka & Bandettini 2002, Magnetic Resonance in Medicine. “Toward direct mapping of neuronal activity: MRI detection of ultraweak, transient magnetic field changes.” MRI detected brief fields as small as 200 picotesla from current-carrying wires in a phantom. [Link](https://doi.org/10.1002/mrm.10159)
 2. Petridou et al. 2006, Proceedings of the National Academy of Sciences. “Direct magnetic resonance detection of neuronal electrical activity.” In rat brain cultures with no blood supply, MR measurements correlated with field potential recordings before and after neuronal activity was blocked. [Link](https://doi.org/10.1073/pnas.0603219103)
@@ -175,39 +199,39 @@ Bars show slopes for functional networks in sleepers and the fold pattern’s st
 28. Konn et al. 2003, Magnetic Resonance in Medicine. “MRI detection of weak magnetic fields due to an extended current dipole in a conducting sphere: A model for direct detection of neuronal currents in the brain.” MRI phase detected a field of 110 ± 50 picotesla from a current dipole in a phantom. [Link](https://doi.org/10.1002/mrm.10494)
 29. Wennberg 2010, Clinical Neurophysiology. “Intracranial cortical localization of the human K-complex.” In patients with implanted electrodes, K-complexes aligned to their peak on the scalp were largest over upper frontal cortex, in recordings that can also pick up distant sources. [Link](https://doi.org/10.1016/j.clinph.2009.12.039)
 
-### Overnight sleep fMRI
+### Block `dat1`: Overnight sleep fMRI
 
 Overnight 3-tesla fMRI runs with phase images from sleeping healthy adults
 
 - [ds005127](https://openneuro.org/datasets/ds005127)
 
-### Simultaneous sleep EEG
+### Block `dat2`: Simultaneous sleep EEG
 
 61-channel EEG recorded during the same overnight scans, with sleep staging
 
 - [ds005127](https://openneuro.org/datasets/ds005127)
 
-### Waking visual fMRI
+### Block `dat3`: Waking visual fMRI
 
 3-tesla fMRI with phase images from 198 waking adults during a letter task, without EEG
 
 - [ds008792](https://openneuro.org/datasets/ds008792)
 
-### Resting fMRI
+### Block `dat6`: Resting fMRI
 
 Resting fMRI from other adults (Chopra et al. 2025), for the detailed model’s functional networks
 
 - [ds005237](https://openneuro.org/datasets/ds005237)
 
-### Acknowledgment
+### Block `dat4`: Acknowledgment
 
 The core facility MAFIL of CEITEC, supported by the Czech-BioImaging large RI project (LM2023050), is acknowledged for its support with obtaining scientific data presented on this page.
 
-### Acknowledgment
+### Block `dat5`: Acknowledgment
 
 Overnight sleep fMRI: Picchioni, Duyn, and de Zwart (CC BY 4.0), doi:10.18112/openneuro.ds005127.v2.0.3; depositors’ paper, doi:10.1016/j.jneumeth.2018.09.019.
 
-### Appendix: steps to reproduce the main result
+### Block `appendix-methods`: Appendix: steps to reproduce the main result
 
 The steps below describe the final analysis with the frontal model, which gave a slope of 0.67 ± 0.15 in the ten original sleepers and 0.65 ± 0.11 in all 15 (Fig. 3). For the development and held-out sleepers, the final analysis gave 0.64 and 0.71, not the first analysis’s 0.56 and 0.48.
 

@@ -1,20 +1,32 @@
-# CC-100: Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes
+# Original Conjecture CC-100 — Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/100
-- Catalog version: 1 (2026-12-17T16:19:54Z)
-- Official content_sha256: 43736ea9156447bb627161802f341b57e4af95ce94d3b378964e0cba032f1d45
+- **Official URL**: https://conjectures.claude.com/c/100
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:54Z
+- **Content SHA-256**: `43736ea9156447bb627161802f341b57e4af95ce94d3b378964e0cba032f1d45`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 33742 bytes | SHA-256 `5275d5637c21ce715bc49b13ac0ae37381beb7d18097c7574e539d7f99033e72` | https://conjectures.claude.com/data/c/100/v1/files/5275d5637c21ce715bc49b13ac0ae37381beb7d18097c7574e539d7f99033e72-33742/share.png
+- `figure.svg` | HTTP 200 | 33577 bytes | SHA-256 `bf27b0e5f7529b74a4259c11e69d5235298cf1ce9fb2a97ac6e66c7ad2dbd278` | https://conjectures.claude.com/data/c/100/v1/files/bf27b0e5f7529b74a4259c11e69d5235298cf1ce9fb2a97ac6e66c7ad2dbd278-33577/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 21602 bytes | SHA-256 `d75c78b4ba096ae04aa9e91c72a1d3bdcf06010358167130cfed21677959c04a` | https://conjectures.claude.com/data/c/100/v1/files/d75c78b4ba096ae04aa9e91c72a1d3bdcf06010358167130cfed21677959c04a-21602/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Double-stranded RNA viruses are thought to replicate in the cytoplasm without making DNA. Their RNA is therefore not expected to encounter the spliceosome, which removes introns in the nucleus. If the conjecture is correct, several such viruses in plants would be exceptions, with introns that the host splices out of their mRNAs. This would mean either that these viruses have a hidden nuclear stage or that splicing is not confined to the nucleus.
 
+### Block `sum`
+
 Splicing is rare in plant viruses [1], and few RNA viruses other than retroviruses are known to have introns [2][3]. Public RNA-seq reads now show that three double-stranded RNA (dsRNA) viruses of radish, rose, and eelgrass lose intron-like sequences from most of their polyadenylated transcripts (Fig. 1a). At an intron of radish cryptic virus 3, 80–93% of pooled reads from polyadenylated RNA were spliced, compared with 4–11% from total RNA (Fig. 1b). The spliced RNA would encode a longer coat protein whose C-terminus is conserved in distant relatives. Searches of radish DNA revealed no viral copy that could produce this RNA. A clue to the splicing mechanism came from natural mutations in eelgrass and onion viruses. Where a new AG dinucleotide had arisen just before the one that ends an intron, most splicing shifted to the new site, as expected of the spliceosome. The plant spliceosome may thus remove introns from the mRNAs of several dsRNA viruses.
+
+### Block `fig`
 
 ![A typical dsRNA virus makes unspliced mRNA, whereas RNA of radish, rose, and eelgrass viruses loses an intron with GU and AG ends, possibly to the plant spliceosome, which would give the radish virus a longer coat protein, and bars show that most poly(A) reads of all three viruses are spliced, unlike radish virus reads from total RNA, and that most splicing shifts to a new AG in the eelgrass and onion virus strains that have one.](figure.svg)
 
 The plant spliceosome may remove introns from some double-stranded RNA (dsRNA) virus mRNAs. (a) Unlike typical, unspliced dsRNA viruses, three plant viruses yield polyadenylated, or poly(A), RNA that mostly lacks intron-like sequences bounded by GU and AG (triangle, removal site). Splicing would lengthen the radish virus coat protein from 375 to 404 residues, giving a new, conserved C-terminus. Dashes mark proposed features. (b) Radish virus reads at the intron were 4–11% spliced in total RNA, compared with 80–93% in poly(A) RNA (pale segments, ranges). Poly(A) reads were 97% spliced for the eelgrass virus and 86% and 98% for two rose virus genome segments, excluding one rose study with mostly unspliced reads. (c) Natural mutants carry a new AG just upstream of the usual splice acceptor (thin orange bars, introns). This new site was used in 381 of 464 spliced eelgrass virus reads (at a second intron) and 640 of 761 spliced onion virus reads, compared with none in control strains, which lack the new AG.
 
-### RNA-seq reads show that three dsRNA viruses of radish, rose, and eelgrass lose intron-like sequences from most of their polyadenylated RNA.
+### Block `ev-reads`: RNA-seq reads show that three dsRNA viruses of radish, rose, and eelgrass lose intron-like sequences from most of their polyadenylated RNA.
 
 The coat protein gene of radish cryptic virus 3, a partitivirus, contains a predicted intron with GU and AG ends. In three pooled analyses of public poly(A) libraries, 80–93% of viral reads at this site lacked the intron (Fig. 2a). Spliced reads also predominated at introns of a rose partitivirus and an eelgrass amalgavirus (Fig. 2a). Such reads could arise by template switching during library preparation, but two observations argue against this artifact. First, the ends of the radish virus intron lack the microhomology that promotes switching. Second, a screen of public contigs found 33 of 53,721 predicted viral splice junctions (19 after filtering). By contrast, it found none of 10,501 decoy junctions placed a few nucleotides away (Fig. 2b). Natural mutations offered a further test. Because the spliceosome normally ends an intron at the first AG after the branch point, a new AG just before the usual one should shift the junction. Some strains of the eelgrass virus have such an AG in a second intron, which is mostly retained. The junction shifted in 381 of 464 spliced reads from these strains, compared with none of 630 from other strains (Fig. 1c). The two introns of onion amalgavirus 2 were spliced in only 20% and 59% of reads in a pooled count, and the first intron was spliced in 24% of reads in the runs of this test. This virus nevertheless showed the same shift at its first intron (640 of 761 spliced reads, compared with none of 4,043 from other strains; Fig. 1c). In both viruses, the choice of splice site thus fits the spliceosome rather than template switching.
 
@@ -29,7 +41,7 @@ Three double-stranded RNA (dsRNA) viruses lose intron-like sequences from most o
 - **Method** A custom program predicted GU…AG introns of 18–2,500 nucleotides (40–260 in a separate search near the 5′ ends of segments) from donor, branch-point, and acceptor scores. Contigs were searched for exact 31-mers matching predicted and decoy junctions. Of the 33 junctions found, a second search supported 22, three of which were then removed because they came from DNA. Reads were counted mainly at the donor, usually with exact 18- to 20-nucleotide exon anchors. The new AGs, found in a search of about 2,000 run assemblies, lie three nucleotides upstream of the original in the eelgrass virus (two donors pooled) and ten in the onion virus. The criterion for a shift and the onion virus analysis were exploratory. Within each study, run-to-run variation in intron retention was compared between virus and host. Deletions of one to four nucleotides were counted with exact 22-nucleotide sequences at positions 11–50 upstream of each acceptor, and the mates of matching reads showed where each fragment began. Branch-junction reads held the first 14 or more nucleotides of an intron preceded by 12 or more nucleotides ending 8–45 nucleotides upstream of the same intron’s acceptor; the criterion (five or more distinct molecules in two or more studies) was specified in advance.
 - **Outputs** The analysis gave the numbers of predicted and decoy junctions recovered, and of spliced and unspliced reads for each intron and study.
 
-### Reads from total RNA and one dsRNA sample tentatively suggest that the radish virus genome, unlike most of the polyadenylated RNA, retains the intron.
+### Block `ev-total`: Reads from total RNA and one dsRNA sample tentatively suggest that the radish virus genome, unlike most of the polyadenylated RNA, retains the intron.
 
 To test whether the genome of radish cryptic virus 3 retains the intron, splicing was measured in total RNA, which includes the genomic dsRNA that poly(A) selection misses. In three radish studies, only 4–11% of total RNA reads at the intron were spliced, compared with 80–93% of pooled poly(A) reads (Fig. 1b). This contrast fits a small pool of spliced mRNA alongside a larger pool of unspliced viral RNA, but it gives only an indirect view of the genome. A more direct view was provided by dsRNA enriched from a gourd leaf, which contained a strain of the same virus (88% coat protein identity). None of the 51 fragments counted for this strain was spliced. Likewise, although the related pigeon pea cryptic virus yields some spliced reads, its published genome, cloned from dsRNA [4], is unspliced.
 
@@ -40,7 +52,7 @@ To test whether the genome of radish cryptic virus 3 retains the intron, splicin
 - **Method** A custom program classed reads as spliced or unspliced by exact 20-mer matching, and total RNA counts were pooled within each study. In the two strand-specific studies, strands were assigned from library orientation, and misassignment was estimated both from host genes and from rRNA. At positions where virus strains differ, spliced fragments were compared with unspliced fragments from the same sample and, as a control, from swapped samples (one reading is one spliced fragment at one position); the expected match (99%) was specified in advance. Splicing was compared between fragments with poly(A) tails (eight or more untemplated adenosines) and fragments extending past the poly(A) site, and the predicted enrichment (twofold) was specified in advance.
 - **Outputs** The analysis gave the spliced fraction of viral reads for each RNA type and, in radish total RNA, for each strand.
 
-### RNA reads from nonplant samples add modest evidence that the radish virus genome retains the intron, and radish DNA reads do not reveal a copy of the virus.
+### Block `ev-dna`: RNA reads from nonplant samples add modest evidence that the radish virus genome retains the intron, and radish DNA reads do not reveal a copy of the virus.
 
 The spliced RNA could come from a deletion variant, whose genome would lack the intron, or from a viral DNA copy. Reads from nonplant samples, where viral RNA is more likely to represent packaged genomes, argue against a deletion variant. In wastewater, fermentation, and invertebrate samples, 104 radish virus reads were counted (95 fragments, at most 87 distinct; duplicates checked in 3 of 12 runs). None of these reads was spliced, compared with 4% in radish total RNA (*P* = 0.03 or higher). Similarly, reads of thistle and safflower cryptic viruses were often spliced in plants, but those of close strains were all unspliced in honey bee gut samples enriched for virus particles. The second possibility, a DNA copy, is plausible because radish and other plant genomes contain related viral sequences [6][7], and engineered DNA of a fungal virus yields spliced RNA [8]. However, no such copy was found in DNA reads from three radish samples that contained the spliced RNA (detection limit, about 0.01 copy per host genome). Nor was one detected in more deeply sequenced radish DNA (limit, about 0.001 copy), in eelgrass, or in a *Mosla* (mint family) sample with spliced RNA from another virus. Viral sequences found in rose and onion DNA did not match the spliced mRNA, and none of 236 Brassicaceae and *Rosa* genomes revealed a copy that could produce it.
 
@@ -51,7 +63,7 @@ The spliced RNA could come from a deletion variant, whose genome would lack the 
 - **Method** A custom program matched public contigs and reads exactly to viral 31-mers from the spliced junction, the intron boundaries, and the coat protein and polymerase genes. Radish DNA (SRP720395) was queried with 51 viral 31-mers and 60 host 24-mers, and host coverage (about 50- to 100-fold) determined the detection limit per haploid genome. Runs labeled as DNA were checked for spliced reads of host genes, and six rose runs with spliced viral reads were classed as RNA on this basis. The radish virus was sought in 79 nonplant runs and counted in the 12 that contained it.
 - **Outputs** The analysis gave the viral 31-mers detected in each DNA run and the spliced and unspliced reads in each nonplant run.
 
-### Protein sequence comparisons show that splicing would give the radish virus coat protein a C-terminus that is conserved in distant relatives.
+### Block `ev-coat`: Protein sequence comparisons show that splicing would give the radish virus coat protein a C-terminus that is conserved in distant relatives.
 
 In radish cryptic virus 3, removing the 73-nucleotide intron would change the reading frame, lengthening the coat protein from 375 to 404 residues and giving it a different C-terminus (Fig. 1a). To test whether the C-terminus encoded by the spliced RNA is conserved, it was compared with 29 clusters of related coat proteins. Despite only 38–50% overall identity, ten distant clusters matched this spliced C-terminus (*P* ≤ 0.001 each) but not the unspliced one. Likewise, 12 of 15 published coat proteins from related viruses had C-termini resembling the spliced form. Only this form aligned significantly (*P* = 0.0002) with the coat protein C-terminus of pepper cryptic virus 1, whose capsid structure is known. In that structure, the region is ordered and provides 38% of the contact between paired subunits. The spliced C-terminus also showed evidence of purifying selection among relatives, with a dN/dS (0.37–0.39) similar to that of the whole protein and far below that of other reading frames (1.4–2.0). Such conservation would not be expected if the splicing were incidental or an artifact.
 
@@ -62,12 +74,14 @@ In radish cryptic virus 3, removing the 73-nucleotide intron would change the re
 - **Method** Coat protein homologs assembled from reads were grouped at 80% identity (MMseqs2) and aligned (MAFFT). Some were chosen because their matches reached residue 375. C-termini (54 residues for the spliced form) were scored by Smith–Waterman alignment against 1,000 shuffles (5,000 for the pepper cryptic virus 1 capsid), and separately with a profile of 15 crucifer virus C-termini. Values of dN/dS were estimated from substitutions between pairs of related coat protein genes, against random placements of the observed substitutions (5,000 for a set of six pairs, 0.39; 2,000 for an overlapping set of three pairs in which both viruses have the intron, 0.37). Splice sites were compared with other intron positions by Fisher’s exact test (threshold, *P* < 0.01). The junction test required three intronless relatives to match (*P* < 0.001) with a gap of at most five residues. The dN/dS, splice-site, junction, capsid, and onion virus polymerase tests were specified in advance.
 - **Outputs** The analysis gave C-terminal similarity for each cluster, dN/dS for each region and frame, and the conservation of each removed polymerase region.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some double-stranded RNA viruses of radish, rose, and eelgrass have spliceosomal introns…*
 
 1. **Does splicing or polyadenylation keep a viral transcript from being packaged as a genome?** When transcripts serve both as messages and as future genomes, splicing risks rewriting what a virus passes on. Yet the radish virus genome appears to keep an intron that most polyadenylated transcripts lose, hinting at selective packaging. Facing the same risk from splicing, mouse mammary tumor virus selects its genome by a fold unique to unspliced RNA [10], whereas the plant retrotransposon *BARE* reserves transcripts without poly(A) tails for packaging [11]. An answer could show how these plant viruses sort their RNAs, and why their introns persist.
 2. **Does the plant’s RNA polymerase II transcribe the spliced mRNAs directly from viral RNA?** Double-stranded RNA viruses are thought to make their own mRNAs, but some may share that task with the host. Splicing and polyadenylation are typical of polymerase II transcripts, yet no DNA template for these mRNAs is known. The template might be a viral minus strand reaching the nucleus, since polymerase II can copy noncoding plant viroid RNA [12] in vitro, and a *Nicotiana benthamiana* protein enhances this copying [13]. An answer might show whether plants can transcribe protein-coding genes that exist only as RNA.
+
+### Block `refs`
 
 1. Bouton et al. 2015, PLoS ONE. “Cauliflower mosaic virus Transcriptome Reveals a Complex Alternative Splicing Pattern.” Plant virus splicing was noted as rare because most plant viruses have RNA genomes replicating in the cytoplasm, whereas pararetrovirus *Cauliflower mosaic virus* produced over thirteen spliced 35S isoforms. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4498817/)
 2. Olendraite et al. 2023, Molecular Biology and Evolution. “Identification of RNA Virus–Derived RdRp Sequences in Publicly Available Transcriptomic Data Sets.” A divergent rhabdo-like mononegavirus from *Ambrosia artemisiifolia* transcriptomes required splicing of three introns to form its L/RdRp ORF, splicing being otherwise very rare in RNA viruses. [Link](https://doi.org/10.1093/molbev/msad060)
@@ -83,7 +97,7 @@ In radish cryptic virus 3, removing the 73-nucleotide intron would change the re
 12. Mudiyanselage et al. 2022, PLoS Pathogens. “A remodeled RNA polymerase II complex catalyzing viroid RNA-templated transcription.” In a reconstituted in vitro system, RNA polymerase II accepted the minus strand of a plant viroid as a template and generated plus-strand RNAs. [Link](https://doi.org/10.1371/journal.ppat.1010850)
 13. Wang et al. 2015, The Plant Cell. “A Land Plant-Specific Transcription Factor Directly Enhances Transcription of a Pathogenic Noncoding RNA Template by DNA-Dependent RNA Polymerase II.” The *Nicotiana benthamiana* transcription factor TFIIIA-7ZF enhanced replication of potato spindle tuber viroid in plants and transcription of its RNA by polymerase II in vitro. [Link](https://doi.org/10.1105/tpc.16.00100)
 
-### Plant RNA sequencing runs
+### Block `dat1`: Plant RNA sequencing runs
 
 Public RNA runs of rose, radish, a *Brassica rapa* × radish hybrid, eelgrass, and honey bee containing the viruses
 
@@ -100,7 +114,7 @@ Public RNA runs of rose, radish, a *Brassica rapa* × radish hybrid, eelgrass, a
 - [SRR33451949](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33451949)
 - [SRR34359038](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34359038)
 
-### Radish genome project
+### Block `dat2`: Radish genome project
 
 RNA and DNA runs of one *Raphanus sativus* variety
 
@@ -115,7 +129,7 @@ RNA and DNA runs of one *Raphanus sativus* variety
 - [SRR39764654](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39764654)
 - [SRR39764655](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39764655)
 
-### Wastewater metatranscriptomes
+### Block `dat3`: Wastewater metatranscriptomes
 
 Wastewater RNA runs containing unspliced radish cryptic virus 3 in reads or contigs (SRR31712294 and SRR31981930 are two deposits of one experiment, as are SRR31712292 and SRR31981928)
 
@@ -134,15 +148,15 @@ Wastewater RNA runs containing unspliced radish cryptic virus 3 in reads or cont
 - [SRR35669907](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35669907)
 - [SRR18186876](https://www.ncbi.nlm.nih.gov/sra/?term=SRR18186876)
 
-### IMG/VR virus genomes
+### Block `dat4`: IMG/VR virus genomes
 
 Reference genome segments of the rose, radish, eelgrass, onion, and pigeon pea viruses (IMG/VR v4.1 identifiers) (646558454_000001, 646558454_000002, 2700988837_000001, 2700988837_000002, 2700988837_000003, 2757320700_000001, 2974666098_000001, 2700988836_000001, 2700988836_000003)
 
-### Logan assembled contigs
+### Block `dat5`: Logan assembled contigs
 
 Contigs of public runs, searched for viral splice junctions and coat relatives (Logan contig identifiers) (DRR036950_26668, DRR238820_13223, ERR13584301_18397, SRR3929902_3281, SRR6655828_7383)
 
-### Mosla virus RNA runs
+### Block `dat6`: Mosla virus RNA runs
 
 Full-length-cDNA nanopore (DRR818067) and short-read (DRR818056, DRR818057) RNA runs of *Mosla* containing a cryptic virus
 
@@ -150,6 +164,6 @@ Full-length-cDNA nanopore (DRR818067) and short-read (DRR818056, DRR818057) RNA 
 - [DRR818056](https://www.ncbi.nlm.nih.gov/sra/?term=DRR818056)
 - [DRR818057](https://www.ncbi.nlm.nih.gov/sra/?term=DRR818057)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

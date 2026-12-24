@@ -1,20 +1,34 @@
-# CC-157: A deaminase secreted by some *Colletotrichum* fungi may edit the mRNA of walnut and other hosts
+# Original Conjecture CC-157 — A deaminase secreted by some *Colletotrichum* fungi may edit the mRNA of walnut and other hosts
 
-- Official URL: https://conjectures.claude.com/genome-gazing/157
-- Catalog version: 2 (2026-12-17T16:42:07Z)
-- Official content_sha256: 3f238d2fd47ba0db6d081c3a4ab6fc5198d3eae1e88a94f134ff5070f3fc5f83
+- **Official URL**: https://conjectures.claude.com/c/157
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:42:07Z
+- **Content SHA-256**: `3f238d2fd47ba0db6d081c3a4ab6fc5198d3eae1e88a94f134ff5070f3fc5f83`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 49557 bytes | SHA-256 `0005c68552e779b114d57f1fdd74f18a0989e0c4d4ad6f95af1e86790f2a0089` | https://conjectures.claude.com/data/c/157/v2/files/0005c68552e779b114d57f1fdd74f18a0989e0c4d4ad6f95af1e86790f2a0089-49557/share.png
+- `figures/ev-walnut-chart.svg` | HTTP 200 | 43723 bytes | SHA-256 `03a62a80503eed948e06f4e2c14e77a6e204f6aadbb25a2e564400678d2d1c29` | https://conjectures.claude.com/data/c/157/v2/files/03a62a80503eed948e06f4e2c14e77a6e204f6aadbb25a2e564400678d2d1c29-43723/figures/ev-walnut-chart.svg
+- `figures/ev-clades-chart.svg` | HTTP 200 | 37108 bytes | SHA-256 `4b71876516cc998c22c666502bb89a62a80ef26ef123fc51da290a24ff3778cc` | https://conjectures.claude.com/data/c/157/v2/files/4b71876516cc998c22c666502bb89a62a80ef26ef123fc51da290a24ff3778cc-37108/figures/ev-clades-chart.svg
+- `figure.svg` | HTTP 200 | 54298 bytes | SHA-256 `c4cc3c5353040bc03c1484c1fa32891546354e66bff002884eef58effcf72365` | https://conjectures.claude.com/data/c/157/v2/files/c4cc3c5353040bc03c1484c1fa32891546354e66bff002884eef58effcf72365-54298/figure.svg
+- `figures/ev-island-chart.svg` | HTTP 200 | 49164 bytes | SHA-256 `d9f363df4c47c55c79876c29deab2ff0a6b1fc8c00fa87981e53c803890b98f8` | https://conjectures.claude.com/data/c/157/v2/files/d9f363df4c47c55c79876c29deab2ff0a6b1fc8c00fa87981e53c803890b98f8-49164/figures/ev-island-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 RNA editing in plants is best known from plastids and mitochondria, where plant enzymes convert cytidine (C) to uridine (U). If the conjecture is correct, a deaminase secreted by some strains of the anthracnose fungus *Colletotrichum* would perform the same conversion on mRNA from the host’s nuclear genes during infection, changing many cytidines in a single molecule. A pathogen’s own genes would thus alter not just the abundance of host transcripts but also their sequence.
 
+### Block `sum`
+
 Putative editing of nuclear-encoded plant mRNA [1][2] has been attributed to the plant itself. However, at least one pathogen chemically modifies host RNA [3], and bacterial deaminase toxins [4] have been proposed to edit it [5]. A reanalysis of RNA-seq from *Colletotrichum*-infected walnut fruit [6] now reveals C-to-U changes clustered on individual molecules of nuclear-encoded host mRNA. Within 72 hours, the C-to-U rate at the middle C of CCC and CCU motifs rose from 0.1% to 5–6% (Fig. 1a, b). The walnut pathogen belongs to the *C. gloeosporioides* species complex, in which only some strains carry a gene island that encodes a secreted deaminase resembling the bacterial toxin YwqJ. Across infections by this complex, the changes tracked island expression, appearing in 15 of 16 studies with island transcripts but in none of 22 without (Fig. 1c). In other *Colletotrichum* species, related deaminases were associated with changes at different motifs. The island’s deaminase may thus be the enzyme that converts C to U in host mRNA.
+
+### Block `fig`
 
 ![Beside a plant enzyme that changes C to U in organelle RNA, a Colletotrichum fungus with a gene island is proposed to send a deaminase into a walnut cell, where one nuclear-encoded mRNA gains several C-to-U changes, and bars show the changes at CCC and CCU motifs rising during infection and tracking reads near the deaminase gene.](figure.svg)
 
 A deaminase secreted by some *Colletotrichum* strains may edit host mRNA. (a) Plant enzymes convert cytidine (C) to uridine (U) in organelle RNA. In infected walnut, a deaminase encoded on a fungal gene island may enter cells and cause the clustered C-to-U changes (at least four per read) seen at CCC and CCU motifs in nuclear-encoded mRNA. Solid lines mark observations and dashed lines mark untested proposals. Gene and motif positions are illustrative. (b) In fruit mRNA of two walnut lines, the C-to-U rate at the middle C of CCC and CCU motifs rises from 0.1% to 5–6% (bracket, range) by 72 hours of infection. The control G-to-A rate, which measures background changes at the reverse-complement motifs, stays near 0.1%. (c) Among infections by the *C. gloeosporioides* species complex, host mRNA has clusters at these motifs (at least fourfold over control, one-third or more of changes at the motif) in 15 of 16 studies (94%) with island transcripts but in none of 22 control studies with no reads within 5 kb of the deaminase gene.
 
-### Bulk RNA-seq of walnut fruit shows that the plant’s nuclear-encoded mRNA acquires clustered C-to-U changes during *Colletotrichum* infection.
+### Block `ev-walnut`: Bulk RNA-seq of walnut fruit shows that the plant’s nuclear-encoded mRNA acquires clustered C-to-U changes during *Colletotrichum* infection.
 
 A published time course of gene expression in infected fruit from two walnut lines [6] was reanalyzed for C-to-U changes. At the start, only 22 reads from spliced read pairs in one line and 9 in the other contained a cluster of four or more changes. By 72 hours, these counts had risen to about 42,000 and 32,000 reads (Fig. 2a). The changes favored the middle C of CCY motifs (CCC or CCU). At these sites in coding sequence, the C-to-U rate rose from 0.1% to 5–6% over the same period, whereas the control G-to-A rate stayed near 0.1% (Fig. 2b). This bias toward one type of change contrasts with the many types of RNA–DNA difference reported in *Fusarium*-infected wheat [7]. Rather than being spread evenly, the walnut changes at 72 hours were concentrated in about a tenth of mRNA molecules, where they affected 41–57% of CCY sites. In a separate analysis, RNA segments with every CCY site changed were found in infected fruit but not in uninoculated fruit tissue distant from the infection. Even within the infected samples, the C-to-U rate did not rise in plastid or fungal RNA (Fig. 2b). This selectivity argues against general chemical damage or a library artifact.
 
@@ -29,7 +43,7 @@ Walnut nuclear-encoded mRNA acquires clustered C-to-U changes during *Colletotri
 - **Method** After alignment with minimap2 (spliced short-read mode), 6 nucleotides were trimmed from both ends of each read. An alignment was retained if it spanned at least 70 nucleotides and had no more than one indel and three mismatches, not counting C-to-T or G-to-A. Organellar sequences were separated by alignment, and the minimum mapping quality for nuclear sequences was 20. C-to-U changes on the mRNA strand were counted with a custom program, and G-to-A changes at purine-G-G motifs (the reverse complement of CCY) served as the control. Separate analyses counted RNA segments with every CCY site changed and aligned C-to-T-converted reads to converted references.
 - **Outputs** Number of reads with four or more C-to-U changes per run, C-to-U rate per covered CCY site, and number of fully changed segments.
 
-### Strand and splicing patterns in host RNA-seq place the C-to-U changes in RNA rather than DNA and argue against an artifact of sample preparation.
+### Block `ev-state`: Strand and splicing patterns in host RNA-seq place the C-to-U changes in RNA rather than DNA and argue against an artifact of sample preparation.
 
 To distinguish changes in RNA from mutations in DNA, host reads were separated by strand and by splicing state. C-to-T mutations in a gene would appear as G-to-A changes in antisense transcripts, yet these transcripts had C-to-U changes on their own strand. Clustered changes were also far more common in spliced than in unspliced reads, and both patterns indicate that the changes arise after transcription. An apparent link to nonsense-mediated decay (NMD), by which living cells remove mRNAs with premature stop codons, further suggests that the changes precede RNA extraction, because any later changes should not favor NMD targets. In walnut at 72 hours, splice variants with premature stops were enriched 2.1- to 3.6-fold among changed molecules, whereas variants with normal stops were not. The changed molecules thus appear to come from particular cells in which NMD had slowed, through cell death or an immune response. Conversely, where NMD is still active, it should remove mRNAs in which the changes themselves create a stop codon. Such stops were depleted in two other *Colletotrichum* hosts, lupin (in mRNAs with few changes) and *C. nymphaeae*-infected strawberry [8], suggesting that the affected cells in those samples were alive.
 
@@ -40,7 +54,7 @@ To distinguish changes in RNA from mutations in DNA, host reads were separated b
 - **Method** C-to-U changes were counted separately for sense and antisense transcripts and for spliced and unspliced reads. A custom program tested whether splice variants with premature stops were enriched among changed molecules (sequenced fragments with clustered changes), and variants with normal stops served as the control. Newly created stop codons were tested for depletion, a prediction specified in advance.
 - **Outputs** Strand, splicing state, and stop-codon profile of the changed molecules in each dataset.
 
-### Public RNA-seq studies of the *C. gloeosporioides* species complex link the host changes to expression of a fungal gene island that encodes a deaminase.
+### Block `ev-island`: Public RNA-seq studies of the *C. gloeosporioides* species complex link the host changes to expression of a fungal gene island that encodes a deaminase.
 
 The walnut pathogen expressed a secreted YwqJ-like deaminase whose mRNA was about as abundant as fungal *GAPDH* mRNA. The deaminase gene lies on an accessory island and, in one strain, falls within known effector gene clusters [9]. Because only some strains carry this island, infection studies of the *C. gloeosporioides* complex were grouped by island presence, as inferred from RNA reads. Host mRNA had clustered C-to-U changes at CCY motifs in 15 of 16 studies with island reads but in none of 22 without (Fig. 3a). Fungal load does not explain this split, because changes appeared in some infections with only 0.1–0.4% fungal reads but not in others with 12–48%. The association also held within one strawberry study, the only comparison matched for infection stage. There, two island-carrying *C. fructicola* strains gave changes in 11 of 12 samples, whereas a noncarrier gave at most a trace. Because that noncarrier is nonpathogenic, the difference could reflect disease rather than the island. In a blind test on mango, grape, and papaya, however, changes stayed at background levels with eight pathogenic noncarriers. Each yielded 16–110 host molecules with clustered changes, versus 47,924 for a carrier in another mango study (Fig. 3b). This contrast argues against disease alone as the cause. In walnut leaves, another fungus, *Ophiognomonia*, gave no changed RNA segments (0 of 271,223, compared with 769 of 303,907 with *Colletotrichum* in one line).
 
@@ -55,7 +69,7 @@ Clustered C-to-U changes in host mRNA (positions illustrative) are associated wi
 - **Method** A cluster was defined as at least four C-to-U changes in one host read for the main comparison, in which a study was scored as marked only when assembled transcripts with clusters holding two or more motif changes outnumbered the control at least fourfold and a third or more of clustered changes fell at the motif, and as at least two changes at CCY motifs for the strawberry study, the blind test and walnut leaves. G-to-A changes were the control, and island expression was determined from RNA reads. The grouping of studies by island reads was exploratory, whereas the genotype-based predictions of the blind test and the maximum of five other gene families were specified in advance.
 - **Outputs** Presence or absence of clustered changes in each study and sample, and number of host molecules with clustered changes per fungal strain.
 
-### Fungal genomes paired with host RNA-seq further show that the sequence motif of the changes varies with the clade of deaminase that the fungus carries.
+### Block `ev-clades`: Fungal genomes paired with host RNA-seq further show that the sequence motif of the changes varies with the clade of deaminase that the fungus carries.
 
 Clustered C-to-U changes also appeared in plants infected by the *C. acutatum* species complex, which lacks the deaminase-encoding island, so the link to the island holds only within the *C. gloeosporioides* complex. However, a search of 348 *Colletotrichum* genomes showed that YwqJ-like deaminases are more widespread than the island and form several clades. Genes of the first clade, which includes the island’s deaminase, were intact in 22 of 66 genomes from three species of the *C. gloeosporioides* complex. A second clade was present as a single-copy gene in 127 genomes (Fig. 4), mostly from the *C. acutatum* complex. The changes in host mRNA occurred at CCY when the fungus carried a first-clade deaminase (in walnut, mango, and strawberry), but at a loosely defined ACA motif when it carried a second-clade one (in lupin, blueberry, and pepper; Fig. 4). A third clade was associated with a faint UCA motif in bean. If host lineage determined the motif, lupin should resemble walnut (a fellow rosid) more than blueberry (an asterid). Yet with a second-clade fungus, lupin showed the same motif as blueberry (Fig. 4). The motif thus appears to follow the fungus rather than the host lineage, as expected if a fungal enzyme makes the changes.
 
@@ -70,12 +84,14 @@ The motif of C-to-U changes in host mRNA appears to follow the clade of YwqJ-lik
 - **Method** DIAMOND blastx (very sensitive mode, E ≤ 1e−8) was run on each deaminase match together with 900 bp of sequence on either side. Deaminase genes were grouped into clades by percent identity, and each motif was taken from the nucleotides flanking changed cytidines in the host. For the 14 studies, predictions from fungal genotype were specified in advance, and changes at any motif were counted.
 - **Outputs** Number of genomes in each species that carry each deaminase clade, and the motif at which changes occurred in each host–fungus pair.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a deaminase secreted by some Colletotrichum fungi edits the mRNA of host plants…*
 
 1. **Does the deaminase spread ahead of the fungus, weakening neighboring cells before they are invaded?** An infection’s outcome may be decided just beyond its edge, where a pathogen’s influence is hard to see. Two blast fungus proteins move into uninvaded rice cells [11], and a smut fungus enzyme can spread between maize cells, altering their metabolism [12]. The deaminase would leave a record wherever it spreads, and walnut edits are concentrated in about a tenth of mRNA molecules, apparently from particular cells. Where those cells lie, and what they express, might show whether defenses falter before hyphae arrive.
 2. **Does editing of proline codons overload host cells with full-length but misfolded proteins?** By rewriting rather than destroying mRNA, a pathogen could turn protein synthesis against its host. In heavily edited walnut mRNAs, about half the CCC and CCU motifs become CUC and CUU, which, if translated, would replace many prolines without creating stop codons. In yeast, low-level mistranslation can activate the unfolded protein response [13], a sign of endoplasmic reticulum stress, and such stress can kill *Arabidopsis* cells [14]. An answer could show whether host cells suffer more from losing normal proteins or from accumulating faulty ones.
+
+### Block `refs`
 
 1. Wang et al. 2021, Forestry Research. “A study of RNA-editing in *Populus trichocarpa* nuclei revealed acquisition of RNA-editing on the endosymbiont-derived genes, and a preference for intracellular remodeling genes in adaptation to endosymbiosis.” Poplar xylem RNA-seq yielded 24,653 putative nuclear RNA-editing sites in 8,603 transcripts, mostly synonymous in coding regions, with candidate host PPR and adenosine-deaminase editing machinery identified. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11524294/)
 2. Meng et al. 2010, BMC Genomics. “RNA editing of nuclear transcripts in *Arabidopsis thaliana*.” A transcriptome-wide computational search of public MPSS and PARE data predicted diverse one-base editing in 355 nuclear protein-coding transcripts and 36 pre-miRNAs of *Arabidopsis thaliana*. [Link](https://doi.org/10.1186/1471-2164-11-s4-s12)
@@ -92,7 +108,7 @@ The motif of C-to-U changes in host mRNA appears to follow the clade of YwqJ-lik
 13. Paredes et al. 2012, BMC Biology. “Low level genome mistranslations deregulate the transcriptome and translatome and generate proteotoxic stress in yeast.” Low-level codon misreading engineered in yeast barely affected growth rate but activated the unfolded protein response and reduced protein synthesis. [Link](https://doi.org/10.1186/1741-7007-10-55)
 14. Ge et al. 2016, Cell Death & Differentiation. “Inhibition of cathepsin B by caspase-3 inhibitors blocks programmed cell death in Arabidopsis.” In *Arabidopsis*, endoplasmic reticulum stress induced programmed cell death, which was strongly reduced in cathepsin B triple mutants. [Link](https://doi.org/10.1038/cdd.2016.34)
 
-### Walnut infection RNA-seq
+### Block `dat1`: Walnut infection RNA-seq
 
 RNA-seq of *Colletotrichum*-infected walnut fruit, two lines, infection time course
 
@@ -106,7 +122,7 @@ RNA-seq of *Colletotrichum*-infected walnut fruit, two lines, infection time cou
 - [SRR28799033](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28799033)
 - [SRR28799034](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28799034)
 
-### Other infection RNA-seq runs
+### Block `dat2`: Other infection RNA-seq runs
 
 Further public RNA-seq runs counted for clustered C-to-U changes (a subset; named studies also include PRJNA476648, PRJNA872313, PRJNA952825, PRJNA692338, PRJNA776681, PRJNA747857, PRJNA1074080, and PRJNA1169352)
 
@@ -122,7 +138,7 @@ Further public RNA-seq runs counted for clustered C-to-U changes (a subset; name
 - [SRR32273170](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32273170)
 - [SRR32273172](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32273172)
 
-### Colletotrichum genome assemblies
+### Block `dat3`: Colletotrichum genome assemblies
 
 Public *Colletotrichum* assemblies scanned for YwqJ-like deaminase clades and island neighbors (33 of 348 listed)
 
@@ -160,10 +176,10 @@ Public *Colletotrichum* assemblies scanned for YwqJ-like deaminase clades and is
 - [GCA_002814275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002814275.1/)
 - [GCA_002887685.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002887685.1/)
 
-### Pfam domain profiles
+### Block `dat4`: Pfam domain profiles
 
 NUDIX, Enterotoxin_a, and Scabin-like profiles used to scan island neighborhoods
 
-### Swiss-Prot
+### Block `dat5`: Swiss-Prot
 
 Reviewed protein database used to check deaminase homologs

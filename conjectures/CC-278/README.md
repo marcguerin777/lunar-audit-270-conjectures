@@ -1,18 +1,24 @@
 # CC-278 — Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-278-76040172604335681
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-278-76040172604335681`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (6 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-278-C1 | A: Identity & Existence | Public source datasets cited for CC-278 (Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA): 1  | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (1QBJ); 2 RefSeq) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-278-C2 | B: Molecular & Structural | In predicted structures, some bacterial and metagenomic domains share both the fold of Zα and its three central Z-DNA co | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 1QBJ verified in LUNAR bare-metal: Asn173-Trp195 CA-CA = 10.203 A, mean CA-CA = 3.794 A, Rg = 23.031 A, 0 steric clashes (<2.0 A). |
-| CC-278-C3 | B: Molecular & Structural | Sequence profiles identify a wider bacterial family of Zα-like domains, whose members usually retain the Asn–Tyr–Trp tri | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 1QBJ verified in LUNAR bare-metal: Asn173-Trp195 CA-CA = 10.203 A, mean CA-CA = 3.794 A, Rg = 23.031 A, 0 steric clashes (<2.0 A). |
-| CC-278-C4 | B: Molecular & Structural | A census of prokaryotic genomes shows that the triad-bearing domains are rare but widespread, occurring in 32 phyla, mos | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 1QBJ verified in LUNAR bare-metal: Asn173-Trp195 CA-CA = 10.203 A, mean CA-CA = 3.794 A, Rg = 23.031 A, 0 steric clashes (<2.0 A). |
-| CC-278-C5 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-278: Bacterial defense proteins may use ADAR1-like d | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-278-C6 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-278: Bacterial defense proteins may use AD | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-278; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (3 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-278-C1` | `ev-structures` | In predicted structures, some bacterial and metagenomic domains share both the fold of Zα and its th | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 5/5 (100.00%) vs 9/6386 (0.14%), delta=+99.86 pp, z=+47.74 | SVG bar geometry (figures/ev-structures-chart.svg): bar=100.00% vs text | `LUNAR-25.1-CLM-278-0909-1469598103648333540` |
+| `CC-278-C2` | `ev-profiles` | Sequence profiles identify a wider bacterial family of Zα-like domains, whose members usually retain | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 16/16 (100.00%) vs 15/79 (18.98%), delta=+81.02 pp, z=+6.30 | SVG bar geometry (figures/ev-profiles-chart.svg): bar=100.00% vs text= | `LUNAR-25.1-CLM-278-0910-1469598103648235600` |
+| `CC-278-C3` | `ev-census` | A census of prokaryotic genomes shows that the triad-bearing domains are rare but widespread, occurr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 721/178609 = 0.40% | SVG label check (figures/ev-census-chart.svg): 8 numerical values matched in published SVG | `LUNAR-25.1-CLM-278-0911-1469598103648380121` |

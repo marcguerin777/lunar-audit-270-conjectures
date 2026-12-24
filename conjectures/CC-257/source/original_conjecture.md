@@ -1,20 +1,34 @@
-# CC-257: Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers
+# Original Conjecture CC-257 — Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers
 
-- Official URL: https://conjectures.claude.com/genome-gazing/257
-- Catalog version: 3 (2026-12-17T16:56:39Z)
-- Official content_sha256: e2668f3a0c4732fc2960f79d5c168c98b6397f931e02f61f918b5ebe774419c2
+- **Official URL**: https://conjectures.claude.com/c/257
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:56:39Z
+- **Content SHA-256**: `e2668f3a0c4732fc2960f79d5c168c98b6397f931e02f61f918b5ebe774419c2`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 37239 bytes | SHA-256 `0ae65705b7f33fdfa0176bfd42c524dd2e466f913fa82c2d4d2a894cfbb8f721` | https://conjectures.claude.com/data/c/257/v3/files/0ae65705b7f33fdfa0176bfd42c524dd2e466f913fa82c2d4d2a894cfbb8f721-37239/share.png
+- `figures/ev-rna-chart.svg` | HTTP 200 | 45641 bytes | SHA-256 `260167ee5b7bbb8d1d9f0087bc1b39e01223a598455f852d2c0302ce9da3740b` | https://conjectures.claude.com/data/c/257/v3/files/260167ee5b7bbb8d1d9f0087bc1b39e01223a598455f852d2c0302ce9da3740b-45641/figures/ev-rna-chart.svg
+- `figures/ev-trna-chart.svg` | HTTP 200 | 31591 bytes | SHA-256 `460ff89298c05c29af84320c61bf026a46eb2538958f06b643df3a1c7a2075ef` | https://conjectures.claude.com/data/c/257/v3/files/460ff89298c05c29af84320c61bf026a46eb2538958f06b643df3a1c7a2075ef-31591/figures/ev-trna-chart.svg
+- `figures/ev-match-chart.svg` | HTTP 200 | 38041 bytes | SHA-256 `4e7647a507acf9cf862288d69044989ba123ff4815db262400d8d1d54dbbce66` | https://conjectures.claude.com/data/c/257/v3/files/4e7647a507acf9cf862288d69044989ba123ff4815db262400d8d1d54dbbce66-38041/figures/ev-match-chart.svg
+- `figure.svg` | HTTP 200 | 45766 bytes | SHA-256 `675a7c292ce2f1e2bdc69db85504329bb1352cf4454a2d624969ffb3a683dafe` | https://conjectures.claude.com/data/c/257/v3/files/675a7c292ce2f1e2bdc69db85504329bb1352cf4454a2d624969ffb3a683dafe-45766/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Retroviruses and related retrotransposons need a primer to copy their RNA into DNA. Most use a host tRNA, although some prime themselves with the first bases of their transcript. The BEL/Pao retrotransposons of animals are thought to use a tRNA. If the conjecture is correct, many would instead prime themselves, usually with a sequence that spans two exons. Splicing, best known for assembling mRNAs, could thus also build a primer from a retrotransposon’s own RNA.
 
+### Block `sum`
+
 BEL/Pao elements are widespread in animals [1][2], and their primer-binding site (PBS) is thought to pair with a tRNA [3][4], such as tRNA-Tyr in the silkworm element Pao [5]. However, some mosquito elements reportedly lack this site, perhaps because they replicate by another mode or use truncated tRNAs [6]. In one frog element, the site is complementary to the adjacent long terminal repeat (LTR) [7]. A similar pairing enables self-priming in Tf1 [8], a yeast retrotransposon with vertebrate relatives [9]. Genome assemblies from corals to frogs now reveal thousands of BEL/Pao copies in which splicing out a predicted LTR intron would create a junction exactly complementary to the PBS (Fig. 1a). When consensus splice sites are required, 10.9% of BEL/Pao PBSs in 258 animal genomes have this match, compared with 0.017% of control sites inside the elements (Fig. 1b). Where tested, most predicted junctions appear in RNA, and the matching PBSs almost never pair fully with a nuclear tRNA’s 3′ end. Many BEL/Pao elements may thus prime reverse transcription with their own RNA rather than a host tRNA, through pairing that usually spans a splice junction.
+
+### Block `fig`
 
 ![A drawing contrasts a host tRNA priming new DNA at a retrotransposon's primer-binding site with a spliced BEL/Pao RNA that is proposed to fold back, be cut and act as its own primer, and bars show that 10.9% of BEL/Pao primer-binding sites match such a junction, against 0.017% of internal control sites and 1 of 5,952 Ty3/mdg4 and Ty1/copia sites, and that 0 of 2,834 junction-matched sites pair fully with a tRNA, against 4,404 of 5,691 tRNA-type sites.](figure.svg)
 
 Many BEL/Pao retrotransposons may prime their own reverse transcription. (a) In most long terminal repeat (LTR) retrotransposons, a host tRNA pairs with the primer-binding site (PBS, yellow) to prime reverse transcription. In many BEL/Pao elements, from corals to frogs, splicing out an LTR intron would create an 11-nucleotide junction sequence exactly complementary to the PBS. The RNA could then fold back and be cut to form the primer. Dashed lines mark predicted or proposed features. (b) In 258 animal genomes, 5,585 of 51,101 BEL/Pao PBSs (10.9%) are junction-matched, meaning complementary to a junction predicted from consensus splice sites in their own LTR, compared with 0.017% of internal control sites from the same elements and 1 of 5,952 Ty3/mdg4 and Ty1/copia retrotransposon PBSs. (c) Nuclear tRNA 3′ ends pair fully (at least 11 nucleotides) with 4,404 of 5,691 tRNA-type PBSs, the positive control defined by TGG within 6 nucleotides of the LTR, but with none of 2,834 junction-matched PBSs (1 of 5,281 in a separate analysis).
 
-### Genome assemblies from corals to frogs contain thousands of BEL/Pao copies whose PBS is exactly complementary to a predicted splice junction in their own LTR.
+### Block `ev-match`: Genome assemblies from corals to frogs contain thousands of BEL/Pao copies whose PBS is exactly complementary to a predicted splice junction in their own LTR.
 
 In a survey of 258 animal genomes, 10.9% of BEL/Pao PBSs exactly matched a junction predicted from consensus splice sites in the adjacent LTR, compared with 0.017% of internal control sites (Fig. 2). This enrichment of about 640-fold fell to 27-fold when any GT–AG intron was allowed. In Ty3/mdg4 and Ty1/copia retrotransposons, by contrast, only 1 of 5,952 PBSs matched a consensus junction (Fig. 1b). Reversed controls, the BEL/Pao PBSs read backward, also rarely matched (34 of 51,101). About a quarter of all BEL/Pao PBS–LTR pairings involved an uninterrupted stretch of the LTR instead of a junction. Both kinds of pairing recurred in 248 genomes of other species, where 5,179 of 68,628 PBSs matched a consensus junction, 513 times the rate at internal control sites (Fig. 2). Finally, self-priming should leave mutations where the pairing ends. The RNA would be cut there, forcing the first DNA strand to switch templates, and errors made at this switch would then enter both LTRs of the new copy. This prediction was tested in 699 element families from 223 further, mostly invertebrate genera. In 34 of these families, the two LTRs shared a new substitution at the last paired nucleotide, compared with 9.2 expected by chance (*P* = 3 × 10⁻¹⁰). This excess supports self-priming but not a role for splicing, because the excess was larger in families that pair without splicing.
 
@@ -29,7 +43,7 @@ Thousands of BEL/Pao primer-binding sites (PBSs) are exactly complementary to a 
 - **Method** Elements were found with jackhmmer, and LTR boundaries were set from flank alignments and target-site duplications. The PBS, taken as 11 nucleotides starting 0–2 nucleotides after the 5′ LTR, was tested against each junction with a custom program. A consensus junction joined a consensus-like GT donor to an AG acceptor preceded by a sequence of at least 60% pyrimidines. Controls included up to 40 internal sites per element and the reversed sequence of each PBS. Shared substitutions were counted in copies 99% identical to their nearest relative. This secondary measure, one of three measures tested, was chosen using 125 other genomes. The looser (GT–AG) rule and the tests of intronless copies, compensatory changes, and first-exon conservation were specified in advance, as were the main measure of substitutions and the thresholds for the further genomes.
 - **Outputs** Junction matches were tallied by copy, family, and genome, and shared substitutions at the last paired nucleotide were tallied by family.
 
-### Nuclear tRNA sequences show that the 3′ end of a tRNA, the conventional primer, is almost never fully complementary to the junction-matched PBSs tested.
+### Block `ev-trna`: Nuclear tRNA sequences show that the 3′ end of a tRNA, the conventional primer, is almost never fully complementary to the junction-matched PBSs tested.
 
 The PBSs of about half of the junction-matched copies were compared with 18,999 nuclear tRNAs. None of these PBSs paired with 11 or more nucleotides at the 3′ end of a tRNA, whereas most conventional, tRNA-type PBSs did (Figs. 1c, 3). A separate analysis of 5,281 junction-matched copies found only one whose PBS matched a tRNA (Fig. 3). Other parts of a tRNA could also serve as primers, given that most PBSs of fungal *Helenus* elements are complementary to the anticodon loops of spliced tRNAs [10]. However, junction-matched PBSs paired with internal tRNA positions or the ends of tRNA halves no more often than reversed controls did. A wider search of host RNAs likewise found no clear enrichment of matches to any class. Finally, a primer can leave a trace of its sequence in the DNA just past the PBS, as host tRNA did in 14 tRNA-type families. None of the 1,315 junction-matched families examined carried such a trace of a host RNA. Instead, 60 of these families, nearly all from invertebrates, carried a trace of their own spliced first exon, which is part of the proposed primer. Together, these results argue against priming by any of the host RNAs examined.
 
@@ -44,7 +58,7 @@ Nuclear tRNA 3′ ends almost never pair fully with the tested junction-matched 
 - **Method** Mature tRNA sequences were built by removing introns and adding CCA. Exact 11-nucleotide complements of each PBS were then sought at full or shortened 3′ ends, at internal positions, and at the ends of tRNA halves. Reversed controls were the same sequences, reversed but not complemented. In the wider search, distinct PBSs and their reversed controls were compared with each class of host RNA. Traces were read, without predicting their sequence, where the DNA departed from the element’s sequence just past the pairing. The threshold for host RNA classes and the test of trace length were specified in advance.
 - **Outputs** Each copy was scored by its longest contiguous pairing with a tRNA, and the fraction reaching 11 nucleotides was calculated for each PBS type.
 
-### RNA-seq data from zebrafish, *Xenopus*, and bivalves contain most of the predicted splice junctions, which form mainly in the 5′ LTR.
+### Block `ev-rna`: RNA-seq data from zebrafish, *Xenopus*, and bivalves contain most of the predicted splice junctions, which form mainly in the 5′ LTR.
 
 Public sequencing runs contained 279 of 302 predicted junctions, compared with 27 of 110 control junctions with similar splice-site scores (Fig. 4a) (25 of the 27 were in *Aedes* mosquito families). Because genomic copies that lack the intron can mimic splicing, RNA was compared with DNA in 14 species. Although 214 of the 302 junctions did appear in DNA, 166 of the 302 gave at least tenfold more signal in RNA. In zebrafish RNA, 96.5% of long reads across the 5′ LTR were spliced, compared with 0.4% of those across the 3′ LTR (Fig. 4b), and this asymmetry recurred in *Xenopus tropicalis* and green mussel. Splicing of leader sequence was previously proposed to allow translation in nematode BEL-like elements, without a link to priming [2]. In the cycle proposed here, the unspliced 3′ LTR passes the intron to new copies, whereas the spliced 5′ LTR supplies the primer. To form this primer, the RNA would be cut where the pairing ends, as in yeast Tf1, whose reverse transcriptase makes this cut [11][12], and DNA synthesis would start from the cut. The resulting RNA and DNA ends were sought in Ninja, a *Drosophila* element whose PBS pairs better with a splice junction than with its reported tRNA. An earlier study of this element found an 81-bp deletion, longer than the intron predicted here, in both LTRs of three defective clones and suggested ectopic splicing [13]. In *D. simulans*, uncapped Ninja RNAs began at the expected cut (46 reads from at least seven molecules). Unintegrated Ninja DNA likewise began where the pairing ends (half of about 330 sequences from two-LTR circles), as self-priming predicts.
 
@@ -59,7 +73,7 @@ Most predicted BEL/Pao splice junctions appear in RNA and form mainly in the 5�
 - **Method** Contigs were searched for k-mers spanning each family’s junction. A custom program scored each read as spliced or unspliced from the sequence preceding the second exon and assigned it to the 5′ or 3′ LTR by the flanking element sequence. The predicted RNase H cut was sought in zebrafish poly(A) RNA, in short-read fragment ends, and in *Nematostella* RNA ends. Uncapped Ninja RNA ends were read from four template-switch 5′-end libraries of testes from one study, and DNA ends were read from the junctions of two-LTR circles in two studies. A fivefold threshold for fragment ends was specified in advance, and the Ninja analysis was exploratory.
 - **Outputs** Each junction was scored as present or absent by family and species. Spliced and unspliced reads were counted for each LTR, and the start of each long read was recorded.
 
-### Reverse transcriptase trees group most junction-matched families on a single branch of the BEL/Pao phylogeny.
+### Block `ev-branch`: Reverse transcriptase trees group most junction-matched families on a single branch of the BEL/Pao phylogeny.
 
 To test whether junction-matched elements are related to one another, BEL/Pao families were placed on trees of their reverse transcriptases. In one tree, 84% of the 1,150 junction-matched families lay on a single branch (support 1.0), although they made up only 46% of the families on that branch. Two neighbor-joining trees likewise set most junction-matched families apart from those with a tRNA-type PBS. In the smaller of these trees, 41 of the 58 junction-matched families fell in a clade that lacked tRNA-type families and brought together elements from oyster, zebrafish, frog and, in one case, coral. The trees therefore suggest that the match occurs mainly in one group of related elements, found in hosts as distant as corals and frogs.
 
@@ -70,12 +84,14 @@ To test whether junction-matched elements are related to one another, BEL/Pao fa
 - **Method** The first tree was unrooted and had SH-like local support values. The neighbor-joining trees were built without bootstrapping, and the smaller was midpoint-rooted. In the larger, a family was counted as junction-matched if any copy matched under a looser search than that of the survey. The choice of bipartitions was exploratory, whereas the threshold for recently inserted copies was specified in advance.
 - **Outputs** Families were counted by PBS type on each side of each bipartition. The trees also gave the hosts of the main clade, the position of Ninja, and the share of recently inserted copies with the pairing.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If many BEL/Pao retrotransposons prime reverse transcription with their own RNA…*
 
 1. **Do BEL/Pao primers rewrite their own binding sites, keeping the two matched as they evolve?** Sequences that must stay paired usually need two mutations to change, but a self-priming element might need only one. The fission yeast retrotransposon Tf1 tolerates a mutated self-primer only if its binding site changes to match [8]. In elements that, unlike Tf1, prime despite a mismatch, reverse transcription could supply that change, since HIV can copy its binding site from its tRNA primer [14] and occasionally appears to use a mismatched tRNA [15]. Such copying, which seems to have left traces in some BEL/Pao families, could explain how spliced primers diversify without losing their match.
 2. **Do tRNA fragments restrain tRNA-primed BEL/Pao elements but spare their self-priming relatives?** By borrowing a host molecule, a parasite gives the host a way to recognize the parasite. Fragments of tRNA inhibit some mouse endogenous retroviruses by targeting the primer-binding site [16], which appears caught between binding tRNA and evading tRNA fragments [17]. Self-priming elements should avoid this conflict because they need no tRNA match. In zebrafish, where some BEL/Pao binding sites match a tRNA and others match a splice junction, unequal sensitivity to these fragments could point to host defense as a reason why self-priming evolved.
+
+### Block `refs`
 
 1. de la Chaux & Wagner 2011, BMC Evolutionary Biology. “BEL/Pao retrotransposons in metazoan genomes.” A survey of 62 metazoan genomes found 7,861 BEL/Pao elements in 53, forming over 1,725 families in seven superfamilies, including new Dan and Flow, with none in mammals. [Link](https://doi.org/10.1186/1471-2148-11-154)
 2. Frame et al. 2001, Gene. “New BEL-like LTR-retrotransposons in Fugu rubripes, Caenorhabditis elegans, and Drosophila melanogaster.” The study described new BEL-like LTR retrotransposons identified in the pufferfish *Fugu rubripes*, the nematode *Caenorhabditis elegans*, and the fruit fly *Drosophila melanogaster*. [Link](https://doi.org/10.1016/s0378-1119%2800%2900567-9)
@@ -95,14 +111,14 @@ To test whether junction-matched elements are related to one another, BEL/Pao fa
 16. Schorn et al. 2017, Cell. “LTR-Retrotransposon Control by tRNA-Derived Small RNAs.” Fragments from tRNA 3′ ends targeted the primer-binding site and strongly inhibited the two most active mouse endogenous retrovirus families in retrotransposition assays. [Link](https://doi.org/10.1016/j.cell.2017.06.013)
 17. Cullen and Schorn 2020, Viruses. “Endogenous Retroviruses Walk a Fine Line between Priming and Silencing.” A review described primer-binding site variation in two mouse endogenous retrovirus families as shaped by a conflict between tRNA priming and evading silencing by tRNA fragments. [Link](https://doi.org/10.3390/v12080792)
 
-### Survey genome assemblies
+### Block `dat1`: Survey genome assemblies
 
 NCBI assemblies of 258 animal genomes, from sponges to mammals, scanned for BEL/Pao copies
 
 - [GCA_004352715.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004352715.1/)
 - [GCF_963678635.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963678635.1/)
 
-### Family-level genome assemblies
+### Block `dat2`: Family-level genome assemblies
 
 32 animal assemblies of 31 species used for the family-level analysis
 
@@ -139,21 +155,21 @@ NCBI assemblies of 258 animal genomes, from sponges to mammals, scanned for BEL/
 - [GCF_038396675.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_038396675.1/)
 - [GCF_040954835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040954835.1/)
 
-### Zebrafish long reads
+### Block `dat3`: Zebrafish long reads
 
 PacBio Iso-Seq and full-length cDNA of *Danio rerio*, unfertilized egg to day 6
 
 - [PRJNA1028258](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1028258)
 - [PRJNA973729](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA973729)
 
-### Frog and oyster long reads
+### Block `dat4`: Frog and oyster long reads
 
 PromethION cDNA of *Xenopus tropicalis* and *Magallana gigas*
 
 - [PRJDB17814](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB17814)
 - [PRJNA968059](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA968059)
 
-### Green mussel, oyster, and other runs
+### Block `dat5`: Green mussel, oyster, and other runs
 
 Public runs of *Perna viridis*, *Magallana gigas*, and other sources, mostly short-read RNA-seq, including 13 miRNA-seq and 15 DNA or metagenome runs
 
@@ -320,6 +336,6 @@ Public runs of *Perna viridis*, *Magallana gigas*, and other sources, mostly sho
 - [SRR8475654](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475654)
 - [SRR8475655](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475655)
 
-### Logan contigs
+### Block `dat6`: Logan contigs
 
 Assembled contigs of public sequencing runs up to 2025, searched by 31-mers

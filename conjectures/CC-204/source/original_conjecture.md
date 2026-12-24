@@ -1,20 +1,34 @@
-# CC-204: Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA
+# Original Conjecture CC-204 — Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/204
-- Catalog version: 1 (2026-12-17T16:21:00Z)
-- Official content_sha256: 97f504063cd8feaada3b8c58c091f215801bdf91ce7efd5bbdccb9bb7970c2b9
+- **Official URL**: https://conjectures.claude.com/c/204
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:00Z
+- **Content SHA-256**: `97f504063cd8feaada3b8c58c091f215801bdf91ce7efd5bbdccb9bb7970c2b9`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 43344 bytes | SHA-256 `233a373b3132b938d4b9d459a9822529ed872eebe92192698e2f2d674e1a899f` | https://conjectures.claude.com/data/c/204/v1/files/233a373b3132b938d4b9d459a9822529ed872eebe92192698e2f2d674e1a899f-43344/share.png
+- `figures/ev-splices-chart.svg` | HTTP 200 | 41896 bytes | SHA-256 `2a0275ef08aee4caf9f6067d236a26c0f678f4aa638ba9815bb380fcb5b50c0c` | https://conjectures.claude.com/data/c/204/v1/files/2a0275ef08aee4caf9f6067d236a26c0f678f4aa638ba9815bb380fcb5b50c0c-41896/figures/ev-splices-chart.svg
+- `figure.svg` | HTTP 200 | 56428 bytes | SHA-256 `6bfa0af6b290ddd22f5aa39b02b6cc01278ce39b274fc85597022ddd7a6b05c4` | https://conjectures.claude.com/data/c/204/v1/files/6bfa0af6b290ddd22f5aa39b02b6cc01278ce39b274fc85597022ddd7a6b05c4-56428/figure.svg
+- `figures/ev-amanitin-chart.svg` | HTTP 200 | 33221 bytes | SHA-256 `cbe1da81aa79001b7db4a446fc8329013797e92fc05d4c727b3e46942ee3ec1d` | https://conjectures.claude.com/data/c/204/v1/files/cbe1da81aa79001b7db4a446fc8329013797e92fc05d4c727b3e46942ee3ec1d-33221/figures/ev-amanitin-chart.svg
+- `figures/ev-inserts-chart.svg` | HTTP 200 | 38578 bytes | SHA-256 `ecd4d38299155f87d1a801ba113c3d585a9015afbe5fdd17ae97d3e51a2aef13` | https://conjectures.claude.com/data/c/204/v1/files/ecd4d38299155f87d1a801ba113c3d585a9015afbe5fdd17ae97d3e51a2aef13-38578/figures/ev-inserts-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The bacterium *Wolbachia* lives inside the cells of flies and other animals. Pieces of its DNA sometimes become inserted in host chromosomes, and the host can transcribe these inherited inserts. If the conjecture is correct, fruit flies would also transcribe DNA that comes directly from the bacteria they carry, so they would make and splice RNA that their own genome does not encode. Such transcription could be the first step of gene transfer from bacteria to animals.
 
+### Block `sum`
+
 Inherited *Wolbachia* inserts can yield spliced transcripts [1], but in tobacco, where plastid DNA reaches somatic nuclei [2], a plastid-borne marker gene with a nuclear promoter can apparently be expressed without integrating [3]. Public RNA-seq data now reveal spliced RNA with *Wolbachia* sequence in some *Drosophila melanogaster* embryos. Where reads skipped part of the bacterial sequence, 270 of 277 gaps began with GT and ended with AG, as fly introns do. Embryos also contained antisense *Wolbachia* RNA, which in one stock nearly disappeared when the fly’s RNA polymerase II was inhibited with α-amanitin (5 sequenced fragments, compared with 325 in water-injected controls). Yet DNA reads from several stocks did not reveal any high-frequency insert from which the fly could make these RNAs. In comparisons between fly lines, spliced RNA was instead found only in infected flies, and its sequence matched the infecting strain. Flies may thus transcribe DNA from their living or lysed *Wolbachia* and splice the resulting RNA (Fig. 1a).
+
+### Block `fig`
 
 ![Two fly cells compare an inherited Wolbachia insert, which is transcribed and spliced, with a dashed route from the DNA of resident Wolbachia through fly Pol II to the observed spliced RNA, above bars that show 270 of 277 RNA gaps with GT..AG ends against 3.9 by chance, and antisense fragments falling from 325 to 5 when fly Pol II is inhibited.](figure.svg)
 
 Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the RNA. (a) Inherited *Wolbachia* inserts in *Drosophila ananassae* chromosomes can yield spliced RNA. In infected *D. melanogaster*, spliced RNA was seen in some embryos and no high-frequency insert was found; fly RNA polymerase II (Pol II, yellow) may instead transcribe DNA that comes directly from living or lysed bacteria, although rare inserts remain possible. Solid outlines mark observations, and dashed outlines mark proposed steps. (b) In embryos of one stock, 270 of 277 gaps (stretches of *Wolbachia* sequence skipped by RNA reads) had the GT..AG ends of fly introns, compared with 3.9 expected by chance. (c) Bars count *Wolbachia* RNA fragments in embryos of one stock injected with water (control) or the Pol II inhibitor α-amanitin, summed over three libraries per treatment. Antisense fragments, which run opposite to bacterial genes and are an imperfect marker of fly transcription, fell from 325 to 5 with α-amanitin, whereas sense fragments, which include bacterial mRNA, fell from 409 to 126.
 
-### Bulk RNA-seq reveals host-like splice junctions in *Wolbachia* RNA from fly embryos, and also in symbiont RNA from some carpenter ant samples and a filarial worm.
+### Block `ev-splices`: Bulk RNA-seq reveals host-like splice junctions in *Wolbachia* RNA from fly embryos, and also in symbiont RNA from some carpenter ant samples and a filarial worm.
 
 Reads from *Drosophila melanogaster* embryos were aligned to the *Wolbachia* chromosome, so that any removed intron would appear as a gap. Although the alignment did not require a splice motif, 270 of 277 gaps in three libraries of one stock had the GT..AG ends of spliceosomal introns, compared with 3.9 expected by chance (Figs. 1b, 2). These libraries (PRJNA434761) are deposited as unfertilized eggs but contain zygotic and muscle mRNAs, so they include developing embryos. Such spliced reads accompanied infection, appearing in 10 of 13 infected wild-derived lines but in none of 7 uninfected lines. In the ten positive lines, the splice junctions were present in RNA but not in DNA. The GT..AG signature extended to several other host–symbiont pairs. In three fly libraries, it marked nearly all gaps in reads from a second symbiont, *Spiroplasma*. The signature also appeared in reads from the carpenter ant symbiont *Blochmannia*, mainly in one laboratory’s dissected embryonic tissue of *Camponotus floridanus* (Fig. 2) and in one egg library of *C. vicinus*. The filarial worm *Brugia malayi*, another *Wolbachia* host, required an extra precaution because its chromosomes carry inserts of the bacterium’s DNA [4]. After sequences matching worm genome assemblies were excluded, *Wolbachia*-enriched libraries still had GT..AG gaps at 926 sites, compared with 4 sites with control ends (CA..TC) that spliceosomes do not use (Fig. 2). Because bacteria lack spliceosomes, the GT..AG gaps point to splicing by the hosts.
 
@@ -29,7 +43,7 @@ Bacterial symbiont RNA from some samples of three hosts has host-like splice jun
 - **Method** To find gaps, a custom program placed the first and last 20 nucleotides of each read on the symbiont genome and recorded reads that skipped 20–10,000 nucleotides. The GT..AG counts for *D. melanogaster* and both ants came from other programs, independent of this one. In the worm, ambiguous junctions were assigned to GT..AG or CA..TC where possible, and sites were discarded when a 24-mer within 60 nucleotides of either end also occurred in a worm assembly. Random gaps, CA..TC ends, the opposite strand, mitochondrial RNA, and DNA reads served as controls. DNA reads from another project were used to type the wild-derived lines for infection, and one ambiguous line was counted as uninfected, as a published survey typed it (https://doi.org/10.1371/journal.pgen.1003129). The cutoffs and the ant replication test were specified in advance.
 - **Outputs** The position, terminal bases, strand, and read count of each gap, and the numbers of spliced and unspliced symbiont reads in each library.
 
-### Bulk RNA-seq of injected embryos from one fly stock shows that antisense *Wolbachia* RNA nearly disappears when the fly’s RNA polymerase II is inhibited.
+### Block `ev-amanitin`: Bulk RNA-seq of injected embryos from one fly stock shows that antisense *Wolbachia* RNA nearly disappears when the fly’s RNA polymerase II is inhibited.
 
 Published reads from *D. melanogaster* embryos injected with water or with the polymerase II inhibitor α-amanitin [5] were reanalyzed to test whether the fly makes *Wolbachia* RNA. *Wolbachia* does make antisense RNA: two abundant transcripts overlap the capsid genes of its WO prophages in wMel-infected flies [6], and two strains in mosquito cells have antisense start sites in about 10% and 40% of their genes [7]. In these data, however, the bacterium’s own antisense RNA was a small share (after α-amanitin, about 4% of the remaining fragments on genes), so sequenced fragments antisense to *Wolbachia* genes served as an imperfect marker of host transcription. These fragments numbered 325 after water but only 5 after α-amanitin (Figs. 1c, 3), which also nearly eliminated the transcripts of four zygotic fly genes. Sense *Wolbachia* fragments, which include the bacterium’s mRNA, declined less steeply, from 409 to 126 (Figs. 1c, 3). Spliced *Wolbachia* reads fell from 21 to 0, in step with the antisense fragments, so their loss is not independent evidence. The drug had not simply removed the bacteria, because *Wolbachia* DNA was not lower in treated embryos. These results suggest that, in injected embryos of this stock, the fly’s polymerase II transcribes *Wolbachia* DNA.
 
@@ -44,7 +58,7 @@ In *Drosophila melanogaster* embryos of one stock, antisense *Wolbachia* RNA nea
 - **Method** The original study injected the embryos before nuclear cycle 8 and collected them at cycle 14 [5]. *Wolbachia* reads were identified with a custom program, which required a unique 23-mer and no more than two mismatches in 60 nucleotides. Every fragment was counted once, as sense or antisense to the bacterial genes. To estimate bacterial mRNA, host-made RNA was assumed to come equally from both strands, and antisense fragments were subtracted from sense fragments at about 50 genes, those most highly expressed in oocytes and sterile eggs of another stock. Short RNAs (PRO-cap and csRNA-seq) were examined in five tests specified in advance, with one expectation set post hoc.
 - **Outputs** Counts of antisense fragments, sense fragments, spliced reads, and control reads in each RNA library, and *Wolbachia* read depth relative to fly depth in each DNA library.
 
-### RNA sequencing of uninjected flies shows signs of host capping and polyadenylation on *Wolbachia* RNA, each in one stock, and links the spliced RNA to the infecting strain.
+### Block `ev-caps`: RNA sequencing of uninjected flies shows signs of host capping and polyadenylation on *Wolbachia* RNA, each in one stock, and links the spliced RNA to the infecting strain.
 
 Because injecting embryos could itself release bacterial DNA, uninjected embryos were examined for three marks of a host transcript: capping, polyadenylation, and splicing. At the 5′ end, the host adds a cap, which RAMPAGE sequencing records as an untemplated G. In the ISO1 stock, 20 of 22 spliced *Wolbachia* fragments began with this G, compared with 6–9% of fragments starting at bacterial promoters. At the 3′ end, the host adds a poly(A) tail after the signal AAUAAA. In single-embryo RNA-seq of a *w1118* stock, this signal preceded 54% of poly(A) sites on antisense *Wolbachia* RNA, compared with 3% expected by chance. Long Nanopore cDNA reads from another laboratory’s *w1118* embryos showed the third mark, splicing, in 5 of 221 *Wolbachia* molecules, one of which had eight splice junctions. An old insert shared among fly stocks could also yield RNA with these marks, but its sequence would not depend on the infecting *Wolbachia* strain. Yet at positions where strains wMelCS and wMel differ, spliced reads from other studies carried the wMelCS allele in 11 of 11 observations from flies with wMelCS but in only 1 of 29 from flies with wMel. This match to the infecting strain argues against an old, shared insert.
 
@@ -55,7 +69,7 @@ Because injecting embryos could itself release bacterial DNA, uninjected embryos
 - **Method** The 5′ end of each cap-selected RAMPAGE read was checked for a single untemplated G, and starts at a genomic G were omitted. The first series was used to choose this measure, and the second (8 of the 22 fragments) was used to test it. AAUAAA was sought 10–35 nucleotides upstream of 291 antisense poly(A) sites and of control positions with matched A+T content. Strain alleles were read at the 128 single-nucleotide differences between wMelCS and wMel. Thresholds were specified in advance for the second RAMPAGE series, a cap test in a second stock, and the Nanopore count, whereas the first series and the comparison of single embryos were exploratory.
 - **Outputs** The fraction of fragments with the untemplated G in each series, poly(A) sites that follow AAUAAA, and strain alleles in each stock.
 
-### DNA reads from the tested flies and ants do not reveal any high-frequency inherited insert that could be the template for the spliced RNA.
+### Block `ev-inserts`: DNA reads from the tested flies and ants do not reveal any high-frequency inherited insert that could be the template for the spliced RNA.
 
 Inherited inserts were first sought as DNA reads that join symbiont and host sequences. Such joins recurred in control fly stocks that carry a long insert, but not in ISO1, a stock with spliced RNA. Ten wild-derived lines with spliced RNA yielded some unresolved signals but only one clear insert. This short insert, perhaps already known [8], contains none of the splice sites found in its line. Inserts were also sought by read depth, because a heterozygous copy in every animal would reach half the depth of host DNA, even in bacteria-poor samples. In such samples of the fly stock used for α-amanitin injection, symbiont DNA was 4 to 10 times below this level, even after correction for base composition (Fig. 4). Symbiont DNA was also scarce in male *C. floridanus* ants and in 3 of 20 *C. vicinus* samples, reaching at most 0.6% of host depth (Fig. 4). In *Wolbachia*-depleted *B. malayi* worms, symbiont DNA at the splice sites likewise had only 2–3% of host depth (Fig. 4). A third test used *Aedes aegypti* mosquitoes that were artificially infected with *Wolbachia* strain wMel [9] and so cannot carry a wMel insert older than that infection. Their wMel RNA nevertheless showed the signature of splicing, with GT..AG ends at 7 of 10 gaps, compared with 1% expected by chance.
 
@@ -70,12 +84,14 @@ Bacteria-poor samples contain less symbiont DNA than expected if every animal in
 - **Method** A join between *Wolbachia* and fly DNA was counted as recurrent if at least three fragments with different starts supported it. Nuclear mitochondrial inserts and the 3L insert were positive controls. Depth was measured in 5-kb windows of the *Wolbachia* chromosome, relative to the median for fly DNA. Detection limits were about 10% of chromosomes in the injected stock and 20–25% in pooled ISO1 males. Differences between 49 single embryos were scored as clustering of introns by embryo, against permuted data. Mosquito reads from two laboratories were searched for gaps without requiring a splice motif, with post hoc adapter trimming for the second laboratory. Criteria for the ISO1, wild-derived, worm DNA, clustering, and mosquito tests were specified in advance, whereas the criterion for persistence after antibiotics was post hoc.
 - **Outputs** Recurrent symbiont–host joins and recovered control joins in each dataset, symbiont depth relative to host depth in each window, and the lowest detectable insert frequency in each stock.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If fruit flies transcribe DNA from their resident Wolbachia bacteria and splice the RNA…*
 
 1. **Do fly embryos turn *Wolbachia* transcripts into small interfering RNAs that can silence transferred bacterial genes?** The transcription that could start gene transfer from a symbiont might also guard against such transfer. In *Drosophila*, RNA polymerase II transcribes parts of a virus’s DNA into double-stranded RNA [10], and small interfering RNAs from this virus silence reporter genes carrying its sequences [11]. Sense and antisense *Wolbachia* transcripts could pair and enter this antiviral pathway, priming infected embryos to silence bacterial genes inserted in their chromosomes. An answer could show whether transferred genes are expressed more freely once the infection is lost.
 2. **Can trans-splicing in filarial worms turn *Wolbachia* operons into mRNAs that the host translates?** An animal able to read bacterial operons could make its symbiont’s proteins without owning the genes. The filarial worm *Brugia malayi* splits its own operon transcripts [12] by trans-splicing, which in nematodes adds a capped leader that aids translation [13]. Like flies, *Brugia* appears to splice *Wolbachia* RNA, so chance splice sites ahead of bacterial genes could attract this leader, as a transplanted intron fragment did [14] in *Caenorhabditis elegans*. The answer might show which *Wolbachia* genes could work immediately if transferred to the worm.
+
+### Block `refs`
 
 1. Tvedte et al. 2022, Current Biology. “Accumulation of endosymbiont genomes in an insect autosome followed by endosymbiont replacement.” Long-read assembly of a *Wolbachia*-cured *Drosophila ananassae* line revealed 4.9 Mbp of *Wolbachia* DNA on chromosome 4, yielding spliced transcripts of unknown function. [Link](https://doi.org/10.1016/j.cub.2022.05.024)
 2. Sheppard et al. 2008, Plant Physiology. “Transfer of Plastid DNA to the Nucleus Is Elevated during Male Gametogenesis in Tobacco.” Nuclear-tailored plastid reporter genes in *Nicotiana tabacum* showed stochastic somatic expression and elevated plastid-to-nucleus transfer in the male germline (13 events among 146,000 progeny). [Link](https://doi.org/10.1104/pp.108.119107)
@@ -92,7 +108,7 @@ Bacteria-poor samples contain less symbiont DNA than expected if every animal in
 13. Douris et al. 2009, Molecular Biology and Evolution. “Evidence for Multiple Independent Origins of trans-Splicing in Metazoa.” A survey found spliced leader trans-splicing patchily distributed among animals and noted that in nematodes it gave mRNAs a leader and cap that allowed efficient translation. [Link](https://doi.org/10.1093/molbev/msp286)
 14. Conrad et al. 1991, Molecular and Cellular Biology. “Insertion of part of an intron into the 5′ untranslated region of a Caenorhabditis elegans gene converts it into a trans-spliced gene.” In *Caenorhabditis elegans*, an intron fragment lacking only the 5′ splice site, inserted into a transgene’s 5′ untranslated region, caused most transcripts to receive the SL1 leader. [Link](https://doi.org/10.1128/mcb.11.4.1921)
 
-### Fly embryo RNA, Wolbachia
+### Block `dat1`: Fly embryo RNA, Wolbachia
 
 Poly(A), single-embryo, RNA 5′-end, and Nanopore cDNA reads of *D. melanogaster* embryos (in PRJNA434761, libraries labeled oocytes or unfertilized eggs) carrying *Wolbachia*
 
@@ -113,14 +129,14 @@ Poly(A), single-embryo, RNA 5′-end, and Nanopore cDNA reads of *D. melanogaste
 - [PRJNA841496](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA841496)
 - [PRJEB13953](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB13953)
 
-### Fly embryo RNA, Spiroplasma
+### Block `dat2`: Fly embryo RNA, Spiroplasma
 
 RNA reads of *D. melanogaster* embryos with and without *Spiroplasma poulsonii*
 
 - [PRJDB4469](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB4469)
 - [PRJNA318373](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA318373)
 
-### Carpenter ant RNA
+### Block `dat3`: Carpenter ant RNA
 
 RNA reads of *Camponotus* eggs, embryos, later stages, and adult queens carrying *Blochmannia*
 
@@ -131,7 +147,7 @@ RNA reads of *Camponotus* eggs, embryos, later stages, and adult queens carrying
 - [SRR330970](https://www.ncbi.nlm.nih.gov/sra/?term=SRR330970)
 - [SRR330971](https://www.ncbi.nlm.nih.gov/sra/?term=SRR330971)
 
-### Brugia RNA and DNA
+### Block `dat4`: Brugia RNA and DNA
 
 *Wolbachia*-captured RNA, SL1-primed RNA, and DNA of tetracycline-treated *Brugia malayi*
 
@@ -140,7 +156,7 @@ RNA reads of *Camponotus* eggs, embryos, later stages, and adult queens carrying
 - [SRR488253](https://www.ncbi.nlm.nih.gov/sra/?term=SRR488253)
 - [SRR488256](https://www.ncbi.nlm.nih.gov/sra/?term=SRR488256)
 
-### ISO1 fly DNA
+### Block `dat5`: ISO1 fly DNA
 
 Short and long DNA reads of reference strain ISO1 flies, infected and uninfected
 
@@ -159,7 +175,7 @@ Short and long DNA reads of reference strain ISO1 flies, infected and uninfected
 - [SRR24915093](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24915093)
 - [SRR24915094](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24915094)
 
-### Transinfected mosquito RNA
+### Block `dat6`: Transinfected mosquito RNA
 
 RNA reads of *Aedes aegypti* carrying *Wolbachia* wMel, of a tetracycline-cured sister line, and of females reared from eggs collected at release sites
 
@@ -169,7 +185,7 @@ RNA reads of *Aedes aegypti* carrying *Wolbachia* wMel, of a tetracycline-cured 
 - [PRJNA1104688](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1104688)
 - [PRJNA835159](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835159)
 
-### Symbiont reference genomes
+### Block `dat7`: Symbiont reference genomes
 
 Chromosomes of *Wolbachia* wMel and wBm, *Spiroplasma poulsonii*, and two *Blochmannia* strains
 

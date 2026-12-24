@@ -1,20 +1,35 @@
-# CC-023: Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat
+# Original Conjecture CC-023 — Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat
 
-- Official URL: https://conjectures.claude.com/genome-gazing/23
-- Catalog version: 4 (2026-12-17T16:18:55Z)
-- Official content_sha256: 14cefdb0479f6433c1a64b85652b474ffe5b6adb5860680f6b0951bba845121f
+- **Official URL**: https://conjectures.claude.com/c/23
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:18:55Z
+- **Content SHA-256**: `14cefdb0479f6433c1a64b85652b474ffe5b6adb5860680f6b0951bba845121f`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 42557 bytes | SHA-256 `4366ca090ea6a4ddbafd6c2ba490749f36e6e38bc52f88b2b723e6b8f32918ef` | https://conjectures.claude.com/data/c/23/v4/files/4366ca090ea6a4ddbafd6c2ba490749f36e6e38bc52f88b2b723e6b8f32918ef-42557/share.png
+- `figures/ev-lysarg-chart.svg` | HTTP 200 | 34100 bytes | SHA-256 `5e56cf36a935f213033a998a585c953ea646d4b462618410754e007ae3f5f80b` | https://conjectures.claude.com/data/c/23/v4/files/5e56cf36a935f213033a998a585c953ea646d4b462618410754e007ae3f5f80b-34100/figures/ev-lysarg-chart.svg
+- `figures/ev-letters-chart.svg` | HTTP 200 | 36016 bytes | SHA-256 `73d2edbfa61fa4d825ddb114ec73cd7b228cfa5f32320ebe10bd0a189efbcb27` | https://conjectures.claude.com/data/c/23/v4/files/73d2edbfa61fa4d825ddb114ec73cd7b228cfa5f32320ebe10bd0a189efbcb27-36016/figures/ev-letters-chart.svg
+- `figures/ev-heldout-chart.svg` | HTTP 200 | 25443 bytes | SHA-256 `9b36b0f1e1404d6c1fdd711b36ee5d6c4de97c880198948d8f79f800c2fd5438` | https://conjectures.claude.com/data/c/23/v4/files/9b36b0f1e1404d6c1fdd711b36ee5d6c4de97c880198948d8f79f800c2fd5438-25443/figures/ev-heldout-chart.svg
+- `figure.svg` | HTTP 200 | 84144 bytes | SHA-256 `c45b5c22f67b744a3572ab5209af16cd32a5277a7e4158031bda6cf2f3ea00a5` | https://conjectures.claude.com/data/c/23/v4/files/c45b5c22f67b744a3572ab5209af16cd32a5277a7e4158031bda6cf2f3ea00a5-84144/figure.svg
+- `figures/ev-forecasts-chart.svg` | HTTP 200 | 36989 bytes | SHA-256 `e73f6adf517b5cecac3e110050fded4ea068cbab762b7d501e768ccbca14417b` | https://conjectures.claude.com/data/c/23/v4/files/e73f6adf517b5cecac3e110050fded4ea068cbab762b7d501e768ccbca14417b-36989/figures/ev-forecasts-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacterial proteins called TAL effectors recognize DNA through an array of repeats, each of which reads one base. Another family of repeat proteins occurs in the symbiotic bacterium *Wolbachia* and is also encoded in insect chromosomes. If the conjecture is correct, long arrays from this *Wolbachia* family would likewise read DNA base by base, with the order of their repeats specifying sites in insect rRNA genes. Some animals would thus encode modular DNA readers of a kind known mainly from bacteria.
 
+### Block `sum`
+
 In TAL effectors [1][2][3] and their relatives [4][5][6], each repeat is already known to specify its base through one or two variable loop residues. *Wolbachia*-family repeats also have a variable loop residue, and the family appears to include genes reported earlier [7]. The new findings, from a comparison of 935 insect genome assemblies, are candidate targets for these repeats and a possible code for reading those targets. Insects that encode certain arrays of these repeats tend to have T instead of C in some rRNA gene copies, at a site characteristic of each array. The bases beside this C-to-T site covary with the array’s loop residues, one base per repeat (Fig. 1a). A residue-to-base code fitted to some arrays predicted 67% of these bases for the other arrays (58% under the primary test’s grouping), whereas always choosing the commonest base predicted about a third (Fig. 1b). For some long arrays, the code also singled out the site from thousands of rRNA gene positions (Fig. 1c). In arrays of nine or more repeats, each loop residue may therefore read one DNA base beside the site, with His reading C, Asn reading T, and Ser reading A (Fig. 1a).
+
+### Block `fig`
 
 ![A bacterial TAL effector reads one DNA base per repeat, and a Wolbachia-family protein, also encoded by insects, is proposed to read the bases beside a C-to-T site in insect rRNA genes likewise, His reading C, Asn reading T and Ser reading A, above two plots in which this code outperforms its controls.](figure.svg)
 
 Long *Wolbachia*-family repeat proteins, encoded by insects and *Wolbachia*, may read insect rRNA genes. (a) As in bacterial TAL effectors, each repeat’s variable loop residue would read one base (order illustrative). Candidate targets lie beside C-to-T sites, where T replaces C in some gene copies. (b) In repeat arrays held out from fitting this residue-to-base code, His, Asn, Ser (including Ala, Cys, and Thr), and Gly (unreliable) matched the indicated bases in 93%, 70%, 63%, and 41% of cases, weighted by groups sharing a site. The whole code (n = 173 residues) predicted 67% of bases, versus 31% for always choosing the commonest base (58% versus 33% under the primary test’s grouping), but predicted fewer bases under stricter holdouts. (c) An unfitted array’s top-ranked position hit a host C-to-T site in 13 of 79 predictions for long arrays (≥10 repeats) and 0 of 32 for shorter arrays (<10 repeats). Long-array controls averaged 4.6 hits with host genera exchanged within insect orders and 0.1 with repeat order shuffled.
 
-### Alignments of *Wolbachia*-family arrays to insect rRNA genes show that the loop residues His, Asn, and Ser mostly match the bases C, T, and A, respectively.
+### Block `ev-letters`: Alignments of *Wolbachia*-family arrays to insect rRNA genes show that the loop residues His, Asn, and Ser mostly match the bases C, T, and A, respectively.
 
 Arrays of protein repeats from 935 insect genome assemblies were sorted into types by their loop residues (one per repeat). More than a dozen types each co-occurred across genera with a C-to-T change in some rRNA gene copies, at a particular position (a C-to-T site). Whatever its cause, the change was taken to mark the type’s candidate target. Each array was therefore aligned with the DNA beside its site, so that successive loop residues corresponded to successive bases, and a residue-to-base code was fitted to some arrays and tested on the others. In these held-out arrays, 93% of His residues matched C. The preferences of Asn for T (70%, weighted by site group; 25 of 39 residues) and of Ser for A (63%; 43 of 66) were weaker, and Gly did not reliably match G (Fig. 2). For short and long arrays together (173 aligned residues at 111 rRNA gene positions), the code predicted 67% of held-out bases, whereas always choosing the commonest base predicted 31% (Fig. 2). With the grouping of the primary test below, these values were 58% and 33%. In a second analysis, on another table of 19 array types, accuracy (26–27% of bases) was near the commonest-base baseline in a control that assigned arrays to one another’s sites. The repeats, which at 46 residues were too long for an earlier screen for TAL-like proteins [8], thus resemble those of TAL effectors and their relatives [9] in matching one base each.
 
@@ -29,7 +44,7 @@ Loop residues of *Wolbachia*-family repeats, one per repeat, are compared with a
 - **Method** A position was called a C-to-T site when T replaced C in at least two gene copies and in 3–97% of the copies examined (at least eight). Sites were assigned to array types without the code, using one-sided Fisher tests on genera from the same insect orders (*P* ≤ 10⁻⁵). The code had four residue classes: His, Asn, Gly, and Ser (including Ala, Cys, and Thr). Of 248 alignments, the best-fitting one was used, and in it each array ends three nucleotides from its site. A custom program counted the bases aligned with each class and refitted the code without each class in turn. The test of natural substitutions was specified in advance.
 - **Outputs** Base frequencies for each residue class, accuracy on held-out bases, and the number of sites ranked first when each class was left out.
 
-### Across 935 insect genome assemblies, the resulting code located the known C-to-T sites of held-out arrays far better than shuffled controls did.
+### Block `ev-heldout`: Across 935 insect genome assemblies, the resulting code located the known C-to-T sites of held-out arrays far better than shuffled controls did.
 
 To test whether the code could locate C-to-T sites that had been identified without it, about 3,100 rRNA gene positions were ranked as possible targets of each array type. Types were grouped by site and loop-residue sequence, and each group was held out in turn while the code was fitted to the others. In this primary test, known sites had a geometric mean rank of about 10, compared with about 1,000 for shuffled sites, that is, sites moved to random C or G positions (*P* = 0.001; Fig. 3). The known site came first in 2 of 6 groups, compared with an average of 0 groups after shuffling. When types were grouped in other ways, the known site came first in a quarter to just over half of the groups. Even when fitted only to array types with at least half of their carriers among moths and butterflies, the code ranked the site first in 4 of 6 groups found mainly in other insect orders. Similarly, for arrays from symbiont genomes, a C-to-T site of the host came first in 13 of 28 predictions (four array types), compared with 0 or 1 in each of 20 shuffles. In a separate search of 1,984 *Wolbachia* assemblies, however, such a site came first in 3 of 30 predictions (an average of 0.05 after shuffling). Finally, the code located sites on both DNA strands, only one of which is copied into rRNA, so the gene is a more likely target than its rRNA.
 
@@ -44,7 +59,7 @@ A code matching protein repeat loop residues to DNA bases ranked known C-to-T si
 - **Method** The primary test grouped types that share a gene region or a run of loop residues. Custom programs fitted the code and ranked the Cs and Gs in the consensus 18S and 28S rRNA genes of each insect order by log-likelihood ratio. Symbiont arrays gave one prediction per array and genus, and the code was frozen for the blind test. The primary test was specified in advance, including its threshold (site first in at least 30% of groups) and a step that was omitted (merging types at least 75% alike over eight or more loop residues). The other groupings and the subset of clades with unseen runs were exploratory.
 - **Outputs** The rank of the known site in each group and, per grouping, the number of first ranks, the mean log10 rank (expressed as a geometric mean), and the *P* value against the shuffled control.
 
-### Repeat order may specify an array’s target, because the code predicted C-to-T sites for a minority of long arrays with unknown targets but almost never after their repeats were shuffled.
+### Block `ev-forecasts`: Repeat order may specify an array’s target, because the code predicted C-to-T sites for a minority of long arrays with unknown targets but almost never after their repeats were shuffled.
 
 The code was fitted only to array types whose C-to-T site was known from co-occurrence, so the remaining, unfitted arrays provide a test of whether loop residues alone can find a site. For each unfitted array in each genus, the rRNA gene position that the code ranked first served as a prediction, which counted as a hit if that position was a C-to-T site in the assembly encoding the array. Arrays of ten or more repeats scored 13 hits in 79 predictions, and six of these hits lay outside the gene regions used for fitting. The hits depended on the order of the repeats: shuffling this order left a mean of 0.1 hits, and reversing it left none in 70 predictions. Because related hosts share C-to-T sites, a stricter control exchanged genera among the predictions within each host order, which left a mean of 4.6 hits (at most 12 in 20,000 exchanges; Fig. 4). The longest arrays, with 13 or more repeats, scored hits most often (9 of 29 predictions), whereas arrays of fewer than ten repeats missed in all 32 predictions. Support for the code therefore extends only to long arrays.
 
@@ -59,7 +74,7 @@ A code matching repeat loop residues to DNA bases found C-to-T sites, where some
 - **Method** An array was excluded if it shared a run of seven loop residues with a fitted type. A custom program applied the code at every C and G of both genes, and repeat order was shuffled 40 times. Of the two tests on known sites, one used a stricter form of the code and required 70% of arrays to be placed beside a known site. The other fitted the code to half of the genera and, for arrays from species with a change in the other half, accepted any of the three best positions (at least 60% of arrays required, specified in advance). The length cutoff and the less strict form of the code were exploratory.
 - **Outputs** A hit or miss for each prediction, with totals by number of repeats and for each control.
 
-### The code lacks a reliable rule for G, but a repeat may favor this base when the following repeat in the protein has Lys or Arg just after the loop residue.
+### Block `ev-lysarg`: The code lacks a reliable rule for G, but a repeat may favor this base when the following repeat in the protein has Lys or Arg just after the loop residue.
 
 Loop residues alone did not reliably predict G, but a scan of all 46 positions of the repeat revealed a second association with the bases beside C-to-T sites (*P* = 8 × 10⁻⁸). The base aligned with one repeat covaried with the residue directly after the loop residue of the next repeat (the neighboring residue; Fig. 5a). Across 22 array types, 37 of 61 aligned bases were G when the neighboring residue was Lys or Arg, compared with 38 of 210 otherwise (Fig. 5b). In an overlapping count on 16 types at 15 of the same sites, a loop Gly likewise matched G more often with a neighboring Lys or Arg than without one (67% vs. 32% of Gly residues; Fig. 5b). Conversely, the loop residues His, Asn, and Ser matched their usual bases markedly less often with such a neighbor. When individual arrays were counted instead of types, the shift toward G was uneven: a loop Asn matched G more often with a neighboring Lys than with Arg, whereas the reverse was true of a loop Gly. The base that a repeat prefers could therefore depend partly on the next repeat.
 
@@ -74,12 +89,14 @@ An exploratory count over *Wolbachia*-family repeat arrays links the base G to L
 - **Method** An exploratory scan tested each repeat position against the aligned base and the bases beside it. Bases were then counted by loop residue and neighboring residue (Lys, Arg, or other), a distinction that was also added to the held-out test as a secondary model. Shuffling within arrays used 16 main arrays, each counted once and none held out. The genome-wide test was specified in advance and applied to the array types at G530, G2251, C2573, and C2498 (*E. coli* numbering). The exclusion of first repeats was exploratory.
 - **Outputs** The percentage of aligned bases that are G for each residue pair, and matches for each loop residue with and without a neighboring Lys or Arg.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If long Wolbachia-family repeat proteins read insect rRNA genes with one residue per base…*
 
 1. **Are these proteins natural base editors that make the C-to-T changes beside their targets?** Programmable editing of DNA bases may have evolved long before laboratories invented it. The insect changes appear to lie three nucleotides from the targets, hinting at an attached or recruited deaminase, as in engineered TAL proteins that convert C to T in human mitochondria [10]. One change, on the template strand, corresponds to the rRNA mutation G530A, which severely impairs *Escherichia coli* ribosomes [11]. An answer could reveal a genetic conflict in which symbionts or selfish genes disable ribosomes through targeted mutation.
 2. **Do these proteins, unlike TAL effectors, read bases on both DNA strands?** An unfamiliar recognition code could signal a new way of gripping DNA. A bacterial TAL effector tracks one strand [12], but the rules of mammalian zinc fingers, where His, Lys, or Arg recognizes G and Asn recognizes A [13], suggest another arrangement. In the *Wolbachia*-family repeats, His and Asn would specify C and T by touching the complementary strand, whereas the Lys or Arg tentatively linked to G would touch G itself. An answer might reveal a modular, two-strand reader built from familiar contacts.
+
+### Block `refs`
 
 1. Boch et al. 2009, Science. “Breaking the Code of DNA Binding Specificity of TAL-Type III Effectors.” Two hypervariable residues in each tandem repeat of *Xanthomonas* TAL effectors recognized one target base pair, which enabled the design of artificial effectors with new specificities. [Link](https://doi.org/10.1126/science.1178811)
 2. Moscou & Bogdanove 2009, Science. “A Simple Cipher Governs DNA Recognition by TAL Effectors.” In *Xanthomonas* TAL effectors, a repeat-variable pair of residues specified each target nucleotide, one pair per nucleotide, with no apparent context dependence. [Link](https://doi.org/10.1126/science.1178817)
@@ -95,11 +112,11 @@ An exploratory count over *Wolbachia*-family repeat arrays links the base G to L
 12. Deng et al. 2012, Science. “Structural Basis for Sequence-Specific Recognition of DNA by TAL Effectors.” In a crystal structure, the repeats of a bacterial TAL effector formed a superhelix that tracked the sense strand, with residue 13 making the base-specific contact. [Link](https://doi.org/10.1126/science.1215670)
 13. Zhang et al. 2024, Current Opinion in Structural Biology. “Updated understanding of the protein – DNA recognition code used by C2H2 zinc finger proteins.” A review of C2H2 zinc fingers, the largest mammalian family of DNA-binding transcription factors, reported that arginine, lysine, or histidine recognized guanine, and asparagine or glutamine recognized adenine. [Link](https://doi.org/10.1016/j.sbi.2024.102836)
 
-### INSDC insect assemblies
+### Block `dat1`: INSDC insect assemblies
 
 935 public insect genome assemblies, 530 genera, for repeat arrays and 18S and 28S rRNA base counts
 
-### Re-extraction sample
+### Block `dat2`: Re-extraction sample
 
 39 of the insect assemblies, drawn at random, whose sequence was searched again with separate programs to check changed-base calls and array sequences (a check apart from the raw reads of 107 species)
 
@@ -107,6 +124,6 @@ An exploratory count over *Wolbachia*-family repeat arrays links the base G to L
 - [GCA_958431115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_958431115.1/)
 - [GCA_910592295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910592295.1/)
 
-### Newer arthropod assemblies
+### Block `dat3`: Newer arthropod assemblies
 
 1,916 arthropod assemblies released since Sep 3, 2025, of species not used before, for the blind test

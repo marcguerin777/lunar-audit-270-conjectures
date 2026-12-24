@@ -1,20 +1,33 @@
-# CC-172: A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation
+# Original Conjecture CC-172 — A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation
 
-- Official URL: https://conjectures.claude.com/genome-gazing/172
-- Catalog version: 3 (2026-12-17T16:20:42Z)
-- Official content_sha256: 3844813b6f4aba3c4afdeddfd204c3481e8d5532d0103bdbed83e00d57c5a823
+- **Official URL**: https://conjectures.claude.com/c/172
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:42Z
+- **Content SHA-256**: `3844813b6f4aba3c4afdeddfd204c3481e8d5532d0103bdbed83e00d57c5a823`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-thermus-chart.svg` | HTTP 200 | 33334 bytes | SHA-256 `565d399096bf196deecb17aec36268e88d7cdaaddee217e06f4338e598a61eff` | https://conjectures.claude.com/data/c/172/v3/files/565d399096bf196deecb17aec36268e88d7cdaaddee217e06f4338e598a61eff-33334/figures/ev-thermus-chart.svg
+- `share.png` | HTTP 200 | 54408 bytes | SHA-256 `864668c2b4aec57e13548112d7fce003f682dc0f6df9356f2573642871d38882` | https://conjectures.claude.com/data/c/172/v3/files/864668c2b4aec57e13548112d7fce003f682dc0f6df9356f2573642871d38882-54408/share.png
+- `figure.svg` | HTTP 200 | 64263 bytes | SHA-256 `a973a62f8ddb809d4cd4fa2f975e57df3b8795ec6d7f1cc2c5fac6e4b2999a63` | https://conjectures.claude.com/data/c/172/v3/files/a973a62f8ddb809d4cd4fa2f975e57df3b8795ec6d7f1cc2c5fac6e4b2999a63-64263/figure.svg
+- `figures/ev-starts-chart.svg` | HTTP 200 | 29749 bytes | SHA-256 `cc878f06aa1dec0c4ad20516c8570f7300a9aaabda6f3a3cdd5e9cd6213d7b30` | https://conjectures.claude.com/data/c/172/v3/files/cc878f06aa1dec0c4ad20516c8570f7300a9aaabda6f3a3cdd5e9cd6213d7b30-29749/figures/ev-starts-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many plasmids spread between bacteria by conjugation through type IV secretion systems. Transfer starts when an enzyme called a relaxase nicks one DNA strand, and every enzyme known to make this nick is a protein. Instead of the usual relaxase, however, some plasmids encode a ribozyme and a partner protein. If the conjecture is correct, these two would together make the nick at a site that the RNA selects by base pairing. Catalytic RNA could thus help to move genes between cells.
 
+### Block `sum`
+
 Group II introns are self-splicing ribozymes that can also cut DNA [1][2]. Some bacteria encode permuted forms, whose domains are reordered [3][4][5]. The biological role of these forms is unknown, although they have been proposed to cut RNA or DNA, an activity that associated mobile elements might exploit [6]. Genome sequences now show that, in most of its lineages, the permuted ribozyme can base-pair with a short site upstream of its gene. Public sequencing reads further indicate that extracted DNA is sometimes broken within this pairing site, at the bond that the ribozyme is predicted to cut (Fig. 1a). In four cultures chosen for this signal, 69–96% of the Illumina reads covering the bond on one strand started exactly there, as expected at a DNA end (Fig. 1b). RNA-seq reads from one *Thermus* study also link a relative of these plasmids’ ribozyme to hundreds of host RNA sites, most of which follow a motif complementary to its target-binding loop. Within one plasmid family, the DNA break also appears in some members that encode the ribozyme and its partner protein, AcpG, where their relatives encode a relaxase. In these plasmids, the ribozyme and AcpG may nick one DNA strand at the pairing site and thereby initiate conjugation (Fig. 1a, c).
+
+### Block `fig`
 
 ![A usual plasmid encodes a relaxase protein that nicks one DNA strand for transfer to another cell, whereas a ribozyme plasmid encodes an RNA that is proposed to pair with a site and, with AcpG, nick it to start transfer, above bars showing that many reads start at or stop near the site and that the relaxase gene common in relatives is not found near acpG.](figure.svg)
 
 A group II ribozyme RNA and its partner protein AcpG may nick some plasmids to initiate conjugation. (a) In one plasmid family, the genes for the ribozyme and AcpG lie where relatives encode a relaxase, the usual nickase. In the proposed steps (dashed), the ribozyme and AcpG would nick one strand at the pairing site, an upstream sequence complementary to the ribozyme. A break is seen there in some extracted DNA. (b) In four cultures chosen for this signal, 69–96% of Illumina reads covering the predicted nick on the site-bearing strand start there. In *E. coli*, 33% of Nanopore reads on that strand stop nearby, compared with 6% on the other strand (control), although this difference depends strongly on library kit or study (ligation-kit medians, 12% compared with 9%). (c) Plasmid loci span 10 kb on either side of the gene for the coupling protein, which delivers DNA for transfer. A MOBC-type relaxase gene occurs at 0 of 17 loci with *acpG*, compared with 13 of 38 in their nearest relatives and 165 of 203 in the wider plasmid family (controls).
 
-### Genome sequences show that most ribozyme lineages have an upstream pairing site, and cDNA assemblies contain the ribozyme joined to this site.
+### Block `ev-pairing`: Genome sequences show that most ribozyme lineages have an upstream pairing site, and cDNA assemblies contain the ribozyme joined to this site.
 
 Group II introns recognize their targets by base pairing through an exon-binding loop, so the complement of this loop was sought around each permuted ribozyme gene. An exact eight-nucleotide complement, the pairing site, lay upstream in 271 of 341 ribozyme lineages. By contrast, the best-matching control stretch from elsewhere in the RNA had such a complement in only 8 of 186 lineages. Four site sequences account for 233 of the 271 matches. Because related lineages could simply have inherited the same match, evolutionary changes in the loop provide a more informative test. After 33 of 46 such changes, the site matched the new loop, compared with only 0.7 matches expected by chance, and this covariation indicates selection for pairing. By analogy with splicing, the paired ribozyme is predicted to cut after the sixth nucleotide of the site and could become joined to the cut end [2]. Public cDNA assemblies contained the expected junction between the ribozyme and the site at 41 of 117 loci (34 from *Acinetobacter*, one from a plasmid with a secretion system) but at none of 749 decoy sites used as controls. Together, the covariation and the junctions suggest that the loop recognizes the site, probably after the site is transcribed into RNA.
 
@@ -25,7 +38,7 @@ Group II introns recognize their targets by base pairing through an exon-binding
 - **Method** Ribozymes were identified with a custom profile, and the exact reverse complement of each loop was sought upstream on the same strand (within 800 nucleotides for covariation). Loop changes were counted on a neighbor-joining tree, excluding branches with under 70% bootstrap support, and chance matches were estimated by assigning sites at random. The thresholds for two covariation tests were specified in advance. The cDNA assemblies were searched for the junction (nucleotide 6 of the site joined to nucleotide 1 of the ribozyme body), with decoy sites as controls.
 - **Outputs** Each lineage was scored for an exact upstream site, each loop change was scored for a matching site, and each locus was scored for a junction.
 
-### Public Illumina and Nanopore reads point to a break at or near the pairing site in the extracted DNA of some ribozyme plasmids.
+### Block `ev-starts`: Public Illumina and Nanopore reads point to a break at or near the pairing site in the extracted DNA of some ribozyme plasmids.
 
 In some Illumina libraries, many reads from one DNA strand start at the bond where the ribozyme is predicted to cut its pairing site, the complementary sequence upstream of its gene. Such a pileup is expected if the strand was already broken at this bond before shearing and adapter ligation. In four bacterial cultures chosen for this signal, 69–96% of reads covering the bond on the site-bearing strand started exactly there (Fig. 1b). The same break occurred in 31 of 177 sequencing runs from the plasmid family proposed to use the ribozyme for transfer, mostly in *Ralstonia* plasmids (these runs did not include *E. coli*). Two wider surveys found the break in 7 of 14 and 8 of 51 ribozyme lineages. A third survey covered 573 lineages: 47 had the break, 10–23 lacked it, and most could not be called. Of 51 lineages with a read-start peak near the site, 46 had the peak at this bond, across 15 site sequences, and one had it one nucleotide away (Fig. 2b). In at least five lineages, some reads at the break began with 2–4 extra nucleotides matching the ribozyme’s 3′ end (2.1% of starts in seven libraries chosen for them), a possible trace of attached RNA. Nanopore reads, which can stop at a break, pointed to the same region. In *E. coli* carrying the ribozyme and its partner gene *acpG*, 33% of reads from the site-bearing strand stopped near the bond, compared with 6% of those from the other strand (Fig. 2a). Both methods thus suggest that extracted DNA is sometimes nicked at or near the pairing site.
 
@@ -40,7 +53,7 @@ Sequencing reads (arrows) suggest that extracted plasmid DNA is sometimes broken
 - **Method** Illumina read starts were counted by strand and mate around the bond after nucleotide 6 of the pairing site and compared with those at the control nicks. The survey of 14 lineages used ligation libraries. A custom program counted Nanopore 3′ ends and stalls by strand in the 40 nucleotides before the bond, with the IncI1 plasmid nick site mapped in plasmid R64 [7] as the positive control. The 40-nucleotide window, the thresholds for the four cultures, and the tests that did not confirm the break in the plasmid family were specified in advance. The 238-run survey and the comparisons of control nicks and kits were exploratory.
 - **Outputs** The fraction of covering Illumina reads that started at the bond was recorded for each run and locus. The fraction of Nanopore reads that ended or stalled was recorded for each strand and run.
 
-### Illumina reads show that a short motif alone does not position the break, which can occur on plasmids that encode neither the ribozyme nor a recognizable nickase.
+### Block `ev-depends`: Illumina reads show that a short motif alone does not position the break, which can occur on plasmids that encode neither the ribozyme nor a recognizable nickase.
 
 A protein alone could make the break in the pairing site by recognizing TTCC, the motif that usually ends this site. However, in two ribozyme lineages where a natural extra T shifts this motif by one base, the break did not shift with it. In a *Thermus igniterrae* culture, for example, 1,249 reads started at the bond predicted for the ribozyme, compared with 24 at the shifted motif. Moreover, nine complete plasmids with the break all lacked a known relaxase, and six of them also lacked a recognizable rolling-circle initiator, another type of nickase. Some small plasmids carry the site and its upstream sequence without the ribozyme, *acpG*, or any recognizable nickase gene. Even these plasmids showed the break in five mixed microbial samples, although all five samples contained *acpG* elsewhere. Whether the break depends on a ribozyme locus was examined in *Deinococcus radiodurans*, which has a related ribozyme with a different partner gene. Public reads showed the break in 39 laboratory lines but hardly at all (5% of reads or less) in three others with an insertion in this locus. One mutant line and one stock with an intact locus, sequenced in other libraries, also lacked the break. In this species, the break nevertheless appears to require the locus. Natural lesions point the same way for ribozymes with *acpG*. In pooled fly samples (PRJNA1518903), some plasmid copies had a transposon inside ribozyme domain V, with *acpG* and the site unchanged. These copies gave fragments crossing the bond far more often than intact copies did (119 fragments starting before the bond per 271 after it, compared with 7 per 97). Five natural *acpG* disruptions showed no break, and neither did sites that keep *acpG* without the ribozyme.
 
@@ -51,7 +64,7 @@ A protein alone could make the break in the pairing site by recognizing TTCC, th
 - **Method** Illumina read starts were counted by strand at the predicted bond, after nucleotide 6 of the pairing site. Most comparisons were exploratory.
 - **Outputs** The fraction of covering reads that started at the bond was recorded for each run and locus.
 
-### Genome comparisons in one plasmid family show that some members carry the ribozyme and *acpG* where others have a relaxase gene, hinting at a role in transfer.
+### Block `ev-layout`: Genome comparisons in one plasmid family show that some members carry the ribozyme and *acpG* where others have a relaxase gene, hinting at a role in transfer.
 
 The plasmid family is defined by a VirD4/TraG-type coupling protein, which delivers DNA to a type IV secretion system (T4SS). In a ribozyme-enriched sample of 121 lineages of this family, 72 had a relaxase gene of the MOBC type beside the coupling gene. Another 48 instead had the ribozyme and *acpG*, which encodes a predicted inactive reverse transcriptase. The two arrangements rarely coincided, either in this sample or in two further genome sets. In a count of individual coupling genes, none of the 34 near *acpG* had a MOBC-type gene within 10 kb. By contrast, such a gene accompanied 26 of 53 coupling genes in the nearest relatives and 336 of 400 in the wider family (184 of 247, compared with 0 of 17 near *acpG*, where 10 kb was readable on both sides). A relaxase could be encoded farther along the plasmid, but none was recognized on any of the family’s 19 ribozyme plasmids (four lineages) in the database PLSDB. Nevertheless, 16 of these plasmids encoded a complete T4SS. An earlier *Ralstonia* survey likewise noted T4SS clusters without an identifiable relaxase but did not describe an associated RNA [8]. Together, these observations raise the speculative possibility that, in this family, the ribozyme and AcpG start the transfer of the plasmids that encode them (Fig. 1a).
 
@@ -62,7 +75,7 @@ The plasmid family is defined by a VirD4/TraG-type coupling protein, which deliv
 - **Method** Genes within 10 kb of each coupling gene were searched with profile hidden Markov models, and intact *mobC* was counted within 5 kb in PLSDB. Relaxases were also sought with Pfam, MOB-suite, a custom program, and fold searches of predicted structures. AcpG was classified from AlphaFold models and related sequences. Lineages were grouped at 70% identity, and switches between relaxase and ribozyme were counted on a maximum-likelihood tree. The test of how many lineages with a T4SS lack a relaxase was specified in advance.
 - **Outputs** Each lineage was scored for the gene beside the coupling gene, each plasmid and host was scored for a recognizable relaxase gene, and switches were counted per tree.
 
-### RNA-seq reads from *Thermus* link a related permuted ribozyme to hundreds of host RNA sites, most of which match its exon-binding loop.
+### Block `ev-x4`: RNA-seq reads from *Thermus* link a related permuted ribozyme to hundreds of host RNA sites, most of which match its exon-binding loop.
 
 *Thermus tengchongensis* encodes a ribozyme of the same class, a group II ribozyme with reordered (permuted) domains, near *acpG*. In one bulk RNA-seq study, chimeric reads linked both of the ribozyme’s splice sites to host RNAs, usually two nucleotides downstream of GAGG (Fig. 3). This motif is complementary to the ribozyme’s exon-binding loop, the part that group II introns use to base-pair with their targets. In 15 libraries, GAGG preceded 942 of the 1,065 host sites joined to the 3′ splice site, but only 1.3% of all genomic positions. A related ribozyme in *Pseudoalteromonas* TAC125 has a loop complementary to AAGA instead. In cultures grown at 25–30 °C, 19 of its 22 junction sites followed AAGA (0.66% expected by chance), and none followed GAGG. The junctions fit reverse splicing, by which other group II introns insert themselves into RNA in vitro [10] and into *Lactococcus* mRNAs [11]. For permuted ribozymes, such targeting of separate RNAs had only been proposed [6]. The junctions support one part of the conjecture, target selection by the loop, but they involve RNA and do not show DNA nicking.
 
@@ -77,12 +90,14 @@ Most *Thermus tengchongensis* RNA sites joined to the ribozyme lie two nucleotid
 - **Method** The ribozyme’s domains and neighboring genes were mapped in the type-strain sequence. Custom programs, with counting rules that differed among ribozymes, identified reads joining a ribozyme to host RNA and scored the upstream host sequence against each exon-binding loop. Chance levels came from all genomic positions in *T. tengchongensis* and from control positions in TAC125. The motif test on the pooled TAC125 runs was specified in advance.
 - **Outputs** Number of host junction sites for each ribozyme, and the share that followed the motif complementary to its loop, compared with the share expected by chance.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a ribozyme and the protein AcpG nick some plasmids to start conjugation…*
 
 1. **Does the ribozyme enter the recipient cell and splice the transferred DNA back into a circle?** Conjugation moves DNA and proteins between cells, but it may also deliver working RNA enzymes. Most bacterial relaxases stay joined to the transferred strand [12], and in *Escherichia coli* one relaxase acts inside the recipient [13], where that strand must be resealed. Nucleotides at some breaks match the ribozyme, hinting that it stays attached too, and because such permuted bacterial ribozymes can make RNA circles [6], this ribozyme might also circularize DNA. An answer could explain the ribozyme’s reordered domains as an adaptation for opening and closing plasmids.
 2. **Can the ribozyme act as a DNA recombinase, fusing plasmids that share a pairing site?** An RNA that both guides and catalyzes DNA recombination could reshape genomes in ways now credited to proteins. The relaxase of bacterial plasmid R388 can recombine two copies of its target site [14], and in vitro a yeast group II intron recombines RNAs that it pairs with [15]. The ribozyme may also nick plasmids carrying its pairing site but not its gene, so two cut plasmids could swap ends. An answer might reveal pairing sites as hotspots where plasmids merge and trade genes.
+
+### Block `refs`
 
 1. Liu et al. 2024, Science. “Hydrolytic endonucleolytic ribozyme (HYER) is programmable for sequence-specific DNA cleavage.” Bacterial group II-C introns lacking intron-encoded proteins hydrolytically cleaved RNA, single-stranded DNA, bubbled dsDNA, and plasmids in vitro via a Mg2+-dependent pocket. [Link](https://doi.org/10.1126/science.adh4859)
 2. Mastroianni et al. 2008, PLoS ONE. “Group II Intron-Based Gene Targeting Reactions in Eukaryotes.” Ribonucleoproteins carrying linear Ll.LtrB intron RNA attached its 3′ end to the 3′ exon, leaving a DNA strand break, and with protein cleavage made recombinogenic double-strand breaks. [Link](https://doi.org/10.1371/journal.pone.0003121)
@@ -100,7 +115,7 @@ Most *Thermus tengchongensis* RNA sites joined to the ribozyme lie two nucleotid
 14. Draper et al. 2005, Proceedings of the National Academy of Sciences. “Site-specific recombinase and integrase activities of a conjugative relaxase in recipient cells.” The relaxase TrwC of bacterial plasmid R388 catalyzed site-specific recombination between two copies of its transfer origin and integrated transferred DNA into a copy resident in the recipient. [Link](https://doi.org/10.1073/pnas.0506081102)
 15. Mörl and Schmelzer 1990, Nucleic Acids Research. “Group II intron RNA-catalyzed recombination of RNA in vitro.” In vitro, a yeast mitochondrial group II intron exchanged segments between two RNAs, joining them just after a short sequence complementary to its exon-binding site. [Link](https://doi.org/10.1093/nar/18.22.6545)
 
-### *E. coli* Nanopore runs
+### Block `dat1`: *E. coli* Nanopore runs
 
 Public Nanopore runs of *E. coli* isolates carrying the ribozyme plasmid
 
@@ -115,7 +130,7 @@ Public Nanopore runs of *E. coli* isolates carrying the ribozyme plasmid
 - [PRJDB40793](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB40793)
 - [PRJDB10561](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB10561)
 
-### Illumina read starts
+### Block `dat2`: Illumina read starts
 
 Sheared Illumina libraries of four cultures carrying the ribozyme and *acpG*, fly testis Hi-C (PRJNA658352), and pooled fly samples (PRJNA1518903)
 
@@ -126,7 +141,7 @@ Sheared Illumina libraries of four cultures carrying the ribozyme and *acpG*, fl
 - [PRJNA658352](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA658352)
 - [PRJNA1518903](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1518903)
 
-### IncI1 nick positive control
+### Block `dat3`: IncI1 nick positive control
 
 Nanopore reads of an IncI1 plasmid in *Salmonella*, ending at its mapped nick
 
@@ -135,7 +150,7 @@ Nanopore reads of an IncI1 plasmid in *Salmonella*, ending at its mapped nick
 - [SRR23803330](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23803330)
 - [SRR23803331](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23803331)
 
-### Complete ribozyme plasmids
+### Block `dat4`: Complete ribozyme plasmids
 
 Nineteen complete plasmids with ribozyme, *acpG*, and a T4SS coupling gene
 
@@ -159,21 +174,21 @@ Nineteen complete plasmids with ribozyme, *acpG*, and a T4SS coupling gene
 - [NZ_CP124463.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP124463.1)
 - [NZ_LR890201.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_LR890201.1)
 
-### Hot-spring DNA junction
+### Block `dat5`: Hot-spring DNA junction
 
 Hot-spring DNA libraries containing the junction between the pairing site and the ribozyme in double-stranded DNA
 
 - [SRR32675017](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32675017)
 - [SRR32625312](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32625312)
 
-### E. coli RNA-seq
+### Block `dat6`: E. coli RNA-seq
 
 Public RNA-seq runs of *E. coli* carriers read for the ribozyme transcript
 
 - [ERR14088132](https://www.ebi.ac.uk/ena/browser/view/ERR14088132)
 - [SRR12779466](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12779466)
 
-### Thermus RNA-seq study
+### Block `dat7`: Thermus RNA-seq study
 
 RNA-seq libraries of *Thermus tengchongensis* cultures grown at 60 °C, one study
 
@@ -183,7 +198,7 @@ RNA-seq libraries of *Thermus tengchongensis* cultures grown at 60 °C, one stud
 - [SRR15068235](https://www.ncbi.nlm.nih.gov/sra/?term=SRR15068235)
 - [SRR15068230](https://www.ncbi.nlm.nih.gov/sra/?term=SRR15068230)
 
-### Ribozyme locus reference
+### Block `dat8`: Ribozyme locus reference
 
 Type-strain genome containing the permuted ribozyme and neighboring AcpG gene
 
@@ -191,12 +206,12 @@ Type-strain genome containing the permuted ribozyme and neighboring AcpG gene
 - [NZ_JAKEDU010000022.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_JAKEDU010000022.1)
 - [WP_234559287.1](https://www.ncbi.nlm.nih.gov/protein/WP_234559287.1)
 
-### TAC125 RNA-seq
+### Block `dat9`: TAC125 RNA-seq
 
 *Pseudoalteromonas* TAC125 culture RNA-seq, two studies, relative joined behind AAGA
 
 - [PRJEB105227](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB105227)
 
-### Acknowledgment
+### Block `dat10`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

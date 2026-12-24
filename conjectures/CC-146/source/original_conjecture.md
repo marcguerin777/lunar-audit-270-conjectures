@@ -1,20 +1,34 @@
-# CC-146: The sole DNA polymerase δ gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA
+# Original Conjecture CC-146 — The sole DNA polymerase δ gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/146
-- Catalog version: 1 (2026-12-17T16:20:27Z)
-- Official content_sha256: 30082615008f1063e6df6d2069b89477908ad0948464ac6b708975f986fe16fc
+- **Official URL**: https://conjectures.claude.com/c/146
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:27Z
+- **Content SHA-256**: `30082615008f1063e6df6d2069b89477908ad0948464ac6b708975f986fe16fc`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 54111 bytes | SHA-256 `2f9c2074a8ac46fd1a2ed7619c5b3f32b1421ef1efae691b8d7c04086a3e26fa` | https://conjectures.claude.com/data/c/146/v1/files/2f9c2074a8ac46fd1a2ed7619c5b3f32b1421ef1efae691b8d7c04086a3e26fa-54111/figure.svg
+- `figures/ev-genes-chart.svg` | HTTP 200 | 35391 bytes | SHA-256 `853fbeab465919d4d03912494be3a69e8fd44dd49838242c9396ee21dfa1f102` | https://conjectures.claude.com/data/c/146/v1/files/853fbeab465919d4d03912494be3a69e8fd44dd49838242c9396ee21dfa1f102-35391/figures/ev-genes-chart.svg
+- `figures/ev-depth-chart.svg` | HTTP 200 | 34326 bytes | SHA-256 `94d62073802079a63e2a2ca038811a5386031bdb44da4bbff2c056e1ec8f0f0f` | https://conjectures.claude.com/data/c/146/v1/files/94d62073802079a63e2a2ca038811a5386031bdb44da4bbff2c056e1ec8f0f0f-34326/figures/ev-depth-chart.svg
+- `figures/ev-hic-chart.svg` | HTTP 200 | 37597 bytes | SHA-256 `a62e1af1d1e5b53356f8c612ae1bb81b69471036cff88ef546ad9e334ef25a78` | https://conjectures.claude.com/data/c/146/v1/files/a62e1af1d1e5b53356f8c612ae1bb81b69471036cff88ef546ad9e334ef25a78-37597/figures/ev-hic-chart.svg
+- `share.png` | HTTP 200 | 47822 bytes | SHA-256 `f64b8c1515d59d0e508c46c9edd6bd822c8697721925557ff6de8eb8dca688ef` | https://conjectures.claude.com/data/c/146/v1/files/f64b8c1515d59d0e508c46c9edd6bd822c8697721925557ff6de8eb8dca688ef-47822/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Eukaryotes are thought to keep essential protein-coding genes on chromosomes or in organelle genomes of bacterial origin. If the conjecture is correct, the soil fungus *Conidiobolus coronatus* would be an exception, keeping dozens of housekeeping genes only on extrachromosomal DNA. Because one of these genes encodes a replicative polymerase, the fungus would need this DNA to copy its chromosomes. This additional genome could have arisen when a virus-derived plasmid captured host genes. Viruses would then join bacteria as a source of essential eukaryotic genomes, as proposed for the nucleus.
 
+### Block `sum`
+
 Extrachromosomal DNA can carry cellular genes, both in bacteria [1] and, on a smaller scale, in amoebae [2] and fungi [3][4]. However, the virus-like plasmids of early-diverging fungi [5] are not known to carry essential cellular genes. A reanalysis of two genome assemblies from one such fungus, *Conidiobolus coronatus*, now places virus-like plasmid genes on about 1 Mb of multi-copy DNA that neither assembly joins to a chromosome. The same DNA carries *POL3* and 80 other intron-free cellular genes that were not detected on the chromosomes. Raw DNA reads do not reveal a second *POL3* either, and RNA reads show that the gene is transcribed (Fig. 1a). Moreover, in Hi-C data from one lineage of the fungus, the multi-copy DNA contacts the chromosomes only one-tenth as often as they contact one another (Fig. 1c). *C. coronatus* may thus keep its only *POL3* on extrachromosomal DNA (Fig. 1a).
+
+### Block `fig`
 
 ![A typical eukaryote carries POL3 on a chromosome, whereas in Conidiobolus coronatus it is found only on multi-copy DNA proposed to lie outside the chromosomes and to supply the polymerase that copies them, above bars of genes found on chromosomes and of Hi-C contact with chromosomes, which is low in one lineage and inconclusive in others.](figure.svg)
 
 The fungus *Conidiobolus coronatus* may keep its only *POL3*, the DNA polymerase δ gene, outside its chromosomes. (a) Typical eukaryotes transcribe *POL3* from a chromosome, whereas *C. coronatus* transcribes it from multicopy DNA (about 1 Mb), which carries 80 other cellular genes and 4 virus-like plasmid genes and maps as two circles in one assembly. Dashes mark features proposed or not found. (b) Chromosome searches recovered 126 and 125 of 127 control genes (known chromosomal genes) in the two assemblies but none of 81 genes, including *POL3*, selected for lacking a detectable chromosomal copy. All 81 lie on multicopy DNA (ring). (c) Hi-C contact with chromosomes, which reflects physical proximity, is shown relative to the rate between chromosomes (set to 1). This ratio is 0.18 for mitochondrial DNA, the extrachromosomal control, based on few contacts. For the multicopy DNA, it is 0.10 in the lineage of isolate 20220622F, based mostly on one library, and an inconclusive 0.34 in other lineages. Whiskers show 95% intervals (0.07–0.14 and 0.24–0.45, respectively), and n is the number of libraries.
 
-### Two genome assemblies place the only detected *POL3* and 80 other intron-free cellular genes beside virus-like plasmid genes, on multi-copy DNA that is not joined to any chromosome.
+### Block `ev-genes`: Two genome assemblies place the only detected *POL3* and 80 other intron-free cellular genes beside virus-like plasmid genes, on multi-copy DNA that is not joined to any chromosome.
 
 In reanalyzed assemblies of two *C. coronatus* lineages [6][7], searches of the chromosomes recovered 126 (isolate 20220622F) and 125 (strain NRRL 28638) of 127 chromosomal genes used as controls, but not *POL3* or 80 other cellular genes (Figs. 1b, 2a). These 81 genes lie instead on multi-copy DNA, which spans 0.85 Mb in strain NRRL 28638 and 1.12 Mb in isolate 20220622F. In this isolate, the DNA maps as two circles (Fig. 2a), and its contigs lack the telomere repeats that cap most chromosome ends. The multi-copy DNA also carries four intact polymerase and helicase genes from virus-like plasmids, including a locus previously interpreted as an endogenous viral element [8]. *POL3*, however, groups with cellular rather than viral polymerases in one phylogeny, next to its ortholog from *C. incongruus*. This related fungus shares 70 of the 81 genes, which argues against contamination. Two observations point instead to relocation from the chromosomes. First, all 33 assessable ancestral chromosomal sites of genes on the multi-copy DNA are empty, compared with 15 of 110 sites of chromosomal controls (18 of 30 and 3 of 44 sites, respectively, under stricter scoring). At 25 of the 33 empty sites, the interval between the flanking genes is shorter than in *C. incongruus*. Second, the 60 genes with scored positions lack 281 of the 284 introns found in their orthologs from another relative, *Neoconidiobolus* (the other three positions contain in-frame insertions), whereas intron-rich chromosomal controls retain over half (277 of 513; Fig. 2b). Most of the 81 genes could therefore be copies of spliced mRNAs that replaced their chromosomal originals, as reported for some human retrogenes [9].
 
@@ -29,7 +43,7 @@ Two *Conidiobolus coronatus* assemblies place *POL3* and 80 other cellular genes
 - **Method** The 81 genes were selected as one-to-one orthologs that were complete on the multi-copy DNA in both assemblies, without another match reaching half their bit score. Ancestral sites were sought for a partly overlapping set of 80 genes, and 28 of the 33 assessable sites belong to the 81 genes. A site was assessable if the genes that flank the gene in *C. incongruus* lie close together on a *C. coronatus* chromosome, and its length was the interval between them. In a test of the 70 shared genes, specified in advance, a reading frame was counted as broken if it matched its annotated protein only across a frameshift or stop codon. Plasmid genes were identified with HMMER (E-value 1e−5), and trees were built with MAFFT and IQ-TREE 3 (LG+G4). A custom program scanned the terminal 200 nucleotides of contigs for telomere repeats. Horizontal transfer was inferred from sequence identity, with post hoc criteria, and from trees of the yeast-derived gene *DUR1,2*.
 - **Outputs** Best chromosomal match, reading-frame continuity, and ancestral-site occupancy and length for each cellular gene. Intron presence at each ortholog intron position, and telomere repeats at each contig end.
 
-### Raw DNA reads from one cultured strain do not reveal a second *POL3* or a junction between the multi-copy DNA and single-copy chromosomal sequence.
+### Block `ev-depth`: Raw DNA reads from one cultured strain do not reveal a second *POL3* or a junction between the multi-copy DNA and single-copy chromosomal sequence.
 
 The assemblies could have missed either a chromosomal *POL3* or a junction that attaches the multi-copy DNA to a chromosome. A missed *POL3*, unless highly diverged, should appear in raw reads as a second version of the gene. However, six sequencing runs of strain NRRL 28638 contained only one version (Fig. 3a). In the four of these runs in which this version’s read depth was estimated separately, the depth was 2.5–5.3 times that of single-copy genes, depending on the run and the method, as expected for a gene on the multi-copy DNA (Fig. 3a). Measured over 49 genes, the read depth of this DNA exceeded chromosomal read depth in four cultures, including ARSEF 2731 (deposited as *C. firmipilleus*) of the 20220622F lineage. A six-frame translated search of reads from five cultures of *C. coronatus* and its closest relatives did not reveal another polymerase δ-type gene either. A missed junction, in turn, should appear as read pairs with one end in the multi-copy DNA and the other in a chromosome. Integration into single-copy sequence would yield 8–45 such pairs in each long-insert library of NRRL 28638, but these libraries did not reveal any convincing junction (Fig. 3b). Of 48 candidate junctions that recurred between libraries, most were attributed to shared sequence or chance, and even the three that resembled true junctions involved a copied chromosomal segment, a repeat, or only two read pairs. The reads therefore argue against integration into single-copy chromosomal sequence in this strain.
 
@@ -44,7 +58,7 @@ Raw reads of *Conidiobolus coronatus* NRRL 28638 reveal neither a second *POL3* 
 - **Method** Two contigs covering the same residues counted as two versions of a gene, and *POL3* versions were counted at three motifs in runs mostly from one BioSample. The six-frame translated search covered 35 NRRL 28638 runs and libraries of the four closely related cultures. Junctions were sought as links to chromosomal contigs that recurred in at least two of the four long-insert libraries, counting every read pair. Gene depth in the public Logan assembly of each library was normalized to 20 chromosomal genes, or to four single-version genes in NRRL 29146. The tests of depth, *POL3* version number, and link frequency were specified in advance. Over a dozen candidate junctions were discounted on exploratory criteria.
 - **Outputs** Relative depth for each library, number of sequence versions for each gene, and linking read pairs for each contig pair and library.
 
-### Hi-C data place the multi-copy DNA, including the *POL3* region, apart from the chromosomes in one lineage of the fungus but are inconclusive in others.
+### Block `ev-hic`: Hi-C data place the multi-copy DNA, including the *POL3* region, apart from the chromosomes in one lineage of the fungus but are inconclusive in others.
 
 Ordinary read pairs cannot distinguish extrachromosomal DNA from an integrated array or an extra chromosome. Physical proximity was therefore measured in public Hi-C libraries that are filed under other organisms but contain traces of *C. coronatus*. If the multi-copy DNA lies apart from the chromosomes, it should contact them far less often than they contact one another, giving a contact ratio below 0.15. Contact was indeed rare in the lineage of isolate 20220622F, where the ratio was 0.10 (95% interval 0.07–0.14; Figs. 1c, 4). Across five libraries from this lineage, the DNA made only 35 contacts with chromosomes, compared with 355 predicted from the interchromosomal rate. By contrast, the ratio was higher in other lineages, at 0.34 (0.24–0.45) across eight libraries. This value is above the 0.15 cutoff but below the ratio for the chromosomal array of ribosomal DNA (1.01). A separate analysis, based on few contacts, gave similar results for the 200-kb region that carries *POL3*. Its ratio was 0.13 in the 20220622F lineage but exceeded the cutoff in the others (0.44), as did that of mitochondrial DNA, the extrachromosomal reference (0.36; Fig. 4). The contacts thus fit an extrachromosomal location in the 20220622F lineage but leave the location undecided in the others.
 
@@ -59,7 +73,7 @@ Hi-C places multicopy DNA apart from chromosomes in *Conidiobolus coronatus* lin
 - **Method** Reads were mapped with mappy (at least 50 nucleotides, at least 85% identity, or 95% in the 20220622F lineage and for mitochondrial and ribosomal DNA, with stretches shared by the multi-copy DNA and the chromosomes masked, one best position) and deduplicated. Libraries with at least 99% identity to the 20220622F assembly were assigned to the 20220622F lineage, and the two lineage groups together included every Hi-C library except ERR13389743. A custom program divided the share of read ends joined to chromosomes by the corresponding share between chromosomal contigs. The second estimate for the 20220622F lineage used a different read placement and included ERR13389743. Nucleosome signal was compared in the two ATAC-seq libraries that showed a chromosomal nucleosome ladder, and 476 long reads of the multi-copy DNA were searched for junctions. The 0.15 cutoff and a range of 0.15–0.5 for weaker separation were specified in advance.
 - **Outputs** Observed and expected chromosome contacts, with 95% intervals, for each class of DNA and lineage group. Nucleosome signal for each class of DNA and ATAC-seq library. Presence of a chromosomal junction in each long read.
 
-### RNA-seq reads show that most of the 81 cellular genes, including *POL3*, are transcribed into unspliced mRNAs that poly(A) selection appears to miss.
+### Block `ev-rna`: RNA-seq reads show that most of the 81 cellular genes, including *POL3*, are transcribed into unspliced mRNAs that poly(A) selection appears to miss.
 
 In one cDNA library from *C. coronatus* NRRL 28638, reads matched 76 of the 81 cellular genes on the multi-copy DNA, about the same share as for chromosomal controls. For 66 genes, including *POL3*, reads came mostly from the coding strand, as expected of RNA rather than DNA. Although the genome annotation predicts some introns in the 81 genes, none of the 16 introns covered by reads was spliced out, compared with 34 of 35 chromosomal introns. This lack of splicing agrees with the intron loss seen in the assemblies. However, the transcripts were about 20–50 times scarcer than those of chromosomal genes. If this scarcity reflects poor recovery of mRNAs without poly(A) tails, it should be less marked in total RNA. Data from other samples containing the fungus fit this expectation. After poly(A) selection, the 52 tested genes of the multi-copy DNA reached only 0.009 times the RNA level of chromosomal genes. In total RNA from six studies, however, the same genes reached 0.3–1.1 times that level. Nearly every assessable gene of the multi-copy DNA, including *POL3*, was enriched at least tenfold in pooled total RNA relative to poly(A)-selected libraries and libraries of unknown type. Missing poly(A) tails could thus explain the scarcity.
 
@@ -70,12 +84,14 @@ In one cDNA library from *C. coronatus* NRRL 28638, reads matched 76 of the 81 c
 - **Method** Raw reads and RNA contigs from public Logan assemblies were assigned to genes by shared 25-mers, and splice junctions were scored as gaps relative to the genome. Chromosomal genes in the same libraries served as controls for abundance and splicing. Libraries rich in pre-rRNA were treated as total RNA. In a blind count, 52 genes found only on the multi-copy DNA were compared with 179 chromosomal genes. The enrichment of individual genes was measured against 26 libraries poor in pre-rRNA (11 poly(A)-selected and 15 of unknown type). Tails were counted directly and sought in libraries that capture short tails. The criterion for the comparison of library types and the short-tail test were specified in advance.
 - **Outputs** RNA detection, depth, and read strand for each gene. Splicing at each annotated intron, and poly(A) tails on each RNA contig.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Conidiobolus coronatus keeps the DNA polymerase δ gene POL3 solely outside its chromosomes…*
 
 1. **Are *POL3* and its neighbors transcribed in the cytoplasm by a poxvirus-like RNA polymerase?** Essential genes that have left the chromosomes may also have left the nucleus, escaping its controls on gene expression. In the yeast *Kluyveromyces lactis*, cytoplasmic virus-like plasmids encode a poxvirus-like RNA polymerase [10] and make mRNAs without poly(A) tails [11]. The extrachromosomal DNA of *C. coronatus* carries virus-like plasmid genes, and the mRNAs from this DNA need no splicing and may lack tails, as if they bypassed nuclear processing. An answer could show that chromosome replication depends on a third transcription system, neither nuclear nor mitochondrial.
 2. **Does a plasmid DNA polymerase copy *POL3*, giving it a different mutation rate from that of chromosomal genes?** Leaving the chromosomes could have changed how fast dozens of housekeeping genes evolve. The extrachromosomal DNA maps as circles in one isolate but retains intact plasmid polymerase genes, and in *Saccharomyces cerevisiae*, altering a linear plasmid’s polymerase can raise that plasmid’s mutation rate [12] without affecting chromosome replication. Yet each captured gene should strengthen selection for accuracy, which in bacteria and eukaryotes appears to lower mutation rates as far as genetic drift allows [13]. The rate at *POL3* could show whether a virus-derived polymerase grows more accurate once its host depends on it.
+
+### Block `refs`
 
 1. Harrison et al. 2010, Trends in Microbiology. “Introducing the bacterial ‘chromid’: not a chromosome, not a plasmid.” Introduced the term ‘chromid’ for a class of bacterial replicon described as neither a chromosome nor a plasmid. [Link](https://doi.org/10.1016/j.tim.2009.12.010)
 2. Roster and Morris 2026, Methods and Protocols. “An Improved Method for the Isolation of Extrachromosomal DNA from the Pathogenic Free-Living Amoeba *Naegleria fowleri*.” *Naegleria* keeps all of its ribosomal DNA on a many-copy circular element. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13398248/)
@@ -91,20 +107,20 @@ In one cDNA library from *C. coronatus* NRRL 28638, reads matched 76 of the 81 c
 12. Arzumanyan et al. 2018, ACS Synthetic Biology. “Mutually Orthogonal DNA Replication Systems In Vivo.” In *Saccharomyces cerevisiae*, two cytoplasmic plasmids were each replicated by their own DNA polymerase, whose error rate could be raised by engineering, independently of genomic replication. [Link](https://doi.org/10.1021/acssynbio.8b00195)
 13. Sung et al. 2016, G3: Genes, Genomes, Genetics. “Evolution of the Insertion-Deletion Mutation Rate Across the Tree of Life.” Insertion and deletion rates in 14 eukaryotic and bacterial species appeared most compatible with selection reducing mutation rates per effective genome to a limit set by genetic drift. [Link](https://doi.org/10.1534/g3.116.030890)
 
-### NRRL 28638 assembly
+### Block `dat1`: NRRL 28638 assembly
 
 Draft genome assembly of *Conidiobolus coronatus* NRRL 28638 (= ATCC 28846 = CBS 209.66)
 
 - [GCA_001566745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001566745.1/)
 
-### Isolate 20220622F assembly
+### Block `dat2`: Isolate 20220622F assembly
 
 Gapless PacBio HiFi genome assembly of *Conidiobolus coronatus* isolate 20220622F
 
 - [GCA_051363225.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051363225.1/)
 - [PRJNA1264516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1264516)
 
-### NRRL 28638 sequencing runs
+### Block `dat3`: NRRL 28638 sequencing runs
 
 Illumina and 454 long-insert DNA reads and two EST libraries of *C. coronatus* NRRL 28638
 
@@ -121,7 +137,7 @@ Illumina and 454 long-insert DNA reads and two EST libraries of *C. coronatus* N
 - [SRR427172](https://www.ncbi.nlm.nih.gov/sra/?term=SRR427172)
 - [SRR427173](https://www.ncbi.nlm.nih.gov/sra/?term=SRR427173)
 
-### Related culture DNA reads
+### Block `dat4`: Related culture DNA reads
 
 DNA reads of cultures with and without this DNA, and of three mixed samples
 
@@ -139,7 +155,7 @@ DNA reads of cultures with and without this DNA, and of three mixed samples
 - [ERR12983274](https://www.ebi.ac.uk/ena/browser/view/ERR12983274)
 - [SRR13105492](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13105492)
 
-### Relatives’ genome assemblies
+### Block `dat5`: Relatives’ genome assemblies
 
 Assemblies of *C. incongruus*, *C. obscurus*, *Neoconidiobolus thromboides*, *Capillidium*, and *Basidiobolus meristosporus*
 
@@ -150,7 +166,7 @@ Assemblies of *C. incongruus*, *C. obscurus*, *Neoconidiobolus thromboides*, *Ca
 - [GCA_037055185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037055185.1/)
 - [GCA_002104905.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002104905.1/)
 
-### Host-sample chromatin libraries
+### Block `dat6`: Host-sample chromatin libraries
 
 Hi-C, ATAC-seq, and long-read runs filed under insects, springtails, and plants and containing DNA of the fungus, and one histone ChIP run
 
@@ -178,6 +194,6 @@ Hi-C, ATAC-seq, and long-read runs filed under insects, springtails, and plants 
 - [ERR6912520](https://www.ebi.ac.uk/ena/browser/view/ERR6912520)
 - [SRR33155492](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33155492)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

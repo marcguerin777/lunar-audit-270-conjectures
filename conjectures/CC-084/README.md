@@ -1,19 +1,25 @@
 # CC-084 — Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist’s mitochondrial RNA
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-084-1018793612799167957
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-084-1018793612799167957`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-084-C1 | A: Identity & Existence | Public source datasets cited for CC-084 (Hundreds of helical-repeat proteins may each specify one T-to-G change in a pea | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (3VW4); 28 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-084-C2 | C: Biological Context | Peat metagenomes and metatranscriptomes reveal an uncultured protist whose mitochondrial RNA shows G at hundreds of site | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-084; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-084-C3 | B: Molecular Coherence | Metagenome assemblies show that the protist encodes hundreds of helical-repeat proteins, and a fitted code loosely match | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-084; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-084-C4 | B: Molecular Coherence | Synonymous substitutions in the mitochondrial genomes of three close relatives suggest that selection preserves the pred | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-084; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-084-C5 | B: Molecular & Structural | DNA-binding simulations on ESMFold2 structure models also recover more T-to-G sites with real proteins than with shuffle | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 3VW4 (1 local PDBs) verified: n_CA=242, mean CA-CA=3.8 A, Rg=30.841 A, clashes=0. |
-| CC-084-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-084: Hundreds of helical-repeat proteins may each sp | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-084-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-084: Hundreds of helical-repeat proteins m | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-084; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-084-C1` | `ev-sites` | Peat metagenomes and metatranscriptomes reveal an uncultured protist whose mitochondrial RNA shows G | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 22246/22399 (99.31%) vs 2/436 (0.45%), delta=+98.86 pp, z=+129.18 | SVG bar geometry (figure.svg): bar=100.00% vs text=99.32% (delta | `LUNAR-25.1-CLM-084-0311-1469598103986238736` |
+| `CC-084-C2` | `ev-match` | Metagenome assemblies show that the protist encodes hundreds of helical-repeat proteins, and a fitte | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 27/121 = 22.31% | SVG label check (figures/ev-match-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-084-0312-1469598103986490708` |
+| `CC-084-C3` | `ev-kin` | Synonymous substitutions in the mitochondrial genomes of three close relatives suggest that selectio | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 8% | `LUNAR-25.1-CLM-084-0313-1469598103986287551` |
+| `CC-084-C4` | `ev-physics` | DNA-binding simulations on ESMFold2 structure models also recover more T-to-G sites with real protei | **CONFIRMED_BY_PUBLIC_DATA** | SVG label check (figures/ev-physics-chart.svg): 3 numerical values matched in published SVG | Public PDB 3D geometry: 3VW4 (Ca=242, clashes=0, Rg=30.841 A) | `LUNAR-25.1-CLM-084-0314-1469598103986289490` |

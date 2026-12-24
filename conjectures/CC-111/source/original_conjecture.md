@@ -1,20 +1,33 @@
-# CC-111: Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids
+# Original Conjecture CC-111 — Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids
 
-- Official URL: https://conjectures.claude.com/genome-gazing/111
-- Catalog version: 3 (2026-12-17T16:20:00Z)
-- Official content_sha256: dd260cfd2186a11ac54005aa48149d8b8c9b036ca44ad3924cc234d1ea0b7817
+- **Official URL**: https://conjectures.claude.com/c/111
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:00Z
+- **Content SHA-256**: `dd260cfd2186a11ac54005aa48149d8b8c9b036ca44ad3924cc234d1ea0b7817`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-structures-chart.svg` | HTTP 200 | 419073 bytes | SHA-256 `1a01e16084f7da40331f705c08ab791d62db5ae377daadca87cec2437766dbe3` | https://conjectures.claude.com/data/c/111/v3/files/1a01e16084f7da40331f705c08ab791d62db5ae377daadca87cec2437766dbe3-419073/figures/ev-structures-chart.svg
+- `figure.svg` | HTTP 200 | 71726 bytes | SHA-256 `23fe1dc60ca303668b2ad406b589999a3a59b0048ec2f9907fe1fbbbb1ad79e9` | https://conjectures.claude.com/data/c/111/v3/files/23fe1dc60ca303668b2ad406b589999a3a59b0048ec2f9907fe1fbbbb1ad79e9-71726/figure.svg
+- `share.png` | HTTP 200 | 41941 bytes | SHA-256 `2958c6891a843ace07dfb8c17590346fbe75c23364ea028bc3625f2a848b83e0` | https://conjectures.claude.com/data/c/111/v3/files/2958c6891a843ace07dfb8c17590346fbe75c23364ea028bc3625f2a848b83e0-41941/share.png
+- `figures/ev-rna-chart.svg` | HTTP 200 | 38052 bytes | SHA-256 `da9b8cbb7ddeff618192b80bdaf8fe7c2d45a900db7f848bac4558e64c60267d` | https://conjectures.claude.com/data/c/111/v3/files/da9b8cbb7ddeff618192b80bdaf8fe7c2d45a900db7f848bac4558e64c60267d-38052/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Antibodies normally consist of paired heavy and light chains, and an unpaired heavy chain is held inside the cell by its CH1 domain. Among healthy mammals, the only known exceptions are camelids, which splice out the CH1 exon and secrete heavy-chain-only antibodies. If the conjecture is correct, common hippos would also make such antibodies, but from an inherited gene in which this exon is deleted. Antibodies without light chains would then have evolved more than once in mammals, through different mutations.
 
+### Block `sum`
+
 Heavy-chain-only antibodies are thought to have arisen convergently in cartilaginous fishes and camelids [1]. In camelids, these antibodies make up a large share of circulating immunoglobulin [2] and lack the first constant domain (CH1), whose exon is skipped because of a splice-site mutation [3]. Deleting this exon in mice likewise yields serum IgG1 without detectable κ light chains [4]. The common hippo genome now reveals a natural deletion of the same exon from an IgG gene, termed *H1* (Fig. 1a). This deletion was found in genomic reads from all five common hippos examined, including two parents and their calf, but not in reads from pygmy hippos. Among more distant relatives, whales and ruminants retain a CH1-like exon in nearly all detected IgG genes. In bulk RNA-seq from one common hippo, *H1* supplied about a quarter of IgG transcripts (Fig. 1c). Common hippos may thus make heavy-chain-only IgG from an inherited gene that lost CH1 independently of the camelid splice-site mutation.
+
+### Block `fig`
 
 ![Gene, mRNA and antibody are compared for conventional IgG with CH1 and light chains, camelid IgG whose CH1 exon is skipped, and common hippo H1 whose CH1 exon is deleted and whose heavy-chain-only antibody is dashed as proposed, above bars showing the deletion in all five common hippos but neither of two pygmy hippos, and H1 supplying 27% of spliced IgG reads in one hippo.](figure.svg)
 
 Common hippos may have evolved heavy-chain-only IgG independently of camelids. (a) In most mammals, IgG heavy chains comprise a variable domain (V), a hinge, and three constant domains (CH1–CH3), of which CH1 binds light chains. In camelids, a splice-site mutation causes skipping of the CH1 exon, whereas in the common hippo IgG gene *H1*, this exon is deleted and the hinge is skipped, giving V–CH2–CH3 mRNA. Angled lines mark splicing, and dashes mark the proposed antibody. (b) In all five common hippos examined, at most four of which are unrelated, genomic reads showed the CH1 deletion in *H1* (195 reads). Two pygmy hippos (control) yielded no such reads, although 26 and 33 were expected if these hippos carried the deletion. (c) In RNA-seq from pooled tissues of one common hippo, 3,571 of 13,324 spliced IgG reads at the start of CH2 (27%) lack CH1 and are attributed to *H1*. Estimates of this share span 16–39% across measures.
 
-### Genomic reads reveal the CH1-deleted IgG gene *H1* in all five common hippos examined but not in pygmy hippos.
+### Block `ev-dna`: Genomic reads reveal the CH1-deleted IgG gene *H1* in all five common hippos examined but not in pygmy hippos.
 
 In the reference genome of the common hippo (*Hippopotamus amphibius*), the IgG gene *H1* has lost its CH1 exon through a 1,091-nucleotide deletion. Whole-genome reads showed the same deletion breakpoint in each of five animals (195 reads in total; Fig. 1b). These data also contained two other markers of *H1*, which lie in the hinge and CH2 regions that normally follow CH1. One is a GT-to-AT substitution that inactivates the hinge splice donor (254 reads from four animals). The other is an adenine at position 93 of the CH2 exon (A93), which distinguishes *H1* from the remaining IgG genes (244 reads). By contrast, 812 gigabases of reads from pygmy hippos (*Choeropsis liberiensis*) did not contain the breakpoint or either of the other two markers, although most read sets covered all three sites. Two pygmy hippos examined in more detail were expected to yield 26 and 33 reads across the breakpoint if they carried the deletion, but neither yielded any (Fig. 1b). A pygmy hippo genome assembly likewise lacks *H1*. The deletion was thus found only in common hippos, where its shared breakpoint supports an inherited origin.
 
@@ -25,7 +38,7 @@ In the reference genome of the common hippo (*Hippopotamus amphibius*), the IgG 
 - **Method** The breakpoint and the two other markers were detected in raw reads by exact matching of short sequences, with the unaltered sequences as coverage controls. CH2 positions were counted from the exon’s first complete codon. Reads matching the deletion site in two pygmy hippos (ERR13148090, SRR13515416) and one common hippo (SRR17072457) were also aligned to every IgG gene of both species. Expected numbers of breakpoint reads were derived from sequencing depth or from reads across a second gene’s junction. Mitochondrial DNA and 1,144 polymorphic 31-mers were compared to assess relatedness, and two nearly identical read sets were counted as one animal.
 - **Outputs** Numbers of reads with the *H1* sequence or the unaltered sequence at each site, for each animal or read set, and of differing 31-mers for each pair of read sets.
 
-### Bulk RNA-seq from one common hippo indicates that *H1* is expressed and accounts for about a quarter of IgG transcripts.
+### Block `ev-rna`: Bulk RNA-seq from one common hippo indicates that *H1* is expressed and accounts for about a quarter of IgG transcripts.
 
 In pooled tissues of one adult female, some IgG transcripts lacked both CH1 and the hinge, with the J segment of the variable (V) domain spliced directly to CH2. This junction made up 27% of the spliced reads at the start of CH2 (3,571 of 13,324; Fig. 2a). Informative read pairs with this junction almost always carried the *H1*-specific nucleotide A93 (309 of 310 distinct pairs), whereas pairs with the hinge spliced to CH2 almost never did (4 of 772; Fig. 2b). The transcripts lacking CH1 and the hinge therefore come from *H1* and not from exon skipping in other IgG genes. Estimates from less reliable markers indicate that *H1* also supplied 25–36% of transcripts encoding the secreted form of IgG. Moreover, the V domains assigned to *H1* were unusual in framework 2, a region that normally contacts the light chain but has hydrophilic residues in camelid heavy-chain-only antibodies [3]. Position 44 likewise had a hydrophilic residue (Glu or Asp) in 17 of 29 *H1* lineages (B-cell clones) but in none of 26 conventional lineages. Most *H1* lineages also had Cys at position 47 (22 of 29), whereas few conventional lineages did (2 of 26). These differences suggest that *H1* uses a distinctive set of V domains in this animal.
 
@@ -40,7 +53,7 @@ RNA-seq from pooled tissues of one common hippo indicates that the gene *H1* sup
 - **Method** A custom program classified deduplicated read pairs, selected by exact k-mers, according to the exon that follows J or precedes CH2. The *H1* share was also estimated from translated junction sequences and *H1*-specific nucleotides. For the secreted form, this share was estimated post hoc from linked nucleotides, which mark *H1* in three-quarters to five-sixths of read pairs. Lineages were grouped by their first CDR3 residues and scored at positions 44, 47, and 103 (Kabat numbering). Ratios of light-chain to heavy-chain RNA were estimated from exon coverage and translated k-mers. The direct searches for the secreted and membrane-bound forms and the criteria for V use were specified in advance. In an exploratory count, junctions were also examined for in-frame insertions, which somatic hypermutation can produce [5].
 - **Outputs** Read pairs with A93 for each junction type, the *H1* share of IgG transcripts, the V-domain residues of each lineage, and the ratio of light-chain to heavy-chain RNA in each run.
 
-### In structure predictions, most H1 variable domains dock poorly with light chains, but two of the four most completely sequenced domains dock well.
+### Block `ev-structures`: In structure predictions, most H1 variable domains dock poorly with light chains, but two of the four most completely sequenced domains dock well.
 
 Even without CH1, a heavy chain could contact a light chain through its variable (V) domain. To assess this possibility, hippo V domains were modeled with hippo light chains, and docking was scored by the confidence of each predicted interface (ipSAE; Fig. 3a). Because RNA-seq reads covered only part of each domain, the missing framework residues were filled in from germline V genes. Among the controls, 14 conventional hippo domains scored high (0.43–0.91), whereas camelid VHH domains, which function without light chains, scored near zero (0.01–0.02). Of 23 H1 domains selected for having one cysteine in the CDR3 loop, most scored closer to the camelid controls, and the median score was 0.14. However, the results were mixed for the four most completely sequenced H1 domains, the only ones in which reads covered more than half of the V exon. Two of them docked with light chains, scoring within the conventional range (0.58 and 0.70), whereas the other two scored below it (0.01 and 0.38; Fig. 3b). The models therefore leave open whether expressed H1 chains pair with light chains.
 
@@ -55,7 +68,7 @@ Predicted docking with hippo light chains is scored by interface confidence (ipS
 - **Method** Structures were predicted with ESMFold2 (three seeds, without alignments). Light-chain interfaces were scored by ipSAE, and the criterion for docking was specified in advance.
 - **Outputs** The ipSAE score of the light-chain interface for each V domain.
 
-### Genome assemblies show that whales and ruminants, both relatives of hippos, retain a CH1-like exon in nearly all detected IgG genes, suggesting separate losses in hippos and camelids.
+### Block `ev-genomes`: Genome assemblies show that whales and ruminants, both relatives of hippos, retain a CH1-like exon in nearly all detected IgG genes, suggesting separate losses in hippos and camelids.
 
 Hippos and camelids are both even-toed ungulates [6] and could have inherited the loss of CH1 from a common ancestor. A review has stated, however, without citing a source or any hippo data, that even-toed ungulates other than camelids, including the group that holds pigs and hippos, lack functional heavy-chain-only antibodies [7]. If the loss was inherited, relatives such as whales and ruminants should share it. However, a search of 82 assemblies of even-toed ungulates and whales found a CH1-like exon in 66 IgG genes from whales (including dolphins) and in 99 from ruminants. The exon was missing from only one gene in each group, and both of these genes came from draft assemblies. Moreover, hippos and camelids lost CH1 through different kinds of mutation: in camelids, the exon is skipped because of a G-to-A substitution in its splice donor [3], whereas in the hippo gene *H1* the exon itself is deleted (Fig. 1a). Together with the absence of the deletion from pygmy hippo reads, these results favor separate losses over a single ancestral one.
 
@@ -66,12 +79,14 @@ Hippos and camelids are both even-toed ungulates [6] and could have inherited th
 - **Method** Constant exons were located by protein search and aligned to hippo CH1 and CH2 (Smith-Waterman, parasail, BLOSUM62). CH1 was scored as present if a matching exon lay on the same strand as CH2, 300–4,000 nucleotides upstream. V genes were examined at residues 44, 45, and 47, and the divergence of *H1* from its most closely related genes was compared with that of six ortholog pairs. Keyword searches of the literature found predictions of hippo V genes [8] but did not find a report of hippo antibody constant genes.
 - **Outputs** Numbers of IgG genes with and without CH1 in each family, species whose V genes encode Glu44 or Cys47, and the sequence divergence of *H1*.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If common hippos make heavy-chain-only antibodies that evolved independently of those in camelids…*
 
 1. **Do hippo H1 antibodies replace the light chain with a binding loop tethered to cysteine 47?** Antibodies that independently lost their light chains offer a rare test of whether evolution repeats itself. In camels, the binding loop CDR3 can rest partly where a light chain would dock [9], and a disulfide between CDR3 and another loop improves stability and binding [10]. Most H1 clones sampled from one hippo have cysteine 47 on this docking surface, and some have a lone CDR3 cysteine. A bond between these cysteines could show that hippos and camels reached similar structural solutions.
 2. **Without a hinge, do H1 antibodies swap halves and come to bind two different targets?** Each B cell makes antibodies with identical halves, so trading halves after secretion would create combinations that no cell encodes. Human IgG4 becomes bispecific in this way [11], whereas human IgG2 and IgG3 need disulfides between their heavy chains to stay whole [12]. *H1* transcripts lack the hinge that normally supplies these bonds, so H1 chains could change partners unless their CH3 domains pair tightly. An answer might reveal antibodies that bind each target with one arm, blocking that target without forming inflammatory clusters.
+
+### Block `refs`
 
 1. Flajnik et al. 2011, PLoS Biology. “A Case Of Convergence: Why Did a Simple Alternative to Canonical Antibodies Arise in Sharks and Camels?” This review argued that heavy-chain-only antibodies arose convergently in camelids and cartilaginous fish, with single-domain variable regions emerging at least four times in vertebrates. [Link](https://doi.org/10.1371/journal.pbio.1001120)
 2. Nguyen et al. 2003, Immunology. “Heavy‐chain only antibodies derived from dromedary are secreted and displayed by mouse B cells.” Noted that heavy-chain-only antibodies form half of camelid circulating immunoglobulins but are absent from other healthy mammals, and showed mouse myeloma cells secreted dromedary heavy-chain antibodies. [Link](https://pubmed.ncbi.nlm.nih.gov/12709022/)
@@ -86,14 +101,14 @@ Hippos and camelids are both even-toed ungulates [6] and could have inherited th
 11. Kolfschoten et al. 2007, Science. “Anti-Inflammatory Activity of Human IgG4 Antibodies by Dynamic Fab Arm Exchange.” Human IgG4 antibodies became bispecific by exchanging half-molecules, a process that depended on the CH3 domain and was proposed to underlie their anti-inflammatory activity. [Link](https://doi.org/10.1126/science.1144603)
 12. Rispens et al. 2014, Journal of Biological Chemistry. “Dynamics of Inter-heavy Chain Interactions in Human Immunoglobulin G (IgG) Subclasses Studied by Kinetic Fab Arm Exchange.” Human IgG2 and IgG3 needed disulfides between their heavy chains to avoid splitting into half-molecules, whereas contacts between CH3 domains were strong enough to keep IgG1 intact. [Link](https://doi.org/10.1074/jbc.m113.541813)
 
-### Hippo tissue RNA
+### Block `dat1`: Hippo tissue RNA
 
 RNA-seq of a tissue pool from one adult female *Hippopotamus amphibius*
 
 - [PRJNA293689](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA293689)
 - [SRR2183469](https://www.ncbi.nlm.nih.gov/sra/?term=SRR2183469)
 
-### Common hippo genomic reads
+### Block `dat2`: Common hippo genomic reads
 
 Whole-genome reads of common hippos, including the reference animal
 
@@ -108,7 +123,7 @@ Whole-genome reads of common hippos, including the reference animal
 - [PRJNA1142151](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1142151)
 - [PRJNA767781](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA767781)
 
-### Pygmy hippo genomic reads
+### Block `dat3`: Pygmy hippo genomic reads
 
 Whole-genome, duplex-sequencing (filed as amplicon), and whole-genome-amplified reads of *Choeropsis liberiensis*
 
@@ -130,7 +145,7 @@ Whole-genome, duplex-sequencing (filed as amplicon), and whole-genome-amplified 
 - [ERR15521049](https://www.ebi.ac.uk/ena/browser/view/ERR15521049)
 - [ERR15521096](https://www.ebi.ac.uk/ena/browser/view/ERR15521096)
 
-### Hippo genome assemblies
+### Block `dat4`: Hippo genome assemblies
 
 Reference assemblies of the common hippo and the pygmy hippo
 
@@ -139,13 +154,13 @@ Reference assemblies of the common hippo and the pygmy hippo
 - [GCA_964059215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964059215.1/)
 - [GCA_023065765.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023065765.1/)
 
-### Cattle antibody repertoires
+### Block `dat5`: Cattle antibody repertoires
 
 Antibody repertoire sequences of *Bos taurus*
 
 - [PRJNA607961](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA607961)
 
-### Antibody structures
+### Block `dat6`: Antibody structures
 
 Experimental structures of antibody V domains, including camelid VHH
 

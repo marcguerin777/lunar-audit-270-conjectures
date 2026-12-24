@@ -1,20 +1,34 @@
-# CC-287: Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9
+# Original Conjecture CC-287 — Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9
 
-- Official URL: https://conjectures.claude.com/genome-gazing/287
-- Catalog version: 1 (2026-12-17T16:21:54Z)
-- Official content_sha256: 39559eb772cc14c8bd896e2a2947f988e7a518b78e4baec3faa166ddd8d2f1f5
+- **Official URL**: https://conjectures.claude.com/c/287
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:54Z
+- **Content SHA-256**: `39559eb772cc14c8bd896e2a2947f988e7a518b78e4baec3faa166ddd8d2f1f5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 44908 bytes | SHA-256 `5043e423fc2f523cfe1529decb482860141d57c7b884d6e8188957d525d5831e` | https://conjectures.claude.com/data/c/287/v1/files/5043e423fc2f523cfe1529decb482860141d57c7b884d6e8188957d525d5831e-44908/share.png
+- `figure.svg` | HTTP 200 | 32250 bytes | SHA-256 `645402c78e3148d05c304b023d75b97b39d7a586327514cc5f994a9af0feb69d` | https://conjectures.claude.com/data/c/287/v1/files/645402c78e3148d05c304b023d75b97b39d7a586327514cc5f994a9af0feb69d-32250/figure.svg
+- `figures/ev-homolog-chart.svg` | HTTP 200 | 19033 bytes | SHA-256 `8532654b5893a4e77c8f690674295ae9f6bf883f94baee65a4a1bd688abb5cd4` | https://conjectures.claude.com/data/c/287/v1/files/8532654b5893a4e77c8f690674295ae9f6bf883f94baee65a4a1bd688abb5cd4-19033/figures/ev-homolog-chart.svg
+- `figures/ev-units-chart.svg` | HTTP 200 | 20084 bytes | SHA-256 `fb996a06fb7dfefa8e3937146ee81d4b29e43c8deb6ccbf04002a0d4cd1554fc` | https://conjectures.claude.com/data/c/287/v1/files/fb996a06fb7dfefa8e3937146ee81d4b29e43c8deb6ccbf04002a0d4cd1554fc-20084/figures/ev-units-chart.svg
+- `figures/ev-search-chart.svg` | HTTP 200 | 17639 bytes | SHA-256 `ffec139e6ea790826afa0a3c1cd26f58211b5f0ca0fba63c746c7024de95da08` | https://conjectures.claude.com/data/c/287/v1/files/ffec139e6ea790826afa0a3c1cd26f58211b5f0ca0fba63c746c7024de95da08-17639/figures/ev-search-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The nuclease Cas9 is normally guided by two RNAs from separate genes. One comes from a CRISPR array, in which short repeats alternate with targeting sequences called spacers. The other, the tracrRNA, pairs with the repeat to form the scaffold that Cas9 binds. If the conjecture is correct, a much longer repeat in some uncultured bacteria would supply the whole scaffold, making each repeat–spacer unit a complete guide gene. Two cooperating RNA genes could thus have evolved into one, as proposed for nuclease-dead Cas12f guides.
 
+### Block `sum`
+
 Some regulatory Cas9 guides naturally combine targeting sequence and scaffold in a single RNA [1][2]. Arrays of single-guide RNAs accompany a few IscB nucleases [3], and tandemly encoded single guides copurify with two nuclease-dead Cas12f homologs [4]. The phage type V nuclease Casλ uses a repeat-derived crRNA resembling a crRNA–tracrRNA hybrid, with no tracrRNA detected in its locus [5]. Nevertheless, a separate tracrRNA [6] is predicted in nearly all surveyed type II (Cas9) CRISPR systems [7]. Metagenomes now reveal a tracrRNA homolog inside the unusually long repeats of two type II lineages (Fig. 1a). Repeats from one contig of each lineage matched related tracrRNAs better than shuffled sequences did (scores of 20.9 and 36.6 bits, compared with at most 13.3 in the same test; Fig. 1b). Outside the repeats, an ordinary tracrRNA gene was not detected on any of 11 contigs from these and other long-repeat lineages. Moreover, a few RNAs in metatranscriptomes ran from a spacer into a long repeat’s scaffold. In some uncultured bacteria, each long repeat and its spacer may thus form a self-contained Cas9 guide gene that supplies the whole scaffold without a separately encoded tracrRNA (Fig. 1a).
+
+### Block `fig`
 
 ![Gene maps compare an ordinary system, whose CRISPR array and separate tracrRNA gene give Cas9 two RNAs, with a long repeat that holds a tracrRNA homolog and, with its spacer, may give Cas9 one RNA, above bar charts of tracrRNA homology scores and of loci with a separate tracrRNA candidate.](figure.svg)
 
 Long CRISPR repeats and their spacers (targeting sequences) may form self-contained Cas9 guide genes in some uncultured bacteria. (a) Ordinarily, a separately encoded RNA, the tracrRNA, pairs with the 36-nt repeat to form the two-RNA scaffold that Cas9 binds. A long repeat (162 or 182 nt) containing a tracrRNA homolog would supply the whole scaffold in one RNA. Dashed parts are proposed or were not found, and RNA folds are generic. (b) Long repeats from CRISPR lineages H and A (one contig each) scored 36.6 and 20.9 bits, respectively, against models of related tracrRNAs. Shuffled DNA (control) scored at most 13.3 bits in the same test and 20.5 in a larger, 10-Mb test for lineage A. (c) Separate tracrRNA candidates, sequences that could pair extensively with the repeat, were detected on 0 of 11 long-repeat contigs and near 15 of 16 ordinary arrays (control, with repeats of typical length). The search was more lenient for ordinary arrays and would usually miss short tracrRNAs.
 
-### Metagenomic sequences reveal a tracrRNA homolog inside the long repeats of two type II CRISPR lineages.
+### Block `ev-homolog`: Metagenomic sequences reveal a tracrRNA homolog inside the long repeats of two type II CRISPR lineages.
 
 Unusually long repeats, of more than 42 bp, were reported at type II-C loci linked to the transposase gene *tnpA* [3]. In several type II lineages, the repeats are far longer than the usual 36 nucleotides (nt). These long repeats were compared with covariance models that describe the sequence and structure of tracrRNAs from related loci with ordinary repeats. Matches were found in two lineages, designated A and H, whose repeats measure 162 and 182 nt, respectively (Fig. 2a). The repeats scored 20.9 bits in A and 36.6 bits in H, whereas shuffled sequences in the same test scored at most 13.3 bits (Fig. 2b). Four further H-lineage loci matched the charted H model, left unchanged, in a separate test (28.1–37.9 bits, compared with up to 21.9 at that test’s control sites), although only two of them, related to each other, differ enough from H to test the model independently (Fig. 2b). Two other relatives of H also matched, although the weaker scored no higher than control sites resembling transcription terminators (up to 23.5 bits). In another lineage, from the phylum Chlamydiota, the best match at some loci lay within a repeat–spacer unit, but the scores were less convincing and homology there remains tentative. Thus, at least in A and H, the repeats show the tracrRNA homology expected if they supply the whole guide scaffold.
 
@@ -29,7 +43,7 @@ Long CRISPR repeats of lineages A and H match related tracrRNAs, although only A
 - **Method** Covariance models were built without the tracrRNA bases that pair with the repeat. Controls were shuffled sequences, reversed DNA, and sites resembling transcription terminators. The expectation of matches in three lineages and the cutoff of the stricter test, with its two-lineage minimum, were specified in advance. The uniform count, the looser criterion (outscoring the contig’s own controls), and the charted A model’s training cores were set after scores were seen.
 - **Outputs** Homology score, in bits, for each repeat and control sequence.
 
-### A search of 11 metagenomic contigs did not detect an ordinary tracrRNA gene outside the long repeats.
+### Block `ev-search`: A search of 11 metagenomic contigs did not detect an ordinary tracrRNA gene outside the long repeats.
 
 The DNA around long repeats was searched for a separate tracrRNA, which self-contained guide genes would not need. Because an ordinary tracrRNA pairs extensively with the repeat, sequences capable of such pairing were taken as candidates. None was detected on any of the 11 long-repeat contigs, each examined over 9–67 kb. By contrast, a more lenient version of this search detected candidates near 15 of 16 ordinary arrays (Figs. 1c, 3). A second search focused on the flanks of 18 long-repeat loci, up to 10 kb on each side. Although this flank search recovers about 80% of ordinary tracrRNAs, it returned only one unresolved candidate, just upstream of *cas9* in lineage D (Fig. 3). Searches over much greater distances, on three long-repeat contigs of 159–733 kb, did not add any significant candidates.
 
@@ -44,7 +58,7 @@ No ordinary tracrRNA gene was detected outside the long repeats on 11 contigs. M
 - **Method** The contig search paired the first 16–36 nt of each repeat with both DNA strands. In the flank search, a custom program paired the first or last 36 nt with both strands, with arrays masked, and detection required *P* ≤ 0.05 against shuffled sequences. Four of the GTDB loci were searched only with a related program. Sensitivity to a short tracrRNA was assessed at 11 loci, which partly differ from the 11 contigs. The rule that rejected a weakly pairing candidate in lineage A was exploratory.
 - **Outputs** Empirical *P* value for a separate tracrRNA on each contig, and number of loci with a detected tracrRNA.
 
-### Metagenomic assemblies show that long repeats, like many ordinary repeats, commonly end in a predicted promoter and adjoin typical CRISPR spacers.
+### Block `ev-units`: Metagenomic assemblies show that long repeats, like many ordinary repeats, commonly end in a predicted promoter and adjoin typical CRISPR spacers.
 
 Long-repeat loci were examined for the parts of a self-contained guide gene. Such a gene would run from a promoter at the end of one repeat, through the spacer, to a scaffold and terminator in the next repeat. Across 22 loci, nearly every repeat–spacer unit assessed (35 of 38) had a predicted promoter just before the spacer, whereas promoters were rarely predicted elsewhere in noncoding DNA (Fig. 4a). Almost all of the spacers also had the typical length of 29–31 nt. To trace the origin of such spacers, a separate set from lineage H and the related lineage D was compared with DNA outside CRISPR arrays. Most of these spacers (22 of 28) matched DNA from unidentified sources with no more than one mismatch, whereas none of 49 control sequences did, nor did any of four spacers also tested from lineage F (Fig. 4b). The H and D spacers thus resemble those that ordinary arrays acquire from other DNA [8], rather than the fixed targeting sequences of regulatory Cas9 guides [1].
 
@@ -59,7 +73,7 @@ Long CRISPR repeats commonly end in a predicted promoter and adjoin typical spac
 - **Method** The 22 loci were identified by sequence mining, which has also revealed other CRISPR-linked systems [11]. Their units were searched for a −10 box with a −35 box or TGn motif, ending 0–3 nt before the spacer. A separate set of seven lineages was scored with a custom sigma-70 weight matrix and compared with type II-C repeats by a one-sided Fisher test. Terminators required a stem-loop followed by a T-rich tract. The hairpin test and the intended spacer cutoff (26 of 30 matching positions) were specified in advance.
 - **Outputs** Predicted promoters for each unit, promoter and terminator *P* values for each lineage, and length and target matches for each spacer.
 
-### Metatranscriptomes contain a few RNAs that run from a spacer into the guide scaffold of a long repeat.
+### Block `ev-rna`: Metatranscriptomes contain a few RNAs that run from a spacer into the guide scaffold of a long repeat.
 
 Metatranscriptomes were searched for RNAs from long repeats and their spacers. Two river datasets that capture RNA 5′ ends contained six such molecules, from lineage H and a relative of lineage D. Five of the six began with 24 nt of spacer and continued into the scaffold. Their 5′ ends lay 7 nt downstream of the −10 box of a predicted promoter, a distance that fits initiation from this promoter. Metatranscriptomic data from one lake likewise suggested that RNA fragments from H and D begin in the spacer or just inside the repeat. This prediction was tested in 183 other metatranscriptomes and held for 9 of the 12 fragments found. These nine, all from one study of blooms in Lake Taihu [12], continued through the repeat’s predicted 5′ hairpin. Together, these few molecules indicate that a spacer and its scaffold can be transcribed as one RNA.
 
@@ -70,12 +84,14 @@ Metatranscriptomes were searched for RNAs from long repeats and their spacers. T
 - **Method** Reads were mapped to repeat-spacer units, and their strands and end positions were recorded. The 5′ ends of the river RNAs were placed on DNA from the same creek. The expected range of fragment starts (from 24 nt upstream of the repeat to its tenth nucleotide) and the 20-molecule minimum were specified in advance. Six soil matches within a coding gene were excluded from the test of start positions.
 - **Outputs** End positions for each molecule, and counts of spacer-scaffold and read-through molecules for each lineage.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If long CRISPR repeats and their spacers form self-contained Cas9 guide genes in some bacteria…*
 
 1. **Does the spacer-inserting enzyme Cas1–Cas2 bend a long repeat into a loop to duplicate it?** CRISPR arrays record infections by adding a spacer and copying a repeat, so these bacteria may build a whole gene each time. *Streptococcus thermophilus* Cas1–Cas2 starts this copying by joining the spacer to both repeat ends [13]. Long repeats put those ends about five times farther apart, but the *Streptococcus pyogenes* enzyme appears to recognize each end independently [14], so the intervening DNA might loop out. An answer could reveal how repeats escape their usual length limit and gain new functions.
 2. **Do one-piece guides give stronger defense at the cost of a shorter immune memory?** A trade-off could explain why Cas9 normally uses two RNAs when one can suffice. The *Streptococcus pyogenes* system boosts its newest guide by promoting tracrRNA pairing [15], so guides with a built-in tracrRNA might protect better. However, recombination between long repeats may delete spacers sooner, since in *Escherichia coli* longer shared sequences recombine more often [16] and tandem guide genes on engineered plasmids suffer frequent deletions [17]. The answer could show whether a separate tracrRNA gene helps bacteria remember many invaders.
+
+### Block `refs`
 
 1. Workman et al. 2021, Cell. “A natural single-guide RNA repurposes Cas9 to autoregulate CRISPR-Cas expression.” In *Streptococcus pyogenes*, a long-form tracrRNA folded into a natural single guide directing Cas9 to repress its own *cas* promoter, balancing immunity against autoimmunity. [Link](https://doi.org/10.1016/j.cell.2020.12.017)
 2. Feussner et al. 2026, bioRxiv. “Phage-encoded single-guide RNAs subvert CRISPR-Cas9 immunity.” Bacteriophages encoded compact viral single-guide RNAs that sequestered Cas9 or redirected it to silence its own promoter, and these guides enabled mammalian genome editing. [Link](https://doi.org/10.64898/2026.06.01.729453)
@@ -95,7 +111,7 @@ Metatranscriptomes were searched for RNAs from long repeats and their spacers. T
 16. Shen and Huang 1986, Genetics. “Homologous recombination in escherichia coli: dependence on substrate length and homology.” Recombination between phage and plasmid sequences in *Escherichia coli* depended linearly on the length of homology and became inefficient below a minimal length. [Link](https://doi.org/10.1093/genetics/112.3.441)
 17. Ding et al. 2020, Microbial Cell Factories. “Reversed paired-gRNA plasmid cloning strategy for efficient genome editing in Escherichia coli.” Plasmids engineered with paired guide genes for *Escherichia coli* genome editing frequently underwent RecA-independent deletions between direct repeats, and converting these to inverted repeats eliminated the recombination. [Link](https://doi.org/10.1186/s12934-020-01321-4)
 
-### Long-repeat metagenome runs
+### Block `dat1`: Long-repeat metagenome runs
 
 Public sequencing runs holding long-repeat loci of families A and H and lineage D
 
@@ -103,7 +119,7 @@ Public sequencing runs holding long-repeat loci of families A and H and lineage 
 - [SRR31540315](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31540315)
 - [SRR24908283](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24908283)
 
-### Other long-repeat lineages
+### Block `dat2`: Other long-repeat lineages
 
 Public runs holding Chlamydiota lineage C and lineage B and E loci
 
@@ -114,20 +130,20 @@ Public runs holding Chlamydiota lineage C and lineage B and E loci
 - [SRR29786044](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29786044)
 - [SRR28373616](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28373616)
 
-### River metatranscriptomes
+### Block `dat3`: River metatranscriptomes
 
 GROWdb river RNA runs whose reads capture RNA 5′ ends, covering H and D-related units
 
 - [SRR30127192](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30127192)
 - [SRR30127172](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30127172)
 
-### End-preserving RNA runs
+### Block `dat4`: End-preserving RNA runs
 
 RNA runs with fragments of units containing the 181-nt seawater repeat
 
 - [SRR32203113](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32203113)
 - [SRR32203114](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32203114)
 
-### GTDB release 232
+### Block `dat5`: GTDB release 232
 
 Representative bacterial genomes supplying five long-repeat loci, plus ordinary type II and type I/III control loci

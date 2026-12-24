@@ -1,20 +1,35 @@
-# CC-030: Mitochondria of two marine protists may encode most prolines with four-base codons
+# Original Conjecture CC-030 — Mitochondria of two marine protists may encode most prolines with four-base codons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/30
-- Catalog version: 1 (2026-12-17T16:19:02Z)
-- Official content_sha256: 5cb1025eddf47334e9adee49a4c969e96cef749941c364d6d901f810950e29be
+- **Official URL**: https://conjectures.claude.com/c/30
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:02Z
+- **Content SHA-256**: `5cb1025eddf47334e9adee49a4c969e96cef749941c364d6d901f810950e29be`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-frame-chart.svg` | HTTP 200 | 23873 bytes | SHA-256 `11bd6ef073dc0d69553f98d7c80ffeaa45bf9691579c134301690d2df250b3fa` | https://conjectures.claude.com/data/c/30/v1/files/11bd6ef073dc0d69553f98d7c80ffeaa45bf9691579c134301690d2df250b3fa-23873/figures/ev-frame-chart.svg
+- `figures/ev-proline-chart.svg` | HTTP 200 | 19946 bytes | SHA-256 `1bc2d7ae29a665aec006957a77c2cbf8768c85507674e9ef66c4ae48dd018fb3` | https://conjectures.claude.com/data/c/30/v1/files/1bc2d7ae29a665aec006957a77c2cbf8768c85507674e9ef66c4ae48dd018fb3-19946/figures/ev-proline-chart.svg
+- `figure.svg` | HTTP 200 | 35297 bytes | SHA-256 `31642987cafb0b488ca5648ff1408e4dbc373089992a93985f7080331adca769` | https://conjectures.claude.com/data/c/30/v1/files/31642987cafb0b488ca5648ff1408e4dbc373089992a93985f7080331adca769-35297/figure.svg
+- `share.png` | HTTP 200 | 35176 bytes | SHA-256 `376737e7eb626b77670685995378e285c31c8ede04fdf2011e759e2cd8ac4c88` | https://conjectures.claude.com/data/c/30/v1/files/376737e7eb626b77670685995378e285c31c8ede04fdf2011e759e2cd8ac4c88-35176/share.png
+- `figures/ev-reads-chart.svg` | HTTP 200 | 19664 bytes | SHA-256 `5bf8d6c48e62e6cb8dd67fac911f5cb752b58b4bb110837a64023acb7f7232f9` | https://conjectures.claude.com/data/c/30/v1/files/5bf8d6c48e62e6cb8dd67fac911f5cb752b58b4bb110837a64023acb7f7232f9-19664/figures/ev-reads-chart.svg
+- `figures/ev-trna-chart.svg` | HTTP 200 | 48056 bytes | SHA-256 `850bff9d42a73f5da30a9cd301db0984750508214dc96430af5488dfdeaf3e33` | https://conjectures.claude.com/data/c/30/v1/files/850bff9d42a73f5da30a9cd301db0984750508214dc96430af5488dfdeaf3e33-48056/figures/ev-trna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Cells almost always read the genetic code three bases at a time, so one extra base normally shifts the rest of a gene out of frame. If the conjecture is correct, an extra base would be a regular part of the code in the mitochondria of two marine protists. There, four-base codons would be the main way to specify proline, largely replacing the standard triplets found in close relatives. Codons could thus evolve in length as well as in meaning.
 
+### Block `sum`
+
 Reported exceptions to triplet reading include frameshifts at particular codons in *Euplotes* ciliates [1] and in the mitochondria of a sponge [2]. Mitochondria of the protist *Perkinsus* even appear to use a five-base proline codon at two sites in one gene [3], but they still encode other prolines with triplets [4]. Public sequencing data from two unnamed marine protists now reveal mitochondrial genes that stay in frame only if nearly every UCU or UCC codon is extended by a fourth base (A, G or U; Fig. 1a). The resulting four-base units remain intact in the RNA of both species (938 of 940 observations, one per fragment and site). Although these units each begin with a serine codon, they mostly align with conserved prolines in related proteins (Fig. 1c) and far outnumber standard proline triplets. The two protists may thus encode about 85% of their mitochondrial prolines with four-base codons.
+
+### Block `fig`
 
 ![In mitochondrial RNA, the triplet CCN encodes proline in related protists while the four bases UCUA may encode it in two marine protists, where triplet reading would shift the frame, and bars show that extra bases cluster near UCU or UCC and that four-base units, unlike serine triplets, mostly align with conserved prolines.](figure.svg)
 
 Two marine protists may encode most mitochondrial prolines (about 85%) with four-base codons. (a) Where mitochondria of related protists mostly have the proline triplet CCN (N is any base), these two protists have four-base units (UCU or UCC plus an extra A, G, or U). Reading each unit as one codon would preserve the frame, whereas triplet reading of the same RNA would insert serine and shift the frame. Dashed lines mark proposed or predicted translation. (b) In an alignment (to reference proteins) that favored no codon, 83 extra bases (+1 frameshifts) in Protist 1 and 76 in Protist 2 lie within two codons of UCU or UCC, compared with 12 and 5 elsewhere. (c) At conserved sites (positions invariant among distant reference proteins), 136 of 142 four-base units from both protists align with proline, compared with 4 of 94 control serine triplets (UCA or UCG) at sites with the same residue in 70% of 15 or more RefSeq references. Sites shared by both protists count twice for units and once for controls.
 
-### Mitochondrial gene sequences from two marine protists stay in frame only if nearly every UCU or UCC codon is extended by a fourth base.
+### Block `ev-frame`: Mitochondrial gene sequences from two marine protists stay in frame only if nearly every UCU or UCC codon is extended by a fourth base.
 
 Mitochondrial contigs of the two unnamed species were aligned to distant reference proteins to locate extra bases, which appear as forward (+1) frameshifts. In the first species, an unbiased alignment (one that did not favor any codon) revealed 95 forward frameshifts but only 2 backward (−1) ones. Of the forward frameshifts, 83 lay within two codons of an in-frame UCU or UCC, and 12 lay elsewhere. The second species showed the same clustering, with 76 forward frameshifts near these codons and 5 elsewhere (Figs. 1b, 2b). The codons themselves were examined in a separate alignment, which allowed each UCU or UCC to form a four-base unit, or quadruplet, with the next base. Of the 188 UCU and UCC codons that were aligned in the two species, 187 maintained the reading frame only as quadruplets (Fig. 2a). Treating these codons as quadruplets also gave open reading frames in two genes that had not been used to find the pattern.
 
@@ -29,7 +44,7 @@ Mitochondrial genes of two protists stay in frame only if nearly every UCU or UC
 - **Method** A custom program aligned the contigs to the proteins by dynamic programming, allowing codons of two, three or four bases (BLOSUM62, standard genetic code, gap opening −12, gap extension −1, stop codon −20, minimum score 160). The alignment that favored quadruplets scored them as proline without a frameshift penalty, whereas the unbiased alignment treated all codons alike. The derivation of the pattern and the inclusion of UCC in it were exploratory, but the test for gains and losses of quadruplets was specified in advance.
 - **Outputs** The position and direction of each frameshift, and the number of quadruplets, in each species.
 
-### Raw DNA and RNA-seq reads from both species nearly always contain this fourth base, arguing against an assembly error or removal by RNA editing.
+### Block `ev-reads`: Raw DNA and RNA-seq reads from both species nearly always contain this fourth base, arguing against an assembly error or removal by RNA editing.
 
 To test whether the fourth base is an assembly error, raw DNA reads were examined at the quadruplet sites, where this base follows UCU or UCC. These reads spanned an intact quadruplet about 7,500 times in the first species and 927 times in the second, and six of the seven that lacked a base were attributed to a pseudogene fragment (Fig. 3a). Although present in the genome, the fourth base could still be removed by RNA editing before translation. In three RNA-seq runs from the first species, however, all of the roughly 100 fragments that spanned a quadruplet retained its four bases. Contaminating DNA would give the same result, but its reads would not be concentrated on genes. The RNA-seq runs argue against such contamination, because 93% of their mitochondrial reads lay on genes, compared with 41% in DNA runs. A wider analysis of RNA from eight public projects covered 98 quadruplet sites across the two species. Here too, nearly every observation in RNA (938 of 940, one per fragment and site) contained the intact quadruplet (Fig. 3b). Editing therefore does not appear to remove a base at the sites covered in either species. In a separate count, a third species, found in coral RNA, shared 40 of 41 quadruplets.
 
@@ -44,7 +59,7 @@ Raw mitochondrial reads from two protists nearly always contain a fourth base af
 - **Method** A custom program recruited mitochondrial reads, together with their mates, if they matched two or more 25-mers that each contained at least 12 distinct 3-mers. Each read spanning a quadruplet site was scored as having all four bases or lacking one. To control for contaminating DNA, the share of mitochondrial reads on genes was compared between the RNA and DNA runs of the first species. The wider analysis scored RNA fragments at the quadruplet sites and compared the ratio of nonsynonymous to synonymous substitution rates (dN/dS) downstream and upstream of the quadruplets.
 - **Outputs** Retention or loss of a base for each read and site, the number of sites covered by each run, and the share of RNA and DNA reads on genes.
 
-### Protein alignments place most of these quadruplets at conserved prolines, suggesting that they are the main proline codons in the mitochondria of both species.
+### Block `ev-proline`: Protein alignments place most of these quadruplets at conserved prolines, suggesting that they are the main proline codons in the mitochondria of both species.
 
 The meaning of the quadruplets (UCU or UCC plus the next base) was inferred from sites where distant reference proteins have an invariant amino acid. That amino acid was proline for 74 of 77 quadruplets in the first species and 62 of 65 in the second (Fig. 4). By contrast, the control triplets UCA and UCG mostly aligned with serine and rarely with proline (4 of 94 conserved sites). Moreover, in place of the quadruplet, closely related protists mostly have a standard proline triplet, CCN (175 of 203 codons at 47 sites; Fig. 1a). When counted as proline codons, quadruplets account for 84% of the mitochondrial prolines found in the first species and 86% in the second. Some of these prolines could result from a simple +1 slip of the ribosome, because a quadruplet that begins with UCC ends in the proline triplet CCN. However, about 94% of quadruplets begin with the serine codon UCU and so end in CUN, which encodes leucine in the standard code. CUN could have changed meaning, as other mitochondrial codons have [5], but in-frame CUN aligned with leucine at 12 of 20 conserved sites and never with proline (Fig. 4). This result weighs against a general reassignment of CUN, so most quadruplets appear to encode proline without containing an ordinary proline triplet.
 
@@ -59,7 +74,7 @@ Most mitochondrial quadruplets (UCU or UCC plus the next base) in two protists a
 - **Method** Reference residues were tallied at the invariant sites of local protein alignments (Biopython PairwiseAligner, BLOSUM62, gap opening −11, gap extension −1). The tally was repeated in an unbiased alignment, for which a custom program did not favor any codon and penalized two-base and four-base codons equally (BLOSUM62, gap opening −12, gap extension −1, stop codon −12, alignment score above 140). In-frame CUN, UCA and UCG were the control triplets. The share of prolines encoded by quadruplets was calculated as the number of quadruplets divided by the sum of quadruplets and CCN triplets. The test of the codon before each quadruplet was specified in advance.
 - **Outputs** The number of each quadruplet, aligned or not, in the first and second species: UCUA (56 and 49), UCUG (22 and 17), UCUU (18 and 16), UCCG (4 and 4) and UCCA (1 and 3).
 
-### Mitochondrial contigs encode a proline tRNA with an unexpected base beside its anticodon, but codon counts do not support four-base pairing between this tRNA and the quadruplets.
+### Block `ev-trna`: Mitochondrial contigs encode a proline tRNA with an unexpected base beside its anticodon, but codon counts do not support four-base pairing between this tRNA and the quadruplets.
 
 A search of the contigs did not find any tRNA whose anticodon matches UCU or UCC, although many other mitochondria use these codons without encoding such a tRNA. The search did find a single intact proline tRNA, with a standard anticodon (UGG) in a loop of normal size. Next to the anticodon, however, position 37 is A (A37), whereas a related protist with triplet proline codons has the expected G (G37; Fig. 5a). The proline tRNA also lacked A37 in all 238 scored RefSeq mitochondrial genomes of stramenopiles (no labyrinthulids), the group to which the two protists may belong. Methylation of G37 suppresses +1 frameshifting [7], and without this methylation, an *Escherichia coli* proline tRNA can pair with four or five mRNA bases [8]. By analogy with a proposal for some yeast mitochondria [9], A37 could pair with the first U of a quadruplet such as UCUA, leaving the anticodon to read CUA (Fig. 5b). Such pairing should affect codon use in two ways. First, unlike slippage, this pairing should select against CUN codons that follow a U, because these four bases would spell a quadruplet. CUN codons rarely followed a U in the two protists, but this arrangement was not strictly avoided in a third species with quadruplets. Second, the same pairing should select for UCC over UCU, whose third base would form a G–U mismatch at the anticodon’s middle position, which the ribosome monitors strictly. Yet about 94% of quadruplets begin with UCU (Fig. 5b), and neither codon frequencies nor substitution rates indicated selection for UCC. How the quadruplets are read therefore remains open.
 
@@ -74,12 +89,14 @@ The predicted mitochondrial proline tRNA of two protists has an unexpected base,
 - **Method** tRNA genes were predicted with ARAGORN (-t -l -gc4, with -ps85 for the protists and -ps95 for relatives). Read pairs linked the intact proline tRNA gene to a gene with quadruplets, and the anticodon loop was identified in raw DNA reads by the flanking sequences. Custom programs tabulated codon use, annotated frameshifts and the base at position 37 in the RefSeq records. In-frame CUN codons that follow U were counted in the two protists and a third species. To assess selection for UCC, the frequency of C at the third base of the first species’ quadruplets was compared with that in twofold degenerate pyrimidine-ending codons, and the substitution rate at this base was compared with a baseline. The tests for G37 in the related protist and for a leucine tRNA gene in the contigs were specified in advance.
 - **Outputs** Predicted tRNA genes for proline (anticodon loop GUUGGAG), serine (anticodons UGA, CGA and GCU), tryptophan, tyrosine, histidine, glutamine, glutamate and methionine. The base at position 37 of the proline tRNA in each read, contig and RefSeq record.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If mitochondria of two marine protists encode most prolines with four-base codons…*
 
 1. **Do four-base codons preserve even dispensable prolines by turning base substitutions into frameshifts?** Conserved amino acids are usually presumed important, but some might persist only because of their codons. A substitution, such as UCUA to GCUA, that replaces a four-base proline would leave a stray base and shift the frame. Artificial codes that likewise penalize point mutations are predicted to slow protein evolution [10], and extra bases are conserved in position [4] in *Perkinsus* mitochondria, as in the two protists. Slower loss of prolines than in triplet-using relatives could show that codon length limits how proteins change.
 2. **Did a serine tRNA stop reading UCU and UCC before they became four-base codons?** A codon can lengthen only by an evolutionary route that avoids breaking the genes using that codon. Freeing a triplet from its old meaning improved four-base decoding [11] in engineered *Escherichia coli*, and the protists apparently freed UCU and UCC while keeping UCA and UCG as serine. One tRNA modification could produce this split, since *Neurospora crassa* mitochondrial tRNAs with a modified wobble uridine appear to read only A- or G-ending codons [12]. Finding relatives that avoid UCU and UCC could show that codons fall vacant before lengthening.
+
+### Block `refs`
 
 1. Gaydukova et al. 2022, bioRxiv. “Non-triplet genetic code in *Euplotes* ciliates is a result of neutral evolution.” Transcriptomes of several *Euplotes* species showed internal stop codons specifying ribosomal frameshifting, with frameshift gains exceeding losses about tenfold, consistent with neutral mutation rather than selection. [Link](https://doi.org/10.1101/2022.10.12.511967)
 2. Rosengarten et al. 2008, BMC Genomics. “The mitochondrial genome of the hexactinellid sponge *Aphrocallistes vastus*: Evidence for programmed translational frameshifting.” Sequencing the *Aphrocallistes vastus* mitochondrial genome revealed +1 frameshifts in *cox3* and *nad6* at the rare UGG codon, retained in cDNA, suggesting programmed translational frameshifting. [Link](https://doi.org/10.1186/1471-2164-9-33)
@@ -94,7 +111,7 @@ The predicted mitochondrial proline tRNA of two protists has an unexpected base,
 11. Chatterjee et al. 2014, ChemBioChem. “A Bacterial Strain with a Unique Quadruplet Codon Specifying Non‐native Amino Acids.” In recoded *Escherichia coli*, deleting release factor 1 removed competing recognition of UAG, and an engineered tRNA read four-base UAGN codons more efficiently. [Link](https://doi.org/10.1002/cbic.201402104)
 12. Heckman et al. 1980, Proceedings of the National Academy of Sciences. “Novel features in the genetic code and codon reading patterns in Neurospora crassa mitochondria based on sequences of six mitochondrial tRNAs.” *Neurospora crassa* mitochondrial tRNA sequences suggested that unmodified wobble uridine can read all four codons of a family, and modified uridine only those ending in A or G. [Link](https://doi.org/10.1073/pnas.77.6.3159)
 
-### SRA, first species
+### Block `dat1`: SRA, first species
 
 DNA sequencing runs containing mitochondrial reads of the first protist
 
@@ -105,14 +122,14 @@ DNA sequencing runs containing mitochondrial reads of the first protist
 - [ERR13828567](https://www.ebi.ac.uk/ena/browser/view/ERR13828567)
 - [SRR22455143](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22455143)
 
-### SRA, second species
+### Block `dat2`: SRA, second species
 
 One DNA library, deposited twice, containing mitochondrial reads of the second protist
 
 - [SRR12108688](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12108688)
 - [SRR41633903](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41633903)
 
-### SRA RNA-seq
+### Block `dat3`: SRA RNA-seq
 
 Three RNA sequencing runs containing mitochondrial transcripts of the first protist
 
@@ -120,7 +137,7 @@ Three RNA sequencing runs containing mitochondrial transcripts of the first prot
 - [SRR38479234](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38479234)
 - [SRR28959727](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28959727)
 
-### Assembled contigs
+### Block `dat4`: Assembled contigs
 
 Contigs assembled from public runs, carrying the protists’ mitochondrial protein-coding and tRNA genes
 
@@ -130,14 +147,14 @@ Contigs assembled from public runs, carrying the protists’ mitochondrial prote
 - [SRR12108688](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12108688)
 - [SRR41633903](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41633903)
 
-### SRA comparison runs
+### Block `dat5`: SRA comparison runs
 
 A relative with triplet proline codons, and another organism’s A37 control contig, in which frameshifts were not detected
 
 - [SRR24919644](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24919644)
 - [SRR7121891](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7121891)
 
-### RefSeq mitochondrial genomes
+### Block `dat6`: RefSeq mitochondrial genomes
 
 18,220 records surveyed for proline tRNA anticodon loops, including the earwig *Cordax unidentatus*
 

@@ -1,20 +1,34 @@
-# CC-310: A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate *Pyrosoma atlanticum*
+# Original Conjecture CC-310 — A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate *Pyrosoma atlanticum*
 
-- Official URL: https://conjectures.claude.com/genome-gazing/310
-- Catalog version: 1 (2026-12-17T16:22:06Z)
-- Official content_sha256: 2e3a8ace10a27773c40b85def12c263423c1089304273943183e2b410db2a8dc
+- **Official URL**: https://conjectures.claude.com/c/310
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:06Z
+- **Content SHA-256**: `2e3a8ace10a27773c40b85def12c263423c1089304273943183e2b410db2a8dc`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 60691 bytes | SHA-256 `10cf7d931c67a99c574f5bfa1b4cf8dc39d00e005179c361bf63361c9e535b7f` | https://conjectures.claude.com/data/c/310/v1/files/10cf7d931c67a99c574f5bfa1b4cf8dc39d00e005179c361bf63361c9e535b7f-60691/figure.svg
+- `figures/ev-seawater-chart.svg` | HTTP 200 | 36936 bytes | SHA-256 `5c34b72388f5d590bfeb302031d610ee2338b8d4e95ca52b28e1b0530a1a7a1a` | https://conjectures.claude.com/data/c/310/v1/files/5c34b72388f5d590bfeb302031d610ee2338b8d4e95ca52b28e1b0530a1a7a1a-36936/figures/ev-seawater-chart.svg
+- `share.png` | HTTP 200 | 47969 bytes | SHA-256 `a53a5611ededa7de1e642a7bb6d0f75e72491feed2002c2287a17fcc01ebf03d` | https://conjectures.claude.com/data/c/310/v1/files/a53a5611ededa7de1e642a7bb6d0f75e72491feed2002c2287a17fcc01ebf03d-47969/share.png
+- `figures/ev-lux-chart.svg` | HTTP 200 | 34594 bytes | SHA-256 `b127dd15e72d5b6b1c2f02bc905dd2c87cfae2565c795c07dc7792064df140b3` | https://conjectures.claude.com/data/c/310/v1/files/b127dd15e72d5b6b1c2f02bc905dd2c87cfae2565c795c07dc7792064df140b3-34594/figures/ev-lux-chart.svg
+- `figures/ev-genome-chart.svg` | HTTP 200 | 32437 bytes | SHA-256 `f03f2f30f526fd165aeca20fb0e42705f4b42ef26b400ecd34504e596d218e7e` | https://conjectures.claude.com/data/c/310/v1/files/f03f2f30f526fd165aeca20fb0e42705f4b42ef26b400ecd34504e596d218e7e-32437/figures/ev-genome-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Pyrosomes are colonial tunicates that glow, but whether bacteria make their light has long been disputed. Squids and fishes that do use luminous bacteria are thought to acquire them from seawater, whereas some nematodes inherit theirs. If the conjecture is correct, one pyrosome species would inherit a bacterium that has lost much of its genome yet retains genes for making light. An animal could thus owe its glow to a microbe passed down from its parents.
 
+### Block `sum`
+
 Some nematodes inherit luminous bacteria [1], and pyrosomes have long been said to do the same [2][3][4]. Extracts of pyrosome light organs do have bacterial luciferase activity [5], but no identified pyrosome bacterium has been shown to be inherited. Metagenomic reads from colonies of *Pyrosoma atlanticum* now yield the 563-kb genome of a *Vibrio*-related bacterium whose 16S marker fits a dominant novel *Vibrio* reported from colonies [6]. This genome lacks key genes for DNA replication (*dnaA*), cell division (*ftsZ*), and recombination (*recA*), yet it retains the *lux* genes for bioluminescence. Amplicon surveys link the bacterium to its host: they detected the bacterium’s 16S rRNA gene in all ten colonies sampled, but only rarely or at trace levels in seawater. Moreover, across five colonies, the bacterium’s protein-coding genes and the host’s mitochondria have matching phylogenies, as expected if both are passed down together. *P. atlanticum* may therefore inherit this bacterium rather than acquire it from seawater (Fig. 1a).
+
+### Block `fig`
 
 ![A squid acquires luminous bacteria from seawater, whereas a pyrosome colony may pass to its offspring a bacterium whose 563-kb genome lacks dnaA, ftsZ, and recA but retains lux genes, and bars show that the bacterium is in all ten colonies but scarce in seawater and that its genes support the host’s mitochondrial tree.](figure.svg)
 
 The luminous tunicate *Pyrosoma atlanticum* may inherit a genome-reduced bacterium that retains bioluminescence (*lux*) genes. (a) Squids likely acquire luminous bacteria from seawater, whereas *P. atlanticum* may receive its bacterium from a parent colony. Rays show bacterial light (possible in offspring). Dashes mark proposed features or genes not found (*dnaA*, replication; *ftsZ*, division; *recA*, recombination). Genomes are not to scale. (b) The bacterium’s 16S rRNA gene marker occurred in all ten colonies but in only 4 of 720 Gulf of Mexico seawater datasets. Eight Pacific seawater libraries (not plotted) contained traces. The *Photobacterium* control, a related bacterium’s marker, occurred in 488 Gulf datasets, mostly at trace levels. (c) Trees of the genome-reduced bacterium's protein-coding genes and of host mitochondria match across five colonies. Bars count informative bacterial DNA sites, those favoring one tree over others, in the four-colony set with the weakest support (least decisive). Of these sites, 16 support the host mitochondrial tree and 3 conflict with it.
 
-### Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome lacks key genes for DNA replication, cell division, and recombination.
+### Block `ev-genome`: Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome lacks key genes for DNA replication, cell division, and recombination.
 
 HiFi long reads of amplified DNA from an Australian colony yielded a circular bacterial contig of only 563 kb (29% GC, 407 open reading frames). Illumina reads of unamplified DNA from a US colony gave an assembly of similar size, and reads from both colonies spanned the junction that closes the circle. The contig lacked genes for replication initiation (*dnaA*), cell division (*ftsZ*), and recombination and repair (*recA*, *recF*, *lexA*, and *ruvB*), although it retained *recBCD* (Fig. 2a). It also lacked intact genes for glycolysis, lipopolysaccharide synthesis, and riboflavin synthesis (except *ribF*). Because related bacteria (Vibrionaceae) have two chromosomes, the contig could have been merely the second, with the missing genes on the main one. Instead, the contig resembled a main chromosome: both assemblies encoded 52 of 54 ribosomal proteins, whereas the second chromosomes of four relatives encode few or none (Fig. 2b). The contig also encoded every aminoacyl-tRNA synthetase, tRNAs for all 20 amino acids, and one set of rRNAs. Moreover, sequence searches and one Hi-C library did not reveal another replicon of about 10 kb or more. Together, these results indicate that the contig is a whole genome, smaller even than the reduced genomes of luminous fish symbionts (about 1–2.6 Mb) [7][8].
 
@@ -29,7 +43,7 @@ A circular bacterial contig from *Pyrosoma atlanticum* lacks key genes yet resem
 - **Method** Reads were mapped across the junction with minimap2. Genes were predicted with Prodigal, barrnap, and ARAGORN, and their proteins were identified with DIAMOND. Missing genes were sought by six-frame DIAMOND and tblastn searches (E ≤ 0.001). Other replicons were sought with the 29 markers and by screening ERR16728405 contigs (35- to 200-fold depth, 18–40% GC) for bacterial proteins. Hi-C contacts with other contigs were compared with random reads. The criteria for a whole genome, including at least 90% of ribosomal proteins, were specified in advance, whereas the depth and GC ranges and the estimates of bacterial abundance were post hoc.
 - **Outputs** Length, GC content, and depth of the circular contig, junction-spanning reads per run, and core genes per replicon.
 
-### Assemblies from the same two colonies show that, despite these losses, the bacterium retains six intact *lux* genes for bioluminescence.
+### Block `ev-lux`: Assemblies from the same two colonies show that, despite these losses, the bacterium retains six intact *lux* genes for bioluminescence.
 
 Searches of the reduced genome found the light-production genes *luxCDABEG* but not the quorum-sensing genes *luxR*, *luxI*, *luxS*, or *luxO*. In both the Australian and the US colony of *P. atlanticum*, the six retained genes were in their usual order and full length, without premature stops or indels (Fig. 3a). The genes also appear to be under purifying selection, as their dN/dS ratio in this one pair of colonies was only 0.20, close to the genome-wide value (0.22; Fig. 3b). Because other bacteria in a colony could also carry these genes, *lux* reads were traced to their source. The reduced genome accounted for all 70 *lux* reads examined from one DNA sequencing run, which argues against a second source in that sample. This genome likewise accounted for 269 of the 270 *lux* reads recovered from four colony transcriptomes, one of which supplied most of these reads. In addition, a transcriptome of a second pyrosome genus, *Pyrostremma*, contained 14 genes, including *lux* genes, that were closer in sequence to the reduced genome than to any of five reference genomes. Moreover, the Lux proteins remain about as similar to those of *Vibrio harveyi* as are the Lux proteins of related bacteria, whereas the core protein RpoB has diverged much further (59% identity, compared with 87–92% in relatives). The *lux* genes have thus survived genome reduction, and *Pyrostremma* appears to host a related bacterium that also carries them.
 
@@ -44,7 +58,7 @@ The genome-reduced bacterium retains six intact light-production (*lux*) genes t
 - **Method** Genes were predicted with Prodigal, dN/dS was calculated between the two assemblies, and *lux* reads were mapped with minimap2. Expression of *lux* was counted as high if it ranked in the top quarter of all windows of six neighboring genes. For this test, a minimum of 500 reads across the bacterium’s protein-coding genes was specified in advance. *Pyrostremma* contigs were searched with DIAMOND blastx (E ≤ 1e-10). A gene was counted if it was over 50% identical to the reduced genome and over 3 percentage points closer to it than to any reference.
 - **Outputs** Presence and order of the *lux* genes, dN/dS per gene set, *lux* reads on and off the reduced genome, and amino acid identities per *Pyrostremma* gene.
 
-### Amplicon surveys show that the bacterium’s 16S rRNA gene is present in all ten colonies examined but is scarce in seawater.
+### Block `ev-seawater`: Amplicon surveys show that the bacterium’s 16S rRNA gene is present in all ten colonies examined but is scarce in seawater.
 
 A marker from the bacterium’s 16S rRNA gene was sought in colonies and in seawater, because genome reduction alone does not imply inheritance: although one genome-reduced symbiont persisted through cryptic speciation of its tunicate host [9], those of anglerfishes and flashlight fishes appear to come from the environment [8][10]. In a reanalysis of surveys from the US Pacific coast [6] and the Gulf of Mexico [11], every *P. atlanticum* colony contained this marker, at 0.3% to over 80% of 16S reads (Fig. 4). By contrast, the marker made up only 0.01–0.06% of reads in each of the eight seawater libraries from the Pacific survey. Even these traces mostly appeared to be reads misassigned from the colony libraries (crosstalk). In separate surveys of Gulf seawater, the marker occurred in only 4 of 720 datasets, whereas a marker of the related *Photobacterium* occurred in 488, mostly at trace levels (Fig. 1b). Moreover, where the genome-reduced bacterium was detected in seawater metagenomes and metatranscriptomes, it was usually accompanied by host sequence. In the datasets examined, this bacterium thus occurs mainly with its host, a distribution consistent with inheritance.
 
@@ -59,7 +73,7 @@ The genome-reduced bacterium’s 16S rRNA gene is present in all ten *Pyrosoma a
 - **Method** Amplicon reads were searched for the bacterium’s marker, a 43-nucleotide sequence of the 16S V4 region that fits the novel *Vibrio* of the Pacific survey [6]. Gulf seawater datasets were also searched for a *Photobacterium* marker. Metatranscriptomes were searched for the bacterium’s genes and for host sequence (at least one mitochondrial k-mer), and metagenomes containing the bacterium were searched for host nuclear reads. The thresholds for host sequence (at most 5% of metatranscriptome runs) and for a dominant strain (at least 95%) were specified in advance.
 - **Outputs** Presence of the bacterium’s marker per colony and seawater dataset, of the *Photobacterium* marker per Gulf dataset, and of host sequence per metatranscriptome.
 
-### DNA and RNA reads from five colonies yield the same tree for the bacterium’s protein-coding genes and for host mitochondria, as inheritance predicts.
+### Block `ev-trees`: DNA and RNA reads from five colonies yield the same tree for the bacterium’s protein-coding genes and for host mitochondria, as inheritance predicts.
 
 To test whether the bacterium and host mitochondria share a genealogy, their genes were compared across five *P. atlanticum* colonies. In every possible set of four colonies, the bacterium’s single-copy protein-coding genes favored the same tree as the mitochondrial genes (bootstrap support, 99.8–100%). Even in the least decisive set, 16 informative sites supported this tree and only 3 conflicted with it (Fig. 1c). Genetic distances between the bacteria also rose with those between the mitochondria (Mantel r = 0.98) but, among the four lineages that these colonies represent, did not rise with geographic distance. The agreement between bacterium and host extended to nine further samples, mostly of seawater that contained pyrosome sequence. In these samples, 266 reads came from the bacterial lineage predicted by the host’s mitochondrial lineage, and only 1 did not. Together, these results are consistent with transmission of the bacterium from parent to offspring.
 
@@ -70,12 +84,14 @@ To test whether the bacterium and host mitochondria share a genealogy, their gen
 - **Method** Reads were aligned to the bacterial (≥92% identity) and mitochondrial (≥88% identity) genes, and consensus bases were called at 85% agreement. Trees were inferred from site counts rather than by maximum likelihood or neighbor joining. In each set of four colonies, a custom program counted informative sites and bootstrapped 1-kb windows 1,000 times. Genetic distances were compared by Mantel tests. The thresholds for a matching tree (two-thirds of informative sites) and for the Californian correlation (*P* < 0.01) were specified in advance, as was a comparison of host lineages at one location.
 - **Outputs** Site counts and bootstrap support per set of four colonies, bacterial and mitochondrial genetic distances per pair of colonies, and the correlation between these distances.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a pyrosome inherits a genome-reduced bacterium that retains bioluminescence genes…*
 
 1. **Do all of a colony’s light organs descend from maternal cells inherited with the bacterium?** Animals normally grow from one fertilized egg, but inheriting a symbiont could make them chimeras of two generations. *Pyrosoma* light organs consist of cells packed with presumed bacteria [4], and in the scale insect *Puto superbus*, bacteria-filled cells travel whole to the developing egg [12]. Maternal follicle cells, long said to carry pyrosome bacteria into embryos, might then multiply to supply light organs throughout the colony. A distinct nuclear genotype in these organs could reveal a chordate cell lineage inherited outside the germ line.
 2. **Is the bacterium becoming a light-producing organelle, split by the machinery that divides mitochondria?** Symbiosis has produced organelles that supply energy or nutrients, and making light would be a new role. The protist *Angomonas deanei* supplies part of its symbiont’s division machinery [13], and a marine alga’s nitrogen-fixing cyanobacterium is integrated into the division of host organelles [14]. In its assembled genome, the pyrosome’s bacterium lacks the division gene *ftsZ*, so host cells might split the bacterium with Drp1, the dynamin-like protein that constricts mitochondria. Such host-driven division could show that animals and protists acquire organelles by similar steps.
+
+### Block `refs`
 
 1. Ciche et al. 2008, Applied and Environmental Microbiology. “Cell Invasion and Matricide during Photorhabdus luminescens Transmission by Heterorhabditis bacteriophora Nematodes.” Tracked fluorescent *Photorhabdus* in *Heterorhabditis bacteriophora* and found maternal transmission: symbionts invaded the mother’s rectal gland, reaching offspring developing by intrauterine hatching and matricide. [Link](https://doi.org/10.1128/AEM.02646-07)
 2. Pierantoni 1921, Pubblicazioni della Stazione Zoologica di Napoli 3, 191–222. “Gli organi luminosi simbiotici ed il loro ciclo ereditario in *Pyrosoma giganteum*.”
@@ -92,7 +108,7 @@ To test whether the bacterium and host mitochondria share a genealogy, their gen
 13. Maurya et al. 2025, mBio. “Host-encoded ETP2 is involved in recruiting the dynamin-like protein ETP9 to the endosymbiont division site in trypanosomatid Angomonas deanei.” A nucleus-encoded component of the endosymbiont’s division machinery was identified in the trypanosomatid *Angomonas deanei*, supporting the view that an intermediate between endosymbiont and organelle had evolved. [Link](https://doi.org/10.1128/mbio.02247-25)
 14. Coale et al. 2024, Science. “Nitrogen-fixing organelle in a marine alga.” The nitrogen-fixing cyanobacterium UCYN-A was tightly integrated into a marine alga’s cell architecture and organellar division and also imported algal proteins, marking it as an early-stage organelle. [Link](https://doi.org/10.1126/science.adk1075)
 
-### Sanger pyrosome sequencing
+### Block `dat1`: Sanger pyrosome sequencing
 
 *Pyrosoma atlanticum* colony long reads, short reads, and RNA, Australia and USA
 
@@ -104,7 +120,7 @@ To test whether the bacterium and host mitochondria share a genealogy, their gen
 - [ERR16728405](https://www.ebi.ac.uk/ena/browser/view/ERR16728405)
 - [ERR16839084](https://www.ebi.ac.uk/ena/browser/view/ERR16839084)
 
-### Tongji pyrosome transcriptomes
+### Block `dat2`: Tongji pyrosome transcriptomes
 
 *Pyrosoma atlanticum* and *Pyrostremma spinosum* transcriptome reads
 
@@ -116,21 +132,21 @@ To test whether the bacterium and host mitochondria share a genealogy, their gen
 - [SRR26427027](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26427027)
 - [SRR26427029](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26427029)
 
-### Bigelow marine invertebrates
+### Block `dat3`: Bigelow marine invertebrates
 
 Pyrosome RNA long reads (deposited as Pyrosomatidae sp.) from the Pacific west of San Diego
 
 - [PRJNA1039758](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1039758)
 - [SRR26965609](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26965609)
 
-### Tunicate phylogenomics transcriptomes
+### Block `dat4`: Tunicate phylogenomics transcriptomes
 
 Pyrosome RNA (deposited as *Pyrosomella verticillata*)
 
 - [PRJNA421093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA421093)
 - [SRR6363556](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6363556)
 
-### Vibrionaceae reference genomes
+### Block `dat5`: Vibrionaceae reference genomes
 
 Two-chromosome Vibrionaceae genomes (three complete, *E. altilux* chromosome-level) used as inventory controls
 
@@ -139,6 +155,6 @@ Two-chromosome Vibrionaceae genomes (three complete, *E. altilux* chromosome-lev
 - [GCF_002381345.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002381345.1/)
 - [GCF_024346975.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_024346975.1/)
 
-### Swiss-Prot proteins
+### Block `dat6`: Swiss-Prot proteins
 
 Reviewed *Escherichia coli* K-12, light, and quorum-sensing proteins used in gene searches

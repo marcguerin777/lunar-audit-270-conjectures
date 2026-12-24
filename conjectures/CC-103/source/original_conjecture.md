@@ -1,20 +1,35 @@
-# CC-103: Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex
+# Original Conjecture CC-103 — Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex
 
-- Official URL: https://conjectures.claude.com/genome-gazing/103
-- Catalog version: 3 (2026-12-17T16:19:56Z)
-- Official content_sha256: a5b421ca42816c10a7cb38ac1b636f40a39dcdac4e5edb654e1612ea91a8bd5b
+- **Official URL**: https://conjectures.claude.com/c/103
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:56Z
+- **Content SHA-256**: `a5b421ca42816c10a7cb38ac1b636f40a39dcdac4e5edb654e1612ea91a8bd5b`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-trees-chart.svg` | HTTP 200 | 43038 bytes | SHA-256 `71aebf37c066bb245d8a3b445bb4056f0eb2dfcb8d0dc88bfad3cc9100384381` | https://conjectures.claude.com/data/c/103/v3/files/71aebf37c066bb245d8a3b445bb4056f0eb2dfcb8d0dc88bfad3cc9100384381-43038/figures/ev-trees-chart.svg
+- `figures/ev-kleisin-chart.svg` | HTTP 200 | 326027 bytes | SHA-256 `872600b69d2872358a2bfbeb8cfb493d7bccfce0f038be87cad6102b7524529a` | https://conjectures.claude.com/data/c/103/v3/files/872600b69d2872358a2bfbeb8cfb493d7bccfce0f038be87cad6102b7524529a-326027/figures/ev-kleisin-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 37989 bytes | SHA-256 `a0b909f82c931f96757c7e1d6f89a7111fd2480bc3ef82fc321d53006df56806` | https://conjectures.claude.com/data/c/103/v3/files/a0b909f82c931f96757c7e1d6f89a7111fd2480bc3ef82fc321d53006df56806-37989/figures/ev-rna-chart.svg
+- `figure.svg` | HTTP 200 | 79265 bytes | SHA-256 `bacc4354a32bef786ff368367d3caa87b295f6de9efdea87ca0c3686677cf867` | https://conjectures.claude.com/data/c/103/v3/files/bacc4354a32bef786ff368367d3caa87b295f6de9efdea87ca0c3686677cf867-79265/figure.svg
+- `figures/ev-census-chart.svg` | HTTP 200 | 62058 bytes | SHA-256 `ddda8f6393ffd806763d6f28340f1a00073e8c39fd5c53c87740191027aaba6b` | https://conjectures.claude.com/data/c/103/v3/files/ddda8f6393ffd806763d6f28340f1a00073e8c39fd5c53c87740191027aaba6b-62058/figures/ev-census-chart.svg
+- `share.png` | HTTP 200 | 54028 bytes | SHA-256 `ff8f189dfed71f66267e61d3813596cf6a54cf24ee49ee24d4b7307625a9c35c` | https://conjectures.claude.com/data/c/103/v3/files/ff8f189dfed71f66267e61d3813596cf6a54cf24ee49ee24d4b7307625a9c35c-54028/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Structural maintenance of chromosomes (SMC) proteins pair to form rings that hold sister chromatids together, condense chromosomes, and help repair DNA. Across eukaryotes, these rings are thought to be built from the same ancient set of SMC families. If the conjecture is correct, SMC7 and SMC8 would be additional families, shared by organisms as distantly related as kelps and conifers, and could form a new kind of ring. Eukaryotic chromosome machinery would thus be more diverse than studies of yeast, animals, and flowering plants suggest.
 
+### Block `sum`
+
 Eukaryotes have six canonical SMC families, SMC1–6 [1][2], which pair to form cohesin, condensin, and the SMC5/6 complex [3][4]. In each complex, a kleisin subunit bridges the two SMCs to close the ring [5]. A search of 270 predicted proteomes, supplemented with genomic DNA, has now uncovered two further SMC proteins, SMC7 and SMC8, which occur in distantly related eukaryotes but were not detected in the animals, fungi, or flowering plants examined (Fig. 1a). Phylogenies are compatible with a single origin for each protein, and SMC7 and SMC8 appear together in 36 proteomes but singly in only 8 when genes recovered from DNA are counted, and they are often accompanied by a kleisin-like protein that is rarely found without them (Fig. 1c). Some algae, protists, ferns, and conifers may therefore have eight SMC families rather than six, with SMC7, SMC8, and the kleisin-like protein forming an unstudied complex (Fig. 1a).
+
+### Block `fig`
 
 ![The animals, fungi, and flowering plants examined have six SMC families that pair into three rings, while some algae, protists, ferns, and conifers also have SMC7, SMC8, and a kleisin-like protein that may form another ring, drawn dashed, above bars showing that SMC7 and SMC8 tend to occur together and that the kleisin-like protein is rarely found without them.](figure.svg)
 
 Some algae, protists, ferns, and conifers may have two additional structural maintenance of chromosomes (SMC) families that form a complex. (a) SMC1–6 pair into three rings, each closed by a bridging subunit called a kleisin. SMC7, SMC8, and a kleisin-like protein have been found as sequences (solid), whereas their ring is only proposed (dashed). The upper row represents the 820 animal, 129 fungal, and 132 flowering plant proteomes searched, in which neither SMC7 nor SMC8 was detected. (b) In genome assemblies, 37 of 118 genera have both SMC7 and SMC8, compared with 23 expected from the shuffled control, in which the two families were randomly reassigned among genera within major eukaryotic groups. (c) The kleisin-like protein was detected in 28 of 44 predicted proteomes with SMC7 or SMC8 (64%) but in only 1 of 226 control proteomes, which were scored as having neither family.
 
-### Predicted proteomes and genome assemblies reveal two additional SMC families, SMC7 and SMC8, that are patchily distributed among eukaryotes but usually occur in the same genomes.
+### Block `ev-census`: Predicted proteomes and genome assemblies reveal two additional SMC families, SMC7 and SMC8, that are patchily distributed among eukaryotes but usually occur in the same genomes.
 
 Profile searches of 270 predicted proteomes from the EukProt v3 database distinguished SMC7 and SMC8 from the six canonical families. Carriers of either new family were found among green, brown, and golden algae and among land plants (ferns, conifers, and a clubmoss; Fig. 2a). Other carriers were protists, including *Naegleria*, the alveolate *Vitrella*, and some oomycetes, haptophytes, and diplonemids. DNA of two unicellular relatives of animals (*Ichthyophonus* and *Amoebidium*) also showed both families. Although the two families were not detected in the proteomes examined from animals, fungi, or flowering plants, the breadth of their distribution sets them apart from lineage-specific duplicates, such as the extra *SMC1* and *SMC6* genes of *Daphnia pulex* [6]. If SMC7 and SMC8 act as a pair, they should also occur in the same species. Indeed, 36 of the 270 proteomes showed both families, whereas only 8 showed one, counting unannotated genes recovered from the genomic DNA of some species (Fig. 2a). Other DNA searches found both families in 1 of these 8 and in 2 of the remaining 226. In a separate search of DNA alone, 37 of 118 genera had both families, compared with 23 predicted by random shuffling of the families within major eukaryotic groups (*P* = 0.00005; Figs. 1b, 2b). SMC7 and SMC8 therefore co-occur more often than expected by chance.
 
@@ -29,7 +44,7 @@ The SMC7 and SMC8 families are patchily distributed among eukaryotes but co-occu
 - **Method** In the RefSeq proteomes, candidates were gathered with DIAMOND (queries: members of SMC7 and SMC8 and human SMC1–6) and scored on the profiles below. Each EukProt proteome was searched with pyhmmer hmmsearch (profiles of SMC7 and SMC8, E-value 1e-3, bias filter off, hits of at least 50 bits), and the hits were compared with 14 SMC-type profiles, among them SMC1–6 and Rad50. A protein was assigned to a family if it scored at least 150 bits, with a 50-bit margin over every other profile. The cutoff for genes recovered from genomic DNA was 80 bits. For the 118 genera, the 10% limit on carriers with only one family was specified in advance, and MCM8 and MCM9 were counted for comparison.
 - **Outputs** Detection of each family in each proteome, before and after recovery of genes from DNA. Number of carriers in each major group.
 
-### Protein phylogenies are compatible with SMC7 and SMC8 each having a single origin, and the two families’ dimerization hinges covary moderately in protists.
+### Block `ev-trees`: Protein phylogenies are compatible with SMC7 and SMC8 each having a single origin, and the two families’ dimerization hinges covary moderately in protists.
 
 SMC7 and SMC8 could have arisen separately in every major eukaryotic group, as late duplicates of known SMCs. If so, each duplicate should branch beside its parent gene from the same group. However, trees constrained in this way were rejected for all three parents tested (SMC1 or SMC4 for SMC7, and SMC2 for SMC8; *P* < 0.001; Fig. 3a). By contrast, a tree that gave each family a single origin was not rejected (*P* = 0.48). The sequences were also examined for signs that the two proteins pair. SMCs dimerize at their hinge domains [5], so the hinges of partners should covary, fitting each other better within a species than between species. Across 37 genera, SMC7 and SMC8 hinges from the same species did fit each other better than hinges shuffled between species, by a median of 3.2 standard deviations (SD; Fig. 3b). The cohesin and condensin pairs scored higher, at 4.7–5.1 SD. The SMC7–SMC8 signal came from protists and was absent in green algae and plants, which include most carrier species, although condensin also scored low there. Shared ancestry alone can produce covariation [8], but only 4 of 2,700 simulations along the families’ trees reached the SMC7–SMC8 score, which argues against ancestry as the cause.
 
@@ -44,7 +59,7 @@ Phylogenies reject three repeated-origin scenarios for SMC7 or SMC8, whose hinge
 - **Method** Each constrained tree was the best of six searches in IQ-TREE 3.1.4 (LG+F+G4) and was also rescored under a mixture model (LG+C60+F+G4). Trees were compared by approximately unbiased tests (100,000 replicates), and 25 duplicates of known SMCs served as controls. Recurrence of intron positions across major groups was compared within and between families. For covariation, a custom program (two implementations) was trained on prokaryotic hinges, which form homodimers, and then scored the contacting residues of same-species and shuffled pairings. Thresholds were specified in advance for tree rejection, intron recurrence, and three family-level hinge tests. The covariation test, one of at least five hinge analyses, used a threshold set before its run.
 - **Outputs** For each constrained tree and substitution model, the loss in log-likelihood and the *P*-value. For each pairing of SMC families, the fit of same-species hinges in SD above shuffled pairings.
 
-### Predicted proteomes and genome assemblies also reveal a kleisin-like protein that often accompanies SMC7 and SMC8, but structural models do not yet support a complex of the three.
+### Block `ev-kleisin`: Predicted proteomes and genome assemblies also reveal a kleisin-like protein that often accompanies SMC7 and SMC8, but structural models do not yet support a complex of the three.
 
 Because an SMC ring needs a kleisin, green algae and plants were screened for genes that co-occur with SMC7 and SMC8. One such gene encodes a protein whose C-terminal winged-helix domain resembles those of some kleisins, including the condensin subunit CAP-H (Fig. 4a). Across eukaryotes, this protein was detected in 28 of 44 proteomes with SMC7 or SMC8 but in only 1 of the other 226 (*Ginkgo*, which has a fragmented SMC7; Fig. 4b). A separate search also found the kleisin-like gene in *Isochrysis*, another of the 226, whose DNA has both SMC families. The protein could be a divergent copy of CAP-H, like one in *Tetrahymena* [9], but three observations favor a distinct family. The protein lacks the Pfam match that identifies CAP-H, coexists with ordinary CAP-H in 18 of 20 proteomes, and spans 11 major eukaryotic groups. To close the proposed ring, the protein would have to bind SMC8 with one terminus and SMC7 with the other. In structural models, it did so only inconsistently: one terminus sometimes contacted SMC8, but the other preferred SMC4 to SMC7 (Fig. 4c). The inclusion of SMC7 in this ring therefore rests on co-occurrence and hinge covariation.
 
@@ -59,7 +74,7 @@ A protein resembling kleisins, which close SMC rings, often accompanies SMC7 and
 - **Method** The co-occurrence screen was exploratory. A sequence profile of each terminus was built over four search rounds (cutoff of 30 bits, with reversed seeds as controls), and a match to either profile counted as detection. Major groups were counted in the wider collection, and CAP-H was recognized by a Pfam Cnd2 match of at least 25 bits. In the independent test, which was not blinded, UniProt proteomes from outside green algae and plants were searched with profiles that excluded the target’s major group. Structures were predicted with ESMFold2, without alignments, and scrambled termini and known kleisins served as controls. The eight pairing criteria were specified in advance.
 - **Outputs** For each proteome or genome, detection of each terminus and of the known kleisins. For each structural model, the site of each terminus on the SMC heads.
 
-### Bulk RNA-seq data from one conifer, Japanese cedar, show that *SMC7*, *SMC8*, and the kleisin-like gene are all more highly expressed in meiotic than in dividing tissue.
+### Block `ev-rna`: Bulk RNA-seq data from one conifer, Japanese cedar, show that *SMC7*, *SMC8*, and the kleisin-like gene are all more highly expressed in meiotic than in dividing tissue.
 
 Japanese cedar (*Cryptomeria japonica*) has all three candidate genes for the proposed complex. Their expression was compared in public RNA-seq runs that were classified by marker genes as meiotic or dividing (nonmeiotic) tissue. In meiotic tissue, RNA levels were 14-fold higher for *SMC7*, 5.6-fold higher for *SMC8*, and 17-fold higher for the kleisin-like gene (Fig. 5). By comparison, the known meiotic kleisin gene *REC8* rose 14-fold, whereas condensin I genes rose at most 3.1-fold. Across 42 runs from male cones, the candidates also tracked the meiotic marker *HOP1* (Spearman correlations of 0.91–0.95). Condensin I genes tracked it less closely (0.50–0.83), although one reached 0.94 within a single study. In some other species, individual candidates were likewise more highly expressed in meiotic than in dividing tissue. The difference was 79-fold for *SMC8* in pine and 107-fold for *SMC7* in the sporophylls of the kelp *Undaria* (the blades in which meiosis takes place). The joint rise of all three genes in cedar hints at a meiotic role in this conifer, although the function of the proteins has not been tested.
 
@@ -74,11 +89,13 @@ In Japanese cedar, three candidate SMC complex genes are more highly expressed i
 - **Method** For the 24 taxa, protein sequences were derived from Logan contigs, and RNA levels were estimated from exact 11-amino-acid matches in raw reads, relative to *RPB2* plus *PRP8*. Runs were classified by marker genes (*HOP1*, *DMC1*, and condensin) or, for pine, *Undaria*, and the comparison across genera, by submitters’ labels. Random genes of matched expression served as controls, and Spearman and Pearson correlations measured co-expression. The comparison across genera (up to five candidate subunit genes each) and the expected time course (a threefold decline across dated male cones) were specified in advance. The interpretation of individual induced genes was exploratory.
 - **Outputs** For each gene and taxon, the fold change from dividing to meiotic tissue. For each pair of genes, the correlation of RNA levels.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some algae, protists, ferns, and conifers have an additional SMC ring, SMC7–SMC8…*
 
 1. **Does SMC7–SMC8 work alongside cohesin to fold meiotic chromosomes and set crossover number?** Chromosome folding during meiosis helps decide how thoroughly crossovers reshuffle parental genes. In *Caenorhabditis elegans*, cohesins help arrange meiotic chromosomes as loops along an axis [10], whereas a condensin limits axis length and controls crossover number [11]. SMC7–SMC8 might likewise adjust axis length, since its genes are upregulated in meiotic tissue of Japanese cedar and since a co-occurring protein partly resembles some kleisin subunits, including condensin’s. An answer could reveal a regulator of recombination that animals, fungi, and flowering plants appear to lack.
+
+### Block `refs`
 
 1. Yoshinaga & Inagaki 2021, Genome Biology and Evolution. “Ubiquity and Origins of Structural Maintenance of Chromosomes (SMC) Proteins in Eukaryotes.” Surveyed the ubiquity and evolution of SMC proteins across eukaryotes, which possess six SMC subfamilies forming cohesin, condensin, and the SMC5/6 complex. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8665677/)
 2. Cobbe & Heck 2004, Molecular Biology and Evolution. “The Evolution of SMC Proteins: Phylogenetic Analysis and Structural Implications.” Maximum-likelihood phylogenies traced six eukaryotic SMC subfamilies to ancient duplications, with condensins evolving faster than cohesins and SMC5 and SMC6 both evolving rapidly. [Link](https://doi.org/10.1093/molbev/msh023)
@@ -92,31 +109,31 @@ In Japanese cedar, three candidate SMC complex genes are more highly expressed i
 10. Woglar et al. 2020, PLoS Biology. “Quantitative cytogenetics reveals molecular stoichiometry and longitudinal organization of meiotic chromosome axes and loops.” In *Caenorhabditis elegans*, two functionally distinct cohesin complexes helped organize the meiotic chromosome axis, from which DNA loops extended. [Link](https://doi.org/10.1371/journal.pbio.3000817)
 11. Mets and Meyer 2009, Cell. “Condensins Regulate Meiotic DNA Break Distribution, thus Crossover Frequency, by Controlling Chromosome Structure.” In *Caenorhabditis elegans*, a condensin controlled crossover number and distribution, and disrupting any of its subunits lengthened meiotic chromosome axes and changed where DNA breaks formed. [Link](https://doi.org/10.1016/j.cell.2009.07.035)
 
-### EukProt v3
+### Block `dat1`: EukProt v3
 
 Predicted proteins of 270 eukaryote gene sets; sets containing SMC7 or SMC8 listed (EP00390, EP00198, EP00202, EP00203, EP00210, EP00741, EP00775, EP00798, EP00799, EP00851, EP00852, EP00853, EP00874, EP00875, EP00876, EP00880, EP00881, EP00883, EP00884, EP00886, EP00887, EP00888, EP00891, EP00892, EP00895, EP00896, EP00899, EP00955, EP00659, EP00686, EP01080, EP00249, EP00314, EP00323, EP00900, EP00504, EP00609, EP00641, EP00642, EP00654, EP00655, EP00813, EP00904, EP01041)
 
-### RefSeq genomes
+### Block `dat2`: RefSeq genomes
 
 Gene models of 820 animal, 129 fungal, 132 flowering-plant genomes; *Chlamydomonas* and *Cryptomeria* assemblies
 
 - [GCF_000002595.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002595.2/)
 - [GCF_030272615.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030272615.1/)
 
-### Cedar and kelp RNA
+### Block `dat3`: Cedar and kelp RNA
 
 RNA reads of *Cryptomeria japonica* trees and *Undaria pinnatifida* sporophylls and meristems
 
 - [DRP006666](https://www.ncbi.nlm.nih.gov/sra/?term=DRP006666)
 - [SRP362772](https://www.ncbi.nlm.nih.gov/sra/?term=SRP362772)
 
-### SMC hinge structure
+### Block `dat4`: SMC hinge structure
 
 Crystal structure of a bacterial SMC hinge dimer, source of interface contacts
 
 - [1GXL](https://www.rcsb.org/structure/1GXL)
 
-### Member proteins
+### Block `dat5`: Member proteins
 
 SMC7, SMC8, and kleisin-like proteins of *Chlamydomonas*, *Cryptomeria*, *Adiantum*, *Vitrella*, *Pythium*, and others
 
@@ -130,7 +147,7 @@ SMC7, SMC8, and kleisin-like proteins of *Chlamydomonas*, *Cryptomeria*, *Adiant
 - [A0AA88GNU5](https://www.uniprot.org/uniprotkb/A0AA88GNU5)
 - [A0A9Q0L7L4](https://www.uniprot.org/uniprotkb/A0A9Q0L7L4)
 
-### Structures shown
+### Block `dat6`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

@@ -1,9 +1,15 @@
 {
   "cc_id": "CC-176",
-  "qc1_data_integrity": "PASS",
-  "qc2_computation_integrity": "PASS",
-  "qc3_scientific_integrity": "PASS",
-  "qc4_editorial_integrity": "PASS",
-  "maturity_level": "E1",
-  "n_atomic_claims": 7
+  "qc_1_data_integrity": "PASS",
+  "qc_2_computation_determinism": "PASS",
+  "qc_3_scientific_criteria": "PASS",
+  "qc_4_editorial_parity": "PASS",
+  "figures_downloaded": 6,
+  "claims_total": 4,
+  "claims_confrontable": 4,
+  "claims_insufficient": 0,
+  "statuses": [
+    "CONFIRMED_BY_PUBLIC_DATA",
+    "COMPUTATIONALLY_SUPPORTED"
+  ]
 }

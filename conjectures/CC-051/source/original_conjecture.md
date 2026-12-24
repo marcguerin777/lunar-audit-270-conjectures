@@ -1,20 +1,35 @@
-# CC-051: Some phage GIY-YIG nucleases may recognize DNA through a code of two bases per protein repeat
+# Original Conjecture CC-051 — Some phage GIY-YIG nucleases may recognize DNA through a code of two bases per protein repeat
 
-- Official URL: https://conjectures.claude.com/genome-gazing/51
-- Catalog version: 3 (2026-12-17T16:19:20Z)
-- Official content_sha256: ca31642f6f0cd247f88cec97c97ad0c8e614be206e60cefb198e5ecc2bf73897
+- **Official URL**: https://conjectures.claude.com/c/51
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:20Z
+- **Content SHA-256**: `ca31642f6f0cd247f88cec97c97ad0c8e614be206e60cefb198e5ecc2bf73897`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-nearby-chart.svg` | HTTP 200 | 22055 bytes | SHA-256 `0ac99eb08e4706c3b9d3cf780d1df332f6c8242c4792c432cd9a197401f5e88c` | https://conjectures.claude.com/data/c/51/v3/files/0ac99eb08e4706c3b9d3cf780d1df332f6c8242c4792c432cd9a197401f5e88c-22055/figures/ev-nearby-chart.svg
+- `figures/ev-phase-chart.svg` | HTTP 200 | 19903 bytes | SHA-256 `357a6d59c93d5e3d029beec9b41f8b4355591cccd06ab85a243374ed49981788` | https://conjectures.claude.com/data/c/51/v3/files/357a6d59c93d5e3d029beec9b41f8b4355591cccd06ab85a243374ed49981788-19903/figures/ev-phase-chart.svg
+- `figure.svg` | HTTP 200 | 52489 bytes | SHA-256 `84ffaa34dd61c03c046bcbf1bcd6251f7ccb5e3a072b6380bb5907e2919705be` | https://conjectures.claude.com/data/c/51/v3/files/84ffaa34dd61c03c046bcbf1bcd6251f7ccb5e3a072b6380bb5907e2919705be-52489/figure.svg
+- `share.png` | HTTP 200 | 48953 bytes | SHA-256 `9cb9590133638225ece1d2cc926faffd614379628ed23af72a546c7d2fc8c69e` | https://conjectures.claude.com/data/c/51/v3/files/9cb9590133638225ece1d2cc926faffd614379628ed23af72a546c7d2fc8c69e-48953/share.png
+- `figures/ev-unthresholded-chart.svg` | HTTP 200 | 21558 bytes | SHA-256 `a39cfae2ae29dd05da6b93e5c806300ddd106f29d198049d127939482117e28e` | https://conjectures.claude.com/data/c/51/v3/files/a39cfae2ae29dd05da6b93e5c806300ddd106f29d198049d127939482117e28e-21558/figures/ev-unthresholded-chart.svg
+- `figures/ev-heldout-chart.svg` | HTTP 200 | 24558 bytes | SHA-256 `d667abf82308945a46544f3afde7f877ebc6dcacc019053f5746ac34ba7e182d` | https://conjectures.claude.com/data/c/51/v3/files/d667abf82308945a46544f3afde7f877ebc6dcacc019053f5746ac34ba7e182d-24558/figures/ev-heldout-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacterial TAL effectors recognize DNA through a simple code, in which each protein repeat specifies one base. No such code is known in phage GIY-YIG nucleases. Some phage nucleases, however, contain repeats. If the conjecture is correct, these repeats would each match two adjacent bases, so the order of repeats would specify a site in phage DNA. A virus could thus aim a nuclease with a protein code instead of a guide RNA.
 
+### Block `sum`
+
 Repeat arrays can specify DNA targets, at one base per repeat in TAL effectors [1] and two in certain guide RNAs [2]. Some phage GIY-YIG nucleases [3][4] end in a different array, made of 15-residue repeats, and two of these nucleases appear to have been listed already as such repeat proteins [5]. Public metagenomes and sequencing runs now show that some of these arrays partly predict DNA sequences in related phages. The predictions come from a table that converts two residues of each repeat into bases (Asn–A, Ser/Thr–T, His–G and Asp–C); three of these pairings are also standard base contacts of C2H2 zinc fingers (Fig. 1a). New arrays, mostly from the phage lineages used to derive this table, predicted 39% of bases correctly, compared with 29% when their repeats were shuffled (*P* = 0.06 across lineages). At sites that a minority of arrays clearly matched, accuracy reached 66%, whereas shuffled arrays again gave 29% (Fig. 1b). In the lineages sampled, two residues of each repeat may thus match two adjacent DNA bases through one fixed code (Fig. 1a).
+
+### Block `fig`
 
 ![A TAL effector repeat fits one DNA base, whereas each phage nuclease repeat may match two (Asn–A, Ser/Thr–T, His–G, Asp–C), above bars in which real arrays outdo controls in predicting bases and in matching sites.](figure.svg)
 
 Repeats in some phage GIY-YIG nucleases may each match two DNA bases. (a) Whereas each TAL effector repeat specifies one base, residues 2 and 6 of each 15-residue nuclease repeat would specify adjacent bases through a fixed code. Letters illustrate this code, and dashed lines mark proposals. Binding and cutting are untested. (b) Held-out repeat arrays, which were not used to derive the code but mostly come from the same lineages, are compared with shuffled arrays, whose repeats are randomly ordered. At clear matches (candidate sites), where an array clearly outscores its shuffled versions, 41 real arrays predicted 66% of bases correctly, compared with 29% for 11 shuffled arrays. With weak matches included, accuracy was 39% compared with 29% (*P* = 0.06 across lineages). (c) In a second held-out set, 9 of 110 arrays (9.8% with lineages weighted equally) had a candidate site within 4 kb of the nuclease locus in related phages, compared with 0.2% of shuffled arrays.
 
-### In metagenomes, a minority of held-out repeat arrays from sampled phage lineages yield candidate sites, where they predict bases better than shuffled arrays do.
+### Block `ev-heldout`: In metagenomes, a minority of held-out repeat arrays from sampled phage lineages yield candidate sites, where they predict bases better than shuffled arrays do.
 
 A table that pairs residues with bases was derived from a discovery set of GIY-YIG nuclease loci and tested on held-out repeat arrays, mostly from the same phage lineages. The table converted each array, at two bases per repeat, into a predicted sequence that was then sought in the DNA of related phages. One repeat at a time was omitted from this search, so that its two bases could be checked at a site that it had not helped to locate (Fig. 2a). In the first of two held-out sets, candidate sites were located outside the discovery loci for 41 of 187 arrays. At these sites, which spanned seven lineages, the omitted repeats predicted 66% of bases correctly, compared with 29% for shuffled arrays. When lineages were weighted equally instead of pooled, accuracy fell to 47% for real arrays (5th–95th percentile, 38–60%) and to 20% for shuffled arrays (2–44%; Fig. 2b). In the second set, whose search included the discovery loci, sites were located for 20 of 110 arrays. Pooled accuracy at these sites was 77% with the omitted repeat, but only 29% when another repeat was substituted for it (Fig. 2b). Within the sampled lineages, these results support a statistical match between residues and bases.
 
@@ -29,7 +44,7 @@ In sampled phage lineages, a minority of held-out nuclease repeat arrays yield c
 - **Method** Custom programs aligned residues 2 and 6 of each repeat to adjacent bases in ungapped three-base steps and scored both strands by log-likelihood ratio. Arrays ran 3′ to 5′ along the strand carrying the table’s bases. Locating a site required the remaining repeats to outscore nine shuffled arrays by more than 3 bits. For the first set, 60 random draws of shuffles gave mean counts and 5th–95th percentile intervals. For the second, lineages were clustered by nuclease amino acid identity (≥80%) or shared flanking 14-mers (≥30%) and bootstrapped for each of seven draws. The table and the accuracy target (50%, with a lower 95% bound above 35%) were specified in advance.
 - **Outputs** Percentage of bases correctly predicted, pooled and by lineage, for real arrays, shuffled arrays and the residues of another repeat.
 
-### In sequence alignments that include weak matches, held-out arrays remain modestly more accurate than shuffled arrays.
+### Block `ev-unthresholded`: In sequence alignments that include weak matches, held-out arrays remain modestly more accurate than shuffled arrays.
 
 Because counting located sites alone inflates pooled accuracy, weakly matching arrays were also tested, with each repeat omitted in turn and scored where the rest of its array matched best. Across all 187 arrays of the first held-out set, the residue–base table predicted 39% of bases correctly, compared with 29% for shuffled arrays. Real arrays had the advantage in 10 of 13 lineages (*P* = 0.06; Fig. 3). This advantage recurred in 231 separately collected arrays (*P* = 0.002). About half of these share repeats with the arrays used to derive the table, but the advantage persisted when those sharing four or more repeats were filtered out (*P* = 0.026). As a second control, the table was ranked among the 24 tables that pair the same residues with bases one to one. With lineages weighted equally, it was the runner-up in the first held-out set and the best in the second. Finally, all 256 possible tables were ranked within each lineage, because pairings that merely reflect shared descent would differ between lineages. In this comparison, which largely reused the 187 arrays, the proposed table came first in 3 of 14 lineages. These three have almost no arrays or flanking DNA in common, so their agreement argues against shared descent.
 
@@ -44,7 +59,7 @@ With weak matches included, held-out nuclease repeat arrays, which were not used
 - **Method** Custom programs scored every omitted repeat and ranked the table among the 24 one-to-one tables and all 256 tables. For the first set and the 231 arrays, the advantage over shuffled arrays was tested across lineages or nuclease-domain groups by one-sided sign-flip permutation. A nuclease was counted as distantly related if its domain was less than 80% identical to those of the discovery arrays. Significance thresholds for held-out arrays and distantly related nucleases were specified in advance.
 - **Outputs** Percentage of bases correctly predicted by real and shuffled arrays, for each array and lineage, and the table’s rank among its alternatives.
 
-### DNA sequences from related phages contain a candidate site near the nuclease locus for about one array in ten.
+### Block `ev-nearby`: DNA sequences from related phages contain a candidate site near the nuclease locus for about one array in ten.
 
 Candidate sites were sought within 4 kb of the nuclease locus in related phages, because a known nuclease, SegF of phage T4, cuts the counterpart of its neighboring gene in the related phage T2 [6]. This search used complete arrays, without omitting a repeat, and counted a site only if the array clearly outscored its shuffled versions. Of the 110 arrays in the second held-out set, 9 had such a site (9.8% with lineages weighted equally; Fig. 1c). Sites rarely arose by chance, as this rate fell to 0.2% when either the repeats or the flanking codons were shuffled (Fig. 4). Flanking DNA from other lineages also yielded few sites (4 in 880 searches). Match scores showed the same contrasts, favoring real over shuffled arrays (*P* = 0.004 across 31 lineages) and related phages over other lineages (paired *P* = 0.003). However, eight of the nine sites came from lineages used to derive the residue–base table. Within these lineages, the results are consistent with sites in genes near the nuclease locus.
 
@@ -59,7 +74,7 @@ For about one held-out array in ten, related phages contain a candidate site, wh
 - **Method** Custom programs compared the score of each array with those of 99 shuffled arrays and with its score on codon-shuffled DNA. A candidate site required the complete array to outscore the best of 19 shuffled arrays by more than 3 bits. Distant DNA was sampled from the same phages as 4-kb windows at eight distances, pooled without equalizing length, and p values compare match scores. Sites with 78% matching bases were planted to estimate power. These tests were specified in advance, whereas the comparisons with other lineages and phage isolates were exploratory.
 - **Outputs** Frequency of candidate sites, by array and by lineage, for real arrays and each control, and recovery of planted sites.
 
-### In phage coding sequences, most candidate sites share one orientation and one codon phase, which leaves the wobble position unmatched.
+### Block `ev-phase`: In phage coding sequences, most candidate sites share one orientation and one codon phase, which leaves the wobble position unmatched.
 
 Candidate sites in clearly identified genes were biased toward one strand, with 79% sharing one orientation, compared with 59% for shuffled arrays (*P* = 0.0015; Fig. 5). Sites within genes were also classified by codon phase, because each repeat spans three bases but matches only two. About three-quarters of the sites (51 of 66) lay on the coding strand in a single phase, compared with one-third for shuffled arrays (Fig. 5). In this favored phase, each repeat lines up with the first two bases of a codon. Most of the 66 sites came from the discovery arrays, which were used to derive the residue–base table, but the few from held-out arrays likewise tended to share a phase (4 of 7 sites in this analysis and 7 of 7 in another). Because codons could themselves generate matches with a three-base period, the search was repeated with the favored phase excluded. Even then, 42 of 316 arrays, including discovery arrays, outscored their shuffled versions, whereas 15.8 were expected to do so by chance. Codon structure therefore does not account for all matches.
 
@@ -74,12 +89,14 @@ Most candidate sites, the sequences matched by nuclease repeat arrays, share one
 - **Method** Real and shuffled arrays were compared for the orientation and codon phase of their sites, and were also scored with the favored phase either required or excluded. Power was estimated from the recovery of sites planted in the target DNA.
 - **Outputs** Fraction of sites in each orientation and phase, and numbers of arrays or lineages outscoring shuffled arrays with the favored phase required or excluded.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If repeats in some phage nucleases each match two DNA bases through a fixed code…*
 
 1. **Do some of these nucleases defend phages against satellites, the mobile elements that parasitize them?** Viruses have parasites too, and a nuclease aimed by interchangeable repeats might keep pace with those parasites. Satellites occur in several bacterial phyla [7], and the *Vibrio cholerae* phage ICP1 attacks one satellite with its own CRISPR system [8] or, in isolates lacking CRISPR, with a sequence-specific nuclease [9]. Most repeat arrays still lack a candidate site, and some may target satellites, tracking escape variants by changing single repeats. Such targets could reveal an adaptable viral defense guided by protein repeats rather than RNA.
 2. **Do these nucleases drive amino acid changes in phage genes that carry candidate sites?** Competition between viruses may shape their proteins for reasons unrelated to what those proteins do. A phage ΦPA3 nuclease suppresses a coinfecting rival [10], and a phage T4 nuclease spreads T4’s version of a gene [6] by cutting a relative’s copy. For the arrays used to derive the code, most candidate sites within genes leave each codon’s third base unmatched, so silent mutations would rarely disrupt these matches, and gene versions that escape and spread may encode altered proteins. Recurrent substitutions at these sites could reveal nuclease avoidance as a source of phage protein diversity.
+
+### Block `refs`
 
 1. Boch et al. 2009, Science. “Breaking the Code of DNA Binding Specificity of TAL-Type III Effectors.” Work on *Xanthomonas* TAL effectors showed that two hypervariable residues in each tandem repeat recognize one target base pair, enabling predicted targets and designed artificial specificities. [Link](https://doi.org/10.1126/science.1178811)
 2. Yoon et al. 2026, Science. “A noncontiguous code for RNA-guided DNA recognition at the origin of CRISPR-Cas.” Described VIPR systems whose RNAs, with alternating GGY/NN motifs, recognized DNA through variable dinucleotides; natural targets suggested action against competing phages, and redirected complexes defended against phage. [Link](https://doi.org/10.1126/science.aei0498)
@@ -92,7 +109,7 @@ Most candidate sites, the sequences matched by nuclease repeat arrays, share one
 9. Barth et al. 2021, eLife. “A chimeric nuclease substitutes a phage CRISPR-Cas system to provide sequence-specific immunity against subviral parasites.” ICP1 isolates lacking CRISPR-Cas encoded, at the same locus, an endonuclease that cleaved PLE replication origins and gave immunity against a subset of these parasites. [Link](https://doi.org/10.7554/elife.68339)
 10. Birkholz et al. 2024, Science. “An intron endonuclease facilitates interference competition between coinfecting viruses.” The homing endonuclease gp210 of phage ΦPA3 targeted a specific sequence in the coinfecting phage ΦKZ, preventing the assembly of progeny viruses. [Link](https://doi.org/10.1126/science.adl1356)
 
-### Contigs of public sequencing runs
+### Block `dat1`: Contigs of public sequencing runs
 
 New assemblies of public sequencing runs searched for GIY-YIG repeat arrays; of the five listed, only SRR30309635 and SRR36166229 gave loci used in the counts.
 
@@ -102,7 +119,7 @@ New assemblies of public sequencing runs searched for GIY-YIG repeat arrays; of 
 - [SRR37972368](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37972368)
 - [SRR37972341](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37972341)
 
-### INPHARED phage genomes
+### Block `dat2`: INPHARED phage genomes
 
 Isolated phage genomes used as relatives and target DNA
 
@@ -110,23 +127,23 @@ Isolated phage genomes used as relatives and target DNA
 - [NC_048754](https://www.ncbi.nlm.nih.gov/nuccore/NC_048754)
 - [NC_006565](https://www.ncbi.nlm.nih.gov/nuccore/NC_006565)
 
-### GTDB release 232
+### Block `dat3`: GTDB release 232
 
 *Lactobacillales* representative genomes; one Bacteroidota bin carries similar 16-residue repeats
 
 - [GCA_943369355.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_943369355.1/)
 
-### JGI IMG/M metagenomes and IMG/VR v4.1
+### Block `dat4`: JGI IMG/M metagenomes and IMG/VR v4.1
 
 JGI metagenome and virus contigs containing repeat arrays (IMGVR_UViG_3300044557_000353)
 
 - [3300021971](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300021971)
 - [3300023291](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300023291)
 
-### Pfam
+### Block `dat5`: Pfam
 
 Protein family models used to test repeat proteins for NUMOD modules
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

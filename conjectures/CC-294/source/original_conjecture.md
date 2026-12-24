@@ -1,22 +1,37 @@
-# CC-294: Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders
+# Original Conjecture CC-294 — Copepod proteins with mirrored cysteine spacing may fold into exceptionally long β-hairpins held by disulfide ladders
 
-- Official URL: https://conjectures.claude.com/genome-gazing/294
-- Catalog version: 3 (2026-12-17T16:21:57Z)
-- Official content_sha256: ebd9e0d10aa9d85ff5c24567d2de2550e577995f3b1a2b823585230824ff206f
+- **Official URL**: https://conjectures.claude.com/c/294
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:57Z
+- **Content SHA-256**: `ebd9e0d10aa9d85ff5c24567d2de2550e577995f3b1a2b823585230824ff206f`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 53372 bytes | SHA-256 `0545242ff0dfa7b7b97e5435f92cef7307541e81a79250c21f0757d531c984ef` | https://conjectures.claude.com/data/c/294/v3/files/0545242ff0dfa7b7b97e5435f92cef7307541e81a79250c21f0757d531c984ef-53372/share.png
+- `figures/ev-fold-structure.svg` | HTTP 200 | 101711 bytes | SHA-256 `27857231eea994ee82450ecbb8f829b3ecd566a317e37e3f224926d769d76ace` | https://conjectures.claude.com/data/c/294/v3/files/27857231eea994ee82450ecbb8f829b3ecd566a317e37e3f224926d769d76ace-101711/figures/ev-fold-structure.svg
+- `figures/ev-charges-chart.svg` | HTTP 200 | 29812 bytes | SHA-256 `a5f8aeec3b8ced85de9fbe093ce04d95c0fabf95a21e67cda347691aecfd2b74` | https://conjectures.claude.com/data/c/294/v3/files/a5f8aeec3b8ced85de9fbe093ce04d95c0fabf95a21e67cda347691aecfd2b74-29812/figures/ev-charges-chart.svg
+- `figure.svg` | HTTP 200 | 145046 bytes | SHA-256 `c1279801892a92cc954e3e185595a5c914573689f6e53fa07b4bbd528b16c3be` | https://conjectures.claude.com/data/c/294/v3/files/c1279801892a92cc954e3e185595a5c914573689f6e53fa07b4bbd528b16c3be-145046/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Johns Hopkins University
 
+### Block `sig`
+
 Most proteins adopt a compact shape around a hydrophobic core. If the conjecture is correct, a protein from tiny crustaceans called copepods would instead fold in half to form one long hairpin. Because the cysteines in the two halves are spaced as mirror images, every cysteine would face a partner. A ladder of disulfide bonds between these partners, rather than a hydrophobic core, would hold the halves together. A protein’s fold could thus be specified by a simple symmetry in its sequence.
 
+### Block `sum`
+
 Ladders of disulfides are known from small antimicrobial β-hairpins [1], and symmetrically spaced cysteines occur in some short helical peptides [2]. Nine copepod genomes, together with mass spectra from two species, now reveal long proteins with such symmetry. Each genome yielded 11–32 genes for predicted secreted proteins in which the cysteine spacing along one half, or arm, recurs in reverse along the other (Fig. 1a). Across dozens of copepod species, the two arms also carry complementary charges where they would touch if paired. In a 250-residue protein of the copepod *Tigriopus californicus*, each of the 18 cysteines has a mirror partner on the other arm, and structure models bring the partners face to face. This protein may therefore fold as one long β-hairpin, in which the partners bond to form a ladder of nine disulfides (Fig. 1a).
+
+### Block `fig`
 
 ![Beside a typical compact protein and a small antimicrobial β-hairpin, a copepod protein with 18 cysteines spaced as mirror images about a central bend folds into a proposed long hairpin with nine dashed disulfide rungs, also shown as a ribbon drawing of its predicted structure, above bars showing opposite charges in 96% of charged pairs that would touch against 57% of control pairs, and the copepod pattern in all nine copepod genomes against 4 of 271 other invertebrate genomes.](figure.svg)
 
 A copepod protein with mirrored cysteine spacing may form one long β-hairpin held by nine disulfides. (a) In this 250-residue *Tigriopus californicus* protein, the intervals (in residues) between cysteines (C) along one half, or arm, recur in reverse along the other. Arcs join equal intervals, and chain ends are shortened. Folding the observed sequence (solid) in half into the proposed hairpin (dashed) would pair all 18 cysteines, as in its AlphaFold model (bottom, residues 40–250). Known folds appear at left. (b) Across 37 copepod species, charges are opposite in 503 of 522 charged residue pairs (96%) predicted to touch between the arms, compared with 223 of 394 control pairs (57%), whose side chains would lie apart. (c) A search for the copepod pattern of mirrored cysteines found matches in all nine copepod genomes (11–32 genes each) but in only 4 of 271 control genomes from other invertebrates.
 
-### Nine copepod genomes each yielded 11–32 genes for long, predicted secreted proteins with mirrored cysteine spacing.
+### Block `ev-spacing`: Nine copepod genomes each yielded 11–32 genes for long, predicted secreted proteins with mirrored cysteine spacing.
 
 The predicted proteins typically have a secretion signal and two arms that meet at a central bend. Their cysteines lie mostly 8–20 residues apart, and the intervals along one arm recur in reverse along the other. In a 250-residue protein of *Tigriopus californicus*, for example, all 18 cysteines are mirrored about a single point (Fig. 1a). These cysteines could pair in 34 million ways, but the symmetry picks out just one. Even in the longest protein, a *Tigriopus* chain of 1,334 residues, the arms match at all 72 intervals, defining 73 cysteine pairs. The spacing is also conserved, as nine species from four copepod orders have all or part of the same series of 12 intervals. Likewise, a search trained on copepod sequences still found 10–33 genes per genome when that genome’s taxonomic order was excluded from training. By contrast, the search gave matches in only 4 of 271 genomes from other invertebrates, and the two examined were DNA repeats (Fig. 1c). However, the search misses a different mirrored-cysteine family in springtails. Copepods of different orders thus share a protein architecture that offers each cysteine a specific partner on the other arm.
 
@@ -27,7 +42,7 @@ The predicted proteins typically have a secretion signal and two arms that meet 
 - **Method** Cysteine intervals were read outward from the central bend and compared between the arms. A custom program was trained on five of the copepod genomes and used to search translated assemblies for loci that encode both arms in order. DNA repeats were removed with a post hoc filter, and the search was run again with each genome’s taxonomic order excluded from training. In preset tests, related proteins were compared for matched length changes.
 - **Outputs** Number of matching loci in each genome, cysteine intervals and predicted partners in each protein, and numbers of changes that were or were not matched between the arms.
 
-### Copepod protein sequences show that mirrored arms from the same gene also carry complementary charges where they would touch.
+### Block `ev-charges`: Copepod protein sequences show that mirrored arms from the same gene also carry complementary charges where they would touch.
 
 In sequences from 37 copepod species, the two arms were aligned by their cysteines as antiparallel β-strands. In this alignment, each residue has two diagonal neighbors on the other arm, but the twist of such strands would bring the residue into contact with only one of them [3]. On this contact diagonal, 96% of charged residue pairs were complementary (503 pairs of opposite charge and 19 of like charge). On the control diagonal, where side chains would lie apart, the fraction was only 57% (223 pairs of opposite charge and 171 of like charge; Fig. 1b). In the 250-residue *Tigriopus* protein, charges alone selected nearly the same alignment, or register, as the cysteines did. Among related proteins, residues predicted to touch had swapped charges with each other 14 times, compared with only 4 swaps expected by chance. Finally, where paralogs differed on both arms, the complementarity was gene-specific. Arms from the same gene had opposite charges in most pairs (193 of 215), whereas arms from different paralogs had them in fewer than half (77 of 187; Fig. 2). Together, these results favor antiparallel pairing of the two arms that a gene encodes.
 
@@ -42,7 +57,7 @@ In copepod proteins, arms (segments with mirrored cysteine spacing) from the sam
 - **Method** Using only cysteine positions, a custom program aligned the arms in antiparallel orientation. Contacts were predicted from the published pairing preferences of antiparallel β-strands [3][5], with the contact diagonal preset before the 37 species were examined. Pairs of opposite and like charge were then counted on each diagonal. Separately, each arm was scored against its partner arm from the same gene and from a paralog.
 - **Outputs** Numbers of residue pairs with opposite and like charges for each diagonal and each source of the partner arm, the register selected without cysteines, and the number of charge swaps between related proteins.
 
-### Structure models bring the mirrored cysteines of the two arms face to face, as required for a ladder of disulfides.
+### Block `ev-models`: Structure models bring the mirrored cysteines of the two arms face to face, as required for a ladder of disulfides.
 
 Published AlphaFold models of 13 *Tigriopus californicus* proteins paired the cysteines as their mirrored spacing predicts. In all 111 confidently assigned pairs, the partners lay face to face in a hairpin, closer together than other facing residues (4.0 Å compared with 4.5 Å). The predicted shape, a long, free-standing ribbon linked by disulfides, proved rare in a search of 2.3 million published AlphaFold models [6]. Copepods accounted for 13 of the 23 models with this shape. By contrast, the shape was not found among 381,078 models assigned to other animals. In new models built without homologs, a second predictor, Chai-1, likewise paired the mirrored cysteines, forming 91 of the 93 disulfides expected in segments of ten *Tigriopus* proteins. It also formed all 73 disulfides expected in a 1,334-residue *Tigriopus* protein when the inner and outer halves of its hairpin were modeled separately, but only 40 in a single whole-chain model. For the 250-residue *Tigriopus* protein, both Chai-1 and a third predictor, Boltz-2, placed all nine disulfides between the arms, as in its AlphaFold model (Fig. 3). A 44-residue repeat in this protein might allow the arms to slip, but shifting one arm by that length left only five possible bonds. The uneven spacing of the cysteines may therefore help to keep the arms in one alignment, or register.
 
@@ -57,7 +72,7 @@ A *Tigriopus californicus* protein is predicted to fold into one long hairpin cl
 - **Method** The partner of each cysteine was preset from the mirrored spacing and compared with its partner in each model. Chai-1 [7] and Boltz-2 [8] were run without alignments of homologs. The published models were searched with a custom program for long, free-standing ribbons linked by disulfides. To assess other registers, one arm was shifted and the cysteines that still faced each other were counted.
 - **Outputs** Distances between facing residues, and counts of expected disulfides formed per model, ribbon models per taxon, and bonds retained after each shift.
 
-### Mass spectra show that two copepod species make mirrored-cysteine proteins and suggest that some are cleaved between their arms.
+### Block `ev-peptides`: Mass spectra show that two copepod species make mirrored-cysteine proteins and suggest that some are cleaved between their arms.
 
 A published peptide library from *Tigriopus californicus* [9] contains 16 partly overlapping peptides unique to the 250-residue protein, from both arms. Relatives of this protein were sought in a reanalysis of spectra from one whole, ripe (yolk-bearing) *Pleuromamma xiphias* female. Of 37 candidate sequences, 8 were each matched by two or more peptides, compared with about 0.1 sequences expected by chance. In three of the eight, the peptides came from both arms. In a broader search that added a second, yolk-free female, peptide ends indicated that 13 proteins had been cleaved at a dibasic site in the loop between the arms. The mature forms of these proteins may therefore consist of two chains. The spectra also point to the ovary as one source. The best-detected proteins, whose genes are probably expressed there, gave 107 spectra in the ripe female but none in the other, where 67 spectra were expected. Other mirrored-cysteine proteins, however, occurred in both females, and data from the salmon louse, a parasitic copepod, point to the epidermis as a second source. In reanalyzed single-nucleus RNA-seq data from infested salmon skin [10], louse epidermal nuclei expressed mirrored-cysteine genes at 48 to 61 times the level in muscle, neuron, and gut nuclei. Together, these results suggest the egg coat and the cuticle as candidate locations for the proteins.
 
@@ -68,12 +83,14 @@ A published peptide library from *Tigriopus californicus* [9] contains 16 partly
 - **Method** Peptides from the ripe female were identified with a custom program at a 1% false discovery rate and matched against a preset list of 37 candidate sequences. Larger lists were then used to search the spectra of both females, and peptide ends within the loops were used to infer cleavage sites. After the single-nucleus reads had been mapped to the louse genome, cell types were assigned from marker genes, with the mirrored-cysteine genes masked. The preset thresholds for epidermal nuclei were fourfold enrichment and half of all mirrored-cysteine transcripts.
 - **Outputs** Peptides matched to each sequence and arm, spectral counts for each female, cleavage sites in the loops, and levels of mirrored-cysteine transcripts in each louse cell type.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If copepod proteins with mirrored cysteines fold as long hairpins closed by disulfide ladders…*
 
 1. **Can separated hairpin arms find their own partners in a mixture, as DNA strands do?** A simple pairing rule would make some protein interactions as predictable as those of DNA. The copepod sequences hint at one, since charges tend to be more complementary between partner arms than between arms of related genes. Mixed and reannealed in vitro, 32 designed protein chains paired almost exclusively as intended [14], and synthetic oligomers sorted into matched ladders [15] whose rungs, like disulfides, could rearrange. Similar sorting could reveal a natural code in which cysteine spacing aligns β-strands and charge picks the partner.
 2. **Do the long hairpins assemble into a protective mesh in the coats of copepod eggs?** Many copepods survive harsh seasons as eggs, so whole populations depend on the material enclosing the embryo. Chicken eggshell membranes contain a disulfide-rich protein with repetitive cysteine spacing [16], and in cuttlefish egg cases, cysteine-rich proteins help form a protective mesh [17]. Long, disulfide-braced hairpins would suit a similar mesh, and some of the copepod proteins probably come from the ovary. Such a role could give the fold a mechanical function and help explain how dormant *Diaptomus* copepod eggs can survive centuries in lake sediment [18].
+
+### Block `refs`
 
 1. Panteleev et al. 2015, Acta Naturae. “Structure and Biological Functions of β-Hairpin Antimicrobial Peptides.” The review classified animal β-hairpin antimicrobial peptides by one to four stabilizing disulfide bonds. [Link](https://doi.org/10.32607/20758251-2015-7-1-37-47)
 2. Zhu et al. 2026, Frontiers in Microbiology. “New potential antimicrobial peptides with mirror-symmetrical structure in fungi and insects.” Genome searches identified hairpin loop peptides with three nested disulfides between mirror-symmetric cysteines linking two helices in fungi, aphids, *Daphnia* and other invertebrates, probably acquired by horizontal transfer. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13357843/)
@@ -94,7 +111,7 @@ A published peptide library from *Tigriopus californicus* [9] contains 16 partly
 17. Cornet et al. 2015, PLoS ONE. “How Egg Case Proteins Can Protect Cuttlefish Offspring?” Cysteine-rich egg case proteins of the cuttlefish *Sepia officinalis* formed a network resembling the protective mesh of the egg capsule and inhibited the growth of Gram-negative bacteria. [Link](https://doi.org/10.1371/journal.pone.0132836)
 18. Hairston et al. 1995, Ecology. “Age and Survivorship of Diapausing Eggs in a Sediment Egg Bank.” Diapausing *Diaptomus* copepod eggs from dated sediments of two Rhode Island lakes hatched at ages of up to 332 years, with estimated annual mortality of 1.1% and 1.5%. [Link](https://doi.org/10.2307/1940704)
 
-### Genome assemblies
+### Block `dat1`: Genome assemblies
 
 Genomes of nine copepods and 271 other animals
 
@@ -102,7 +119,7 @@ Genomes of nine copepods and 271 other animals
 - [GCF_016086655.4](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016086655.4/)
 - [GCA_900607525.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900607525.1/)
 
-### UniProt
+### Block `dat2`: UniProt
 
 Sequences of copepod mirrored-cysteine proteins and relatives
 
@@ -111,47 +128,47 @@ Sequences of copepod mirrored-cysteine proteins and relatives
 - [A0A553P8R4](https://www.uniprot.org/uniprotkb/A0A553P8R4)
 - [Q9BLZ1](https://www.uniprot.org/uniprotkb/Q9BLZ1)
 
-### RefSeq
+### Block `dat3`: RefSeq
 
 Sequence of the longest mirrored-cysteine protein
 
 - [XP_059082307.1](https://www.ncbi.nlm.nih.gov/protein/XP_059082307.1)
 
-### EukProt
+### Block `dat4`: EukProt
 
 Predicted protein sets of eukaryotes
 
-### AlphaFold Database
+### Block `dat5`: AlphaFold Database
 
 Predicted structures of copepod proteins and 2.3 million clustered models
 
-### Panorama Public
+### Block `dat6`: Panorama Public
 
 Peptide library of Tigriopus californicus
 
 - [PXD072693](https://panoramaweb.org/Tical2026.url)
 
-### PRIDE
+### Block `dat7`: PRIDE
 
 Mass spectra of two whole Pleuromamma xiphias females
 
 - [PXD021156](https://www.ebi.ac.uk/pride/archive/projects/PXD021156)
 - [PXD005778](https://www.ebi.ac.uk/pride/archive/projects/PXD005778)
 
-### Transcriptome assemblies
+### Block `dat8`: Transcriptome assemblies
 
 Pleuromamma transcripts used to identify peptides
 
 - [GFCI01](https://www.ncbi.nlm.nih.gov/Traces/wgs/GFCI01)
 - [GJVP01](https://www.ncbi.nlm.nih.gov/Traces/wgs/GJVP01)
 
-### Sequence Read Archive
+### Block `dat9`: Sequence Read Archive
 
 Single-nucleus RNA-seq of salmon skin bearing young salmon lice
 
 - [SRP511961](https://www.ncbi.nlm.nih.gov/sra/?term=SRP511961)
 
-### Structures shown
+### Block `dat10`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

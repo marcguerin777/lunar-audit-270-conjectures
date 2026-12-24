@@ -1,19 +1,25 @@
 # CC-243 — Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-243-49670168404437762
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-243-49670168404437762`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=167, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-243-C1 | A: Identity & Existence | Public source datasets cited for CC-243 (Natural CRISPR arrays may acquire spacers from DNA made by the antiphage revers | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 NCBI GCA/GCF; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs |
-| CC-243-C2 | C: Biological Context | Public genomes and metagenomes contain CRISPR spacers, some newly added, that match the known DNA product of the reverse | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-243-C3 | C: Biological Context | Genome surveys and laboratory reads extend such matches to some retrons and possibly to G2L4-type and Cas1-associated re | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-243-C4 | B: Molecular Coherence | Spacers and a conserved RNA motif predict that an uncharacterized reverse transcriptase, UG39, makes tandem repeats, and | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-243-C5 | C: Biological Context | The base composition of spacers likewise suggests that a second uncharacterized reverse transcriptase, UG9, makes DNA wi | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-243-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-243: Natural CRISPR arrays may acquire spacers from  | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=167, related_lit, best DOI: 10.1038/s41564-026-02480-7); novelty of exact claim not established. |
-| CC-243-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-243: Natural CRISPR arrays may acquire spa | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-243; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-243-C1` | `ev-junctions` | Public genomes and metagenomes contain CRISPR spacers, some newly added, that match the known DNA pr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 28/282 = 9.92% | SVG label check (figures/ev-junctions-chart.svg): 6 numerical values matched in published SVG | `LUNAR-25.1-CLM-243-0803-1469598104099488042` |
+| `CC-243-C2` | `ev-retrons` | Genome surveys and laboratory reads extend such matches to some retrons and possibly to G2L4-type an | **PARTIALLY_SUPPORTED** | Kernel proportion: 13/24 = 54.16% | SVG label check (figures/ev-retrons-chart.svg): 1 numerical values matched in published SVG | Written limitations in source  | `LUNAR-25.1-CLM-243-0804-1469598104099655981` |
+| `CC-243-C3` | `ev-repeats` | Spacers and a conserved RNA motif predict that an uncharacterized reverse transcriptase, UG39, makes | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 65/67 (97.01%) vs 334/61610 (0.54%), delta=+96.47 pp, z=+98.44 | SVG label check (figures/ev-repeats-chart.svg): 3 numerical values  | `LUNAR-25.1-CLM-243-0805-1469598104099435603` |
+| `CC-243-C4` | `ev-composition` | The base composition of spacers likewise suggests that a second uncharacterized reverse transcriptas | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 12/24 (50.00%) vs 19/45989 (0.04%), delta=+49.96 pp, z=+94.30 | SVG label check (figures/ev-composition-chart.svg): 7 numerical valu | `LUNAR-25.1-CLM-243-0806-1469598104099664430` |

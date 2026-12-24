@@ -1,20 +1,34 @@
-# CC-171: A deaminase from the fungal pathogen *Beauveria* may edit fat-body mRNAs in infected fruit flies
+# Original Conjecture CC-171 — A deaminase from the fungal pathogen *Beauveria* may edit fat-body mRNAs in infected fruit flies
 
-- Official URL: https://conjectures.claude.com/genome-gazing/171
-- Catalog version: 3 (2026-12-17T16:20:41Z)
-- Official content_sha256: f96c0769edb1a705ad8ce51f56a3b03bb7989829b3b7e3a910f2294661173c3c
+- **Official URL**: https://conjectures.claude.com/c/171
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:41Z
+- **Content SHA-256**: `f96c0769edb1a705ad8ce51f56a3b03bb7989829b3b7e3a910f2294661173c3c`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-clusters-chart.svg` | HTTP 200 | 49010 bytes | SHA-256 `01b7f22e65869b652aa29dac577caaa49df8885334cfa6b3619fae2ed09362a0` | https://conjectures.claude.com/data/c/171/v3/files/01b7f22e65869b652aa29dac577caaa49df8885334cfa6b3619fae2ed09362a0-49010/figures/ev-clusters-chart.svg
+- `figure.svg` | HTTP 200 | 86041 bytes | SHA-256 `57a9f77d6b4f823a9bcdcfda5e83aaef576875319017005e430785977447cf1f` | https://conjectures.claude.com/data/c/171/v3/files/57a9f77d6b4f823a9bcdcfda5e83aaef576875319017005e430785977447cf1f-86041/figure.svg
+- `figures/ev-fatbody-chart.svg` | HTTP 200 | 42090 bytes | SHA-256 `6eea8e255aff83700340c56e4216a5d7913ddb6916f2dc1fbf1a3b25fa3bd2d2` | https://conjectures.claude.com/data/c/171/v3/files/6eea8e255aff83700340c56e4216a5d7913ddb6916f2dc1fbf1a3b25fa3bd2d2-42090/figures/ev-fatbody-chart.svg
+- `share.png` | HTTP 200 | 47199 bytes | SHA-256 `9624e052f994cb155fb92e309067c5aba5509163d4d6212e74c8850f77bd7d3e` | https://conjectures.claude.com/data/c/171/v3/files/9624e052f994cb155fb92e309067c5aba5509163d4d6212e74c8850f77bd7d3e-47199/share.png
+- `figures/ev-controls-chart.svg` | HTTP 200 | 51314 bytes | SHA-256 `dfd35d7e403c435ae01b3ae3283dce1e45235bd8bed0f9875905d71a48a6db5b` | https://conjectures.claude.com/data/c/171/v3/files/dfd35d7e403c435ae01b3ae3283dce1e45235bd8bed0f9875905d71a48a6db5b-51314/figures/ev-controls-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Animal cells can edit their own mRNAs with deaminases that convert cytosine to uracil. If the conjecture is correct, such an enzyme in fruit flies infected with the fungus *Beauveria* would come from the pathogen and would edit many mRNAs of the fat body, the organ that controls immunity and metabolism. Because some of these mRNAs encode immune regulators, the edits could weaken the fly’s defenses. A pathogen would thus edit the mRNAs of its host.
 
+### Block `sum`
+
 Deaminases catalyze C-to-U editing of human mRNAs [1], and some bacteria have been proposed to direct such enzymes against host nucleic acids [2]. Host RNA is already a known target of *Legionella*, which oxidizes mRNAs [3], and of *Beauveria*, which silences a mosquito immune gene with a small RNA [4]. A reanalysis of RNA-seq data from whole fruit flies now shows that fat-body and immune mRNAs acquire C-to-U changes within 24 h of *Beauveria* infection (Fig. 1a). In selected fat-body mRNAs, these changes affected 0.5–1.3% of cytosines and clustered on single molecules (Fig. 1b, c). By contrast, in a separate study of flies infected with another fungus, *Entomophthora muscae*, the changes stayed at background levels even though these infections were heavier. *Beauveria*, which is predicted to secrete a deaminase, may thus use such an enzyme to edit the fly’s fat-body mRNAs, including those of immune regulators (Fig. 1a).
+
+### Block `fig`
 
 ![A human cell edits its mRNAs with its own deaminase, whereas the fungus Beauveria infects a fruit fly and may secrete a deaminase, drawn dashed, into a fat-body cell whose mRNAs gain clustered C-to-U changes that could weaken immune defenses, above bars showing these changes in flies with Beauveria but not in uninfected flies or flies more heavily infected with Entomophthora.](figure.svg)
 
 A *Beauveria* deaminase may edit fat-body mRNAs, including those of immune regulators, in infected fruit flies. (a) Human cells edit their mRNAs with their own deaminases, whereas fly fat-body cells may receive the enzyme by secretion from the fungus, possibly weakening immune defenses. Solid lines mark observations, dashed lines mark proposals, and bases are illustrative. (b) Net C-to-U is the percentage of cytosines read as U in whole-fly RNA-seq minus the G-to-A background. In selected fat-body mRNAs, it reached 0.51–1.33% in three fly pools after 24 h of *Beauveria* infection. It was at most 0.003% in *Entomophthora* controls (flies from a separate study that were more heavily infected with the fungus *E. muscae*) and at most 0.029% in uninfected controls. (c) Clusters, defined as at least three C-to-U changes with at most two other changes on one sequenced fragment, occurred on 253 of 3,925 fat-body mRNA fragments (6.4%) from *Beauveria*-infected flies but on none of 11,222 from *Entomophthora* controls.
 
-### Whole-fly RNA-seq shows C-to-U changes in fat-body and immune mRNAs after 24 h of *Beauveria* infection, but not after heavier *Entomophthora muscae* infection in a separate study.
+### Block `ev-fatbody`: Whole-fly RNA-seq shows C-to-U changes in fat-body and immune mRNAs after 24 h of *Beauveria* infection, but not after heavier *Entomophthora muscae* infection in a separate study.
 
 Public bulk RNA-seq data were scored for the net C-to-U rate, the percentage of cytosines read as U after background subtraction. In selected fat-body marker mRNAs, this rate reached 0.51–1.33% in three pools of *Beauveria*-infected flies at 24 h, compared with at most 0.029% in uninfected flies (Fig. 2a). A survey of 3,000 genes showed that the changes favor fat-body mRNAs but are not confined to them. In the same pools, the median rate was 0.34–1.01% for genes expressed mainly in the fat body, compared with 0.10–0.29% for expressed genes overall. In a second *Beauveria* study, the majority of expressed mRNAs were affected by 72 h in flies of the *w1118* strain. To test whether the changes are a general effect of heavy fungal infection, the same markers were scored in reanalyzed data from nine live *E. muscae*-infected flies [5]. All nine had higher fungal loads than the 24 h *Beauveria* pools (Fig. 2b), yet their rates stayed near zero (at most 0.003%; Fig. 2a). An exploratory set of 11 further mRNAs, including that of the immune regulator *Relish*, showed the same contrast between the two fungi. Thus, although rates tended to rise with the load of *Beauveria*, the data argue against heavy infection alone as the cause.
 
@@ -29,7 +43,7 @@ Whole-fly RNA-seq shows C-to-U changes in selected fat-body marker mRNAs after *
 - **Method** Reads were aligned to coding sequences with a custom program (≥80% identity over ≥40 nucleotides), and blastn matches to fungal genomes were excluded. Variants were masked if they reached 0.5% in uninfected controls or 30% within a run, and the G-to-A rate, an opposite-strand control, was subtracted as background. Each run was required to have 20,000 counted cytosines and a bootstrap standard error of ≤0.05% (300 resamples). Fungal load was estimated from species-specific 31-mers in conserved genes. Survey genes were drawn at random and grouped by fat-body expression, with an exploratory choice of expression data. The live-fly and positive-control tests were specified in advance.
 - **Outputs** For each pool or single fly, the fungal load and the net C-to-U rate of each gene set, with its standard error.
 
-### Individual RNA-seq fragments show that C-to-U changes cluster on single fat-body mRNA molecules during *Beauveria* infection.
+### Block `ev-clusters`: Individual RNA-seq fragments show that C-to-U changes cluster on single fat-body mRNA molecules during *Beauveria* infection.
 
 Because each sequenced fragment derives from one mRNA molecule, it reveals whether changes occur together on that molecule. In bulk RNA-seq data from whole flies, fragments from seven fat-body genes were scored for clusters of three or more C-to-U changes, allowing at most two other changes. After 24 h of *Beauveria* infection, 253 of 3,925 fragments carried such a cluster (Fig. 3a), and all three pools of flies contributed. By contrast, in a separate study of another fungus, *Entomophthora muscae*, none of the 11,222 fragments from live infected flies carried a cluster (Fig. 3a). Nor were clusters found in cadavers from that study or in flies infected with a third fungus, *Metarhizium robertsii*. The clustering was strand-specific, as the three 24 h *Beauveria* pools contained no clusters of the complementary change, G-to-A. The clustering was also selective, largely sparing mitochondrial and fungal mRNAs across six *Beauveria* pools. In these pools, only 7 of 67,592 fragments from mitochondrial mRNAs carried a cluster, compared with 735 of 20,581 from nuclear-encoded respiratory-chain mRNAs (Fig. 3b). The strand-specific clustering argues against an artifact of library preparation, and the selectivity argues against nonspecific RNA damage.
 
@@ -44,7 +58,7 @@ C-to-U changes cluster on single fat-body mRNAs in *Beauveria*-infected flies. B
 - **Method** A custom program counted C-to-U, G-to-A and other changes in randomly drawn fragments. The limit of two other changes excluded fragments that end in adapter sequence. Clusters were also counted without this limit, with the main aligner and with a second one. The net-rate test of mitochondrial and fungal mRNAs was specified in advance. The limit of two other changes was exploratory. The cluster comparison of mitochondrial and fungal mRNAs was exploratory.
 - **Outputs** For each sample and counting method, the number of fragments examined and the numbers with C-to-U or G-to-A clusters.
 
-### In separate RNA-seq studies, flies infected with *Metarhizium robertsii* or killed by *E. muscae* lack the C-to-U changes, but so do mosquitoes and ants carrying *Beauveria*.
+### Block `ev-controls`: In separate RNA-seq studies, flies infected with *Metarhizium robertsii* or killed by *E. muscae* lack the C-to-U changes, but so do mosquitoes and ants carrying *Beauveria*.
 
 In bulk RNA-seq of three pools of *Bombardier* mutant flies infected with *M. robertsii*, the net C-to-U rate in fat-body marker mRNAs was at most 0.005% of cytosines, compared with 0.51% in a *Beauveria* pool of similar fungal load (Fig. 4). The rate was also near zero in reanalyzed data from three flies killed by *E. muscae* [5]. In these fly datasets, the changes therefore accompanied only *Beauveria*. They also occurred in several other hosts of this fungus, but not in all. In infected ants and in six *Culex* mosquito pools with *Beauveria* reads, rates were at most 0.022% despite fungal loads comparable to those of *Beauveria*-infected flies (Fig. 4). Similarly, silkworm fat bodies containing the fungus had no more C-to-U clusters (13 of 23,128 fragments) than G-to-A clusters (23). Where the changes do occur, one possible cause is a deaminase that *Beauveria* is predicted to secrete. At least one of the candidate deaminase genes of *Beauveria* was expressed in infected *w1118* flies at 72 h and, across hosts, in 13 of 15 samples with abundant changes. By contrast, the ants and five of the six mosquito pools lacked reads from these genes, which could be silent, missing or diverged in those samples.
 
@@ -59,7 +73,7 @@ In separate RNA-seq studies, C-to-U changes accompanied *Beauveria* in fruit fli
 - **Method** Net rates and fungal loads were calculated as for *Beauveria*-infected fruit flies, except that house flies and mosquitoes were scored separately. Rates in *Beauveria*-infected ants (eight heads and eight bodies) covered orthologs of all gene sets, with a post hoc load cutoff of 1.25 fungal reads per 1,000 host reads. Further insect datasets were screened for *Beauveria* reads and C-to-U clusters. Reads were counted for the three candidate deaminase genes of *B. bassiana* ARSEF 2860. The cadaver and deaminase-expression tests were specified in advance, and the latter required five of six fly pools with the changes to reach 20 candidate deaminase reads per 10,000 *Beauveria* housekeeping reads.
 - **Outputs** Net C-to-U rate and fungal load for each pool, cadaver or ant sample, and counts of candidate deaminase reads.
 
-### In RNA-seq from several insect hosts, the sequence context of C-to-U clusters differs between *Beauveria* infections but does not reveal whether a fungal enzyme is responsible.
+### Block `ev-context`: In RNA-seq from several insect hosts, the sequence context of C-to-U clusters differs between *Beauveria* infections but does not reveal whether a fungal enzyme is responsible.
 
 The nucleotides flanking clustered C-to-U changes were compared across 31 public samples of *Beauveria*-infected insects, because the sequence preference of a fungal enzyme could follow the fungal clade from host to host. For each sample, this sequence context was summarized as the preference for A-C-A divided by that for U-C-C, where the middle C is the one changed. The ratio was higher in all 10 samples from the clade of *Beauveria* strain ARSEF 2860 (1.01–1.62) than in any of the 21 assigned to other clades (0.57–0.89). A permutation test supported a difference between these groups, even allowing for the choice of the two trinucleotides. However, samples from the ARSEF 2860 clade also had higher C-to-U rates. Because clade was thus confounded with rate, the difference in context does not provide evidence for or against a fungal enzyme.
 
@@ -70,12 +84,14 @@ The nucleotides flanking clustered C-to-U changes were compared across 31 public
 - **Method** A custom program identified fragments with three or more C-to-U changes, with G-to-A changes as the control, and trinucleotide preferences were calculated from these fragments (200 bootstrap resamples). Fungal clades were assigned from diagnostic k-mers where these were scored, and the permutation test used a different set of data points. The exploratory analysis scored context in host coding-sequence reads with two C-to-U changes within 22 nucleotides, and counted candidate-gene read pairs in the same runs. Rank correlations were calculated across 20 combinations of study and time point. The choice of the two trinucleotides was exploratory.
 - **Outputs** Fungal clade and ratio of A-C-A to U-C-C preference for each sample, and *P* values for the difference between the groups.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a deaminase from the fungus Beauveria edits fat-body mRNAs in infected fruit flies…*
 
 1. **Does the fat body take up the deaminase, and other *Beauveria* proteins, by endocytosis?** A fungus that sends proteins into distant cells could manipulate an animal’s organs without invading them. Some effector proteins of the fungus *Magnaporthe oryzae* appear to enter rice cells by clathrin-mediated endocytosis [8], and *Beauveria bassiana* encodes many effector-type proteins [9]. In flies, the edits seem to favor fat-body mRNAs but are not confined to them, so the deaminase may circulate and be absorbed from the blood. An answer could reveal an entry route into insect cells that other fungal proteins share.
 2. **Does a surge of premature stop codons warn the fly that its mRNAs are being edited?** Sensing errors in its own mRNAs would give an animal a backup defense when pathogens sabotage immune signaling. The nematode *Caenorhabditis elegans* does something comparable, mounting immune responses when translation is inhibited [10]. In fruit flies, C-to-U edits might turn enough glutamine codons into stops to saturate nonsense-mediated decay, the pathway that clears faulty mRNAs and also restrains the cell-death gene *Gadd45* [11]. An answer could show whether such an overload mobilizes antifungal defenses or instead lets Gadd45 kill fat-body cells.
+
+### Block `refs`
 
 1. Sharma et al. 2015, Nature Communications. “APOBEC3A cytidine deaminase induces RNA editing in monocytes and macrophages.” Human monocytes and macrophages underwent APOBEC3A-mediated site-specific C-to-U editing of hundreds of mRNAs, induced by hypoxia, interferons, and M1 but not M2 polarization. [Link](https://doi.org/10.1038/ncomms7881)
 2. Iyer et al. 2011, Nucleic Acids Research. “Evolution of the deaminase fold and multiple origins of eukaryotic editing and mutagenic nucleic acid deaminases from bacterial toxin systems.” Sequence and structural comparisons found many new deaminase clades, and genome context suggested most are bacterial toxin domains; the authors proposed that some act as effectors targeting host-cell nucleic acids. [Link](https://doi.org/10.1093/nar/gkr691)
@@ -89,7 +105,7 @@ The nucleotides flanking clustered C-to-U changes were compared across 31 public
 10. Ghosh and Singh 2024, mBio. “Translation initiation or elongation inhibition triggers contrasting effects on Caenorhabditis elegans survival during pathogen infection.” In *Caenorhabditis elegans*, inhibiting translation initiation activated immune responses that protected against bacterial infection, whereas inhibiting elongation induced immune responses that harmed the host. [Link](https://doi.org/10.1128/mbio.02485-24)
 11. Saveanu and Jacquier 2016, eLife. “How cells kill a ‘killer’ messenger.” A commentary reported that nonsense-mediated decay degraded *Gadd45* mRNA and that, in fruit flies, removing Gadd45 could prevent the cell death caused by defects in this pathway. [Link](https://doi.org/10.7554/elife.16076)
 
-### Beauveria flies, 24 h
+### Block `dat1`: Beauveria flies, 24 h
 
 Whole-fly RNA-seq of *Drosophila melanogaster* pools recorded as male, *Beauveria*-infected at 12 and 24 h, with uninfected pools
 
@@ -98,7 +114,7 @@ Whole-fly RNA-seq of *Drosophila melanogaster* pools recorded as male, *Beauveri
 - [SRR34313391](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34313391)
 - [SRR34313389](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34313389)
 
-### Beauveria flies, 72 h
+### Block `dat2`: Beauveria flies, 72 h
 
 Whole-fly RNA-seq of female *w1118* and *Cyp1* *Drosophila* pools, *Beauveria*-infected at 72 h, with controls
 
@@ -110,14 +126,14 @@ Whole-fly RNA-seq of female *w1118* and *Cyp1* *Drosophila* pools, *Beauveria*-i
 - [SRR31908756](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31908756)
 - [SRR31908757](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31908757)
 
-### E. muscae single flies
+### Block `dat3`: E. muscae single flies
 
 RNA-seq of single female flies exposed to *Entomophthora muscae*, live, cadavers, and unexposed
 
 - [SRP133370](https://www.ncbi.nlm.nih.gov/sra/?term=SRP133370)
 - [PRJNA435715](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435715)
 
-### Metarhizium flies, 60 h
+### Block `dat4`: Metarhizium flies, 60 h
 
 Whole-fly RNA-seq of female *Bombardier* mutant and *w1118* *Drosophila* pools infected by *Metarhizium robertsii*
 
@@ -126,7 +142,7 @@ Whole-fly RNA-seq of female *Bombardier* mutant and *w1118* *Drosophila* pools i
 - [SRR31918135](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31918135)
 - [SRR31918136](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31918136)
 
-### Ant head RNA-seq
+### Block `dat5`: Ant head RNA-seq
 
 Head and body RNA-seq of ants infected by *Beauveria* or *Ophiocordyceps*
 
@@ -135,7 +151,7 @@ Head and body RNA-seq of ants infected by *Beauveria* or *Ophiocordyceps*
 - [SRP244439](https://www.ncbi.nlm.nih.gov/sra/?term=SRP244439)
 - [SRP057573](https://www.ncbi.nlm.nih.gov/sra/?term=SRP057573)
 
-### Mosquito pools and house flies
+### Block `dat6`: Mosquito pools and house flies
 
 RNA-seq of *Culex* pools containing *Beauveria* reads, and of house flies infected by *E. muscae*
 
@@ -143,7 +159,7 @@ RNA-seq of *Culex* pools containing *Beauveria* reads, and of house flies infect
 - [SRP334401](https://www.ncbi.nlm.nih.gov/sra/?term=SRP334401)
 - [ERP129116](https://www.ncbi.nlm.nih.gov/sra/?term=ERP129116)
 
-### Reference genomes
+### Block `dat7`: Reference genomes
 
 Genome builds of *D. melanogaster*, *D. simulans*, *B. bassiana* ARSEF 2860, *M. robertsii*, and *E. muscae*
 

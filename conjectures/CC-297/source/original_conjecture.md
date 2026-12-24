@@ -1,22 +1,36 @@
-# CC-297: Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes
+# Original Conjecture CC-297 — Spiders and horseshoe crabs may assemble BTB–zinc-finger mRNAs by trans-splicing exons from different chromosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/297
-- Catalog version: 4 (2026-12-17T16:42:09Z)
-- Official content_sha256: 27c09edac2a81f627165e907942622b6def259da9a098c20b4b8a14f3fc4c02e
+- **Official URL**: https://conjectures.claude.com/c/297
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:42:09Z
+- **Content SHA-256**: `27c09edac2a81f627165e907942622b6def259da9a098c20b4b8a14f3fc4c02e`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 36886 bytes | SHA-256 `1bb39651c911a10a7c3b318c71541d2aa0545fe422adbbbd47fd2bb00b49ea9f` | https://conjectures.claude.com/data/c/297/v4/files/1bb39651c911a10a7c3b318c71541d2aa0545fe422adbbbd47fd2bb00b49ea9f-36886/share.png
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 37215 bytes | SHA-256 `5012e134632ed7f6b37d213c1e10231e3c941cb6c4afbefeac3ffda8d824ae3e` | https://conjectures.claude.com/data/c/297/v4/files/5012e134632ed7f6b37d213c1e10231e3c941cb6c4afbefeac3ffda8d824ae3e-37215/figures/ev-genomes-chart.svg
+- `figure.svg` | HTTP 200 | 75707 bytes | SHA-256 `5180394da49439193f90bd1f11e519205d6ddea0311db7bb4ed2c6ce662fe26e` | https://conjectures.claude.com/data/c/297/v4/files/5180394da49439193f90bd1f11e519205d6ddea0311db7bb4ed2c6ce662fe26e-75707/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* the Institute of Evolutionary Biology (IBE), Spain
 
+### Block `sig`
+
 The exons of an animal gene usually lie together on one chromosome. This holds even for certain fly genes that use trans-splicing, the joining of exons from separate RNAs. If the conjecture is correct, spiders and horseshoe crabs would be exceptions, encoding a large family of zinc-finger proteins in pieces that lie far apart, often on different chromosomes. These pieces would be transcribed separately and trans-spliced into complete mRNAs. Genome rearrangements could therefore split a gene without destroying it.
 
+### Block `sum`
+
 In the fly genes *lola* and *mod(mdg4)*, trans-splicing joins constant first exons to nearby alternative last exons [1][2]. Trans-splicing also occurs between different genes [3], even across chromosomes, but in insects such events are rarely conserved [4]. Public direct RNA sequencing data from one Atlantic horseshoe crab and three golden orb-weaver spider species now reveal transcripts in which first exons encoding a BTB protein-interaction domain (BTB exons) are joined to distant zinc-finger exons (Fig. 1a). The two parts often mapped to different chromosomes, in the horseshoe crab (83 of 206 joined reads) as well as in the orb-weavers (53 of 78, based on a related spider’s genome). Genome comparisons show that such zinc-finger exons, although dispersed, are conserved as coding sequence. A few house spider RNA-seq reads match the branched intermediate of trans-splicing. Spiders and horseshoe crabs may therefore transcribe BTB exons and dozens of zinc-finger exons separately, often from different chromosomes, and trans-splice the RNAs into complete coding sequences.
+
+### Block `fig`
 
 ![The fly gene lola trans-splices exons that lie together on one chromosome, whereas spiders and horseshoe crabs may trans-splice BTB and zinc-finger exons from two chromosomes into one mRNA, and bar charts show that joined RNA reads often link two chromosomes and that ten house spider molecules match the branched intermediate.](figure.svg)
 
 Spiders and horseshoe crabs may join exons encoding a BTB protein-interaction domain to distant zinc-finger exons by trans-splicing, which links separate RNAs. (a) Trans-splicing joins first exons (gold) to a nearby last exon (blue) in fly *lola*, whereas it would often join BTB (gold) and zinc-finger (orange) exons from different chromosomes in spiders and horseshoe crabs. Solid lines mark observations, and dashed lines mark proposals. (b) Direct RNA reads joining BTB and zinc-finger exons often link two chromosomes in three orb-weaver species (53 of 78, mapped to a relative’s genome) and one Atlantic horseshoe crab (83 of 206). In that crab’s housekeeping genes (an unmatched control), 1 of 1,449 spliced reads continues to another locus. (c) Trans-splicing would form a branched intermediate in which the intron after the BTB exons attaches to an adenosine (A) in the zinc-finger RNA. Ten house spider molecules from 437 RNA-seq runs match this branch, compared with none from 13 genomic DNA control runs.
 
-### Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BTB and zinc-finger exons often map to different chromosomes.
+### Block `ev-direct`: Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BTB and zinc-finger exons often map to different chromosomes.
 
 Published nanopore direct RNA reads from three orb-weaver species [5] were mapped to the genome of a related spider, *Trichonephila antipodiana*. Of 78 reads in which BTB exons were joined to a zinc-finger exon, 53 began on one chromosome and ended on another. These interchromosomal joins were the majority in each species, and six distant zinc-finger exons recurred in two or three species. Similar joins occurred outside spiders, in the Atlantic horseshoe crab (*Limulus*), which carries such BTB exons at five loci. Blood RNA from one male [6] yielded 206 reads in which a BTB splice donor was joined in frame to one of 120 zinc-finger exons. In 83 of these reads, the zinc-finger exon mapped to another chromosome (Fig. 1b). In 117 more, it mapped to the same chromosome as the BTB locus but lay upstream, on the opposite strand, or megabases away. Only the remaining 6 reads entered a tandem row of exons just downstream, the position expected for conventional cis-splicing. By contrast, ordinary exons of housekeeping genes in the same run were almost always spliced locally, with just 1 of 1,449 spliced reads continuing to another locus (Fig. 1b). Because the RNA strand itself was sequenced, template switching during cDNA synthesis does not explain the distant joins.
 
@@ -27,7 +41,7 @@ Published nanopore direct RNA reads from three orb-weaver species [5] were mappe
 - **Method** Reads containing the 3′ end of the BTB exons were selected with a custom program. Their sequence beyond the splice donor was mapped to the genome and translated in the BTB reading frame, and each join was classified by chromosome, strand, and distance. Ordinary exons were scored at 51 junctions of housekeeping genes in the horseshoe crab run. The preset criteria were at least five reads with a distant join in the first orb-weaver examined, and continuation to another locus in fewer than 1% of reads from ordinary exons.
 - **Outputs** Counts of reads with and without a join in each species, positions of zinc-finger exons relative to their BTB loci, counts of reads that join ordinary exons to another locus, and counts of DNA reads with and without a distant join.
 
-### Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run from the BTB domain to a stop codon.
+### Block `ev-transcripts`: Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run from the BTB domain to a stop codon.
 
 Among cDNA molecules that covered both the BTB domain and the stop codon of an alternative last exon, 41 of 46 from the tarantula *Pterinochilus murinus* began on one chromosome and ended on another. Likewise, 33 of 54 such molecules from the velvet spider *Stegodyphus tibialis* were interchromosomal when mapped to the genome of the related *S. dumicola*. Three further observations support the tarantula result. First, a stricter count, limited to molecules sequenced in full at least twice, still gave 36 interchromosomal molecules with 34 different last exons. Second, splicing was nearly always local at the control junctions between successive BTB exons, where 305 of 315 molecules entered the next exon of the same locus and none was found to switch to another BTB locus. Third, many last exons are clustered in blocks, and most large blocks were joined to BTB exons from several loci. This sharing argues against cis-splicing of each block to a single neighboring BTB locus that the assembly might have missed.
 
@@ -38,7 +52,7 @@ Among cDNA molecules that covered both the BTB domain and the stop codon of an a
 - **Method** For each molecule that ran from the BTB domain across the join to the stop codon of a last exon, the two parts were assigned to chromosomes. The preset criteria for each species were ten interchromosomal molecules and at least five last exons among them. Junctions between successive BTB exons served as the control. Molecules that entered a known last exon were classified by the sequence preceding it.
 - **Outputs** Counts of joined molecules in each species, chromosome assignments of both parts, the BTB loci joined to each block of last exons, and the fraction of molecules entering a last exon that carry BTB exons.
 
-### RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting how the exons are joined.
+### Block `ev-branch`: RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting how the exons are joined.
 
 Splicing intermediates were sought in the house spider *Parasteatoda tepidariorum*, which also joins BTB exons to distant zinc-finger exons. Whereas cis-splicing forms a lariat, trans-splicing would form a Y-shaped intermediate, in which the intron after the BTB exons is attached to a branch point in the zinc-finger RNA (Fig. 1c). A search of 437 RNA-seq runs found ten molecules that crossed such a branch junction. These junctions appeared in three RNA-seq projects but not in 13 genomic DNA runs from two laboratories. All ten molecules had the sequence expected of a branch, with the first nucleotide of the intron linked to an adenosine 18–28 nucleotides upstream of the splice acceptor of a distant zinc-finger exon. Moreover, this adenosine was misread as T in every case, an error that also occurs at known branch points. Together, these observations suggest that the spliceosome joins BTB and zinc-finger exons from two separate RNAs.
 
@@ -49,7 +63,7 @@ Splicing intermediates were sought in the house spider *Parasteatoda tepidarioru
 - **Method** RNA-seq and genomic DNA reads were searched for junctions that link the start of the intron after the BTB exons to sequence upstream of a distant zinc-finger exon. Each junction was scored for its distance to the splice acceptor and for the base read at the branch point. The number of such reads that template switching would produce was also estimated.
 - **Outputs** Counts of molecules with a branch junction, the position of each branch point and the base read there, matches in genomic DNA, and the number of reads expected from template switching.
 
-### Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, in the horseshoe crab, mostly match one tandem row of harvestman exons.
+### Block `ev-genomes`: Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, in the horseshoe crab, mostly match one tandem row of harvestman exons.
 
 To test for conservation, 90 zinc-finger exons of the Atlantic horseshoe crab were sought in an Asian relative, *Tachypleus tridentatus*. Although these lineages diverged about 135 million years ago [8], 88 of the exons had a counterpart, and 84 of these retained the splice acceptor (Fig. 2a). The exons have evolved like coding sequence, with 55% of their substitutions at third codon positions (compared with 34% for upstream sequence; Fig. 2b). Yet 45 of the 88 exons lacked a start codon before the first zinc finger, so their translation would have to begin in another exon. Like the sequences, the dispersed layout was largely conserved: all 27 exons lying over 1 Mb from every BTB locus remained that distant in *T. tridentatus*, and most others remained near a locus. A possible ancestral layout is seen in harvestmen, arachnids whose related zinc-finger exons form a tandem row beside their BTB exons. In one harvestman genome, this row contained the best match for most horseshoe crab zinc-finger arrays joined to BTB exons (66 of 108) but for few others (3 of 810). The matching horseshoe crab exons lie on five chromosomes, in a different order from the harvestman exons, so they may descend from a harvestman-like row by copying and rearrangement.
 
@@ -64,12 +78,14 @@ Zinc-finger exons are conserved as coding sequence. (a) Most Atlantic horseshoe 
 - **Method** Zinc-finger exons of related species were aligned, together with their upstream sequence. Substitutions at each codon position of the BTB reading frame were counted. Each exon was also scored for its splice acceptor, start and stop codons, and distance from BTB loci. In each harvestman genome, the best match to each horseshoe crab array was counted if it fell in the row within 300 kb of similar BTB exons.
 - **Outputs** Counts of conserved exons and splice acceptors, the percentage of substitutions at third codon positions, the position of each exon in both horseshoe crabs, and the percentage of arrays that best match the harvestman row.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If spiders and horseshoe crabs trans-splice BTB exons to zinc-finger exons scattered across chromosomes…*
 
 1. **Did whole-genome duplication scatter the exons by letting copies of one gene lose different pieces?** Duplicated genes often divide their tasks, but trans-splicing could let them divide the coding sequence itself. Harvestmen keep related exons together, and one species showed no sign of genome duplication [9], whereas spiders and horseshoe crabs probably duplicated their genomes independently [10]. If the ancestral gene already trans-spliced, as distant *mod(mdg4)* transgenes can in flies [11], one copy could lose its BTB exons and another its zinc-finger exons. Such losses on duplicated chromosomes might show that the scattered layout evolved twice.
 2. **Have the BTB exons made new proteins by capturing exons from unrelated genes?** Splicing between chromosomes may allow evolution to test new combinations of protein domains without disrupting existing genes. A BTB RNA that reaches distant exons might also join other transcripts, much as spliced-leader trans-splicing in parasitic flatworms often shares acceptor sites with ordinary splicing [12]. Such chimeras might be translated, since some normal human cells make a protein from exons on two chromosomes [13]. Conserved, in-frame joins to unrelated DNA-binding domains could show that stray splicing gives spiders new transcription factors.
+
+### Block `refs`
 
 1. Horiuchi et al. 2003, Genes & Development. “Alternative *trans*-splicing of constant and variable exons of a *Drosophila* axon guidance gene, *lola*.” *lola* mRNAs arose by alternative trans-splicing of shared constant exons to variable exons, with chromosome pairing enabling interallelic trans-splicing and complementation between mutations. [Link](https://doi.org/10.1101/gad.1137303)
 2. Gao et al. 2015, Genes & Development. “A conserved intronic U1 snRNP-binding sequence promotes *trans*-splicing in *Drosophila*.” In *Drosophila* *mod(mdg4)*, a conserved 13-nt intronic motif binding U1 snRNP was essential and sufficient for trans-splicing, with similar motifs found in *lola*. [Link](https://doi.org/10.1101/gad.258863.115)
@@ -85,7 +101,7 @@ Zinc-finger exons are conserved as coding sequence. (a) Most Atlantic horseshoe 
 12. Calvelo et al. 2025, Molecular Biology and Evolution. “Evolution of SL-RNA Genes and Their Splicing Targets in Parasitic Flatworms.” In parasitic flatworms, acceptor sites that received a trans-spliced leader were also extensively used for ordinary cis-splicing. [Link](https://doi.org/10.1093/molbev/msaf228)
 13. Li et al. 2008, Science. “A Neoplastic Gene Fusion Mimics Trans-Splicing of RNAs in Normal Human Cells.” Normal human endometrial stromal cells joined *JAZF1* and *JJAZ1* exons from different chromosomes, apparently by trans-splicing, and translated the RNA into a protein with anti-apoptotic activity. [Link](https://doi.org/10.1126/science.1156725)
 
-### SRA, golden orb-weaver RNA
+### Block `dat1`: SRA, golden orb-weaver RNA
 
 Nanopore direct RNA reads of three species
 
@@ -93,13 +109,13 @@ Nanopore direct RNA reads of three species
 - [DRR235163](https://www.ncbi.nlm.nih.gov/sra/?term=DRR235163)
 - [DRR240647](https://www.ncbi.nlm.nih.gov/sra/?term=DRR240647)
 
-### SRA, Atlantic horseshoe crab RNA
+### Block `dat2`: SRA, Atlantic horseshoe crab RNA
 
 Nanopore direct RNA reads from the blood of one male
 
 - [SRR28963436](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28963436)
 
-### SRA, Asian horseshoe crab DNA
+### Block `dat3`: SRA, Asian horseshoe crab DNA
 
 Nanopore DNA reads from Tachypleus tridentatus muscle
 
@@ -111,13 +127,13 @@ Nanopore DNA reads from Tachypleus tridentatus muscle
 - [SRR7632702](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7632702)
 - [SRR7632693](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7632693)
 
-### SRA, tarantula and velvet spider RNA
+### Block `dat4`: SRA, tarantula and velvet spider RNA
 
 Long cDNA reads of both species and short reads of the tarantula
 
 - [SRP333519](https://www.ncbi.nlm.nih.gov/sra/?term=SRP333519)
 
-### SRA, house spider
+### Block `dat5`: SRA, house spider
 
 RNA-seq and genomic DNA reads of Parasteatoda tepidariorum
 
@@ -125,7 +141,7 @@ RNA-seq and genomic DNA reads of Parasteatoda tepidariorum
 - [SRP422165](https://www.ncbi.nlm.nih.gov/sra/?term=SRP422165)
 - [SRP551503](https://www.ncbi.nlm.nih.gov/sra/?term=SRP551503)
 
-### NCBI, spider genomes
+### Block `dat6`: NCBI, spider genomes
 
 Assemblies of golden orb-weavers, a tarantula and two Parasteatoda species
 
@@ -136,20 +152,20 @@ Assemblies of golden orb-weavers, a tarantula and two Parasteatoda species
 - [GCF_043381705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043381705.1/)
 - [GCA_949128135.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949128135.1/)
 
-### NCBI, horseshoe crab genomes
+### Block `dat7`: NCBI, horseshoe crab genomes
 
 Assemblies of Limulus and Tachypleus tridentatus
 
 - [GCA_047678235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047678235.1/)
 - [GCF_004210375.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004210375.1/)
 
-### NCBI, harvestman genomes
+### Block `dat8`: NCBI, harvestman genomes
 
 Assemblies containing the tandem row of zinc-finger exons
 
 - [GCA_054372755.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054372755.1/)
 - [GCA_965184155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965184155.1/)
 
-### Acknowledgment
+### Block `dat9`: Acknowledgment
 
 We thank the Darwin Tree of Life Project and the Wellcome Sanger Institute Tree of Life Programme for genome assemblies.

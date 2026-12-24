@@ -1,20 +1,32 @@
-# CC-011: Some *Bacteroides* with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites
+# Original Conjecture CC-011 — Some *Bacteroides* with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites
 
-- Official URL: https://conjectures.claude.com/genome-gazing/11
-- Catalog version: 7 (2026-12-17T16:18:47Z)
-- Official content_sha256: 18f20ade92bb4d5b0bcaf0d1b4655bdb92756f9c17dd17eb028fae6da74be417
+- **Official URL**: https://conjectures.claude.com/c/11
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:47Z
+- **Content SHA-256**: `18f20ade92bb4d5b0bcaf0d1b4655bdb92756f9c17dd17eb028fae6da74be417`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 56347 bytes | SHA-256 `25346a885a22b44e3455a3535ef5b33ca76bc45e042273fecb407063b9ef4f9c` | https://conjectures.claude.com/data/c/11/v7/files/25346a885a22b44e3455a3535ef5b33ca76bc45e042273fecb407063b9ef4f9c-56347/figure.svg
+- `figures/ev-loss-chart.svg` | HTTP 200 | 36263 bytes | SHA-256 `255768b81cb817859022dbf5767c2bb15d9ba1bec935cbe567e3343e6e82efd9` | https://conjectures.claude.com/data/c/11/v7/files/255768b81cb817859022dbf5767c2bb15d9ba1bec935cbe567e3343e6e82efd9-36263/figures/ev-loss-chart.svg
+- `share.png` | HTTP 200 | 50959 bytes | SHA-256 `930bec4cb0ef0adcb4c0ce8721f2304c584898001ac3907c25298188753fd1d5` | https://conjectures.claude.com/data/c/11/v7/files/930bec4cb0ef0adcb4c0ce8721f2304c584898001ac3907c25298188753fd1d5-50959/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many bacterial defense systems modify DNA at specific sequences, usually by methylating adenine or cytosine. If the conjecture is correct, the DNA in some *Bacteroides* with a cassette of predicted defense genes would bear a modification of unknown chemistry. One protein encoded by this cassette distantly resembles Trm1, an enzyme that methylates guanine in tRNA, and could do the same in DNA. Guanine would then join the bases that bacteria methylate to mark their genomes.
 
+### Block `sum`
+
 Besides methylated adenine and cytosine [1], microbial DNA can contain modified guanines, such as 7-deazaguanine derivatives [2][3] and, in one phage, N7-methylguanine [4]. Even before its chemistry is known, a modification can reveal itself by causing sequencing errors at one motif. PacBio HiFi reads from some *Bacteroides* with a predicted defense cassette now show such errors, in which a single G or C is deleted from RGATCY (R, purine; Y, pyrimidine). These deletions affected 2.55% of sequenced copies of the motif in the *B. reticulotermitis* type strain, compared with 0.10–0.23% in ten relatives without the cassette. In *B. fragilis* isolates with the cassette, nanopore errors were also concentrated around the motif’s G at some sites, and inherited mutations accumulated at the same base pair. The RGATCY sites of some cassette-carrying *Bacteroides* may therefore bear an unidentified modification, which the cassette’s Trm1-like protein could install (Fig. 1a).
+
+### Block `fig`
 
 ![Typical bacteria methylate A or C and give intact sequencing reads, whereas in some Bacteroides a cassette's Trm1-like protein may install an unidentified modification at or beside the G of RGATCY and a few reads lose a G or C, above bar charts showing more sequencing errors and more mutations at the motif's G:C pair with the cassette than without it.](figure.svg)
 
 Some *Bacteroides* with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites (R = A/G, Y = C/T). (a) Typical adenine or cytosine methylation causes almost no PacBio HiFi sequencing errors, whereas the proposed modification would cause G or C deletions in a few reads. A cassette protein distantly resembling Trm1, which methylates guanine in tRNA, may install the proposed modification at or beside G. Solid lines mark observations and dashed lines mark proposals. Genes and reads are illustrative. (b) In HiFi reads, these deletions affect 2.55% of sequenced RGATCY copies in *B. reticulotermitis* and 1.39% in a *B. fragilis*-group genome, both with the cassette, compared with 0.10–0.23% in ten relatives without it (the bar shows the maximum). (c) In *B. fragilis*, 20 isolates with the cassette acquired 122 isolate-specific G-to-T mutations at the motif’s G:C pair, compared with 0.6 expected, whereas 17 isolates without the cassette acquired 18, compared with 2.3 expected.
 
-### PacBio HiFi reads show deletion errors at AGATCT, one form of RGATCY, in four *Bacteroides* cassette carriers but almost never in related noncarriers.
+### Block `ev-loss`: PacBio HiFi reads show deletion errors at AGATCT, one form of RGATCY, in four *Bacteroides* cassette carriers but almost never in related noncarriers.
 
 Because a modification can cause sequencing errors, each pass of a read over RGATCY was scored for the deletion of one G or C (Fig. 2a). Deletions affected 2.55% of passes in the *B. reticulotermitis* type strain and 1.39% in a second carrier, a *B. fragilis*-group genome from stool (Fig. 1b). Ten related noncarriers had a background rate of 0.10–0.23%, which almost disappeared at AGATCT, a form of RGATCY without error-prone GG or CC runs. At this hexamer, the ten noncarriers had no deletions in 81,313 passes, and an eleventh noncarrier had 2 in 16,952 (13 further noncarrier runs had 43 in 497,930). By contrast, four carriers, including the type strain and the *B. fragilis*-group genome, had deletions in 0.52–3.13% of passes over AGATCT (Fig. 2b). This difference does not appear to reflect sequence context, because it persisted when identical sites were compared within one species. Nor do the deletions appear to be polymorphisms, because they were spread over many sites and molecules, despite some clustering by site. They could instead come from known methylation, as N6-methyladenine [5] and N4-methylcytosine [6] have been reported at RGATCY. However, deletions affected only 0.007% of passes in DNA with N6-methyladenine made by the Dam methyltransferase. They were similarly rare (0.009% at AGATCT) in eight noncarriers whose methyltransferases, if active, would make N4-methylcytosine. In a search beyond *Bacteroides*, all eight further cassette carriers that could be scored had excess deletions (five at AGATCT, three at GGATCC only), whereas noncarrier contigs in the same runs had a deletion rate of 0.007% at AGATCT. Together, these results suggest an unidentified modification in the carriers.
 
@@ -29,7 +41,7 @@ Deletion errors in four *Bacteroides* carriers of a predicted defense cassette s
 - **Method** A custom program located each site by its unique flanks and called single-nucleotide deletions against the majority read sequence. A metagenome site was counted if it had at least five passes and agreed with the reference, and one read in five was used for the *B. fragilis*-group carrier. Controls included the motifs RGTACY and YGATCR in the same genomes, a reference-free count, and simulated deletions. RGATCY thresholds were specified in advance for the type strain (at least 1% of passes, although a screen of read errors had already shown 2.5–3.7% in this strain), the *B. fragilis*-group carrier (at least 0.3%), and their controls. The comparisons at AGATCT were exploratory.
 - **Outputs** Deletion rates at RGATCY, AGATCT, and control motifs were recorded for two carriers and ten noncarriers, with identical-site comparisons and dispersion by read and site. AGATCT rates were recorded for the remaining genomes.
 
-### Gene comparisons link the deletion errors in two *Bacteroides* genomes to the cassette, whose Trm1-like protein is a candidate for the modifying enzyme.
+### Block `ev-genes`: Gene comparisons link the deletion errors in two *Bacteroides* genomes to the cassette, whose Trm1-like protein is a candidate for the modifying enzyme.
 
 The modifying enzyme should be shared by genomes with excess HiFi deletion errors and missing from relatives without them. The *B. reticulotermitis* type strain and the *B. fragilis*-group carrier, which both have the errors, shared 67 proteins that were not found in two *Bacteroides* noncarriers. The only candidate methyltransferase among the 67 was the cassette’s Trm1-like protein, but the list also included other cassette proteins, such as a HerA-like ATPase, so it cannot single out one gene. Evidence on the Trm1-like gene itself comes from other microbes. Ten closely related strains from one sponge sample have this gene but lack *herA* and its conserved partner, *nurA* [7], and their pooled reads still had deletion errors at GGATCC, one form of RGATCY. In addition, an uncultured seaweed bacterium with the gene had deletions in 9.4% of read passes over GGATCC but in only 0.01% of those over AGATCT, so its motif is narrower than that of *Bacteroides*. However, this bacterium also carries *herA* and *nurA* homologs beside the gene, so it links the errors to the cassette rather than to the Trm1-like gene alone.
 
@@ -40,7 +52,7 @@ The modifying enzyme should be shared by genomes with excess HiFi deletion error
 - **Method** Domains were assigned with Pfam, and homologs were identified with DIAMOND and tblastn, requiring at least 50% identity for shared proteins and 40% for IbrA. Noncarriers were checked for the cassette by translated searches of isolate reads and by exact 30-mer matches in stool reads, with type-strain reads as a positive control. For the seaweed bacterium, a separate program counted any deletion at the site per pass (one read crossing one site).
 - **Outputs** Cassette genes and phosphorothioation genes were recorded for each genome, and the proteins shared by the two carriers were screened for methyltransferase domains.
 
-### Nanopore errors in cassette-carrying *B. fragilis* concentrate around the G of some RGATCY sites, and inherited mutations accumulate at the same base pair.
+### Block `ev-platforms`: Nanopore errors in cassette-carrying *B. fragilis* concentrate around the G of some RGATCY sites, and inherited mutations accumulate at the same base pair.
 
 HiFi reads merge the two DNA strands and therefore do not show which nucleotide is modified, whereas nanopore reads come from single strands. At RGATCY sites flanked by A or T, nanopore reads from cassette-carrying *B. fragilis* had excess errors around the G but little or no excess at the C. In three carrier runs, this G was deleted in 20 per 1,000 reads, compared with 3 per 1,000 in two noncarriers and 13 and 15 per 1,000 in two others. A modification can also leave a heritable trace by making its base pair prone to mutation [8]. Consistent with such a trace, the genomes of 20 carrier isolates had acquired 122 isolate-specific G-to-T substitutions at the motif, where only 0.6 were expected (Fig. 1c). The excess was much smaller in 17 noncarriers, which had 18 substitutions where 2.3 were expected. In a separate analysis, all ten near-clonal lineages with the Trm1-like gene met a threshold for this excess, against 22 of 333 without the gene. Together, the read errors and mutations support a modification at or beside the G in *B. fragilis* strains with the cassette.
 
@@ -51,7 +63,7 @@ HiFi reads merge the two DNA strands and therefore do not show which nucleotide 
 - **Method** A custom program counted deletions and miscalls at the motif on each platform, with noncarriers from the same projects as nanopore controls. Nine nanopore runs of carriers were counted over all sites, and five of them and one further run were split by flanking sequence. The G deletion rate at A/T-flanked sites was measured in three runs on R10 pores. In the lineage analysis, G-to-T substitutions were compared between motif sites and control sites. The threshold for this comparison, the twofold G-to-T limit, and the threefold criterion for G deletions were specified in advance, whereas the comparison within carrier lineages was exploratory.
 - **Outputs** G deletions per 1,000 nanopore reads and observed and expected G-to-T substitutions were recorded, together with the presence or absence of a signal for each carrier and platform.
 
-### PacBio kinetics in a *Flagellimonas* strain and a phage, both with a Trm1-like gene, show the polymerase stalling chiefly opposite the G of GATC-containing sites.
+### Block `ev-kinetics`: PacBio kinetics in a *Flagellimonas* strain and a phage, both with a Trm1-like gene, show the polymerase stalling chiefly opposite the G of GATC-containing sites.
 
 A modified nucleotide can reveal its position by stalling the sequencing polymerase. In *Flagellimonas lutaonensis*, a cassette carrier in the same phylum as *Bacteroides*, stalls occurred at a small fraction of RGATCY sites but rarely at other GATC sites. Most RGATCY stalls recurred every time the same molecule was reread (77 of 129), whereas few at a control motif did (4 of 132). Stalls were far more common in a *Staphylococcus hyicus* phage that encodes a distant relative of the Trm1-like protein. Free phage DNA, unlike the integrated prophage or host chromosome, stalled the polymerase in most passes over GATC (883 of 1,384), compared with 2–5% of passes over seven other sequences. Of 1,621 PacBio samples in one search, only this phage and *F. lutaonensis* showed this pattern of stalling, chiefly opposite the G. On affected phage molecules, the polymerase waited about 600 times longer than usual at this position, in a pattern unlike those of N6-methyladenine, N4- and 5-methylcytosine, 7-deazaguanine, and phosphorothioate. The closest published pattern is that of O6-methylguanine [9], which should favor incorporation of T, but the polymerase incorporated C in 95% of passes. Some purified polymerases [10], although not all [11], also incorporate C when guanine is methylated at N2, the atom that Trm1 modifies in tRNA. Together, these kinetics fit a modified guanine in the phage.
 
@@ -62,12 +74,14 @@ A modified nucleotide can reveal its position by stalling the sequencing polymer
 - **Method** A custom program counted stalls per pass (one read crossing one site) at GATC-containing hexamers and control sequences. The stall was located within the motif from polymerase timing on 384 affected phage molecules and at *F. lutaonensis* sites that stalled on other passes. In *F. lutaonensis*, recurrence after one stall was counted per molecule and site, with YGATCR as the control motif, and the frequency of tenfold longer waits was the measure specified in advance.
 - **Outputs** The fraction of passes with a stall and the position of the stall were recorded for both genomes. Stall duration was recorded for the phage, and stall recurrence and tenfold longer waits were recorded for *F. lutaonensis*.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some Bacteroides with a predicted defense cassette bear an unidentified DNA mark at RGATCY…*
 
 1. **Do scattered marks protect the whole chromosome by restraining a nuclease that travels along DNA?** Classical restriction systems mark nearly every target site, so sparse marks would imply another way to recognize self. The bacterial Dnd marking module modifies only 12% of its sites [12] in one *Escherichia coli* strain, and the often independent Dnd restriction module, like the cassette, can include a HerA/FtsK-type ATPase [13]. If the cassette’s ATPase drives a nuclease along DNA, even the seemingly sparse marks in *Flagellimonas* might restrain the nuclease, as Chi sequences restrain a repair nuclease [14] in *Bacillus subtilis*. An answer could show how one mark shields many unmarked sites.
 2. **Do cassette carriers need a damage-bypass polymerase to copy their own marked DNA?** A protective mark that behaves like DNA damage would force a trade-off between defense and replication. RGATCY sites in *Flagellimonas* DNA hint at this cost, sometimes stalling a sequencing polymerase. An *Escherichia coli* polymerase readily passes one methyl on guanine’s amino group [15], but if the Trm1-like protein adds two, as archaeal Trm1 does in tRNA [16], carriers might need DinB, a polymerase that copies past a larger lesion on that group [17] in *E. coli*. Such dependence could show that damage tolerance shapes which marks bacteria adopt.
+
+### Block `refs`
 
 1. Blow et al. 2016, PLoS Genetics. “The Epigenomic Landscape of Prokaryotes.” Across 230 bacterial and archaeal methylomes, 858 methylated motifs were found, with modifications typed as m6A (75%), m4C (20%), or m5C (5%). [Link](https://doi.org/10.1371/journal.pgen.1005854)
 2. Thiaville et al. 2016, Proceedings of the National Academy of Sciences. “Novel genomic island modifies DNA with 7-deazaguanine derivatives.” 7-deazaguanine derivatives were detected in DNA of *Salmonella enterica* Montevideo and other bacteria carrying the *dpd* genomic island, apparently serving restriction-modification. [Link](https://doi.org/10.1073/pnas.1518570113)
@@ -87,7 +101,7 @@ A modified nucleotide can reveal its position by stalling the sequencing polymer
 16. Ihsanawati et al. 2008, Journal of Molecular Biology. “Crystal Structure of tRNA N2,N2-Guanosine Dimethyltransferase Trm1 from Pyrococcus horikoshii.” Structures of *Pyrococcus horikoshii* Trm1 suggested how the enzyme adds one and then a second methyl to the amino group (N2) of a tRNA guanine. [Link](https://doi.org/10.1016/j.jmb.2008.08.068)
 17. Yuan et al. 2008, Proceedings of the National Academy of Sciences. “Efficient and accurate bypass of N2-(1-carboxyethyl)-2′-deoxyguanosine by DinB DNA polymerase in vitro and in vivo.” In *Escherichia coli*, DinB was the main polymerase that bypassed N2-carboxyethylguanine, a weakly mutagenic DNA lesion formed by a byproduct of glycolysis. [Link](https://doi.org/10.1073/pnas.0711546105)
 
-### JCM HiFi isolate reads
+### Block `dat1`: JCM HiFi isolate reads
 
 PacBio Revio HiFi reads of *Bacteroides reticulotermitis* JCM 10512 and six cassette-less Bacteroidales
 
@@ -100,7 +114,7 @@ PacBio Revio HiFi reads of *Bacteroides reticulotermitis* JCM 10512 and six cass
 - [DRR723733](https://www.ncbi.nlm.nih.gov/sra/?term=DRR723733)
 - [DRR723604](https://www.ncbi.nlm.nih.gov/sra/?term=DRR723604)
 
-### Stool HiFi metagenomes
+### Block `dat2`: Stool HiFi metagenomes
 
 PacBio Sequel II HiFi reads of human stool with a *B. fragilis*-group cassette carrier and controls
 
@@ -110,26 +124,26 @@ PacBio Sequel II HiFi reads of human stool with a *B. fragilis*-group cassette c
 - [SRR27281026](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27281026)
 - [SRR27281024](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27281024)
 
-### Flagellimonas genome and reads
+### Block `dat3`: Flagellimonas genome and reads
 
 *Flagellimonas lutaonensis* CC-HSB-11 chromosome and PacBio reads
 
 - [NZ_CP011071.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP011071.1)
 - [SRR1822665](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1822665)
 
-### Staphylococcus hyicus genome
+### Block `dat4`: Staphylococcus hyicus genome
 
 *Staphylococcus hyicus* NCTC10350 chromosome and PacBio reads, host of the gene-carrying phage
 
 - [NZ_LS483304.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_LS483304.1)
 - [ERR1140964](https://www.ebi.ac.uk/ena/browser/view/ERR1140964)
 
-### Type strain Illumina reads
+### Block `dat5`: Type strain Illumina reads
 
 Illumina reads of the *B. reticulotermitis* type strain used to look for a signal at the motif
 
 - [SRR10873106](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10873106)
 
-### GTDB release 232
+### Block `dat6`: GTDB release 232
 
 Genome Taxonomy Database names, genomes, and proteomes used for naming

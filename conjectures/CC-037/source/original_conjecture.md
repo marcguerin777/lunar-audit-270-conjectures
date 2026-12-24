@@ -1,20 +1,36 @@
-# CC-037: *Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes
+# Original Conjecture CC-037 — *Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/37
-- Catalog version: 4 (2026-12-17T16:19:09Z)
-- Official content_sha256: 00c9223bf58ca5e582e4d97cbf069cc8cb480a06a510bcaee379d3420458cb0b
+- **Official URL**: https://conjectures.claude.com/c/37
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:19:09Z
+- **Content SHA-256**: `00c9223bf58ca5e582e4d97cbf069cc8cb480a06a510bcaee379d3420458cb0b`
 
-## Verbatim Catalog Text
+## Official Published Figures (7 files, SHA-256 verified)
+
+- `figures/ev-within-chart.svg` | HTTP 200 | 41719 bytes | SHA-256 `026be75928c938e2f86316ece6d6dea567e9015c70ad3840e22744e3fdcd0209` | https://conjectures.claude.com/data/c/37/v4/files/026be75928c938e2f86316ece6d6dea567e9015c70ad3840e22744e3fdcd0209-41719/figures/ev-within-chart.svg
+- `figure.svg` | HTTP 200 | 46542 bytes | SHA-256 `19ab774209329a0c8df630cf4a3c66d1f18cb59996d76f464eafa03da37e6ba9` | https://conjectures.claude.com/data/c/37/v4/files/19ab774209329a0c8df630cf4a3c66d1f18cb59996d76f464eafa03da37e6ba9-46542/figure.svg
+- `figures/ev-cutter-chart.svg` | HTTP 200 | 50828 bytes | SHA-256 `34584eee3cb44a78e9487e4cf63f551b5d47c47eed62ac2837571c9dcec0c835` | https://conjectures.claude.com/data/c/37/v4/files/34584eee3cb44a78e9487e4cf63f551b5d47c47eed62ac2837571c9dcec0c835-50828/figures/ev-cutter-chart.svg
+- `figures/ev-sites-chart.svg` | HTTP 200 | 44490 bytes | SHA-256 `6ebaae87fc638a258e9707f3736f0932342eb35b07bdb76694e86e057a737f6a` | https://conjectures.claude.com/data/c/37/v4/files/6ebaae87fc638a258e9707f3736f0932342eb35b07bdb76694e86e057a737f6a-44490/figures/ev-sites-chart.svg
+- `figures/ev-spider-chart.svg` | HTTP 200 | 34942 bytes | SHA-256 `c6d37a173fd878ae1f441cdc319825790c65fa2588d4ba78feda86faf1a1079a` | https://conjectures.claude.com/data/c/37/v4/files/c6d37a173fd878ae1f441cdc319825790c65fa2588d4ba78feda86faf1a1079a-34942/figures/ev-spider-chart.svg
+- `figures/ev-genome-chart.svg` | HTTP 200 | 37303 bytes | SHA-256 `c83f9e7e002f71124e812122f06c8b8387a860b02493d91071bc5f439217b99e` | https://conjectures.claude.com/data/c/37/v4/files/c83f9e7e002f71124e812122f06c8b8387a860b02493d91071bc5f439217b99e-37303/figures/ev-genome-chart.svg
+- `share.png` | HTTP 200 | 42428 bytes | SHA-256 `cdc1b659b151245a51408ba03391ac74c59424c1e9a41fff58fc06743ac4fb95` | https://conjectures.claude.com/data/c/37/v4/files/cdc1b659b151245a51408ba03391ac74c59424c1e9a41fff58fc06743ac4fb95-42428/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Transcription activator-like effectors (TALEs) are bacterial proteins whose repeats each recognize one DNA base. In engineered genome editors, these repeats guide a nuclease to cut DNA or a deaminase to change C to T. The symbiotic bacteria *Wolbachia* and *Cardinium*, and some insect hosts, encode proteins with similarly arranged repeats. If the conjecture is correct, these TALE-like proteins would be natural genome editors that act on host DNA, including rRNA genes. A symbiont could thus cause targeted, heritable mutations in its animal host.
 
+### Block `sum`
+
 Some bacterial effectors are reported to activate host rRNA genes [1], and endosymbionts have been proposed to deploy deaminases [2] and nucleases [3] in host cells. A highly repetitive gene (apparently TALE-like) shared by a butterfly’s *Wolbachia* strain, a *Rickettsia*, and the fire ant was noted earlier, with its history left open [4]. Sequencing reads and genome assemblies of insects, mostly moths and butterflies, now link TALE-like genes to mutations that deaminases or nucleases could leave. Across species, TALE-like genes with different types of repeats accompany C-to-T changes at different rRNA gene sites. Among *Wolbachia*-infected insects with a given type of TALE-like gene, long reads show a change at the corresponding site in 132 of 139 cases (each case is one site in one insect), compared with 6 of 91 in infected relatives without that type. Elsewhere in the host genome, sequences resembling two of these sites show excess heritable C/T variation, as expected from off-target editing. Finally, in one grasshopper group, short insertions lie beside the predicted rRNA gene targets of two putative TALE-like nucleases. Beyond insects and rRNA genes, genome data from a Hawaiian spider show excess inherited C-to-T alleles beside sites resembling the predicted binding motif of a TALE-like protein from a related spider’s endosymbiont, *Cardinium*. The TALE-like proteins may thus recognize specific sites in host DNA, mainly in rRNA genes, and cut or deaminate the DNA there (Fig. 1a, b).
+
+### Block `fig`
 
 ![An engineered TALE editor is compared with dashed TALE-like proteins, encoded by Wolbachia or by the insect, that may change C to T or leave a short insertion in host rRNA genes, above bars showing changes in 132 of 139 cases with a gene type against 6 of 91 without, but only 0.96 to 1.54 times the non-carrier level within five species, where at least fivefold was expected.](figure.svg)
 
 Proteins resembling transcription activator-like effectors (TALEs) may deaminate or cut insect rRNA genes. Observed features are solid, and proposed features are dashed. (a) TALE repeats guide engineered genome editors to chosen DNA, one base per repeat. TALE-like proteins of *Wolbachia* or its hosts may act similarly but lack a known deaminase domain. Some may deaminate (C-to-T), and others may cut. Repair of cuts could add bases. (b) Each type of TALE-like gene, defined by its repeats, was assigned one rRNA gene site, mostly from known C-to-T changes. Across species, bars compare *Wolbachia*-infected insects with that type and infected relatives without it, counting cases (each one site in one insect) in which at least 5% of copies have T at that site (132/139 vs. 6/91). (c) Within five moth and butterfly species, the median fraction of changed rRNA gene copies differs little between TALE-like gene carriers and noncarriers (1×), although inherited edits would also reach noncarriers. The double arrow spans the five species’ C-to-T ratios (0.96–1.54×, expected ≥5×).
 
-### Long reads and genome assemblies show that, across insect species, different types of TALE-like gene accompany C-to-T changes at different rRNA gene sites.
+### Block `ev-sites`: Long reads and genome assemblies show that, across insect species, different types of TALE-like gene accompany C-to-T changes at different rRNA gene sites.
 
 In long reads of 343 *Wolbachia*-infected insects, the TALE-like genes attributed to the symbiont fell into types that differ in their repeats. Each type had been assigned one site in the host’s multicopy rRNA genes, usually on the basis of C-to-T changes in other species with that type (Fig. 2a). This site was nearly always changed in insects with the type (132 of 139 cases) but rarely in infected relatives without it (6 of 91 cases; Fig. 2b). For one site, C1397, the same association appeared in existing reads from a cell culture and a medfly line, each experimentally infected with a gene-bearing *Wolbachia* strain. Amplified DNA from one female of the medfly line had T at C1397 in 30 of 475 reads, compared with 2 of 16,466 reads from medflies without the strain. In moth and butterfly assemblies, the association extended to TALE-like genes on host chromosomes, although these genes accompanied few of the changes at two sites, including C1397. Finally, one assigned site also occurs in the 16S rRNA gene of *Wolbachia* itself. In all 42 infected *Erebia cassioides* butterflies, this site was changed in 0.21–1.94% of the symbiont’s amplicons, compared with an error background of 0.1%. Because this change lies inside the bacterium, a host enzyme is a less likely cause.
 
@@ -29,7 +45,7 @@ Across insect species, TALE-like gene types attributed to *Wolbachia* accompany 
 - **Method** Sites (*E. coli* numbering) were scored for C-to-T changes on either strand. Read depth was used to assess whether a gene lay in *Wolbachia* or its host, and the 139 cases comprise sites assigned only to the symbiont’s gene. For genes on host chromosomes, species with and without a gene were compared in 136 phylogenetically independent pairs. The pairs came from a FastTree phylogeny, built from mitochondrial proteins and rRNA genes after 13 assigned sites had been masked. Other bacteria in the same samples served as the control for the 16S change. To test the old-variant alternative, linkage was measured in 42–150 long reads per case as the highest r² between the assigned site and another variant on the same reads. For a second test of this alternative, strain identity was computed over 529 or 586 core genes (*Wolbachia* supergroups A and B) in 436 genomes with named hosts (GTDB R232). The criteria of these two tests, the 68 predictions and the test in 88 other insects were specified in advance; the linkage test was stopped at 41 readable cases of 269 listed.
 - **Outputs** Fraction of changed copies, reads or amplicons at each site, for each animal, fly line or cell culture. Presence of the gene and of the change in each species and species pair.
 
-### Population resequencing shows, however, that the association between TALE-like genes and C-to-T changes is weak or absent within five moth and butterfly species.
+### Block `ev-within`: Population resequencing shows, however, that the association between TALE-like genes and C-to-T changes is weak or absent within five moth and butterfly species.
 
 Because an association across species could reflect lineage history, wild carriers and noncarriers of a TALE-like gene were compared within each of five species (two lycaenid butterflies and three sister *Yponomeuta* moths). Carriers were expected to have at least a fivefold higher fraction of changed rRNA gene copies than noncarriers in most of these species. However, the median fraction in carriers was only 0.96–1.54 times that in noncarriers (*P* = 0.20, stratified by species; Figs. 1c, 3a). In the butterfly *Polyommatus icarus*, for example, all 42 animals that lacked both the gene and *Wolbachia* had some copies with T at the assigned site, C1397. On average, 3.8% of their copies were changed, compared with 4.2% in 11 carriers (Fig. 3b). Both levels were far above background, as T was rare at control cytosines (0.04% of reads) and was not detected at C1397 in two other lycaenid species. In the five gene-bearing species, therefore, the change cannot be attributed to the gene or infection that an animal now carries.
 
@@ -44,7 +60,7 @@ Within five species, carriers and noncarriers of a TALE-like gene, which encodes
 - **Method** An animal was counted as a carrier if it had at least 20 matches to k-mers specific to the TALE-like gene (a putative C-to-T editor), and as a non-carrier if it had at most one. Bases at assigned sites and control cytosines were counted between exact flanking sequences, with 100 reads required per animal. Up to 12 carriers and 12 non-carriers of each species were compared by a one-sided van Elteren test. A difference of at least fivefold in most species (*P* < 0.01) would support the conjecture, whereas one within 1.5-fold in most species (*P* > 0.05) would count against it. These thresholds were specified in advance, but after assembled contigs had suggested similar levels in the two groups.
 - **Outputs** Fraction of reads with T at the assigned site for each animal. Ratio of the carrier median to the non-carrier median for each species. Overall *P* value, stratified by species.
 
-### Haplotype comparisons, mostly in moths and butterflies, reveal excess heritable C/T variation elsewhere in the genome, at sequences that resemble two of the rRNA gene sites.
+### Block `ev-genome`: Haplotype comparisons, mostly in moths and butterflies, reveal excess heritable C/T variation elsewhere in the genome, at sequences that resemble two of the rRNA gene sites.
 
 To look for off-target editing, host haplotypes were compared at near-matches, which are single-copy sequences that resemble the rRNA gene site assigned to a TALE-like gene. Editing of these sequences in the germline would leave heterozygous C/T positions (Fig. 4a), much as a bacterial deaminase toxin can leave mutations in recipient cells [5]. For two sites, such positions were indeed in excess in hosts whose *Wolbachia* had the corresponding type of gene. Near-matches of the first site, C1397, contained 605 heterozygous C/T positions, compared with 49 expected. Those of the second, the cytosine opposite G2505, contained 404 such positions, compared with 48 expected (Fig. 4b). In a separate analysis of fewer hosts, the excess was 4- to 8-fold relative to scrambled versions of each site (about 3- to 10-fold in two independent counts without fitted motifs) and was specific to the type of gene carried. By contrast, species with neither a TALE-like gene nor an rRNA gene change did not show an excess. The TALE-like proteins could thus leave heritable changes outside the rRNA genes as well.
 
@@ -59,7 +75,7 @@ Single-copy host sequences resembling two rRNA gene sites (near-matches) show ex
 - **Method** A custom program compared haplotypes at near-matches, which were defined in two ways. A screen specified in advance required a match at 11 or more of 14 positions and excluded rRNA gene fragments. The plotted counts instead used about 330 sequences per host, those ranked highest by motif matrices that were fitted to half of the hosts and tested on the other half. Expected counts accounted for flanking bases, GC content, and local divergence. The scrambled versions of each site were CpG-matched and were scored in seven hosts for C1397 and five for G2505. Inheritance was inferred from long reads that showed both bases. The requirement of five new mutations at near-matches in *Yponomeuta* broods was specified in advance, and the single one found was known before that survey. In partly exploratory analyses, duplications were counted near the predicted targets of a putative nuclease (in the spiders) and of a putative nuclease-polymerase fusion that resembles engineered mutators [6].
 - **Outputs** Observed and expected numbers of heterozygous C/T positions for each host and type of gene. Number of duplications in each host at each distance from the predicted target.
 
-### A genome assembly and raw reads from one grasshopper group show a second kind of rRNA gene change: insertions beside the predicted targets of two putative TALE-like nucleases.
+### Block `ev-cutter`: A genome assembly and raw reads from one grasshopper group show a second kind of rRNA gene change: insertions beside the predicted targets of two putative TALE-like nucleases.
 
 Matchstick grasshoppers have two testis-expressed genes, B and C, that encode putative nucleases of the Tox-REase-8 family, which is known mainly from *Wolbachia* and *Amoebophilus*, is usually fused to ankyrin-repeat arrays, and was already reported in animals [3]. Each nuclease is fused to TALE-like repeats, whose target was predicted with an inferred code that assumes one base per repeat, as in TALEs and their relatives [7][8]. The two targets matched separate rRNA gene sites, at 17 of 19 nucleotides for gene B and all 20 for gene C, whereas repeats in shuffled order matched significantly less well. If the proteins cut their targets, as engineered TALE nucleases do [9], repair could leave short insertions nearby. Indeed, of 6,332 rRNA gene positions in the assembly of one species, *Warramaba virgo*, the two richest in such insertions lay eight nucleotides before the two predicted sites (Fig. 5a). The insertion beside gene B’s predicted site was then sought in a second species, *Vandiemenella viatica*, in which only some animals have the gene. A male carrier had this insertion in 105 of 859 reads, compared with 0 of 1,004 in a male noncarrier, and the contrast recurred in six further *Vandiemenella* samples (Fig. 5b). Like the R2 retrotransposon endonuclease [10], the two proteins could thus cut insect rRNA genes at specific sites.
 
@@ -74,7 +90,7 @@ Grasshopper rRNA gene insertions lie beside the predicted targets of two putativ
 - **Method** To predict the targets, the repeats of each protein were scored along both DNA strands with the inferred code and compared with 1,000 shuffled orders. To find insertions, fragments of rRNA genes were identified by 15-nucleotide matches and aligned with a custom program. Each 18S, 5.8S, and 28S position was then ranked by the number of copies with an indel, excluding copies over 2% diverged. The eight-nucleotide spacing came from exploratory analysis of the *W. virgo* data. In *Vandiemenella*, reads with and without the insertion were counted. The prediction for the male non-carrier was specified in advance, along with one further criterion that was not met.
 - **Outputs** For each rRNA gene position, the number of copies covered and the number with an insertion. For each sequencing run, the reads with and without the insertion.
 
-### Genome data from a Hawaiian spider extend the pattern beyond insects and *Wolbachia*: inherited C-to-T alleles are enriched beside sites resembling the predicted binding motif of a *Cardinium* TALE-like protein.
+### Block `ev-x4`: Genome data from a Hawaiian spider extend the pattern beyond insects and *Wolbachia*: inherited C-to-T alleles are enriched beside sites resembling the predicted binding motif of a *Cardinium* TALE-like protein.
 
 A related finding in the Hawaiian spider *Tetragnatha kauaiensis* involves another endosymbiont, *Cardinium*, and sites across the genome rather than in rRNA genes. A *Cardinium*-lineage gene for a TALE-like protein was partly assembled from reads of a related spider species but was not found in the *T. kauaiensis* assembly. The protein’s DNA-binding motif was predicted with a code inferred from the *Wolbachia* repeat family. In *T. kauaiensis*, 24 of 243 sites resembling this motif had an inherited C-to-T allele three bases upstream, compared with 35 of 2,918 control sites (resembling shuffled, shifted, or reversed motifs; Fig. 6). This is a roughly eightfold excess. Lower-ranked sites fixed in advance, some shared with this count, carried 50 such alleles, compared with 10.1 expected by chance. In support of a bacterial origin, the gene, a sister gene, or a disrupted copy was found in 14 of 59 *Cardinium*-infected *Tetragnatha* spiders but in 0 of 53 uninfected spiders. Although an incomplete search found no accompanying deaminase, the *Cardinium* protein may have directed inherited mutations in a spider, as proposed for the *Wolbachia* proteins in insects.
 
@@ -89,12 +105,14 @@ Inherited C-to-T alleles in *Tetragnatha kauaiensis* are enriched at target cyto
 - **Method** Each repeat was decoded as one DNA base. Custom programs scored CA dinucleotides in single-copy DNA. The 243 motif-like sites matched at least 15 of 19 bases (the motif and a flanking base from another motif) and were compared with sites for 18 control motifs. Alleles were counted where contigs showed T in *T. kauaiensis* alone and at least three other populations had C. The translated assembly was searched for the gene with a sequence profile. The code, three-base offset, lower-ranked-site test, and 2.5-fold prediction were specified in advance, whereas the choice of *T. kauaiensis* was exploratory.
 - **Outputs** Predicted binding motif of the *Cardinium* protein. Numbers of motif-like and control sites with a C-to-T allele. Observed and expected numbers of alleles at weaker-matching sites. Gene presence in infected and uninfected spiders and in the *T. kauaiensis* assembly. Domain or fold matches from the deaminase search.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If TALE-like proteins of Wolbachia and some insects cut or edit host rRNA genes…*
 
 1. **Do insects tolerate the edits by destroying the ribosomes produced by edited genes?** Routine disposal of faulty ribosomes might double as a defense against a gene-editing symbiont. In *Escherichia coli*, the decoding-center mutation G530A, matching a change seen in insects, is dominant lethal [11], and a different substitution, G530U, triggers no ribosome degradation [12]. However, a pathway known from yeast destroys rRNA with harmful decoding-center mutations [13], and similar decay may clear rRNA carrying the insect change. An answer could reveal a natural target of this decay, or show that insects instead silence edited genes.
 2. **Do the grasshopper nucleases replenish rRNA genes in the germline, or eliminate rival chromosomes?** An enzyme that cuts essential genes could persist by serving the animal or biasing inheritance. In the *Drosophila* male germline, cuts by the R2 retrotransposon help restore lost rRNA gene copies [14], whereas in male *Anopheles gambiae* mosquitoes, engineered cuts in X-linked copies block the X chromosome’s transmission [15]. The grasshoppers’ putative nuclease genes are expressed in testes, where cuts might likewise restore copies or let cut-resistant chromosomes displace susceptible ones. The outcome could reveal a natural gene drive or an enzyme domesticated for genome maintenance.
+
+### Block `refs`
 
 1. Li et al. 2013, EMBO Reports. “SET‐domain bacterial effectors target heterochromatin protein 1 to activate host rDNA transcription.” SET-domain bacterial effectors were reported to target heterochromatin protein 1 and thereby activate host rDNA transcription. [Link](https://doi.org/10.1038/embor.2013.86)
 2. Iyer et al. 2011, Nucleic Acids Research. “Evolution of the deaminase fold and multiple origins of eukaryotic editing and mutagenic nucleic acid deaminases from bacterial toxin systems.” Classified the deaminase-like fold and proposed that bacterial toxin deaminases might be deployed by pathogens and endosymbionts as effectors targeting host-cell nucleic acids. [Link](https://doi.org/10.1093/nar/gkr691)
@@ -112,7 +130,7 @@ Inherited C-to-T alleles in *Tetragnatha kauaiensis* are enriched at target cyto
 14. Nelson et al. 2023, Proceedings of the National Academy of Sciences. “The retrotransposon R2 maintains Drosophila ribosomal DNA repeats.” In the *Drosophila* male germline, DNA breaks made by the R2 endonuclease initiated the recovery of rRNA gene copy number, and depleting R2 reduced fecundity over generations. [Link](https://doi.org/10.1073/pnas.2221613120)
 15. Galizi et al. 2014, Nature Communications. “A synthetic sex ratio distortion system for the control of the human malaria mosquito.” In engineered *Anopheles gambiae*, an endonuclease that cut X-linked ribosomal genes during spermatogenesis prevented transmission of the paternal X chromosome, giving over 95% male offspring. [Link](https://doi.org/10.1038/ncomms4977)
 
-### Moth and butterfly assemblies
+### Block `dat1`: Moth and butterfly assemblies
 
 INSDC assemblies of 864 moth and butterfly species, one per species, for TALE-like gene and rRNA site states
 
@@ -121,7 +139,7 @@ INSDC assemblies of 864 moth and butterfly species, one per species, for TALE-li
 - [GCA_948252095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_948252095.1/)
 - [GCA_977013275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_977013275.1/)
 
-### Grasshopper genome and reads
+### Block `dat2`: Grasshopper genome and reads
 
 *Warramaba virgo* assembly and *Vandiemenella viatica* DNA runs for rRNA insertions
 
@@ -130,7 +148,7 @@ INSDC assemblies of 864 moth and butterfly species, one per species, for TALE-li
 - [PRJNA945230](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA945230)
 - [PRJNA1111711](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1111711)
 
-### Population resequencing runs
+### Block `dat3`: Population resequencing runs
 
 Single-animal genome runs of *Polyommatus icarus*, *Aricia agestis*, and five *Yponomeuta* species (three of them compared within species)
 
@@ -138,13 +156,13 @@ Single-animal genome runs of *Polyommatus icarus*, *Aricia agestis*, and five *Y
 - [ERP165004](https://www.ncbi.nlm.nih.gov/sra/?term=ERP165004)
 - [ERP145803](https://www.ncbi.nlm.nih.gov/sra/?term=ERP145803)
 
-### T. kauaiensis genome
+### Block `dat4`: T. kauaiensis genome
 
 Reference assembly of *Tetragnatha kauaiensis* used for site calling and gene search
 
 - [GCA_947070885.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947070885.1/)
 
-### Tetragnatha read runs
+### Block `dat5`: Tetragnatha read runs
 
 Whole-genome reads of Hawaiian *Tetragnatha*, incl. the gene carrier and *T. kauaiensis* animals
 
@@ -157,7 +175,7 @@ Whole-genome reads of Hawaiian *Tetragnatha*, incl. the gene carrier and *T. kau
 - [ERR11679506](https://www.ebi.ac.uk/ena/browser/view/ERR11679506)
 - [ERR11679497](https://www.ebi.ac.uk/ena/browser/view/ERR11679497)
 
-### Cardinium genomes
+### Block `dat6`: Cardinium genomes
 
 Public *Cardinium* assemblies without the repeat gene, searched for deaminases
 
@@ -167,14 +185,14 @@ Public *Cardinium* assemblies without the repeat gene, searched for deaminases
 - [GCF_936981045.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_936981045.1/)
 - [GCF_003176915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003176915.1/)
 
-### Infected cell-line reads
+### Block `dat7`: Infected cell-line reads
 
 Cell lines (silkworm by DNA) carrying a gene-bearing or a gene-lacking *Wolbachia* strain
 
 - [DRR499506](https://www.ncbi.nlm.nih.gov/sra/?term=DRR499506)
 - [DRR499498](https://www.ncbi.nlm.nih.gov/sra/?term=DRR499498)
 
-### Erebia 16S and genomes
+### Block `dat8`: Erebia 16S and genomes
 
 16S amplicons and genome reads of *Erebia cassioides* and its *Wolbachia*
 

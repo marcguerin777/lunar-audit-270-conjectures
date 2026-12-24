@@ -1,6 +1,50 @@
-cc_id,official_id,category,detail
-CC-005,5,UNRESOLVED_SRA,"3 cited SRA runs (SRR28741882, SRR28759904, SRR28760032) return 0 records in both ENA Portal API and NCBI SRA esearch (verified 2026-12-24)."
-CC-280,280,HIGH_CONTAMINATION_MIMAG,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_027925445.1 (11.71%), GCF_036621415.1 (12.39%), GCF_947241125.1 (10.55%)."
-CC-295,295,HIGH_CONTAMINATION_MIMAG,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_001953175.1 (22.71%), GCF_014672715.2 (22.37%)."
-CC-304,304,SUPPRESSED_ASSEMBLY,Cited NCBI assembly GCF_964237555.1 is SUPPRESSED in NCBI Assembly (removed during standard annotation processing).
-CC-310,310,LOW_COMPLETENESS_MIMAG,"Cited NCBI assembly GCF_002381345.1 has CheckM completeness 25.3% (< 50% MIMAG medium-quality threshold, Bowers et al. 2017)."
+cc_id,claim_id,block_id,reason,kernel_trace_id
+CC-007,CC-007-C2,ev-x1,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-007-0021-1469598103940158370
+CC-010,CC-010-C4,ev-family,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-010-0035-1469598103924412217
+CC-012,CC-012-C3,ev-family,Written limitations in source block: PREDICTION_ONLY,LUNAR-25.1-CLM-012-0042-1469598103926476451
+CC-014,CC-014-C1,ev-assemblies,Written limitations in source block: UNBLINDED,LUNAR-25.1-CLM-014-0048-1469598103928661086
+CC-014,CC-014-C3,ev-rna,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-014-0050-1469598103928679661
+CC-015,CC-015-C4,ev-mrna,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-015-0055-1469598103931824970
+CC-018,CC-018-C4,ev-lines,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-018-0063-1469598103916415473
+CC-027,CC-027-C4,ev-census,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-027-0101-1469598103911215966
+CC-032,CC-032-C2,ev-validation,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-032-0119-1469598103914152671
+CC-033,CC-033-C2,ev-expression,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-033-0123-1469598103900639612
+CC-033,CC-033-C4,ev-validation,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-033-0125-1469598103900526892
+CC-033,CC-033-C5,ev-cutting,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-033-0126-1469598103900537316
+CC-034,CC-034-C3,ev-trees,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-034-0130-1469598103899477897
+CC-034,CC-034-C5,ev-x4,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-034-0132-1469598103899493465
+CC-034,CC-034-C6,ev-validation,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-034-0133-1469598103899502641
+CC-034,CC-034-C7,ev-lab,"Written limitations in source block: PREDICTION_ONLY, SMALL_SAMPLE, MISSING_CONTROL",LUNAR-25.1-CLM-034-0134-1469598103899515313
+CC-036,CC-036-C2,ev-reads,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-036-0141-1469598103901577563
+CC-042,CC-042-C4,ev-trna,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-042-0166-1469598103891160865
+CC-043,CC-043-C2,ev-methylation,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-043-0168-1469598103894668566
+CC-046,CC-046-C3,ev-dna,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-046-0180-1469598103895681277
+CC-049,CC-049-C2,ev-molecules,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-049-0187-1469598103884067468
+CC-067,CC-067-C4,ev-rna,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-067-0250-1469598104003831918
+CC-068,CC-068-C1,ev-genomes,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-068-0251-1469598104002874795
+CC-070,CC-070-C4,ev-cells,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-070-0262-1469598104004977493
+CC-078,CC-078-C4,ev-longreads,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-078-0290-1469598103996979501
+CC-079,CC-079-C1,ev-joints,Written limitations in source block: SMALL_SAMPLE,LUNAR-25.1-CLM-079-0291-1469598103995892026
+CC-079,CC-079-C3,ev-segments,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-079-0293-1469598103995911162
+CC-087,CC-087-C4,ev-enzyme,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-087-0326-1469598103987305194
+CC-098,CC-098-C2,ev-strain,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-098-0359-1469598103967676033
+CC-111,CC-111-C1,ev-dna,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-111-0398-1469598103962683378
+CC-111,CC-111-C4,ev-genomes,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-111-0401-1469598103962709114
+CC-131,CC-131-C2,ev-order,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-131-0466-1469598104067847310
+CC-145,CC-145-C4,ev-target,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-145-0523-1469598104065987148
+CC-150,CC-150-C4,ev-literature,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-150-0535-1469598104052747421
+CC-180,CC-180-C1,ev-spectra,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-180-0623-1469598104017495739
+CC-180,CC-180-C3,ev-genes,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-180-0625-1469598104017644171
+CC-184,CC-184-C4,ev-screen,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-184-0641-1469598104021658647
+CC-186,CC-186-C1,ev-junctions,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-186-0642-1469598104023798897
+CC-199,CC-199-C4,ev-amidotransferase,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-199-0677-1469598104136603746
+CC-225,CC-225-C4,ev-reads,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-225-0751-1469598104114131100
+CC-229,CC-229-C2,ev-genomes,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-229-0761-1469598104101445912
+CC-229,CC-229-C3,ev-bard1,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-229-0762-1469598104101324272
+CC-252,CC-252-C3,ev-jaculus,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-252-0825-1469598104090431267
+CC-254,CC-254-C2,ev-rna,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-254-0828-1469598104076074797
+CC-260,CC-260-C2,ev-census,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-260-0848-1469598104082388131
+CC-270,CC-270-C2,ev-family,"No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block.",LUNAR-25.1-CLM-270-0875-1469598103656953349
+CC-289,CC-289-C1,ev-genomes,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-289-0949-1469598103641506636
+CC-291,CC-291-C4,ev-trna,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-291-0960-1469598103643606046
+CC-313,CC-313-C4,ev-particles,Written limitations in source block: ALTERNATIVE_EXPLANATION,LUNAR-25.1-CLM-313-1038-1469598103616384684

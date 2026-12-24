@@ -1,20 +1,35 @@
-# CC-254: *Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system
+# Original Conjecture CC-254 — *Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system
 
-- Official URL: https://conjectures.claude.com/genome-gazing/254
-- Catalog version: 3 (2026-12-17T16:21:30Z)
-- Official content_sha256: 7753eaad268fb87ced2ea09ae27196b4efd7c58310aae87218c921cc839da4f4
+- **Official URL**: https://conjectures.claude.com/c/254
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:30Z
+- **Content SHA-256**: `7753eaad268fb87ced2ea09ae27196b4efd7c58310aae87218c921cc839da4f4`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-rna-chart.svg` | HTTP 200 | 31383 bytes | SHA-256 `1117a61dd051f499c727b21ab7484d8b943fd17efdc918eeba87cf7867d87b63` | https://conjectures.claude.com/data/c/254/v3/files/1117a61dd051f499c727b21ab7484d8b943fd17efdc918eeba87cf7867d87b63-31383/figures/ev-rna-chart.svg
+- `figure.svg` | HTTP 200 | 52088 bytes | SHA-256 `55d988cb8d1f90cea7827ac262c61338b8bbc9f6cf86b1c8131bee98fbad575e` | https://conjectures.claude.com/data/c/254/v3/files/55d988cb8d1f90cea7827ac262c61338b8bbc9f6cf86b1c8131bee98fbad575e-52088/figure.svg
+- `share.png` | HTTP 200 | 42667 bytes | SHA-256 `800c8ef30f4ccf4cec8c4d979eb7fe3890e52646b6b4143ccabc939f0a8491c1` | https://conjectures.claude.com/data/c/254/v3/files/800c8ef30f4ccf4cec8c4d979eb7fe3890e52646b6b4143ccabc939f0a8491c1-42667/share.png
+- `figures/ev-loci-chart.svg` | HTTP 200 | 35822 bytes | SHA-256 `8a19fc985c4ea4c99aabde0e41660a3b0716fdb2163f6ec8bcb5ee178d5ecdf6` | https://conjectures.claude.com/data/c/254/v3/files/8a19fc985c4ea4c99aabde0e41660a3b0716fdb2163f6ec8bcb5ee178d5ecdf6-35822/figures/ev-loci-chart.svg
+- `figures/ev-protein-chart.svg` | HTTP 200 | 375938 bytes | SHA-256 `8f9184888c7e4b2832367715201ea40fda563581fba20dc365884d86c22fbfac` | https://conjectures.claude.com/data/c/254/v3/files/8f9184888c7e4b2832367715201ea40fda563581fba20dc365884d86c22fbfac-375938/figures/ev-protein-chart.svg
+- `figures/ev-variation-chart.svg` | HTTP 200 | 39670 bytes | SHA-256 `c482986b0908dee4cf48ae67f30f125caa53fa68039eed760f7cdabb4f237e85` | https://conjectures.claude.com/data/c/254/v3/files/c482986b0908dee4cf48ae67f30f125caa53fa68039eed760f7cdabb4f237e85-39670/figures/ev-variation-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many bacteria deliver toxins with a contractile injection system, a molecular syringe that descends from a phage tail. The syringe’s needle (inner tube), sheath, and other parts are normally encoded together in one gene cluster. If the conjecture is correct, soil fungi of the family *Mortierellaceae* would be an exception, carrying stand-alone needle genes with no other syringe genes nearby, transcribing them, and passing them on to their descendants. A eukaryote could thus have repurposed a structural part of a bacterial weapon.
 
+### Block `sum`
+
 Extracellular contractile injection systems (eCISs) are thought to spread among prokaryotes by horizontal transfer [1][2], which has also carried genes for other bacterial weapons into eukaryotes [3]. Fungal genomes have been reported to encode a bacterial-type toxin [4], phage-tail parts [5], and even the eCIS needle’s protein domain [6]. In a supplementary table, a screen of fungal proteomes scored three of the corresponding genes, without naming them, as bacterial transfers that did not pass all its filters [7]. Whether fungi inherit and express needle genes remains unknown. In *Mortierellaceae*, which can host bacterial endosymbionts [8], a search of 96 public genome assemblies now finds needle genes in two contexts (Fig. 1a). All 22 copies on bacterial contigs lie near other eCIS genes, whereas 83 further copies, nearly all on fungal contigs, lack detectable eCIS neighbors (Fig. 1b). Some of these stand-alone copies occupy the same locus in different species, as expected of inherited genes. Moreover, public bulk RNA-seq data show that needle transcripts in four species are spliced at fungal introns. The fungi themselves may therefore inherit and transcribe stand-alone needle genes (Fig. 1a).
+
+### Block `fig`
 
 ![In bacteria the needle gene sits in a cluster that builds a toxin-injecting syringe, whereas in Mortierellaceae soil fungi it sits alone between fungal genes, has the same locus in two species and yields spliced RNA, with transfer, inheritance and the protein dashed as proposed, and bars show eCIS neighbors detected for all 22 copies on bacterial contigs but none of 83 others, and spliced needle RNA in all four fungal species.](figure.svg)
 
 *Mortierellaceae* fungi may inherit and transcribe needle genes of a bacterial extracellular contractile injection system (eCIS). (a) Bacteria encode the needle (inner tube) within eCIS gene clusters, whereas stand-alone copies lie among fungal genes and are transcribed, with a fungal intron spliced out of an untranslated region (narrow bars; the wide block is the coding sequence). Sequence divergence supports inheritance at two of four loci shared between species or distant strains, including the locus shown for *Podila minutissima* and *P. epicladia*. Solid lines mark observations, and dashed lines mark proposed steps, including translation into a possibly repurposed protein. (b) Other eCIS genes were detected near all 22 needle genes on bacterial contigs (control) in *Mortierellaceae* assemblies but near none of the 83 needle genes on other, nearly all fungal, contigs. (c) Bars count RNA-seq read pairs from needle transcripts with a fungal intron removed, totaling 151 in *Linnemannia elongata*, 98 in *P. humilis*, 22 in *L. fluviae*, and 5 in *P. minutissima*. A bacterial endosymbiont would not remove fungal introns, so its expected count is zero.
 
-### Genome assemblies of *Mortierellaceae* place needle genes among fungal genes and away from other eCIS genes, sometimes at the same locus in different species.
+### Block `ev-loci`: Genome assemblies of *Mortierellaceae* place needle genes among fungal genes and away from other eCIS genes, sometimes at the same locus in different species.
 
 Genomic context was used to distinguish fungal needle genes from those of bacterial endosymbionts, which can encode a complete eCIS. A search of 67 assemblies identified 39 needle-gene copies, most of which lay between fungal genes and two of which were on an assembled chromosome. Of the 39 copies, 13 lay within 3 kb of a fungal 28S rDNA fragment, compared with 0.77 copies expected from random genomic windows. In a wider search of 96 assemblies, the 22 copies on bacterial contigs all had other eCIS genes nearby. By contrast, eCIS neighbors were not detected for any of the other 83 copies, all but one of which lay on fungal contigs (Fig. 2a). If the fungi inherit such a stand-alone copy, it should keep its locus and diverge along with the genome. Indeed, different species or distantly related strains (under 97% genome identity) shared complete copies at four loci. Sequence divergence clearly supported inheritance at two of these loci, one shared by a pair of *Podila clonocystis* strains and the other by *P. minutissima* and *P. epicladia* (Fig. 2b). The gene shared by the latter two species was under purifying selection (dN/dS about 0.18). A further sign of common descent was a needle pseudogene with the same premature stop codon in two species. The fungi therefore appear to inherit at least some of their needle genes.
 
@@ -29,7 +44,7 @@ In *Mortierellaceae* fungi, needle genes on fungal contigs lack detectable neigh
 - **Method** Needle genes were identified with pyhmmer as open reading frames (≥30 codons) matching Pfam Phage_T4_gp19 (≥40 bits over ≥60% of the profile), including those on short contigs or near contig ends. The wider search (≥25 codons) used lower Pfam thresholds and a second profile built from fungal copies, which alone found 21 of the 105 copies (18 of the 83), all incomplete. Other eCIS genes were sought within 25 kb of each copy or, in the wider search, within 20 kb and across the contig. Copies were compared with random windows for proximity to 28S fragments outside rDNA arrays. This test and the test for at least two shared loci were specified in advance, whereas the wider search grouped copies into loci by a post hoc rule. Read depth was measured separately, from raw DNA reads. The selection test on the long L. elongata copy and the stop-codon count were exploratory.
 - **Outputs** Each copy was scored for position, completeness, neighboring eCIS genes and distance to a 28S fragment, and each shared locus was scored for divergence.
 
-### Bulk RNA-seq shows that the needle genes are transcribed in four species and that the transcripts are spliced in all four.
+### Block `ev-rna`: Bulk RNA-seq shows that the needle genes are transcribed in four species and that the transcripts are spliced in all four.
 
 Needle transcripts were detected in public data from *Linnemannia elongata*, *L. fluviae*, *Podila minutissima*, and *P. humilis* (Fig. 3). In one co-culture with an alga, *L. elongata* strain AG77 transcribed both of its needle genes, a short copy and a long copy. The long copy was essentially silent in pure cultures of AG77 but was expressed in all six sequencing runs from a second *Linnemannia* strain. Two tests addressed whether a bacterial endosymbiont could have made the transcripts. The first relied on fungal introns, which lie in the untranslated regions of the genes and would not be removed by a bacterium. These introns had in fact been spliced out in 151 read pairs from AG77, 98 from *P. humilis*, 22 from *L. fluviae*, and 5 from *P. minutissima* (Figs. 1c, 3). The second test relied on antibiotic curing, which removes the endosymbiont *Mycoavidus cysteinexigens* from AG77 [8] and should remove any bacterial transcripts with it. Short-copy mRNA was nevertheless detected in all three cultures labeled as cured, but barely or not at all in three labeled as uncured. The splicing and, more weakly, the expression in cured cultures thus argue against the endosymbiont as the source of the transcripts.
 
@@ -44,7 +59,7 @@ Needle genes of a bacterial contractile injection system are transcribed in four
 - **Method** Expression was estimated from the depth of assembled RNA-seq contigs over each coding sequence, and a custom program counted matches between raw reads and 30-nucleotide sequences from each gene. A read pair was scored as spliced if it contained both an exon junction and needle coding sequence. Transcripts from *P. verticillata* were counted under *P. humilis*, which is the same species by genome sequence. The baseline for the comparison of cured and uncured cultures was the share of similarly abundant mRNAs detected in all three cultures labeled as cured and in none labeled as uncured, with a 10% threshold specified before the baseline was counted.
 - **Outputs** Each run gave counts of read matches to the short copy, the long copy, an actin-related reference mRNA, and endosymbiont 16S rRNA, and each strain gave a count of spliced read pairs.
 
-### Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still encode the bacterial fold, and one also encodes a predicted signal peptide.
+### Block `ev-protein`: Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still encode the bacterial fold, and one also encodes a predicted signal peptide.
 
 The two genes encode a short protein, which shares 57% sequence identity with the needle subunit of the bacterium *Photorhabdus asymbiotica*, and a long protein, which shares 46%. The AlphaFold DB models of both proteins matched the solved structure of this subunit over all or nearly all of its length (Fig. 4b), with an RMSD of about 1 Å (Fig. 4a). In the bacterial needle, the subunit forms stacked hexameric rings, and a second predictor (ESMFold2) consistently modeled such a ring for each of five fungal needle proteins. Both sets of models thus support homology with the bacterial subunit. The long protein, however, has an N-terminal extension, with 36–42 residues before the needle domain, compared with 13–16 residues in bacterial needle proteins (Fig. 4c). This extension resembles a eukaryotic signal peptide, with a positively charged start followed by a hydrophobic stretch. Such extensions are encoded by at least nine fungal needle genes, from seven *L. elongata* strains, *L. zychae*, and *Podila clonocystis*. By contrast, bacterial needle genes rarely encode a hydrophobic stretch before the domain (none of the 315 closest relatives and 0.6% of all 13,223 reference proteins). The long protein is therefore predicted to be secreted, whereas the short protein, which lacks the extension, would remain in the cytoplasm (Fig. 4c).
 
@@ -59,7 +74,7 @@ Both *Linnemannia elongata* needle proteins are predicted to retain the bacteria
 - **Method** A custom program superposed each model on the solved subunit, whose length was used to normalize TM-scores. ESMFold2 predicted five hexamers for each of five fungal proteins. A fungal signal peptide was predicted where a positively charged start preceded a hydrophobic stretch and small residues at positions −3 and −1. In bacterial proteins, a hydrophobic stretch was defined as a 12-residue window before the domain with a Kyte-Doolittle hydropathy of at least 2.0.
 - **Outputs** Each model gave a TM-score, an RMSD, and a sequence identity. Each hexamer was scored for ring closure, and each gene was scored for a predicted signal peptide.
 
-### Genomes of five *Linnemannia elongata* strains show that nonsynonymous differences are unusually frequent in the shorter of the two needle genes.
+### Block `ev-variation`: Genomes of five *Linnemannia elongata* strains show that nonsynonymous differences are unusually frequent in the shorter of the two needle genes.
 
 The five genomes are 97–98% identical, yet two of them differed at 17% of the nonsynonymous sites in the short copy. Synonymous sites differed less (9%), and estimates of the gene’s dN/dS ranged from 1.9 to 2.9, depending on the method. Divergence remained high in the gene’s nearest flanks (7–11% of sites) but fell to 3.3–3.9% in its wider flanks (both ranges span two strain pairs; Fig. 5). The nonsynonymous sites were significantly more divergent than these wider flanks (*P* = 2 × 10⁻¹⁸), even after correction for multiple testing. The short copy also stood out in a genome-wide comparison, which did not find such variation in 71 other open reading frames of apparent bacterial origin or in 7,670 native ones. This unusual variation, which maps mostly to the interfaces between needle subunits, resembles that of genes for immunity or self/nonself recognition. One hypothesis is that the short copy encodes an immune decoy, a bait protein guarded by a fungal NOD-like receptor (NLR).
 
@@ -74,12 +89,14 @@ Two of five *Linnemannia elongata* strains differ more at nonsynonymous sites of
 - **Method** Divergence between strains was calculated at nonsynonymous, synonymous and flanking sites, and in 500-nucleotide windows to locate peaks. Five methods were used to estimate dN/dS, with likelihood-ratio tests against a ratio of 1, and significance was corrected for 587 gene pairs. The genome-wide comparison aligned each reading frame to the four other strains. Receptors were sought among NACHT-domain (NLR-type) genes near needle genes, and the 14,849 proteins of AG77 were searched for homologs of Avs16, a bacterial receptor for phage tail tubes [10]. The genome-wide comparison and the test for nearby receptor genes had thresholds specified in advance, and the analysis of interfaces was exploratory.
 - **Outputs** The analysis gave divergence per site class and flanking interval, dN/dS estimates, and the rank of the short copy among reading frames by nonsynonymous variation.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Mortierellaceae fungi inherit and transcribe the needle genes of a bacterial contractile injection system…*
 
 1. **Are the needle genes cargo of a mobile element linked to 28S ribosomal DNA?** Tracing how one foreign gene spreads can expose a route open to others. Needle genes lie near stray 28S rDNA fragments far more often than chance predicts, as if a mobile element carried or targeted that sequence. Comparable elements exist: a transposon of the crustacean *Daphnia* targets 28S genes and carries rDNA-derived repeats [11], and a gene-carrying *Starship* element of the fungus *Macrophomina* inserts into 5S rDNA [12]. A counterpart in *Mortierellaceae* could show how bacterial genes keep moving after entering a fungus.
 2. **Can the short fungal needle protein join a growing bacterial needle and stall its assembly?** Fungi might disarm invading bacteria with a faulty part of the bacteria’s own weapon. The predicted short *Linnemannia elongata* protein lacks the arm that clamps needle rings together, so, if imported by invaders, it could stall any needles they build. Both steps have parallels: a mealybug protein enters an endosymbiont [13], and in yeast, a truncated capsid protein disrupts retrotransposon particle assembly [14], with three interface residues determining its target [15]. An answer could show whether the short protein’s variable interfaces record an arms race.
+
+### Block `refs`
 
 1. Sarris et al. 2014, Genome Biology and Evolution. “A Phage Tail-Derived Element with Wide Distribution among Both Prokaryotic Domains: A Comparative Genomic and Phylogenetic Study.” Genome mining found Afp/PVC-homologous gene clusters in hundreds of bacterial genomes across many phyla and in 35 archaea, suggesting one ancient origin plus horizontal transfers. [Link](https://doi.org/10.1093/gbe/evu136)
 2. Geller et al. 2021, Nature Communications. “The extracellular contractile injection system is enriched in environmental microbes and associates with numerous toxins.” A genomic survey identified 1,425 eCIS loci in 1,230 bacterial and 19 archaeal genomes, with tree–genome incongruence, plasmid carriage, and integration events indicating frequent horizontal transfer. [Link](https://doi.org/10.1038/s41467-021-23777-7)
@@ -97,7 +114,7 @@ Two of five *Linnemannia elongata* strains differ more at nonsynonymous sites of
 14. Saha et al. 2015, Journal of Virology. “A trans-Dominant Form of Gag Restricts Ty1 Retrotransposition and Mediates Copy Number Control.” In *Saccharomyces*, a truncated form of the Ty1 retrotransposon’s capsid protein disrupted assembly of its virus-like particles and reduced its mobility. [Link](https://doi.org/10.1128/jvi.03060-14)
 15. Beckwith et al. 2025, PLoS Genetics. “Probing the molecular determinants of Ty1 retrotransposon restriction specificity in yeast.” In *Saccharomyces cerevisiae*, two capsid-domain inhibitors, one Ty1-encoded and one endogenized, each restricted a different Ty1 subfamily, and mutating three interface residues swapped their targets. [Link](https://doi.org/10.1371/journal.pgen.1011898)
 
-### Mortierellaceae genome assemblies
+### Block `dat1`: Mortierellaceae genome assemblies
 
 Public assemblies carrying needle-gene copies, among 67 *Mortierellaceae* assemblies searched, and GCA_033807475.1 (AD073), in which only gene fragments were found. Further carriers are not listed, including GCA_015852395.1 (NVP5) and GCA_020744185.1 (MPI-CAGE-AA-0104)
 
@@ -132,7 +149,7 @@ Public assemblies carrying needle-gene copies, among 67 *Mortierellaceae* assemb
 - [GCA_977013585.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_977013585.1/)
 - [GCA_033807475.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_033807475.1/)
 
-### AG77 RNA series
+### Block `dat2`: AG77 RNA series
 
 *Linnemannia elongata* AG77 RNA with and without its endosymbiont, and beside an alga
 
@@ -147,7 +164,7 @@ Public assemblies carrying needle-gene copies, among 67 *Mortierellaceae* assemb
 - [SRR7005491](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7005491)
 - [SRR892003](https://www.ncbi.nlm.nih.gov/sra/?term=SRR892003)
 
-### Other fungal RNA runs
+### Block `dat3`: Other fungal RNA runs
 
 RNA of *Podila*, *Linnemannia*, and *Mortierella* isolates bearing needle-gene transcripts
 
@@ -170,7 +187,7 @@ RNA of *Podila*, *Linnemannia*, and *Mortierella* isolates bearing needle-gene t
 - [SRR16961910](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16961910)
 - [SRR16961917](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16961917)
 
-### Needle proteins
+### Block `dat4`: Needle proteins
 
 Fungal needle proteins: short and long *L. elongata* copies and a related copy
 
@@ -182,13 +199,13 @@ Fungal needle proteins: short and long *L. elongata* copies and a related copy
 - [KFH63061.1](https://www.ncbi.nlm.nih.gov/protein/KFH63061.1)
 - [KAH7058539.1](https://www.ncbi.nlm.nih.gov/protein/KAH7058539.1)
 
-### Solved needle structure
+### Block `dat5`: Solved needle structure
 
 Needle protein of the *Photorhabdus asymbiotica* injection system
 
 - [6J0B](https://www.rcsb.org/structure/6J0B)
 
-### AG77 proteome
+### Block `dat6`: AG77 proteome
 
 Protein lists of *L. elongata* AG77 cured of its endosymbiont
 

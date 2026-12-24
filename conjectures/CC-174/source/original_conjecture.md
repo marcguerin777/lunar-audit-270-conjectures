@@ -1,22 +1,38 @@
-# CC-174: Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae
+# Original Conjecture CC-174 — Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae
 
-- Official URL: https://conjectures.claude.com/genome-gazing/174
-- Catalog version: 3 (2026-12-22T02:57:07Z)
-- Official content_sha256: 2788fe148cd55aa7abc4c2ca5d56537c4934b549754c3f714c6c99eb8c84f139
+- **Official URL**: https://conjectures.claude.com/c/174
+- **Catalog Version**: v3 | **Released**: 2026-12-22T02:57:07Z
+- **Content SHA-256**: `2788fe148cd55aa7abc4c2ca5d56537c4934b549754c3f714c6c99eb8c84f139`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 44428 bytes | SHA-256 `37a5c9ebd3243333dc71a48ff4079165b22c8bc9f133e59c5bf2c4e2f040599a` | https://conjectures.claude.com/data/c/174/v3/files/37a5c9ebd3243333dc71a48ff4079165b22c8bc9f133e59c5bf2c4e2f040599a-44428/share.png
+- `figures/ev-pair-chart.svg` | HTTP 200 | 36162 bytes | SHA-256 `3a4aee06f5edd62aa23de4c7df0dd735e1f47f95a7ba70577a0a49dfa224de50` | https://conjectures.claude.com/data/c/174/v3/files/3a4aee06f5edd62aa23de4c7df0dd735e1f47f95a7ba70577a0a49dfa224de50-36162/figures/ev-pair-chart.svg
+- `figures/ev-code-chart.svg` | HTTP 200 | 34601 bytes | SHA-256 `3f3d88b7d7b45be6d2e412ca7be384611b22fa1f11085a7f97cb2a8c6036cf02` | https://conjectures.claude.com/data/c/174/v3/files/3f3d88b7d7b45be6d2e412ca7be384611b22fa1f11085a7f97cb2a8c6036cf02-34601/figures/ev-code-chart.svg
+- `figure.svg` | HTTP 200 | 54290 bytes | SHA-256 `497b623ef7269bae5ba290eedd69a48ce445f8a5e6834af68e72fa0db92c85c5` | https://conjectures.claude.com/data/c/174/v3/files/497b623ef7269bae5ba290eedd69a48ce445f8a5e6834af68e72fa0db92c85c5-54290/figure.svg
+- `figures/ev-breaks-chart.svg` | HTTP 200 | 32830 bytes | SHA-256 `e1a6433f280eee20e8b7d1befcf5d65123f4fe4dcc26e6e6bad2242c01944f78` | https://conjectures.claude.com/data/c/174/v3/files/e1a6433f280eee20e8b7d1befcf5d65123f4fe4dcc26e6e6bad2242c01944f78-32830/figures/ev-breaks-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 Known enzymes edit mRNA bases by adding or removing amino groups, and so cannot turn G into C. Yet symbiotic algae in corals make G-to-C edits by an unknown mechanism. If the conjecture is correct, some of these edits would depend on repeat proteins that resemble plant editing factors but carry a pseudouridine synthase instead of a deaminase. This synthase could itself convert G into a base read as C. An enzyme family known for modifying uridine would then also rewrite coding sequences.
 
+### Block `sum`
+
 Chloroplast RNA editing in dinoflagellates, including coral algae, generally corrects deleterious mutations [1] and has been proposed to involve pentatricopeptide repeat proteins [2]. In moss, the helical repeats of such proteins guide a fused deaminase that converts C to U [3]. Public RNA-seq data from coral algae now link two G-to-C edits to fusion genes that encode similar repeats followed by a pseudouridine synthase (Fig. 1a). Two near-identical *Cladocopium* lines carried disruptions in different fusion genes, and each retained a G that the other edited (Fig. 1b). A frameshift in the first gene accompanied an unedited G in *psbA*, and a premature stop codon in the second accompanied an unedited G in *petB*. A line from another genus, *Breviolum*, also lacked the *psbA* edit and, as predicted, had an independent frameshift in the first gene. Each of the two edits may thus require its own fusion protein.
+
+### Block `fig`
 
 ![Moss repeats guide a deaminase that edits C to U, whereas two coral algal genes fuse repeats to a pseudouridine synthase and their proteins are proposed to act at G-to-C edits in chloroplast psbA and petB RNA, with bars showing nearly complete editing where the matching gene is intact and almost none where it is broken, in Cladocopium and Breviolum.](figure.svg)
 
 Two chloroplast G-to-C RNA edits in coral algae may each require their own repeat–synthase fusion protein. (a) In moss, helical repeats (gray) guide a fused deaminase (blue) that converts C to U. Two algal fusion genes instead encode repeats followed by a pseudouridine synthase (orange or light orange), although a separate enzyme could make the edits. Dashes mark proposed steps, crosses mark disrupted genes, and repeat counts are arbitrary. (b) Two near-identical *Cladocopium* lines with different disrupted genes serve as each other’s control. The *psbA* edit appeared in 276/276 read pairs with gene 1 intact versus 7/13,527 with a frameshift. The *petB* edit appeared in 2,416/2,416 with gene 2 intact versus 0/53 with a premature stop codon. (c) In *Breviolum*, the *psbA* edit appeared in 431/434 reads with gene 1 intact (6 coral colonies) versus 0/220 with an independent frameshift (11 colonies). In a wider fusion gene survey, however, putative target sites remained edited for 68 of 69 apparent disruptions, mostly at low coverage.
 
-### Raw RNA-seq reads show that two near-identical *Cladocopium* lines have disruptions in different repeat–synthase fusion genes and lack different chloroplast G-to-C edits.
+### Block `ev-pair`: Raw RNA-seq reads show that two near-identical *Cladocopium* lines have disruptions in different repeat–synthase fusion genes and lack different chloroplast G-to-C edits.
 
 Two *Cladocopium* lines, one cultured and one from the coral *Porites lutea*, were identical at 99.98% of the bases compared. Among 45 sites where G or A is edited to C, editing differed between the lines by 50 percentage points or more at only two. At the first of these, *psbA* position 674, the cultured line retained the genomic G in 13,520 of 13,527 read pairs, whereas the *Porites* line had C in all 276 (Fig. 2). The cultured line also had a frameshift insertion in fusion gene 1 (32 of 32 RNA reads, confirmed in DNA) that the *Porites* line lacked (0 of 12 fragments). Conversely, at the second site, *petB* position 480, the *Porites* line retained G in all 53 read pairs, whereas the cultured line had C in all 2,416 (Fig. 2). This site was the target predicted from the repeats of fusion gene 2. That gene had a premature stop codon within its synthase domain in the *Porites* line (15 of 15 RNA fragments, unconfirmed in DNA) but not in the cultured line (0 of 38). This reciprocal pattern suggests that each fusion protein is needed for most of the editing at one site, although the evidence is weaker for gene 2.
 
@@ -31,7 +47,7 @@ Two near-identical *Cladocopium* lines, from culture and *Porites* coral, have d
 - **Method** Disruptions found in assembled reads were checked in raw reads by 22-mer matching with a custom program, and each line served as the control for the other. A gene was considered to have only the disrupted form if at least 11 fragments were disrupted and none was intact, with read pairs and duplicates counted once. Sites needed at least 20 reads in the cultured line and 10 in the *Porites* line. These thresholds were preset, and the assignment of gene 2 to *petB* 480 preceded the discovery of its stop codon. The reported totals count individual reads that contain a 20-mer next to the disruption, or read pairs that match the 13 nucleotides on each side of the site. The attribution of the intact gene 2 fragment and possible second copy was exploratory.
 - **Outputs** For each line, the counts of disrupted and intact fragments per gene and the percentage of reads with C at all 45 sites.
 
-### Raw RNA-seq reads from selected lines link two further frameshifts in one of these genes, gene 1, to the same unedited G in *psbA*.
+### Block `ev-breaks`: Raw RNA-seq reads from selected lines link two further frameshifts in one of these genes, gene 1, to the same unedited G in *psbA*.
 
 The association between gene 1 and *psbA* 674 recurred in a second genus of coral algae, *Breviolum*. A line from a brain coral retained G at this site in 2,357 of 2,369 read pairs, although its other edits to C were all at least 92% complete. This line was therefore predicted to have a disrupted gene 1, and all 49 RNA reads indeed carried an independent frameshift, a one-nucleotide deletion (Fig. 3). *Breviolum* with the same deletion also retained G in 11 colonies of the coral *Pseudodiploria strigosa* (220 of 220 reads). In six colonies of the same coral collected elsewhere, however, the gene was intact and the site was edited (431 of 434 reads; Fig. 1c). A third frameshift, a different one-nucleotide deletion, occurred in sea anemone algae, which retained G in 93–97% of reads (Fig. 3). Conversely, *Cladocopium* with the intact gene showed C in all 38 sequencing runs examined. Moreover, a partial search of public raw reads did not find any alga that edits the site without an intact form of gene 1. Together, these associations suggest that gene 1 is needed for most of the editing at *psbA* 674.
 
@@ -46,7 +62,7 @@ Two further frameshifts in gene 1, which encodes a repeat protein fused to a pse
 - **Method** A custom program scored fragments as disrupted or intact from the 20-mers that flank each disruption. It scored the base at the editing site in read pairs that matched the 13 nucleotides on each side. Exceptions to the link between gene 1 and *psbA* 674 were sought in public raw reads, and orthologs in other genera were identified as best hits. The best-hit rule and the prediction for *Breviolum* were preset, whereas the choice of *Breviolum* k-mers and the anemone analysis were exploratory. The link between gene 1 and *psbA* 674 in the two *Cladocopium* lines was also exploratory.
 - **Outputs** Counts of disrupted and intact fragments, and of reads with G or C, for each run and site.
 
-### Protein databases show that the fusions occur mostly in dinoflagellates, and a plant RNA-recognition code matches gene 2 to the other unedited G, in *petB*.
+### Block `ev-code`: Protein databases show that the fusions occur mostly in dinoflagellates, and a plant RNA-recognition code matches gene 2 to the other unedited G, in *petB*.
 
 Of the 449 UniProtKB/TrEMBL entries annotated with both a pseudouridine synthase and pentatricopeptide repeats (PPRs) or related repeats, 431 came from dinoflagellates (Fig. 4a). Six species of Symbiodiniaceae, the family of coral algae, each had 13–24 distinct genes with this architecture among their gene models, and a seventh species had 3. Fusions of PPRs to a tRNA methyltransferase are known in several protists [4], whereas fusions to this synthase are not mentioned in a review covering dinoflagellate PPR proteins [5]. RNA targets of the synthase fusions were predicted with a plant code in which two residues of each PPR specify one nucleotide [6]. This code assigned gene 2 to *petB* 480, the site left unedited in the *Porites* line (Fig. 4b), but did not assign any PPR fusion to *psbA* 674. Nor does the code apply to gene 1, whose 37-residue repeats belong to another family with a suggested role in editing [7]. To test the code, targets were also predicted in the chloroplast genes of *Polarella glacialis*, a free-living relative of coral algae. Five of the eight highest-scoring predictions were sites edited to C, compared with fewer than one expected by chance (Fig. 4b). This enrichment suggests that the repeats of some fusion proteins recognize the sequence upstream of such edits.
 
@@ -61,7 +77,7 @@ Fusions of pentatricopeptide or related repeats to pseudouridine synthases occur
 - **Method** Gene models were counted as fusions if they encoded at least four repeats followed by a complete synthase domain, and as separate genes if their domains were less than 90% identical. For each PPR fusion, a custom program used the plant code to find the best-scoring purine seven nucleotides downstream of the nucleotide matched to the last full repeat. The highest-scoring predictions were those of at least 11 bits. Chance expectations came from shuffles and from 10,000 draws of unedited purines, matched for base and codon position. Predictions for *Polarella*, the coral alga *Durusdinium*, and two other species were fixed before their RNA was examined, whereas a comparison of edited and unedited sites by protein cluster was exploratory.
 - **Outputs** Entries per group of organisms, fusion genes per species, the predicted site and score for each protein, and the number of predicted sites edited against the number expected by chance.
 
-### In a survey of RNA-seq assemblies, editing nearly always persisted despite apparent gene disruption, but most lines checked in raw reads also had an intact form at the break.
+### Block `ev-census`: In a survey of RNA-seq assemblies, editing nearly always persisted despite apparent gene disruption, but most lines checked in raw reads also had an intact form at the break.
 
 Assembled reads from 634 public samples were screened for disruptions in a wider set of fusion genes, each of which was assigned to a putative target site. Apparent disruptions were not significantly associated with retained G, and in 68 of 69 cases the assigned site was still edited. The one exception was the gene 2 stop codon of the *Porites* line, so the survey did not add an independent supporting case. Continued editing would argue against a need for the gene if the disrupted form were the only one present. However, an assembly can miss an additional, intact form when coverage is low, as it was in most of the 68 cases. Indeed, raw reads revealed a form without the disruption in 14 of 22 cases and, mostly as one fragment, in 13 of 19 other lines. All eight better-covered cases examined also had an intact form, which could explain their editing.
 
@@ -72,12 +88,14 @@ Assembled reads from 634 public samples were screened for disruptions in a wider
 - **Method** An apparent disruption was a stop codon or frameshift within the synthase domain, in contigs at least 60 nucleotides long with a summed read depth of at least 3. Each gene was scored together with the base at its assigned site in the same sample. In selected runs, disrupted and intact forms were then counted in raw reads by 22-mer matching with a custom program. For cultured *Breviolum*, a custom program aligned raw reads to 15 reported organelle transcripts and scored the 48 G-to-C or A-to-C sites listed for this species (the 45 sites compared between the *Cladocopium* lines are 45 of these 48). An edit was scored as lost if under 20% of a genotype’s fragments were edited while at least 80% were in every other genotype with 20 or more fragments, a criterion set in advance. One site was not testable, because genomic DNA already encodes C in the two genotypes with DNA reads; DNA of the third was not available. Breaks were counted by exact matches to short sequences spanning each break. Genotypes were inferred from sequence differences among runs.
 - **Outputs** For each sample, whether each assigned fusion gene was intact or disrupted, and the share of C at the corresponding site.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If two G-to-C RNA edits in coral algae require repeat proteins fused to pseudouridine synthases…*
 
 1. **Does editing swap guanine for cytosine, or reattach guanine so that it pairs like cytosine?** Detaching a whole base would let cells rewrite mRNA in ways that deaminases cannot. Pseudouridine synthases deprotonate the ribose [10] to free uracil before reattaching it, chemistry the fusions might apply to guanine. Cytosine could take its place, much as an *Escherichia coli* enzyme exchanges a guanine in RNA for another base [11], or guanine could rejoin through its N7 atom and mimic cytosine. An answer might reveal a new base-exchange reaction or a purine counterpart of pseudouridine that ribosomes read as C.
 2. **When some dinoflagellates replaced their chloroplasts, did the old fusion proteins find new targets by chance?** Enzymes left over from a lost organelle could steer the evolution of its replacement. In the dinoflagellate *Karenia mikimotoi*, a chloroplast captured from another alga appears to have inherited its predecessor’s RNA editing [12], a puzzle if editing proteins are site-specific. However, an *Arabidopsis* editor expressed in tobacco edited 33 off-target organelle sites, most only when overexpressed [13], so any leftover fusions may likewise have matched new sites, where C-to-G mutations could accumulate harmlessly. An answer could show whether the fusions contributed to the promiscuous editing later shaped by selection [1] that has been proposed for dinoflagellate chloroplasts.
+
+### Block `refs`
 
 1. Klinger et al. 2018, Genome Biology and Evolution. “Plastid Transcript Editing across Dinoflagellate Lineages Shows Lineage-Specific Application but Conserved Trends.” Most dinoflagellate plastid RNA edits were species-specific, but editing patterns were conserved, biased to particular codon positions, and generally corrected deleterious genomic changes; one G-to-C edit in *psbA* was shared by three Symbiodiniaceae. [Link](https://doi.org/10.1093/gbe/evy057)
 2. Mungpakdee et al. 2014, Genome Biology and Evolution. “Massive Gene Transfer and Extensive RNA Editing of a Symbiotic Dinoflagellate Plastid Genome.” Plastid minicircle transcripts of *Symbiodinium minutum* carried nine edit types including G-to-C (frequent in *petB* and *petD*), and about 620 PPR genes were proposed to mediate editing. [Link](https://doi.org/10.1093/gbe/evu109)
@@ -93,21 +111,21 @@ Assembled reads from 634 public samples were screened for disruptions in a wider
 12. Dorrell and Howe 2012, Proceedings of the National Academy of Sciences. “Functional remodeling of RNA processing in replacement chloroplasts by pathways retained from their predecessors.” Transcripts in the replacement chloroplast of *Karenia mikimotoi* were extensively edited, unlike those in free-living relatives of that chloroplast lineage, indicating a pathway retained from the original chloroplast. [Link](https://doi.org/10.1073/pnas.1212270109)
 13. Loiacono et al. 2022, Molecular Biology and Evolution. “Emergence of Novel RNA-Editing Sites by Changes in the Binding Affinity of a Conserved PPR Protein.” When expressed in tobacco, the *Arabidopsis* pentatricopeptide repeat protein QED1 edited 33 off-target sites in chloroplasts and mitochondria, causing a spectrum of mutant phenotypes. [Link](https://doi.org/10.1093/molbev/msac222)
 
-### *Cladocopium* twin RNA runs
+### Block `dat1`: *Cladocopium* twin RNA runs
 
 RNA-seq of *Cladocopium* culture 259-268 and of the alga in one *Porites lutea* colony
 
 - [ERR13493968](https://www.ebi.ac.uk/ena/browser/view/ERR13493968)
 - [ERR12708749](https://www.ebi.ac.uk/ena/browser/view/ERR12708749)
 
-### Culture 259-268 genome
+### Block `dat2`: Culture 259-268 genome
 
 Long-read genome assembly and long DNA reads of *Cladocopium* culture 259-268
 
 - [GCA_977016855.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_977016855.1/)
 - [ERR13304134](https://www.ebi.ac.uk/ena/browser/view/ERR13304134)
 
-### *Breviolum* brain coral line
+### Block `dat3`: *Breviolum* brain coral line
 
 RNA of the *Breviolum* line from brain coral, a control colony, and DNA
 
@@ -116,7 +134,7 @@ RNA of the *Breviolum* line from brain coral, a control colony, and DNA
 - [ERR15606433](https://www.ebi.ac.uk/ena/browser/view/ERR15606433)
 - [ERR15610447](https://www.ebi.ac.uk/ena/browser/view/ERR15610447)
 
-### Anemone alga RNA
+### Block `dat4`: Anemone alga RNA
 
 RNA runs of sea anemone algae keeping or editing *psbA* 674
 
@@ -125,13 +143,13 @@ RNA runs of sea anemone algae keeping or editing *psbA* 674
 - [SRR23908442](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23908442)
 - [SRR23908433](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23908433)
 
-### Sea fan alga RNA
+### Block `dat5`: Sea fan alga RNA
 
 RNA runs of wild sea fans and their *Breviolum* algae
 
 - [SRP024286](https://www.ncbi.nlm.nih.gov/sra/?term=SRP024286)
 
-### Cultured *Breviolum* runs
+### Block `dat6`: Cultured *Breviolum* runs
 
 RNA-seq runs of five cultured *Breviolum* genotypes (24 runs of the three genotypes with disruptions in four other fusion genes, then 16 runs of two further genotypes) and DNA reads of two of the three genotypes
 
@@ -181,12 +199,12 @@ RNA-seq runs of five cultured *Breviolum* genotypes (24 runs of the three genoty
 - [SRR12164990](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12164990)
 - [SRR12164991](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12164991)
 
-### TrEMBL and Pfam
+### Block `dat7`: TrEMBL and Pfam
 
 Protein entries with the pseudouridine synthase domain and repeat families
 
 - [PF00849](https://www.ebi.ac.uk/interpro/entry/pfam/PF00849/)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 The reads under ENA studies PRJEB63425, PRJEB76748, PRJEB76746, PRJEB83137, PRJEB80452, PRJEB97658, PRJEB97652, PRJEB97654 and PRJEB87264 (corals and cultured symbiotic algae) and assembly GCA_977016855.1 (PRJEB101852) are made available by their depositors subject to the Tree of Life Open Data Release Policy.

@@ -1,8 +1,13 @@
 {
   "cc_id": "CC-037",
-  "trace_id": "LUNAR-25.1-C270-037-685972382254647720",
-  "kernel_sha256": "bd211f57d36282a1c889ae666bc9cf4e135afe5eeceedaebdb130d5108bf50a5",
-  "kernel_bytes": 8718960,
-  "repro_err": 0,
-  "qemu_bit_identical": true
+  "conjecture_trace_id": "LUNAR-25.1-C270-037-685972382254647720",
+  "kernel_sha256": "f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9",
+  "kernel_bytes": 9168776,
+  "claim_traces": {
+    "CC-037-C1": "LUNAR-25.1-CLM-037-0144-1469598103904664415",
+    "CC-037-C2": "LUNAR-25.1-CLM-037-0145-1469598103904715692",
+    "CC-037-C3": "LUNAR-25.1-CLM-037-0146-1469598103904724868",
+    "CC-037-C4": "LUNAR-25.1-CLM-037-0147-1469598103904671613",
+    "CC-037-C5": "LUNAR-25.1-CLM-037-0148-1469598103904955603"
+  }
 }

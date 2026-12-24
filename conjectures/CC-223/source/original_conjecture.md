@@ -1,20 +1,35 @@
-# CC-223: A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF
+# Original Conjecture CC-223 — A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF
 
-- Official URL: https://conjectures.claude.com/genome-gazing/223
-- Catalog version: 2 (2026-12-17T16:21:10Z)
-- Official content_sha256: 80bd1065ad3b612adcfec5f4afda8ceafa23600e50704616a358bbe36efa0ba7
+- **Official URL**: https://conjectures.claude.com/c/223
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:10Z
+- **Content SHA-256**: `80bd1065ad3b612adcfec5f4afda8ceafa23600e50704616a358bbe36efa0ba7`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 166807 bytes | SHA-256 `3b53825d57b8899a4e5011ebc0cbd8573dad986cc287f16f4af7d40edc21064c` | https://conjectures.claude.com/data/c/223/v2/files/3b53825d57b8899a4e5011ebc0cbd8573dad986cc287f16f4af7d40edc21064c-166807/figure.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 24961 bytes | SHA-256 `3f5c5e4e62eeea3e13355cbf4b3dc8c8e7a1f92abd6c044a022305cec9837ed0` | https://conjectures.claude.com/data/c/223/v2/files/3f5c5e4e62eeea3e13355cbf4b3dc8c8e7a1f92abd6c044a022305cec9837ed0-24961/figures/ev-genomes-chart.svg
+- `figures/ev-structure-chart.svg` | HTTP 200 | 287363 bytes | SHA-256 `6aacba4e903270678b2feb3aa09f16007678b3b3d0ac17b0cfdec6ea446bea5f` | https://conjectures.claude.com/data/c/223/v2/files/6aacba4e903270678b2feb3aa09f16007678b3b3d0ac17b0cfdec6ea446bea5f-287363/figures/ev-structure-chart.svg
+- `share.png` | HTTP 200 | 39560 bytes | SHA-256 `99aef17277282c0ddac7f7fd9720423da99222cd673bc5de19db59a6f9a35d02` | https://conjectures.claude.com/data/c/223/v2/files/99aef17277282c0ddac7f7fd9720423da99222cd673bc5de19db59a6f9a35d02-39560/share.png
+- `figures/ev-deaminases-chart.svg` | HTTP 200 | 20833 bytes | SHA-256 `d3bf4469974f7727853445b97ac0e9396276fc247c7853647302fc1fde419b4e` | https://conjectures.claude.com/data/c/223/v2/files/d3bf4469974f7727853445b97ac0e9396276fc247c7853647302fc1fde419b4e-20833/figures/ev-deaminases-chart.svg
+- `figures/ev-profiles-chart.svg` | HTTP 200 | 24097 bytes | SHA-256 `fafc337db8a2249e703ff181c2f05e00dc6578bf11f9fce78ed8364c66f99ce3` | https://conjectures.claude.com/data/c/223/v2/files/fafc337db8a2249e703ff181c2f05e00dc6578bf11f9fce78ed8364c66f99ce3-24097/figures/ev-profiles-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 When a type III CRISPR system detects a phage, it makes a nucleotide signal that activates enzymes by binding a sensor domain, often CARF. This domain is regarded as specific to bacteria and archaea. If the conjecture is correct, a candidate CARF fused to a deaminase would extend this range to oomycetes, diatoms, and some other eukaryotes. As in prokaryotes, the domain could bind a nucleotide and regulate its partner enzyme. A component of CRISPR immunity would persist even in organisms without CRISPR.
 
+### Block `sum`
+
 Several protein domains have passed from prokaryotic immune systems into eukaryotes [1][2], but the CRISPR-associated Rossmann fold (CARF) is not thought to be among them. Extensive searches of eukaryotic sequences did not detect it [3], and later work yielded only isolated candidates [4][5]. Predicted structures now point to a further candidate, the N-terminal domain of a known family of cytidine-type deaminases [6] (Fig. 1a). This candidate was described in 2011 as an uncharacterized Rossmann-fold domain in the family’s chlorophyte and stramenopile members [7]. All 45 AlphaFold models of this domain best matched a solved CARF structure, whereas none of 47 controls with similar folds did (Fig. 1b). Pooled sequences of the domain supported this resemblance indirectly, by matching one CARF-like family. Unlike the previous candidates, the domain is not an isolated case but occurs in most of the oomycete and diatom genome assemblies examined. Although neither group has detectable native CRISPR genes, both may have kept a descendant of CARF as a ligand-gated switch for the deaminase (Fig. 1a, c).
+
+### Block `fig`
 
 ![A prokaryotic CARF sensor that binds a CRISPR signal and switches on an enzyme is joined by a dashed arrow of possible descent to a CARF-like domain fused to a deaminase in oomycetes and diatoms, above bars showing that 45 of 45 models of the domain best match CARF, against 0 of 47 controls and 44 of 173 closer controls, and that the gene occurs in 188 of 191 oomycete and 76 of 85 diatom assemblies while CRISPR genes occur in 5 of 320, with one predicted structure superposed on a solved one.](figure.svg)
 
 A domain fused to oomycete and diatom deaminases may descend from the prokaryotic sensor CARF (CRISPR-associated Rossmann fold), although convergence remains possible. (a) CARF in bacteria and archaea typically binds a phage-triggered CRISPR nucleotide signal and activates an enzyme, whereas the CARF-like domain has a similar predicted fold and may bind a different ligand and regulate its deaminase, encoded by the same gene. Solid elements have been observed, and dashed elements are proposed, predicted, or not found. (b) In Foldseek searches, a solved CARF structure is the best match for all 45 AlphaFold models of the domain and for none of 47 controls (other Rossmann-like domains). Among AlphaFold DB models, a CARF ranks first for 44 of 173 closer controls (the non-CARF models most resembling the domain or known CARFs). In one example, the core of AlphaFold DB model A0A3R6WR11 (orange) is superposed on a solved structure (gray, PDB 9C68 chain A), with a TM-score (structural similarity) of 0.60 normalized by the core’s 190-residue length. (c) Most oomycete (188/191) and diatom (76/85) genome assemblies examined encode the CARF-like domain (orange). Only 5 of 320 assemblies searched contain detectable CRISPR-associated genes, which could come from bacterial contamination.
 
-### AlphaFold models of the deaminase’s N-terminal domain best match CARF in searches of solved structures.
+### Block `ev-structure`: AlphaFold models of the deaminase’s N-terminal domain best match CARF in searches of solved structures.
 
 When 45 models of the domain were compared with solved structures using the search program Foldseek, the best match for every model was a CARF (Fig. 2a, b). Such matches might merely reflect the Rossmann-like core that CARF shares with many other proteins, but a CARF was not the best match for any of 47 controls from other Rossmann-like families. This contrast recurred in a separate set, in which 20 of 24 models but none of 25 controls best matched a CARF (Fig. 2b). The resemblance included CARF’s six-stranded β-sheet, which was present in all five full-length models examined, even in the two that were predicted without a solved CARF as a template. However, the two signature motifs of CARF were largely absent, and the modeled ligand pocket differed from that of most CARFs. In particular, the pocket lacked the residues that recognize adenine in cyclic oligoadenylate, a signal of type III CRISPR systems [8]. The domain therefore resembles CARF in its predicted fold but is unlikely to bind the same signal.
 
@@ -29,7 +44,7 @@ AlphaFold models of the deaminase’s N-terminal domain best match the CRISPR-as
 - **Method** The deaminase family was chosen from 493 candidate protein chains. Each model or control was searched against the solved structures with Foldseek, and matches to its own family were excluded. TM-scores were obtained with TM-align by superposing the core of the *Aphanomyces* domain on 11 CARF crystal structures and nine other Rossmann-like structures. The domain was not found assigned to CARF in deaminase classifications [6][7] or surveys of immune domains [1][8], but an earlier assignment in one related review [2], whose full text was not examined, is not excluded.
 - **Outputs** Ranked matches for each model or control, a TM-score for each pair of structures, and the pocket residues of each model.
 
-### Sequence profiles from six eukaryotic groups, including diatoms but not oomycetes, link the domain to CARF indirectly, through one CARF-like family.
+### Block `ev-profiles`: Sequence profiles from six eukaryotic groups, including diatoms but not oomycetes, link the domain to CARF indirectly, through one CARF-like family.
 
 Because similar folds can arise independently, sequences of the N-terminal domain were also compared with known protein families, and these comparisons revealed two indirect links to CARF. The first runs through the CARF-like family DUF20172, which is not labeled as CARF in Pfam but forms part of the CRISPR RNase Csm6 and strongly matches six known CARF families. A profile built from a deep alignment of DUF20172 was the best match for a pool of 287 putatively eukaryotic sequences of the domain. The profile-comparison program HHsearch gave this match a probability of 94.8%, compared with at most 40.4% for 26 control families (Fig. 3b). DUF20172 again ranked first for six of seven eukaryotic groups analyzed separately (Fig. 3a). The second link runs through homologs of the domain that were found in metagenomes and classified as bacterial. Their profile matched the CARF of Csm6 with a probability of 87.3–90.1%, compared with at most 6.1% for 211 control families. The same profile also matched the CARF of RtcR, a protein that acts outside CRISPR. Sequence similarity thus connects the domain to CARF, but only through DUF20172 or the bacterial homologs.
 
@@ -44,7 +59,7 @@ Sequence profiles link the deaminase’s N-terminal domain to the CRISPR-associa
 - **Method** Sequences were assigned to the eukaryotic pool or the bacterial set by profile fit. The eukaryotic pool, the seven groups, and the 26 control families were aligned with MAFFT, and the bacterial set with FAMSA 2.4.1, and HH-suite 3.3.0 was used to build and compare profiles. DUF20172 emerged from an exploratory comparison and was retested on new sequences. Each of the seven groups was searched against 53,308 profiles, and the better of its matches to two DUF20172 profiles was taken. To test descent, the domain was aligned to *Enterococcus italicus* Csm6 by sequence (hhalign) and by structure (TM-align), and the positions at which the two alignments agreed were counted. This test, its 70% threshold, and three thresholds for the link between the bacterial homologs and Csm6 were specified in advance.
 - **Outputs** An HHsearch probability for each pair of profiles in each library, and the fraction of positions at which the sequence and structural alignments agreed.
 
-### Genome assemblies place the domain in most of the oomycetes and diatoms examined, although neither group has detectable CRISPR genes of its own.
+### Block `ev-genomes`: Genome assemblies place the domain in most of the oomycetes and diatoms examined, although neither group has detectable CRISPR genes of its own.
 
 Genome searches found a gene encoding both the N-terminal domain and the deaminase in at least six eukaryotic lineages, but mostly in stramenopiles. Within this lineage, the gene was present in 188 of 191 oomycete assemblies and 76 of 85 diatom assemblies (Fig. 4a). By contrast, CRISPR-associated (Cas) genes appeared in only 5 of the 320 assemblies searched for them, and all five were rich in bacterial contigs that could have supplied these genes. Because bacterial contamination could also supply a CARF-like sequence, the origin of the domain–deaminase gene was tested in three ways. First, all 264 oomycete and diatom copies had their nearest homolog in the same group as the sequenced organism, rather than in bacteria (Fig. 4b). Second, 257 of these copies lay on contigs that matched the organism in G+C content. Third, in a separate genome census, 169 of 172 oomycete copies were flanked by genes that best matched oomycete genes (Fig. 4b). Together, these tests indicate that the gene is native to oomycetes and diatoms.
 
@@ -59,7 +74,7 @@ The domain–deaminase gene, which encodes a Rossmann-fold domain fused to a dea
 - **Method** Assemblies were searched with a profile of the gene, alongside positive control genes and a reversed profile as the negative control. The census searched genomes in six reading frames and assigned the gene to a species if the match lay at a native locus, had a best segment of 60 bits or more and covered at least 250 of 433 profile columns. Cas proteins were also sought in UniProt, with 114 Pfam families, and in the further assemblies, with 22 families. Synthases of the Cas10, CD-NTase, cGAS, and OAS types were sought with 17 Pfam families and four additional profiles.
 - **Outputs** Presence of the gene in each assembly, the nearest homolog of each copy, the number of genomes with the gene in each lineage, and matches to Cas proteins and synthases.
 
-### Protein sequences show that the fused deaminase retains its catalytic residues but does not appear to replace the standard dCMP deaminase.
+### Block `ev-deaminases`: Protein sequences show that the fused deaminase retains its catalytic residues but does not appear to replace the standard dCMP deaminase.
 
 Of 12 proteins examined from the deaminase family, 10 retained the zinc-binding and proton-shuttle residues of the active site, and the other two were fragments (Fig. 5a). The N-terminal domain would therefore have an apparently intact enzyme to regulate. A role for this enzyme in pyrimidine metabolism is suggested by a related *Trypanosoma brucei* protein, which lowers dCTP and raises dTTP when overexpressed [9]. If the fused deaminase had taken over such a role from the standard dCMP deaminase, carriers of the domain–deaminase gene would tend to lack the standard enzyme. Instead, most predicted proteomes from carriers contained dCMP deaminase (47 of 64), compared with fewer than half of matched proteomes from noncarriers (111 of 288; Fig. 5b). The fused deaminase thus usually occurs alongside dCMP deaminase, a pattern that argues against such a replacement.
 
@@ -74,12 +89,14 @@ The deaminase fused to the N-terminal domain retains its catalytic residues but 
 - **Method** The 12 proteins were checked for the catalytic motifs [HC]xE and PCGxC. Homologs of dCMP deaminase and cytidine deaminase were sought in the proteomes and assemblies. The comparison of proteomes with and without the gene was specified in advance.
 - **Outputs** Catalytic motifs in each protein, and whether each proteome or assembly contains dCMP deaminase and cytidine deaminase.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a domain fused to oomycete and diatom deaminases descends from the CRISPR-associated sensor CARF…*
 
 1. **Does the domain sense broken tRNAs instead of the CRISPR signal?** A role in detecting damaged RNA could explain why organisms without CRISPR keep this sensor. The domain is unlikely to bind the CRISPR signal, and its bacterial homologs also resemble the non-CRISPR CARF of RtcR, a regulator of RNA repair. The CARF of *Salmonella* RtcR binds 5′ tRNA fragments ending in cyclic phosphate [10], and the oomycete *Phytophthora infestans* accumulates certain tRNA fragments [11] while infecting potato. Deaminase activation by such fragments might reveal a pathway that couples RNA damage to nucleotide metabolism.
 2. **Does the deaminase protect diatoms from DNA and RNA viruses by depleting dCTP and CTP?** Many viruses need their host’s nucleotides, so one enzyme that drains them could provide broad immunity. Some bacteria resist phages by deaminating dCTP [12], a DNA precursor, and in vitro the human dCTP deaminase CDADC1 also acts on CTP [13], an RNA precursor. If activated during infection, the fused cytidine-type deaminase might drain both dCTP and CTP, starving DNA and RNA viruses like those that can kill the diatom *Chaetoceros tenuissimus* [14]. Such protection could reveal a phytoplankton defense that CARF keeps idle in healthy cells.
+
+### Block `refs`
 
 1. Burroughs & Aravind 2020, Journal of Bacteriology. “Identification of Uncharacterized Components of Prokaryotic Immune Systems and Their Diverse Eukaryotic Reformulations.” Identified uncharacterized prokaryotic immune mechanisms using nucleotide and NAD+-derived signals, and traced animal immunity components to prokaryotic progenitors. [Link](https://doi.org/10.1128/jb.00365-20)
 2. Aravind et al. 2024, Annual Review of Genetics. “The Prokaryotic Roots of Eukaryotic Immune Systems.” Reviewed how prokaryotic immune domains, including second-messenger, NAD+-degrading, STAND and GTPase NTPase, and cell-death domains, were laterally transferred into eukaryotic innate immunity. [Link](https://doi.org/10.1146/annurev-genet-111523-102448)
@@ -96,14 +113,14 @@ The deaminase fused to the N-terminal domain retains its catalytic residues but 
 13. Slyvka et al. 2025, Proceedings of the National Academy of Sciences. “Activity and structure of human (d)CTP deaminase CDADC1.” Human CDADC1 deaminated both dCTP and CTP in vitro, with a roughly twofold preference for dCTP. [Link](https://doi.org/10.1073/pnas.2424245122)
 14. Hongo and Tomaru 2025, Virus Research. “Transcriptomic insights into host transcriptional manipulation by ssDNA and ssRNA viruses in the marine planktonic diatom Chaetoceros tenuissimus.” The diatom *Chaetoceros tenuissimus* showed virus-specific transcriptional responses after inoculation with either a single-stranded DNA virus or a single-stranded RNA virus, both capable of killing it in vitro. [Link](https://doi.org/10.1016/j.virusres.2025.199605)
 
-### GenBank genome records
+### Block `dat1`: GenBank genome records
 
 Protist and algal genome assemblies and a bacterial homolog searched for the gene and Cas genes
 
 - [NC_013050.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_013050.1)
 - [TVR00901.1](https://www.ncbi.nlm.nih.gov/protein/TVR00901.1)
 
-### UniProt carrier proteins
+### Block `dat2`: UniProt carrier proteins
 
 Deaminase family members of *Aphanomyces*, *Albugo*, *Phaeodactylum*, *Micromonas*, and others
 
@@ -118,14 +135,14 @@ Deaminase family members of *Aphanomyces*, *Albugo*, *Phaeodactylum*, *Micromona
 - [C1EFE8](https://www.uniprot.org/uniprotkb/C1EFE8)
 - [C1N795](https://www.uniprot.org/uniprotkb/C1N795)
 
-### AlphaFold DB models
+### Block `dat3`: AlphaFold DB models
 
 Predicted structures of carrier proteins used in fold comparisons
 
 - [A0A3R6WR11](https://www.uniprot.org/uniprotkb/A0A3R6WR11)
 - [F0WBH1](https://www.uniprot.org/uniprotkb/F0WBH1)
 
-### Protein Data Bank
+### Block `dat4`: Protein Data Bank
 
 Solved CARF and look-alike structures used as references
 
@@ -139,13 +156,13 @@ Solved CARF and look-alike structures used as references
 - [6R7B](https://www.rcsb.org/structure/6R7B)
 - [5L95](https://www.rcsb.org/structure/5L95)
 
-### Pfam families
+### Block `dat5`: Pfam families
 
 The deaminase family and the CARF-like family DUF20172
 
 - [PF14421](https://www.ebi.ac.uk/interpro/entry/pfam/PF14421/)
 - [PF45653](https://www.ebi.ac.uk/interpro/entry/pfam/PF45653/)
 
-### EukProt protein sets
+### Block `dat6`: EukProt protein sets
 
 Eukaryotic protein sets searched for dCMP and cytidine deaminases

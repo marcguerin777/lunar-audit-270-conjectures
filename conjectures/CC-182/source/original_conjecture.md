@@ -1,20 +1,33 @@
-# CC-182: A freshwater giant virus may use two genetic codes with mutually exclusive stop codons
+# Original Conjecture CC-182 — A freshwater giant virus may use two genetic codes with mutually exclusive stop codons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/182
-- Catalog version: 1 (2026-12-17T16:20:48Z)
-- Official content_sha256: 4e57de7ea8a9da09fe9ca22181e101db667a3d18be225e9e2c22f6f7956daade
+- **Official URL**: https://conjectures.claude.com/c/182
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:48Z
+- **Content SHA-256**: `4e57de7ea8a9da09fe9ca22181e101db667a3d18be225e9e2c22f6f7956daade`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 48371 bytes | SHA-256 `5a4982516efb87bd69fb294b4c07000dbb3089a38ee070bbfba4491aebb37257` | https://conjectures.claude.com/data/c/182/v1/files/5a4982516efb87bd69fb294b4c07000dbb3089a38ee070bbfba4491aebb37257-48371/share.png
+- `figure.svg` | HTTP 200 | 39283 bytes | SHA-256 `614d2533afd2a8b3a8f3ad63f024c38240a078dad30b2d774e9922b7878e3cf7` | https://conjectures.claude.com/data/c/182/v1/files/614d2533afd2a8b3a8f3ad63f024c38240a078dad30b2d774e9922b7878e3cf7-39283/figure.svg
+- `figures/ev-split-chart.svg` | HTTP 200 | 17024 bytes | SHA-256 `83bedffd1edbab0c95061f0eee0859e371242ba6cb04ca9171e97a767a7090cd` | https://conjectures.claude.com/data/c/182/v1/files/83bedffd1edbab0c95061f0eee0859e371242ba6cb04ca9171e97a767a7090cd-17024/figures/ev-split-chart.svg
+- `figures/ev-promoters-chart.svg` | HTTP 200 | 19987 bytes | SHA-256 `c935ae0aa19409fe9d9a004f888c802522ac0019ea151982e3e9f3a9d407d47f` | https://conjectures.claude.com/data/c/182/v1/files/c935ae0aa19409fe9d9a004f888c802522ac0019ea151982e3e9f3a9d407d47f-19987/figures/ev-promoters-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some eukaryotes, including many ciliates, use variant genetic codes, but each nuclear genome is thought to follow a single code, even where stop codons also encode amino acids. If the conjecture is correct, the genome of one giant virus would instead combine two codes, so that each of two stop codons ends one set of genes but encodes an amino acid in the other. To express both kinds of gene, the virus would begin an infection with a ciliate host’s code and then switch to its own. The genetic code could thus change inside a living eukaryotic cell.
 
+### Block `sum`
+
 Among giant viruses, Mimivirus reads through a stop codon in one gene [1], and some others appear to use a ciliate code genome-wide [2][3]. One of the latter has been named a candidate for alternative codes during infection [2]. Certain phages even use two codes, possibly to regulate late genes [4], but those codes share stop codons [5]. One lake metagenome assembly now reveals two interleaved sets of giant-virus genes whose stop codons are mutually exclusive (Fig. 1a), and raw reads from other samples support physical linkage between the sets. The 244 genes of one set end at UGA but contain frequent in-frame UAA, which appears to encode glutamine, as in many ciliates. The 292 genes of the other set end at UAA (or, in 24 cases, at an assembly gap or scaffold end) but usually contain in-frame UGA, which probably encodes tryptophan. Most replication genes belong to the first set, whereas capsid and packaging genes, which are needed later, belong to the second. A single virus may therefore use two genetic codes, switching from that of a ciliate host to its own during infection (Fig. 1a).
+
+### Block `fig`
 
 ![Beside a ciliate with one genetic code, a giant virus interleaves 244 UGA-ending and 292 UAA-ending genes, each set proposed to read the other's stop codon as an amino acid as an infected cell switches from the host's code to the virus's own, and bars show coding potential mostly ceasing at a different codon in each set and raw reads spanning most junctions between the sets but no artificial ones.](figure.svg)
 
 A freshwater giant virus may switch between two genetic codes with mutually exclusive stop codons (octagons). (a) Two viral gene sets interleave in one lake metagenome assembly (positions illustrative). Set 1 genes end at UGA and apparently encode glutamine (Gln) with UAA, as many ciliate genes do. Set 2 genes end at UAA and usually contain UGA, which probably encodes tryptophan (Trp). Dashes mark proposed features, including the ciliate host and expression timing (replication early, capsids late). (b) Coding potential, or resemblance to protein-coding sequence, should cease at true stops. After UAA-rich stretches (set 1), it continues through 80% of UAA codons (47% at a lower score threshold) and 24% of UGA codons. After UAA-free stretches (set 2), the respective values are 21% and 85%. (c) Raw reads from other samples span 89 of 120 junctions where genes of different sets adjoin, but none of 275 artificial junctions made as a negative control.
 
-### One metagenome assembly from a German lake contains two interleaved sets of giant-virus genes, each ending at a stop codon that occurs inside genes of the other.
+### Block `ev-split`: One metagenome assembly from a German lake contains two interleaved sets of giant-virus genes, each ending at a stop codon that occurs inside genes of the other.
 
 Across 77 scaffolds, 244 genes end at their first UGA even though about every tenth codon is UAA. Conversely, 292 genes end at their first UAA (or, in 24 cases, at an assembly gap or scaffold end) even though most contain in-frame UGA (Fig. 2). Another 49 reading frames remain unclassified. Because sorting genes by their stop codons could itself create two sets, genes on 14 long scaffolds were also predicted with stop codons ignored. These predictions again split into two classes, one UAA-rich and one UAA-free: of 972 internal 100-codon windows, 174 contained three or more in-frame UAA codons, 796 had none, and only 2 fell between. Moreover, coding potential, which should cease at a true stop, pointed to a different stop codon in each class (Fig. 1b). After a UAA-rich stretch, coding potential continued through most UAA codons (80%) but few UGA codons (24%). After a UAA-free stretch, it instead continued through most UGA codons (85%) but few UAA codons (21%; Fig. 2). The data also argue against three other artifacts. Contaminating contigs can mimic codon reassignment [6], but the two sets are intermixed as if at random within the long scaffolds. Reading frames can be misassigned, but the assigned frame outscored the other five in all 191 ORFs tested on these scaffolds. Finally, pseudogene decay would have left 70–170 UGA codons in the Pfam domains of UAA-rich genes, but these domains lack UGA. The mutually exclusive stop codons are thus not artifacts of misassigned frames or decay.
 
@@ -29,7 +42,7 @@ Two interleaved giant-virus gene sets appear to use opposite stop codons. Illust
 - **Method** The 14 long scaffolds and 40 further scaffolds were selected for features of UAA-ending genes, and four more passed the preset screen but were dropped after inspection. Another 23 were selected by coverage, measured as the share of their 31-mers present in three public sequencing runs. Genes were counted from a map of reading frames bounded by two UAA or two UGA codons. Separately, custom programs predicted genes while giving stop codons a score of zero. The 60-codon stretch before a stop codon counted as UAA-rich if it included at least three UAA. Pfam domains were detected with pyhmmer at gathering thresholds, and alternation of the sets was compared with that of shuffled gene labels. The tests of coding potential were preset, whereas the final score threshold, scaffold selection and window count were exploratory.
 - **Outputs** Terminal codon of each gene, number of in-frame UAA codons per 100-codon window, and continuation of coding potential through each stop codon.
 
-### Public sequencing reads from other samples reproduce in-frame stop codons of both gene sets and support physical linkage between the sets.
+### Block `ev-reads`: Public sequencing reads from other samples reproduce in-frame stop codons of both gene sets and support physical linkage between the sets.
 
 Because a single assembly can contain errors, its sequence and gene order were checked in other samples. A search with 31-nucleotide sequences from the long scaffolds found exact matches to both gene sets in 16 public metagenome or metatranscriptome libraries. In 12 of these libraries, the matches included in-frame stop codons of both sets, showing that these codons did not arise from errors in one assembly. However, such matches could come from two genomes that merely occur together. Physical linkage was therefore tested at junctions where a UGA-ending gene adjoins a UAA-ending gene without an assembly gap. A separate gene prediction identified 120 such junctions, and raw reads of closely matching strains spanned 89 of them (Fig. 1c). These reads came from nine lakes or sampling dates and represented about 200 distinct DNA fragments. Junctions between the sets were spanned 80% as often as those within a set (95% interval 64–100%), whereas artificial junctions made as a negative control were never spanned. In the same strains, the two sets also had largely matching read depths, as expected if they share a genome.
 
@@ -40,7 +53,7 @@ Because a single assembly can contain errors, its sequence and gene order were c
 - **Method** Logan contigs assembled from 37.2 million public runs were searched with 31-mers sampled from the 14 long scaffolds, and a run counted as matching if it contained at least five 31-mers of each gene set. Separately, raw reads of 14 runs with closely matching strains, two of them from the source lake, were used to compare the read depths of the sets. Read pairs from these runs were counted across junctions between sets, junctions within a set, and 275 artificial junctions. Editing was assessed at UAA sites in the Muskegon Lake RNA and, in a separate test, in all six RNA libraries.
 - **Outputs** Libraries containing each gene set and its in-frame stop codons, junctions spanned by read pairs, and read depth per set.
 
-### Protein alignments suggest that the two gene sets follow different genetic codes, one of which is the code of many ciliates.
+### Block `ev-codons`: Protein alignments suggest that the two gene sets follow different genetic codes, one of which is the code of many ciliates.
 
 The meaning of each in-frame stop codon was inferred from the aligned residues of homologous proteins. The UGA-ending genes appear to follow the UAA/UAG-glutamine code of many ciliates [8], as their UAA codons fit glutamine best (613 sites in Pfam domains) and UAG was indistinguishable from UAA (48 sites). The UAA-ending genes, by contrast, appear to follow another code. Their UAG codons fit leucine (67 sites), and the only tRNA genes found encode a leucine-like tRNA that would read this codon. In the same set, UGA probably encodes tryptophan (Fig. 1a). It occupied a strongly conserved tryptophan position at 4 of 19 Pfam sites, about as often as the standard tryptophan codon, UGG (5 of 17). Among paralogs, UGA likewise aligned with tryptophan at 76 of 437 sites, compared with 0.5 expected by chance. The two sets also differed in their closest homologs, which can point to a virus’s host [9]. Among genes with a database match, the closest homolog came from a ciliate for about 15 of 79 UGA-ending genes, compared with 4 of 77 UAA-ending genes. This excess (*P* = 0.013, or 0.04–0.06 when counted by gene family) suggests a ciliate host, which could translate the UGA-ending genes before a switch to a viral code.
 
@@ -51,7 +64,7 @@ The meaning of each in-frame stop codon was inferred from the aligned residues o
 - **Method** Stop codons were masked, Pfam domains were matched at gathering thresholds, and the log-likelihood fit of each amino acid was computed at the masked sites. Masked CAA (glutamine) and UUA (leucine) codons served as controls. Closest homologs were identified by Smith-Waterman alignment (at least 70 bits), and the ciliate matches that passed a stricter assessment were compared between sets by Fisher’s exact test. Scaffolds were searched for tRNA genes with a custom program and pyinfernal 0.1.1. In a preset test, the candidate ciliate, represented by a mitochondrial genome in the assembly, was sought in public libraries rich in the virus.
 - **Outputs** Amino acid fit for each stop codon in each gene set, tRNA genes and their anticodons, and the taxon of each gene’s closest homolog.
 
-### Gene annotations and upstream motifs fit a code switch during infection, with most replication genes in the UGA-ending set and four virion genes in the UAA-ending set.
+### Block `ev-promoters`: Gene annotations and upstream motifs fit a code switch during infection, with most replication genes in the UGA-ending set and four virion genes in the UAA-ending set.
 
 Of 20 genes for replication, repair, and nucleotide metabolism, 18 end at UGA, whereas the genes for the capsid, packaging ATPase, and two virion proteases end at UAA (Fig. 3a). This division is expected if the virus switches from its host’s code to its own before making virions, as envisioned for some phages [4][10][11]. The UGA-ending genes would then be expressed first, and upstream motifs fit this order. On the 14 long scaffolds, a motif (TATTT) from the promoter of a late African swine fever virus gene [12] precedes 60 of 101 UAA-ending genes examined but only 12 of 61 UGA-ending genes (*P* = 7 × 10⁻⁷; Fig. 3b). Conversely, a candidate early motif of *Aureococcus anophagefferens* virus (AAAAATGA) [13] precedes 22 of 61 UGA-ending genes but only 3 of 101 UAA-ending genes (uncorrected *P* = 2 × 10⁻⁸; Fig. 3b). Both contrasts recurred on 40 further scaffolds. Four groups of contigs from other giant viruses also mix UAA-free genes with genes that, like the UGA-ending set, are UAA-rich. In three of these groups, the UAA-rich genes are preferentially preceded by a related early motif, the core of a Mimivirus promoter (AAAATTG) [14][15]. Overall, gene functions and motifs are consistent with early expression of the UGA-ending genes.
 
@@ -66,12 +79,14 @@ Gene functions and upstream motifs fit a genetic code switch during giant-virus 
 - **Method** The four virion genes were identified by similarity to proteins of African swine fever virus, which was also used for a post hoc comparison of timing in six genes [17][18]. AAAAATGA was found by an exploratory k-mer search of the 14 long scaffolds. It was counted 20–100 nucleotides and TATTT 5–40 nucleotides upstream of start codons, and the two sets were compared by Fisher’s exact test. In the four other groups, a custom program predicted UAA-rich genes (at least 100 codons, four UAA and 3% UAA) and UAA-free genes (at least 150 codons). The AAAATTG core was learned in one group and counted in another, within 120 nucleotides of the start codon, with one-sided *P* values from 10,000 within-contig label shuffles. The test of the full Mimivirus motif (AAAATTGA) and the replication test for TATTT (on 23 scaffolds selected by coverage plus four unrelated ones) were preset.
 - **Outputs** Functional classes and upstream motif counts for each gene set, and an odds ratio and *P* value for each of the other contig groups.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a giant virus switches from its ciliate host’s genetic code to its own…*
 
 1. **Does the viral code first take hold in a zone around the virus’s replication factory?** Cells normally separate different genetic codes with membranes, as in mitochondria, but a virus might run two codes in one cytosol. An artificial membraneless organelle in eukaryotic cells reassigned a stop codon only in selected mRNAs [19], and Mimivirus in amoebae forms a translation zone around its factory [20]. If the lake virus concentrates suitable tRNAs and release factors in such a zone, UAA and UGA could swap roles locally. An answer could show whether the virus makes capsids without truncating host and replication proteins.
 2. **Does the code switch make the host destroy its own mRNAs as defective?** Viruses compete with their hosts for ribosomes, and redefining one codon could eliminate rival mRNAs. Vaccinia virus hastens mRNA turnover with a decapping enzyme [21], and the lake virus might achieve the same through nonsense-mediated decay, which destroys misspliced mRNAs with premature stops [22] in the ciliate *Paramecium*. A cell-wide switch would turn UAA glutamine codons into such stops, exposing spliced host mRNAs to decay but sparing late viral ones. The answer might reveal whether host quality control helps move infection from replication to virion assembly.
+
+### Block `refs`
 
 1. Jeudy et al. 2012, PLoS Genetics. “Translation in Giant Viruses: A Unique Mixture of Bacterial and Eukaryotic Termination Schemes.” The Mimivirus release factor gene needed a UGA readthrough and a frameshift. [Link](https://doi.org/10.1371/journal.pgen.1003122)
 2. Vasquez et al. 2026, Nature Microbiology. “Genomic catalogue of giant viruses reveals expanded diversity and functional potential.” Of 8,508 giant-virus genomes, 1,342 (16%) were annotated better by a code-aware gene caller, one code per genome; one Imitervirales genome fits the ciliate code. [Link](https://doi.org/10.1038/s41564-026-02435-y)
@@ -96,7 +111,7 @@ Gene functions and upstream motifs fit a genetic code switch during giant-virus 
 21. Parrish et al. 2007, Proceedings of the National Academy of Sciences. “Vaccinia virus D10 protein has mRNA decapping activity, providing a mechanism for control of host and viral gene expression.” Purified vaccinia virus D10 protein removed RNA caps, and faster mRNA turnover was proposed to help eliminate competing host mRNAs and allow stage-specific viral protein synthesis. [Link](https://doi.org/10.1073/pnas.0611685104)
 22. Bondarenko and Gelfand 2016, PLoS ONE. “Evolution of the Exon-Intron Structure in Ciliate Genomes.” In five ciliate genera, introns with lengths divisible by three often contained in-frame stops, which in *Paramecium* were known to trigger nonsense-mediated decay of misspliced mRNAs. [Link](https://doi.org/10.1371/journal.pone.0161476)
 
-### Lake metagenome assembly
+### Block `dat1`: Lake metagenome assembly
 
 Public assembly of a northeastern German lake-water metagenome containing the giant-virus records
 
@@ -104,14 +119,14 @@ Public assembly of a northeastern German lake-water metagenome containing the gi
 - [SAMEA9560614](https://www.ncbi.nlm.nih.gov/biosample/SAMEA9560614)
 - [PRJEB47226](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB47226)
 
-### Lake Erie metagenome runs
+### Block `dat2`: Lake Erie metagenome runs
 
 Lake Erie DNA runs, one containing a contig spanning a junction between the gene sets
 
 - [SRR31534994](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31534994)
 - [SRR35818773](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35818773)
 
-### Other runs
+### Block `dat3`: Other runs
 
 Public lake DNA and RNA runs containing sequence of both gene sets
 
@@ -136,7 +151,7 @@ Public lake DNA and RNA runs containing sequence of both gene sets
 - [ERR13340291](https://www.ebi.ac.uk/ena/browser/view/ERR13340291)
 - [ERR13340669](https://www.ebi.ac.uk/ena/browser/view/ERR13340669)
 
-### Nested-code contig groups
+### Block `dat4`: Nested-code contig groups
 
 IMG/VR giant-virus contigs from lake and bay samples with nested stop-codon codes, and a single-code control (IMGVR_UViG_3300021341_000030)
 
@@ -148,13 +163,13 @@ IMG/VR giant-virus contigs from lake and bay samples with nested stop-codon code
 - [3300040815](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300040815)
 - [3300023184](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300023184)
 
-### Rfam tRNA models
+### Block `dat5`: Rfam tRNA models
 
 Covariance models used to search the records for tRNA genes
 
 - [RF00005](https://rfam.org/family/RF00005)
 - [RF01852](https://rfam.org/family/RF01852)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

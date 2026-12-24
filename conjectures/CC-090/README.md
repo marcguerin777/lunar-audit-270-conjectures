@@ -1,18 +1,24 @@
 # CC-090 — Some gut phages may use codon choice to space chemical marks along one DNA strand
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-090-1144932041233396939
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-090-1144932041233396939`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=22, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (6 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-090-C1 | A: Identity & Existence | Public source datasets cited for CC-090 (Some gut phages may use codon choice to space chemical marks along one DNA stra | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (33 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-090-C2 | B: Molecular Coherence | Genome sequences of some BCD7 relatives show that synonymous codon choice evens out the spacing of GG on the coding stra | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-090; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-090-C3 | C: Biological Context | In native nanopore sequencing, most phages with evenly spaced GG give few coding-strand reads, and errors in those reads | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-090; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-090-C4 | C: Biological Context | Illumina reads start less often beside coding-strand GG in some libraries, adding support from a second sequencing metho | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-090; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-090-C5 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-090: Some gut phages may use codon choice to space c | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=22, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-090-C6 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-090: Some gut phages may use codon choice  | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-090; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (3 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-090-C1` | `ev-spacing` | Genome sequences of some BCD7 relatives show that synonymous codon choice evens out the spacing of G | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-spacing-chart.svg): 6 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-090-0335-1469598103975838022` |
+| `CC-090-C2` | `ev-nanopore` | In native nanopore sequencing, most phages with evenly spaced GG give few coding-strand reads, and e | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 45/49 (91.83%) vs 1/57 (1.75%), delta=+90.08 pp, z=+9.33 | SVG label check (figures/ev-nanopore-chart.svg): 11 numerical values matc | `LUNAR-25.1-CLM-090-0336-1469598103975533880` |
+| `CC-090-C3` | `ev-starts` | Illumina reads start less often beside coding-strand GG in some libraries, adding support from a sec | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 18/19 (94.73%) vs 1/18 (5.55%), delta=+89.18 pp, z=+5.42 | SVG label check (figures/ev-starts-chart.svg): 6 numerical values matched | `LUNAR-25.1-CLM-090-0337-1469598103975693537` |

@@ -1,20 +1,35 @@
-# CC-276: A third variable nucleotide may let some VIPR guide RNAs pair with DNA without gaps
+# Original Conjecture CC-276 — A third variable nucleotide may let some VIPR guide RNAs pair with DNA without gaps
 
-- Official URL: https://conjectures.claude.com/genome-gazing/276
-- Catalog version: 1 (2026-12-17T16:21:46Z)
-- Official content_sha256: 6f17c0be7eafa1c2073a3dca94ea8e94bbe556148d8ab900b811996c76d8d533
+- **Official URL**: https://conjectures.claude.com/c/276
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:46Z
+- **Content SHA-256**: `6f17c0be7eafa1c2073a3dca94ea8e94bbe556148d8ab900b811996c76d8d533`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 39036 bytes | SHA-256 `37b2e28163a84d2755f1bcc93d7cd14fdc49d6f2b29c222b84cd02ca33d97587` | https://conjectures.claude.com/data/c/276/v1/files/37b2e28163a84d2755f1bcc93d7cd14fdc49d6f2b29c222b84cd02ca33d97587-39036/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 21293 bytes | SHA-256 `3c3218ef1695d696231376601385536651181d813afa6403565dab4d679beb55` | https://conjectures.claude.com/data/c/276/v1/files/3c3218ef1695d696231376601385536651181d813afa6403565dab4d679beb55-21293/figures/ev-census-chart.svg
+- `figures/ev-local-chart.svg` | HTTP 200 | 21493 bytes | SHA-256 `42c6d9b2e4a0004918feec58e396a5778f97a9b8610c7ed76f1aae6f7f268aaf` | https://conjectures.claude.com/data/c/276/v1/files/42c6d9b2e4a0004918feec58e396a5778f97a9b8610c7ed76f1aae6f7f268aaf-21493/figures/ev-local-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 17191 bytes | SHA-256 `83e1591432aab3f79f5a2f3de3b4437ad6d01362cdade11bb0b7dc6dd1c78ac2` | https://conjectures.claude.com/data/c/276/v1/files/83e1591432aab3f79f5a2f3de3b4437ad6d01362cdade11bb0b7dc6dd1c78ac2-17191/figures/ev-reads-chart.svg
+- `figure.svg` | HTTP 200 | 33333 bytes | SHA-256 `9f60dcaadc9df2352fee23aaeb1bdaed8a77d2c553e0d1dce687e9ea5510b0ed` | https://conjectures.claude.com/data/c/276/v1/files/9f60dcaadc9df2352fee23aaeb1bdaed8a77d2c553e0d1dce687e9ea5510b0ed-33333/figure.svg
+- `figures/ev-phage-chart.svg` | HTTP 200 | 16402 bytes | SHA-256 `d81667cb34b8072593e1d9a9a7862af337389d745a3b0a6ba529f5d63890da1c` | https://conjectures.claude.com/data/c/276/v1/files/d81667cb34b8072593e1d9a9a7862af337389d745a3b0a6ba529f5d63890da1c-16402/figures/ev-phage-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 CRISPR proteins such as Cas9 find their targets with a guide RNA that matches a continuous stretch of DNA. VIPR systems, proposed ancestors of CRISPR, use a protein distantly related to Cas5, Cas6, and Cas7, but their guide RNAs follow a different code and skip every third DNA base. If the conjecture is correct, some divergent VIPR guides would instead pair with every base, and VIPR would have a second, gap-free code for recognizing DNA. Such a code could represent an evolutionary step toward CRISPR.
 
+### Block `sum`
+
 Ordinary VIPR guides consist of repeated units, each with three fixed nucleotides that bind the Vipr protein and two variable nucleotides that pair with DNA [1][2][3]. Metagenome assemblies, however, contain divergent guides whose units have a third variable nucleotide, forming triplets that could in principle specify every target base (Fig. 1a). In a search with settings chosen from several alternatives, the joined triplets gave 14 gap-free matches to DNA from the same samples, compared with a mean of 3.4 when the order of the triplets was shuffled (Fig. 1b). Such triplets also occur in predicted guides at remotely related phage loci and, treated as codons, sometimes match the protein of a neighboring gene. These matches were found without using the nucleotide at the third codon position, yet this nucleotide predicted the correct amino acid at 39 of 47 codons, compared with 27.1 expected by chance. Some divergent VIPR guides may thus store the base that ordinary guides skip and, like Cas9 guides, pair with DNA without gaps (Fig. 1a).
+
+### Block `fig`
 
 ![An ordinary VIPR guide leaves every third DNA base unpaired, whereas a divergent guide with a third variable nucleotide may pair with every base as a Cas9 guide does, above bars showing 14 gap-free matches against 3.9 and 3.4 for shuffled controls and 39 of 47 codons predicted against 27.1 by chance.](figure.svg)
 
 Some VIPR guide RNAs may pair with DNA without gaps, like Cas9 guides, although binding is untested. (a) Ordinary guides carry two variable nucleotides (N) per repeat unit and skip every third DNA base, whereas divergent guides carry a third N that may pair with that base. Dashes mark proposed interactions. Y is C or U, and H is A, C, or U. (b) In an exploratory metagenome search, 78 divergent guides gave 14 gap-free matches to same-sample DNA, compared with means of 3.9 with the third N shuffled among units and 3.4 with unit order shuffled. Gap-free matching was not general in a separate viral survey. (c) Variable triplets of predicted phage guides were read as codons and matched to a neighboring gene’s protein using only the first two codon positions. The guide nucleotide at the third position, which may predict the third codon base (dashed arrow), then predicted the correct amino acid at 39 of 47 codons, compared with 27.1 expected by chance.
 
-### Metagenome assemblies contain divergent VIPR guides that, in an exploratory search, matched uninterrupted DNA from the same samples more often than shuffled guides did.
+### Block `ev-local`: Metagenome assemblies contain divergent VIPR guides that, in an exploratory search, matched uninterrupted DNA from the same samples more often than shuffled guides did.
 
 Divergent guides were found at 18 Vipr loci, of which eight lie among archaeal genes and one among bacterial genes, with nine unassigned. These guides repeat the unit AHNNN instead of the ordinary GGYNN [2], and their third variable nucleotide (N) is inferred to face the DNA base that ordinary guides skip (Fig. 1a). If this nucleotide stores that base, a guide’s variable nucleotides, joined end to end, should match uninterrupted DNA. Applied to 78 guides, this gap-free rule gave 14 matches, compared with a mean of 3.4 (maximum 7) when the units were shuffled (Fig. 2). The matches came from eight loci, and the best site matched its guide at 45 of 50 nucleotides. By contrast, the ordinary skipping rule, which ignores the third nucleotide, gave only 4 matches (compared with a mean of 2.0 after shuffling), partly because it scores fewer nucleotides. If the third nucleotide were unrelated to the target, permuting it among units would barely change the number of gap-free matches. Instead, this number fell from 14 to a mean of 3.9 (Fig. 2). Permuting the first or second nucleotide lowered it similarly (to 5.2 and 4.9), so in these matches the third nucleotide contributes as much as the other two.
 
@@ -29,7 +44,7 @@ In an exploratory metagenome search, 78 divergent VIPR guides, which repeat the 
 - **Method** A custom program searched both DNA strands with 78 of the 79 guides under 16 matching rules, three scores, and cutoffs of 34–44 bits, and the choice among these was exploratory. The 14 matches were counted at 38 bits with a score that accounts for local base composition, without excluding short contigs or related copies. Controls were 20 shuffles of unit order and permutation of each variable position. To correct for the number of rules, the real and shuffled sets were each ranked by their best rule. Matches were checked for guide copies, guide flanks, and tandem repeats. The 101-sample and 88-guide tests were specified in advance and used a different program with three shuffles.
 - **Outputs** Matching guide segments per rule and cutoff for real, shuffled, and permuted guides, and matched nucleotides and contig length per site.
 
-### Raw sequencing reads from half of the same metagenomes recover some of these gap-free matches without assembly, adding weak support.
+### Block `ev-reads`: Raw sequencing reads from half of the same metagenomes recover some of these gap-free matches without assembly, adding weak support.
 
 Because errors in assembly could create false matches, the gap-free rule was also applied to the raw reads of 9 of the 18 metagenome datasets. The 41 divergent guides from these datasets gave 5 matches, compared with a mean of 0.8 (maximum 3) when their units were shuffled (Fig. 3a). The matches came from four guides, each at a different locus, and all lay at sites already seen in the assemblies (Fig. 3b). The sites found in the reads, which include the best site from the assemblies, are therefore not artifacts of assembly.
 
@@ -44,7 +59,7 @@ Raw metagenome reads weakly support gap-free matching, which skips no DNA base, 
 - **Method** In a blind search, a custom program applied the gap-free rule and the control rules to the reads, with 10 shuffles of unit order. The score cutoff and the comparison with control rules were specified in advance. The final criteria for seeding a match were fixed later, but before real and shuffled guides were compared. The comparison of each control rule with its own shuffles was exploratory.
 - **Outputs** Matches per rule for real and shuffled guides, and the numbers of guides and loci with a match.
 
-### Phage sequences extend the evidence to remotely related loci, where the guide nucleotide at the third codon position predicts the amino acids encoded by a neighboring gene better than chance.
+### Block `ev-phage`: Phage sequences extend the evidence to remotely related loci, where the guide nucleotide at the third codon position predicts the amino acids encoded by a neighboring gene better than chance.
 
 Predicted guides with a variable triplet in each unit also occur in phages, beside genes for remote relatives of Vipr. These relatives belong to the RAMP superfamily, which includes Cas5, Cas6, and Cas7 [4] and forms the scaffold of class 1 CRISPR effectors [5][6]. Treated as codons, the triplets of some of these guides match the protein encoded by a neighboring gene. Ten such matches were selected using only the first two positions of each codon, so that the guide nucleotide at the third position could be tested separately (Fig. 1c). If this nucleotide stores the base that ordinary guides skip, the full triplet should specify the same amino acid as the gene. Indeed, the amino acids agreed at 39 of 47 codons (Fig. 4), compared with 27.1 expected by chance. This excess supports storage of the skipped base but does not show that the stored information is read, so a second test examined whether phage genomes avoid sites that match their own guides. In 1,005 phage genomes, close matches to the guides’ first four triplets were depleted on the sense strand of genes (597 sites, compared with 715 expected). By contrast, otherwise matching sites with a different third nucleotide in two or more triplets were not depleted, suggesting that this nucleotide is read as well as stored.
 
@@ -59,7 +74,7 @@ At phage loci encoding remote Vipr relatives, triplets (three variable nucleotid
 - **Method** In the codon test, the joined triplets of guides from loci outside the initial discovery set were matched, in all six reading frames, to the protein of a neighboring gene with a score that uses only the first two positions of each codon. The guide nucleotide at the third codon position was then compared with the gene’s codon, at codons whose third base decides the amino acid. This nucleotide is the third variable one when each triplet lines up with a codon. In the depletion test, a site had to match the first two nucleotides in each of a guide’s first four triplets, and it counted as a close match if it also matched at least three of the four third nucleotides. Expected numbers of sites came from guides of other lineages with equal G+C content. The codon test, the criteria of the depletion test in IMG/VR v4.1 (including a required positive control), and the two negative tests of pairing were specified in advance.
 - **Outputs** Observed and expected numbers of correctly predicted codons, close matches, and mismatched sites.
 
-### A survey of viral genomes shows that gap-free matching is not general, because, among Vipr lineages with three variable nucleotides per unit, nearly all of the few that could be assigned a rule still match DNA with gaps.
+### Block `ev-census`: A survey of viral genomes shows that gap-free matching is not general, because, among Vipr lineages with three variable nucleotides per unit, nearly all of the few that could be assigned a rule still match DNA with gaps.
 
 To extend the search beyond the original metagenomes, 19,141 Vipr loci were surveyed in the viral genome database IMG/VR v4.1. These loci contained 4,850 guides with three or four consecutive variable nucleotides per unit, a type of repeat that has been reported before [1]. As a group, these guides gave more gap-free matches than shuffled guides did (162 compared with a mean of 78.5; Fig. 5b). This excess was stronger at a stricter score cutoff (16 matches compared with 0.5). A separate, smaller search used 807 guides beside Vipr genes chosen by protein length alone. This search gave a clear excess only under the known rule of skipping every third base [1], with 19 matches compared with 2.0. About a third of these guides (254) met the survey’s criterion of three or four consecutive variable nucleotides, and all 19 matches came from the other 553 (against 1.7). Gap-free matches were too few to compare the two groups: 8 (compared with 6.3) in all, with 1 (compared with 2.0) from the 254 guides and 7 (compared with 4.3) from the 314 others that had three consecutive unfixed positions to search. The surveyed guides with three variable nucleotides also gave a clear excess under this skipping rule (187 matches over its two registers, which ignore the first or the third variable nucleotide, compared with 36.5 after shuffling; Fig. 5b). When lineages (Vipr proteins grouped at 50% identity) were examined individually, only about 23 of the 296 with at least three such guides gave enough matches to be assigned a rule, and all but one of these followed the skipping rule (Fig. 5a). In matches that ignored the third nucleotide, it agreed with the skipped base in about 30% of units, little more than the 25–27% expected by chance. A third variable nucleotide therefore does not in itself mean that a guide stores the skipped base or matches DNA without gaps.
 
@@ -74,12 +89,14 @@ Nearly all viral Vipr lineages (proteins grouped at 50% identity) that were assi
 - **Method** A custom program searched with the 4,850 guides under the gap-free rule, the skipping rule in both registers, and four other rules, with two shuffles of unit order. A lineage was assigned a rule when at least three dissimilar guides outscored its best shuffle, at cutoffs of 36 bits within a guide’s sample and 46 bits elsewhere. The 187 matches were counted at 48 bits. The search with the 807 guides (44 bits) and the archaeal and thermal test used a different program with three shuffles. The 807 guides were split afterward by the survey’s criterion, and 568 of them had three consecutive unfixed positions that could be searched without gaps. The fivefold criterion and the archaeal and thermal test were specified in advance, whereas the stricter cutoff (52 bits) was exploratory.
 - **Outputs** Matches per rule, lineage and cutoff for real and shuffled guides.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some VIPR guide RNAs pair with normally skipped DNA bases, leaving no gaps…*
 
 1. **Do gap-free guides let phages tell a rival’s gene from their own by synonymous codons?** A virus attacking a close relative must spare itself, even when both encode the same proteins. Related archaeal viruses can carry CRISPR spacers against each other [7], and phage T4 encodes a nuclease that preferentially cuts a relative’s version [8] of the neighboring gene. Triplets in some predicted phage VIPR guides resemble a neighboring gene’s codons, and gap-free pairing could detect synonymous third-position changes that ordinary guides can skip. A preference for the rival’s version might show that codon choice marks viral identity.
 2. **Do gap-free guides compensate for fewer fixed nucleotides with a CRISPR-like handle at one end?** CRISPR immunity can learn from infection because its proteins accept almost any captured sequence as a guide. In *Escherichia coli*, the CRISPR complex Cascade anchors its guide’s conserved ends [9] and needs a repeat-derived 5′ handle [10] to bind the RNA. The Vipr protein grips three-nucleotide motifs repeated along ordinary guides, but some gap-free guides would shrink each motif to little more than one adenine. A compensating handle could suggest that the CRISPR repeat began as a replacement for such internal motifs.
+
+### Block `refs`
 
 1. Yoon et al. 2026, bioRxiv (same preprint as reference 2; published in Science, doi 10.1126/science.aei0498). “A Noncontiguous Code for RNA-Guided DNA Recognition Preceded CRISPR.” Phage-encoded VIPR guide RNAs carried 9–16 YNNGG repeats whose NN dinucleotides recognized double-stranded DNA by a one-nucleotide skip rule, validated biochemically and in cells. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13142463/)
 2. Yoon et al. 2026, bioRxiv. “A Noncontiguous Code for RNA-Guided DNA Recognition Preceded CRISPR.” Described VIPR systems whose vrRNAs alternate GGY/NN motifs, with each repeat’s variable NN together specifying a gapped double-stranded DNA target in a noncontiguous code. [Link](https://doi.org/10.64898/2026.04.26.720920)
@@ -92,7 +109,7 @@ Nearly all viral Vipr lineages (proteins grouped at 50% identity) that were assi
 9. Jackson et al. 2014, Science. “Crystal structure of the CRISPR RNA–guided surveillance complex from Escherichia coli.” In *Escherichia coli* Cascade, proteins anchored conserved sequences at both ends of the CRISPR RNA, while six subunits displayed the guide in five-nucleotide segments. [Link](https://doi.org/10.1126/science.1256328)
 10. Beloglazova et al. 2014, Nucleic Acids Research. “CRISPR RNA binding and DNA target recognition by purified Cascade complexes from Escherichia coli.” Purified *Escherichia coli* Cascade accepted synthetic guide RNAs, but deleting even one nucleotide from their repeat-derived 5′ handle disrupted binding. [Link](https://doi.org/10.1093/nar/gku1285)
 
-### JGI IMG metagenomes
+### Block `dat1`: JGI IMG metagenomes
 
 Metagenome assemblies holding Vipr loci or matched sites, including test contig Ga0115863_1045201
 
@@ -105,7 +122,7 @@ Metagenome assemblies holding Vipr loci or matched sites, including test contig 
 - [3300033062](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300033062)
 - [3300044798](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300044798)
 
-### SRA metagenome runs
+### Block `dat2`: SRA metagenome runs
 
 Sequencing runs whose assemblies hold Vipr loci or matched sites
 
@@ -121,18 +138,18 @@ Sequencing runs whose assemblies hold Vipr loci or matched sites
 - [SRR35183641](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35183641)
 - [SRR29366205](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29366205)
 
-### ENA metagenome analyses
+### Block `dat3`: ENA metagenome analyses
 
 Metagenome assemblies holding two Vipr loci
 
 - [ERZ27245926](https://www.ebi.ac.uk/ena/browser/view/ERZ27245926)
 - [ERZ23499000](https://www.ebi.ac.uk/ena/browser/view/ERZ23499000)
 
-### IMG/VR v4.1
+### Block `dat4`: IMG/VR v4.1
 
 Uncultivated virus genomes in IMG/VR v4.1: 19,141 Vipr loci searched for guide codes, and 2,496 phage RAMP loci
 
-### Reference sequences
+### Block `dat5`: Reference sequences
 
 Reference phage genome, proteins, helicase hit and integrase family
 
@@ -142,6 +159,6 @@ Reference phage genome, proteins, helicase hit and integrase family
 - [A0A2H9QUI5](https://www.uniprot.org/uniprotkb/A0A2H9QUI5)
 - [PF00589](https://www.ebi.ac.uk/interpro/entry/pfam/PF00589/)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

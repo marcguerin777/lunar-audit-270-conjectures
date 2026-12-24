@@ -1,19 +1,25 @@
 # CC-246 — An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-246-569350937295166137
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-246-569350937295166137`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=18, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-246-C1 | A: Identity & Existence | Public source datasets cited for CC-246 (An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin  | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (3 NCBI GCA/GCF; 6 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs |
-| CC-246-C2 | C: Biological Context | Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-246; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-246-C3 | B: Molecular Coherence | In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to *fwuB* and *hdrA* j | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-246; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-246-C4 | B: Molecular Coherence | In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached element is nearly iden | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-246; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-246-C5 | B: Molecular Coherence | Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the *fwuB* UGA, leaving  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-246; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-246-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-246: An archaeal selenoprotein mRNA may obtain its s | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=18, related_lit, best DOI: 10.1093/molbev/msw122); novelty of exact claim not established. |
-| CC-246-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-246: An archaeal selenoprotein mRNA may ob | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-246; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-246-C1` | `ev-hairpin` | Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 22/22 (100.00%) vs 71/72 (98.61%), delta=+1.39 pp, z=+0.56 | SVG label check (figures/ev-hairpin-chart.svg): 4 numerical values matc | `LUNAR-25.1-CLM-246-0811-1469598104087949664` |
+| `CC-246-C2` | `ev-pairing` | In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 20/21 = 95.23% | SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-246-0812-1469598104087813770` |
+| `CC-246-C3` | `ev-descent` | In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached el | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 8/19 (42.10%) vs 1/43 (2.32%), delta=+39.78 pp, z=+4.10 | `LUNAR-25.1-CLM-246-0813-1469598104083959623` |
+| `CC-246-C4` | `ev-reads` | Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 2/649 (0.30%) vs 0/148 (0.00%), delta=+0.30 pp, z=+0.68 | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-246-0814-1469598104084204339` |

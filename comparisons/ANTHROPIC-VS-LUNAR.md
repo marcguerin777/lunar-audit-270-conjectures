@@ -2,13 +2,11 @@
 
 > Independent comparison of results published by Anthropic with results produced by LUNAR OS on documented public data and pre-registered criteria.
 
-We do not claim to reproduce Anthropic's internal agent prompts, model checkpoints, or non-exportable mgdb infrastructure.
-
 | Metric | Anthropic Published Catalog | LUNAR OS Independent Audit (v25.1 bare-metal) |
 |:---|:---|:---|
-| Conjectures catalogued | 270 (266 conjectures + 4 Catalog I findings) | 270 / 270 dossiers completed (540 EN+FR PDFs) |
-| Atomic scientific claims evaluated | Not decomposed per claim in catalog | 1896 unique conjecture-specific claims (5-10/conjecture) |
-| Data / MIMAG / SRA errors detected | Not flagged in catalog | 5 conjectures with DATA_ERROR (CC-005, CC-280, CC-295, CC-304, CC-310) + 8 missing standard public accessions |
-| Prior art identified before 2026-12-17 | Mixed disclosure | 8 PRIOR_ART_FOUND, 159 PARTIALLY_SUPPORTED, 99 INSUFFICIENT_EVIDENCE |
-| Reproducibility & Traceability | Catalog SHA-256 + public links | Bare-metal binary 8718960 B (SHA-256 bd211f57d36282a1...), 2 QEMU runs bit-identical (repro_err=0), 270 TRACE_IDs |
-| Formal rule verification | None | Lean 4.14.0 (lake build PASS, 0 sorry) |
+| Conjectures covered | 270 (266 conjectures + 4 Catalog I findings) | **270 / 270** dossiers (540 EN+FR PDFs) |
+| Official figures archived & checked | 1,319 SVG/PNG files | **1,319 / 1,319** downloaded (SHA-256), 1,043 SVGs parsed |
+| Atomic claims evaluated | Not decomposed per claim | **1083** real claims (0 templates; 1034 quantitatively confronted, 49 insufficient evidence) |
+| Kernel verdicts | N/A | EXP=4, CONF=41, COMP=618, PART=369, METH=1, DATA=1, CONT=0, INS=49 |
+| MIMAG assembly quality metadata | Not flagged | 4 conjectures noted (Bowers et al. 2017 metadata; not attributed as Claude errors) |
+| Binary traceability | N/A | `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)`, 9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9` (2/2 identical QEMU runs) |

@@ -1,20 +1,34 @@
-# CC-272: Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids
+# Original Conjecture CC-272 — Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids
 
-- Official URL: https://conjectures.claude.com/genome-gazing/272
-- Catalog version: 3 (2026-12-17T16:21:42Z)
-- Official content_sha256: 2ae5daefac197659a6f65f2622aa98d0e141368f6c9b6d82c069a2e47a6fade3
+- **Official URL**: https://conjectures.claude.com/c/272
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:42Z
+- **Content SHA-256**: `2ae5daefac197659a6f65f2622aa98d0e141368f6c9b6d82c069a2e47a6fade3`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-job5-chart.svg` | HTTP 200 | 32709 bytes | SHA-256 `3504f9325eb47d05a0379f5ce0c0f02ace4467892ca02d3846e75e5dc3967005` | https://conjectures.claude.com/data/c/272/v3/files/3504f9325eb47d05a0379f5ce0c0f02ace4467892ca02d3846e75e5dc3967005-32709/figures/ev-job5-chart.svg
+- `figures/ev-abscessus-chart.svg` | HTTP 200 | 33219 bytes | SHA-256 `6ca73f672542d8a8f2f2077bc2dffaa5a05d849eac392181b5dc562973ae0d34` | https://conjectures.claude.com/data/c/272/v3/files/6ca73f672542d8a8f2f2077bc2dffaa5a05d849eac392181b5dc562973ae0d34-33219/figures/ev-abscessus-chart.svg
+- `figure.svg` | HTTP 200 | 52562 bytes | SHA-256 `c6c157c7c4f87488e32252e41db0178bdb2ffbdc73e1d36176150c2f4c23b93e` | https://conjectures.claude.com/data/c/272/v3/files/c6c157c7c4f87488e32252e41db0178bdb2ffbdc73e1d36176150c2f4c23b93e-52562/figure.svg
+- `share.png` | HTTP 200 | 49554 bytes | SHA-256 `d51de7aba595fc8cbe96639697a9441d6f46f3b66e82496b387d0a95157ce319` | https://conjectures.claude.com/data/c/272/v3/files/d51de7aba595fc8cbe96639697a9441d6f46f3b66e82496b387d0a95157ce319-49554/share.png
+- `figures/ev-hairpins-chart.svg` | HTTP 200 | 27262 bytes | SHA-256 `ed17145b54945804e6ac2a34514f7763a24da340d9728f9b60f0da81301cdcef` | https://conjectures.claude.com/data/c/272/v3/files/ed17145b54945804e6ac2a34514f7763a24da340d9728f9b60f0da81301cdcef-27262/figures/ev-hairpins-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 CRISPR–Cas complexes usually find their targets with guide RNAs encoded in an array of sequences acquired from invaders. Type IV-B systems, which occur mainly on plasmids, typically lack this array and do not have a known guide. If the conjecture is correct, a small RNA gene on some mycobacterial plasmids would instead supply a single, fixed guide that directs the complex to sites on the plasmid itself. Machinery best known for defense could thus help a plasmid regulate its own genes.
 
+### Block `sum`
+
 Type IV-B loci occur mainly on plasmids [1] and encode an RNA-binding complex, Csf, which assembles on heterogeneous RNAs when expressed in *Escherichia coli* [2][3]. By contrast, some other CRISPR complexes use dedicated guides, encoded outside the array [4][5], to regulate nearby genes [4][6][7] or, as proposed for one array-less type IV-A3 CRISPR-associated transposon, to direct its insertion [8]. DNA sequences from one mycobacterial type IV-B clade now reveal a candidate gene for such a guide. This predicted RNA gene was found at 90 of 93 loci with the clade’s typical gene order and was weakly transcribed in two *Mycobacteroides abscessus* isolates. Some plasmids with the gene also carry intergenic hairpins that partly match the RNA and tend to covary with it across lineages. The most common mismatches fall six nucleotides apart, a spacing that fits a guide because complexes related to Csf leave every sixth guide base unpaired. In one preparation, Csf-bound *E. coli* RNAs were enriched for 5′ ends matching the predicted RNA’s start. Matching hairpins seem to carry a DNA mark and possibly an attached protein that may require Csf, and most hairpins on eight replicons lie just upstream of promoter motifs for PafBC, a transcription activator responsive to single-stranded DNA. The predicted RNA may therefore act as a fixed guide that directs Csf to these hairpins on its own plasmid (Fig. 1a).
+
+### Block `fig`
 
 ![A usual CRISPR array supplies many guides against invaders, whereas a predicted RNA gene on a mycobacterial plasmid may supply one fixed guide that directs the Csf complex to hairpins on the same plasmid, possibly regulating its genes, with bar charts showing the gene at 90 of 93 typical loci and RNA–hairpin mismatches peaking at nucleotides 14, 20 and 26.](figure.svg)
 
 A fixed guide RNA may direct some mycobacterial type IV-B CRISPR (Csf) complexes to their own plasmids. (a) Guides from CRISPR arrays match invaders, whereas the predicted RNA partly matches up to 12 intergenic hairpins on its plasmid and may regulate that plasmid’s genes. Dashed lines mark proposed elements. The predicted RNA gene is weakly transcribed. No discrete RNA was detected, and binding is untested. (b) The predicted RNA gene occurs at 90 of 93 loci with the mycobacterial clade’s typical gene order, versus 0 of 78 loci from other clades and about 5% of random sequences of similar G+C content (control). (c) Among lineages (groups of loci with near-identical RNAs), the predicted RNA and hairpin consensus differ at RNA nucleotides (nt) 14, 20, and 26 in 14 of 17, 18 of 20, and 19 of 20, respectively, versus at most 8 of 21 elsewhere. This spacing fits a guide because complexes related to Csf leave every sixth guide base unpaired (crosses).
 
-### DNA sequences reveal a predicted RNA gene at nearly every typical locus of a type IV-B clade known from mycobacterial plasmids.
+### Block `ev-locus`: DNA sequences reveal a predicted RNA gene at nearly every typical locus of a type IV-B clade known from mycobacterial plasmids.
 
 Comparison of 33 plasmid sequences from the clade (the reference set) identified a conserved region upstream of the Csf subunit gene *csf1*. On the strand opposite *csf1*, this region was predicted to encode an RNA of 80–100 nucleotides (nt) that contains a stem-loop. To test whether other members of the clade share this gene, new loci outside the reference set were searched for the gene’s promoter −10 box and transcription start sequence. The search detected the predicted gene at 90 of 93 loci with the typical gene order, in which the *csf* genes lie back to back with a gene for a 295-amino-acid protein. By contrast, the chance of a match was about 5% in random sequence of similar G+C content and about 2% in natural DNA near type IV-B loci, and none of 78 loci from other type IV-B clades, which lack this gene order, gave a match (Fig. 1b). Moreover, the newly detected genes resembled the reference genes across nt 8–40, even though the search did not use most of these positions. The predicted gene is thus conserved across typical loci and is the proposed source of their guide RNA.
 
@@ -25,7 +39,7 @@ Comparison of 33 plasmid sequences from the clade (the reference set) identified
 - **Method** Loci were detected by pyhmmer profile searches (25-bit cutoff) and assigned to the clade if Csf2 scored at least 400 bits. The 93 typical loci and the wider set of 117 required only 100 bits (91 of the 93 reached 400). A custom program searched the strand opposite *csf2*, within 5,500 nt of its start, for a TAnnnT −10 box followed after 6 or 7 nt by a start sequence within one mismatch of ACGAAAC. The analysis of the reference sequences was exploratory, whereas the test on new loci, in which the gene was expected at more than two-thirds of typical loci, was specified in advance. A literature search (which omitted some closed-access papers) did not find a description of this gene or the hairpins, although a mini-array guide has been proposed for one archaeal virus locus [10].
 - **Outputs** Detection of the predicted RNA gene at each locus, tallied by gene order and by Csf2 cluster.
 
-### Sequence comparisons identify candidate targets in some lineages: intergenic hairpins that tend to covary with the predicted RNA except at three positions six nucleotides apart.
+### Block `ev-hairpins`: Sequence comparisons identify candidate targets in some lineages: intergenic hairpins that tend to covary with the predicted RNA except at three positions six nucleotides apart.
 
 On individual plasmids of the reference set, the proposed guide segment of the predicted RNA, nucleotides (nt) 11–30, partly matched as many as 12 intergenic hairpins (Fig. 1a). As candidate targets, these hairpins were expected to change along with the RNA. To test this prediction, loci with near-identical RNAs were grouped into lineages. Of 52 new lineages, mostly close kin of the reference lineages and many on short contigs, 23 had hairpins that could be assessed. Overall, these hairpins matched their own RNA better than they matched the RNAs of other lineages. Each RNA was compared with the consensus of its own hairpins, and 318 positions matched in total. When each hairpin consensus was instead compared with the RNA of another lineage, drawn at random from the 60 lineages in the new windows (52 new, 8 known) with its own lineage excluded, the total averaged 272.7 and never reached 318 in 20,000 draws (Fig. 2a). Because shared descent could produce such agreement, each lineage was also compared with its nearest relative. Where the two RNAs differed, the hairpins followed their own RNA at 30 positions and the relative’s at 16. This preference recurred in one of three further comparisons using other lineages (26 compared with 7 positions). As predicted from the reference set, however, RNA and hairpins in the new lineages usually differed at nt 14, 20, and 26 (14 of 17, 18 of 20, and 19 of 20 lineages, compared with 8 of 21 at the highest other position; Figs. 1c, 2b). Because Cas7 filaments leave every sixth guide base unpaired, this spacing fits the proposed loading of the RNA onto the Cas7 backbone of Csf.
 
@@ -40,7 +54,7 @@ Intergenic hairpins tend to covary with the predicted RNA except at three positi
 - **Method** RNAs that differed at no more than two of their first 40 nt were grouped into one lineage by single linkage. A custom program, trained on the reference lineages, aligned hairpins to nt 11–30 and scored the 17 positions other than nt 14, 20, and 26. For the full pattern, hairpins had to match the RNA at 14 or more of these positions (or 80% of untied positions), equal or outperform the reference RNA consensus, and differ at nt 20, with a tied hairpin consensus counted as differing. Counting the three such ties as failures leaves 9 of 23 lineages. To pass the test for matching sites, an RNA needed a same-strand match (15 or more of these positions) within 25 kb and more sites than any other lineage’s RNA. Long contigs extended at least 25 kb beyond the gene and were searched on one side. In the third comparison (14 lineages), the nearest relative had the most similar Csf2 (close if at least 85% identical) among lineages whose RNA differed at two or more scored positions. The predictions for the new lineages and the three further comparisons were specified in advance. The initial nearest-relative comparison, the analysis of close relatives, and the identification of the spacing in the reference sequences were exploratory.
 - **Outputs** Whether each lineage showed the full pattern and passed the test for matching sites, the number of matched positions in each permutation of RNAs among lineages, and the share of lineages with a mismatch at each nucleotide.
 
-### Bulk RNA-seq of two *Mycobacteroides abscessus* isolates in one growth condition shows weak transcription of the predicted gene but does not reveal a discrete RNA.
+### Block `ev-abscessus`: Bulk RNA-seq of two *Mycobacteroides abscessus* isolates in one growth condition shows weak transcription of the predicted gene but does not reveal a discrete RNA.
 
 Public RNA-seq libraries from the two isolates, both from one patient, were examined for the sharp block of read coverage that marks an abundant, discrete RNA. Two control RNAs, signal recognition particle (SRP) RNA and 6C RNA, formed such blocks, showing that the libraries capture RNAs of the predicted size, about 92 nucleotides (nt). Each isolate carries two type IV-B loci (loci 1 and 2), and both copies of the predicted gene were transcribed on the expected strand, opposite *csf1*. At locus 2, moreover, transcription began exactly at the predicted start site. However, depth over the gene was only 18–42 reads, similar to that of the neighboring *csf* mRNAs and 24–259 times lower than that of the controls (Fig. 3a). Nor did either locus show both of the defined ends that distinguish a discrete RNA from read-through transcription (Fig. 3b). At locus 1, one library did meet the criteria for a 3′ end (nt 82–83) and for a 3-fold drop in coverage behind the stem (4.9-fold, or 2.5-fold over a wider window). In that library, however, more reads ended within the stem and few included the start of the gene. The other three locus–library pairs did not reach a threefold drop. In this growth condition, the reads thus argue against an abundant RNA of the predicted size.
 
@@ -55,7 +69,7 @@ In one growth condition, *Mycobacteroides abscessus* RNA-seq shows weak transcri
 - **Method** A custom program counted reads on each strand over the 5′ region (nt 10–35), the stem-loop and both flanks. The higher of the 5′-region and stem depths was compared with whole-RNA depth for the positive controls, SRP RNA (95 nt) and 6C RNA (94 nt). These regions and the criteria for a discrete RNA were fixed after assembled contigs had been seen but before the reads were examined.
 - **Outputs** Read depth on each strand and the positions of 5′ and 3′ read ends, for each locus and library.
 
-### Bulk RNA-seq of a second species, *Mycolicibacterium vanbaalenii*, leaves open whether the gene yields a discrete RNA, because the libraries lose RNAs of the predicted size.
+### Block `ev-job5`: Bulk RNA-seq of a second species, *Mycolicibacterium vanbaalenii*, leaves open whether the gene yields a discrete RNA, because the libraries lose RNAs of the predicted size.
 
 Strain JOB5 of *M. vanbaalenii* also carries the predicted gene, so two public RNA-seq libraries from cells grown on butane were searched for a discrete RNA of about 92 nucleotides (nt). Fragments with the expected 5′ or 3′ end were not found, but two control RNAs of similar size, signal recognition particle (SRP) RNA and 6C RNA, did not yield any full-length fragments either (Fig. 4). By contrast, the longer tmRNA, Ms1 RNA, and RNase P RNA (300–420 nt) each yielded more than 160,000 fragments per library. Although the libraries thus steeply deplete short, structured RNAs, they should still detect long, run-on transcripts, which the gene would produce if it had a strong promoter with leaky termination. However, depth over the gene was only 2.2–4.4 fragments, compared with 33–204 over its neighbors. This low coverage argues against such a promoter during growth on butane.
 
@@ -70,7 +84,7 @@ RNA-seq of butane-grown *Mycolicibacterium vanbaalenii* leaves open whether the 
 - **Method** A custom program mapped read pairs to the genome using k-mers. Fragments lying entirely within each RNA were counted, and depth was measured with both strands pooled. The scoring criteria, including a 5′ end within 15 nt of the predicted start and a 3′ end at nt 78–100, were specified in advance.
 - **Outputs** Fragment counts within each RNA, depth across the locus, and the distribution of insert lengths, for each library.
 
-### Small RNA-seq of a mycobacterial Csf complex purified from *Escherichia coli* shows that bound host RNAs are enriched for 5′ ends matching the start of the predicted RNA.
+### Block `ev-x4`: Small RNA-seq of a mycobacterial Csf complex purified from *Escherichia coli* shows that bound host RNAs are enriched for 5′ ends matching the start of the predicted RNA.
 
 To ask whether Csf could recognize the predicted RNA, public small RNA-seq libraries for the *Mycobacterium* sp. JS623 Csf complex purified from *E. coli* [2] were reanalyzed. The original study reported no sequence preference among the bound RNAs [2]. These *E. coli* cells also expressed a type I-E Cas6 and CRISPR array but lacked the gene for the predicted RNA, so the analysis looked for host RNAs that begin the same way. RNAs bound to the complex were enriched for 5′ ends starting with ACGAA, the first five nucleotides of the predicted RNA. Averaged over about 900 ACGAA positions in well-covered regions of the *E. coli* genome, these starts were about 5- to 9-fold above local background. ACGAA ranked second of 1,023 five-nucleotide starts, behind ACGGA, and the eight highest all began with ACG. By contrast, ACGAA enrichment was only 0.4- to 1.8-fold in 17 *E. coli* libraries without the type IV-B complex. Among the bound RNAs, enrichment was also about 2- to 20-fold lower when any one of the first three nucleotides differed. Csf may therefore recognize the 5′ end of the predicted RNA as a built-in handle.
 
@@ -81,7 +95,7 @@ To ask whether Csf could recognize the predicted RNA, public small RNA-seq libra
 - **Method** Five-nucleotide sequences at RNA 5′ ends were scored for enrichment over local background, with rRNA and tRNA excluded (3.4- to 15-fold for ACGAA across scoring designs). ACGAA was compared with variants that differed at position 1, 2, or 3. The enrichment was first seen in an exploratory analysis. Two planned tests did not meet their criteria: a search for ACGAA starts in the gel-band library (1.3-fold) and a comparison of bound RNA with total RNA (itself 1.1- to 9-fold enriched across scoring designs), which also came from Csf-producing cells. The gel-band library, one of the original study’s two libraries of copurified RNA, held tagged *cas6e* transcripts and over 1,000-fold fewer *csf* transcripts than the other two libraries, so it may not represent the Csf complex. The comparison with the control libraries was specified afterward but before those libraries were examined. Bound RNAs were mostly 22–45 nt long and probably have processed 5′ ends, whereas the predicted RNA is about 90 nt long and would begin at a transcription start site.
 - **Outputs** Fold enrichment of 5′ start sequences in Csf-bound RNA and in control libraries, the number of ACGAA positions scored, and the change in enrichment when one of the first three nucleotides differs.
 
-### Nanopore reads of native DNA point to a mark on hairpins that match the predicted RNA, and DNA loss at these sites suggests an attached protein that may require Csf.
+### Block `ev-x5`: Nanopore reads of native DNA point to a mark on hairpins that match the predicted RNA, and DNA loss at these sites suggests an attached protein that may require Csf.
 
 In public nanopore reads of native DNA, hairpins matching the predicted RNA were misread on the strand the RNA would pair with. Across six hairpins in one cultured lineage, 91% of reads had an error at one position, versus 3% at the other strand’s mirror-image position. Signs of this mark (misreads, broken-off reads or reduced coverage) appeared in 10 of 13 lineages. Misreads and break-offs did not qualify as a mark in PCR-amplified DNA from other carriers, the RNA genes themselves, or 53 of 54 unmatched hairpins.
 
@@ -94,7 +108,7 @@ In some libraries, marked sites were depleted on both strands, as were linear pl
 - **Method** Error rates were compared between the two arms of matching hairpins, with the RNA genes and 54 unmatched hairpins as controls. A prediction made in advance held for a closely related plasmid in a biofilm from another laboratory (library kit not stated; errors in 51 of 59 reads versus 2 of 104). Among other planned tests, one for reads breaking off passed, one had too few carriers to be judged, and one did not pass (0 of 3 read sets). At least four of the ten marked lineages, two of them by depth alone, were called after the data had been inspected. Read depth at the sites was compared with depth across the plasmid body. In the lineage with 91% errors, depth of the unmarked strand at two sites was 73% of the plasmid body in 20 libraries whose reads broke off but 97% in 62 whose reads passed through with errors. A planned test of whether site sequences follow the RNA or the DNA-binding protein did not meet its criterion. The one pair of lineages with similar proteins but different RNAs followed the protein, and just over a third of pairs with similar RNAs but different proteins had different sites, although site sequences correlated more closely with the RNA across 27 lineage pairs (partial rank correlations, 0.74 versus 0.27). Of the three isolates with broken genes, one had a disrupted *csf3*, one had a replaced Csf2 tail (found by searching an undepleted isolate for lesions), and one had frameshifts in the *cysH*-like gene and the gene for a 295-amino-acid protein. Criteria set in advance were not met: no gene had two independent mutants, neither *csf* mutant qualified (the *csf3* library kept too much of its plasmid ends, and the Csf2 change lies in the last 15% of the protein), and depletion appeared in under 40% of intact carriers rather than the expected 80%. In a third lineage, two isolates with a truncated *cysH*-like gene gave no clear result, and 4 of 21 intact isolates were as undepleted as the three mutants.
 - **Outputs** The share of reads with errors on each hairpin arm, the status of each lineage (ten marked, one faint, two unmarked), and read depth at the sites relative to the plasmid body (pooled by lineage, about 5–10% at marked sites in ten strains of three lineages, compared with about 20–50% at comparison positions without a site and 90–113% at six sites far from the ends in one unmarked strain).
 
-### DNA sequences of eight replicons place most candidate target hairpins just upstream of promoter motifs for PafBC, a transcription activator that responds to single-stranded DNA.
+### Block `ev-x6`: DNA sequences of eight replicons place most candidate target hairpins just upstream of promoter motifs for PafBC, a transcription activator that responds to single-stranded DNA.
 
 On eight replicons, 34 of 41 hairpins lay within 300 nucleotides upstream of a promoter motif [13] for PafBC, a mycobacterial transcription activator switched on by single-stranded DNA [14]. No hairpin had the motif just upstream or on the opposite strand, and incorrectly spaced control motifs almost never matched. On three plasmids, among genes with noncoding DNA upstream, the motif preceded 16 of 18 outward-facing genes with a hairpin near plasmid ends, 9 of 40 such genes without one, and 7 of 178 genes elsewhere.
 
@@ -109,12 +123,14 @@ These findings suggest that the hairpins lie upstream of plasmid genes that may 
 - **Method** Both strands were searched for the PafBC motif within 300 nucleotides upstream and downstream of each hairpin, and most matches (29 of 34) lay about 20–120 nucleotides downstream. Motifs with incorrect spacers served as controls. The search was exploratory, and hairpins on one replicon or on related replicons are not independent. Expression of the *cysH*-like operon was correlated with that of the plasmid’s conjugation genes across the RHA1 libraries (0.97 and 0.88 within each laboratory; 0.97 and 0.91 for the *csf* genes), and both were also examined in the other strains. To test for repression, motifs near plasmid ends with a hairpin (18) were compared with those without one (12) in an exploratory, one-sided permutation test that pooled three plasmids and, for JOB5, used the six glucose-grown libraries (*P* = 0.10 with all 12). The 4.8-fold value rests on three versus two motifs.
 - **Outputs** The number, strand, and position of PafBC motifs near hairpins, the correlation between locus and conjugation gene expression, and the fold difference between PafBC promoters with and without hairpins.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a fixed guide directs some mycobacterial type IV-B CRISPR complexes to their own plasmids…*
 
 1. **Does the Csf complex switch off anti-defense genes once its plasmid settles in a new host?** CRISPR machinery could solve a timing problem for plasmids: disarming a new host without leaving it permanently defenseless. Bacterial plasmids concentrate anti-defense genes in the region transferred first [15], and some *Bacillus* plasmids carry multiple operons needed briefly on arrival [16]. As newly made Csf accumulates, it might silence similar operons through its multiple target hairpins, much as a *Pseudomonas oleovorans* type IV-A system represses an operon without cutting DNA [17]. Such a role could point to unknown anti-defense genes and explain why plasmids carry Csf.
 2. **Does a resident plasmid’s Csf keep out relatives that carry the same hairpins?** A plasmid that recognizes itself should recognize close kin, so self-regulation could also exclude competitors. Across prokaryotes, array-encoded type IV guides preferentially match other plasmids [9], and in *Streptococcus pneumoniae*, one plasmid establishes poorly when its replication repressor is already present [18]. Resident Csf might likewise silence genes that an arriving relative needs, favoring newcomers with altered hairpins and a guide to match. An answer could show whether competition drives guides to diverge until related plasmids can coexist.
+
+### Block `refs`
 
 1. Pinilla-Redondo et al. 2021, Nucleic Acids Research. “CRISPR-Cas systems are widespread accessory elements across bacterial and archaeal plasmids.” A survey of CRISPR-Cas loci across about 17,800 non-redundant plasmids found type IV-B systems enriched on plasmids, primarily plasmid-encoded and lacking CRISPR arrays. [Link](https://doi.org/10.1093/nar/gkab859)
 2. Zhou et al. 2021, iScience. “Structure of a type IV CRISPR-Cas ribonucleoprotein complex.” Cryo-EM of the *Mycobacterium* sp. JS623 type IV-B Csf complex expressed in *E. coli* showed assembly on heterogeneous non-crRNA, without resolved Csf1 or Csf3 density. [Link](https://doi.org/10.1016/j.isci.2021.102201)
@@ -135,7 +151,7 @@ These findings suggest that the hairpins lie upstream of plasmid genes that may 
 17. Guo et al. 2022, Nature Microbiology. “Characterization of the self-targeting Type IV CRISPR interference system in Pseudomonas oleovorans.” Deleting the self-targeting type IV-A CRISPR array of *Pseudomonas oleovorans* raised transcription of the host *pilN* operon, indicating gene regulation without genome cleavage. [Link](https://doi.org/10.1038/s41564-022-01229-2)
 18. Ruiz-Masó et al. 2017, Frontiers in Microbiology. “Successful Establishment of Plasmids R1 and pMV158 in a New Host Requires the Relief of the Transcriptional Repression of Their Essential rep Genes.” In transformation experiments, excess replication repressor in recipient cells hindered establishment of the cognate plasmids, including pMV158 in *Streptococcus pneumoniae*, but not of unrelated plasmids. [Link](https://doi.org/10.3389/fmicb.2017.02367)
 
-### Type IV-B carrier plasmids
+### Block `dat1`: Type IV-B carrier plasmids
 
 Plasmids of mycobacteria carrying array-less type IV-B loci with the predicted RNA gene
 
@@ -149,11 +165,11 @@ Plasmids of mycobacteria carrying array-less type IV-B loci with the predicted R
 - [NZ_AP023334.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_AP023334.1)
 - [NC_019958.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_019958.1)
 
-### IMG/PR plasmid records
+### Block `dat2`: IMG/PR plasmid records
 
 Plasmid sequences from IMG/PR searched for mycobacterial type IV-B loci (IMGPR_plasmid_2808606552_000005, IMGPR_plasmid_2902817153_000003)
 
-### *M. abscessus* RNA-seq
+### Block `dat3`: *M. abscessus* RNA-seq
 
 RNA-seq of two clinical *Mycobacteroides abscessus* isolates whose plasmids carry two type IV-B loci
 
@@ -164,7 +180,7 @@ RNA-seq of two clinical *Mycobacteroides abscessus* isolates whose plasmids carr
 - [NZ_AP028614.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_AP028614.1)
 - [NZ_AP028615.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_AP028615.1)
 
-### JOB5 butane RNA-seq
+### Block `dat4`: JOB5 butane RNA-seq
 
 RNA-seq of *Mycolicibacterium vanbaalenii* JOB5 grown on butane
 
@@ -173,13 +189,13 @@ RNA-seq of *Mycolicibacterium vanbaalenii* JOB5 grown on butane
 - [PRJNA941483](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA941483)
 - [GCF_031599035.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_031599035.1/)
 
-### Csf complex structure
+### Block `dat5`: Csf complex structure
 
 Cryo-EM structure of the *Mycobacterium* sp. JS623 type IV-B Csf complex bound to RNA
 
 - [7JHY](https://www.rcsb.org/structure/7JHY)
 
-### Csf pull-down small RNA-seq
+### Block `dat6`: Csf pull-down small RNA-seq
 
 Small RNA-seq of the *Mycobacterium* sp. JS623 Csf complex purified from *E. coli*
 
@@ -189,7 +205,7 @@ Small RNA-seq of the *Mycobacterium* sp. JS623 Csf complex purified from *E. col
 - [PRJNA704381](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA704381)
 - [CP001509.3](https://www.ncbi.nlm.nih.gov/nuccore/CP001509.3)
 
-### Control small RNA-seq
+### Block `dat7`: Control small RNA-seq
 
 *E. coli* small RNA-seq libraries without the type IV-B complex
 
@@ -211,7 +227,7 @@ Small RNA-seq of the *Mycobacterium* sp. JS623 Csf complex purified from *E. col
 - [SRR38566559](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38566559)
 - [SRR41917514](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41917514)
 
-### Carrier nanopore reads
+### Block `dat8`: Carrier nanopore reads
 
 Native DNA of cultures, metagenomes, and plant or insect genome runs that held the locus; PCR-amplified controls from PRJEB106303 and PRJDB12894; one short-read run (DRR161236)
 
@@ -241,7 +257,7 @@ Native DNA of cultures, metagenomes, and plant or insect genome runs that held t
 - [SRR36876277](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36876277)
 - [DRR161236](https://www.ncbi.nlm.nih.gov/sra/?term=DRR161236)
 
-### Carrier short reads
+### Block `dat9`: Carrier short reads
 
 Short-read DNA sequencing of strains carrying the locus
 
@@ -252,7 +268,7 @@ Short-read DNA sequencing of strains carrying the locus
 - [ERR3468822](https://www.ebi.ac.uk/ena/browser/view/ERR3468822)
 - [ERR3468811](https://www.ebi.ac.uk/ena/browser/view/ERR3468811)
 
-### Replicons searched for PafBC motifs
+### Block `dat10`: Replicons searched for PafBC motifs
 
 Eight replicons with 41 hairpins, and two further plasmids used for the gene and RNA comparisons (AP028614.1; CP126902.1, filed as *M. austroafricanum* JOB5)
 
@@ -268,7 +284,7 @@ Eight replicons with 41 hairpins, and two further plasmids used for the gene and
 - [CP126902.1](https://www.ncbi.nlm.nih.gov/nuccore/CP126902.1)
 - [NCTC 3000](https://www.sanger.ac.uk/resources/downloads/bacteria/nctc/) (source of UATA01000021.1)
 
-### Carrier RNA-seq
+### Block `dat11`: Carrier RNA-seq
 
 RNA-seq of *R. jostii* RHA1 (SRR28292636–SRR28292647, SRR8843224–SRR8843228; plasmid CP000433.1) and of further carriers
 
@@ -286,7 +302,7 @@ RNA-seq of *R. jostii* RHA1 (SRR28292636–SRR28292647, SRR8843224–SRR8843228;
 - [PRJEB38098](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB38098)
 - [CP000433.1](https://www.ncbi.nlm.nih.gov/nuccore/CP000433.1)
 
-### Acknowledgment
+### Block `dat12`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 

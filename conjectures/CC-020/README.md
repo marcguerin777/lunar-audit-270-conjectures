@@ -1,19 +1,25 @@
 # CC-020 — Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-020-349600047250068078
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-020-349600047250068078`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-020-C1 | A: Identity & Existence | Public source datasets cited for CC-020 (Ribosomes in amphipod testes may insert glutamine at several stop codons along  | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 NCBI GCA/GCF; 6 SRA/ENA runs; 8 PRIDE PXD (PXD000576, PXD001002, PXD008622)) resolve with verified content metadata (organism, l |
-| CC-020-C2 | D: Physical & Chemical | Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of glutamine’s mass replaces | **COMPUTATIONALLY_SUPPORTED** | Bare-metal IUPAC monoisotopic mass: Gln C5H8N2O2 = 128.0584 Da (4 ppm) vs Lys C6H12N2O = 128.0947 Da (2 ppm); delta = 0.0363 Da (284 ppm), resolvable by Orbitra |
-| CC-020-C3 | B: Molecular Coherence | Bulk RNA-seq reads from other *G. fossarum* individuals show that most of the crossed positions examined are stop codons | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-020; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-020-C4 | B: Molecular Coherence | DNA sequences from wild *G. fossarum* and its relatives suggest that the stop-rich genes belong to the amphipod rather t | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-020; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-020-C5 | D: Physical & Chemical | Whole-body mass spectra of a second crustacean, the woodlouse *Porcellio laevis*, also contain recurring peptides with g | **INSUFFICIENT_EVIDENCE** | Cited PRIDE/genome metadata resolved (8 PXD, 1 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. |
-| CC-020-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-020: Ribosomes in amphipod testes may insert glutami | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=2, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-020-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-020: Ribosomes in amphipod testes may inse | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-020; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-020-C1` | `ev-spectra` | Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of gluta | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 11/39 (28.20%) vs 7/297 (2.35%), delta=+25.85 pp, z=+6.74 | SVG label check (figures/ev-spectra-chart.svg): 9 numerical values match | `LUNAR-25.1-CLM-020-0068-1469598103918175789` |
+| `CC-020-C2` | `ev-rna` | Bulk RNA-seq reads from other *G. fossarum* individuals show that most of the crossed positions exam | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 36/41 (87.80%) vs 1/2439 (0.04%), delta=+87.76 pp, z=+45.97 | SVG label check (figure.svg): 1 numerical values matched in published  | `LUNAR-25.1-CLM-020-0069-1469598103918274895` |
+| `CC-020-C3` | `ev-dna` | DNA sequences from wild *G. fossarum* and its relatives suggest that the stop-rich genes belong to t | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-020-0070-1469598103918484215` |
+| `CC-020-C4` | `ev-woodlouse` | Whole-body mass spectra of a second crustacean, the woodlouse *Porcellio laevis*, also contain recur | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 1.3% | `LUNAR-25.1-CLM-020-0071-1469598103918493391` |

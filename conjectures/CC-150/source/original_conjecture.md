@@ -1,20 +1,33 @@
-# CC-150: Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons
+# Original Conjecture CC-150 — Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons
 
-- Official URL: https://conjectures.claude.com/genome-gazing/150
-- Catalog version: 1 (2026-12-17T16:20:29Z)
-- Official content_sha256: 3260e9b1020113b8c559dd230211273c980529663dc6c6ca878c289628d24c90
+- **Official URL**: https://conjectures.claude.com/c/150
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:29Z
+- **Content SHA-256**: `3260e9b1020113b8c559dd230211273c980529663dc6c6ca878c289628d24c90`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 31887 bytes | SHA-256 `16d4ce6fcd2b9234af958efe9dfc380d2b58ce1eef085524821092e5d335b588` | https://conjectures.claude.com/data/c/150/v1/files/16d4ce6fcd2b9234af958efe9dfc380d2b58ce1eef085524821092e5d335b588-31887/figures/ev-genomes-chart.svg
+- `figures/ev-samsoniella-chart.svg` | HTTP 200 | 46674 bytes | SHA-256 `1cd620e4881a33f054e7403948596f7743ad1817d2ce10dc284f2587df302d0f` | https://conjectures.claude.com/data/c/150/v1/files/1cd620e4881a33f054e7403948596f7743ad1817d2ce10dc284f2587df302d0f-46674/figures/ev-samsoniella-chart.svg
+- `share.png` | HTTP 200 | 40684 bytes | SHA-256 `2bbab9ff58b4b060c2b1044d0a02ee6b6c66198181d834b8763e8f5a634af386` | https://conjectures.claude.com/data/c/150/v1/files/2bbab9ff58b4b060c2b1044d0a02ee6b6c66198181d834b8763e8f5a634af386-40684/share.png
+- `figure.svg` | HTTP 200 | 57588 bytes | SHA-256 `d2fb89589526dc5e30691c226e2fbcf21559bc8dc5e4a3b4a30999236c74fc37` | https://conjectures.claude.com/data/c/150/v1/files/d2fb89589526dc5e30691c226e2fbcf21559bc8dc5e4a3b4a30999236c74fc37-57588/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Group I introns are catalytic RNAs that splice themselves out of transcripts. In nuclear genomes, they are known almost exclusively from ribosomal DNA, but some fungi and protists carry similar elements elsewhere. If the conjecture is correct, these elements would, instead of splicing out, splice themselves onto other RNAs, selecting their targets by base pairing. If the target were a retrotransposon RNA, the element would be copied with it to a new genomic site. A noncoding RNA could thus make itself mobile.
 
+### Block `sum`
+
 Group I introns have been proposed to spread in two steps: reverse splicing into another RNA, followed by copying into DNA [1]. The first step creates a junction between the intron’s 3′ end and a site that matches its guide [2][3] (Fig. 1a). Public RNA-seq reads from fungi, protists, and a glass sponge now reveal similar junctions between noncoding, group I intron-like elements and other cellular RNAs (host RNAs). In reads from one study of the fungus *Samsoniella hepiali*, the junctions occurred at 1,388 sites in host RNAs. Of these sites, 39% could pair fully with the element’s guide, compared with 4.4% expected from base composition (Fig. 1b). Fungal genome assemblies are consistent with subsequent copying into DNA, because elements outside ribosomal DNA often adjoin LINE retrotransposons and bear marks of retrotransposition. Published MINE chimeras of the rice blast fungus [4][5] join a truncated LINE to a noncoding RNA that appears to contain the element’s core. The fungal and protist elements may therefore splice themselves onto guide-matched host RNAs and use retrotransposon RNA to spread through genomes (Fig. 1a).
+
+### Block `fig`
 
 ![A typical group I intron splices out of ribosomal RNA, whereas an intron-like element may pair its guide with another RNA, splice onto it and, on a retrotransposon RNA, be copied to a new genomic site, with bars showing guide matches far above chance in a fungus, a protist and a glass sponge, and target-site duplications at 505 fungal copies against 77 in a control.](figure.svg)
 
 Group I intron-like elements may splice onto other cellular (host) RNAs and spread via retrotransposons. (a) Whereas a typical intron splices out of ribosomal RNA, the element would join its 3′-terminal guanosine to a site that base-pairs with its guide sequence (here from *Samsoniella*). Junctions with retrotransposon RNA, although few, may be copied into DNA. The genomic sites shown lie outside rDNA. Hairpins symbolize folded RNA, and dashes mark proposed steps. (b) RNA-seq junction sites (n) match the guide if their three upstream host nucleotides can pair with it. Matches reach 39% in one *Samsoniella hepiali* study, compared with 4.4% expected from base composition. They reach 31% in *Paramecium calkinsi* and 64% in a glass sponge, each compared with a 2% background. (c) Fungal copies of the element often adjoin a LINE retrotransposon’s 3′ end. Target-site duplications, repeats that mark retrotransposition, flank 505 of 1,133 copies, compared with 77 in a negative control of swapped sequences.
 
-### RNA-seq reads from one study of the fungus *Samsoniella hepiali* show a group I intron-like element joined to host RNAs, preferentially at guide-matched sites.
+### Block `ev-samsoniella`: RNA-seq reads from one study of the fungus *Samsoniella hepiali* show a group I intron-like element joined to host RNAs, preferentially at guide-matched sites.
 
 In eight poly(A) RNA-seq libraries, reads ran from the element’s 3′-terminal guanosine into host RNA at 1,388 sites. These junctions were precise: in a subset of four libraries, 615 junctions fell at this guanosine and only 3 across the preceding 41 positions (Fig. 2a). They were also recurrent, with 186 sites appearing in more than one library, compared with 8 expected by chance. If the junctions came from copies of the element inserted in the genome, intact host RNA should be scarce. At 230 sites checked in one library, however, intact host reads far outnumbered junction fragments (3.9 million compared with 286), so those sites are not fixed insertions. The 22 sites with at least ten fragments, which this test did not include, passed it in a separate count (intact reads at least tenfold ahead at each). If the junctions instead arose by reverse splicing, the element’s guide should pair with the three host nucleotides just upstream of each site. These nucleotides would be lost from the joined RNA, so they were identified from the genome. They could pair fully with the guide at 39% of all sites, far above the 4.4% expected from base composition (Fig. 2b). A relaxed motif that also allows A opposite C occurred at 74% of sites (12.2% expected), and motifs for other lineages’ guides occurred at 0–8%. Together, these results support guide-directed cleavage or joining of host RNA in this fungus.
 
@@ -29,7 +42,7 @@ RNA-seq reads from one study of the fungus *Samsoniella hepiali* show a group I 
 - **Method** A custom program mapped the sequence beyond the terminal guanosine by exact, unique 20-nucleotide matches. PCR duplicates and genomic copies were excluded, as were 22 sites with at least ten fragments. Expected guide pairing was calculated from the base composition within 100 nucleotides of each junction. To estimate recurrence by chance, junctions were randomly reassigned 200 times among relaxed-motif positions within 500 nucleotides of each site. One switching test measured enrichment of the relaxed motif in 44 control chimeras, and the other counted how often the 98 most-used sites were joined to poly(A) or to RNAs other than the element. The motif, position, recurrence, and switching tests were specified in advance, as was the test in the two other fungi.
 - **Outputs** For each site, junction fragments per library, recurrence, intact host reads, and junctions that lack the element. Across sites, the frequency of each motif against its controls and the number of junctions at each position of the element.
 
-### RNA-seq reads from other fungi, protists, and a glass sponge reveal similar junctions with host RNAs, often at sites that match each element’s guide.
+### Block `ev-species`: RNA-seq reads from other fungi, protists, and a glass sponge reveal similar junctions with host RNAs, often at sites that match each element’s guide.
 
 Guides differ among lineages, so the junction sites in each species were compared with the guides of that species. The share of matching sites far exceeded a 2% background in both a glass sponge (64 of 100 sites) and the ciliate *Paramecium calkinsi* (31% of 2,271 sites; Fig. 1b). In one study of the diatom *Skeletonema*, 33 of 35 joined RNAs matched one of three expressed guides. By contrast, these guides matched only 19% of control chimeras (chimeric reads that lack the element). Guide-matched sites also predominated in the water mold *Pythium* and in one library from the rice blast fungus (457 of 546 sites). Plants infected with this fungus provided a test of whether the junctions are artifacts formed after cell lysis. Because lysis mixes fungal and plant RNAs, such artifacts should involve both. Instead, in six studies of infected plants, the joined mRNAs were almost exclusively fungal. A separate set of infected cereal leaves likewise gave 351 sites in fungal RNA but only 3 in plant RNA, where over 400 were expected from mixing. This bias toward fungal RNA argues against joining after lysis in those leaves.
 
@@ -40,7 +53,7 @@ Guides differ among lineages, so the junction sites in each species were compare
 - **Method** Custom programs identified reads that split at the element’s terminal guanosine. Junctions from *Skeletonema* cultures and the *Thalassiosira* clone counted as new unless they were also detected in DNA of the same study, clone, or species. Guide matches were scored over the three lost nucleotides upstream of each site, with control chimeras or shuffled guides as the baseline. In mixed samples, the joined RNAs were assigned to species, and the counts were compared with those expected from mixing.
 - **Outputs** Counts of junction sites and guide matches, and the origins of the joined RNAs, for each species.
 
-### Genome assemblies place the group I intron-like elements outside ribosomal DNA, and many fungal copies bear the marks of retrotransposition.
+### Block `ev-genomes`: Genome assemblies place the group I intron-like elements outside ribosomal DNA, and many fungal copies bear the marks of retrotransposition.
 
 Of about 11,000 fungal genomes surveyed, some 1,170 carried the element outside ribosomal DNA (about 6,900 copies in total). Such elements also occur in water molds, diatoms, *Dictyostelium*, ciliates, and a glass sponge. An element that spliced itself onto retrotransposon RNA and was then copied into DNA would form the 5′ end of a new insertion, followed by the retrotransposon’s 3′ end. Consistent with this route, fungal copies often adjoined the 3′ end of a LINE retrotransposon (Fig. 1c). Many copies (505 of 1,133 tested, compared with 77 in a negative control) were also flanked by target-site duplications, which mark retrotransposition (Fig. 3a). If the copies arose by splicing, their junction sites should match the guide. Such matches were found in 50 of 138 fungal lineages, compared with 10 lineages when guides were shuffled (*P* < 0.001; Fig. 3b). An ordinary intron would match its site too, and some copies are indeed whole introns. However, an intron keeps the upstream host sequence as an exon, whereas splicing onto another RNA would discard it. Fungal copies at the 5′ end of an insertion retained this sequence about as rarely as control copies with the same target motif (7.3% of 1,527 copies, against 6.8%) and are therefore not ordinary introns.
 
@@ -55,7 +68,7 @@ Many fungal copies of the group I intron-like element bear marks of retrotranspo
 - **Method** Elements were sought by their conserved nucleotides and their fold, which was assigned by eye. The genomes were also searched with cmsearch (Rfam models) and DIAMOND blastx (E ≤ 0.001). Target-site duplications had to span at least 12 nucleotides and were compared with a swapped negative control. Copies that shared a genus name and a guide formed one lineage, and pairing over three nucleotides (G·U allowed) was tested against 10,000 guide shuffles. The second test of matching required each lineage to have three or more separate DNA breakpoints that matched its guide. The intron test allowed two mismatches in the upstream sequence, and the apparent whole introns came from boletes, truffles, and Russulales. The intron and lineage tests were specified in advance, but one mismatch in locating guides was allowed post hoc.
 - **Outputs** For each copy, the sequences of its junction, guide, and element-free site. For each group of copies, the share with target-site duplications and the share with upstream host sequence. For each lineage, its guide matches.
 
-### Published studies provide precedents for two proposed steps: guided splicing onto other RNAs and spread with a retrotransposon.
+### Block `ev-literature`: Published studies provide precedents for two proposed steps: guided splicing onto other RNAs and spread with a retrotransposon.
 
 The closest precedent for the first step is the *Tetrahymena* group I intron, which reverse-spliced into ribosomal RNA in living *Escherichia coli* [2]. Besides integrating fully at one site, the intron joined 11 other guide-matched sites by its 3′ end alone [2], forming junctions like those in the *Samsoniella* reads. In vitro, a *Tetrahymena* intron had earlier reacted at many secondary sites in *E. coli* 23S rRNA besides its preferred site, which matched its natural splice junction [6]. Partial reactions like those at the 11 sites were later seen with altered guides [3] and with a *Didymium* intron in yeast [7]. A bacterial group II intron [8] and an engineered ribozyme [9] also use base pairing to target mRNAs, although the engineered reaction keeps the upstream sequence that the element would discard. For the second step, host retroelements were suggested to supply the reverse transcriptase for copying into DNA [2], and the precedents are ribozymes that travel in mobile elements. In bacterial IStrons, a group I ribozyme is fused to a DNA transposon [10], and in *Drosophila*, some noncoding elements carry both a self-cleaving ribozyme and a fixed 3′ end from the retrotransposon that mobilizes them [11]. Two features would set the fungal and protist elements apart: their retrotransposon end would be acquired by base pairing rather than fixed, and they lie outside ribosomal DNA, unlike all nuclear group I introns in a 2013 review [12]. The cited papers did not describe a natural group I intron-like element with both features.
 
@@ -66,12 +79,14 @@ The closest precedent for the first step is the *Tetrahymena* group I intron, wh
 - **Method** Prior work was sought in PubMed Central full texts and in the cited papers, at least four of which were examined without their full texts [1][3][9][14]. The reactions and elements described there were compared with the conjecture in terms of location in the genome, target selection, and route into DNA.
 - **Outputs** The closest precedents and rival mechanisms in the literature, and the proposed steps for which experimental evidence is lacking.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If group I intron-like elements splice themselves onto other RNAs and spread via retrotransposons…*
 
 1. **Is the element a natural RNA recombinase that splices one host transcript to another?** A ribozyme that swaps pieces between transcripts could make mRNAs that no single gene encodes. In vitro, a shortened *Tetrahymena* group I intron cuts and rejoins short RNAs [15], and in cells, a *Lactococcus* group II intron fuses different mRNAs [8]. Once joined to a host RNA, the element resembles a half-spliced intron and may attach that RNA to the cut, guide-matched end of another transcript. Even rare fusions could show how a selfish RNA evolves into an enzyme that splices other RNAs.
 2. **Does splicing let the element switch between unrelated retrotransposons, even those that favor their own RNA?** By changing partners, a mobile RNA could outlive the retrotransposons whose enzymes it borrows. Retrotransposons can be selective: human LINE-1 proteins preferentially mobilize their own RNA [16], and an eel LINE’s enzyme recognizes a conserved 3′ tail [17]. Favoring sites with a three-nucleotide match, the element could splice onto a LINE RNA at such a site, gaining that RNA’s tail and perhaps the enzymes already bound there. Near-identical fungal copies bearing tails from unrelated LINEs might reveal such switches and help explain the element’s wide distribution.
+
+### Block `refs`
 
 1. Woodson & Cech 1989, Cell. “Reverse self-splicing of the tetrahymena group I intron: Implication for the directionality of splicing and for intron transposition.” Examined reverse self-splicing of the *Tetrahymena* group I intron and its implications for the directionality of splicing and for intron transposition. [Link](https://doi.org/10.1016/0092-8674%2889%2990971-9)
 2. Roman & Woodson 1998, Proceedings of the National Academy of Sciences. “Integration of the *Tetrahymena* group I intron into bacterial rRNA by reverse splicing in vivo.” The *Tetrahymena* group I intron reverse-spliced into *Escherichia coli* 23S rRNA in vivo at the homologous junction, with partial reaction at 11 guide-complementary novel sites. [Link](https://doi.org/10.1073/pnas.95.5.2134)
@@ -91,7 +106,7 @@ The closest precedent for the first step is the *Tetrahymena* group I intron, wh
 16. Wei et al. 2001, Molecular and Cellular Biology. “Human L1 Retrotransposition: cis Preference versus trans Complementation.” In cultured human cells, LINE-1 proteins predominantly mobilized the RNA that encoded them and mobilized other cellular RNAs at much lower frequencies. [Link](https://doi.org/10.1128/mcb.21.4.1429-1439.2001)
 17. Kajikawa and Okada 2002, Cell. “LINEs Mobilize SINEs in the Eel through a Shared 3′ Sequence.” In HeLa cells, the reverse transcriptase of an eel LINE recognized both the LINE’s conserved 3′ tail and the similar tail of a short partner element (a SINE). [Link](https://doi.org/10.1016/s0092-8674%2802%2901041-3)
 
-### *Samsoniella* RNA-seq
+### Block `dat1`: *Samsoniella* RNA-seq
 
 Eight poly(A) RNA-seq libraries and one library used to define the relaxed motif of *Samsoniella hepiali*, one study
 
@@ -106,13 +121,13 @@ Eight poly(A) RNA-seq libraries and one library used to define the relaxed motif
 - [SRR29464657](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29464657)
 - [SRR29464658](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29464658)
 
-### *Samsoniella* genome assembly
+### Block `dat2`: *Samsoniella* genome assembly
 
 Host genome assembly of *Samsoniella hepiali* used to place junction sites
 
 - [GCA_001455915.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001455915.2/)
 
-### Predicted-junction genera
+### Block `dat3`: Predicted-junction genera
 
 RNA-seq and assemblies of *Harringtonia lauricola* and *Cercospora sojina* for tests of predicted junctions
 
@@ -125,7 +140,7 @@ RNA-seq and assemblies of *Harringtonia lauricola* and *Cercospora sojina* for t
 - [SRR32993894](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32993894)
 - [GCA_002534735.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002534735.1/)
 
-### *Chlorociboria* direct RNA
+### Block `dat4`: *Chlorociboria* direct RNA
 
 Direct RNA reads of *Chlorociboria aeruginascens*, in whose genome no element copy was found
 
@@ -140,7 +155,7 @@ Direct RNA reads of *Chlorociboria aeruginascens*, in whose genome no element co
 - [SRR28046539](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28046539)
 - [SRR28046540](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28046540)
 
-### Fungal genome assemblies
+### Block `dat5`: Fungal genome assemblies
 
 135 accessions (134 distinct fungal assemblies) for the intron and lineage tests
 

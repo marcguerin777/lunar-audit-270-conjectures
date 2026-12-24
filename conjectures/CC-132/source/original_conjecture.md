@@ -1,20 +1,34 @@
-# CC-132: Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine
+# Original Conjecture CC-132 — Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/132
-- Catalog version: 1 (2026-12-17T16:20:14Z)
-- Official content_sha256: 30e85b695721dce178f474cf30d54b8e40f6b49fd0b3464cf236b0f281c86162
+- **Official URL**: https://conjectures.claude.com/c/132
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:14Z
+- **Content SHA-256**: `30e85b695721dce178f474cf30d54b8e40f6b49fd0b3464cf236b0f281c86162`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-homologues-chart.svg` | HTTP 200 | 18078 bytes | SHA-256 `1819598d45f61ff021acafe228d91b4fa44b33b5e76f6d2a699bdc966cffab47` | https://conjectures.claude.com/data/c/132/v1/files/1819598d45f61ff021acafe228d91b4fa44b33b5e76f6d2a699bdc966cffab47-18078/figures/ev-homologues-chart.svg
+- `figure.svg` | HTTP 200 | 40837 bytes | SHA-256 `a3ff3a78006ad07cafd7fc4463fef08e50a9028cd2b908de1ac1e1c17c7c7564` | https://conjectures.claude.com/data/c/132/v1/files/a3ff3a78006ad07cafd7fc4463fef08e50a9028cd2b908de1ac1e1c17c7c7564-40837/figure.svg
+- `share.png` | HTTP 200 | 51768 bytes | SHA-256 `b610f8e9a3fa6690c96e96c01ed2f9e3d7684674d08e76c33a72db7ce01316d1` | https://conjectures.claude.com/data/c/132/v1/files/b610f8e9a3fa6690c96e96c01ed2f9e3d7684674d08e76c33a72db7ce01316d1-51768/share.png
+- `figures/ev-trna-chart.svg` | HTTP 200 | 30601 bytes | SHA-256 `dd509fd75ca3f6565fd48053b6dd51d183fef417321242e1c91a224f485964ab` | https://conjectures.claude.com/data/c/132/v1/files/dd509fd75ca3f6565fd48053b6dd51d183fef417321242e1c91a224f485964ab-30601/figures/ev-trna-chart.svg
+- `figures/ev-relatives-chart.svg` | HTTP 200 | 18533 bytes | SHA-256 `fb915a4c9e30d6aa71c42d9732b9a556a785268759ca99772c2d5a88906eb560` | https://conjectures.claude.com/data/c/132/v1/files/fb915a4c9e30d6aa71c42d9732b9a556a785268759ca99772c2d5a88906eb560-18533/figures/ev-relatives-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The genetic code is nearly universal, and bacteria rarely reassign a codon from one amino acid to another. If the conjecture is correct, some giant DNA elements carried by lake bacteria would be an exception, reading the isoleucine codon AUA mostly as leucine. By supplying a tRNA for this codon, such an element could bring the new meaning into a host whose genes still use AUA for isoleucine. Two genetic codes would then coexist in one cell.
 
+### Block `sum`
+
 A codon can gain a new meaning when its tRNA is charged with a different amino acid [1][2][3]. Reassignment has been reported for stop codons in phages [4][5], some of which encode their own tRNAs for the new code [4][6] and are predicted to infect standard-code bacteria [4]. Reassignment has also been reported for arginine codons in bacteria [7][8] and predicted for a bacterial threonine codon [9][10]. Metagenomes from Lake Mendota now reveal a further candidate, the isoleucine codon AUA, in a circular, probably extrachromosomal DNA element of about 500 kb (Fig. 1a). This element uses AUA mostly where homologous proteins, including bacterial ones, have leucine. Of 96 AUA codons in conserved regions, 82 align with leucine and only 4 with isoleucine in a relative that almost never uses AUA (Fig. 1b). Four related lineages from other lakes share this bias. Moreover, transcribed genes of the Mendota element encode a tRNA whose anticodon matches AUA but whose structure has features of leucine tRNAs. The element and its AUA-using lake relatives may thus read this codon mostly as leucine (Fig. 1a, c).
+
+### Block `fig`
 
 ![A host tRNA reads the codon AUA as isoleucine, while a leucine-like tRNA from a giant circular DNA element is proposed to read it mostly as leucine in the same lake bacterium, and bars show that the element’s AUA aligns mostly with leucine in a relative, unlike the control codon AUU, and that its tRNA shares a set of four bases with most short-armed leucine tRNAs but with none of 54 other tRNA(UAU).](figure.svg)
 
 Some giant DNA elements may read the isoleucine codon AUA mostly as leucine. (a) A probably extrachromosomal element of about 500 kb from Lake Mendota encodes a tRNA(UAU) that matches AUA with its anticodon and has four leucine-type bases (A15, G21, U48, and A73; dots), whereas the element’s unidentified host presumably reads AUA as isoleucine. One bacterium may thus use two codes (host mRNA, left; element mRNA, right). Solid lines mark known or observed features, except the host’s presumed isoleucine reading, and dashed lines mark proposed ones. (b) In conserved regions, a nearly AUA-free relative has leucine at 82 of the element’s 96 AUA sites and isoleucine at 4. At 51 sites where the element uses the control isoleucine codon AUU, this relative has leucine at 6 and isoleucine at 30. (c) All four leucine-type bases occur in both of the element’s tRNA(UAU) genes and in 31 of 37 genes for short-armed leucine tRNAs, which lack a long variable arm, but in none of 54 control AUA-matching tRNA(UAU) genes from other genomes. Neither charging nor decoding has been measured.
 
-### Codon alignments show that the Lake Mendota element and four related lineages use AUA mostly where a relative with almost no AUA codons has leucine.
+### Block `ev-relatives`: Codon alignments show that the Lake Mendota element and four related lineages use AUA mostly where a relative with almost no AUA codons has leucine.
 
 A distant relative of the Mendota element, from Lake Loclat, almost never uses AUA, so its protein sequences do not depend on how this codon is read. In conserved regions, this relative had leucine at 82 of the 96 sites where the element has AUA, and isoleucine at only 4 (Fig. 2). Four related lineages from other lakes showed the same bias. However, about 95% of the AUA codons are followed by G, suggesting an alternative to reassignment. The elements avoid the DNA sequence CTAG, which arises wherever G follows the leucine codon CUA, and mutation of CTAG to ATAG would place AUA at leucine sites even if AUA still encoded isoleucine. Three controls argue against this explanation. First, AUA was not rarer at the most conserved leucine sites, where isoleucine should be least tolerated. Second, mutation alone should create ATAG in every reading frame and between genes, yet the Mendota element had a large excess of in-frame ATAG (992 copies, compared with 2 in another nearly AUA-free relative), a smaller excess elsewhere inside genes (691 copies, compared with 318), and no excess between genes. Third, in 12 unrelated microbial lineages that also avoid CTAG, AUA followed by G aligned more often with isoleucine (41–59% of sites) than with leucine (10–22%; Fig. 2). These results favor reassignment of AUA over mutation alone.
 
@@ -29,7 +43,7 @@ The Mendota DNA element uses AUA mostly where a nearly AUA-free relative has leu
 - **Method** A custom program built ungapped alignments of conserved regions between exact five-residue matches, with AUA masked. The codons AUU, AUC, CUN, and UUA and reversed protein sequences served as controls. For the AUU and CUU controls, sites where the relative had the same codon were not counted. The unrelated lineages had CTAG at 5% or less of its expected frequency, G after at least 60% of AUA codons, and no tRNA(UAU) gene detected by tRNAscan-SE. They were aligned with bacterial homologs of 50–70% identity. The tRNA(UAU) gene was also sought in the relatives’ raw reads and was used to select runs for the wider survey. The test of codon interchange among Mendota variants was specified in advance, as was the wider survey’s low-powered test (scored per run). The survey’s other test (scored per lineage) followed a pilot. A protein language model gave upper 95% bounds on the isoleucine share at 814 AUA sites of relatives. Trees were inferred with custom programs and IQ-TREE 3.1.3.
 - **Outputs** Aligned amino acid at each codon site, leucine and isoleucine counts per lineage, and branch support.
 
-### Homologous proteins from diverse bacteria also have leucine far more often than isoleucine where the Mendota element uses AUA.
+### Block `ev-homologues`: Homologous proteins from diverse bacteria also have leucine far more often than isoleucine where the Mendota element uses AUA.
 
 For a comparison beyond its relatives, the Mendota element’s proteins were aligned with homologs from 2,022 bacterial genomes. Homologs with 50–70% amino acid identity had leucine at 60 of 74 AUA sites and isoleucine at only 2 (Fig. 3). A second set of 200 genomes gave a similar result at largely the same sites, with leucine at 39 of 53 AUA sites and isoleucine at only 1. This bias toward leucine distinguished AUA from the other isoleucine codons, AUC and AUU. At highly conserved sites in the larger set, AUA in its usual context (followed by G) aligned with leucine 35 times and never with isoleucine (Fig. 3). In the same context, AUC and AUU instead aligned more often with isoleucine (30 times) than with leucine (13 times). The bias also set the element apart from most neighboring microbes, because in core genes of microbes from the same water, AUA aligned with leucine about as rarely as AUC and AUU did (9.6% of AUA sites, compared with 9.0% of AUC and AUU sites). Likewise, isoleucine outnumbered leucine at AUA in all seven candidate host genera, including the leading candidate, *Limnocylindrus* (Chloroflexota). Together, these comparisons suggest that the element’s AUA codons are read mostly as leucine. Similar predictions for AUA were doubted in mitochondria [11][12] and listed without comment for five viral sequences [6] and one bacterial assembly [10].
 
@@ -44,7 +58,7 @@ Bacterial homologs mostly have leucine where the Mendota element, a giant DNA el
 - **Method** AUA was masked in all alignments. DIAMOND aligned the element’s proteins to the 2,022 genomes and the core genes to about 670 genomes, and each taxonomic class cast one vote at sites covered by at least three classes. In homologs of 40–70% identity from the 2,022 genomes, a site was counted as highly conserved if 10 or more classes covered it and at least 95% of them agreed. For the 200-genome and Chloroflexota sets, a custom Smith-Waterman program (BLOSUM62) aligned the element’s proteins to six-frame translations, and each site was assigned the commonest residue type among at least three genomes. The expected shares and the minimum of 100 sites per identity range were specified in advance. The exploratory host search used closest protein matches and gene trees (IQ-TREE 3.1.3, FastTree 2.2.0).
 - **Outputs** Aligned amino acid at each site, leucine and isoleucine shares per codon and identity range, and the closest bacterial class per conserved protein.
 
-### Gene sequences show that the Mendota element encodes a tRNA whose anticodon matches AUA but whose structure has features of leucine tRNAs.
+### Block `ev-trna`: Gene sequences show that the Mendota element encodes a tRNA whose anticodon matches AUA but whose structure has features of leucine tRNAs.
 
 The Mendota element has two genes for tRNA(UAU), whose anticodon is complementary to AUA. This anticodon does not ensure charging with isoleucine, as shown in *Lactobacillus plantarum* [13]. Nor does it preclude charging with leucine, because leucyl-tRNA synthetase, at least in *Escherichia coli*, ignores the anticodon and recognizes identity determinants elsewhere in the tRNA. Although the element’s tRNA is short-armed, lacking the long variable arm of most leucine tRNAs, it has all seven of the determinants examined, three of which distinguish leucine tRNAs from others. By contrast, none of 434 short-armed non-leucine tRNAs from 13 selected bacterial genomes had all seven (Fig. 4b). The element’s tRNA also resembles leucine tRNAs in its three-pair D stem and in the nucleotides A73, A15, U48, and G21 (Fig. 4a). These four nucleotides occurred together in 31 of 37 surveyed short-armed tRNAs with leucine anticodons (Fig. 4b), but only rarely in a wider survey of short-armed bacterial and viral tRNA(UAU) genes. Among the lake elements, the leucine-like tRNA(UAU) is associated with AUA use, as it was detected in all five AUA-using lineages but not in three relatives that almost never use AUA (two incompletely assembled). In raw reads, four kinds of nearly AUA-free relatives, all of one group, also lacked exact matches to this gene in at least one run each. By contrast, this type of gene was present in all nine runs (one by near matches) of three AUA-using lineages found in a further search. At least one of these three lineages is among the five above. Structure and distribution thus make this tRNA a candidate for reading AUA as leucine, as proposed for a leucine-charged nematode tRNA(UAU) [14][15].
 
@@ -59,7 +73,7 @@ The Mendota element’s tRNA matches the isoleucine codon AUA but resembles leuc
 - **Method** Infernal (Rfam RF00005) and a custom program located tRNA genes, whose structural features were surveyed in exploratory analyses. The tRNA(UAU) locus was sampled in all five AUA-using lake lineages (the fifth in raw reads of run ERR12084903). The element’s tRNA and the 434 comparison tRNAs were scored for published determinants of the *E. coli* leucyl- and isoleucyl-tRNA synthetases. Amino acid specificity was predicted, with anticodons masked, by tRNAscan-SE models and three custom classifiers. For viruses whose tRNA(UAU) had A73, A15, U48, G21, and a three-pair D stem, residues at AUA sites were counted post hoc in homologs of 45–80% identity. The same features were noted post hoc in the tRNA(CAU) of T4-type phages, which in T4 accepts isoleucine [16].
 - **Outputs** Anticodon, variable-arm length, structural features, and identity determinants per tRNA gene, and presence of a tRNA(UAU) gene per lineage.
 
-### Lake Mendota metatranscriptomes show that the element produces mRNAs containing AUA and that its tRNA(UAU) genes are transcribed.
+### Block `ev-transcripts`: Lake Mendota metatranscriptomes show that the element produces mRNAs containing AUA and that its tRNA(UAU) genes are transcribed.
 
 RNA assemblies from two days of sampling in Lake Mendota were searched for the element’s transcripts. Its flagellin mRNA was detected in 27 of the 28 assemblies, whereas none of 44 assemblies from two control lakes yielded any of the element’s transcripts. Across six of the element’s mRNAs, AUA was far more frequent than in other G+C-rich transcripts from Lake Mendota (8.2 compared with 0.6 per 1,000 codons). Even the nine genes detected most often in deeper assemblies did not avoid AUA (11.4 per 1,000 codons, compared with 7.9 across the element’s largest contig). This usage is consistent with efficient decoding of AUA. Transcripts of tRNA(UAU), the candidate for this decoding, were sought in the raw reads of 42 RNA runs that matched the element, most of them from Lake Mendota. Ten fragments from strand-specific runs spanned the anticodon, and nine of them came from the sense strand, indicating that the tRNA genes are transcribed.
 
@@ -70,12 +84,14 @@ RNA assemblies from two days of sampling in Lake Mendota were searched for the e
 - **Method** RNA assemblies were searched for exact 20-mers and 24-mers of the element with a custom program. A match required two 20-mers per contig, a cutoff chosen after a control with unrelated DNA but before RNA was examined. In-frame AUA was counted per 1,000 codons, anticodon-spanning fragments were counted by strand, and read density over the tRNA locus was measured across all 42 runs. The unrelated-DNA and control-lake tests were specified in advance, whereas the exclusion of the mislabeled run and the AUA count in the nine genes were post hoc.
 - **Outputs** Detection per gene and sample, AUA frequency per set of transcripts, anticodon-spanning fragments per strand, and read density across the tRNA locus.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some giant DNA elements read the isoleucine codon AUA mostly as leucine…*
 
 1. **Did the new code evolve because it masks mutations caused by DNA methylation at CTAG?** Changing the genetic code should damage proteins, yet here it may have protected them. Although the Mendota element lacks the intergenic ATAG excess expected from mutation alone, the elements avoid CTAG, and about 95% of the AUA codons precede G, as if CTAG-to-ATAG mutations kept changing leucine to isoleucine until a tRNA masked them. Methylation could be responsible: CTAG carries N4-methylcytosine [17] in the archaeon *Haloferax volcanii*, and one *Salmonella* system adding this mark raises C-to-A mutation about 500-fold [18] at its own targets. An answer might show that methylation can steer which codon changes meaning.
 2. **Do the elements impose their code by disabling the host’s own AUA-reading tRNA?** Two genomes that share ribosomes may compete over the genetic code itself. In the yeast *Ascoidea asiatica*, a codon contested by serine and leucine tRNAs avoids conserved leucine sites [19], yet the Mendota element uses AUA at such sites, as if unopposed. The element might cleave its bacterial host’s rival tRNA or block TilS, the tRNA-modifying enzyme that enables AUA reading [20] in *Escherichia coli*. Either activity could explain why some elements almost never use AUA whereas others use it mostly at leucine sites.
+
+### Block `refs`
 
 1. Vargas-Rodriguez et al. 2021, Proceedings of the National Academy of Sciences. “Bacterial translation machinery for deliberate mistranslation of the genetic code.” Some duplicated, seemingly canonical bacterial aminoacyl-tRNA synthetases were repurposed for deliberate mistranslation, letting a single sense codon encode two amino acids. [Link](https://doi.org/10.1073/pnas.2110797118)
 2. Mukai et al. 2017, Nucleic Acids Research. “Transfer RNAs with novel cloverleaf structures.” Identified bacterial allo-tRNAs, some of which inserted an amino acid set by their identity elements rather than their anticodon in *Escherichia coli*. Species with the anticodon UAU were the most abundant group, but none of six converted to amber suppressors supported translation, and two caused cell death. [Link](https://doi.org/10.1093/nar/gkw898)
@@ -98,14 +114,14 @@ RNA assemblies from two days of sampling in Lake Mendota were searched for the e
 19. Mühlhausen et al. 2018, Current Biology. “Endogenous Stochastic Decoding of the CUG Codon by Competing Ser- and Leu-tRNAs in Ascoidea asiatica.” In the yeast *Ascoidea asiatica*, CUG encoded both serine and leucine and never occupied conserved sites for either, whereas related yeasts had lost one competing tRNA’s function. [Link](https://doi.org/10.1016/j.cub.2018.04.085)
 20. Soma et al. 2003, Molecular Cell. “An RNA-Modifying Enzyme that Governs Both the Codon and Amino Acid Specificities of Isoleucine tRNA.” In *Escherichia coli* and *Bacillus subtilis*, the essential enzyme TilS formed lysidine, the anticodon modification that switches an isoleucine tRNA from reading AUG to AUA. [Link](https://doi.org/10.1016/s1097-2765%2803%2900346-0)
 
-### Lake Mendota metagenome
+### Block `dat1`: Lake Mendota metagenome
 
 JGI assembly of 8 Nov 2005 holding the element’s 341-kb and 45.7-kb contigs
 
 - [3300042400](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300042400)
 - [SRR27420602](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27420602)
 
-### Lake Loclat metagenome
+### Block `dat2`: Lake Loclat metagenome
 
 Co-assembly of 44 Lake Loclat samples holding the 440-kb nearly AUA-free relative
 
@@ -113,13 +129,13 @@ Co-assembly of 44 Lake Loclat samples holding the 440-kb nearly AUA-free relativ
 - [3300045730](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300045730)
 - [ERZ1426830](https://www.ebi.ac.uk/ena/browser/view/ERZ1426830)
 
-### Lake Erie metagenome
+### Block `dat3`: Lake Erie metagenome
 
 Western Basin sample of 2014 holding the 31 analyzed contigs of an AUA-using relative
 
 - [3300008261](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300008261)
 
-### Other lake relatives
+### Block `dat4`: Other lake relatives
 
 Assemblies with two more nearly AUA-free relatives (Lake Mendota, 3300049596; Canada, 3300045402), a Mendota relative that rarely uses AUA (3300042291), and German, Czech, and Canadian AUA-using relatives
 
@@ -130,11 +146,11 @@ Assemblies with two more nearly AUA-free relatives (Lake Mendota, 3300049596; Ca
 - [PRJEB47226](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB47226)
 - [ERZ28593657](https://www.ebi.ac.uk/ena/browser/view/ERZ28593657)
 
-### GTDB release r232
+### Block `dat5`: GTDB release r232
 
 Public genomes behind the 200-genome homolog set and the host search
 
-### *Limnocylindrus* genomes
+### Block `dat6`: *Limnocylindrus* genomes
 
 Public *Limnocylindrus* genomes used for the host search, including Lake Mendota MAGs
 
@@ -143,12 +159,12 @@ Public *Limnocylindrus* genomes used for the host search, including Lake Mendota
 - [GCA_038914275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038914275.1/)
 - [PRJNA1158976](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1158976)
 
-### Further genomes
+### Block `dat7`: Further genomes
 
 Genomes of Bay et al. 2025 included in the wide searches
 
 - [PMC12638822](https://pmc.ncbi.nlm.nih.gov/articles/PMC12638822/)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

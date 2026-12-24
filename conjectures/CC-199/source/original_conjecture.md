@@ -1,20 +1,33 @@
-# CC-199: Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate
+# Original Conjecture CC-199 — Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate
 
-- Official URL: https://conjectures.claude.com/genome-gazing/199
-- Catalog version: 1 (2026-12-17T16:20:56Z)
-- Official content_sha256: a0cb5e8c886fa8f428adc5da1fab41b06688ef495f61eb7e35e6930b699e20b8
+- **Official URL**: https://conjectures.claude.com/c/199
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:56Z
+- **Content SHA-256**: `a0cb5e8c886fa8f428adc5da1fab41b06688ef495f61eb7e35e6930b699e20b8`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 74459 bytes | SHA-256 `138c015f6d9c0b1399eb37519384d2672ea622d5e7a17ad5765bd59032592b27` | https://conjectures.claude.com/data/c/199/v1/files/138c015f6d9c0b1399eb37519384d2672ea622d5e7a17ad5765bd59032592b27-74459/figure.svg
+- `figures/ev-codons-chart.svg` | HTTP 200 | 29551 bytes | SHA-256 `1aad2aefacc2f81f1dcbc881a962a2f038fee8f392fbafe12bcc301e53b3c27c` | https://conjectures.claude.com/data/c/199/v1/files/1aad2aefacc2f81f1dcbc881a962a2f038fee8f392fbafe12bcc301e53b3c27c-29551/figures/ev-codons-chart.svg
+- `figures/ev-controls-chart.svg` | HTTP 200 | 28203 bytes | SHA-256 `7507f8a609079e7a120f6cf01228f9626d6576225a727bb2c1178a9da263cff8` | https://conjectures.claude.com/data/c/199/v1/files/7507f8a609079e7a120f6cf01228f9626d6576225a727bb2c1178a9da263cff8-28203/figures/ev-controls-chart.svg
+- `share.png` | HTTP 200 | 44123 bytes | SHA-256 `d421686259b2c5394fc10e528023315617da614f9a916c5ee8aaa2744c4edc5f` | https://conjectures.claude.com/data/c/199/v1/files/d421686259b2c5394fc10e528023315617da614f9a916c5ee8aaa2744c4edc5f-44123/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In the standard genetic code and its established variants, the codons CAA and CAG both specify glutamine. If the conjecture is correct, the archaeon *Sukunaarchaeum* and most of its known relatives would instead give the two codons different meanings, reading CAG mainly as glutamate. Because archaea first charge their glutamine tRNAs with glutamate and only then convert it to glutamine, a tRNA that escaped this conversion would keep its glutamate. Skipping a single enzymatic step could thus change the genetic code.
 
+### Block `sum`
+
 Reassignments of other sense codons have been predicted in bacteria [1][2] and archaea [3], and an engineered synthetase that charges only the CAG-reading tRNA has been suggested as a tool for reassigning codons [4]. Natural reassignments can be detected at conserved protein sites, where the amino acid shared by most homologs indicates what a codon encodes. Alignments of proteins from the extremely reduced genome of *Sukunaarchaeum* [5] and from ten uncultured relatives now show that CAG rarely occupies conserved glutamine sites in this lineage. Instead, CAG aligns with glutamate at 29 of its 47 conserved sites in *Sukunaarchaeum* and at 163 of 284 across the relatives (Fig. 1b). By contrast, CAA aligns mostly with glutamine, as does CAG in control genomes. Moreover, the lineage’s CAG-reading tRNA lacks a base pair that helps mark glutamine tRNAs for GatDE, the amidotransferase that converts their glutamate to glutamine [6] (Fig. 1a, c). *Sukunaarchaeum* and most of its known relatives may thus read CAG mainly as glutamate, whereas CAA remains mostly a glutamine codon.
+
+### Block `fig`
 
 ![In typical archaea GatDE converts the glutamate on the CAG-reading tRNA to glutamine, whereas in Sukunaarchaeum and most relatives this tRNA has G–C in place of A–U and may escape conversion and add glutamate at CAG, and bars show CAG mainly at conserved glutamate sites, CAA mainly at glutamine sites, and G–C in all 14 of the relatives' CAG-reading tRNA genes against 0.1% across archaea.](figure.svg)
 
 *Sukunaarchaeum* and most known relatives may read the glutamine codon CAG mainly as glutamate. (a) In typical archaea, the first acceptor-stem base pair (A–U) of the CAG-reading tRNA helps the amidotransferase GatDE (yellow) recognize the tRNA, and GatDE converts the attached glutamate (light orange) to glutamine. In *Sukunaarchaeum* and most relatives, this pair is G–C, which could let the tRNA escape conversion by a candidate GatDE. Dashes mark proposed steps. (b) At conserved protein sites, where at least 80% of homologs share one amino acid, CAG aligns with glutamate at 29 of 47 sites in *Sukunaarchaeum* and 163 of 284 in ten relatives, but with glutamine at only 1 and 6, respectively. The control glutamine codon CAA aligns with glutamine at 579 of 1,073 sites and glutamate at 115. Other residues are omitted. (c) All 14 CAG-reading tRNA genes from the relatives and related contigs have G–C. Among 6,040 such genes from surveyed archaea (control), 6 have G–C and 5,970 have A–U.
 
-### Protein alignments show that CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and in ten relatives combined, whereas CAA mainly occupies conserved glutamine sites.
+### Block `ev-codons`: Protein alignments show that CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and in ten relatives combined, whereas CAA mainly occupies conserved glutamine sites.
 
 Proteins from the metagenome-assembled genomes of ten *Sukunaarchaeum* relatives were aligned to Swiss-Prot homologs, whose conserved amino acids indicate what each codon encodes (Fig. 2a). Pooled across these genomes, CAG aligned with glutamate at 163 of its 284 conserved sites and with glutamine at only 6 (Fig. 2b). This glutamate share (57%) approached that of the standard glutamate codon GAG (65%). CAA showed the opposite preference, aligning with glutamine at 579 of its 1,073 conserved sites and with glutamate at 115. In the independently assembled *Sukunaarchaeum* genome [5], CAA again favored glutamine, whereas CAG aligned with glutamate at 29 of its 47 conserved sites and with glutamine at 1 (unblinded test). Moreover, CAA did not replace CAG as freely as a synonym should. Comparisons among *Sukunaarchaeum* relatives found only 32 CAG-to-CAA exchanges, compared with 274 expected, a far greater deficit than in other archaea with small genomes. An alternative to reassignment is that CAG simply drifted into glutamate sites by mutation from GAG. Because the same mutation turns the glutamate codon GAA into CAA, such drift should bring CAA into these sites as well. However, the pooled ratio of CAG to GAG at conserved glutamate sites far exceeded that of CAA to GAA (0.50 vs. 0.03, compared with 0.02 vs. 0.01 in 22 control genomes from outside the lineage), which favors reassignment over drift.
 
@@ -29,7 +42,7 @@ CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and ten pooled
 - **Method** The ten genomes grouped with *Sukunaarchaeum* (support 0.999) on a marker-gene tree built without regard to codons. Their reading frames were translated with CAG masked and searched against Swiss-Prot with phmmer (at least 30% identity over 70% of the homolog). A conserved site required at least three homologs and 80% agreement. Codon ratios came from Pfam searches (E ≤ 1e−8, consensus emission ≥ 0.5). *Sukunaarchaeum* reading frames, with CAG and CAA masked, were searched with DIAMOND, and conserved sites required ten reference genomes and 80% agreement. This test had preset criteria and followed an inspection of 14 sites in *Sukunaarchaeum* reads (DRR628309, DRR628310). Exchanges were counted between sequences at least 80–85% identical, and equivalent silent changes in the same genomes gave the expected number. Pfam scores and ESMFold2 confidence were compared before and after CAG was translated as glutamate.
 - **Outputs** Codon counts by conserved amino acid and codon ratios at conserved glutamate sites, per genome and pooled. Observed and expected codon exchanges. Score changes per protein after translation of CAG as glutamate.
 
-### Alignments of control genomes argue against a bias in the method, because CAG favors glutamine in every control with enough conserved sites.
+### Block `ev-controls`: Alignments of control genomes argue against a bias in the method, because CAG favors glutamine in every control with enough conserved sites.
 
 The controls included archaea with small genomes or high A+T content, two traits that could bias the method toward glutamate. In searches against Pfam protein domains, CAG aligned most often with glutamine in all 16 controls that had at least ten conserved CAG sites (Fig. 3a). It also favored glutamine in each of 40 still smaller archaeal genomes (0.30–0.47 Mb). In a positive control, the Pfam search recovered the reassignment reported in Njordarchaeales archaea [3], aligning the arginine codon CGG with tryptophan at 47 of 74 conserved sites. To compare the *Sukunaarchaeum* relatives directly with controls, CAG was then scored on a scale from glutamine-like (0) to glutamate-like (1). CAG scored near 0 across four A+T-rich controls, but between 0.61 and 0.95 in each of the nine relatives in this comparison (pooled score, 0.85; 95% interval, 0.79–0.91; Fig. 3b). With cutoffs adjusted to the observed counts, the same difference emerged in two analyses that were blinded to the codon and the conjecture. Both analyses assigned CAG to glutamate in all ten relatives, confidently in at least five, and neither made a false assignment in 36 control sequences.
 
@@ -44,7 +57,7 @@ Control genomes argue against a methodological bias toward glutamate. (a) CAG al
 - **Method** Twenty-two of the controls underwent the same Pfam search as the ten relatives, and the 40 small genomes were compared with 120 reference archaea. To place a codon on the glutamine-to-glutamate scale, the genes that contain it were aligned to Pfam models with that codon masked. A site was counted as informative if it favored glutamate or glutamine at least twofold. Criteria for the Pfam-searched controls and for the scale were specified before each run. For the two blinded analyses, the entries were shuffled and renamed, and each analysis used a different custom program. Cutoffs for the blinded analyses were adjusted after the control sequences had been seen.
 - **Outputs** Conserved amino acids at CAG sites per control genome. Position of CAG on the glutamine-to-glutamate scale per group, with 95% intervals. Blinded codon assignments per genome or fragment.
 
-### tRNA gene sequences point to a possible mechanism, because the CAG-reading tRNA of *Sukunaarchaeum* and all ten relatives lacks a base pair that marks glutamine tRNAs.
+### Block `ev-trna`: tRNA gene sequences point to a possible mechanism, because the CAG-reading tRNA of *Sukunaarchaeum* and all ten relatives lacks a base pair that marks glutamine tRNAs.
 
 The tRNA genes were compared at the first acceptor-stem base pair, which helps bacterial amidotransferases [7] and their archaeal counterpart GatDE [6][8] to recognize glutamine tRNAs. In *Methanothermobacter*, a tRNAGln mutant with G1:C72 had 50-fold lower amidotransferase activity in vitro, although GatE still bound the mutant [8]. In a survey of archaeal genomes, the first pair was the glutamine-type A1:U72 in 5,970 of 6,040 CAG-reading tRNA genes and G1:C72 in only 6. By contrast, it was G1:C72 in *Sukunaarchaeum* and in all 14 such genes from the ten relatives and related contigs (Fig. 1c). The CAA-reading tRNA did not share this change, retaining the glutamine-type A1 in *Sukunaarchaeum* and in all nine genes found elsewhere in the lineage. The 14 CAG-reading tRNAs also had some features of glutamate tRNAs. Thirteen had the base pair G51:C63, which occurred in all 61 reference glutamate tRNAs but in only 15 of 64 glutamine tRNAs. Two classifiers that predict a tRNA’s amino acid from its sequence, with the anticodon masked, each ranked glutamate first for five or six of the genes and above glutamine for all 14. In a separate, unblinded comparison with the acceptor stem masked, at least 12 of the genes still scored closer to glutamate tRNAs than to glutamine tRNAs, so the changes extend beyond the first pair. Among these changes, the loss of A1:U72 could allow the CAG-reading tRNA to escape amidation by GatDE and retain its glutamate (Fig. 1a).
 
@@ -55,7 +68,7 @@ The tRNA genes were compared at the first acceptor-stem base pair, which helps b
 - **Method** tRNA genes were identified by a full-length match to Rfam RF00005 of at least 25 bits or, in *Sukunaarchaeum*, with tRNAscan-SE. A custom cloverleaf-folding program surveyed 10,111 archaeal GTDB r232 representatives for well-folded tRNA(CUG) genes. Custom programs compared identity elements and sequence similarity. With positions 34–36 masked, two independent classifiers compared each gene with the tRNA classes of all 20 amino acids, and their accuracy was measured on classes other than glutamate and glutamine.
 - **Outputs** The nucleotides at the identity positions of each tRNA class. The amino acid that each classifier ranked first for each masked gene, and its choice between glutamate and glutamine.
 
-### Homology searches find candidate genes for GatDE, the amidotransferase that would keep CAA a glutamine codon in this lineage.
+### Block `ev-amidotransferase`: Homology searches find candidate genes for GatDE, the amidotransferase that would keep CAA a glutamine codon in this lineage.
 
 The ten *Sukunaarchaeum* relatives were searched for the two subunits of GatDE, which amidates the glutamate that archaea first attach to their glutamine tRNAs, converting it to glutamine [6]. All ten had a GatE-like gene, and nine had a probable GatD-like gene as well, identified by an asparaginase-type domain in six and by sequence alignment in three. The lineage also appears to encode a second amidotransferase, with GatA-like and GatB-like subunits. Each genome had a GatA-type amidase gene and two copies of a domain shared by GatE and GatB, as expected if both subunits are present. In six genomes, the candidate genes also matched the GatA, GatB, GatD, and GatE proteins annotated in *Sukunaarchaeum* (one GatB match was ambiguous). Amidation itself cannot have been lost altogether, because CAA still aligns mostly with glutamine. Instead, under the proposed mechanism, the candidate GatDE would continue to act on the CAA-reading tRNA but let the CAG-reading tRNA escape.
 
@@ -66,12 +79,14 @@ The ten *Sukunaarchaeum* relatives were searched for the two subunits of GatDE, 
 - **Method** Candidate subunits were identified by their Pfam domains, including GatB_N (GatE and GatB), asparaginase (GatD), and amidase (GatA), and by jackhmmer searches with the *Sukunaarchaeum* subunits. Genomes without a detected asparaginase domain were searched for GatD homologs by direct sequence alignment.
 - **Outputs** The candidate amidotransferase genes of each genome and the domains detected in them.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Sukunaarchaeum and most known relatives read the glutamine codon CAG mainly as glutamate…*
 
 1. **Does resembling a glutamate tRNA help the CAG-reading tRNA bind the archaeal elongation factor?** How easily the genetic code changes depends on how many safeguards a tRNA must evade. One safeguard in pea chloroplasts is the bacterial-type elongation factor, which delivers tRNAs to ribosomes but rejects glutamine tRNA carrying glutamate [9]. The CAG-reading tRNAs of *Sukunaarchaeum* relatives might bind the archaeal elongation factor tightly because most match glutamate tRNAs at base pair 51:63, which tunes binding in the bacterium *Thermus thermophilus* [10]. An answer could show whether codon reassignment takes only a tighter-binding tRNA or also a less selective factor.
 2. **Is CAG mistranslated as glutamate more often than CAA in microbes with the standard code?** Codons treated as exact synonyms may differ slightly in meaning even in ordinary microbes. Like archaea, most bacteria convert glutamate to glutamine on tRNA [11], and under some conditions mycobacteria substitute glutamate for glutamine at high rates [12]. In the bacterium *Acidithiobacillus ferrooxidans*, the CAG-reading tRNA shares structural features with glutamate tRNAs [13], so it might escape conversion more often than the CAA-reading tRNA. Such a bias could mean that *Sukunaarchaeum* turned a widespread error into a rule of its code.
+
+### Block `refs`
 
 1. Shulgina & Eddy 2021, eLife. “A computational screen for alternative genetic codes in over 250,000 genomes.” Screening over 250,000 bacterial and archaeal genomes found five new arginine codon (AGG, CGA, CGG) reassignments, all bacterial, with no validated archaeal reassignments. [Link](https://doi.org/10.7554/elife.71402)
 2. Fakih et al. 2026, Microbial Genomics. “A threonine-to-aspartate ACA codon reassignment in uncultivated Acidimicrobiales bacteria.” ACA was predicted to encode aspartate in a clade of uncultivated Acidimicrobiales, whose tRNA(UGU) lacks the G1:C72 threonine identity element. [Link](https://doi.org/10.1099/mgen.0.001896)
@@ -87,7 +102,7 @@ The ten *Sukunaarchaeum* relatives were searched for the two subunits of GatDE, 
 12. Javid et al. 2014, Proceedings of the National Academy of Sciences. “Mycobacterial mistranslation is necessary and sufficient for rifampicin phenotypic resistance.” Mycobacteria substituted glutamate for glutamine, and aspartate for asparagine, at high rates under specific growth conditions. [Link](https://doi.org/10.1073/pnas.1317580111)
 13. Salazar et al. 2003, Proceedings of the National Academy of Sciences. “Coevolution of an aminoacyl-tRNA synthetase with its tRNA substrates.” In *Acidithiobacillus ferrooxidans*, the CAG-reading glutamine tRNA shared two structural elements and a glutamyl-tRNA synthetase with both glutamate tRNAs, whereas a second synthetase preferred the CAA-reading tRNA. [Link](https://doi.org/10.1073/pnas.1936123100)
 
-### Clade metagenome assemblies
+### Block `dat1`: Clade metagenome assemblies
 
 Public metagenome assemblies and runs containing contigs of the *Sukunaarchaeum*-related genomes
 
@@ -103,7 +118,7 @@ Public metagenome assemblies and runs containing contigs of the *Sukunaarchaeum*
 - [GCA_041443065.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041443065.1/)
 - [GCA_041447055.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041447055.1/)
 
-### Control genomes
+### Block `dat2`: Control genomes
 
 Archaeal and bacterial genomes used as standard-code and known-reassignment controls
 
@@ -134,26 +149,26 @@ Archaeal and bacterial genomes used as standard-code and known-reassignment cont
 - [GCA_020854825.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020854825.1/)
 - [GCA_030606485.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030606485.1/)
 
-### Sukunaarchaeum genome
+### Block `dat3`: Sukunaarchaeum genome
 
 Published genome of *Sukunaarchaeum*, 238 kb; its codons and tRNA genes were counted
 
 - [AP040136](https://www.ncbi.nlm.nih.gov/nuccore/AP040136)
 
-### Reviewed Swiss-Prot proteins
+### Block `dat4`: Reviewed Swiss-Prot proteins
 
 35,368 reviewed protein chains of all archaea and ten bacterial model strains
 
-### GTDB r232 representatives
+### Block `dat5`: GTDB r232 representatives
 
 Representative archaeal genomes behind the tRNA(CUG) G1:C72 base rate and the *Sukunaarchaeum* codon counts
 
-### Pfam and Rfam models
+### Block `dat6`: Pfam and Rfam models
 
 Protein family models for conserved columns and the general tRNA model for tRNA calls
 
 - [RF00005](https://rfam.org/family/RF00005)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

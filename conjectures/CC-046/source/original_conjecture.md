@@ -1,20 +1,33 @@
-# CC-046: Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts
+# Original Conjecture CC-046 — Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts
 
-- Official URL: https://conjectures.claude.com/genome-gazing/46
-- Catalog version: 3 (2026-12-17T16:19:17Z)
-- Official content_sha256: b7208e459875f846a049809500ae052897b518e233655dc493f7198570ab1c14
+- **Official URL**: https://conjectures.claude.com/c/46
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:17Z
+- **Content SHA-256**: `b7208e459875f846a049809500ae052897b518e233655dc493f7198570ab1c14`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 35256 bytes | SHA-256 `18d9400a15628a5b5815583e2313c62feb61dea5065d93a3f12dc05751e9d11b` | https://conjectures.claude.com/data/c/46/v3/files/18d9400a15628a5b5815583e2313c62feb61dea5065d93a3f12dc05751e9d11b-35256/share.png
+- `figure.svg` | HTTP 200 | 31034 bytes | SHA-256 `3ed7dc7d14a771e5b03fe59cb0f1ef70b5ca0a1ed999a86e1ef100b21563302b` | https://conjectures.claude.com/data/c/46/v3/files/3ed7dc7d14a771e5b03fe59cb0f1ef70b5ca0a1ed999a86e1ef100b21563302b-31034/figure.svg
+- `figures/ev-owner-chart.svg` | HTTP 200 | 29530 bytes | SHA-256 `6e28475107654eb0b861adf5e598fa532fa488769d597b5dc4290e81ecc861a5` | https://conjectures.claude.com/data/c/46/v3/files/6e28475107654eb0b861adf5e598fa532fa488769d597b5dc4290e81ecc861a5-29530/figures/ev-owner-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 18934 bytes | SHA-256 `ec58ba2f42b850b8178728c3b2eb6a0f3bee0fbb02789c90c5e2e5edef1f8b3c` | https://conjectures.claude.com/data/c/46/v3/files/ec58ba2f42b850b8178728c3b2eb6a0f3bee0fbb02789c90c5e2e5edef1f8b3c-18934/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A secreted protein and the signal peptide that directs its export are normally encoded by the same gene. If the conjecture is correct, many unrelated proteins in some acantharians (single-celled marine plankton), or in a symbiont that lives inside them, would instead obtain their signal peptides from separate genes. Trans-splicing, which joins exons from different RNA molecules, would add the predicted peptide’s coding sequence systematically rather than in isolated cases. This sequence is found on hundreds of different mRNAs and, unlike control sequences, is nearly always in frame. Gaining or losing a single splice site could thus change whether a protein is secreted.
 
+### Block `sum`
+
 Trans-splicing adds a short noncoding 5′ exon, the spliced leader, to mRNAs in several lineages [1][2][3] and can also supply a start codon [4] or coding exons [5]. Signal peptides in particular have been supplied by engineered trans-splicing [6] and predicted in human chimeric RNAs [7], and DNA recombination probably supplies them to many msg genes in *Pneumocystis* [8][9]. Tara Oceans seawater metatranscriptomes and single-cell RNA-seq of acantharians now reveal a family of longer leaders that encode a predicted signal peptide. These leaders are joined to hundreds of unrelated mRNAs, nearly always in frame (Fig. 1a). The reading frame stayed open for 50 codons after the leader in 97% of 3,717 seawater mRNAs, compared with 27% after decoy (control) sequences (Fig. 1b). In DNA, however, the leaders were rarely found just upstream of the genes for these mRNAs (Fig. 1c). Some acantharians, or a symbiont inside them, may thus trans-splice the leaders from separate donor genes, providing hundreds of unrelated proteins with a start codon and a predicted signal peptide (Fig. 1a).
+
+### Block `fig`
 
 ![A typical gene encodes its own signal peptide, whereas in an acantharian or its symbiont a leader from a separate donor gene is joined to many unrelated mRNAs, with trans-splicing, signal peptides and secretion dashed as proposed, above bars showing that the leaders are nearly always in frame in RNA but rarely found just upstream of recipient genes in DNA.](figure.svg)
 
 Some acantharians (single-celled marine plankton), or a symbiont, may trans-splice leaders (5′ sequences encoding a predicted signal peptide) onto hundreds of unrelated mRNAs. (a) Typically, one gene encodes both a secreted protein and its signal peptide (blue). Trans-splicing would instead join the leader (orange) from a separate donor gene to mRNAs of recipient genes (A–C). Solid lines mark observations, and dashes mark proposed steps and products. (b) The reading frame stayed open for 50 codons after the leader in 97% of 3,717 seawater mRNAs, compared with 27% after decoys, which are control sequences from the same scan but were counted more loosely (up to three mismatches near an end, or one anywhere in a contig). (c) In seawater DNA, a leader exon was found upstream of only 1 of 60 candidate recipient genes with over 2.4 kb of upstream sequence. In the positive control, this exon was found on 15 of 16 reads selected for nearby donor sequence. However, other known exons were detected less reliably, so some leader exons could have been missed.
 
-### Seawater metatranscriptomes reveal a family of leaders that encode a predicted signal peptide and are joined in frame to hundreds of unrelated mRNAs.
+### Block `ev-rna`: Seawater metatranscriptomes reveal a family of leaders that encode a predicted signal peptide and are joined in frame to hundreds of unrelated mRNAs.
 
 A search of Tara Oceans assemblies found variants of one leader, about 140 nucleotides long, at the 5′ ends of different recipient mRNAs. One mixed sample contained about 500 recipients, and each of nine single acantharian cells contained 90–251. The leader itself was traced to the 5′ ends of intron-containing genes, termed donors. As expected of a coding sequence, its variants showed most of the possible synonymous changes (30 of 37) but only one-quarter of the nonsynonymous ones (29 of 116). The leader’s reading frame also continued into the recipient, staying open for 50 codons in 97% of 3,717 seawater mRNAs, compared with 27% after decoy sequences (Fig. 2a). Translation from the leader’s start codon would therefore place a 17-residue peptide at the N terminus of the recipient protein. A custom weight matrix classed all ten tested variants of this peptide as signal peptides. Consistent with this prediction, 59% of 204 annotated recipients belonged to protein families that are secreted in other eukaryotes (Fig. 2b). The corresponding share was 9–39% among the recipients of four control leaders from other organisms, with the highest value coming from a small sample. Many unrelated proteins could thus begin with variants of one predicted signal peptide.
 
@@ -29,7 +42,7 @@ In seawater metatranscriptomes, 5′ leader sequences encoding a predicted signa
 - **Method** In an exploratory analysis, a custom program located 16-nucleotide leader sequences or decoys in the assemblies, and the downstream frame was checked for stop codons. Leaders were counted at up to one mismatch near a contig’s 5′ end, excluding donors, and decoys at up to three mismatches near an end or one anywhere (27–35% open across the three frames; 83% of 753 for leaders farther inside contigs). Separately, leaders in 240 runs were extended upstream along assembly graphs to read the encoded peptide. For the secreted shares, contigs bearing a leader or control leader in 986 runs were extended downstream, and the longest protein starting at a methionine within about 70 codons of the leader was clustered (MMseqs2, 90% identity) and annotated (pyhmmer; 180,000 of 528,518 clusters). The stricter single-cell count required five reads per recipient. Peptides were scored with a von Heijne-type weight matrix (positions −13 to +2, threshold 6.5). A Pfam family was counted as secreted if at least half of its eukaryotic Swiss-Prot members (minimum five) had signal peptides.
 - **Outputs** Recipient counts for each cell and sample (8,338 contigs across 168 Tara Oceans runs), the percentage of open frames, and each leader’s share of recipients in secreted families. For each leader variant, its substitutions and signal peptide score.
 
-### Single-cell RNA-seq and intron structure favor acantharians as the source of the leaders, but codon usage and closest homologs leave open a symbiont origin.
+### Block `ev-owner`: Single-cell RNA-seq and intron structure favor acantharians as the source of the leaders, but codon usage and closest homologs leave open a symbiont origin.
 
 In single-cell RNA-seq from three studies of acantharians, the leader was detected in 86 of 103 libraries of isolated cells, although not in every lineage. By contrast, cultured algae, including known symbionts of acantharians, contained at most traces of it. Because RNA from an isolated cell could still come from a symbiont, recipient genes were compared with the presumed host genome, the most abundant one in amplified acantharian DNA. Recipient introns were short, like those of this genome, and usually ended in the same motif, TGAG. This ending occurred in 75% of 93 recipient introns and in 83% of all introns in the amplified DNA, compared with 0–10% of introns in foraminiferan, dinoflagellate, and haptophyte genomes (Fig. 3a). These results favor a host origin and argue against the known dinoflagellate and haptophyte symbionts. Unlike their introns, however, the coding sequences of recipients differed from those of host genes. A codon usage classifier assigned only 25% of recipients to the host, compared with 72% of host genes that were held out as a control (Fig. 3b). Likewise, only 9% of 140 recipient mRNAs had their closest non-acantharian homolog in Rhizaria, the group to which acantharians belong, compared with 26% and 42% of cysteine-rich proteins from the acantharians *Phyllostaurus* and *Astrolonche*, respectively. However, this comparison was not matched by protein family. In another count against 39 transcriptomes, six of them from other radiolarians, the shares were 48% of 119 recipients and 74% of 258 acantharian-like control proteins selected for conservation. In family-matched controls with those radiolarians omitted, the closest match was in Rhizaria for 15 of 41 recipients and 12 of 40 radiolarian homologs. With those radiolarians included, the closest match was in Rhizaria for 24 of 60 alveolate homologs of up to 45 recipients (in alveolates for 28, compared with 33 of the 119 recipients). Dinoflagellate RNA in some rhizarian runs could affect both controls. In these families, closest homologs therefore may not distinguish host from symbiont, and an unidentified resident symbiont remains a possible source.
 
@@ -44,7 +57,7 @@ Recipient genes, whose mRNAs carry the spliced leader, resemble presumed acantha
 - **Method** Leader–recipient junctions and donor k-mers were sought in reads from each cell and from the control algal cultures. Cultured symbionts, swarmers, and cysts were also searched for the leader. Recipient and presumed host introns were compared in length and 3′ end, and TGAG endings were counted separately in foraminiferan, dinoflagellate, and haptophyte genomes. A custom classifier scored codon usage, with held-out host genes as the control. The closest non-acantharian homolog of each sequence was classified by taxonomic group. The first reference (4.7 million eukaryotic proteins) held many alveolate datasets but only two small polycystine radiolarian ones. In the second count, run once, a custom program aligned the first 500 residues of 306 recipient proteins (ERR1719483) and 450 control proteins (SRR15902108) to RNA-seq contigs. These contigs came from five polycystine runs (ERR3497289, SRR7533167, ERR2034987, ERR2034991, and ERR12765204), one *Sticholonche* run (SRR5929439), and five foraminiferan, five other rhizarian, 11 alveolate, and 12 other runs. Each control protein was at least 85% identical to a match in ERR1719483 that was also at least 80% identical to one in SRR30643597. Shares are of proteins with a match of at least 60 bits, classed by the organism named for the run, although one polycystine and two foraminiferan runs (SRR7533167, SRR1300475, and SRR1296887; 7 of the recipients’ 57 rhizarian matches) also contained dinoflagellate spliced leaders. For family-matched controls, homologous segments for 45 recipients with strong matches were searched in the same way, omitting their own group (radiolarians) or run (alveolates).
 - **Outputs** The number of junctions in each cell, the codon usage class (host or non-host) of each gene, and the percentage of each sequence set whose closest non-acantharian homolog was in Rhizaria.
 
-### Amplified acantharian DNA and long DNA reads from seawater rarely show a leader exon just upstream of recipient genes, a scarcity expected under trans-splicing.
+### Block `ev-dna`: Amplified acantharian DNA and long DNA reads from seawater rarely show a leader exon just upstream of recipient genes, a scarcity expected under trans-splicing.
 
 The DNA upstream of recipient genes was searched for a leader exon, which should be present if the leader is added by cis-splicing or has spread by duplication, as a signal sequence did in *Schistosoma* [10]. Amplified acantharian DNA contained two complete donor genes and, on separate contigs, 278 candidate recipients, identified by short matches to recipient mRNAs from other cells. A leader exon was not detected upstream of any of these candidates. However, the exon could have been missed, because the contigs, some of them possibly chimeric, extended a median of only about 250 nucleotides upstream, whereas donor introns can span 5.2 kb or more. Long DNA reads from seawater, 115 of which contained a candidate recipient, reached farther upstream than these contigs. Two of the 115 reads had a donor gene immediately upstream, but the other 113 did not show a leader exon in their upstream sequence (median 1.8 kb). For most recipients, the two datasets thus argue against a nearby exon as the source of the leader.
 
@@ -55,7 +68,7 @@ The DNA upstream of recipient genes was searched for a leader exon, which should
 - **Method** Custom programs searched the amplified DNA for recipient starts (the sequences that follow the leader in RNA), requiring a preceding AG splice acceptor and allowing two mismatches. A different list of candidate starts was used for the long reads. A start was counted as confirmed in RNA if at least three RNA reads joined it to a sequence other than its upstream DNA and at least 70% of them carried the leader’s last 12 nucleotides (up to four mismatches). This rule was set post hoc to include leader variants; with two mismatches, at most 17 of the 21 reads extending more than 2.4 kb upstream would qualify (bound, 16% or more). RNA reads (at most about 12 Gb per run) came from 12 Tara Oceans runs (ERR1719176, ERR1719285, ERR1719317, ERR1719350, ERR1719354, ERR1719361, ERR1719373, ERR1719376, ERR1719394, ERR1719483, ERR1719485, and ERR1740123) and 12 single-cell runs (SRR10997197, SRR10997199, SRR10997200, SRR10997202, SRR10997217, SRR15902073, SRR15902102, SRR15902103, SRR15902108, SRR30643596, SRR30643597, and SRR30643604), most of which also supplied candidate starts. The DNA upstream of each start was then scanned for leader exons. A second, independent analysis of the same DNA runs located starts by exact 24-nucleotide match, with a donor’s upstream exon as the positive control. The further search of the long reads (ERR16662437 to ERR16662440) used 4,342 starts drawn from Tara Oceans assemblies, raw RNA reads, and long cDNA reads (ERR16664152, ERR16664153, and ERR16664155 to ERR16664157). It located 131 starts by exact 24-nucleotide match after an AG (154 matches, because some starts matched more than once), whereas another 134 matches, to 26 candidate sequences, lacked AG and were set aside. Upstream of the 131 starts, it then sought the leader’s last 16 nucleotides followed by GT (three mismatches allowed). Starts counted as mostly joined if at least five RNA reads crossed them and more than half carried the leader. About 100 of the matches without AG (11 sequences, one of them also among the 33 starts read beyond 5 kb) directly followed DNA resembling the leader’s last 16 nucleotides (up to two mismatches). Chance resemblance is likely, because candidates came from any contig with such a sequence. In the one read examined per sequence, the preceding 24 nucleotides did not resemble the leader’s previous exon, and the leader’s reading frame closed within 20 codons for eight sequences. One sequence (65 matches) lies antisense to a *ccsA*-like gene. For the control with ordinary exons, randomly sampled long cDNA reads of any organism (ERR16664152 and ERR16664156; open reading frame of at least 150 codons) were aligned with minimap2 to long DNA reads from ERR16662437, ERR16662438, and ERR16662440. The last 16 nucleotides of the exon preceding each GT–AG intron of 1–5 kb were then sought in the same way (288 introns from 130 cDNA reads, one per read and 50-nucleotide length class).
 - **Outputs** For each candidate recipient, the length of upstream sequence and whether it showed a leader exon. For each donor gene, its exon structure.
 
-### Genomes and RNA of two paddle worm species reveal a separate but analogous case, in which signal-peptide-like exons and their recipients mostly lie on different chromosomes.
+### Block `ev-worms`: Genomes and RNA of two paddle worm species reveal a separate but analogous case, in which signal-peptide-like exons and their recipients mostly lie on different chromosomes.
 
 A similar system was mapped in two paddle worms (*Phyllodoce*, marine annelids), whose genomes, unlike the fragmented acantharian DNA, are assembled into chromosomes. Small sets of donor genes in these species contain exons that encode a signal-peptide-like sequence, as judged from hydrophobicity alone. In RNA, these signal exons were joined to 45 recipient exons, which belonged to secreted protein families wherever the family was known. The joined form made up 88–100% of spliced reads at nearly all recipients with enough coverage. In the genomes, however, 40 of the 45 recipients lay on a different chromosome from their donors. Consistent with this separation, the 832 long DNA molecules that carried a signal exon did not show a recipient within the roughly 7 kb examined. Thus, although cis-splicing probably occurs at a few sites, it cannot explain how most recipients acquire their signal exon.
 
@@ -66,12 +79,14 @@ A similar system was mapped in two paddle worms (*Phyllodoce*, marine annelids),
 - **Method** Signal and recipient exons were mapped to each genome assembly. Raw RNA reads were then classed as unspliced, joined to a signal exon, or joined to another exon, according to the 24 nucleotides before each recipient exon and after each signal exon. Recipients were also sought on the long DNA molecules.
 - **Outputs** For each recipient exon, its chromosome and the share of spliced reads joined to a signal exon (in total, 8,710 of 8,863 spliced fragments in *P. laminosa*).
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If trans-splicing gives hundreds of proteins a signal peptide in some acantharians or an endosymbiont…*
 
 1. **Does an RNA element upstream of the splice site determine which proteins receive the signal peptide?** With a shared signal peptide, the splicing machinery would determine a protein’s destination. Indiscriminate splicing could misroute cytosolic proteins, but 59% of annotated recipients (42% counting each family once) belong to secreted protein families, as though their transcripts were marked. In the nematode *Caenorhabditis elegans*, an intron lacking its 5′ splice site can attract one spliced leader [11], whereas a specialized leader requires a specific upstream element [12]. A similar element in recipients could reveal a protein-sorting signal written in RNA and discarded before translation.
 2. **Did recipient genes become locked into trans-splicing by losing their own, newly redundant signal peptides?** One puzzle of evolution is why cells depend on elaborate mechanisms where simple ones would do. Many recipient genes belong to families secreted in other eukaryotes and may once have begun with their own signal-peptide exon. A leader that can compete with ordinary splicing [13], as in the flatworm *Schistosoma mansoni*, could substitute for that exon, letting mutations erode it harmlessly. Remnants of such exons might show how redundancy becomes dependence, a change that theory suggests is unlikely to reverse [14].
+
+### Block `refs`
 
 1. Matsuo et al. 2018, PLoS ONE. “Characterization of spliced leader trans-splicing in a photosynthetic rhizarian amoeba, *Paulinella micropora*, and its possible role in functional gene transfer.” *Paulinella micropora* carried a short 28–33-nt spliced leader from noncoding SL RNA genes, added to 27 genes of diverse functions without detectable functional bias. [Link](https://doi.org/10.1371/journal.pone.0200961)
 2. Gabr et al. 2022, Journal of Phycology. “Hypothesis: Trans‐splicing Generates Evolutionary Novelty in the Photosynthetic Amoeba *Paulinella*.” Internal spliced-leader addition in *Paulinella micropora* truncated transcripts, predictedly removing mitochondrial targeting peptides and one chromatophore transit peptide, potentially retargeting proteins to the cytoplasm. [Link](https://doi.org/10.1111/jpy.13247)
@@ -88,21 +103,21 @@ A similar system was mapped in two paddle worms (*Phyllodoce*, marine annelids),
 13. Boroni et al. 2018, Scientific Reports. “Landscape of the spliced leader trans-splicing mechanism in Schistosoma mansoni.” In *Schistosoma mansoni*, alternative trans-splicing sites occurred along the length of genes, including introns where spliced leader addition competed with cis-splicing for the same acceptor. [Link](https://doi.org/10.1038/s41598-018-22093-3)
 14. Lukeš et al. 2011, IUBMB Life. “How a neutral evolutionary ratchet can build cellular complexity.” A theoretical paper argued that complexity might evolve by a neutral ratchet when cellular components can become dependent on others in multiple ways, making a return to independence unlikely. [Link](https://doi.org/10.1002/iub.489)
 
-### Tara Oceans metatranscriptomes
+### Block `dat1`: Tara Oceans metatranscriptomes
 
 Ocean RNA runs from Tara Oceans; richest acantharian sample shown
 
 - [ERR1719483](https://www.ebi.ac.uk/ena/browser/view/ERR1719483)
 - [ERR1719196](https://www.ebi.ac.uk/ena/browser/view/ERR1719196)
 
-### Acanthometra amplified DNA
+### Block `dat2`: Acanthometra amplified DNA
 
 Amplified genomic DNA of pooled *Acanthometra* cells and a sorted acantharian cell
 
 - [SRR16203514](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16203514)
 - [SRR27444571](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27444571)
 
-### Sea-water HiFi DNA
+### Block `dat3`: Sea-water HiFi DNA
 
 PacBio HiFi long reads of seawater DNA
 
@@ -112,7 +127,7 @@ PacBio HiFi long reads of seawater DNA
 - [ERR16662439](https://www.ebi.ac.uk/ena/browser/view/ERR16662439)
 - [ERR16662440](https://www.ebi.ac.uk/ena/browser/view/ERR16662440)
 
-### Picked acantharian cells
+### Block `dat4`: Picked acantharian cells
 
 RNA of individually picked acantharian cells and of swarmer and cyst samples
 
@@ -130,7 +145,7 @@ RNA of individually picked acantharian cells and of swarmer and cyst samples
 - [ERR16775721](https://www.ebi.ac.uk/ena/browser/view/ERR16775721)
 - [ERR16775722](https://www.ebi.ac.uk/ena/browser/view/ERR16775722)
 
-### Paddle worm RNA
+### Block `dat5`: Paddle worm RNA
 
 Poly(A) RNA of one adult *Phyllodoce laminosa* mid body
 

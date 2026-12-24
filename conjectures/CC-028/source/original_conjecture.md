@@ -1,20 +1,33 @@
-# CC-028: A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine
+# Original Conjecture CC-028 — A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/28
-- Catalog version: 2 (2026-12-17T16:19:00Z)
-- Official content_sha256: c5c07a24148fb8d4624ddc44552a295ed3665a4ec617dba6d32850c30bc84350
+- **Official URL**: https://conjectures.claude.com/c/28
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:19:00Z
+- **Content SHA-256**: `c5c07a24148fb8d4624ddc44552a295ed3665a4ec617dba6d32850c30bc84350`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-reads-chart.svg` | HTTP 200 | 15487 bytes | SHA-256 `5650d44ece9763dca25b3813089fa8a34cc57175d29f68ac8126393884973d3a` | https://conjectures.claude.com/data/c/28/v2/files/5650d44ece9763dca25b3813089fa8a34cc57175d29f68ac8126393884973d3a-15487/figures/ev-reads-chart.svg
+- `figures/ev-sites-chart.svg` | HTTP 200 | 24627 bytes | SHA-256 `777c31fd6f321adfd5900043058a77beb9f9317556be2e70d04f1c68889fd96e` | https://conjectures.claude.com/data/c/28/v2/files/777c31fd6f321adfd5900043058a77beb9f9317556be2e70d04f1c68889fd96e-24627/figures/ev-sites-chart.svg
+- `share.png` | HTTP 200 | 55843 bytes | SHA-256 `9db93306c4ddcf3ed41ac617fd0a4a1a05f0997514c2d5b8d66e33de9acac1ee` | https://conjectures.claude.com/data/c/28/v2/files/9db93306c4ddcf3ed41ac617fd0a4a1a05f0997514c2d5b8d66e33de9acac1ee-55843/share.png
+- `figure.svg` | HTTP 200 | 55707 bytes | SHA-256 `e54c52e07a2ceae515a8e0859d52aa3c16d0e937773c94619da4c063aaba3342` | https://conjectures.claude.com/data/c/28/v2/files/e54c52e07a2ceae515a8e0859d52aa3c16d0e937773c94619da4c063aaba3342-55707/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some viruses protect their DNA from host restriction enzymes by using modified bases. Only one such base, 2-aminoadenine, is known to replace adenine throughout a natural genome. If the conjecture is correct, a virus found in landfills would also replace most of its adenine, but its genes suggest a chemically distinct substitute, 7-deazaadenine. Standard sequencing, which copies DNA first, would read this base as ordinary adenine. Similar replacements could therefore have gone unnoticed.
 
+### Block `sum`
+
 To make 2-aminoadenine, cyanophage S-2L uses a relative of the adenine-synthesis enzyme PurA [1][2]. Other phages carry genes for replacing guanine with 7-deazaguanines, which have carbon in place of nitrogen 7 [3][4][5]. Metagenome assemblies show that an uncultured landfill virus, like most of its clade, combines 7-deazaguanine genes with an altered PurA, suggesting a possible route to 7-deazaadenine (Fig. 1a). Public sequencing reads of this virus indicate that adenine, rather than guanine, is modified. Nanopore sequencing, which tends to misread modified bases, gives an error rate of 37% at adenine but only 13% at thymine (Fig. 1b), and the excess at adenine recurs along the genome. Modified bases can also shift where DNA breaks, and Illumina reads of the virus and some relatives start less often than expected at or near adenine. The virus, and perhaps its clade, may thus replace most of the adenine in its DNA with a modified adenine that has yet to be identified.
+
+### Block `fig`
 
 ![Four columns run from genes to base to DNA for a typical cell with adenine, cyanophage S-2L with 2-aminoadenine throughout, other phages with 7-deazaguanine at some guanine positions, and the landfill virus with a proposed unidentified base, perhaps 7-deazaadenine, at most adenine positions, above bar charts showing nanopore error rates at adenine 2.8, 2.4, and 1.5 times those at thymine, cytosine, and guanine, against 1.4, 1.6, and 1.6 in control viruses, and 2,266 of 2,422 viral reads but at most 1 of 384 reads of the likely host appearing modified.](figure.svg)
 
 A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine (A*). (a) Typical cells use the enzyme PurA to make adenine, whereas cyanophage S-2L uses a PurA relative to make 2-aminoadenine (Z), which replaces all its adenine. Other phages replace some guanine with 7-deazaguanines (G*, parent base shown). The landfill virus’s 7-deazaguanine genes and altered *purA* together may make 7-deazaadenine, which has carbon in place of N7, but N6-methyladenine and 2-aminoadenine are not excluded. Dashed elements are proposed, and discs in DNA mark illustrative base positions. (b) Modified bases tend to be misread. Bars show the nanopore error rate at adenine divided by that at each other base. The excess over thymine, its pairing partner, is larger in the landfill virus (37% vs. 13%, 121 reads) than in related control viruses (23% vs. 16%, about 300 reads), which were chosen for lacking the modification signal. The A:G ratios are similar because errors at guanine also rise near adenine. (c) Judged by excess nanopore errors at adenine, most (2,266/2,422) biogas and wastewater reads overlapping predicted base-modification genes of the landfill virus or its relatives (about half or more from relatives with a predicted importer) appear modified, unlike reads of the likely host, an archaeon (≤1/384). The host reads came from another study and a newer type of pore.
 
-### Nanopore sequencing errors indicate that the landfill virus carries modified adenine along most of its genome.
+### Block `ev-reads`: Nanopore sequencing errors indicate that the landfill virus carries modified adenine along most of its genome.
 
 The landfill virus has genes for making 7-deazaguanine, so its guanine was expected to be modified and hence misread. Instead, the errors centered on adenine. Errors at guanine also rose (about 25%, compared with 15% in related control viruses), but only near adenine (Fig. 2), as in 2-aminoadenine phage DNA. In 121 reads of native viral DNA from one Dutch landfill study, the error rate was 37% at adenine but only 13% at its pairing partner, thymine. The two rates were closer (23% and 16%) in related control viruses chosen for lacking this signal (Fig. 1b). As expected if most adenine is modified, errors at adenine were elevated in all 24 windows along the landfill virus genome (Fig. 2) and, in a set of mostly low-quality reads, in all nine sequence contexts assessed. Low-quality reads from pure-culture controls did not reproduce this error pattern. Moreover, the excess at adenine was not limited to one species or study, as it also appeared in a second clade species (only six good reads) and, more weakly, in another laboratory’s viral reads from pig manure. In 54 mostly low-quality reads of the landfill virus and the second species, apparently from an older type of pore, A-to-G errors were about as common as A-to-C errors (90 compared with 82 per 1,000 A), whereas A-to-G errors predominated in 13 reads of phages predicted from a PurZ gene to carry 2-aminoadenine (Z) (178 compared with 48 per 1,000 A). In biogas and wastewater samples from a further study, 2,422 reads overlapped predicted base-modification genes of the landfill virus or its relatives. About half or more of these reads came from relatives with a predicted base importer in place of the synthesis genes, about three-fifths of them from one sample. Of the 2,422 reads, 2,266 appeared modified (Fig. 1c). By contrast, at most 1 of 384 reads examined from the likely host appeared modified (Fig. 1c), which argues against the host as the source of the modification. However, the host reads came from a newer type of pore, and none of five viral reads from such pores met the rule applied to the 2,422 reads, although their excess at adenine (12–19 points) exceeded that of most host reads examined (median, 5 points).
 
@@ -29,7 +42,7 @@ Nanopore sequencing errors indicate modified adenine along most of the landfill 
 - **Method** Viral reads of any quality were identified by k-mers that lack A and were then aligned (minimap2, options -x map-ont -k 11 -w 3 -s 40). The 54 older-pore reads and the 13 Z-phage reads came from a separate draw that mostly selected low-quality reads (39 of the 54 and all 13) and were aligned with -k 12 -w 4. Errors were counted for each base and 2-kb window with a custom program, and sequence contexts were assessed at isolated A. Biogas and wastewater reads were aligned to 24 bait contigs and similar Illumina contigs from the same samples and counted if they overlapped the predicted genes for synthesizing or importing a modified base. Under an exploratory rule, a read was counted as unmodified if errors at A exceeded those at T by 10 percentage points or less. To be counted as modified, a biogas or wastewater read needed an excess of at least 16 points, together with a net A-to-C error rate of 30 or more per 1,000 A. The likely host, a *Methanoculleus*-family archaeon, was predicted from CRISPR spacer matches, and the 384 of its 424 lowest-quality reads that could be aligned were examined individually.
 - **Outputs** Error rates by base and genome window, substitutions per 1,000 A, and a class for each read (modified, unclear, or unmodified).
 
-### Genomes of the landfill virus’s clade combine 7-deazaguanine genes with an altered adenine-synthesis gene, so the modified base could be 7-deazaadenine.
+### Block `ev-genes`: Genomes of the landfill virus’s clade combine 7-deazaguanine genes with an altered adenine-synthesis gene, so the modified base could be 7-deazaadenine.
 
 Some viruses of methanogenic archaea, a group that includes the landfill virus’s likely host, carry FolE and queuosine synthases, possibly for DNA modification, and many encode adenine- or cytosine-specific methyltransferases [6]. At least 9 of the clade’s 13 species carry *folE*, *queD*, and *queE*, the core genes of 7-deazaguanine synthesis. A neighboring gene encodes an altered form of the adenine-synthesis enzyme PurA. Residue 224 of this enzyme, ordinarily glutamine, is histidine in 11 of 12 clade species but in only 3 of 2,424 aligned PurA-family proteins from other phages. This residue lies against O6 and N7 of the purine substrate, and N7 is the atom that 7-deaza bases lack. Together, these synthesis genes suggest a route from 7-deazaguanine to 7-deazaadenine (Fig. 1a), and the clade encodes two candidate enzymes for the first steps of this route. One enzyme, which resembles the transglycosylase DpdA and also occurs in a guanine-modifying phage, would attach the base to its sugar. The other, a flavoprotein absent from 30 control phages with 7-deazaguanine genes, would remove guanine’s 2-amino group. PurA and host PurB would then add adenine’s 6-amino group, as has been proposed for the *Streptomyces* pathway to tubercidin (7-deazaadenosine), whose steps come in a different order [7]. Finally, a viral ribonucleotide reductase and host kinases would convert the product to 7-deaza-dATP. If ordinary dATP were removed, as in some 2-aminoadenine (Z) phages [8][9], 7-deazaadenine would replace adenine during replication, whereas known 7-deazaguanines are thought to replace guanine afterward [4].
 
@@ -40,7 +53,7 @@ Some viruses of methanogenic archaea, a group that includes the landfill virus�
 - **Method** A search of IMG/VR with a viral PurA profile identified contigs in which an altered *purA* lies next to the polymerase gene. The contigs were grouped into species (95% average nucleotide identity) with a custom program. Genes were annotated with Pfam, and homologs were sought with DIAMOND (E-value 10⁻¹⁰). Residues are numbered as in *E. coli* PurA. Four clade PurAs were modeled with IMP and 7-deaza-IMP (ESMFold2), and three clade flavoproteins were modeled with GMP, an assumed substrate, and 7-deaza-GMP (ESMFold2 and OpenDDE). A ligand was counted as favored if at least four of five models agreed.
 - **Outputs** Gene presence and PurA residue 224 for each species, and the ligand favored in the models of each protein.
 
-### Restriction-site counts in the clade’s genomes argue against modified guanine, despite the presence of 7-deazaguanine genes.
+### Block `ev-sites`: Restriction-site counts in the clade’s genomes argue against modified guanine, despite the presence of 7-deazaguanine genes.
 
 Restriction sites tend to disappear from viral genomes unless a modified base protects them. Because 7-deazaguanines give such protection to varying degrees [3], a virus with modified guanine should retain sites made only of G and C (Fig. 3a). Each test of this prediction examined one recognition sequence in one genome, and at least fivefold depletion was counted as elimination. Across nine clade genomes, G/C-only sites were eliminated in 12 of 77 tests, compared with 0 of 233 tests in control phages with 7-deazaguanine genes but without PurA (*P* = 3 × 10⁻⁸; Fig. 3b). Guanine in the clade thus appears to lack a protective modification. By contrast, adenine-containing sites were eliminated less often in the clade than in unmodified phages (4.2% against 12.0% of tests) and about as rarely as in 2-aminoadenine (Z) phages (5.5%). The proposed modified adenine might block some host restriction enzymes. If this base resembled Z, which at least partly blocks PstI [10], the clade should retain the PstI site, as do all but 3 of about 100 Z phages. Yet, like many unmodified phages, 10 of the 11 clade species examined lack this site, which argues against a Z-like base in these species.
 
@@ -55,7 +68,7 @@ Restriction-site counts argue against modified guanine in the landfill virus cla
 - **Method** A custom program compared the count of each site in a genome with the count expected from its shorter subsequences (a maximal-order Markov model). A site was counted as eliminated if at least six copies were expected and at most one-fifth of that number were present (*P* below 0.002). Elimination rates for G/C-only and adenine-containing sites were compared between groups with exact tests. The PstI site was also counted in 11 clade species.
 - **Outputs** Percentage of tests with an eliminated site, by group and site class, and PstI site counts for each genome.
 
-### Illumina libraries also point to adenine, as reads of the landfill virus and some relatives start less often than expected at or near this base.
+### Block `ev-starts`: Illumina libraries also point to adenine, as reads of the landfill virus and some relatives start less often than expected at or near this base.
 
 A modified base can influence where DNA breaks, and hence where reads start. In 20 of 21 libraries, landfill virus reads began with adenine less often than did other reads of similar GC content (median log2 ratio, −0.48). The one GC-matched control, an unmodified phage, lacked this first-nucleotide bias. In libraries fragmented with Tn5 transposase, two other clade species likewise had fewer read starts where adenine lay two nucleotides from the cut (log2 ratios to unmodified DNA, −1.10 and −1.04). None of 80 read-start profiles from unmodified viruses or from known or apparent 2-aminoadenine (Z) phages fully reproduced this Tn5 bias. By contrast, two phages predicted to carry unsubstituted 7-deazaguanine had a similar profile at guanine (r = 0.95), although their bias was about half as strong. The Tn5 bias against adenine recurred in all 13 further lineages (from five libraries) that carry either the clade’s synthesis genes or PurA with a predicted base importer. In the landfill virus itself, regions that showed this bias in shotgun libraries lacked it in apparent PCR copies in wastewater libraries. Because PCR erases modified bases but preserves sequence, this virus’s Tn5 bias is not an effect of sequence alone.
 
@@ -66,12 +79,14 @@ A modified base can influence where DNA breaks, and hence where reads start. In 
 - **Method** Within each library, a custom program counted the first base at distinct read starts and compared viral reads with other reads of similar GC content. Tn5 profiles were obtained by Poisson regression over 19 positions around the cut, with each purine measured relative to its pairing base and normalized to the library’s unmodified contigs. Phages with 7-deazaguanine genes but without QueC were predicted to carry the unsubstituted base. For the methylation test, eight PacBio libraries of mouse nuclei were pooled post hoc. The bias at strongly accessible, more methylated sites was compared with that elsewhere, after subtraction of the same difference in each unmethylated control set. The criterion, specified in advance, was a 95% lower bound above −0.10 for the change in log2 ratio. PCR copies (11.8 kb of the genome) were inferred where at least two adjacent 200-bp bins each had at least 30 read starts and eight times the library median. In these regions, the ratio of A to T near the cut was compared with that of GC-rich reads in the same library. The PCR-copy regions were identified post hoc.
 - **Outputs** Read-start bias at adenine for each library, Tn5 profiles at positions −3 to +3 for each contig, and their correlation with the viral profile.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a landfill virus replaces most adenine in its DNA with a modified adenine…*
 
 1. **Does the virus channel its modified adenine into DNA, keeping it out of RNA?** Adenine also serves in RNA and ATP, so a substitute risks poisoning the cell the virus needs. A phage enzyme turns 2-aminoadenine directly into a deoxynucleotide [9], but the landfill virus’s candidate base, 7-deazaadenine, would arise as a ribonucleotide form of the *Streptomyces* antibiotic tubercidin [7]. A complex around the viral ribonucleotide reductase might trap this intermediate, much as a phage T4 complex appears to confine DNA precursors in vitro [12]. An answer could reveal either a private nucleotide pool or RNA that shares the new base.
 2. **Does the modified adenine make viral DNA harder for archaeal histones to wrap?** Beyond blocking nucleases, a modified base might decide whether viral DNA is packed into chromatin or left free for transcription. Histones of *Methanothermobacter thermautotrophicus*, a methanogenic archaeon only distantly related to the probable host, can hinder transcription in vitro [13] and are positioned partly by regularly spaced A/T motifs [14]. Another adenine substitute, 2-aminoadenine, stiffens DNA yet eases conformational shifts in vitro [15], and the landfill virus’s base might have its own effects on how these motifs bend around histones. If the host wraps DNA this way, resistance could point to an ancient role for histones in restraining viruses.
+
+### Block `refs`
 
 1. Sleiman et al. 2021, Science. “A third purine biosynthetic pathway encoded by aminoadenine-based viral DNA genomes.” Determined the biosynthetic pathway producing diaminopurine, which completely replaces adenine in cyanophage S-2L DNA, and found further Z-genome phages across diverse bacterial hosts. [Link](https://doi.org/10.1126/science.abe6494)
 2. Zhou et al. 2021, Science. “A widespread pathway for substitution of adenine by diaminopurine in phage genomes.” Determined the biochemical pathway producing diaminopurine, which fully replaces adenine in cyanophage S-2L, and found Z genomes in phages infecting phylogenetically and environmentally widespread bacteria. [Link](https://doi.org/10.1126/science.abe4882)
@@ -89,7 +104,7 @@ A modified base can influence where DNA breaks, and hence where reads start. In 
 14. Nalabothula et al. 2013, BMC Genomics. “Archaeal nucleosome positioning in vivo and in vitro is directed by primary sequence motifs.” Helically phased repeats of A/T and G/C dinucleotides directed where nucleosomes assembled in cells of the archaea *Methanothermobacter thermautotrophicus* and *Thermococcus kodakarensis*. [Link](https://doi.org/10.1186/1471-2164-14-391)
 15. Cristofalo et al. 2019, Biophysical Journal. “Nanomechanics of Diaminopurine-Substituted DNA.” Replacing adenine with 2,6-diaminopurine (2-aminoadenine) increased the bending rigidity of double-stranded DNA, yet also facilitated conformational shifts and lowered the stability of the B-form helix. [Link](https://doi.org/10.1016/j.bpj.2019.01.027)
 
-### Landfill nanopore runs
+### Block `dat1`: Landfill nanopore runs
 
 Native nanopore reads of Dutch landfill leachate, six runs of one project
 
@@ -101,7 +116,7 @@ Native nanopore reads of Dutch landfill leachate, six runs of one project
 - [SRR30208880](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30208880)
 - [SRR30208881](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30208881)
 
-### Digester nanopore runs
+### Block `dat2`: Digester nanopore runs
 
 Native nanopore reads from biogas plants and a digester in Fredericia, Denmark, including reads of the likely host, *Methanoculleus*
 
@@ -112,14 +127,14 @@ Native nanopore reads from biogas plants and a digester in Fredericia, Denmark, 
 - [ERR7256374](https://www.ebi.ac.uk/ena/browser/view/ERR7256374)
 - [ERR12982444](https://www.ebi.ac.uk/ena/browser/view/ERR12982444)
 
-### Methyl-A lambda standard
+### Block `dat3`: Methyl-A lambda standard
 
 Nanopore reads of EcoGII-methylated and untreated phage lambda DNA
 
 - [SRR23448856](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23448856)
 - [SRR23448857](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23448857)
 
-### IMG/VR viral contigs
+### Block `dat4`: IMG/VR viral contigs
 
 Contigs of the virus clade and a relative with a Z-making enzyme, including the landfill virus and importer species
 
@@ -129,7 +144,7 @@ Contigs of the virus clade and a relative with a Z-making enzyme, including the 
 - [3300002220_000297](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300002220)
 - [3300033156_000800](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300033156)
 
-### Illumina digester libraries
+### Block `dat5`: Illumina digester libraries
 
 Short-read libraries containing the landfill virus, used for read-start counts and the closed genome, including a leachate biofilm (SRR29792792) and wastewater with only a trace of the virus (ERR14847235)
 
@@ -141,7 +156,7 @@ Short-read libraries containing the landfill virus, used for read-start counts a
 - [SRR29792792](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29792792)
 - [ERR14847235](https://www.ebi.ac.uk/ena/browser/view/ERR14847235)
 
-### Libraries of the PCR-copy test
+### Block `dat6`: Libraries of the PCR-copy test
 
 SARS-CoV-2 tiling-PCR libraries from wastewater (first six studies), shotgun metagenome libraries of digesters, bioreactors, swine-farm slurry, and wastewater used for comparison (next seven), and libraries labeled as cDNA or random amplification (last three)
 
@@ -162,13 +177,13 @@ SARS-CoV-2 tiling-PCR libraries from wastewater (first six studies), shotgun met
 - [SRP620452](https://www.ncbi.nlm.nih.gov/sra/?term=SRP620452)
 - [SRP620588](https://www.ncbi.nlm.nih.gov/sra/?term=SRP620588)
 
-### Biogas and wastewater nanopore runs
+### Block `dat7`: Biogas and wastewater nanopore runs
 
 Native nanopore reads from 20 biogas and wastewater samples of one study
 
 - [PRJEB34573](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB34573)
 - [ERR3561495](https://www.ebi.ac.uk/ena/browser/view/ERR3561495)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

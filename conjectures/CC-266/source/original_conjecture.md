@@ -1,20 +1,34 @@
-# CC-266: Spacing between divergently transcribed bacterial genes may evolve preferentially by whole turns of the DNA helix
+# Original Conjecture CC-266 — Spacing between divergently transcribed bacterial genes may evolve preferentially by whole turns of the DNA helix
 
-- Official URL: https://conjectures.claude.com/genome-gazing/266
-- Catalog version: 3 (2026-12-17T16:21:40Z)
-- Official content_sha256: cddc83210e02f97e4820b0019a6592b1395c8ee64b611254cfb1dda95779042d
+- **Official URL**: https://conjectures.claude.com/c/266
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:40Z
+- **Content SHA-256**: `cddc83210e02f97e4820b0019a6592b1395c8ee64b611254cfb1dda95779042d`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-pooled-chart.svg` | HTTP 200 | 28406 bytes | SHA-256 `3022c56b007ba9c7655272663712c3aae809de05dae29322af0795c46e38e231` | https://conjectures.claude.com/data/c/266/v3/files/3022c56b007ba9c7655272663712c3aae809de05dae29322af0795c46e38e231-28406/figures/ev-pooled-chart.svg
+- `figures/ev-phyla-chart.svg` | HTTP 200 | 45312 bytes | SHA-256 `38044ac9b6fce2858e3b59f7d0c671765d19aa238ce55c237d5bd902c42ccadc` | https://conjectures.claude.com/data/c/266/v3/files/38044ac9b6fce2858e3b59f7d0c671765d19aa238ce55c237d5bd902c42ccadc-45312/figures/ev-phyla-chart.svg
+- `figures/ev-representatives-chart.svg` | HTTP 200 | 37191 bytes | SHA-256 `4f6761275c50f9a2626e2158cf557a41d072451c57c0a93524935fea9bc5f11d` | https://conjectures.claude.com/data/c/266/v3/files/4f6761275c50f9a2626e2158cf557a41d072451c57c0a93524935fea9bc5f11d-37191/figures/ev-representatives-chart.svg
+- `figure.svg` | HTTP 200 | 69031 bytes | SHA-256 `87cd5a0b1ea150f04efeae30181c5c1dfe0df466298322a40045aa37380f04a9` | https://conjectures.claude.com/data/c/266/v3/files/87cd5a0b1ea150f04efeae30181c5c1dfe0df466298322a40045aa37380f04a9-69031/figure.svg
+- `share.png` | HTTP 200 | 57479 bytes | SHA-256 `8cf22d7a21a6a9b7f5f72ec56f5347a3149eaa3fcdc73883c8ea09ee994e0bed` | https://conjectures.claude.com/data/c/266/v3/files/8cf22d7a21a6a9b7f5f72ec56f5347a3149eaa3fcdc73883c8ea09ee994e0bed-57479/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Gene regulation can require two protein-binding sites to lie on the same face of the DNA helix. A half-turn change in their separation breaks this alignment, whereas a whole-turn change preserves it. A few families of bacterial regulatory sequences appear to have changed length by whole turns. If the conjecture is correct, similar changes in the promoter-containing DNA between divergently transcribed genes would make this pattern genome-wide. The helical turn would then join the codon as a favored unit of length change in bacterial DNA.
 
+### Block `sum`
+
 Inserting half turns of DNA upstream of the *araBAD* promoter impairs its repression, whereas whole turns of about 11 bp have little effect [1][2]. Spacing differences of about one turn also occur naturally among CRISPR leaders [3], *Vibrio* enhancers [4], and some transcription factor sites [5][6]. Genomes of sister species, pooled across bacteria and archaea, now reveal a similar pattern in the DNA between genes transcribed away from each other. In these divergent spacers, length differences of one turn were 22% more frequent than expected from a smooth background fitted across sizes, whereas those of 1.5 turns were 18% less frequent (Fig. 1a, b). This whole-turn preference was weaker between tandemly oriented genes and nearly absent between convergent genes, whose promoters lie outside the spacer (Fig. 1c). The contrast with convergent genes recurred in several partly overlapping genome sets and was usually largest in Actinomycetota. In bacteria, promoter-containing divergent spacers may thus evolve preferentially by net changes of whole helical turns (best-fit period about 11.3 bp).
+
+### Block `fig`
 
 ![A DNA helix between two divergent genes is one turn longer, a more frequent change that keeps two proposed proteins on the same face, or 1.5 turns longer, a less frequent change that puts them on opposite faces, above bars showing these changes 22% above and 18% below expectation and a whole-turn preference that is strongest in divergent, a little under half in tandem and near zero in convergent spacers.](figure.svg)
 
 Divergent spacers, the DNA between genes transcribed away from each other, may evolve preferentially by whole helical turns in bacteria. (a) Net length changes between sister species are drawn as gains. One turn (11–12 bp) could keep bound proteins on the same helix face, whereas 1.5 turns (17 bp) could place them on opposite faces. Dashes mark proposed features. (b) In divergent spacers pooled across bacteria and archaea, one-turn changes are 22% more frequent, and 1.5-turn changes 18% less frequent, than expected from a smooth background fitted across change sizes. (c) Whole-turn preference is the log amplitude of the oscillation in frequency across change sizes (0 = none). It is 0.14 (interval 0.13–0.15) in divergent spacers and 0.062 in tandem spacers, which separate genes transcribed in the same direction. The preference is near zero in convergent spacers (control), which separate genes transcribed toward each other and lack those genes’ promoters. Each n counts length changes.
 
-### Genomes of sister species, pooled across bacteria and archaea, show that divergent spacers differ in length by one helical turn more often than expected.
+### Block `ev-representatives`: Genomes of sister species, pooled across bacteria and archaea, show that divergent spacers differ in length by one helical turn more often than expected.
 
 Comparisons of sister species in 2,063 genera yielded 273,491 net length changes, each the sum of all indels in one divergent spacer. At the *araBAD* promoter, one turn is estimated at about 11 bp in vivo [2], longer than the canonical 10.5 bp. Changes of one turn (11–12 bp) were 22% more frequent than a smooth background predicted, whereas those of 1.5 turns (17 bp) were 18% less frequent (Fig. 2). This first peak and trough were followed by further peaks near 23, 33, and 45 bp. The period of this oscillation (11.0–11.4 bp) matches the helical repeat inferred in vivo at *araBAD* (11.1 bp) [2], not the 3-bp steps favored by deletions in bacterial pseudogenes [7]. Controls argued against the oscillation being an artifact of misannotated gene starts or wrongly paired spacers. To compare spacer types, the whole-turn preference was measured as the log amplitude of the oscillation, on a scale where 0.35 means about twice as many whole-turn as half-turn changes. The preference was 0.14 (interval 0.13–0.15) in divergent spacers, which lie upstream of both flanking genes. It was about half as strong in tandem spacers, which lie upstream of only one, and near zero in convergent spacers, which lie upstream of neither (Fig. 1c). Upstream of tRNA genes, the preference reached full strength (0.15–0.19) even when the neighboring gene was not transcribed divergently. The preference may therefore be linked to promoters rather than to divergent orientation.
 
@@ -29,7 +43,7 @@ Divergent spacers, the DNA between genes transcribed away from each other, diffe
 - **Method** A custom program counted net length changes of 4–70 bp in each spacer type. A cosine was fitted to the frequencies of change sizes relative to a smooth background, and its period was scanned with fixed and with free phase. The control for misannotation used coordinates independent of gene starts, and several subsets of the same genomes were analyzed separately. The threshold for distant pairs, the test with a tandem control and the promoter-motif test were specified in advance. The convergent control and the 11.2 bp period were exploratory choices informed by these data.
 - **Outputs** The frequency of each change size relative to the smooth background, the whole-turn preference of each spacer type and subset, and the best-fitting period for divergent spacers.
 
-### Gene coordinates from further sets of related genomes, pooled across taxa, again show a stronger preference for whole turns in divergent than in convergent spacers.
+### Block `ev-pooled`: Gene coordinates from further sets of related genomes, pooled across taxa, again show a stronger preference for whole turns in divergent than in convergent spacers.
 
 Net length changes were read directly from gene coordinates, without sequence alignment, in three partly overlapping sets of NCBI genomes. The main analysis used evolutionarily older changes, for which at least three of the six flanking proteins also differed. In the first set, the whole-turn preference (log amplitude) was near zero in convergent spacers, which served as the control, but 0.19 higher in divergent spacers (95% CI 0.18–0.21; Fig. 3). This excess had a best-fitting period of 11.3 bp and was still 0.11 for changes longer than those of the one-turn peak. The overall excess recurred in the other two sets (0.20 in each) and in 10,439 further pairs of sister species (0.18; Fig. 3). Most of the excess (0.15 in two sets) also remained when the spacer types were matched for length, short repeats, and A/T periodicity, a known 11-bp sequence pattern [8][9]. Earlier work showed that divergent transcription start sites favor particular spacings [10] and that, in *Buchnera*, spacer length is best conserved between divergent genes [11]. The pooled data now suggest that when divergent spacers do lengthen or shorten, the net change favors whole turns.
 
@@ -44,7 +58,7 @@ Net length changes favor whole DNA turns more in divergent spacers, between gene
 - **Method** A custom program identified orthologous spacers from the strands and lengths of six consecutive genes and excluded array-like loci. In the further sister pairs, it used the lengths and protein identity of the two flanking genes. A logistic regression related spacer type to length change (7–60 bp), with an 11.2 bp cosine and a quadratic background in log length change, and periods of 9–14 bp were scanned. Intervals for the first two sets came from 300 bootstrap draws over species clusters, which were defined by shared proteins, and the third set used an independent implementation. The criteria specified in advance were a period of 10.8–11.6 bp and a lower 95% confidence bound on the excess above 0.03 overall and above zero beyond the one-turn peak.
 - **Outputs** The net length change of each matched spacer. For each genome set and range of change sizes, the whole-turn preference, its excess over convergent spacers, and the best-fitting period.
 
-### Genomes grouped by phylum show that the contrast between divergent and convergent spacers is clearest in Actinomycetota, especially *Streptomyces*, and is uncertain in Bacillota.
+### Block `ev-phyla`: Genomes grouped by phylum show that the contrast between divergent and convergent spacers is clearest in Actinomycetota, especially *Streptomyces*, and is uncertain in Bacillota.
 
 The excess whole-turn preference of divergent over convergent spacers was estimated separately for 93 well-sampled species clusters in the first of the three NCBI genome sets. The excess was positive in 86% of these clusters but varied among them more than expected by chance. An exploratory analysis grouped a wider selection of 221 large clusters by phylum. The excess (log amplitude) was 0.34 in Actinomycetota and 0.18 in Pseudomonadota (Fig. 4). By contrast, the estimate for Bacillota (0.05) could not be distinguished from zero, partly because their convergent as well as their divergent spacers favored whole turns. Three further analyses did detect an excess in Bacillota (0.09–0.14), but all three again ranked Actinomycetota first. Even without *Streptomyces*, Actinomycetota had an excess of 0.22–0.28 in these analyses. A fourth analysis, balanced by class, gave a pooled excess of only 0.11 (0.22 in *Streptomyces* and 0.09 in the remaining genomes; Fig. 4). The excess is therefore pronounced in *Streptomyces* but is not confined to this genus.
 
@@ -59,7 +73,7 @@ Whole-turn preference, the tendency of intergenic spacers to gain or lose whole 
 - **Method** A custom program estimated the excess for each phylum, class, and genus. Species clusters were bootstrapped to obtain confidence intervals. A cluster counted as well sampled if both spacer types had at least 150 changes, and the Q statistic was used to test for heterogeneity among these clusters. Isolate genomes were included if they had no more than 200 contigs and an N50 of at least 50 kb.
 - **Outputs** The excess whole-turn preference of each species cluster, genus, class, and phylum, and of each dataset as a whole.
 
-### Indel positions in tandem spacers partly support selection as the cause of the preference, but comparisons of recent and older changes do not separate selection from mutation in turn-sized steps.
+### Block `ev-cause`: Indel positions in tandem spacers partly support selection as the cause of the preference, but comparisons of recent and older changes do not separate selection from mutation in turn-sized steps.
 
 The whole-turn preference could arise from selection against changes that rotate upstream DNA by half a turn relative to the promoter (Fig. 1a). If so, whole turns should be favored mainly upstream of the promoter. In partial agreement, single indels in tandem spacers showed a stronger preference far upstream of the gene start (beyond 65 bp; log amplitude 0.21–0.26) than close to it (within 45 bp; 0.03–0.11). The preference was likewise stronger upstream than downstream of transcription start sites (in data mostly from *Streptomyces*) and of riboswitches (0.24 compared with 0.05). Alternatively, mutation itself could act in turn-sized steps, in which case recent changes should already favor whole turns. Gradual selection, by contrast, would leave recent changes with less than half the excess preference (divergent minus convergent) of older ones. Between species, younger single indels did favor whole turns as strongly as older ones, which argues against gradual selection. Similarly, recent changes had almost the same excess as older ones (ratio 0.97) in each of two NCBI sets, as expected from mutation or from selection that acts immediately. However, this ratio fell to 0.47 (95% CI 0.03–0.87) for changes longer than those of the one-turn peak in one set, and the most recent changes generally had a smaller excess or none. Whether the excess builds up over time therefore remains unsettled.
 
@@ -70,12 +84,14 @@ The whole-turn preference could arise from selection against changes that rotate
 - **Method** A custom program measured how far each single indel lay from the gene start and from the end of the upstream gene. The comparison around transcription start sites used mapped starts and the GTDB release 226 sister-species genomes. A change counted as recent if all proteins were identical across the 12 or 22 genes centered on its spacer, and as most recent if a single contig differed from ten or more others. Gradual selection was tested by comparing the 95% interval of the recent-to-older ratio with 0.5. The overall ratio test (7–60 bp), the test of new changes between strains and the comparison of variants in 649 species were specified in advance, whereas further analyses of subsets of recent changes were exploratory.
 - **Outputs** The whole-turn preference in each range of distances from the flanking genes, the excess in each age group, and the recent-to-older ratio of this excess in each genome set.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If spacing between divergently transcribed bacterial genes evolves preferentially by whole helical turns of DNA…*
 
 1. **Do whole-turn changes that are normally silent alter gene expression when stress shifts DNA supercoiling?** Whole-turn changes may supply variation that is hidden in one environment but adaptive in another. In diverse bacteria, supercoiling helps relay environmental changes to genes [12], and in *Escherichia coli*, spacing within a promoter affects its response to supercoiling [13]. The favored 11.3-bp step is close to the 11.1-bp turn inferred in vivo at *araBAD*, so a change in DNA twist would misalign binding sites further for each added step. An answer could show whether related species evolve different stress responses through spacing alone.
 2. **Do one-turn duplications create new binding sites for regulators that recognize direct repeats?** How regulatory networks grow may depend on which binding sites arise most easily. In *Streptomyces*, where the whole-turn preference is pronounced, the activator PimR binds a motif repeated every 11 bp [14], and in *Escherichia coli*, DnaA binding depends on motif spacing [15]. If one-turn changes include tandem duplications, one mutation could convert a lone motif into a PimR-type repeat without misaligning neighboring sites. Tracing these events might show that regulators binding direct repeats, unlike those binding palindromes, have a shortcut to new targets.
+
+### Block `refs`
 
 1. Dunn et al. 1984, Proceedings of the National Academy of Sciences. “An operator at -280 base pairs that is required for repression of araBAD operon promoter: addition of DNA helical turns between the operator and promoter cyclically hinders repression.” Inserting half-integral helical turns between the −280 *araC* operator and PBAD impaired *araBAD* repression, whereas 0, +11, and +31 bp insertions left repression nearly normal. [Link](https://doi.org/10.1073/pnas.81.16.5017)
 2. Lee & Schleif 1989, Proceedings of the National Academy of Sciences. “In vivo DNA loops in araCBAD: size limits and helical repeat.” As *araI*–*araO2* spacing varied, *araBAD* promoter activity oscillated with 11.1 bp periodicity, implying an in vivo helical repeat of 11.1 bp per turn. [Link](https://doi.org/10.1073/pnas.86.2.476)
@@ -93,21 +109,21 @@ The whole-turn preference could arise from selection against changes that rotate
 14. Barreales et al. 2018, Applied and Environmental Microbiology. “Promoter Engineering Reveals the Importance of Heptameric Direct Repeats for DNA Binding by Streptomyces Antibiotic Regulatory Protein–Large ATP-Binding Regulator of the LuxR Family (SARP-LAL) Regulators in Streptomyces natalensis.” In *Streptomyces natalensis*, binding sites defined for the SARP-type antibiotic regulator PimR comprised two 7-bp direct repeats separated by 4 bp (an 11-bp period), and binding appeared cooperative. [Link](https://doi.org/10.1128/aem.00246-18)
 15. Stringer et al. 2024, Microbiology. “Mapping the Escherichia coli DnaA-binding landscape reveals a preference for binding pairs of closely spaced DNA sites.” In *Escherichia coli*, the regulator DnaA preferentially bound paired 9-bp motifs separated by 2 or 3 bp, and mutating either motif or altering their spacing disrupted binding. [Link](https://doi.org/10.1099/mic.0.001474)
 
-### NCBI GenBank/RefSeq assemblies
+### Block `dat1`: NCBI GenBank/RefSeq assemblies
 
 Gene coordinates of public assemblies used to measure spacer lengths and their differences
 
 - [GCA_031661015.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031661015.1/)
 - [GCA_013114915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013114915.1/)
 
-### NCBI GenBank/RefSeq assemblies, one per GTDB species
+### Block `dat2`: NCBI GenBank/RefSeq assemblies, one per GTDB species
 
 19,991 bacterial and archaeal genomes, one per species, used to count sister-species length changes
 
-### GTDB release 232 taxonomy
+### Block `dat3`: GTDB release 232 taxonomy
 
 Species, genus, and phylum labels for 221 species-cluster representatives
 
-### Recent NCBI isolate genomes
+### Block `dat4`: Recent NCBI isolate genomes
 
 1,002 isolate genomes released Sep 2025 to Dec 2026, 304 genera, used to count spacer length changes in sister pairs

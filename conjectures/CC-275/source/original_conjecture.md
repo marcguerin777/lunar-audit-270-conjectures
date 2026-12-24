@@ -1,20 +1,35 @@
-# CC-275: Some bacteria may use a U32 protein to bypass an O₂-requiring step of sterol synthesis
+# Original Conjecture CC-275 — Some bacteria may use a U32 protein to bypass an O₂-requiring step of sterol synthesis
 
-- Official URL: https://conjectures.claude.com/genome-gazing/275
-- Catalog version: 2 (2026-12-17T16:21:46Z)
-- Official content_sha256: 148a21d2bf2465ff3a31444c1476c2dba0816eefb076529890ffd05ec1975bcd
+- **Official URL**: https://conjectures.claude.com/c/275
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:46Z
+- **Content SHA-256**: `148a21d2bf2465ff3a31444c1476c2dba0816eefb076529890ffd05ec1975bcd`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-neighbourhood-chart.svg` | HTTP 200 | 16126 bytes | SHA-256 `1d8449de819c905ee7b77c084bda96a9b1e9dace7e84344dadda6b0f64e48a66` | https://conjectures.claude.com/data/c/275/v2/files/1d8449de819c905ee7b77c084bda96a9b1e9dace7e84344dadda6b0f64e48a66-16126/figures/ev-neighbourhood-chart.svg
+- `figures/ev-cooccurrence-chart.svg` | HTTP 200 | 15459 bytes | SHA-256 `4e4c7097eecffb90a7e993e56b54f9addfea526b105f9ab6020f0beb35ebb072` | https://conjectures.claude.com/data/c/275/v2/files/4e4c7097eecffb90a7e993e56b54f9addfea526b105f9ab6020f0beb35ebb072-15459/figures/ev-cooccurrence-chart.svg
+- `figures/ev-ranking-chart.svg` | HTTP 200 | 17034 bytes | SHA-256 `7571c5bd3cfddbba9fc88670a6d7f34b53c92f5fcb013d3f3de590375475aa8a` | https://conjectures.claude.com/data/c/275/v2/files/7571c5bd3cfddbba9fc88670a6d7f34b53c92f5fcb013d3f3de590375475aa8a-17034/figures/ev-ranking-chart.svg
+- `share.png` | HTTP 200 | 49948 bytes | SHA-256 `764289ff5b4978381ceaea1514bf813d8727b66f351b0db85522335115c8efbd` | https://conjectures.claude.com/data/c/275/v2/files/764289ff5b4978381ceaea1514bf813d8727b66f351b0db85522335115c8efbd-49948/share.png
+- `figures/ev-oxygen-chart.svg` | HTTP 200 | 16739 bytes | SHA-256 `d309f4f6d59d118bc0354157e796be4adbf09328b264a1b9f469caba6bd15773` | https://conjectures.claude.com/data/c/275/v2/files/d309f4f6d59d118bc0354157e796be4adbf09328b264a1b9f469caba6bd15773-16739/figures/ev-oxygen-chart.svg
+- `figure.svg` | HTTP 200 | 30225 bytes | SHA-256 `d73bb3d37204e2c6233436d5486f684e73dad2935873e555507d691d0cda7a7a` | https://conjectures.claude.com/data/c/275/v2/files/d73bb3d37204e2c6233436d5486f684e73dad2935873e555507d691d0cda7a7a-30225/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Sterol synthesis begins when an epoxidase uses O₂ to convert squalene to oxidosqualene, which a cyclase folds into rings. Later enzymes also use O₂, so fossil sterols are read as signs of oxygen. If the conjecture is correct, one of these O₂-using enzymes would be replaced in some bacteria by a protein of the U32 family, which includes O₂-independent hydroxylases. If the epoxidase is replaced, the rings could form without O₂. Sterol synthesis would then be less strictly tied to oxygen than is thought.
 
+### Block `sum`
+
 The possibility of O₂-independent sterol synthesis has been raised [1][2] but judged highly unlikely [3], and the pathway is regarded as aerobic [4][5], even in bacteria [6]. Yet a few bacterial genomes encode the ring-forming enzyme, oxidosqualene cyclase, without the O₂-using squalene epoxidase that normally supplies the cyclase’s substrate [7][8]. A search of the Genome Taxonomy Database now shows that such genomes often encode a predicted iron–sulfur protein from one clade of the U32 family (Fig. 1a). Among near-complete bacterial genomes with the cyclase, this clade occurs in 46 of 68 that lack a known epoxidase but in only 33 of 996 that have one (Fig. 1b). Moreover, the U32 gene usually lies near the cyclase gene when the epoxidase is missing, but seldom when the epoxidase is present. Given both associations, some bacteria may use the U32 protein in sterol synthesis, either to epoxidize squalene or to replace a later O₂-using enzyme (Fig. 1a).
+
+### Block `fig`
 
 ![The usual sterol pathway uses O₂ at squalene epoxidase and at a later enzyme, whereas in bacteria with a U32 gene near the cyclase gene and no known epoxidase the U32 protein is proposed at one of these two steps, above bars showing that the U32 clade is far more common without the epoxidase and that its gene then usually lies near the cyclase gene.](figure.svg)
 
 Some bacterial proteins of the U32 family, which includes O₂-independent hydroxylases, may replace an O₂-using enzyme of sterol synthesis. (a) Squalene epoxidase normally uses O₂ to make oxidosqualene, which a cyclase folds into rings (top). In bacteria with no known epoxidase (bottom), a U32 protein may either epoxidize squalene or replace a later enzyme. Both roles are untested; the first would make sterol synthesis less tied to O₂, and the second would require an unrecognized epoxidase. Block arrows are genes. Solid outlines mark observed features, and dashed outlines mark those proposed or not found. (b) Among near-complete cyclase-encoding bacterial genomes, one U32 clade occurs in 46 of 68 with no known epoxidase but in only 33 of 996 control genomes, which encode the epoxidase. Shared ancestry could explain this enrichment. (c) Among the genomes with this clade, the U32 gene lies within six genes of the cyclase gene in 38 of 46 with no known epoxidase but in only 4 of 33 control genomes.
 
-### Genome searches show that one U32 clade is enriched in bacteria that encode oxidosqualene cyclase but no known squalene epoxidase.
+### Block `ev-cooccurrence`: Genome searches show that one U32 clade is enriched in bacteria that encode oxidosqualene cyclase but no known squalene epoxidase.
 
 Of 68 near-complete bacterial genomes with a sterol-type (oxidosqualene) cyclase but no known epoxidase, 46 encoded a member of the U32 clade. By contrast, the clade occurred in only 33 of 996 genomes with both cyclase and epoxidase. A separate search found the clade in 49 of 86 cyclase-encoding genomes without a known epoxidase (by chance the same numbers as in the newer genomes below, which share no genome with these). The enrichment recurred in genomes released after GTDB r232: the clade occurred in 49 of 86 near-complete cyclase-encoding genomes without a known epoxidase (carriers in 25 genera, 19 of them new) but in only 16 of 1,233 with one (Fig. 2). The genomes with the clade but no known epoxidase (U32-only genomes) belong to Myxococcota, Spirochaetota, and a few other phyla. Two simple explanations could account for the missing epoxidase, but the data argue against both. First, the epoxidase gene might have been omitted during assembly, because all U32-only genomes come from metagenomes. However, 33 other genomes from 11 of these species also lacked the gene, whereas it was recovered in all 7 genomes from species that retain it. Second, the cyclases might act directly on squalene, making an epoxidase unnecessary. Yet other sterol-type cyclases did not accept squalene when assayed [9], and four active-site residues of such enzymes were 95–100% conserved among 66 cyclases from a wider set of U32-only genomes. These 66 cyclases were recognized by similarity to sterol cyclases, but 90 of 91 cyclases chosen only by their position near the U32 gene were also of the oxidosqualene type. These bacteria thus appear to have an enzyme that uses oxidosqualene but no known enzyme that makes it. The U32 protein may be the missing enzyme or, equally, may take over a later O₂-using step while an unrecognized epoxidase makes oxidosqualene (Fig. 1a).
 
@@ -29,7 +44,7 @@ One clade of U32 family proteins is enriched in bacteria that encode oxidosquale
 - **Method** In the six-phylum search, a cyclase had to contain the DCTAE motif and resemble oxidosqualene cyclase more than squalene–hopene cyclase, and an epoxidase had to score at least 30 bits on the Pfam SE profile. In the search of all genomes, clade members had to score at least 500 bits on a custom profile. In the newer genomes, near-complete meant at least 23 of 25 ribosomal markers, and clade members had to score at least 450 bits on a single-sequence profile. Of the 86 genomes without a known epoxidase, carriers scored at least 463 bits and the rest at most 62. The absence of the epoxidase was checked in whole proteomes, six-frame translations, and other genomes of the same species. Lineages were counted on the species tree. The four active-site residues correspond to H232, D455, C456, and C533 of human lanosterol synthase. The rejection threshold for the looser cyclase definition was specified in advance, and the stricter definition that gave 46 of 68 genomes was chosen post hoc.
 - **Outputs** Presence of the U32 clade and of squalene epoxidase in each cyclase-encoding genome. In the six-phylum search, 43 genomes (from four phyla) had only the clade, 267 had only the epoxidase, 25 had both, and 4 had neither.
 
-### Gene neighborhoods show that, where a known epoxidase is missing, the U32 gene usually lies near the cyclase gene.
+### Block `ev-neighbourhood`: Gene neighborhoods show that, where a known epoxidase is missing, the U32 gene usually lies near the cyclase gene.
 
 The U32 gene lay within six genes of the oxidosqualene cyclase gene in 38 of the 46 near-complete bacterial genomes that had both genes but no known squalene epoxidase (U32-only genomes). By contrast, the two genes were this close in only 4 of the 33 genomes that also had the epoxidase (Figs. 1c, 3). On one closed chromosome, the U32 and cyclase genes lay in a tight cluster directly after the genes for squalene synthesis. A second frequent neighbor of the U32 gene is a gene that encodes both chorismate mutase and DAHP synthase. In a separate search of all genomes, one or both of these enzymes were encoded within two genes of the U32 gene at 76 of 121 loci. By comparison, they were almost never encoded this close to the epoxidase gene (1 of 1,374 loci). This association with the U32 gene suggests where the oxygen atom of oxidosqualene could come from. Chorismate mutase produces prephenate, which donates the oxygen in an O₂-independent ubiquinone hydroxylation [10] that requires two other U32 proteins [11]. Prephenate is likewise needed for a tRNA hydroxylation that involves a third U32 protein [12]. The same metabolite could therefore also supply the oxygen atom for squalene epoxidation.
 
@@ -44,7 +59,7 @@ The U32 gene usually lies near the oxidosqualene cyclase gene in bacteria that l
 - **Method** A custom program measured distance as the number of genes along the same contig. In the newer genomes, the U32 and cyclase genes were counted as linked if they lay within 8 kb of each other. Chorismate mutase and DAHP synthase genes were sought near each U32 clade gene and each squalene epoxidase gene. The neighborhood counts were exploratory.
 - **Outputs** Gene order at each locus and, for each group of genomes, the share with the U32 gene within six genes of the cyclase gene.
 
-### Gene inventories show that bacteria with the U32 clade but no known epoxidase also encode relatively few families of O₂-using enzymes.
+### Block `ev-oxygen`: Gene inventories show that bacteria with the U32 clade but no known epoxidase also encode relatively few families of O₂-using enzymes.
 
 To assess whether these bacteria are anaerobes, the cyclase-encoding genomes of six phyla were searched for 31 families of O₂-using enzymes. Genomes with squalene epoxidase but not the U32 clade encoded a median of 16 of these families (Fig. 4). The median fell to 9 in genomes with both, and to 5 in those with the clade but no known epoxidase (U32-only genomes). The difference extended to the sterol pathway itself, in which the demethylases CYP51 and SdmA use O₂ after the rings have formed. A separate search of cyclase-encoding bacteria from all phyla did not find either demethylase in any of 49 U32-only genomes. By contrast, each demethylase occurred in more than half of 983 genomes with only the epoxidase, and in 9 of 37 genomes with neither the epoxidase nor the clade. In U32-only genomes, the missing epoxidase is thus part of a wider scarcity of O₂-using enzymes.
 
@@ -59,7 +74,7 @@ Bacteria encoding the U32 clade of predicted iron–sulfur proteins but no known
 - **Method** The 31 Pfam families, their criteria, and the 80% threshold for genera were specified in advance. The test for anaerobes was treated as uninformative if the anaerobic and microaerobic controls overlapped. The score cutoff for heme–copper oxidase (COX1, at least 250 bits) was chosen post hoc. The test that gave 9 of 15 genera did not include cytochrome *bd* and covered 21 of the 48 U32-only genomes found in one search of all bacteria. AltSQE and unknown O₂-using epoxidases were sought in separate searches.
 - **Outputs** The number of O₂-using enzyme families in each genome, the median for each group, and the presence of respiratory oxidases and sterol demethylases in each genome.
 
-### A blind ranking of gene families associates the missing epoxidase about equally with the U32 clade and with a neighboring DAHP synthase.
+### Block `ev-ranking`: A blind ranking of gene families associates the missing epoxidase about equally with the U32 clade and with a neighboring DAHP synthase.
 
 To test whether the association is specific to the U32 clade, 6,657 gene families from six phyla were ranked as markers of genomes with oxidosqualene cyclase but no known squalene epoxidase. Each family received an F1 score, which is high if the family occurs in most of these genomes and in few others, with or without the cyclase. With genera weighted equally, the U32 clade was expected to rank first but came second, with a score of 0.662 (Fig. 5). The leading family, at 0.673, was a DAHP synthase that is usually encoded near the cyclase. However, bootstrapping over genera did not resolve the order of the two, and weighting genomes instead of genera put the clade first. The ranking is therefore inconclusive, neither supporting nor contradicting the conjecture.
 
@@ -74,12 +89,14 @@ Genomes encoding oxidosqualene cyclase but no known squalene epoxidase are marke
 - **Method** Proteins were clustered at 30% identity and searched with DIAMOND (at most 25 hits per query), and each family was given the bit-score threshold that maximized its genus-weighted F1. As specified in advance, support required first place among families other than the cyclase, an F1 of at least 0.5, and a lead of 0.15 over families outside the ten-gene neighborhood. Refutation required a rank worse than 20, an F1 below 0.3, or an equal or better family that covered targets both with and without the clade. As a positive control, squalene epoxidase was ranked as a marker of cyclase-encoding genomes without the clade, with the cyclase itself excluded. Other weightings and subsets were exploratory.
 - **Outputs** The F1 score and rank of each gene family, and a bootstrap interval for the difference in F1 between the U32 clade and the leading DAHP synthase family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bacterial U32 proteins replace squalene epoxidase or a later O₂-using sterol enzyme…*
 
 1. **Did anaerobic bacteria make protosterols, the simplest sterols, in mid-Proterozoic seas?** Fossil sterols are used to trace oxygen and early eukaryotes, so it matters which of these sterols anaerobes could make. Bacteria with these U32 proteins but no known epoxidase apparently lack two O₂-using sterol demethylases and may resemble *Gemmata obscuriglobus*, whose pathway stops at lanosterol and an isomer [13], both protosterols. If U32 replaces the epoxidase, such a short route could have run in the anoxic depths of a 1.64-billion-year-old sea [14]. The route’s age and present-day products might show whether only demethylated sterols reliably record oxygen.
 2. **In bacteria that keep squalene epoxidase, is the U32 protein a backup induced when oxygen falls?** Bacteria with two routes to sterols may reveal how a pathway loses its need for oxygen. *Escherichia coli* hydroxylates tRNA by both O₂-dependent and U32-dependent routes [12], and its O₂-independent route to ubiquinone is controlled by an O₂ sensor [15]. Genomes with both the epoxidase and the candidate U32 protein seldom encode the latter near the sterol cyclase but typically encode fewer O₂-using enzyme families than epoxidase-only genomes, hinting at oxygen-poor habitats. Induction by low oxygen could mean that the U32 route arose as a backup and later displaced its O₂-using counterpart.
+
+### Block `refs`
 
 1. Raymond & Blankenship 2004, Geobiology. “Biosynthetic pathways, gene replacement and the antiquity of life.” Identified convergent cases where O2-requiring biosynthetic reactions have oxygen-independent enzymatic counterparts, cautioning that Archean biomarkers need not imply an aerobic biochemistry. [Link](https://doi.org/10.1111/j.1472-4677.2004.00037.x)
 2. Kopp et al. 2005, Proceedings of the National Academy of Sciences. “The Paleoproterozoic snowball Earth: A climate disaster triggered by the evolution of oxygenic photosynthesis.” Questioned biomarker evidence for oxygenic photosynthesis before 2.8 Ga, arguing that the four O2-dependent steps of cholesterol synthesis, squalene epoxidation among them, could feasibly occur without O2. [Link](https://doi.org/10.1073/pnas.0504878102)
@@ -97,24 +114,24 @@ Genomes encoding oxidosqualene cyclase but no known squalene epoxidase are marke
 14. Brocks et al. 2005, Nature. “Biomarker evidence for green and purple sulphur bacteria in a stratified Palaeoproterozoic sea.” Molecular fossils from a 1.64-billion-year-old marine basin in Australia indicated purple sulfur bacteria and anoxic, sulfidic deep waters hostile to eukaryotic algae. [Link](https://doi.org/10.1038/nature04068)
 15. Arias-Cartin et al. 2023, mBio. “Role of the Escherichia coli ubiquinone-synthesizing UbiUVT pathway in adaptation to changing respiratory conditions.” The *Escherichia coli* genes for O₂-independent ubiquinone synthesis, *ubiT*, *ubiU*, and *ubiV*, formed two operons controlled by the O₂-sensing regulator Fnr. [Link](https://doi.org/10.1128/mbio.03298-22)
 
-### GTDB release 232
+### Block `dat1`: GTDB release 232
 
 Genomes ≥90% complete of six bacterial phyla: 2,836 genomes, 339 with oxidosqualene cyclase
 
-### Closed bacterial chromosome
+### Block `dat2`: Closed bacterial chromosome
 
 Complete genome with chorismate mutase–DAHP synthase, U32, and cyclase genes side by side
 
 - [GCA_963677705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963677705.1/)
 - [OY782497.1](https://www.ncbi.nlm.nih.gov/nuccore/OY782497.1)
 
-### U32-only genomes with oxidases
+### Block `dat3`: U32-only genomes with oxidases
 
 Two cyclase genomes with the U32 clade carrying heme-copper oxidase, HemF, and desaturase genes
 
 - [GCA_036504155](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036504155/)
 - [GCA_036504295](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036504295/)
 
-### Pfam protein families
+### Block `dat4`: Pfam protein families
 
 Profile database used to search for squalene epoxidase and rival gene families

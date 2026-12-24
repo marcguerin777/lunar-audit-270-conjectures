@@ -1,20 +1,34 @@
-# CC-301: Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes
+# Original Conjecture CC-301 — Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/301
-- Catalog version: 1 (2026-12-17T16:22:01Z)
-- Official content_sha256: 6b34e2885d2bff55d83798056aa446d38d0ba03e55bb4ad90326145c1b18b9d2
+- **Official URL**: https://conjectures.claude.com/c/301
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:01Z
+- **Content SHA-256**: `6b34e2885d2bff55d83798056aa446d38d0ba03e55bb4ad90326145c1b18b9d2`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 69701 bytes | SHA-256 `17455ee91346cbc3a3133063ba9bd3ddf7bf00a67706bb5664238ee5464c0768` | https://conjectures.claude.com/data/c/301/v1/files/17455ee91346cbc3a3133063ba9bd3ddf7bf00a67706bb5664238ee5464c0768-69701/figure.svg
+- `figures/ev-neighbours-chart.svg` | HTTP 200 | 17510 bytes | SHA-256 `29513b2ce1e4e1e747669b45247c3d75907eddb1493a350ab15a4334ac074da5` | https://conjectures.claude.com/data/c/301/v1/files/29513b2ce1e4e1e747669b45247c3d75907eddb1493a350ab15a4334ac074da5-17510/figures/ev-neighbours-chart.svg
+- `share.png` | HTTP 200 | 44602 bytes | SHA-256 `64e04b03e9d53fb0168ae10c1d8f105df9f1772cd4569b63178fc187235ca36c` | https://conjectures.claude.com/data/c/301/v1/files/64e04b03e9d53fb0168ae10c1d8f105df9f1772cd4569b63178fc187235ca36c-44602/share.png
+- `figures/ev-versions-chart.svg` | HTTP 200 | 37696 bytes | SHA-256 `a4c3aa1f347dd7e56deb489be00aea2c3db2caf280b7b789ef99f2926765287a` | https://conjectures.claude.com/data/c/301/v1/files/a4c3aa1f347dd7e56deb489be00aea2c3db2caf280b7b789ef99f2926765287a-37696/figures/ev-versions-chart.svg
+- `figures/ev-residues-chart.svg` | HTTP 200 | 23013 bytes | SHA-256 `f6d425f352421db2d158eb712a835ee4acd41f1d3729e221340456793f5e123e` | https://conjectures.claude.com/data/c/301/v1/files/f6d425f352421db2d158eb712a835ee4acd41f1d3729e221340456793f5e123e-23013/figures/ev-residues-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacterial genomes can contain noncoding arrays in which a short DNA sequence is repeated in tandem. Many such arrays lack a known binding partner, but others, including plasmid centromeres, are bound by a protein encoded beside them. If the conjecture is correct, the small helical proteins of DUF6261 (a family of unknown function) and their relatives would likewise bind the arrays next to their genes. Some repeats dismissed as products of replication slippage would thus be protein-binding sites.
 
+### Block `sum`
+
 Some prokaryotic tandem arrays [1] keep a constant repeat length (20–23, 40–43 or 52 nt) despite varying in sequence [2], prompting speculation that a protein polymerizes along them [2][3]. Other arrays are bound by a protein encoded beside them, such as the plasmid protein ParR [4][5] or the toxin StaN, whose relatives’ genes are also enriched beside tandem repeats [6]. Genome surveys now show that DUF6261 (domain of unknown function 6261) proteins are also commonly encoded beside arrays. Of 489 gene lineages, 75% have an array just upstream, compared with 3% of control flanking regions. Arrays are likewise enriched beside the genes of related proteins, which have one or two helical units. Among these relatives, 20–22-bp repeats are less often palindromic beside two-unit genes than beside one-unit genes. Moreover, bases in the arrays beside DUF6261 genes covary weakly with six residues of the protein. Together, these associations suggest that DUF6261 proteins and their relatives may bind the double-stranded DNA of the arrays beside their genes (Fig. 1a).
+
+### Block `fig`
 
 ![Plasmid ParR proteins sit on the DNA repeats beside their gene, and dashed DUF6261 proteins sit likewise on the repeats beside theirs, above bars showing repeats beside 75% of DUF6261 gene lineages against 3% of controls and 68% of paralog pairs assigned to their own repeats by candidate residues against 59% by control residues.](figure.svg)
 
 Bacterial DUF6261 (domain of unknown function 6261) proteins and their relatives may bind tandem DNA repeats beside their genes. (a) The plasmid protein ParR binds repeats (gold) beside its gene (solid outlines), whereas the proposed binding by DUF6261 proteins (dashed outlines) is untested. Copy numbers are illustrative. (b) Repeats, mostly 41–42 bp each, lie within 600 bp upstream of 75% of 489 DUF6261 gene lineages (groups with at least 70% protein identity), compared with 3% of 415 control genes from elsewhere on the same contigs. (c) Six residues (one mid-protein) of DUF6261 proteins covary weakly with bases in the repeats. Circles and triangles denote alternative residues or bases. Bars show how often 1,828 pairs of distantly related paralogs were assigned to their own repeats. Assignment was correct for 68% of protein pairs using the six candidate residues (one mid-protein) and 59% using matched control residues from elsewhere in the protein, compared with 50% expected by chance.
 
-### Genome surveys show that tandem repeat arrays are enriched beside the genes of DUF6261 and four other protein families.
+### Block `ev-neighbours`: Genome surveys show that tandem repeat arrays are enriched beside the genes of DUF6261 and four other protein families.
 
 Of 489 DUF6261 gene lineages set aside for testing, 75% had a tandem array just upstream, compared with 3% of control flanking regions (4–8% in other counts that matched controls for the length of upstream noncoding DNA; Figs. 1b, 2). Separate counts gave 31–72% of genes, depending on how strictly arrays were called, compared with less than 3% of control genes. These noncoding, non-CRISPR arrays mostly had repeats of 41 or 42 bp, matching the repeat length reported upstream of one family member, *hagB* of *Porphyromonas gingivalis* [7]. Arrays of 20–22- or 40–44-bp repeats were likewise enriched beside genes from four of five other families, including relatives of DUF6261 and one apparently unrelated family. In these four families, 10–24% of genes adjoined such an array, compared with 0.5–1.4% of control genes of the same size. This proximity makes DUF6261 proteins and their relatives candidates for binding the arrays. Among the relatives, the symmetry of 20–22-bp repeats also differed between genes that encode one helical unit and those that encode two. By a lenient definition, these repeats were often palindromic both beside one-unit genes (52% of arrays) and away from either kind of gene (38%, or 35% and 21% in the genomes that carry one-unit and two-unit genes, respectively). Beside two-unit genes, however, they were palindromic in only 6% of arrays. This contrast between one-unit and two-unit genes recurred in a second survey and held within two families (nonpalindromic in 94% of 330 arrays beside two-unit genes and 56% of 622 beside one-unit genes). In these two families, the contrast fits the speculation that one-unit proteins bind palindromes as homodimers, whereas two-unit proteins bind nonpalindromic repeats as monomers.
 
@@ -29,7 +43,7 @@ Tandem repeat arrays are enriched beside genes of DUF6261 (domain of unknown fun
 - **Method** The 600 bp upstream of each DUF6261 gene was searched for arrays (two adjacent 40–43-bp units at least 60% identical), as was the region upstream of another gene more than 2 kb away on the same contig (415 controls). Each lineage (two-unit proteins at least 70% identical) was represented by one gene with 600 bp assembled on each side. All were under 70% identical to the proteins used to find the pattern, and 64% of the 233 under 50% identical had an array. Other families were compared with control genes of the same size, per gene (800-bp window) or per genus (1-kb window). Under the lenient definition, a 20–22-bp repeat was a palindrome if its self-complementarity exceeded that of shuffled repeats (*P* ≤ 0.05). The stricter definition used the consensus sequence alone. One-unit proteins longer than 175 residues were excluded, and frequencies in the first survey were averaged over groups of genes with at least 50% identity (267 one-unit and 428 two-unit groups). The held-out test and the second survey were specified in advance, whereas the two-family comparison was exploratory.
 - **Outputs** Each gene, lineage or genus was scored for an adjacent array, and each array was scored for repeat length, repeat symmetry and a nearby DUF6261 or related gene.
 
-### Sequence comparisons further show that residues of DUF6261 proteins and some relatives covary weakly with bases in the adjacent array.
+### Block `ev-residues`: Sequence comparisons further show that residues of DUF6261 proteins and some relatives covary weakly with bases in the adjacent array.
 
 To find residues that might recognize DNA, DUF6261 proteins were searched for positions that change together with bases in the adjacent array. This search identified six candidate residues: three near the N terminus, one mid-protein, and two about three-quarters along. The leading N-terminal candidate was recovered in genomes set aside for testing, where it ranked first for covariation among 242 aligned positions. Because such covariation can arise through shared descent alone, the candidates were compared with matched control residues from elsewhere in the protein. Between sister lineages, substitutions at the candidate residues were concordant with base changes in the array in 59% of cases, compared with 51% at the control residues (Fig. 3a). Each set of residues was also used to assign pairs of distantly related paralogs to their respective arrays. The candidates gave the correct assignment for 68% of 1,828 pairs, compared with 59% for the control residues (Fig. 1c). Similarly, in eight related families that showed covariation, paralogs were assigned correctly 911 times and incorrectly 265 times (Fig. 3b). Together, these results provide only weak evidence that individual residues recognize individual bases. In further analyses of DUF6261, however, one residue in each of the two helical units followed one base of a palindrome within the repeat (the second unit’s residue less strongly), first in 1,466 proteins and then in 791 others; a separate count of 461 agreed.
 
@@ -44,7 +58,7 @@ Residues of DUF6261 proteins and some relatives covary weakly with bases in adja
 - **Method** Covariation was scored with custom programs, and some DUF6261 analyses excluded the test clades from training. Joint changes in residues and bases were counted in pairs of sister lineages. For assignment, both arrays of a pair were scored against each of its two paralogs. Candidate residues were chosen in an exploratory analysis, whereas the blind tests (four families) and the further predictions were specified in advance. In the further analyses, positions, bases and strand were fixed on the first set.
 - **Outputs** Each paralog pair received an array assignment, and each pair of sister lineages was scored for concordance between substitutions and base changes.
 
-### Reads from gut virus fractions show that the allele at one *Parabacteroides goldsteinii* DUF6261 locus predicts which of two distant arrays has a coverage peak.
+### Block `ev-versions`: Reads from gut virus fractions show that the allele at one *Parabacteroides goldsteinii* DUF6261 locus predicts which of two distant arrays has a coverage peak.
 
 Virus fractions (filtrates) of animal gut samples were examined for peaks in read coverage, which mark chromosomal DNA that persists outside cells, possibly with protein bound. Peaks were scored at two arrays, X and Y, that lie far from any DUF6261 gene and are shared by nearly all *P. goldsteinii* strains. The strains vary, however, at one DUF6261 locus, whose alleles *a* and *b* differ in the adjacent array and at six residues in the protein’s N-terminal arm. X more closely resembles the array of allele *a*, whereas Y more closely resembles that of allele *b*. Accordingly, 27 of 30 sequencing runs with allele *a* had a peak at X, and none had a peak at Y. Conversely, 14 of 16 runs with allele *b* had a peak at Y, and only one had a peak at X (Fig. 4). Metagenome assemblies showed the same pattern. In the sequencing runs, the peak at X accompanied allele *a* in more than one strain lineage, which argues against an effect of strain background. Moreover, 19 runs of unfiltered stool from other animals contained allele *a* but lacked this peak, arguing against extra replication of X in most cells as its cause. Together, these results fit the proposal that each form of the protein selectively binds arrays resembling the one beside its gene.
 
@@ -59,12 +73,14 @@ In gut virus fractions (filtrates), the allele at one *Parabacteroides goldstein
 - **Method** X and Y are at least 8 kb from the nearest DUF6261 gene, and resemblance between arrays was measured by correlating nucleotide profiles. Reads were mapped by exact k-mer matches, and a run was assigned an allele when at least five reads covered the arm and 85% of them agreed. A peak was called when read depth averaged over both flanks of an array (0.15–1.5 kb away) was at least 8 and at least four times that of the background and of DNA 13–16 kb away. In assemblies, an association with an allele required *P* < 0.01 and at least a threefold excess of peaks with the matching allele. The thresholds for peaks and associations were specified in advance. Strain lineages (genomes within a 31-mer distance of 0.002) were detected by their distinguishing k-mers. A search for recombinants between the arm and the adjacent array covered 2,881 gene copies from five *Parabacteroides* loci and 34 further copies from *P. goldsteinii*.
 - **Outputs** Each run was scored for its allele and for a coverage peak at each array, and each pair of arrays received a nucleotide profile correlation.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If DUF6261 proteins and their relatives bind the tandem DNA repeats beside their genes…*
 
 1. **Do variant repeats within an array let DUF6261 proteins evolve to recognize new DNA sequences?** How a protein and its binding site evolve together is puzzling, because changing either alone can break the pair. A tandem array could ease this constraint, with old repeats keeping a DUF6261 protein bound while new variants spread. Similarly, diverging copies of a signal gene let new signal–receptor pairs evolve [8] in *Bacillus*, and changing repeats may drive a centromere protein’s evolution [9] in *Drosophila*. Tracing how *Parabacteroides goldsteinii* alleles came to differ in both protein and array might show whether the repeats change first.
 2. **Do DUF6261 alleles influence which chromosome segments a bacterium passes to other cells?** A bacterium that protects only some of the DNA it releases could bias which genes spread. In *Parabacteroides goldsteinii*, a strain’s allele at one DUF6261 locus predicts which of two distant arrays has its flanking DNA overrepresented in gut filtrates. Bound protein might shield this DNA or steer it into vesicles, which in *Pseudomonas aeruginosa* preferentially enclose certain chromosomal regions [10]. If related bacteria take up the DNA, finding excess recombination near these arrays could show that alleles guide gene exchange, much as mouse PRDM9 variants activate different recombination hotspots [11].
+
+### Block `refs`
 
 1. Subirana & Messeguer 2019, BMC Evolutionary Biology. “Satellites in the prokaryote world.” A survey of 261 prokaryotic genomes found satellites unevenly distributed, abundant in *Methanosarcina*, with transposed noncoding long-repeat satellite families only in *Leptospira interrogans* and *Methanocella conradii*. [Link](https://doi.org/10.1186/s12862-019-1504-2)
 2. Subirana & Messeguer 2020, Journal of Bacteriology. “Unique Features of Tandem Repeats in Bacteria.” Surveyed tandem repeats across 12,233 bacterial genomes and found noncoding satellites in 85 genomes sharing a constant repeat size despite variable sequence, suggesting selective constraint. [Link](https://doi.org/10.1128/jb.00229-20)
@@ -78,27 +94,27 @@ In gut virus fractions (filtrates), the allele at one *Parabacteroides goldstein
 10. Bitto et al. 2017, Scientific Reports. “Bacterial membrane vesicles transport their DNA cargo into host cells.” DNA inside the outer membrane vesicles of *Pseudomonas aeruginosa* was consistently enriched for specific regions of the bacterial chromosome. [Link](https://doi.org/10.1038/s41598-017-07288-4)
 11. Billings et al. 2013, Genome Biology. “DNA binding specificities of the long zinc-finger recombination protein PRDM9.” Variants of the mouse protein PRDM9 activated different meiotic recombination hotspots, and their allele-specific binding to hotspot DNA in vitro paralleled their activity in vivo. [Link](https://doi.org/10.1186/gb-2013-14-4-r35)
 
-### Pfam DUF6261 family
+### Block `dat1`: Pfam DUF6261 family
 
 Profile defining DUF6261 helical rod proteins, including *Porphyromonas gingivalis* HagB
 
 - [PF19775](https://www.ebi.ac.uk/interpro/entry/pfam/PF19775/)
 
-### GTDB r232 genomes
+### Block `dat2`: GTDB r232 genomes
 
 Bacterial genomes for related-family paralog tests and *Parabacteroides* allele searches
 
-### NCBI isolate genomes
+### Block `dat3`: NCBI isolate genomes
 
 *Parabacteroides goldsteinii* isolates and genome bins carrying the two DUF6261 alleles
 
-### SRA gut runs
+### Block `dat4`: SRA gut runs
 
 Raw reads of animal gut virus fractions and mouse stool used for allele counts
 
 - [PRJEB73455](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB73455)
 - [PRJNA812410](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812410)
 
-### SRA run assemblies
+### Block `dat5`: SRA run assemblies
 
 Assemblies of public gut sequencing runs used for a separate allele count

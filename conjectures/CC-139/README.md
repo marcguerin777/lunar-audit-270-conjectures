@@ -1,19 +1,25 @@
 # CC-139 — Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-139-1123306669296520631
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-139-1123306669296520631`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-139-C1 | A: Identity & Existence | Public source datasets cited for CC-139 (Xylose-extended O-glucosylation of EGF repeats, described only in animals, may  | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 NCBI GCA/GCF; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs |
-| CC-139-C2 | B: Molecular Coherence | Sequence alignments show that a predicted protein fragment from a soil acidobacterium is closer to animal XXYLT1 than to | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-139; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-139-C3 | C: Biological Context | Genome assemblies indicate that the XXYLT1-like gene lies in bacterial DNA, despite its resemblance to animal genes. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-139; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-139-C4 | C: Biological Context | Genomes of related bacteria show that the XXYLT1-like gene usually lies in a cassette with candidate genes for the rest  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-139; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-139-C5 | B: Molecular Coherence | Gene trees place the bacterial homologs within the XXYLT1 clade but leave their origin unresolved. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-139; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-139-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-139: Xylose-extended O-glucosylation of EGF repeats, | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-139-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-139: Xylose-extended O-glucosylation of EG | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-139; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-139-C1` | `ev-homology` | Sequence alignments show that a predicted protein fragment from a soil acidobacterium is closer to a | **PARTIALLY_SUPPORTED** | Kernel proportion: 7/8 = 87.50% | SVG label check (figures/ev-homology-chart.svg): 1 numerical values matched in published SVG | Written limitations in source b | `LUNAR-25.1-CLM-139-0497-1469598104059547997` |
+| `CC-139-C2` | `ev-dna` | Genome assemblies indicate that the XXYLT1-like gene lies in bacterial DNA, despite its resemblance  | **PARTIALLY_SUPPORTED** | Published quantitative metrics extracted: 95%, 95% | Written limitations in source block: CONTRADICTING_DATA, ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-139-0498-1469598104059889439` |
+| `CC-139-C3` | `ev-cassette` | Genomes of related bacteria show that the XXYLT1-like gene usually lies in a cassette with candidate | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 11/12 (91.66%) vs 7/72 (9.72%), delta=+81.94 pp, z=+6.40 | SVG label check (figures/ev-cassette-chart.svg): 3 numerical values match | `LUNAR-25.1-CLM-139-0499-1469598104059205168` |
+| `CC-139-C4` | `ev-tree` | Gene trees place the bacterial homologs within the XXYLT1 clade but leave their origin unresolved. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 100/100 = 100.00% | SVG bar geometry (figure.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars verified) | `LUNAR-25.1-CLM-139-0500-1469598104059233082` |

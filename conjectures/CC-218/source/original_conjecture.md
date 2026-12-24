@@ -1,20 +1,34 @@
-# CC-218: Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages
+# Original Conjecture CC-218 — Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages
 
-- Official URL: https://conjectures.claude.com/genome-gazing/218
-- Catalog version: 3 (2026-12-17T16:21:06Z)
-- Official content_sha256: 4828b27b50ffe2099a4cda935dfa02fb6a6b8dd6755796863bedd7ae85921a95
+- **Official URL**: https://conjectures.claude.com/c/218
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:06Z
+- **Content SHA-256**: `4828b27b50ffe2099a4cda935dfa02fb6a6b8dd6755796863bedd7ae85921a95`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-retention-chart.svg` | HTTP 200 | 24129 bytes | SHA-256 `2bb6a71dc469afb6f0b96705f952d8847e1da1e04c0ea25728dad1598cc0a08f` | https://conjectures.claude.com/data/c/218/v3/files/2bb6a71dc469afb6f0b96705f952d8847e1da1e04c0ea25728dad1598cc0a08f-24129/figures/ev-retention-chart.svg
+- `figures/ev-direction-chart.svg` | HTTP 200 | 30742 bytes | SHA-256 `47733cd9eec2399c731c714af5da0d2daace5f9dc9b2b50f3b5b91e53cbf37b3` | https://conjectures.claude.com/data/c/218/v3/files/47733cd9eec2399c731c714af5da0d2daace5f9dc9b2b50f3b5b91e53cbf37b3-30742/figures/ev-direction-chart.svg
+- `share.png` | HTTP 200 | 40856 bytes | SHA-256 `53aecb8612ebace795f24c5822edf3d8cc6e15e78063924cd336239590a8a92c` | https://conjectures.claude.com/data/c/218/v3/files/53aecb8612ebace795f24c5822edf3d8cc6e15e78063924cd336239590a8a92c-40856/share.png
+- `figures/ev-selfmatch-chart.svg` | HTTP 200 | 32767 bytes | SHA-256 `75ddaf6f43ffe0009446ccf8ac239e0082c70dcf5890ec2be3a2f479617e7f06` | https://conjectures.claude.com/data/c/218/v3/files/75ddaf6f43ffe0009446ccf8ac239e0082c70dcf5890ec2be3a2f479617e7f06-32767/figures/ev-selfmatch-chart.svg
+- `figure.svg` | HTTP 200 | 47378 bytes | SHA-256 `7b23dd30f6bb88ebd22ec2ed2b86f08b0c4cfa59c0148fbd62c667f8b7d85f29` | https://conjectures.claude.com/data/c/218/v3/files/7b23dd30f6bb88ebd22ec2ed2b86f08b0c4cfa59c0148fbd62c667f8b7d85f29-47378/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Type III CRISPR complexes defend bacteria by using guide RNAs to recognize phage transcripts. If the conjecture is correct, some prophages would borrow this defense by supplying their hosts with guides against the transcripts that related phages make during lytic growth. Because relatives share sequence, these guides would sometimes match the prophage itself as well. Self-matching guides are usually regarded as harmful mistakes of CRISPR immunity. Some of these apparent mistakes could instead be by-products of competition between related viruses.
 
+### Block `sum`
+
 RNA-targeting CRISPR systems supplied with spacers against a prophage’s lytic transcripts largely tolerate the silent prophage but restrict its induction [1][2][3]. Viruses themselves can carry mini-arrays, some with type III repeats, whose spacers typically match related viruses rather than the carrier [4][5][6]; Cas-less arrays of *Clostridioides difficile* prophages likewise carry spacers matching other phages [7]. A survey of lambda-type Bacillota prophage genomes has now found 215 type III arrays just downstream of the regulatory gene *cro*, all oriented opposite to the lytic operon. The arrays lack *cas* genes but sometimes share a genome with a candidate host type III-A system (Fig. 1a). Some of their spacers are complementary to lytic transcripts of both the prophage itself and related phages. However, a wider survey shows that, at nucleotides where the two differ, spacers match the related phage at least as often as the prophage (280 versus 199 positions; Fig. 1c). The arrays may thus supply host type III complexes with guides against lytic transcripts of related phages (Fig. 1a).
+
+### Block `fig`
 
 ![A host type III CRISPR complex uses a host guide against a phage transcript, and the same complex, dashed, uses a guide from a Bacillota prophage's array against a related phage's lytic transcript, above bar charts showing that prophage spacers, like host spacers, match the lytic strand and that related phages match the spacers at least as well as the prophage itself does.](figure.svg)
 
 Some *Bacillota* prophages may direct host type III CRISPR complexes against related phages. (a) Host complexes use guide RNAs to recognize phage transcripts. Prophage arrays of repeats (diamonds) and guide-encoding spacers lack *cas* genes, are oriented opposite to the lytic operon, and may supply borrowed host complexes with guides. Solid lines mark observed features, dashed lines mark proposed ones, and blunt ends indicate inhibition. (b) Prophage spacers would pair with lytic transcripts (lytic strand) at all 1,726 sites scored in related phages. For reference, 330 of 347 host type III spacers with sites beyond the array in phages of a wider survey would also pair with lytic transcripts (364 of 395 counting both sides of the array). (c) Some spacers also match their own prophage. Bars count nucleotides matched by 120 groups of similar spacers from the wider survey, at 479 positions where the prophage and a related phage differ. Spacers match the related phage at 280 positions and their own prophage at 199, but the counts are nearly equal for the subset on deeply sequenced contigs (128 versus 127).
 
-### Genome sequences show that some lambda-type Bacillota prophages carry type III CRISPR arrays without *cas* genes, oriented opposite to the lytic operon.
+### Block `ev-direction`: Genome sequences show that some lambda-type Bacillota prophages carry type III CRISPR arrays without *cas* genes, oriented opposite to the lytic operon.
 
 A search of prophage sequences identified 215 arrays with type III repeats (2–13 per array) just downstream of *cro*, which together with *cI* forms the switch between lysogeny and lytic growth. Pfam searches of 193 regions around these arrays found neither *cas* genes nor anti-CRISPR domains. All 215 arrays were oriented opposite to the lytic operon, as were the 25 new arrays in a validation set, including those from three new prophage lineages. Across a larger set of genomes, this orientation occurred in 8 of 9 lineages with type III arrays, but in only 10 of 30 lineages with DNA-targeting arrays at the same position (Fisher’s exact test, *P* = 0.006; Fig. 2). RNA from the type III arrays was also detected in stranded metatranscriptomes, and most of it (100 of 124 molecules covering spacers) came from the strand that would yield guide RNAs. The opposite strand encodes the lytic operon, and a scan of this strand from *cro* through the array did not find any terminator or promoter motifs. When the prophage is induced, transcription from its lytic promoter, pR, is therefore predicted to continue across the array and copy it into antisense RNA.
 
@@ -29,7 +43,7 @@ Type III CRISPR arrays in lambda-type Bacillota prophages usually run opposite t
 - **Method** A custom program detected the arrays, which were classified by their similarity to type III repeats. Arrays were counted as lacking *cas* genes if none of 95 core Cas Pfam families, which excluded Csm6, Cas4, and CARF, matched within 6 kb. The lytic strand was scanned for terminator and promoter motifs (815 kb in total). Type III and control lineages were compared by Fisher’s exact test, and the test in the validation set was specified in advance.
 - **Outputs** Each array and lineage was scored for orientation relative to the lytic operon, and each surrounding region was scored for Pfam matches.
 
-### Genome assemblies that contain the arrays sometimes encode a candidate host type III-A system, which could supply the missing Cas proteins.
+### Block `ev-reader`: Genome assemblies that contain the arrays sometimes encode a candidate host type III-A system, which could supply the missing Cas proteins.
 
 Seven assemblies with a prophage array were searched for host type III-A loci, because other prophage arrays [7][8] and viral mini-arrays [4] are thought to rely on host Cas proteins. Three of the assemblies had a locus whose repeat was identical or similar to that of the array, and each of these loci encodes a Cas10 subunit with both of its catalytic motifs (HD nuclease and GGDD cyclase). One of these loci is in a *Pilibacter* isolate, where 11 of the 12 spacers in the prophage array match the prophage itself, within the operon that extends from the large terminase gene to the tail genes. This single genome thus brings together an array, the lytic genes that it matches, and a host system that could load the guide RNAs.
 
@@ -40,7 +54,7 @@ Seven assemblies with a prophage array were searched for host type III-A loci, b
 - **Method** Type III-A loci were identified with Pfam domains and a custom program, and their Cas10 sequences were checked for the HD and GGDD motifs. Each host repeat was compared with the prophage repeat from the same assembly.
 - **Outputs** Each assembly was scored for a candidate type III-A locus, its Cas10 motifs, and the similarity between host and prophage repeats.
 
-### Spacer sequences from some arrays match their own prophage, overwhelmingly on the strand that would pair with lytic transcripts.
+### Block `ev-selfmatch`: Spacer sequences from some arrays match their own prophage, overwhelmingly on the strand that would pair with lytic transcripts.
 
 The spacers of the 215 arrays formed 48 groups of similar sequences, and 20 of these groups matched the prophage that carries them (Fig. 3a). Such self-matches were not found in any of 30 control groups from arrays elsewhere in phage genomes. They were also rare for DNA-targeting arrays downstream of *cro*, where only 2 of 161 groups matched within about 10 kb of the array. Because type III complexes recognize RNA, the strand of a match determines whether the guide RNA could pair with a prophage transcript. None of the 20 self-matching type III groups was predicted to pair with RNA expressed during lysogeny (Fig. 3b). Instead, all 20 would pair with lytic transcripts, as would most host type III spacers that match the lytic operon beyond the array in such prophages from a wider survey (330 of 347 spacers; Fig. 1b). In 17 of the 20 groups, the matched sites also lacked an anti-tag, the flanking sequence that protects a target by keeping the bound complex inactive. By contrast, an antisense transcript of the array, predicted to be made when the prophage is induced, would carry an anti-tag beside the complement of every spacer. This RNA is therefore hypothesized to serve as a decoy that occupies host complexes without activating them, thereby shielding the lytic transcripts.
 
@@ -55,7 +69,7 @@ Some prophage type III CRISPR spacers self-match, sharing at least 80% identity 
 - **Method** Spacers were grouped if they shared a 12-nucleotide sequence, and a group was counted as self-matching if it had at least 80% identity (separately, 90%) to its own prophage. A matched site was counted as lacking an anti-tag if its flank paired with at most three nucleotides of the guide RNA’s eight-nucleotide tag. The test in the validation set, with its 15 spacer groups and its minimum of three, was specified in advance; a first run, which pooled spacers across genome sets, gave self-matches in 2 of 12 groups and was corrected to those 15 groups.
 - **Outputs** The analysis gave identity, strand and tag complementarity for each self-matching group, and the fraction of such groups in each class of array and in the validation set.
 
-### Sequence comparisons indicate that the prophages retain the matched sites, but the spacers examined match related phages at least as closely.
+### Block `ev-retention`: Sequence comparisons indicate that the prophages retain the matched sites, but the spacers examined match related phages at least as closely.
 
 Some groups of similar spacers match their own prophage, and prophages that carry a spacer from these groups had rarely lost the matched site (1 of 140 assessable cases). For every spacer group with a match outside its own prophage, the corresponding site was also sought in the prophage itself. This site was retained for all 21 groups that could be assessed, compared with just 10 of 60 groups from type I phage arrays (Fig. 4a). The prophages thus do not appear to escape their spacers by losing these sites. However, the spacers also match related phages that do not carry them, and would pair with lytic transcripts at each of the 1,726 sites scored in these relatives (Fig. 1b). To determine whether the prophage or a relative is the better match, their sites were compared for 120 spacer groups from a larger set of arrays in public metagenomes and metatranscriptomes. Where the two sites differed, the spacers matched the relative at 280 nucleotide positions and their own prophage at 199. This difference arose at sites within 3.5 kb of the array (192 compared with 115) and was absent at more distant sites (88 compared with 84) and on deeply sequenced contigs (128 compared with 127; Fig. 4b). In a separate comparison that excluded *Pilibacter*, at least one relative (of 3–56 searched per spacer) was again the better match for 15 of 22 spacers, although the prophage matched better than the median relative for 21 spacers. In another count, the prophage matched better than its nearest relative for 12 groups and worse for 9, and the fit to single close relatives was that expected of spacers taken from a relative, not from the prophage (*P* = 0.03, six families). Together, these comparisons favor the view that the spacers target related phages and that self-matches arise because relatives share sequence.
 
@@ -70,12 +84,14 @@ Prophages appear to retain sites matching their CRISPR spacers, but the spacers 
 - **Method** Sites in the prophages were located by their flanking sequence, and sites in related phages were classified by strand. Prophage sites were also paired by their flanks with sites in relatives that came from other studies and lacked the spacer (558 pairs), and spacers were scored where the two differed.
 - **Outputs** The analysis gave a retention rate for each type of array and the number of positions at which each spacer group matched its own prophage or the relative.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some prophages direct host type III CRISPR complexes against related phages…*
 
 1. **Does a prophage gain new spacers from the related phages that its repressor silences?** A virus may have its own innate and adaptive immunity, with the former training the latter. The repressor that keeps a prophage dormant should also silence some invading relatives, leaving DNA that host enzymes might add to the prophage’s array. In staphylococci, host arrays can similarly gain spacers when restriction enzymes cut phage DNA [11] or when incomplete phage genomes enter cells [12]. Spacers from silenced relatives could show that failed invasions arm a prophage against variants that escape its repressor.
 2. **Do self-matching guides catch rival phages that would otherwise escape by copying the prophage’s genes?** Self-targeting is usually a flaw in immunity but may be useful when attackers can borrow the defender’s genes. *Streptococcus thermophilus* phages replaced CRISPR-targeted sequences through recombination [13], and a mycobacterial phage overcame a prophage’s defense by recombining with the prophage itself [14]. If a guide also matches the prophage’s own version of a gene, a rival that copies this version remains a target. Denying rivals this escape could help explain why the array-carrying prophages rarely lose the matched sites.
+
+### Block `refs`
 
 1. Goldberg et al. 2018, Nature Communications. “Incomplete prophage tolerance by type III-A CRISPR-Cas systems reduces the fitness of lysogenic hosts.” Engineered type III-A spacers let *Staphylococcus aureus* lysogens keep targeted prophages but blocked induced lytic propagation, while leaky prophage transcription imposed fitness costs that spacer mismatches relieved. [Link](https://doi.org/10.1038/s41467-017-02557-2)
 2. Godsil et al. 2026, Nature Microbiology. “Conditional activation of Cas13 enforces lysogeny in a native type VI-A CRISPR host.” In *Listeria seeligeri*, introduced type VI-A spacers against a prophage’s lytic transcripts caused no detectable growth defect, but Cas13 activation during induction forced prophage reintegration. [Link](https://doi.org/10.1038/s41564-026-02288-5)
@@ -92,16 +108,16 @@ Prophages appear to retain sites matching their CRISPR spacers, but the spacers 
 13. Paez-Espino et al. 2015, mBio. “CRISPR Immunity Drives Rapid Phage Genome Evolution in Streptococcus thermophilus.” During long-term coevolution with *Streptococcus thermophilus*, coexisting phages recombined into chimeric genomes in which sequences heavily targeted by CRISPR were replaced. [Link](https://doi.org/10.1128/mbio.00262-15)
 14. Mohammed et al. 2023, G3: Genes, Genomes, Genetics. “Characterization of novel recombinant mycobacteriophages derived from homologous recombination between two temperate phages.” Attempts to isolate mycobacteriophage Island3 mutants that escaped defense by the Butters prophage yielded only hybrids, which carried the structural genes of Butters. [Link](https://doi.org/10.1093/g3journal/jkad210)
 
-### Bacillota prophage genomes
+### Block `dat1`: Bacillota prophage genomes
 
 Bacillota genomes and metagenome contigs carrying lambda-type prophages with arrays downstream of *cro*
 
-### Pilibacter isolate genome
+### Block `dat2`: Pilibacter isolate genome
 
 Isolate genome of *Pilibacter termitis* with prophage array and host type III-A locus
 
 - [GCA_900167335](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900167335/)
 
-### Pfam database
+### Block `dat3`: Pfam database
 
 Protein family models used to call *cas* genes and anti-CRISPR, CARF, and ring-nuclease domains

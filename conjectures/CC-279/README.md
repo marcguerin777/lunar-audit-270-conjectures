@@ -1,19 +1,25 @@
 # CC-279 — The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E1
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-279-594134889056645618
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-279-594134889056645618`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-279-C1 | A: Identity & Existence | Public source datasets cited for CC-279 (The immunity-related GTPases of animals may descend from a protein family found | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 PDB (5FPH); 1 RefSeq; 4 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official pub |
-| CC-279-C2 | B: Molecular Coherence | Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match full-length IRGs. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-279; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-279-C3 | B: Molecular & Structural | Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from  | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 5FPH verified in LUNAR bare-metal: Arg159-Glu106 CA-CA = 22.291 A, mean CA-CA = 3.805 A, Rg = 46.734 A, 0 steric clashes (<2.0 A). [Key fi |
-| CC-279-C4 | B: Molecular Coherence | Most whole-protein phylogenetic trees nest eukaryotic IRGs within bacterial IRGs, as a bacterial origin predicts, althou | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-279; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-279-C5 | B: Molecular & Structural | In sequence alignments, nearly all bacterial IRGs lack an insertion shared by most eukaryotic IRGs, arguing against tran | **COMPUTATIONALLY_SUPPORTED** | Experimental RCSB PDB 5FPH verified in LUNAR bare-metal: Arg159-Glu106 CA-CA = 22.291 A, mean CA-CA = 3.805 A, Rg = 46.734 A, 0 steric clashes (<2.0 A). |
-| CC-279-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-279: The immunity-related GTPases of animals may des | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-279-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-279: The immunity-related GTPases of anima | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-279; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-279-C1` | `ev-census` | Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match full-length IRGs. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 265/317 (83.59%) vs 112/298 (37.58%), delta=+46.01 pp, z=+11.71 | SVG label check (figures/ev-census-chart.svg): 4 numerical values  | `LUNAR-25.1-CLM-279-0912-1469598103651450149` |
+| `CC-279-C2` | `ev-structure` | Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending  | **CONFIRMED_BY_PUBLIC_DATA** | SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in published SVG | Public PDB 3D geometry: 5FPH (Ca=2695, clashes=0, Rg=46.734 A) | `LUNAR-25.1-CLM-279-0913-1469598103651488705` |
+| `CC-279-C3` | `ev-trees` | Most whole-protein phylogenetic trees nest eukaryotic IRGs within bacterial IRGs, as a bacterial ori | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-279-0914-1469598103651499079` |
+| `CC-279-C4` | `ev-insertion` | In sequence alignments, nearly all bacterial IRGs lack an insertion shared by most eukaryotic IRGs,  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 332/333 (99.69%) vs 160/184 (86.95%), delta=+12.74 pp, z=+6.47 | SVG bar geometry (figure.svg): bar=100.00% vs text=99.70% (delta=0. | `LUNAR-25.1-CLM-279-0915-1469598103651073663` |

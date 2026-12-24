@@ -1,20 +1,34 @@
-# CC-053: In some brown algae, an EsV-1-7 repeat protein may direct meiotic crossovers to specific DNA sequences
+# Original Conjecture CC-053 — In some brown algae, an EsV-1-7 repeat protein may direct meiotic crossovers to specific DNA sequences
 
-- Official URL: https://conjectures.claude.com/genome-gazing/53
-- Catalog version: 3 (2026-12-17T16:19:22Z)
-- Official content_sha256: 1908c378ae8898e332b8c72488d00d54cce786b41d9832132b825a77810ab54a
+- **Official URL**: https://conjectures.claude.com/c/53
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:22Z
+- **Content SHA-256**: `1908c378ae8898e332b8c72488d00d54cce786b41d9832132b825a77810ab54a`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-viral-chart.svg` | HTTP 200 | 21346 bytes | SHA-256 `12aaa137e808f8676022e68adb91ebb5bc8d2a98039024e5347180ff68b3ec47` | https://conjectures.claude.com/data/c/53/v3/files/12aaa137e808f8676022e68adb91ebb5bc8d2a98039024e5347180ff68b3ec47-21346/figures/ev-viral-chart.svg
+- `figures/ev-kelp-chart.svg` | HTTP 200 | 23089 bytes | SHA-256 `34324ac809d5c0dd8ed9a6abb13ac19285f828e37371524a6fbb8fed2974f3b1` | https://conjectures.claude.com/data/c/53/v3/files/34324ac809d5c0dd8ed9a6abb13ac19285f828e37371524a6fbb8fed2974f3b1-23089/figures/ev-kelp-chart.svg
+- `share.png` | HTTP 200 | 46340 bytes | SHA-256 `88a0460d2bd55e9571a4d13b3d260f5c2f6307fb9446e4f27508efe21bfc60b8` | https://conjectures.claude.com/data/c/53/v3/files/88a0460d2bd55e9571a4d13b3d260f5c2f6307fb9446e4f27508efe21bfc60b8-46340/share.png
+- `figure.svg` | HTTP 200 | 79991 bytes | SHA-256 `98c32cbdd0d00edd1c47bbfd0f167772584cb782fb9cf4575f2ba27ff80780e9` | https://conjectures.claude.com/data/c/53/v3/files/98c32cbdd0d00edd1c47bbfd0f167772584cb782fb9cf4575f2ba27ff80780e9-79991/figure.svg
+- `figures/ev-scytosiphon-chart.svg` | HTTP 200 | 42581 bytes | SHA-256 `a248b9ef91e5a6d749d742fb79da96ba2a458986bd4b3c8a243722c1f8bd46de` | https://conjectures.claude.com/data/c/53/v3/files/a248b9ef91e5a6d749d742fb79da96ba2a458986bd4b3c8a243722c1f8bd46de-42581/figures/ev-scytosiphon-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In mice and humans, meiotic crossovers are positioned by PRDM9, a protein whose tandem zinc fingers recognize specific DNA sequences. If the conjecture is correct, this role would instead fall, in some brown algae, to a protein built from EsV-1-7 repeats, short motifs that also occur in giant viruses. Each repeat would recognize particular bases, so alleles with different repeats would direct crossovers to different sequences. Dedicated proteins that, like PRDM9, position crossovers by reading DNA could thus have evolved more than once.
 
+### Block `sum`
+
 The EsV-1-7 repeat is a short, cysteine-rich motif encoded by large gene families in brown algae [1][2], and zinc-ribbon repeats fused to some giant-virus nucleases have been proposed to bind DNA [3]. Giant-virus sequences now yield a candidate recognition code, in which two amino acids of each EsV-1-7 repeat specify two bases and a third base is skipped (Fig. 1a). This code converts an array of repeats into a predicted DNA sequence, or target, which in some viruses matches part of a neighboring gene. Applied to one algal EsV-1-7 protein, the same code predicts targets that are enriched at crossovers. In reanalyzed offspring genomes from a single *Scytosiphon* cross [4], one such target occurs at 224 crossover loci (Fig. 1b), compared with 70–72 expected. In Puget Sound bull kelp, a target of the protein’s probable ortholog is also enriched at crossovers (Fig. 1c). The algal protein may thus read DNA by a code shared with some giant-virus repeats and, like PRDM9, position meiotic crossovers.
+
+### Block `fig`
 
 ![PRDM9 zinc fingers bind DNA and position a crossover in mice and humans, and in the same form four EsV-1-7 repeats of a brown algal protein may bind a target predicted by a giant-virus code and position a crossover there, above bars showing more Scytosiphon and bull kelp crossovers at predicted targets than expected.](figure.svg)
 
 An EsV-1-7 repeat protein may position meiotic crossovers in two brown algae. (a) In mice and humans, PRDM9 positions crossovers by binding DNA through zinc fingers (Zn). The algal protein instead carries short, cysteine-rich EsV-1-7 repeats. In a candidate recognition code from giant viruses, two amino acids per repeat specify two bases, and a third base (n) is skipped. Four *Scytosiphon* repeats thus predict a DNA sequence, or target, although binding is untested. Solid lines mark observations, and dashed lines mark proposals. (b) In one *Scytosiphon* cross, this target occurs at 224 of about 1,100 crossover loci, compared with 70–72 expected from control intervals, which are matched to the crossover intervals or shifted from them. (c) Bull kelp adds weaker support, with a predicted target of the protein’s probable ortholog occurring at 263 of about 2,500 historical crossovers inferred from haplotype sharing, compared with 131 expected from control intervals. In both algae, targets of other alleles were less enriched.
 
-### Giant-virus sequences yield a candidate code that predicts DNA targets from EsV-1-7 repeats, and these targets match a neighboring gene in about 15 of 160 lineages.
+### Block `ev-viral`: Giant-virus sequences yield a candidate code that predicts DNA targets from EsV-1-7 repeats, and these targets match a neighboring gene in about 15 of 160 lineages.
 
 Some giant viruses encode a nuclease with an array of EsV-1-7 repeats. A code was fitted to 169 arrays [5] and their neighboring genes, with one repeat aligned to each codon. In this viral code, two residues of each repeat predict two adjacent bases (for example, His and Gln predict C and T) and the next base is skipped, so that a whole array predicts a DNA sequence, its target (Fig. 2a). When the code was tested in 160 distantly related lineages, the targets of real arrays matched the neighboring gene better than did those of arrays with shuffled repeats. With the skipped bases at third codon positions, the difference was 8.1 standard deviations (SD) on the coding strand and 8.3 SD on the noncoding strand (Fig. 2b). In other frames, the difference fell below 2 SD. The few arrays that matched lay mostly beside capsid genes. At the ends of capsid genes, but not of other genes, arrays also matched the sequence from their own lineage better than sequences from other lineages (*P* = 0.005). However, one class of capsid gene ends carried this advantage, and in a separate count of that class, the advantage weakened to *P* = 0.056 without the three best-fitting clusters. Some viral repeats may thus read DNA by this code.
 
@@ -29,7 +43,7 @@ A candidate code predicts DNA targets that match a neighboring gene in about 15 
 - **Method** A custom program fitted the code by expectation-maximization, treating the target’s position as a hidden variable. The first code residue, identified post hoc, lies three positions before the first cysteine. There, Asp or Ser predicts G, His predicts C, Thr predicts A, and Asn weakly predicts T. At the second code residue, which gives the next base, Gln predicts T, Arg predicts C, Ile or Val predicts A, and Asn or Leu predicts G. For the control, repeats were shuffled 200–1,000 times. Stricter scoring counted only the best alignment and used a separate code table and 161 lineages. Preference for an array’s own lineage was tested in 81 clusters at capsid gene ends and 24 at other gene ends. Synonymous changes were tested at first and second codon positions. The threshold for confirmation in new datasets (4 SD) was specified in advance.
 - **Outputs** The base predicted by each amino acid at either code residue, and a match score (SD above arrays with shuffled repeats) for each frame, neighboring gene, and test.
 
-### In offspring genomes from a single *Scytosiphon* cross, crossovers are enriched at the targets that the viral code predicts from an algal EsV-1-7 gene.
+### Block `ev-scytosiphon`: In offspring genomes from a single *Scytosiphon* cross, crossovers are enriched at the targets that the viral code predicts from an algal EsV-1-7 gene.
 
 DNA reads from a cross between the brown algae *Scytosiphon promiscuus* and *S. shibazakiorum* [4] were reanalyzed to locate crossovers and genotype the parents at a single-copy EsV-1-7 gene. Under the viral code, four inner repeats of parent 1’s allele predict the DNA target CCnTCnCCnCT, where n is a skipped base. This target occurred at 224 crossover loci, compared with 70–72 expected from control intervals (Fig. 3). It was the most enriched of all 32,896 sequences with this length and spacing. Parent 2’s three-repeat target, TCnGTnTC, was less strongly enriched (369 loci compared with 242 expected) but also ranked first for its length and spacing (Fig. 3). Both targets remained in the top four when the same cross was analyzed with a separate crossover caller or other control intervals. Further controls varied the alleles, code, and species in turn. Random allele pairs, assembled from this gene’s repeat types, rarely matched the enriched sequences as well as the real pair did (*P* = 0.0001). Likewise, among 1,024 ways of assigning bases to residues, the viral code matched best. Finally, in three kelps with different alleles, the two *Scytosiphon* targets ranked low or were not enriched, although the reverse control was less clear (a bull kelp target ranked 119th of 32,896 at *Scytosiphon* crossovers). Together, these controls argue against a chance match in the *Scytosiphon* cross.
 
@@ -44,7 +58,7 @@ In one *Scytosiphon* cross, crossovers are enriched at both parents’ predicted
 - **Method** Alleles and crossovers were both determined from raw reads with custom programs. The viral code, which was fixed before genotyping, converted the inner repeats of each allele into a target. Each sequence was ranked by the Poisson tail probability of its count, with expected counts taken from control intervals that were either matched to the crossover intervals or shifted by 3–33 kb. Three-repeat targets were ranked among 2,080 sequences. For the separate caller, control intervals were matched for length, marker density, and GC content after both targets were known. Random allele pairs (20,000 draws) were read in either direction, with a threshold of *P* < 0.05 specified in advance. The targets were also counted at bull kelp, giant kelp, and *Undaria* crossovers. The counts for skipped bases were exploratory. Genotyping of the parents and the comparison of their predicted targets with crossovers were not blind to the enriched sequences.
 - **Outputs** Crossover counts (observed and expected) and an enrichment rank for each target, and a *P* value against random allele pairs.
 
-### Gametophyte genomes from Puget Sound bull kelp add weaker support, showing that targets predicted from two alleles are enriched at historical crossovers.
+### Block `ev-kelp`: Gametophyte genomes from Puget Sound bull kelp add weaker support, showing that targets predicted from two alleles are enriched at historical crossovers.
 
 Bull kelp (*Nereocystis*) has a probable ortholog of the *Scytosiphon* EsV-1-7 gene, and the viral code predicts one DNA target from each run of four repeats in the bull kelp gene’s alleles. These targets were counted at historical crossovers, whose positions were inferred from haplotype sharing among 14 haploid gametophytes. As in *Scytosiphon*, a predicted target was the most enriched of all 32,896 sequences with its length and spacing. This target, CCnTTnTCnCC, belongs to the common allele A and occurred at 263 of about 2,500 crossovers, compared with 131 expected (Fig. 4). It ranked first even away from exons, which argues against its being a promoter motif or another motif tied to genes. One target of a second allele, A′, ranked eighth overall (Fig. 4), whereas the targets of two other alleles ranked far lower. In a wider sample of 58 populations, some targets were also more enriched where their allele was more common. For four of six alleles, the sequence that showed this trend most strongly was one of the allele’s predicted targets.
 
@@ -59,7 +73,7 @@ DNA targets predicted from the repeats of two bull kelp EsV-1-7 alleles are enri
 - **Method** Custom programs genotyped the alleles and placed historical crossovers at the edges of each haplotype tract that two individuals shared. Alleles A and A′ were rebuilt from reads, and allele A’s repeat order was inferred mainly from read-pair distances. One allele’s targets spanned three repeats instead of four. Sequences were ranked against control intervals as for *Scytosiphon*, but the count away from exons (beyond 1.5 kb) used nearby DNA matched for length, GC content, repetitive DNA, and exons. Random allele sets were assembled from this gene’s repeat types, and targets in the top 0.1% counted as highly ranked. The null model that gave the higher percentages (36% and 6%) was exploratory. Enrichment was tested against allele frequency across populations, with and without a kinship control, and was compared between carriers and other individuals within populations.
 - **Outputs** Crossover counts (observed and expected) and an enrichment rank for each target, a *P* value for each null model, and the association across populations for each allele.
 
-### Recombination data extend the crossover enrichment to partly predicted targets in Icelandic sugar kelp and one kombu cross, whereas two other kelps require a refitted code.
+### Block `ev-kelps`: Recombination data extend the crossover enrichment to partly predicted targets in Icelandic sugar kelp and one kombu cross, whereas two other kelps require a refitted code.
 
 The viral code was applied to the corresponding EsV-1-7 gene of four other kelps. In sugar kelp, an Arg/Gln substitution gives Iceland’s most common allele the target CCnCTnCTnTA (n is a skipped base), although the code does not predict the final A. With repetitive DNA masked, this target was enriched at historical crossovers in Iceland (63 sites compared with 29 expected) but not in the northeastern United States (27 sites compared with 26 expected), where the allele is absent. In one kombu cross, the maternal allele likewise predicted part of a sequence found at 71 of 171 narrowly mapped crossovers, compared with 5% of control sites. By contrast, giant kelp and *Undaria* repeats contain residues not covered by the code. Only after the code and the targets’ end bases were refitted within each genus did enriched targets emerge, for one giant kelp allele and in one *Undaria* family. In Californian giant kelp families, crossovers at CATACAGATC, a repetitive sequence not predicted by the viral code, were also associated with the parent’s allele (*P* < 0.0001 within populations). This sequence occurred at 228 narrowly mapped crossovers (28 expected) in parents with the common allele, but at 3 crossovers (3.7 expected) in parents without it.
 
@@ -70,12 +84,14 @@ The viral code was applied to the corresponding EsV-1-7 gene of four other kelps
 - **Method** Custom programs determined alleles from raw reads, identified crossovers by comparing siblings and inferred historical crossovers from breaks in linkage in populations. Targets were counted by exact match. To test giant kelp and *Undaria* without refitting, His at the second code residue was taken to predict C. Giant kelp parents with the common allele (88 families) or two other alleles (11 families) were genotyped through their offspring and compared by permuting families within populations. Expected counts for these families came from nearby windows with the same length and GC content. The 1.3-fold enrichment threshold for kombu and the main test in the genome-wide scan were specified in advance. The refitting of end bases, the number of repeats used for the Icelandic target and the count with the skipped A were exploratory.
 - **Outputs** The alleles of each individual, and site counts (observed and expected) and an enrichment rank for each target in each population.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an EsV-1-7 repeat protein reads DNA to position meiotic crossovers in some brown algae…*
 
 1. **Does the algal protein erode its own targets, favoring new alleles that read different sequences?** An independently evolved PRDM9 counterpart could reveal whether crossover sites chosen by DNA sequence are inherently short-lived. In humans, recombination gradually removes PRDM9’s strongest targets [10] through gene conversion, and a model of mammalian meiosis suggests that this loss favors alleles with new targets [11]. One sugar kelp EsV-1-7 allele is common in Iceland but absent in the northeastern United States, so its target may erode faster in Iceland. Such erosion could mean that mammals and seaweeds converged on one cycle of loss and replacement.
 2. **Does the developmental protein IMMEDIATE UPRIGHT use the crossover protein’s code to regulate genes?** Brown algae evolved complex bodies independently of animals and plants, perhaps with their own class of gene regulators. In *Ectocarpus* sporophytes, another EsV-1-7 protein, IMMEDIATE UPRIGHT, affects when the body axis forms [1], but its molecular function is unknown. IMMEDIATE UPRIGHT may be a transcription factor sharing the crossover protein’s code, much as human C2H2 zinc-finger proteins broadly fit one recognition code [12]. Predicted target genes could show how the axis is set and why brown algae have so many EsV-1-7 proteins.
+
+### Block `refs`
 
 1. Macaisne et al. 2017, Development. “The *Ectocarpus* IMMEDIATE UPRIGHT gene encodes a member of a novel family of cysteine-rich proteins with an unusual distribution across the eukaryotes.” *IMM* encoded a protein of unknown function with a repeated EsV-1-7 motif, and brown algae carried large EsV-1-7 domain gene families rare in other stramenopiles. [Link](https://doi.org/10.1242/dev.141523)
 2. Denoeud et al. 2024, bioRxiv. “Evolutionary genomics of the emergence of brown algae as key components of coastal ecosystems.” Comparative analysis of 60 new brown algal and sister genomes identified gene family gains, domain rearrangements, and horizontal transfer accompanying the emergence of brown algae, and proposed that viral genome integration persisted throughout their history. [Link](https://doi.org/10.1101/2024.02.19.579948)
@@ -90,7 +106,7 @@ The viral code was applied to the corresponding EsV-1-7 gene of four other kelps
 11. Genestier et al. 2024, PLoS Genetics. “Bridging the gap between the evolutionary dynamics and the molecular mechanisms of meiosis: A model based exploration of the PRDM9 intra-genomic Red Queen.” In a model of mammalian meiosis, loss of high-affinity sites reduced PRDM9 binding to both homologs at once and so favored new alleles that recognized new targets. [Link](https://doi.org/10.1371/journal.pgen.1011274)
 12. Najafabadi et al. 2015, Nature Biotechnology. “C2H2 zinc finger proteins greatly expand the human regulatory lexicon.” Binding of human C2H2 zinc-finger proteins in vivo was generally consistent with an inferred recognition code, and most of the proteins bound widely to regulatory regions. [Link](https://doi.org/10.1038/nbt.3128)
 
-### Brown algal genomes
+### Block `dat1`: Brown algal genomes
 
 Assemblies of bull kelp, *Scytosiphon*, giant kelp, *Undaria*, *Ectocarpus*, *Saccharina japonica*, and *Postelsia*
 
@@ -104,7 +120,7 @@ Assemblies of bull kelp, *Scytosiphon*, giant kelp, *Undaria*, *Ectocarpus*, *Sa
 - [GCA_964200495.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964200495.2/)
 - [GCA_037834295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037834295.1/)
 
-### Bull kelp reads
+### Block `dat2`: Bull kelp reads
 
 DNA reads of bull kelp gametophytes and sporophytes, and *Laminaria* RNA reads
 
@@ -113,7 +129,7 @@ DNA reads of bull kelp gametophytes and sporophytes, and *Laminaria* RNA reads
 - [PRJNA1164249](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164249)
 - [PRJNA1090323](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1090323)
 
-### *Scytosiphon* cross reads
+### Block `dat3`: *Scytosiphon* cross reads
 
 DNA reads of the two *Scytosiphon* parents and their offspring, and RNA of life stages
 
@@ -122,7 +138,7 @@ DNA reads of the two *Scytosiphon* parents and their offspring, and RNA of life 
 - [PRJNA941777](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA941777)
 - [PRJNA999486](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA999486)
 
-### Other kelp reads
+### Block `dat4`: Other kelp reads
 
 Reads of giant kelp gametophytes, Icelandic and northeastern US sugar kelp, kombu, and *Undaria* (one family and population samples), and the kombu assembly
 
@@ -135,16 +151,16 @@ Reads of giant kelp gametophytes, Icelandic and northeastern US sugar kelp, komb
 - [PRJNA274218](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA274218)
 - [GCA_048937375.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048937375.1/)
 
-### IMG/VR v4
+### Block `dat5`: IMG/VR v4
 
 Viral genomes from environmental DNA containing giant-virus EsV-1-7 repeat arrays (IMGVR_UViG_3300033153_004802, IMGVR_UViG_3300004097_002274, IMGVR_UViG_GVMAG-S-1016716-111_000001, IMGVR_UViG_3300034021_000822, IMGVR_UViG_3300009180_000477, IMGVR_UViG_3300032327_001204, IMGVR_UViG_3300021165_003952, IMGVR_UViG_3300043399_001555, IMGVR_UViG_3300032244_000773)
 
-### Pfam EsV-1-7 family
+### Block `dat6`: Pfam EsV-1-7 family
 
 Profile of the EsV-1-7 cysteine-rich repeat
 
 - [PF19114](https://www.ebi.ac.uk/interpro/entry/pfam/PF19114/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

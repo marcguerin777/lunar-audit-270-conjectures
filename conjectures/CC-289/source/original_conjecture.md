@@ -1,20 +1,34 @@
-# CC-289: Lanternfishes and three other fish lineages may lack luteinizing hormone, the usual trigger of ovulation
+# Original Conjecture CC-289 — Lanternfishes and three other fish lineages may lack luteinizing hormone, the usual trigger of ovulation
 
-- Official URL: https://conjectures.claude.com/genome-gazing/289
-- Catalog version: 2 (2026-12-17T16:21:55Z)
-- Official content_sha256: 27f1f780e9b998cdfea2b76ae12eb5b74bb7da107fe93aa8fb416bd4d3fea2ab
+- **Official URL**: https://conjectures.claude.com/c/289
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:55Z
+- **Content SHA-256**: `27f1f780e9b998cdfea2b76ae12eb5b74bb7da107fe93aa8fb416bd4d3fea2ab`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 58126 bytes | SHA-256 `174688b49efa680c93c39a08bba3e611d1389e45410c2c4160467f8decac6e21` | https://conjectures.claude.com/data/c/289/v2/files/174688b49efa680c93c39a08bba3e611d1389e45410c2c4160467f8decac6e21-58126/figure.svg
+- `share.png` | HTTP 200 | 52669 bytes | SHA-256 `2cd5f8551166f130c5401bd6647593327f8cdc4c67a9f09daa027b4e1be5df1c` | https://conjectures.claude.com/data/c/289/v2/files/2cd5f8551166f130c5401bd6647593327f8cdc4c67a9f09daa027b4e1be5df1c-52669/share.png
+- `figures/ev-reads-chart.svg` | HTTP 200 | 40009 bytes | SHA-256 `4e7147b6b83cf6ab3516d58b4df0aa6c21f32f1136172bc6881a66478cb8a7f5` | https://conjectures.claude.com/data/c/289/v2/files/4e7147b6b83cf6ab3516d58b4df0aa6c21f32f1136172bc6881a66478cb8a7f5-40009/figures/ev-reads-chart.svg
+- `figures/ev-coelacanth-chart.svg` | HTTP 200 | 43884 bytes | SHA-256 `6b8ec21fb893d1ef0ff0ef9e61c37ba6d1e2849d8b41380bf725e5175d5b7935` | https://conjectures.claude.com/data/c/289/v2/files/6b8ec21fb893d1ef0ff0ef9e61c37ba6d1e2849d8b41380bf725e5175d5b7935-43884/figures/ev-coelacanth-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 34009 bytes | SHA-256 `eda874a61a5279590edb945ea35b4262fe77ad0b77ad11607899e51cf99e8303` | https://conjectures.claude.com/data/c/289/v2/files/eda874a61a5279590edb945ea35b4262fe77ad0b77ad11607899e51cf99e8303-34009/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Vertebrate reproduction typically depends on two pituitary hormones, the gonadotropins. In fishes (and humans), follicle-stimulating hormone (FSH) drives gonadal growth, and luteinizing hormone (LH) triggers oocyte maturation and ovulation. However, a gene needed to make LH appears missing or disrupted in lanternfishes, deep-sea lizardfishes, moray cods, and the giant oarfish. If the conjecture is correct, these fishes would ovulate without the usual trigger, whereas coelacanths would reproduce without intact FSH. Even a hormone central to fertility could therefore become dispensable during evolution.
 
+### Block `sum`
+
 LH and FSH share an alpha subunit but have distinct beta subunits, encoded by *LHB* and *FSHB*. Although some reptiles are thought to use only one gonadotropin [1][2], fishes generally use both, and female zebrafish and medaka are infertile without *LHB* [3][4][5]. Yet searches of about 800 fish genomes now reveal four lineages in which this gene appears damaged or missing. It is disrupted in moray cods and possibly in the giant oarfish, and it was not detected in lanternfishes or deep-sea lizardfishes (here including relatives such as barracudinas; Fig. 1a). Nor was it detected in raw DNA reads pooled from 22 lanternfish genera, although 184 of these reads matched the related control gene *TSHB* (Fig. 1b). The two coelacanth species instead share an apparent truncation of *FSHB*. Four fish lineages may thus reproduce without LH, and coelacanths without intact FSH (Fig. 1a).
+
+### Block `fig`
 
 ![In most fishes the LHB and FSHB genes yield LH for ovulation and FSH for gonadal growth, whereas LHB is undetected in lanternfishes and deep-sea lizardfishes and disrupted in moray cods and possibly the giant oarfish, and FSHB appears truncated in coelacanths, with bars showing 0 LHB against 184 control reads in lanternfishes and 0 FSHB against 25 LHB 5′-exon reads in a coelacanth.](figure.svg)
 
 Four fish lineages may lack luteinizing hormone (LH), and coelacanths may lack intact follicle-stimulating hormone (FSH). (a) The hormones share an alpha subunit, whereas *LHB* and *FSHB* encode their distinct beta subunits. Breaks in these genes (not to scale) mark deletions or frameshifts. Solid lines show observations, and dashed lines show proposed outcomes or undetected sequence. Fishes lacking LH would still ovulate via an unknown trigger (?), and coelacanths would still reproduce. (b) Bars count pooled raw DNA reads matching *LHB* or the related gene *TSHB*, a control for sequencing depth. Lanternfishes gave 0 *LHB* and 184 *TSHB* reads, compared with 58 and 53 in control fishes (shallow-water lizardfishes and flagfins, which retain *LHB*). (c) Both coelacanth species appear to retain only a 3′ fragment of *FSHB*. In *Latimeria chalumnae* (94 Gb of reads), 25 raw DNA reads matched the 5′ exon of the control gene *LHB*, but none matched that of *FSHB* after four *TSHB*-like reads were reassigned. Highly diverged copies of *LHB* or *FSHB* could escape detection.
 
-### In genome assemblies, *LHB* is undetected in lanternfishes and deep-sea lizardfishes, disrupted in moray cods, and possibly disrupted in the giant oarfish.
+### Block `ev-genomes`: In genome assemblies, *LHB* is undetected in lanternfishes and deep-sea lizardfishes, disrupted in moray cods, and possibly disrupted in the giant oarfish.
 
 Protein profile searches did not detect the LH beta subunit gene, *LHB*, in any of seven lanternfish and five deep-sea lizardfish genomes. A second search, based on the conserved spacing of the subunit’s cysteines, recovered the gene from all 11 fishes used as positive controls but again from neither lineage. An assembly gap could have hidden the gene, yet its ancestral locus is gap-free and lacks *LHB* in four lanternfish genera and three deep-sea lizardfish genomes. Some lanternfishes do carry two copies of the related gene *FSHB*, but a gene tree showed that neither copy is a diverged *LHB*. In moray cods, by contrast, *LHB* is still recognizable but contains two deletions and a frameshift, which are shared by two independently sequenced species. Neither species has a detectable duplicate of the gene, such as the one that replaces *LHB* in New World monkeys [6]. In the giant oarfish, a single-nucleotide deletion in *LHB* shifts the reading frame and removes the last 2 of the beta subunit’s 12 cysteines. All four lineages may therefore lack a functional *LHB* (Fig. 1a).
 
@@ -25,7 +39,7 @@ Protein profile searches did not detect the LH beta subunit gene, *LHB*, in any 
 - **Method** The four lineages were identified in exploratory searches of about 800 fish genomes. *LHB* was sought with protein profiles and, in a partly different set of genomes, with a custom program that detects conserved cysteine spacing. Its ancestral locus was examined by synteny around the flanking gene *COX20*, and the lanternfish *FSHB* copies were placed in a gene tree. The genomes were also searched for the two LH receptor genes of fishes [8].
 - **Outputs** For each genome, whether *LHB* and the LH receptor genes are intact, disrupted, or undetected, and whether the ancestral locus has gaps. For each lanternfish *FSHB* copy, its position in the gene tree.
 
-### Pooled raw DNA reads, which do not depend on genome assembly, also show no detectable *LHB* in lanternfishes.
+### Block `ev-reads`: Pooled raw DNA reads, which do not depend on genome assembly, also show no detectable *LHB* in lanternfishes.
 
 In shallow-water lizardfishes and flagfins, which retain *LHB*, similar numbers of pooled raw DNA reads matched this gene (58) and the related gene *TSHB* (53), a control for sequencing depth. By contrast, a sequencing survey of 22 lanternfish genera gave 184 reads for *TSHB* but none for *LHB* (Fig. 1b). In a separate search with different query sequences (controls, 88 *LHB* and 113 *TSHB* matches, both exons summed; lanternfishes, 0 and 431), the imbalance recurred in 23 genera of deep-sea lizardfishes, with 364 *TSHB* matches but only 2 isolated *LHB* matches (Fig. 2). These ratios are rough, because some species have two *TSHB* genes. A second kind of search compared the number of *LHB* reads with the number predicted from sequencing depth. On average, the two numbers were about equal in five fishes that retain the gene. For 14 lanternfish and 9 deep-sea lizardfish species, sequencing depth predicted a total of 1,049 *LHB* reads per exon, but the only read found was a contaminant from a newt. Even nanopore reads, which recover the *LHB* that bird assemblies omit [9], did not reveal the gene in four closely related lanternfishes or one deep-sea lizardfish. The raw reads thus argue against assembly gaps as the cause of the gene’s apparent absence.
 
@@ -40,7 +54,7 @@ Raw DNA reads show no detectable luteinizing hormone beta gene (*LHB*) in lanter
 - **Method** A custom program searched raw reads for short sequences diagnostic of each gene. The independent search compared beta subunit reads with those of two single-copy genes. Its main criteria were specified in advance, whereas its test for a diverged *LHB* was post hoc. Deep-sea lizardfish families were assessed in a prespecified test that compared short protein matches in assembled reads with the number expected from sequencing depth.
 - **Outputs** Numbers of *LHB*, *TSHB*, and *FSHB* reads, pooled by lineage, and observed and expected matches for each group.
 
-### RNA-seq of nonpituitary lanternfish tissues detects transcripts of *FSHB* and *TSHB* but not of *LHB*.
+### Block `ev-rna`: RNA-seq of nonpituitary lanternfish tissues detects transcripts of *FSHB* and *TSHB* but not of *LHB*.
 
 Although LH is a pituitary hormone, a search for beta subunit transcripts detected *LHB* in 49 of 113 gonad RNA-seq runs from fishes other than lanternfishes (Fig. 3). In lanternfishes, however, the same search did not detect *LHB* in any of the 55 public runs from various tissues, apart from one match that was chorionic gonadotropin from another species. It did find transcripts of the related genes *TSHB* (in 19 runs) and *FSHB* (in 9 runs; Fig. 3). A separate search, which counted reads in nine lanternfish samples, showed the same pattern. One lanternfish species, *Benthosema pterotum*, also yielded spliced transcripts of *FSHB* and of the gene for the alpha subunit, which LH and FSH share. At least one lanternfish therefore transcribes the genes for both subunits of FSH while lacking a detectable *LHB*.
 
@@ -55,7 +69,7 @@ RNA-seq of nonpituitary lanternfish tissues did not detect transcripts of *LHB*,
 - **Method** The 55 lanternfish runs and 113 gonad runs were searched with a cysteine pattern that did not use LH sequences, and matches were scored against profiles of all beta subunit families. The nine samples were searched with short sequences from other fishes. The lanternfish runs were checked for pituitary tissue, with growth hormone, prolactin, somatolactin, and proopiomelanocortin transcripts as markers.
 - **Outputs** Numbers of runs or reads with *LHB*, *FSHB*, or *TSHB* in each dataset, and the identity of spliced transcripts.
 
-### Genomes and DNA reads show that both coelacanth species share an apparent truncation of the other gonadotropin beta subunit gene, *FSHB*.
+### Block `ev-coelacanth`: Genomes and DNA reads show that both coelacanth species share an apparent truncation of the other gonadotropin beta subunit gene, *FSHB*.
 
 The coelacanth *Latimeria chalumnae* retains *LHB*, but in a reanalysis of its genome [11], the *FSHB* locus contained only a fragment, the 3′ half of the gene’s last exon (Fig. 1c). The same truncation appeared in a genome from another population and in the second coelacanth species, *L. menadoensis*, whose assembled reads matched the fragment at all 129 nucleotides (Fig. 4). This agreement argues against an assembly error and dates the truncation to before the two species diverged. An intact copy elsewhere in the genome would include the missing 5′ exon. However, this exon was not found in a nearly gapless long-read assembly, even by a search that detects it in almost all nonteleost *FSHB* sequences (488 of 490 genera; Fig. 4). Nor was it found in six separately assembled DNA libraries or in raw *L. chalumnae* reads, although 25 of these reads matched the corresponding *LHB* exon (Fig. 1c). Coelacanths thus appear to lack an intact *FSHB*. Reproduction without FSH has a published precedent in fertile *fshb*-deficient zebrafish [4].
 
@@ -70,12 +84,14 @@ Both coelacanth species share an apparent truncation of *FSHB*. Gene maps (not t
 - **Method** The *FSHB* locus was identified by *ARL14EP*, its neighbor in land vertebrates. Custom programs searched the genomes by cysteine spacing, the libraries with a 5′-exon pattern, and the raw reads with short diagnostic sequences. The fragment was compared with *FSHB* and *TSHB* profiles. Analysis of the first genome was exploratory, whereas the tests on the other genomes, *L. menadoensis*, and the libraries were specified in advance, as was a failure threshold of three *FSHB* reads for the raw-read search.
 - **Outputs** The beta subunit exons found in each genome or library, the fragment’s nucleotide identity among three populations, and the number of 5′-exon reads for each gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If lanternfishes and several other fishes lack luteinizing hormone, and coelacanths lack intact follicle-stimulating hormone…*
 
 1. **Do lanternfishes trigger ovulation with a surge of FSH from cells that once made LH?** Ovulation normally follows an LH surge, but a hormone’s timing may matter more than its identity. Female zebrafish lacking LH fail to spawn [4], yet FSH injected as a surge can make rats ovulate [12] without LH. In the zebrafish pituitary, LH cells form a tighter network than FSH cells [13], so lanternfishes, some with two *FSHB* genes, might achieve a coordinated surge by making FSH in former LH cells. An answer could show whether a cell type can outlive its defining hormone.
 2. **Has the coelacanth FSH receptor become a second, more sensitive receptor for LH?** Losing a hormone may free its receptor to specialize in detecting another hormone. In zebrafish, ovarian follicle growth requires the FSH receptor but not FSH itself [14], probably because LH can activate both that receptor and its own [15]. The coelacanth retains both receptor genes [8], so its FSH receptor might have evolved to drive follicle growth at low LH levels, leaving the LH receptor to detect an ovulatory surge. The answer could reveal whether one hormone at two concentrations has replaced two hormones in coelacanths.
+
+### Block `refs`
 
 1. Kummrow et al. 2025, Endocrinology. “Nonavian Reptile Reproduction Functions With a Reduced Gonadotropin System.” Genomes and transcriptomes strongly suggest that nonavian reptiles inactivated the LH receptor. The crocodilian FSH receptor responded to LH but not FSH, so one gonadotropin is proposed for crocodilians and two for turtles and squamates. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12360902/)
 2. Mason et al. 2021, Animals. “Determining the Effects of Serial Injections of Pregnant Mare Serum Gonadotropin on Plasma Testosterone Concentrations, Testicular Dynamics, and Semen Production in Leopard Geckos (*Eublepharis macularius*).” A hormone-injection study in leopard geckos whose introduction describes as generally accepted in reptiles that one gonadotropin, or a gonadotropin complex, drives both spermatogenesis and steroidogenesis. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8470321/)
@@ -93,13 +109,13 @@ Both coelacanth species share an apparent truncation of *FSHB*. Gene maps (not t
 14. Zhang et al. 2015, Endocrinology. “Disruption of Zebrafish Follicle-Stimulating Hormone Receptor (fshr) But Not Luteinizing Hormone Receptor (lhcgr) Gene by TALEN Leads to Failed Follicle Activation in Females Followed by Sexual Reversal to Males.” Follicle activation failed completely in zebrafish females lacking the FSH receptor, unlike in those lacking FSH, a difference likely due to LH also activating this receptor. [Link](https://doi.org/10.1210/en.2015-1039)
 15. So et al. 2005, Biology of Reproduction. “Zebrafish Gonadotropins and Their Receptors: II. Cloning and Characterization of Zebrafish Follicle-Stimulating Hormone and Luteinizing Hormone Subunits—Their Spatial-Temporal Expression Patterns and Receptor Specificity.” With zebrafish hormones and receptors expressed in cultured cells, LH stimulated both the FSH and LH receptors, whereas FSH activated only its own. [Link](https://doi.org/10.1095/biolreprod.104.038216)
 
-### NOAA lanternfish survey reads
+### Block `dat1`: NOAA lanternfish survey reads
 
 Raw DNA reads of survey runs covering 22 lanternfish genera
 
 - [SRP313821](https://www.ncbi.nlm.nih.gov/sra/?term=SRP313821)
 
-### Lanternfish and lizardfish genomes
+### Block `dat2`: Lanternfish and lizardfish genomes
 
 Public genome assemblies of lanternfishes, deep-sea lizardfishes, an oarfish, a ribbonfish, and two moray cods searched for *LHB*
 
@@ -120,7 +136,7 @@ Public genome assemblies of lanternfishes, deep-sea lizardfishes, an oarfish, a 
 - [GCF_951216825.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_951216825.1/)
 - [GCF_964188405.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964188405.1/)
 
-### Deep-sea lizardfish reads
+### Block `dat3`: Deep-sea lizardfish reads
 
 Raw DNA reads of deep-sea lizardfishes and shallow controls
 
@@ -132,7 +148,7 @@ Raw DNA reads of deep-sea lizardfishes and shallow controls
 - [SRP332250](https://www.ncbi.nlm.nih.gov/sra/?term=SRP332250)
 - [SRP503205](https://www.ncbi.nlm.nih.gov/sra/?term=SRP503205)
 
-### Oarfish and ribbonfish genomes
+### Block `dat4`: Oarfish and ribbonfish genomes
 
 Genomes of the giant oarfish (*Regalecus glesne*), a second oarfish species, *Regalecus russelii*, and the ribbonfish *Trachipterus ishikawae*
 
@@ -140,7 +156,7 @@ Genomes of the giant oarfish (*Regalecus glesne*), a second oarfish species, *Re
 - [GCA_060712675.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_060712675.1/)
 - [GCA_060712655.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_060712655.1/)
 
-### Coelacanth genomes and reads
+### Block `dat5`: Coelacanth genomes and reads
 
 *Latimeria chalumnae* genome assemblies, DNA reads of both species, and *L. menadoensis* testis RNA
 
@@ -155,12 +171,12 @@ Genomes of the giant oarfish (*Regalecus glesne*), a second oarfish species, *Re
 - [DRP000666](https://www.ncbi.nlm.nih.gov/sra/?term=DRP000666)
 - [SRR576101](https://www.ncbi.nlm.nih.gov/sra/?term=SRR576101)
 
-### Moray cod reads
+### Block `dat6`: Moray cod reads
 
 Raw DNA reads of a *Muraenolepis* moray cod
 
 - [SRR17897366](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17897366)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 We thank the Vertebrate Genomes Project, the Darwin Tree of Life Project, the Wellcome Sanger Institute Tree of Life Programme and the Canadian BioGenome Project for assemblies and reads. We would like to thank Minderoo Foundation for sequencing reads deposited in PRJNA1098793.

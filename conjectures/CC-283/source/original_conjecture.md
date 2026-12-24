@@ -1,20 +1,35 @@
-# CC-283: Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9
+# Original Conjecture CC-283 — Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9
 
-- Official URL: https://conjectures.claude.com/genome-gazing/283
-- Catalog version: 1 (2026-12-17T16:21:52Z)
-- Official content_sha256: d5b39fb3b44a3e7151a30a50272a122d09b7428068e529d0f1fb1e9fc99bf0bd
+- **Official URL**: https://conjectures.claude.com/c/283
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:52Z
+- **Content SHA-256**: `d5b39fb3b44a3e7151a30a50272a122d09b7428068e529d0f1fb1e9fc99bf0bd`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-chytrid-chart.svg` | HTTP 200 | 32605 bytes | SHA-256 `127c59fea22c97a803262ee979d89a08596a495cdd43cc443d504ff2e9016103` | https://conjectures.claude.com/data/c/283/v1/files/127c59fea22c97a803262ee979d89a08596a495cdd43cc443d504ff2e9016103-32605/figures/ev-chytrid-chart.svg
+- `figures/ev-marks-chart.svg` | HTTP 200 | 30362 bytes | SHA-256 `20d8d1012ff6aa58f5f0dc6038abc439b327b149ca5e3ee8b9f254e79a0e3714` | https://conjectures.claude.com/data/c/283/v1/files/20d8d1012ff6aa58f5f0dc6038abc439b327b149ca5e3ee8b9f254e79a0e3714-30362/figures/ev-marks-chart.svg
+- `share.png` | HTTP 200 | 41619 bytes | SHA-256 `5febce658cc519917312e9195596382bfdcbe85db47493aa02f223359e6d3608` | https://conjectures.claude.com/data/c/283/v1/files/5febce658cc519917312e9195596382bfdcbe85db47493aa02f223359e6d3608-41619/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 321020 bytes | SHA-256 `5fec4296c27eb86eb4c1c47df220cd0853cbfca9fa0748a052d10acfac68df94` | https://conjectures.claude.com/data/c/283/v1/files/5fec4296c27eb86eb4c1c47df220cd0853cbfca9fa0748a052d10acfac68df94-321020/figures/ev-census-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 29976 bytes | SHA-256 `81909dfa6c5cd302f421009f84e9c30c724bdb92beb5e54c878849cc6277f491` | https://conjectures.claude.com/data/c/283/v1/files/81909dfa6c5cd302f421009f84e9c30c724bdb92beb5e54c878849cc6277f491-29976/figures/ev-reads-chart.svg
+- `figure.svg` | HTTP 200 | 57052 bytes | SHA-256 `dc257a8c5ab7dc670a3539741c5f4ff2429efc19fa4bd694e34c3dd5cc8b2a3f` | https://conjectures.claude.com/data/c/283/v1/files/dc257a8c5ab7dc670a3539741c5f4ff2429efc19fa4bd694e34c3dd5cc8b2a3f-57052/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Fanzors are eukaryotic enzymes that, like bacterial Cas9, are known mainly for cutting DNA at sites that match a guide RNA. Some Fanzors, however, are naturally fused to a second enzyme domain. If the conjecture is correct, they would bring this domain to the same sites. The guide RNA would then determine not only where DNA is cut but also where it gains methyl groups or extra nucleotides. Eukaryotic genomes could thus encode new kinds of RNA-guided enzyme.
 
+### Block `sum`
+
 Fanzors, which occur in diverse transposons and viruses [1], cleave DNA with a RuvC nuclease domain [2][3]. They were first hypothesized to be methyltransferases, because related transposons encode a methyltransferase in place of a Fanzor [1]. One Fanzor also has a protein-binding domain [4], and other nucleic acid-guided proteins, including some prokaryotic Argonautes, appear to have acquired enzyme domains [5][6]. Protein sequences and predicted structures now indicate that some Fanzors are likewise fused to enzymes. The fused domains include methyltransferases in the green alga *Dolichomastix* and nucleotidyltransferases in both *Dolichomastix* and the cercozoan *Mataza* (Fig. 1a). Five such fusions were reassembled from raw RNA reads, each as one open reading frame, and a sixth was found in long DNA reads from North Sea water (Helgoland; Fig. 1b). In all six, the transferase is joined to a RuvC domain that retains its catalytic residues. In chytrid fungi, genome assemblies and RNA-seq reads indicate that some Fanzor nucleases are fused to a domain resembling glycosylases, enzymes that remove bases from DNA. The guide RNA may thus direct the fused transferase to methylate target DNA or add nucleotides to its cut ends (Fig. 1a).
+
+### Block `fig`
 
 ![A typical Fanzor cuts DNA where its guide RNA pairs, while Fanzors of an alga and a cercozoan that are fused to a transferase are proposed to add methyl groups or nucleotides there, above bar charts of reads supporting six fusions and three structural similarity scores above the threshold.](figure.svg)
 
 Fanzors, which are RNA-guided nucleases, may modify DNA through fused transferase domains. (a) A typical Fanzor (blue) cuts DNA matching its guide RNA, whereas fused transferases (orange, light orange) may methylate that DNA or add nucleotides to its cut ends. Nucleotidyltransferase fusions occur in the cercozoan *Mataza*, the alga *Dolichomastix*, and North Sea DNA. The fusion sequences were observed (solid), but their proteins, guides, and activities are proposed (dashed). (b) Bars count distinct RNA reads spanning the least-covered position between transferase and nuclease in four *Dolichomastix* fusions (13, 9, 9, and 3) and one *Mataza* fusion (6), against a three-read threshold. Ten long DNA reads from North Sea water support a sixth fusion. (c) Bars show the similarity (Z score) of predicted domain structures to transferases. A *Dolichomastix* methyltransferase resembles a relative of the rRNA methyltransferase Bmt6 (13.7), and the *Dolichomastix* and *Mataza* nucleotidyltransferases resemble AbiEii toxins (up to 9.7) and CCA-adding enzymes (about 12), respectively. All three exceed the threshold of 8 for assigning a domain.
 
-### Protein sequences and predicted structures indicate that five Fanzors of *Dolichomastix* and *Mataza* carry an N-terminal nucleotidyltransferase or methyltransferase domain.
+### Block `ev-census`: Protein sequences and predicted structures indicate that five Fanzors of *Dolichomastix* and *Mataza* carry an N-terminal nucleotidyltransferase or methyltransferase domain.
 
 Fanzors from protein and genome databases were screened for fused enzymes by comparing the predicted structures of 654 N-terminal segments with known folds. In two Fanzors, one from *Dolichomastix* and one from *Mataza*, this segment had a nucleotidyltransferase fold. The *Dolichomastix* domain retained all three catalytic aspartates and resembled AbiEii toxins, with a structural similarity score (Z) of up to 9.7, above the chosen threshold of 8 (Figs. 1c, 2b). The *Mataza* domain resembled a different group of nucleotidyltransferases, the class II enzymes that add CCA to tRNA (Z about 12; Fig. 2a, b), and by sequence it belongs to a family that spans 58 genera. Three other *Dolichomastix* Fanzors, which are diverged paralogs, instead carried an S-adenosylmethionine (SAM)-dependent methyltransferase domain (Fig. 2b). One of these domains retained the SAM-binding motif and resembled a fungal relative of the yeast rRNA methyltransferase Bmt6 [7] (Z = 13.7; Figs. 1c, 2b). The two paralogs that were most alike in the methyltransferase domain were also most alike in RuvC. This agreement argues against a chimeric assembly and fits a single old fusion followed by gene duplication. Other Fanzors are fused to a predicted deaminase or to a domain with a glycosylase fold, and these fusions are used below to test whether a fused enzyme acts at guide targets.
 
@@ -29,7 +44,7 @@ Sequences and predicted structures indicate that five Fanzors carry a transferas
 - **Method** Fanzors were identified by HMMER profile searches for RuvC, and their N-terminal segments of 100 or more residues were modeled with ESMFold2. The models were compared with experimental and predicted structures by Foldseek and a custom structure aligner (DALI-type Z score), and the sequences were compared with Pfam 39 and with family profiles built without the tested domain. A domain was assigned at Z ≥ 8, TM-score ≥ 0.5, or Pfam E below 10⁻⁵. These thresholds and the test for complete transferase active sites were specified in advance. A Cys-X(2-5)-Cys pair in RuvC was counted as a zinc finger. The control search applied sequence profiles to other transposon proteins in 1,144 genomes and EukProt.
 - **Outputs** Each Fanzor was annotated with its N-terminal domain, structural similarity score, catalytic residues, and the presence of a zinc finger. Each member of the nucleotidyltransferase family was annotated with its partner domains.
 
-### Raw RNA reads link each of the five transferase domains to RuvC in one open reading frame, and long DNA reads add a sixth fusion.
+### Block `ev-reads`: Raw RNA reads link each of the five transferase domains to RuvC in one open reading frame, and long DNA reads add a sixth fusion.
 
 Because a chimeric assembly or an incorrect gene model can mimic a fusion, the five transcripts were independently reassembled from raw RNA-seq reads of *Mataza* and of a single *Dolichomastix* culture. In each transcript, an uninterrupted reading frame ran from the transferase to a RuvC domain with all three catalytic residues (Asp-Glu-Asp), although the *Mataza* frame required splicing of two introns. Every position between the two domains was spanned by at least three distinct reads, and chimeric junctions were not detected, so the reads support all five fusions (Fig. 3a). A sixth fusion was found in DNA from North Sea water (Helgoland), on ten long (PacBio HiFi) reads from at least four loci (Fig. 3b). Upstream of RuvC, on the same strand, each read encoded a nucleotidyltransferase domain that lacked a significant Pfam match but resembled terminal uridylyltransferases. After predicted introns were removed, consensus sequences of this fusion gave open reading frames encoding all three catalytic residues of each domain. Unlike the four *Dolichomastix* fusions, the predicted North Sea proteins also retain the RuvC zinc finger.
 
@@ -44,7 +59,7 @@ Raw reads support six fusions of a transferase to the Fanzor RuvC nuclease domai
 - **Method** A custom program reassembled each transcript blind, following the majority sequence. Spanning reads were counted by exact 31-mer matches in the whole run. North Sea consensus sequences were corrected with short reads and spliced at predicted GT-AG introns, and peptides from them were used to search eight HiFi runs. Selection was estimated as dN/dS between the methyltransferase paralogs and between the *Mataza* fusion and its Baltic Sea relative. The three-read minimum, the test of flanking sequences, and the selection test (dN/dS below 0.5 or occurrence in two lineages) were specified in advance.
 - **Outputs** Each transcript yielded a consensus reading frame and a minimum count of spanning reads. Each gene yielded a count of 3′ flanking sequences, and each domain yielded an estimate of dN/dS.
 
-### Structure models place a cofactor in three transferase active sites when given family alignments, and the models do not show any sign of nuclease inactivation.
+### Block `ev-models`: Structure models place a cofactor in three transferase active sites when given family alignments, and the models do not show any sign of nuclease inactivation.
 
 To test whether their active sites can hold a cofactor, three transferase domains were each modeled with ATP or SAM, using protein family alignments as input. The models placed ATP in both the *Mataza* and the *Dolichomastix* nucleotidyltransferase, with two magnesium ions on the aspartates of the catalytic D-x-D motif. They likewise placed SAM in the methyltransferase that retains the SAM-binding motif, in a pose resembling that in yeast Bmt6. All three protein–ligand interfaces were predicted with high confidence (ligand ipTM scores of 0.84–0.96), as were those of unfused reference enzymes modeled without alignments (0.96–0.99). The nuclease domain was modeled as well, because it lacks the usual zinc finger in the *Dolichomastix* fusions. In models of three of these fusions, the catalytic residues of RuvC still lay close to their counterparts in the solved structure of the Fanzor SpuFz1 (Cα distances of 0.7–2.0 Å). Some unfused Fanzors also lack the zinc finger, so its loss need not inactivate the nuclease.
 
@@ -55,7 +70,7 @@ To test whether their active sites can hold a cofactor, three transferase domain
 - **Method** Each transferase domain was co-folded in OpenDDE with ATP and magnesium or with SAM, both from a family alignment (three seeds) and from its single sequence. The reference enzymes and the negative control were modeled from single sequences. In an exploratory analysis, ESMFold2 models of the nuclease regions were superposed on SpuFz1 with TM-align.
 - **Outputs** Each cofactor model yielded a ligand ipTM, a fold confidence (pLDDT), and cofactor contacts. Each nuclease model yielded Cα distances from the three catalytic residues of SpuFz1.
 
-### DNA sequence variation suggests that *Haematococcus* Fanzors cut DNA without the usual zinc finger but does not establish that any fused enzyme modifies DNA.
+### Block `ev-marks`: DNA sequence variation suggests that *Haematococcus* Fanzors cut DNA without the usual zinc finger but does not establish that any fused enzyme modifies DNA.
 
 The zinc finger that the *Dolichomastix* fusions lack is also missing from all Fanzors of the alga *Haematococcus*. If these Fanzors still cut DNA, they should leave indels beside the genetic elements that encode them. Alleles with and without an element of one of four *Haematococcus* Fanzor families, recognized by its end sequence, were therefore compared at 287 sites. At 123 of these sites, the alleles differed by indels in a window 8–25 nucleotides beyond the element’s end. In an equally wide window farther away, only 20 sites had indels (one-sided *P* = 6 × 10⁻²⁵; Fig. 4a). This clustering near the element fits cleavage by the *Haematococcus* Fanzors. Indels could also reveal the action of a fused nucleotidyltransferase, which would leave untemplated insertions (bases not copied from nearby sequence) at the cut ends. However, such insertions were not significantly more common beside elements encoding the *Mataza* fusion or its Baltic Sea relative than beside those encoding other Fanzors. In a wider survey of metagenomes, the insertions were expected to be at least threefold more common beside Fanzor elements with a nucleotidyltransferase than beside those without, but the difference was only 1.7- to 1.8-fold per indel (1.2- to 1.4-fold per site; Fig. 4b). These comparisons thus do not establish that the transferases extend the cut ends.
 
@@ -70,7 +85,7 @@ Indels suggest that *Haematococcus* Fanzors cut DNA without a zinc finger, but t
 - **Method** Indels were counted beside Fanzor elements and, in *Haematococcus*, in a control window 44–61 nucleotides from the element’s end. The metagenome survey used indels seen in at least two fragments and lying 6–26 nucleotides beyond the element, excluding single-base indels and homopolymer slips. In this survey, untemplated insertions had at least two bases; the *Mataza* test also counted single bases (4 of 11 insertions, and 1 of 5 in controls). Substitutions and indels were also counted at guide targets and control sites, and transitions at C or G were compared with those at A or T. The *Mataza* insertion test, the threefold threshold, and the main deaminase and algal glycosylase tests were specified in advance.
 - **Outputs** Each set of target or control sites yielded counts of substitutions, indels, and untemplated insertions. Each *Haematococcus* site yielded the distance of its indels from the element’s end.
 
-### Genome assemblies and RNA-seq reads indicate that some Fanzor nucleases of chytrid fungi are fused to a domain with a predicted DNA glycosylase fold.
+### Block `ev-x4`: Genome assemblies and RNA-seq reads indicate that some Fanzor nucleases of chytrid fungi are fused to a domain with a predicted DNA glycosylase fold.
 
 In chytrid fungi, some Fanzors, which are RNA-guided nucleases encoded by transposons, are linked to a domain resembling glycosylases, enzymes that remove bases from DNA. Of 94 assessed loci encoding this domain, 65% had a Fanzor 3–12 kb downstream on the same strand, compared with 2% of random sites (Fig. 5). RNA-seq of *Rhizoclosmatium globosum* showed that splicing fuses the domain in frame to the Fanzor in three transposon families. Alignment-guided models of the domain from seven proteins (three from identified chytrids) resembled uracil-DNA glycosylases, and mutants of one such enzyme, human UNG, can excise cytosine (C) or thymine (T) [8]. However, nearly all sequences had Cys in place of the catalytic Asp145, and the substrate pocket usually lacked the residues that allow this excision [9]. DNA reads nevertheless showed that substitutions at inferred guide RNA targets were concentrated at C and T in two of four chytrids, *R. globosum* (a minority of reads in one culture) and a Lake Erie chytrid. In the latter, 46 of 412 C or T bases on the strand that the guide displaces were substituted, compared with 14 of 470 A or G bases. The fusions may thus be natural base editors that change C or T at sites specified by a guide RNA.
 
@@ -85,12 +100,14 @@ Glycosylase-fold domains are usually encoded just upstream of a Fanzor nuclease 
 - **Method** Glycosylase-fold domains and Fanzors were located by HMMER3 profile searches, with random sites on the same contigs as controls. Transcripts were reconstructed from reads that span splice junctions, then translated to check the reading frame. OpenDDE models and sequence profiles were compared with known glycosylases using TM-align and HHalign, and pocket residues were counted across sequence clusters (70% identity). Substitutions were examined on the strand that the guide displaces. In *R. globosum*, the targets were those of a transposon that encodes a guide RNA but no protein and is inferred to supply guides to one fusion. The choice of this transposon and the restriction of pocket counts to Fanzor-linked clusters were post hoc.
 - **Outputs** Each locus yielded the presence, strand, and distance of a Fanzor, and each intron yielded a count of junction reads. Each sequence cluster yielded pocket residues, and each target yielded counts of substitutions and indels.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If transferases fused to Fanzors methylate target DNA or add nucleotides to its cut ends…*
 
 1. **Does the Fanzor methyltransferase write a replication-blocking lesion rather than an epigenetic mark?** Cells methylate DNA to mark it, but a mobile element might do so to damage it. One fused domain resembles a relative of yeast Bmt6, which makes 3-methyluridine in RNA; the DNA counterpart, 3-methylthymine, blocks replication and causes mutations [11] in *Escherichia coli*. Base pairing would protect thymine, but the domain might methylate the guide-displaced strand, much as a human RNA methyltransferase modifies adenine in single-stranded DNA in vitro [12]. Finding this lesion could reveal an RNA-modifying enzyme that evolved to stall replication at specific sites.
 2. **Do the added nucleotides form RNA tails that steer how the host repairs the break?** Nucleotide tails determine the fate of many RNAs and might do the same for broken chromosomes. Because the fused nucleotidyltransferases resemble RNA-extending enzymes, they may add ribonucleotides, which promote ligation [13] when mammalian cells rejoin DNA breaks [14]. A long tail could instead delay rejoining and leave the break to homologous recombination, by which some bacterial Fanzor relatives maintain their transposons [15]. An answer might show whether tailing helps the host reseal its chromosome or helps the Fanzor gene persist and spread.
+
+### Block `refs`
 
 1. Bao & Jurka 2013, Mobile DNA. “Homologues of bacterial TnpB_IS605 are widespread in diverse eukaryotic transposable elements.” The study named eukaryotic TnpB homologs Fanzor1 and Fanzor2 in diverse transposons and viruses, and hypothesized from methyltransferase-encoding *Mariner* relatives that TnpB/Fanzor may be methyltransferases. [Link](https://doi.org/10.1186/1759-8753-4-12)
 2. Jiang et al. 2023, Science Advances. “Programmable RNA-guided DNA endonucleases are widespread in eukaryotes and their viruses.” Fanzors, eukaryotic TnpB homologs, were characterized as RNA-programmable DNA endonucleases with a rearranged RuvC catalytic site resembling a subset of TnpBs, and usable for human genome editing. [Link](https://doi.org/10.1126/sciadv.adk0171)
@@ -108,11 +125,11 @@ Glycosylase-fold domains are usually encoded just upstream of a Fanzor nuclease 
 14. Jamsen et al. 2021, Nature Communications. “Structural basis for proficient oxidized ribonucleotide insertion in double strand break repair.” A structural study described ribonucleotide insertion by DNA polymerase μ as preparing breaks for end joining, the pathway that attaches broken chromosome ends in mammalian cells. [Link](https://doi.org/10.1038/s41467-021-24486-x)
 15. Žedaveinytė et al. 2024, Science. “Antagonistic conflict between transposon-encoded introns and guide RNAs.” Bacterial IS605-family TnpB proteins were described as RNA-guided homing endonucleases that cut sites lacking their transposon, maintaining it through break-stimulated homologous recombination. [Link](https://doi.org/10.1126/science.adm8189)
 
-### EukProt Fanzor chains
+### Block `dat1`: EukProt Fanzor chains
 
 Predicted proteins of *Dolichomastix* and *Mataza* carrying enzyme domains ahead of Fanzor RuvC (EP00218_Dolichomastix_sp_CCMP3274_P011601 (EukProt identifier; *Dolichomastix* nucleotidyltransferase fusion), EP00462_Mataza_sp_D1_P026540 (EukProt identifier; *Mataza* nucleotidyltransferase fusion), EP00218_Dolichomastix_sp_CCMP3274_P003218, EP00218_Dolichomastix_sp_CCMP3274_P002819, EP00218_Dolichomastix_sp_CCMP3274_P000451 (EukProt identifiers; the three *Dolichomastix* methyltransferase fusions))
 
-### MMETSP RNA runs
+### Block `dat2`: MMETSP RNA runs
 
 Transcriptome reads of *Dolichomastix* sp. CCMP3274 and *Mataza* used to rebuild fused frames
 
@@ -121,7 +138,7 @@ Transcriptome reads of *Dolichomastix* sp. CCMP3274 and *Mataza* used to rebuild
 - [SRR1296727](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1296727)
 - [SRR1296843](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1296843)
 
-### *Mataza* DNA runs
+### Block `dat3`: *Mataza* DNA runs
 
 Single-cell and metagenome DNA reads holding pieces of the *Mataza* gene
 
@@ -131,21 +148,21 @@ Single-cell and metagenome DNA reads holding pieces of the *Mataza* gene
 - [SRR6873775](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6873775)
 - [SRR6873778](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6873778)
 
-### Other DNA fragments
+### Block `dat4`: Other DNA fragments
 
 DNA reads with a methyltransferase domain fragment and a MAST-3A gene fragment; long reads with the further nucleotidyltransferase fusion are in PRJEB52999
 
 - [SRR32281493](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32281493)
 - [ERR599138](https://www.ebi.ac.uk/ena/browser/view/ERR599138)
 
-### *R. globosum* JEL800 genome
+### Block `dat5`: *R. globosum* JEL800 genome
 
 Assembly holding a glycosylase-fold–Fanzor fusion and guide targets
 
 - [GCA_002104985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002104985.1/)
 - [MCGO01000155.1](https://www.ncbi.nlm.nih.gov/nuccore/MCGO01000155.1)
 
-### JEL800 DNA reads
+### Block `dat6`: JEL800 DNA reads
 
 Illumina and PacBio reads of the *R. globosum* culture used to count target alleles
 
@@ -157,7 +174,7 @@ Illumina and PacBio reads of the *R. globosum* culture used to count target alle
 - [SRR3948208](https://www.ncbi.nlm.nih.gov/sra/?term=SRR3948208)
 - [SRR3948209](https://www.ncbi.nlm.nih.gov/sra/?term=SRR3948209)
 
-### *R. globosum* RNA reads
+### Block `dat7`: *R. globosum* RNA reads
 
 Spliced RNA joining domain and nuclease, and two later cultures
 
@@ -169,7 +186,7 @@ Spliced RNA joining domain and nuclease, and two later cultures
 - [SRR27966864](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27966864)
 - [SRR27966865](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27966865)
 
-### Other chytrid genomes
+### Block `dat8`: Other chytrid genomes
 
 *Fimicolochytrium jonesii* fused frames and *Obelidium mucronatum* assembly and reads
 
@@ -179,7 +196,7 @@ Spliced RNA joining domain and nuclease, and two later cultures
 - [GCA_025765595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025765595.1/)
 - [SRR4170013](https://www.ncbi.nlm.nih.gov/sra/?term=SRR4170013)
 
-### Lake Erie chytrid cells
+### Block `dat9`: Lake Erie chytrid cells
 
 Single-cell DNA reads of an uncultured chytrid with domain-bearing transposons
 
@@ -189,28 +206,28 @@ Single-cell DNA reads of an uncultured chytrid with domain-bearing transposons
 - [SRR35555750](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35555750)
 - [SRR35556036](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35556036)
 
-### SpuFz1 structure
+### Block `dat10`: SpuFz1 structure
 
 Solved Fanzor nuclease structure used to compare RuvC active-site models
 
 - [9CEY](https://www.rcsb.org/structure/9CEY)
 
-### Bmt6 relative of *Smittium culicis*
+### Block `dat11`: Bmt6 relative of *Smittium culicis*
 
 Nearest named relative of the methyltransferase domain; yeast Bmt6 is an rRNA uridine N3 methyltransferase
 
 - [A0A1R1YBG5](https://www.uniprot.org/uniprotkb/A0A1R1YBG5)
 
-### Structures shown
+### Block `dat12`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [AF-A0A7C4Z2G8](https://alphafold.ebi.ac.uk/entry/A0A7C4Z2G8)
 
-### Acknowledgment
+### Block `dat13`: Acknowledgment
 
 The fungal genome assemblies searched include those of Vandepol et al. 2020 (Fungal Diversity, https://doi.org/10.1007/s13225-020-00455-5), Amses et al. 2022 (Proceedings of the National Academy of Sciences, https://doi.org/10.1073/pnas.2116841119) and Reynolds et al. 2023 (Genome Biology and Evolution, https://doi.org/10.1093/gbe/evac185).
 
-### Acknowledgment
+### Block `dat14`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

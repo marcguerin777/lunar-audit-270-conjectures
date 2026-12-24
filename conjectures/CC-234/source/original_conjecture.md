@@ -1,20 +1,34 @@
-# CC-234: Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes
+# Original Conjecture CC-234 — Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/234
-- Catalog version: 3 (2026-12-17T16:21:17Z)
-- Official content_sha256: ca544d42a0a3a94d4bd8509dd36ba67482a3459d19f1cf81ef024f0b1c04fd15
+- **Official URL**: https://conjectures.claude.com/c/234
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:17Z
+- **Content SHA-256**: `ca544d42a0a3a94d4bd8509dd36ba67482a3459d19f1cf81ef024f0b1c04fd15`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-unrefitted-chart.svg` | HTTP 200 | 18458 bytes | SHA-256 `10ac8358b19b78acdbb4ccd638eed1183ff065eb0acc89e5957842639583ea67` | https://conjectures.claude.com/data/c/234/v3/files/10ac8358b19b78acdbb4ccd638eed1183ff065eb0acc89e5957842639583ea67-18458/figures/ev-unrefitted-chart.svg
+- `share.png` | HTTP 200 | 40589 bytes | SHA-256 `472c774677939c8e35d87203972fc8241ceacd78f92cbc82a8873abbbbc4af29` | https://conjectures.claude.com/data/c/234/v3/files/472c774677939c8e35d87203972fc8241ceacd78f92cbc82a8873abbbbc4af29-40589/share.png
+- `figures/ev-refit-chart.svg` | HTTP 200 | 18097 bytes | SHA-256 `55fbf11ec7aa4971abf0f0758ad1fa3f5bc8fd652698f0e903be5e0403aa72c1` | https://conjectures.claude.com/data/c/234/v3/files/55fbf11ec7aa4971abf0f0758ad1fa3f5bc8fd652698f0e903be5e0403aa72c1-18097/figures/ev-refit-chart.svg
+- `figures/ev-microviruses-chart.svg` | HTTP 200 | 20683 bytes | SHA-256 `65075da806862ffff8b0e81e2a209ea20b2bfdb61839db211ba017b0135654fe` | https://conjectures.claude.com/data/c/234/v3/files/65075da806862ffff8b0e81e2a209ea20b2bfdb61839db211ba017b0135654fe-20683/figures/ev-microviruses-chart.svg
+- `figure.svg` | HTTP 200 | 42853 bytes | SHA-256 `baec843175cef1a786d03a766b64a6ed3f38ac569b162b0d1333fda1f998ac59` | https://conjectures.claude.com/data/c/234/v3/files/baec843175cef1a786d03a766b64a6ed3f38ac569b162b0d1333fda1f998ac59-42853/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria are known to recognize phage DNA sequences in two main ways: restriction enzymes bind short sites directly, whereas CRISPR–Cas systems find long sites with a guide RNA. If the conjecture is correct, some bacterial nucleases would differ from both by binding long sites in conserved phage genes without a guide. Instead, amino acids in each nuclease’s zinc fingers would specify its target. By varying these fingers, a single protein family could recognize many different viral genes.
 
+### Block `sum`
+
 Some phages encode putative homing endonucleases with zinc fingers [1][2], sometimes in a single array, or arm [1]. Genomes and metagenomes now reveal a protein family, found mostly in gut bacteria, in which two such arms flank a nuclease domain (Fig. 1a). To identify possible targets, the DNA sequence that each arm would bind was predicted from its finger residues, and phage genes were then searched for the two sequences at six different spacings. Matches were rare but peaked at one spacing, where 29 of 2,946 nucleases had a predicted site, compared with at most 5 at any other spacing (Fig. 1b). This peak recurred in a separate set of nucleases, which argues against chance. The predicted targets included terminase and other conserved genes of tailed phages and, in separate searches, the capsid gene of the unrelated microviruses. A minority of the two-armed nucleases may thus use their finger residues to target conserved phage genes.
+
+### Block `fig`
 
 ![A one-armed phage nuclease is compared with a two-armed zinc-finger nuclease, found mostly in gut bacteria, that may bind two half-sites in a conserved phage gene, above bar charts in which predicted sites peak at a 12-bp arm spacing and occur in phage genes but not in matched bacterial genes.](figure.svg)
 
 A minority of two-armed zinc-finger nucleases may target conserved phage genes. (a) Some putative phage homing endonucleases have one zinc-finger array, or arm. In two-armed nucleases, found mostly in gut bacteria, each arm may bind (dashed arrows) a half-site, the DNA sequence predicted from its finger residues. Spacing (double arrow) is the step along the DNA from one arm’s last finger to the other’s first. Solid outlines mark observed features, and dashed outlines mark proposed ones. Fingers and site positions are illustrative. (b) Of 2,946 nonredundant nucleases, 29 have a predicted phage-gene site at 12-bp spacing, compared with at most 5 at each of five other spacings (highest count shown) and 3 when finger order is shuffled to estimate chance matches. (c) Of 2,280 variants (groups of nucleases with similar DNA-reading residues), 37 have a predicted site in gut-phage genes, whereas none has one in the matched control, a set of bacterial chromosomal genes of similar conservation, GC content, and size.
 
-### Sequences of conserved phage genes contain predicted binding sites for a small minority of the two-armed nucleases, mostly at one spacing between the arms.
+### Block `ev-unrefitted`: Sequences of conserved phage genes contain predicted binding sites for a small minority of the two-armed nucleases, mostly at one spacing between the arms.
 
 In each protein, two arms of DUF4379 zinc fingers flank a Vsr-type nuclease domain, and each arm is proposed to bind half of a target site. These half-sites were predicted from the finger residues with a recognition code trained on genomic-island zinc-finger proteins with known targets. Phage genes in the IMG/VR database were then searched for both half-sites at six spacings (9–24 bp), with more weight on conserved positions. Chance matches would be spread across these spacings, but the observed matches peaked at 12 bp, where 29 of 2,946 nonredundant nucleases had a high-scoring site (Fig. 2). Other spacings gave only 2–5 such nucleases, close to the 3 found when finger order was shuffled. The targets predicted at 12 bp included conserved terminase, portal, capsid, tape-measure, recombinase, and integrase genes. The 12-bp peak recurred when gut-phage genes were searched for sites of 625 held-out variants (groups of nucleases with similar DNA-reading residues). Eleven variants had a site at 12 bp, compared with 0–2 at other spacings. Finally, because the fingers might match any conserved coding sequence, gut-phage genes were compared with bacterial chromosomal genes of similar conservation, GC content, and size. Of 2,280 variants, including those held out, 37 had a site in the phage genes but none had one in the bacterial genes (Fig. 1c), which argues against such nonspecific matching.
 
@@ -29,7 +43,7 @@ Predicted binding sites for two-armed nucleases in conserved phage genes are rar
 - **Method** Proteins alike at 60% of their finger-helix residue pairs were counted as one nonredundant nuclease. A custom program applied the code, as trained on integrating genomic islands, to codon-level gene profiles weighted by conservation and abundance, and scored arm spacings of 9–24 bp in 3-bp steps. The same procedure was applied to shuffled fingers and to genomic-island proteins with known targets. The GTDB test was specified in advance. Before the held-out variants were scored, the spacing was chosen from the GTDB nucleases, and the score cutoff was chosen from the GTDB and Logan nucleases.
 - **Outputs** Counts of nucleases or variants with a site for each spacing, control, and dataset, and the phage gene in which each site lies.
 
-### With gut-phage genes as training data, a refitted recognition code raises the share of nuclease variants with a predicted site to about 1 in 10.
+### Block `ev-refit`: With gut-phage genes as training data, a refitted recognition code raises the share of nuclease variants with a predicted site to about 1 in 10.
 
 The recognition code, originally trained on genomic-island proteins, was refitted on the sites that it had predicted in gut-phage genes. Each of 1,654 nuclease variants was then scored against a broader collection of genes, using a version of the code that had been fitted without that variant. Matches again peaked at the 12-bp arm spacing, where 225 variants had a site (mostly in tailed phages), compared with 12–46 at other spacings. However, refitting can create matches even without real targets, so the result was checked in two ways. First, the refitted code was tested on the 625 held-out variants, whose fingers do not resemble those used in training. It predicted gut-phage sites for 47 of them at 12 bp, up from 11 before refitting, but for only 3–8 at other spacings (Fig. 3a). Second, the background of chance matches was estimated from eight control refits, in which the fingers were rearranged or the code was trained at other spacings. In gut-phage genes alone, these control refits predicted sites for only 21–51 variants, compared with 163 for the actual refit. If the background is similar in the broader collection, subtracting it would leave about 170–200 of the 225 variants, or roughly a tenth of the 1,654 scored (Fig. 3b).
 
@@ -44,7 +58,7 @@ A recognition code, which predicts DNA targets from zinc-finger residues, yields
 - **Method** A custom program self-trained the code on gut-phage gene profiles, with five-fold cross-validation by kin group. Fingers with long linkers (58–64 residues) were taken to step mostly 12 bp instead of 9. Control refits preserved relatedness among proteins but reversed the finger order, swapped the arms, applied one of three fixed scrambles, or trained the code at spacings of 18, 21, or 24 bp. The refit was also repeated with target gene families withheld, and on chromosomal and phage gene sets of similar size. In the main comparison with control refits, the cutoff was the 99th percentile of scores at wide spacings. The held-out test, which was specified in advance, used a cutoff of 4.7 nats. The cutoff for the 11 gene sets and the expectation for families absent from IMG/VR were exploratory.
 - **Outputs** Counts of variants with a site for each spacing and control refit, and the class of target in which each highest-scoring site lies.
 
-### Sequences of microviruses, a group unrelated to tailed phages, also contain predicted sites, mainly in the major capsid gene.
+### Block `ev-microviruses`: Sequences of microviruses, a group unrelated to tailed phages, also contain predicted sites, mainly in the major capsid gene.
 
 Microviruses are small single-stranded DNA phages, and none of their sites had been used to refit the recognition code. Even so, of the 225 nuclease variants for which the refitted code predicted a site, 36 had their highest-scoring site in a microvirus. Thirty of these sites fell in the major capsid (VP1) gene (Fig. 4b), spread over nine separate regions. The original code, applied to variants from all habitats, also predicted microvirus sites. In contigs of animal-gut microviruses, 24 variants had a site at the 12-bp arm spacing, compared with 0–4 at other spacings. Likewise, in microvirus genomes from the IMG/VR database, 17 variants had a site, compared with a mean of 3.4 when finger order was shuffled (Fig. 4a). Fifteen of these 17 sites lay in the capsid gene (Fig. 4b), so each code places most of its microvirus sites in this gene.
 
@@ -59,7 +73,7 @@ Microviruses contain predicted binding sites for zinc-finger nucleases, mainly i
 - **Method** A custom program scored microvirus gene profiles, weighted by conservation, with both codes. Controls used other spacings, 30 (animal-gut contigs) or 100 (IMG/VR) shuffles of finger order, and exchanged arms. A separate custom program applied the original code to the raw, unweighted DNA of the animal-gut contigs, at cutoffs of 3 and 5 nats. The additional gut microviruses were searched with target gene families withheld from the refit, and the counts were compared with those of control refits. The threefold threshold for nucleases of gut origin and the test of the original code on IMG/VR were specified in advance.
 - **Outputs** Counts of variants with a microvirus site for each dataset, code, spacing, and habitat, and the positions of the sites in the capsid gene.
 
-### In bacterial genomes, the nuclease genes are enriched in gut species, and about a third of those examined lie near mobility genes.
+### Block `ev-context`: In bacterial genomes, the nuclease genes are enriched in gut species, and about a third of those examined lie near mobility genes.
 
 A census of the GTDB genome database found 952 genes for two-armed nucleases, distributed across 26 phyla but concentrated in Clostridia (491 genes). When only the 491 genomes that supply a nonredundant nuclease were counted, carriers were several times as common among gut, manure, and digester genomes (216 of 26,534) as among genomes from other stated sources (80 of 68,451). A nuclease that targets phage DNA could, like other nucleases, defend the host [3], serve a mobile element against competitors [4][5][6], or simply spread its own gene by homing [7]. The genomic context of the nuclease genes was therefore examined for clues to their role. Homing would leave the gene beside its target, but none of 149 nuclease genes with a predicted target shared a contig with a homolog of that target (1.1 such cases expected by chance). However, the nuclease genes often lay near mobility genes, such as those for recombinases and transposases. Of 667 nuclease loci examined, 32.7% were within ten genes of a mobility gene, compared with 11.6% of random positions. This proximity fits use by mobile elements but leaves open whether the nucleases serve such an element, the host, or neither.
 
@@ -70,12 +84,14 @@ A census of the GTDB genome database found 952 genes for two-armed nucleases, di
 - **Method** Custom programs compared ten-gene windows around the 667 loci with windows around 1,334 random positions on similar contigs. Recombinase, transposase, and mobilization genes, annotated with Pfam, were counted as mobility genes. Homologs of each predicted target were sought across the whole contig. The tests of host defense examined the inferred host phylum of each target phage, the frequency of the site in genomes of the host’s taxonomic family, and recent amino acid changes in targeted codons. Chance expectations for the homolog search and the phylum test came from exchanging targets within habitats. The thresholds for the phylum and family tests (*P* = 0.001) were specified in advance.
 - **Outputs** Gene counts by taxon and habitat, the share of loci with a mobility gene nearby, the number of target homologs per contig, and the result of each test of host defense.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some zinc-finger nucleases found mostly in gut bacteria target conserved phage genes…*
 
 1. **Does each zinc finger skip third codon positions, in effect reading protein sequence from DNA?** Recognizing what a gene encodes, however it is spelled, could let one nuclease attack even distantly related phages. Homing nucleases tolerate variation in their long target sites [8], and one such nuclease from phage T4 binds DNA encoding another enzyme’s active-site residues [9]. The fingers, presumed to bind three or four codons apart, would stay in frame, so each could tolerate variation at third positions, where most silent changes fall. An answer might reveal a modular code linking finger residues to viral protein motifs.
 2. **Do introns and inteins shield phages by splitting the sites that these bacterial nucleases bind?** Elements long regarded as genetic parasites may benefit a phage by disguising its essential genes. A short insertion in phage T4 protects against a phage-encoded nuclease [10], and self-splicing introns and inteins can similarly interrupt a gene while sparing its protein. By splitting a binding site, they might protect predicted targets such as terminase genes, a frequent location for inteins in mycobacteriophages [11]. Such shielding could mean that bacterial nucleases select for these elements where silent mutations offer little escape.
+
+### Block `refs`
 
 1. Merk et al. 2025, Nucleic Acids Research. “Presence of group II introns in phage genomes.” Surveying phage genomes for group II introns, it found four intron-encoded homing endonucleases with multiple CapR/DUF4379/DUF723-like domains plus a C-terminal EDxHD/Vsr-like nuclease domain. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12350094/)
 2. Barth et al. 2023, NAR Genomics and Bioinformatics. “Nuclease genes occupy boundaries of genetic exchange between bacteriophages.” Surveyed phage homing endonucleases, finding putative T5orf172 (GIY-YIG subfamily) HEGs enriched in ICP1, T5-like, and other lineages, most carrying Zn-finger DNA-binding domains, often repeated. [Link](https://doi.org/10.1093/nargab/lqad076)
@@ -89,7 +105,7 @@ A census of the GTDB genome database found 952 genes for two-armed nucleases, di
 10. Bonocora et al. 2011, Proceedings of the National Academy of Sciences. “A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette.” A 50-nucleotide ribosome-bypass sequence inserted in a phage T4 topoisomerase gene protected against self-cleavage by an associated homing endonuclease, a role frequently played by group I introns. [Link](https://doi.org/10.1073/pnas.1107633108)
 11. Kelley et al. 2016, mBio. “Mycobacteriophages as Incubators for Intein Dissemination and Evolution.” Inteins occurred across multiple mycobacteriophage clusters and were pervasive in certain genes, including that of the large terminase subunit. [Link](https://doi.org/10.1128/mbio.01537-16)
 
-### GTDB genomes
+### Block `dat1`: GTDB genomes
 
 Bacterial and archaeal species representatives searched for the nuclease; release R232 for carrier protein files
 
@@ -97,32 +113,32 @@ Bacterial and archaeal species representatives searched for the nuclease; releas
 - [GCF_018118585.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018118585.1/)
 - [GCA_947627675](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947627675/)
 
-### Logan assemblies
+### Block `dat2`: Logan assemblies
 
 Assembled contigs of public sequencing runs, including animal-gut microvirus contigs
 
-### IMG/VR viral contigs
+### Block `dat3`: IMG/VR viral contigs
 
 Uncultured viral contigs from which target gene-family profiles were built
 
-### INPHARED phage genomes
+### Block `dat4`: INPHARED phage genomes
 
 Cultured tailed-phage genomes (Caudoviricetes) and GenBank microvirus genomes used as fresh target sets
 
-### UHGV gut virus genomes
+### Block `dat5`: UHGV gut virus genomes
 
 Gut virus genomes used as target and control sets
 
-### PLSDB and IMG/PR plasmids
+### Block `dat6`: PLSDB and IMG/PR plasmids
 
 Plasmid sequences used as a control target set
 
-### Pfam DUF4379
+### Block `dat7`: Pfam DUF4379
 
 Zinc-finger arm domain flanking the Vsr-type nuclease
 
 - [PF14311](https://www.ebi.ac.uk/interpro/entry/pfam/PF14311/)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

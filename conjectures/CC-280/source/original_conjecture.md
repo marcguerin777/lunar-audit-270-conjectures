@@ -1,20 +1,35 @@
-# CC-280: Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense
+# Original Conjecture CC-280 — Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense
 
-- Official URL: https://conjectures.claude.com/genome-gazing/280
-- Catalog version: 1 (2026-12-17T16:21:50Z)
-- Official content_sha256: 7b553c1e29feb75b80926f09c04b411647cf6165ada13e550940cff97abbfc4f
+- **Official URL**: https://conjectures.claude.com/c/280
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:50Z
+- **Content SHA-256**: `7b553c1e29feb75b80926f09c04b411647cf6165ada13e550940cff97abbfc4f`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 57674 bytes | SHA-256 `35943bbc38698bf509445a12e7247fa45a23ec9dfa66ee04beac822d71bcd3b8` | https://conjectures.claude.com/data/c/280/v1/files/35943bbc38698bf509445a12e7247fa45a23ec9dfa66ee04beac822d71bcd3b8-57674/figure.svg
+- `figures/ev-head-chart.svg` | HTTP 200 | 397106 bytes | SHA-256 `3be1c400f294e78c71e7d3788caddd5bc8e49ba45af26491ace2e6cf06c5bd47` | https://conjectures.claude.com/data/c/280/v1/files/3be1c400f294e78c71e7d3788caddd5bc8e49ba45af26491ace2e6cf06c5bd47-397106/figures/ev-head-chart.svg
+- `share.png` | HTTP 200 | 50064 bytes | SHA-256 `55094d3b83a69eaab0c5e2bb0bfc84ddbf6a1c447a3b074f4ef26e9cceff73f4` | https://conjectures.claude.com/data/c/280/v1/files/55094d3b83a69eaab0c5e2bb0bfc84ddbf6a1c447a3b074f4ef26e9cceff73f4-50064/share.png
+- `figures/ev-enzymes-chart.svg` | HTTP 200 | 66557 bytes | SHA-256 `760c93e9aeebc420ba0f1f20c1cdf129f9c0f5333490549af5fca653a8921fd4` | https://conjectures.claude.com/data/c/280/v1/files/760c93e9aeebc420ba0f1f20c1cdf129f9c0f5333490549af5fca653a8921fd4-66557/figures/ev-enzymes-chart.svg
+- `figures/ev-defence-chart.svg` | HTTP 200 | 17096 bytes | SHA-256 `7884fa59d59f17db5ec6cde8d49ba6826588ee1a65da11e83464a83cbdb815a1` | https://conjectures.claude.com/data/c/280/v1/files/7884fa59d59f17db5ec6cde8d49ba6826588ee1a65da11e83464a83cbdb815a1-17096/figures/ev-defence-chart.svg
+- `figures/ev-layout-chart.svg` | HTTP 200 | 18038 bytes | SHA-256 `b5ce83165385c6105cc324e006736296508ee6a13033cc7390b2c14fa45439b6` | https://conjectures.claude.com/data/c/280/v1/files/b5ce83165385c6105cc324e006736296508ee6a13033cc7390b2c14fa45439b6-18038/figures/ev-layout-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some phages protect their DNA from host nucleases by replacing adenine with 2-aminoadenine (Z), which they synthesize using the enzyme PurZ. Bacteria are not known to make this base themselves. If the conjecture is correct, a homolog of PurZ would allow some of them to produce Z nucleotides and use these against phages, as a poison or as an alarm that aborts infection. A base that protects viruses could thus also protect their hosts.
 
+### Block `sum`
+
 Phage PurZ is a ligase that joins aspartate to dGMP [1][2], forming a product that host enzymes convert to 2-aminoadenine (Z) nucleotides [3]. In bacteria, two other base-modified deoxynucleotides, dITP [4] and N6-methyl-dAMP [5], have been reported to act as alarms that abort phage infection. Bacterial PurZ homologs of possible phage origin have been noted [1]. Genome searches now show that one family of PurZ-type ligases occurs in at least 11 bacterial phyla and is usually encoded between exonuclease and membrane protein genes (Fig. 1a). In the larger of two genome sets, the three genes form a same-strand cassette at 63% of 262 scored loci, and restriction-modification defense genes are enriched nearby (Fig. 1b, c). Within this cassette, the exonuclease resembles an enzyme that degrades DNA, and the modeled substrate pocket of the ligase largely fits dGMP. Some bacteria may therefore use the cassette to release dGMP from DNA and convert it into Z nucleotides that serve as an antiphage alarm or poison (Fig. 1a).
+
+### Block `fig`
 
 ![Phage PurZ and host enzymes turn dGMP into Z, which protects phage DNA, whereas a bacterial cassette of exonuclease, purZ homolog and membrane protein genes may release dGMP from DNA and make Z nucleotides that abort infection, above bars showing the cassette at 63% of homolog loci and defense genes enriched nearby.](figure.svg)
 
 Some bacteria may make 2-aminoadenine (Z) nucleotides for antiphage defense. (a) The phage ligase PurZ and host enzymes convert dGMP to Z nucleotides, which replace adenine and protect phage DNA. In the proposed bacterial pathway (dashed), a three-gene cassette (≥11 phyla) encodes an exonuclease that would supply dGMP to a PurZ homolog and host enzymes, yielding Z nucleotides that abort infection as an alarm or poison. R denotes sugar phosphate. (b) In the larger of two genome sets, 164 (63%) of 262 *purZ* homologs (nearly all bacterial) lie in the cassette, compared with none of 542 random genes from the same contigs. The cassette was not detected around 12 viral homologs searched separately. (c) In the larger set, restriction-modification genes lie within 10 kb of 31% of *purZ* homologs and 3–6% of controls, which are random genes and mercury-resistance genes (representing mobile-element cargo). Separate counts against GC-matched genes from the same genomes give 26% vs. 12–14%. Open bar ends span control ranges. The smaller set showed no clear excess of defense genes.
 
-### Bacterial genomes spanning at least 11 phyla encode a family of PurZ-type ligases, usually at the center of a three-gene cassette.
+### Block `ev-layout`: Bacterial genomes spanning at least 11 phyla encode a family of PurZ-type ligases, usually at the center of a three-gene cassette.
 
 In an initial set of 19,991 bacterial and archaeal genomes, this family (the rarer of two PurZ-type forms) occurred in 44 species, all bacterial. In 33 of these species, the ligase gene lay between genes for an exonuclease and a membrane protein. This cassette recurred in a tenfold larger set, which yielded further ligase loci (mostly in metagenome bins) and extended the family to seven archaeal genomes. Of the 262 further loci that could be scored, 63% had all three genes on the same strand, an arrangement not found around any random control gene (Fig. 2). Although PurZ is a phage enzyme, the ligase loci showed few signs of belonging to phages. Every phage *purZ* gene examined lay near another Z-pathway gene, *datZ* or *mazZ*, but neither gene was found at any ligase locus checked. Moreover, of the 35 initial loci whose ligase has the active-site serine of PurZ, only one was part of a recognizable prophage. Finally, neither an exonuclease nor a membrane protein partner was detected in any of 12 viral sequences encoding the same family (Fig. 2), whereas 32 of the 35 bacterial loci had one or both. The ligase thus appears to belong to a bacterial cassette distinct from the phage Z pathway.
 
@@ -29,7 +44,7 @@ In bacteria, the PurZ-type ligase gene usually lies in a cassette between exonuc
 - **Method** In the initial set, the family comprises 35 of the shorter PurZ-type genes and nine relatives with glycine in place of the active-site serine. Ten other short genes, three of them on phage DNA, fall outside the family, and most PurZ-type genes encode a longer form in a different operon. A custom program searched two genes on each side for an exonuclease (an RNase_H_2 domain or, in the larger set, a sequence match of at least 100 bits) and a membrane protein (a dCTP deaminase domain or, if unannotated, a length of 250–420 residues). The stricter definition required adjacent same-strand genes, an annotated exonuclease and size limits. Windows spanned ten genes on each side for mobile elements, 30 for prophages, and 30 for *datZ* and *mazZ* (ten at the 177 further loci with enough flanking sequence). The comparison with viral sequences used profiles built from the initial loci, with post hoc thresholds. The prophage and mobile-element classification and the larger-set tests were specified in advance, except for the family score threshold (305 bits), which was set before any neighborhood was read.
 - **Outputs** Species and phyla with the ligase in each genome set. For each locus, gene order and strand, prophage status, and the presence of nearby *datZ*, *mazZ*, and mobile-element genes.
 
-### Structure models and alignments suggest that the ligase pocket largely fits the Z precursor dGMP, which the cassette’s exonuclease could supply.
+### Block `ev-enzymes`: Structure models and alignments suggest that the ligase pocket largely fits the Z precursor dGMP, which the cassette’s exonuclease could supply.
 
 As a guide to its substrate, the ligase was compared with phage PurZ and the related adenylosuccinate synthetase (PurA). Whereas PurA acts on inosine monophosphate (IMP), PurZ acts on dGMP, which differs in having a 2-amino group and lacking a 2′-OH. A model of the *Mesorhizobium loti* ligase closely matched the PurZ crystal structure around bound dGMP (Cα RMSD 0.94 Å), and its pocket had features that suit this nucleotide in both respects (Fig. 3a). The 2-amino group lay beside the active-site serine (Ser13, PurA numbering), which is found in all three Z-making enzymes of known structure but in none of 824 reviewed PurA sequences (Fig. 3a, b). The pocket also favored deoxyribose, because it lacked both contacts that PurA makes with the 2′-OH and placed the conserved Val273 where that group would lie (Fig. 3a). A possible source of dGMP is the cassette’s exonuclease, whose *Bacillus subtilis* relative MrfB degrades DNA from 3′ ends [6] (Fig. 3b). By alignment, the *Aquisalimonas asiatica* exonuclease retained four of MrfB’s five catalytic residues. In the proposed pathway, the exonuclease would release dGMP, the ligase would add aspartate, and host adenylosuccinate lyase (PurB) and a kinase would convert the adduct to Z nucleotides (Fig. 1a).
 
@@ -44,7 +59,7 @@ Models and alignments suggest that, despite two clashes, the ligase pocket large
 - **Method** ESMFold2 predicted structures from single sequences, and a custom program superposed them on the crystal structures and computed Cα RMSD. Pocket residues were compared with those of five crystal structures and the reviewed PurA sequences. The test of sugar preference applied a distance measure at the sugar to five solved enzymes and to models of 105 bacterial PurZ-type proteins, of both the shorter and longer forms. Pfam gathering thresholds defined the exonuclease domains, and profile alignment and superposition paired their catalytic residues with those of MrfB.
 - **Outputs** Pocket residues and loop length of each ligase, distances to the superposed dGMP, and catalytic residues shared by the exonuclease and MrfB.
 
-### Gene neighborhoods in the larger of two genome sets show that restriction-modification defense genes are enriched near the ligase gene.
+### Block `ev-defence`: Gene neighborhoods in the larger of two genome sets show that restriction-modification defense genes are enriched near the ligase gene.
 
 As an indirect test of a role against phages, the ligase loci were searched for defense genes, which are common neighbors of known antiphage systems. Predicted antiphage systems have already been linked to operons for modified bases, including an untested operon that encodes adenylosuccinate synthetase, a relative of PurZ [5]. In the present search of the larger genome set, 48% of 180 ligase loci had a defense gene within 10 kb, about twice the proportion for random genes on the same contigs (23%). The proportion was lower still (16%) for mercury-resistance genes, a control for the cargo of mobile elements. Both differences remained when each genus was counted once, with odds ratios of 2.4 (interval 1.4–4.1) against random genes and 5.5 (3.3–9.0) against mercury-resistance genes. The excess came from restriction-modification genes, which lay near 31% of ligase genes but only 3–6% of control genes (Fig. 4). When lone methylases were discounted, 41 of the 180 loci still had a restriction system nearby. Such systems cleave phage DNA, from which the exonuclease could then release dGMP. Under this hypothesis, the cassettes at these loci would form a second line of defense behind restriction.
 
@@ -59,7 +74,7 @@ In the larger of two genome sets, restriction-modification defense genes are enr
 - **Method** Defense genes within 10 kb, excluding the focal system, were identified from 502 defense-associated Pfam families at Pfam 38.2 gathering thresholds. Mantel–Haenszel odds ratios, stratified by phylum and nearby mobile-element genes, are medians of 200 draws of one locus per genus. An odds ratio of at least 1.8 was expected against mercury-resistance genes. The restriction hypothesis and the focus on restriction-modification genes were post hoc, as were the estimate against random genes and the preference for that control. The small GC-matched test used 195 Pfam families, ten genes on each side and Fisher’s exact test, with unannotated control genes matched for length and for GC content (within 1.5 percentage points).
 - **Outputs** For each group, the percentage of loci near any defense gene and near restriction-modification, toxin-antitoxin or other systems. Odds ratios (with intervals) relative to the controls and the known systems.
 
-### Alignments and structure models suggest that the membrane protein, a candidate effector, has an inactive dCTP deaminase domain and is exchanged between cassettes.
+### Block `ev-head`: Alignments and structure models suggest that the membrane protein, a candidate effector, has an inactive dCTP deaminase domain and is exchanged between cassettes.
 
 The cassette’s membrane protein was examined as a possible effector, which would kill the infected cell in response to a Z nucleotide alarm. In structure models from three species, this protein contained a domain that matched *Escherichia coli* dCTP deaminase (Cα RMSD 1.2–1.4 Å; Fig. 5a). Like that enzyme, each membrane protein tested formed a trimer in most or all predictions, whereas an adenylate kinase control never did. However, the domain appears to be inactive, because proline replaced the catalytic Glu138 in all 42 sequences examined (Fig. 5b). Some defense systems likewise contain apparently inactive domains, which have been proposed to sense phage-generated modified nucleotides and trigger associated effectors [7]. The deaminase domain also varied among loci, with all but one of the 42 sequences falling into two types that were only about 30% identical to each other. A tryptophan in the phosphate pocket (position 157, *E. coli* numbering) occurred in 21 of 25 sequences of the first type but in none of 16 of the second. Mapping these types onto phylogenetic trees of the ligase implied at least three switches between types. In one pair of collinear loci, the ligases were 85% identical, yet the membrane proteins were only 31% identical (Fig. 5c). The membrane protein thus appears to be exchanged between cassettes, much as effectors are shuffled among the nucleotide-signaling antiphage systems known as CBASS [8].
 
@@ -74,12 +89,14 @@ The membrane protein encoded beside the PurZ-type ligase appears to have an inac
 - **Method** Profile alignment mapped residues to positions in *E. coli* dCTP deaminase. ESMFold2 predicted trimers (five seeds, 25 models per protein), with the *E. coli* and *Rhodopirellula baltica* deaminases as positive controls and adenylate kinase as the negative control. Each modeled site was checked for clashes with dCTP transferred from a crystal structure. The minimum number of switches between types was counted on neighbor-joining and maximum-likelihood trees of the ligases.
 - **Outputs** Domain type and active-site residues of each sequence, trimers and sites with room for the α-phosphate for each protein, and switches between types on each tree.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bacteria make 2-aminoadenine (Z) nucleotides as an alarm or poison against phages…*
 
 1. **Does the Z that some phages make for their own DNA set off the bacterial alarm?** The chemistry that hides a virus from one defense may expose it to another. Z protects phage DNA from host endonucleases [9], but phages first make Z as a free nucleotide. If Z is an alarm, the cassette’s membrane protein might suffice to detect these phages, much as the bacterial Clover defense responds to viral enzymes that raise dTTP levels [10]. An answer could show whether one signal reveals ordinary phages by their degraded DNA and reveals restriction-resistant Z phages by their DNA precursors.
 2. **Did Z defend cells before phages adopted it as a DNA base?** A new genetic letter may evolve more easily if it first serves another purpose. Cyanophage S-2L uses a separate enzyme to supply PurZ’s substrate [11], dGMP, yet phylogenies indicate that Z phages acquired PurZ before other enzymes of nucleotide metabolism [3]. PurZ’s preference for dGMP might reflect an earlier role in defense, where an exonuclease supplied this nucleotide. Tracing the cassette’s ligase family across bacteria, archaea, and viruses could show whether Z genomes arose from this defense or gave rise to it.
+
+### Block `refs`
 
 1. Sleiman et al. 2021, Science. “A third purine biosynthetic pathway encoded by aminoadenine-based viral DNA genomes.” The study determined the biochemical pathway by which phages such as cyanophage S-2L make diaminopurine (Z) for their DNA, revealing further Z-genome viruses of diverse bacteria. [Link](https://doi.org/10.1126/science.abe6494)
 2. Zhou et al. 2021, Science. “A widespread pathway for substitution of adenine by diaminopurine in phage genomes.” The study determined the biosynthetic pathway making diaminopurine, which fully replaces adenine in cyanophage S-2L DNA, and found more Z-genome phages across diverse bacterial hosts. [Link](https://doi.org/10.1126/science.abe4882)
@@ -93,7 +110,7 @@ The membrane protein encoded beside the PurZ-type ligase appears to have an inac
 10. Yamaguchi et al. 2025, bioRxiv. “Activating and inhibiting nucleotide signals coordinate bacterial anti-phage defense.” CloA, the dGTP-degrading enzyme of the bacterial antiphage system Clover, responded to viral enzymes that increased cellular levels of the DNA precursor dTTP. [Link](https://doi.org/10.1101/2025.07.09.663793)
 11. Czernecki et al. 2021, Nature Communications. “Characterization of a triad of genes in cyanophage S-2L sufficient to replace adenine by 2-aminoadenine in bacterial DNA.” The conserved *mazZ* gene of cyanophage S-2L encoded an enzyme that hydrolyzed dGTP or GTP, thereby providing the substrate of PurZ. [Link](https://doi.org/10.1038/s41467-021-25064-x)
 
-### GTDB species genomes
+### Block `dat1`: GTDB species genomes
 
 Bacterial and archaeal species genomes searched; 43 of the 44 carrier genomes listed
 
@@ -141,7 +158,7 @@ Bacterial and archaeal species genomes searched; 43 of the 44 carrier genomes li
 - [GCF_001307295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001307295.1/)
 - [GCF_007747995.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_007747995.1/)
 
-### Further carrier genomes
+### Block `dat2`: Further carrier genomes
 
 205 of the 319 GTDB r232 genomes with further loci, including two sister-group carriers
 
@@ -256,7 +273,7 @@ Bacterial and archaeal species genomes searched; 43 of the 44 carrier genomes li
 - [GCF_022832375.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_022832375.1/)
 - [GCA_965204235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965204235.1/)
 
-### Further carrier genomes (continued)
+### Block `dat3`: Further carrier genomes (continued)
 
 205 of the 319 GTDB r232 genomes with further loci, including two sister-group carriers
 
@@ -356,7 +373,7 @@ Bacterial and archaeal species genomes searched; 43 of the 44 carrier genomes li
 - [GCA_031291845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031291845.1/)
 - [GCA_035528395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_035528395.1/)
 
-### Protein structures
+### Block `dat4`: Protein structures
 
 Phage PurZ with dGMP, dCTP deaminase crystals, and the exonuclease relative MrfB
 
@@ -365,25 +382,25 @@ Phage PurZ with dGMP, dCTP deaminase crystals, and the exonuclease relative MrfB
 - [4XJC](https://www.rcsb.org/structure/4XJC)
 - [8UN9](https://www.rcsb.org/structure/8UN9)
 
-### Reference proteins
+### Block `dat5`: Reference proteins
 
 *Bacillus subtilis* MrfB and a *Bradyrhizobium* membrane protein of the second type
 
 - [P50837](https://www.uniprot.org/uniprotkb/P50837)
 - [WP_280968789.1](https://www.ncbi.nlm.nih.gov/protein/WP_280968789.1)
 
-### Pfam families
+### Block `dat6`: Pfam families
 
 Adenylosuccinate synthetase family used to find the ligases
 
 - [PF00709](https://www.ebi.ac.uk/interpro/entry/pfam/PF00709/)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [1GIM](https://www.rcsb.org/structure/1GIM)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

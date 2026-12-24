@@ -1,20 +1,34 @@
-# CC-079: Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled
+# Original Conjecture CC-079 — Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled
 
-- Official URL: https://conjectures.claude.com/genome-gazing/79
-- Catalog version: 2 (2026-12-17T02:17:31Z)
-- Official content_sha256: 34fee637c706204f0a28331fb5cf9c63e3dd7af5b1af39d5d666bd468279b912
+- **Official URL**: https://conjectures.claude.com/c/79
+- **Catalog Version**: v2 | **Released**: 2026-12-17T02:17:31Z
+- **Content SHA-256**: `34fee637c706204f0a28331fb5cf9c63e3dd7af5b1af39d5d666bd468279b912`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 42351 bytes | SHA-256 `9c5d859d9a7f0201171c1b8d1ad4a906a3b87ba5ad93ee565f266798f0030633` | https://conjectures.claude.com/data/c/79/v2/files/9c5d859d9a7f0201171c1b8d1ad4a906a3b87ba5ad93ee565f266798f0030633-42351/share.png
+- `figures/ev-segments-chart.svg` | HTTP 200 | 35521 bytes | SHA-256 `adcbc6c8c17bd074b5fea80e1a63fe7fa57a72a3aa893b3f028b3258c83c23cc` | https://conjectures.claude.com/data/c/79/v2/files/adcbc6c8c17bd074b5fea80e1a63fe7fa57a72a3aa893b3f028b3258c83c23cc-35521/figures/ev-segments-chart.svg
+- `figures/ev-probes-chart.svg` | HTTP 200 | 36995 bytes | SHA-256 `c79c1841252a28dabef3ae6e3810f3a4a38188edce56dbf20f9b646f9133f239` | https://conjectures.claude.com/data/c/79/v2/files/c79c1841252a28dabef3ae6e3810f3a4a38188edce56dbf20f9b646f9133f239-36995/figures/ev-probes-chart.svg
+- `figures/ev-constraint-chart.svg` | HTTP 200 | 37942 bytes | SHA-256 `d53a4143bb69929ebc680d5ab2f0f3cbe593f50fbcd90733d70e0dae158cc251` | https://conjectures.claude.com/data/c/79/v2/files/d53a4143bb69929ebc680d5ab2f0f3cbe593f50fbcd90733d70e0dae158cc251-37942/figures/ev-constraint-chart.svg
+- `figure.svg` | HTTP 200 | 50413 bytes | SHA-256 `d6c744868cfab01a7fd147c71ebdfbcb60435c473a4f830ea769011a7c5ad314` | https://conjectures.claude.com/data/c/79/v2/files/d6c744868cfab01a7fd147c71ebdfbcb60435c473a4f830ea769011a7c5ad314-50413/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Nearly all jawed vertebrates inherit their antibody genes as separate segments, which B cells join in different combinations to generate a vast repertoire. If the conjecture is correct, bristlemouths (*Cyclothone*), deep-sea fishes that are among the most numerous vertebrates, would be a new exception. Most of those sampled would inherit just one heavy-chain gene and one light-chain gene, each with its segments already joined, so that their entire repertoire would be a single antibody. Evolution could thus turn part of adaptive immunity into a fixed, inherited trait.
 
+### Block `sum`
+
 Adaptive immunity is reduced in some anglerfishes [1], and a clingfish appears to lack antibody genes altogether [2]. Several other fishes inherit some antibody genes with their variable (V), diversity (D), and joining (J) segments already joined [3][4][5][6]. Sharks can express such germline-joined genes [7][8], even pairing joined heavy and light chains [7], but also keep unjoined segments [9][10]. In *Cyclothone*, by contrast, pooled low-coverage DNA reads from ten fish did not reveal any unjoined antibody segments, although they contained unjoined T-cell receptor segments (Fig. 1b). The reads instead revealed one joined heavy-chain gene and one joined light-chain gene, which together matched all 18 distinct read pairs recovered with antibody V probes (including one from a disrupted copy). These two genes showed signs of purifying selection, and the heavy-chain V-D-J junction encoded nearly the same sequence in two *Cyclothone* species, as expected if the junction is inherited. Most sampled *Cyclothone* may thus inherit one pair of germline-joined antibody genes and lack any antibody segments that rearrange (Fig. 1a).
+
+### Block `fig`
 
 ![Most jawed vertebrates rearrange separate gene segments into many antibodies, whereas most sampled Cyclothone may inherit two already joined genes that would encode a single antibody, above bars that show fragments with unjoined T-cell receptor V segments but none with unjoined antibody V segments in Cyclothone and all 18 probe-recovered antibody V read pairs matching the two joined genes.](figure.svg)
 
 Most sampled *Cyclothone* fish may inherit one pair of antibody genes with already joined variable (V), diversity (D, heavy chain only), and joining (J) segments. (a) In most jawed vertebrates, B cells rearrange separate segments to generate many antibodies. In *Cyclothone*, joined genes (one heavy chain, top, and one light chain, bottom) were observed (solid outlines), whereas their inheritance and expression without rearrangement are proposed (dashed). (b) Pooled low-coverage DNA reads from ten *Cyclothone* fish yielded no fragments with unjoined antibody V segments (those flanked by a recombination signal) after one read pair was reassigned, whereas reads from related fishes yielded 82. Unjoined T-cell receptor V segments, the detection control, appeared in 86 fragments from *Cyclothone* and 127 from related fishes. (c) All 18 distinct *Cyclothone* read pairs recovered with antibody V probes, including one from a disrupted copy, matched the two joined genes. A third V gene shared by these fish and recovered at the same rate would have added about nine read pairs (dashed bar).
 
-### DNA reads from *Cyclothone* reveal a heavy-chain and a light-chain antibody gene whose segments are already joined, apparently in the germline.
+### Block `ev-joints`: DNA reads from *Cyclothone* reveal a heavy-chain and a light-chain antibody gene whose segments are already joined, apparently in the germline.
 
 In low-coverage reads from ten *Cyclothone* fish of several species, two DNA fragments spanned a heavy-chain V-D-J junction, and three spanned a light-chain V-J junction. The genes containing these junctions retain introns, so they are not retrocopies of mRNA. Both junctions lack recombination signals, the flanking sequences that the RAG recombinase cuts away when it joins segments. By contrast, the close relatives *Sigmops* and *Gonostoma atlanticum* have the same J segments in unjoined form, and their heavy-chain J still lies beside the intact heptamer motif of such a signal. If the *Cyclothone* segments had been joined in B cells, their junctions would vary from cell to cell, whereas a junction formed in the germline would recur across individuals and species. Consistent with a germline origin, the loop encoded by the heavy-chain junction (CDR3) differed by only one amino acid between *C. atraria* and *C. pallida*. Together, these observations suggest that RAG joined the segments (as inferred for shark light-chain genes [9]) in the germline of *Cyclothone*, the only genus found to have such joined genes for both chains in a search of more than 3,500 bony fish species.
 
@@ -25,7 +39,7 @@ In low-coverage reads from ten *Cyclothone* fish of several species, two DNA fra
 - **Method** Reads were matched to the joined exons with a custom program, and the four further fish (PRJNA801405) were matched to the six museum fish by mitochondrial 12S sequences (three match *C. acclinidens*; the fourth matches no museum fish exactly). The expectation that the same junction would occur in three species was exploratory. In other fishes, joined exons were sought as peptide motifs that run in frame from V into J. Matches were discarded if they were laboratory antibody sequences, resembled novel immune-type receptors, or came from lymphocyte clones. A species counted as a case if it had joined exons for both chains, each passing a criterion specified in advance.
 - **Outputs** Junction-spanning fragments per fish and species, the matching unjoined J segments and their signals in each relative, and presence of both joined chains in each bony fish species.
 
-### In pooled DNA reads from ten *Cyclothone* fish, every antibody V sequence recovered with probes matched one of the two joined genes.
+### Block `ev-probes`: In pooled DNA reads from ten *Cyclothone* fish, every antibody V sequence recovered with probes matched one of the two joined genes.
 
 To test whether an antibody repertoire remains alongside the joined genes, the *Cyclothone* reads were searched for additional V genes with k-mer probes derived from related fishes. These probes recovered 24 heavy-chain and 58 light-chain read pairs from one sample of the close relative *Gonostoma atlanticum*. From the ten *Cyclothone* fish, they recovered only 12 heavy-chain and 10 light-chain read pairs, despite five to eight times the sequencing depth (Fig. 2). Once duplicates were removed, 18 *Cyclothone* read pairs remained, all of which matched the two joined genes (Fig. 1c). A third V gene, if shared by these fish and recovered at the same rate, would have contributed about nine more distinct read pairs. Although these counts are pooled, seven of the ten fish individually had reads from exons of both joined genes (six had reads from both V exons). A few of these seven also had reads across the junctions, and the same junctions were not found in reads from 61 related species. Together, the counts suggest that, in most sampled *Cyclothone*, a single recognizable V gene remains for each chain.
 
@@ -40,7 +54,7 @@ Every antibody variable (V) read that probes recovered from pooled *Cyclothone* 
 - **Method** Read pairs that matched the k-mer probes were collected and assigned to V genes with a custom program, and were scanned for J-like motifs. The number of distinct reads from the joined genes gave the yield expected of an undetected V gene. The reads of related species were searched for the *Cyclothone* junctions, which were predicted in advance to be absent. All other analyses were exploratory.
 - **Outputs** V read pairs per gene in *Cyclothone* and per chain in *G. atlanticum*, and presence of the *Cyclothone* junctions in reads of the other species.
 
-### Pooled DNA reads from the same *Cyclothone* fish did not reveal any unjoined antibody segments, although they contained unjoined T-cell receptor V segments.
+### Block `ev-segments`: Pooled DNA reads from the same *Cyclothone* fish did not reveal any unjoined antibody segments, although they contained unjoined T-cell receptor V segments.
 
 A probe-free search of the raw *Cyclothone* reads did not find any heavy-chain J, heavy-chain D, or light-chain V segment flanked by the recombination signal needed for rearrangement (two motifs separated by a 12- or 23-nucleotide spacer). Nor did any read show a J segment of either antibody chain beside a signal with the longer spacer, although sequencing depth predicted about 23 such reads (Fig. 3). In the first search, however, a run of the relative *Gonostoma atlanticum* with one-fifth to one-eighth of the pooled depth also gave few unjoined segments (3 J, 0 D, and 3 V reads). A separate count of longer-spacer J segments in nine of the ten *Cyclothone* fish, restricted to near-perfect signals, likewise did not find any, whereas the yields of two relatives predicted 61–105 fragments (5–9 of them from the heavy chain). T-cell receptor segments also have recombination signals, and in a classification of V fragments with such signals, blind at first and repeated after its reference genes were relabeled, relatives yielded 127 fragments from T-cell receptors and 82 from antibodies. By contrast, *Cyclothone* yielded 86 fragments from T-cell receptors but none from antibodies, after reassignment of one read pair classified as antibody (Fig. 3). The pooled reads therefore suggest that these fish, despite retaining the recombinase genes *RAG1* and *RAG2*, have lost their rearranging antibody segments.
 
@@ -55,7 +69,7 @@ Pooled DNA from ten *Cyclothone* fish revealed unjoined segments from T-cell rec
 - **Method** Raw reads with unjoined J, D, or V segments were counted without probes from relatives, and J reads with 23-nucleotide-spacer signals were counted separately. The nine-fish count required signals to match at 15 or more of 16 positions and took its expectation from *Sigmops* and *G. atlanticum*. Custom programs scanned six-frame translations for conserved V-framework motifs and compared the matches with reference V domains. A further antibody V gene required either three reads (from two fish) that were over 15% divergent from both joined genes, or one read beside a complete signal. One rule for classifying V fragments was specified in advance, whereas a stricter rule and the reassignments were exploratory.
 - **Outputs** Reads with unjoined J, D, or V segments per taxon, and receptor class and signal presence per V-like sequence.
 
-### Coding sequences from three *Cyclothone* species suggest that the joined genes have been maintained by selection, whereas several other genes of the antibody response have decayed.
+### Block `ev-constraint`: Coding sequences from three *Cyclothone* species suggest that the joined genes have been maintained by selection, whereas several other genes of the antibody response have decayed.
 
 To test whether the joined genes are unused, like one germline-joined exon in channel catfish [11], they were compared with other *Cyclothone* genes for signs of decay. Several genes that normally support antibody responses had decayed (AID, BAFF, and CD79a) or were nearly absent from the reads (C1q, C1r, APRIL, BALM, and CD79b), although B-cell identity genes such as *PAX5* were unexpectedly retained. The decayed genes had 4.0 stop codons or frameshifts per 100 codons, mostly from one species, compared with 0.22–0.26 for two sets of retained genes. By contrast, the joined genes did not have any such lesion in 1,642 codons sequenced from three species, excluding the IgM heavy-chain membrane exon (Fig. 4a). This preservation would be rare under neutral drift, which produced stop codons in all but 8 of 5,000 simulations. The joined genes also had fewer nonsynonymous substitutions than drift predicts: between *C. pallida* and the other two species, their dN/dS was 0.44 (95% interval 0.29–0.69) before correction for transition bias (Fig. 4b). This uncorrected ratio places the joined genes at the fast-evolving end of 25 retained immune genes (pooled ratio 0.35) but is lower than in any drift simulation (mean ratio 0.89). Together, these results indicate purifying selection on the joined genes.
 
@@ -70,12 +84,14 @@ The antibody genes with joined variable (V), diversity (D), and joining (J) segm
 - **Method** Codon alignments were built from raw reads, and the codons checked for lesions were summed over the three species. A custom program computed Nei–Gojobori dN/dS (over 392 codons for the joined genes), with 2,000 bootstrap replicates. The transition-bias correction and drift simulations used a transition-to-transversion rate ratio of 2.2. Gene loss was assessed by comparing read counts in *Cyclothone* and *Sigmops*. RNA runs were searched for the joined genes, with expected yields in the larval runs scaled from herring. The dN/dS threshold, the expected loss of the whole B-cell system, and the 65-run search were specified in advance. The correction, per-exon rates, comparison genes, gene-loss counts, and a mismatch-tolerant search of the larval runs were exploratory.
 - **Outputs** The dN/dS and 95% interval of each exon class, stop codons or frameshifts per 100 codons in each gene class, and read counts for each immune gene in *Cyclothone* and *Sigmops*.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If most sampled Cyclothone fish inherit just one pair of already joined antibody genes…*
 
 1. **Does the single antibody recognize a conserved sugar or lipid, as innate immune proteins do?** The last antibody a vertebrate keeps could reveal which antibody function is hardest to lose. In mice, some germline-encoded antibodies recognize the sugar N-acetylglucosamine on viral glycoproteins [12], and a natural antibody to the lipid head group phosphorylcholine binds dying cells [13]. The *Cyclothone* antibody apparently cannot diversify but seems maintained by selection, so its target may be similarly widespread and unchanging. Identifying the target could show whether fish and mammals converged on the same specificity, for defense or for clearing damaged cells.
 2. **Have innate signals replaced the antigen receptor in controlling the B-cell genes that *Cyclothone* retains?** Antibody responses work by selecting useful B cells, but a single antibody leaves nothing to select. *Cyclothone* keeps B-cell identity genes despite apparently losing the antigen receptor’s signaling subunits (CD79) and the survival factor BAFF. Other signals can drive the B-cell lineage, since mouse B cells develop when a constantly signaling viral protein replaces the receptor [14], and normal trout B cells divide and secrete antibody in response to interleukin-6 [15]. The answer might reveal an antibody-secreting counterpart of natural killer cells, which lack antigen receptors.
+
+### Block `refs`
 
 1. Swann et al. 2020, Science. “The immunogenetics of sexual parasitism.” Comparing anglerfish species whose males fuse with females, the study found progressively reduced immune responses, including loss of supposedly essential vertebrate adaptive functions. [Link](https://doi.org/10.1126/science.aaz9445)
 2. Mirete-Bachiller et al. 2019, bioRxiv (published 2021, Molecular Immunology 132:102). “*Gouania willdenowi* is a teleost fish without immunoglobulin genes.” Genomic analysis suggested that the clingfish *Gouania willdenowi* lacks immunoglobulin genes and *CD79a*/*CD79b*, leaving it without B-cell receptors or antibodies. [Link](https://doi.org/10.1101/793695)
@@ -93,7 +109,7 @@ The antibody genes with joined variable (V), diversity (D), and joining (J) segm
 14. Casola et al. 2004, Nature Immunology. “B cell receptor signal strength determines B cell fate.” Mice carrying LMP2A, a constitutively active viral surrogate for the antigen receptor, in place of *Igh* developed B-1 or follicular and marginal zone B cells. [Link](https://doi.org/10.1038/ni1036)
 15. Abós et al. 2016, Scientific Reports. “Distinct Differentiation Programs Triggered by IL-6 and LPS in Teleost IgM+ B Cells in The Absence of Germinal Centers.” In trout, interleukin-6 induced naive spleen B cells to proliferate and increased their secretion of IgM. [Link](https://doi.org/10.1038/srep30004)
 
-### Museum Cyclothone DNA skims
+### Block `dat1`: Museum Cyclothone DNA skims
 
 Low-coverage genome reads of six *Cyclothone* fish of several species, from NOAA’s and the Smithsonian’s genome skimming of vouchered museum specimens (Hoban et al. 2022, PeerJ 10:e13790)
 
@@ -105,7 +121,7 @@ Low-coverage genome reads of six *Cyclothone* fish of several species, from NOAA
 - [SRR22396769](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22396769)
 - [SRR22396850](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22396850)
 
-### Second-laboratory Cyclothone runs
+### Block `dat2`: Second-laboratory Cyclothone runs
 
 Four *Cyclothone* DNA runs filed as fish metagenomes (Breusing et al. 2022, ISME Communications 2:117); species names here follow mitochondrial 12S, whereas the collectors name three fish *C. atraria* and one *C. signata*
 
@@ -115,7 +131,7 @@ Four *Cyclothone* DNA runs filed as fish metagenomes (Breusing et al. 2022, ISME
 - [SRR17816073](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17816073)
 - [SRR17816074](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17816074)
 
-### Stomiiform relative DNA runs
+### Block `dat3`: Stomiiform relative DNA runs
 
 *Sigmops elongatus* (filed as *Gonostoma elongatum*) and *Gonostoma atlanticum* control runs, three lanternfish (*Stenobrachius*, not stomiiform) gut runs (PRJNA801405), and two *Polyipnus* hatchetfish runs: a long-read run of *P. clarus* made by the Canadian BioGenome Project (PRJNA1257902) and a museum genome skim of *P. asteroides*
 
@@ -132,7 +148,7 @@ Four *Cyclothone* DNA runs filed as fish metagenomes (Breusing et al. 2022, ISME
 - [SRR34496096](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34496096)
 - [SRR37037833](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37037833)
 
-### Tara Oceans plankton runs
+### Block `dat4`: Tara Oceans plankton runs
 
 Plankton-net RNA runs holding bristlemouth larvae and one DNA run from station 68
 
@@ -140,7 +156,7 @@ Plankton-net RNA runs holding bristlemouth larvae and one DNA run from station 6
 - [ERR1711888](https://www.ebi.ac.uk/ena/browser/view/ERR1711888)
 - [ERR599259](https://www.ebi.ac.uk/ena/browser/view/ERR599259)
 
-### Atlantic herring RNA runs
+### Block `dat5`: Atlantic herring RNA runs
 
 Larval and adult kidney RNA of herring used as an expression control
 

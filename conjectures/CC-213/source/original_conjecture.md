@@ -1,20 +1,34 @@
-# CC-213: Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs
+# Original Conjecture CC-213 — Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs
 
-- Official URL: https://conjectures.claude.com/genome-gazing/213
-- Catalog version: 1 (2026-12-17T16:21:04Z)
-- Official content_sha256: 7e141534c418a95b3884f9f86009ea43b8169fa863fe4565234b4b3e5b52a667
+- **Official URL**: https://conjectures.claude.com/c/213
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:04Z
+- **Content SHA-256**: `7e141534c418a95b3884f9f86009ea43b8169fa863fe4565234b4b3e5b52a667`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-bond-chart.svg` | HTTP 200 | 32031 bytes | SHA-256 `25678f6e806095dc2fc088c2c850488f26ae78d968c18fae5b6cdafc14658590` | https://conjectures.claude.com/data/c/213/v1/files/25678f6e806095dc2fc088c2c850488f26ae78d968c18fae5b6cdafc14658590-32031/figures/ev-bond-chart.svg
+- `figures/ev-ends-chart.svg` | HTTP 200 | 19194 bytes | SHA-256 `4af9dd4f6756bd26e68e009b82c363847de262dedfaa4382b40b3324969c8300` | https://conjectures.claude.com/data/c/213/v1/files/4af9dd4f6756bd26e68e009b82c363847de262dedfaa4382b40b3324969c8300-19194/figures/ev-ends-chart.svg
+- `figure.svg` | HTTP 200 | 60464 bytes | SHA-256 `aa979cd54ef2ba8a4d217be9405240ec288eec4c2e8603e404930f6902c45155` | https://conjectures.claude.com/data/c/213/v1/files/aa979cd54ef2ba8a4d217be9405240ec288eec4c2e8603e404930f6902c45155-60464/figure.svg
+- `share.png` | HTTP 200 | 34616 bytes | SHA-256 `c7a9bd09131201d6e025cbc8f496749fcb0ca8b7ff2454b882c31f8645dc2c01` | https://conjectures.claude.com/data/c/213/v1/files/c7a9bd09131201d6e025cbc8f496749fcb0ca8b7ff2454b882c31f8645dc2c01-34616/share.png
+- `figures/ev-heads-chart.svg` | HTTP 200 | 31002 bytes | SHA-256 `e39a4571f6f3009e210d202d0f32066a986c7bb78fe0e40082e92ccd1c0c08d3` | https://conjectures.claude.com/data/c/213/v1/files/e39a4571f6f3009e210d202d0f32066a986c7bb78fe0e40082e92ccd1c0c08d3-31002/figures/ev-heads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Hammerhead ribozymes are small catalytic RNAs that normally cleave the RNA in which they lie. If the conjecture is correct, a hammerhead carried by a virus or one of its satellite RNAs in the alga *Euglena* would cleave an RNA of the host. The target, recognized by base pairing, would be the spliced leader, a short capped sequence that *Euglena* adds to the start of its mRNAs. An RNA genome would thus also serve as an enzyme that acts on its host.
 
+### Block `sum`
+
 Only artificial hammerheads were thought to cleave other RNAs in trans [1], but some natural ones can do so in heterologous cells [2][3]. Self-cleaved hammerhead transcripts of *Schistosoma mansoni* satellite repeats were also proposed to cleave other cellular RNAs in trans, and in vitro they cleaved RNA of the fluke’s synaptobrevin-like gene at a repeat-derived site in an intron [4]. Because cells can ligate ribozyme-cleaved RNAs [5], chimeric transcripts can be a sign of cleavage, as suggested for an intronic hammerhead of the *RECK* gene [6][7]. RNA-seq reads from a mine creek now reveal chimeric *Euglena* mRNAs in which the RNA of a virus replaces the 5′ part of the spliced leader. This virus and two satellite RNAs carry hammerheads complementary to the leader, all predicted to cleave it at the same phosphodiester bond (Fig. 1a). In one sequencing run, 2,589 reads placed the virus–leader junction at this bond (Fig. 1b), compared with 3 at a bond five nucleotides downstream. The junction recurred in Spain’s Río Tinto, and similar junctions with related viruses were found in other environments. A viral or satellite hammerhead may therefore cleave the leader at the predicted bond, producing the 3′ fragment to which viral RNA is joined (Fig. 1a).
+
+### Block `fig`
 
 ![A typical hammerhead ribozyme cuts its own RNA, whereas a viral or satellite hammerhead is proposed to pair with and cut the spliced leader of a Euglena mRNA at the bond where viral RNA is seen joined, and bars show that virus 1 favors its predicted bond, that virus 2 favors a bond five nucleotides downstream of that bond, and that one search found more leader-matching hammerheads than expected by chance.](figure.svg)
 
 Viral or satellite hammerhead ribozymes may cleave the spliced leader, a capped sequence that *Euglena* adds to its mRNAs. (a) Typical hammerheads cleave themselves (triangle), whereas these hammerheads would cleave the leader at a bond predicted from base pairing. This untested cleavage, followed by joining of the leader’s 3′ part to viral RNA at the same bond (dashed), could explain the chimeric mRNAs observed in RNA-seq (solid). (b) Bars count virus–leader junction reads for two hammerhead-carrying viruses, in one mine-creek RNA-seq run each. Virus 1 favors its predicted bond over a bond five nucleotides (5 nt) downstream (2,589 reads vs. 3), whereas virus 2 favors the downstream bond (638 vs. 31), which is at or next to its own predicted bond. (c) One search of 19,532 RNA datasets found 206 leader-complementary hammerheads, many of them related, compared with about 38 (at most 68) expected by chance from shuffles corrected for the cleavage triplet (uncorrected shuffled leaders gave 26). However, a separate, blind census of hammerheads gave results mostly near chance.
 
-### RNA-seq reads from a mine creek and Río Tinto show a viral RNA joined to the *Euglena* spliced leader at the bond predicted for hammerhead cleavage.
+### Block `ev-bond`: RNA-seq reads from a mine creek and Río Tinto show a viral RNA joined to the *Euglena* spliced leader at the bond predicted for hammerhead cleavage.
 
 Total RNA-seq of Carnoulès mine-creek sediment yielded two hammerhead-containing viral genomes, termed viruses 1 and 2. The reads also revealed chimeras in which viral RNA replaced the 5′ part of the leader on *Euglena* mRNAs. If the virus 1 hammerhead cleaved the leader, the remaining 3′ fragment should begin at the bond predicted from base pairing between the leader and the ribozyme’s two arms (Fig. 2a). In one sequencing run, 2,589 reads indeed joined virus 1 to the leader at this bond (Fig. 2b), compared with 3 at a bond five nucleotides downstream. This preference recurred in two replicate creek runs and three poly(A)-selected runs from Río Tinto. Virus 2, by contrast, favored the downstream bond (638 reads compared with 31 in one run; Fig. 2b). In the virus 1 chimeras, the viral RNA also appeared to have been cleaved, because it nearly always ended at a single GUC triplet, a typical hammerhead target. Junctions were common at this site, with about 6 per 100 reads of uncleaved RNA in one run. At other GUC sites, junctions were almost absent (5 junctions in 93.8 million reads). These sites are an imperfect control: virus and leader share the GUC before the junction, and only the cleavage site also shares an upstream CUGA with the leader. However, no contig showed a template switch within this CUGA. The specificity of junctions for the cleavage site argues against template switching by reverse transcriptase as the source of the virus 1 chimeras, although 2–3% of virus 1–leader junctions in the creek, and 4–9% in Río Tinto, lay at other positions of the virus. No DNA copy of the junction was found in public contig indexes or in 25 DNA runs from other sites (none was available from the creek).
 
@@ -29,7 +43,7 @@ RNA-seq reads show virus 1 RNA joined to the *Euglena* spliced leader at the bon
 - **Method** A custom program counted the raw reads that matched each junction exactly. For virus 1, the predicted bond was compared with the downstream bond in run ERR3224616 (2,589 versus 3 counting read 2 only; 4,340 versus 7 counting read pairs), and the viral cleavage site was compared separately with 310 other GUC sites that lack a hammerhead. A 27-nucleotide query identified public runs with the junction. The 25 best-covered joined mRNAs were all matched to *E. mutabilis* culture RNA. Chimeras with non-viral RNA were counted once per molecule, at the predicted bond and four neighboring bonds. Expected junction counts were derived from reads of uncleaved RNA, and only counts of host partner RNAs were tested statistically (Fisher’s exact test).
 - **Outputs** Read counts of joined and uncleaved RNA for each virus, bond, and run.
 
-### Sequence comparisons predict that both viral and satellite hammerheads pair with the leader, and RNA-seq from other environments shows similar junctions in a related virus family.
+### Block `ev-arms`: Sequence comparisons predict that both viral and satellite hammerheads pair with the leader, and RNA-seq from other environments shows similar junctions in a related virus family.
 
 When hammerhead sequences from the creek were compared with the spliced leader, the two arms of the virus 1 hammerhead were complementary to 11 and 6 nucleotides flanking the predicted bond. The hammerheads of two satellite RNAs fit this bond just as well. Such satellite hammerheads were 15–31 times as abundant as that of virus 1 in the creek and Río Tinto, so the leader could be cleaved by a satellite. Satellite-like RNAs were also joined to the leader at this bond, less often than virus 1 in the creek but six times as often in Río Tinto. More broadly, 19,532 RNA datasets yielded 206 distinct hammerheads complementary to the leader, compared with about 38 expected by chance (Fig. 1c). In a related family of tombus-like viruses, the hammerhead is complementary not only to the leader but also to a site upstream of the coat protein gene. One member was joined at this site to the leader’s 3′ fragment in three libraries from triplicate samples of one microbial mat (34–79 molecules each, compared with 0–1 at a neighboring bond), as were two other members in sediments. Such junctions were also found for six more tombus-like viruses and a satellite, in data from at least four further laboratories.
 
@@ -40,7 +54,7 @@ When hammerhead sequences from the creek were compared with the spliced leader, 
 - **Method** Consecutive base pairs between each arm and the leader were counted outward from the catalytic core. In the 19,532 datasets, a hammerhead counted as complementary if it had a strong stem II and a pairing score of 34 or more. Hammerheads were merged if they shared 6 arm I, 12 core, and 10 arm III nucleotides. Shuffled leaders, with a correction for their lack of a GUC site, gave the number expected by chance (about 38, and at most 68). In the mat libraries, a junction needed at least nine viral nucleotides upstream, and read pairs with distinct mate starts counted as separate molecules. Junction counts were compared without statistical tests. Allowing a bulged nucleotide in the virus 2 pairing was exploratory.
 - **Outputs** Pairing scores of each hammerhead with real and shuffled leaders, the nucleotide before the bond at each viral site, and joined molecules per bond and library.
 
-### Creek RNA-seq reads show that joining favors cleaved ends, as expected for ligation, and rarely links virus 1 or satellites to bacterial or chloroplast RNA.
+### Block `ev-ends`: Creek RNA-seq reads show that joining favors cleaved ends, as expected for ligation, and rarely links virus 1 or satellites to bacterial or chloroplast RNA.
 
 In the creek reads, five viral and satellite RNAs were also joined to one another, so cleaved ends could be compared with natural, uncleaved ones. Hammerhead-cleaved ends carry 2′,3′-cyclic phosphate and 5′-hydroxyl groups, which the RtcB ligase of bacteria can join [8], and two host mRNAs in the creek encode RtcB. As expected for such a ligase, cleaved 3′ ends formed about 630 junctions with cleaved 5′ ends. With natural 5′ ends, they did not form any, although indiscriminate joining predicted about 460 (Fig. 3a). In a separate count, 1,571 of 1,598 other junctions at cleaved ends were exact. Such frequent, precise joining argues against template switching by the viral replicase. The junctions could still have formed after cell lysis or during library preparation, but they would then involve the sediment’s bacterial and chloroplast RNAs in proportion to their abundance. Library artifacts, measured as chimeras at internal positions of uncleaved RNAs, roughly met this expectation. By contrast, cleaved 3′ ends of virus 1 and the satellites formed only 8 junctions with bacterial RNA (80 expected) and did not form any with chloroplast RNA (58 expected; Fig. 3b); their cleaved 5′ ends formed 15 (60 expected) and 3 (45 expected), respectively. Unlike the artifacts, junctions at these ends therefore did not draw their partners at random from the sample.
 
@@ -55,7 +69,7 @@ Junction counts from creek RNA-seq show that joining favors hammerhead-cleaved e
 - **Method** The types of end at each junction were recorded in 20 million read pairs, and a custom program counted extra nucleotides in 132 million pairs (ERR3224616, ERR3224617). Expected partner counts were calculated from RNA abundance by mass (length multiplied by read depth), both for cleaved ends and for internal positions of uncleaved RNAs. Which viral and satellite RNAs share cells was inferred from how often the end of one was joined to a broken molecule of another, and the control for ligation in cells was post hoc. Observed and expected counts were compared without statistical tests.
 - **Outputs** Observed and expected junctions for each end type and partner RNA, and extra nucleotides per junction.
 
-### Creek RNA-seq reads also show short leader-matching pieces on a viral mRNA but do not support transfer of the leader’s capped 5′ fragment.
+### Block `ev-heads`: Creek RNA-seq reads also show short leader-matching pieces on a viral mRNA but do not support transfer of the leader’s capped 5′ fragment.
 
 The creek reads were also searched for the spliced leader’s capped 5′ fragment, whose transfer to a viral mRNA would resemble cap snatching by influenza polymerase [9]. Short pieces matching this fragment were found joined to the start of the virus 2 coat protein mRNA (6–7% of the reads at this start, in three runs from one sediment). Cleavage at the leader bond that virus 2 favors would split a tract of eight uridines after the third uridine, and most pieces indeed ended in three uridines. Stretches of six to eight uridines were not found, arguing against template switching into an uncleaved leader. Nor was an AG splice acceptor or a complete leader found at the mRNA start, which argues against ordinary trans-splicing, a proposed source [10] of dinoflagellate leaders on viral RNA [11][12]. However, the pieces may not derive from whole, capped fragments, because they were 2–4 nucleotides shorter at the 5′ end than reads of host leaders, which were themselves rarely complete (Fig. 4a). Moreover, ligation could have followed lysis, because RNAs inferred to occupy other cells were joined to the coat mRNA about as often as chance predicts (38% of its junctions with viral and satellite RNAs in one run and 47–49% in two others, against a predicted 39–43%; Fig. 4b). For both reasons, the reads do not support cap snatching.
 
@@ -70,12 +84,14 @@ Pieces matching the *Euglena* spliced leader on virus 2 coat mRNA do not support
 - **Method** The coat protein mRNA was taken to start at the inferred cleavage site of virus 2 (position 3,951, 23 nucleotides before the start codon). A custom program counted reads whose sequence upstream of this site exactly matched either the leader or the virus. Start positions of the leader pieces were compared with those of leaders on host mRNAs, and pieces of 15–20 nucleotides counted as whole 5′ fragments. Complete leaders were sought in 60 million read pairs. Pieces were also sought on virus 1, the virus 2 relative and a circular RNA whose hammerhead can pair with the leader.
 - **Outputs** Reads with leader or viral sequence upstream of the site in each run, the length and start position of each piece, and the number of uridines at each junction.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If hammerhead ribozymes of Euglena viruses or their satellites cleave the host’s spliced leader…*
 
 1. **Does one hammerhead both shut off host translation and switch on viral coat protein production?** Viruses commonly silence host genes with proteins, but when mRNAs share a leader, one ribozyme might suffice. Vaccinia virus’s cap-removing enzymes favor translation of its later mRNAs [13], and some plant viruses use 3′ RNA structures instead of caps [14]. In one tombus-like family, hammerheads match both the *Euglena* leader and a site before the coat gene, so they might uncap host mRNAs while releasing a cap-independent coat mRNA. An answer could show whether RNA catalysis couples host shutoff to virus assembly.
 2. **Do other viruses and viroid-like RNAs carry leader-cutting ribozymes that reveal their hosts?** Many viruses are known only as sequences, and a ribozyme’s target could reveal which organisms they infect. Matches to CRISPR spacers already suggest prokaryotic hosts for some viroid-like RNAs [15], and spliced leaders could offer a similar clue in eukaryotes. Leaders from 148 eukaryotic species appeared phylum-specific [16], so a ribozyme with a conserved match to the leader shared by diverse dinoflagellates [17] would suggest a dinoflagellate or closely related host. An answer might show whether ribozymes have repeatedly exploited leaders as a weak point.
+
+### Block `refs`
 
 1. De la Peña et al. 2017, Molecules. “The Hammerhead Ribozyme: A Long History for a Short RNA.” This review of hammerhead ribozyme history stated that natural hammerheads act exclusively in cis, self-cleaving their own RNA, whereas trans-acting forms were artificial constructs. [Link](https://doi.org/10.3390/molecules22010078)
 2. Zhang & Zhang 2026, Frontiers in Microbiology. “Systematic discovery of novel ribozymes with gene silencing properties from global deep-sea RNA viromes.” Natural deep-sea viral hammerheads cleaved HIV-1 *pol* and HSV-1 *ICP4* mRNAs in human cells, and the authors speculated they might modulate host defense transcripts. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13481778/)
@@ -95,7 +111,7 @@ Pieces matching the *Euglena* spliced leader on virus 2 coat mRNA do not support
 16. Bitar et al. 2013, Frontiers in Genetics. “The spliced leader trans-splicing mechanism in different organisms: molecular details and possible biological roles.” Spliced leaders from 148 species in seven phyla were highly conserved within a phylum but seemed to share little similarity between phyla. [Link](https://doi.org/10.3389/fgene.2013.00199)
 17. Zhang et al. 2007, Proceedings of the National Academy of Sciences. “Spliced leader RNA trans-splicing in dinoflagellates.” Nuclear-encoded mRNAs of 15 species representing all major dinoflagellate orders received a conserved 22-nucleotide spliced leader. [Link](https://doi.org/10.1073/pnas.0700258104)
 
-### Carnoulès creek RNA-seq
+### Block `dat1`: Carnoulès creek RNA-seq
 
 Stranded total RNA reads from Carnoulès mine-creek sediment, three runs
 
@@ -104,7 +120,7 @@ Stranded total RNA reads from Carnoulès mine-creek sediment, three runs
 - [ERR3224616](https://www.ebi.ac.uk/ena/browser/view/ERR3224616)
 - [ERR3224617](https://www.ebi.ac.uk/ena/browser/view/ERR3224617)
 
-### Río Tinto RNA-seq
+### Block `dat2`: Río Tinto RNA-seq
 
 Poly(A) RNA reads from Río Tinto, Spain, a second lab
 
@@ -113,13 +129,13 @@ Poly(A) RNA reads from Río Tinto, Spain, a second lab
 - [SRR1981072](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1981072)
 - [SRR2000255](https://www.ncbi.nlm.nih.gov/sra/?term=SRR2000255)
 
-### Third-lab sample
+### Block `dat3`: Third-lab sample
 
 RNA reads from a third lab’s sample
 
 - [PRJNA540505](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA540505)
 
-### *E. mutabilis* culture RNA
+### Block `dat4`: *E. mutabilis* culture RNA
 
 RNA reads from cultured *Euglena mutabilis*
 
@@ -130,7 +146,7 @@ RNA reads from cultured *Euglena mutabilis*
 - [ERR351289](https://www.ebi.ac.uk/ena/browser/view/ERR351289)
 - [ERR351290](https://www.ebi.ac.uk/ena/browser/view/ERR351290)
 
-### Microbial mat RNA-seq
+### Block `dat5`: Microbial mat RNA-seq
 
 Three microbial-mat RNA libraries containing a related virus family
 
@@ -139,7 +155,7 @@ Three microbial-mat RNA libraries containing a related virus family
 - [SRR7428108](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7428108)
 - [SRR7428109](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7428109)
 
-### Sediment RNA-seq
+### Block `dat6`: Sediment RNA-seq
 
 Sediment metatranscriptome runs containing related tombus-like viruses
 
@@ -150,6 +166,6 @@ Sediment metatranscriptome runs containing related tombus-like viruses
 - [SRR22269858](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22269858)
 - [SRR14039584](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14039584)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

@@ -1,20 +1,35 @@
-# CC-264: Phages may encode solitary restriction enzymes that target sites missing from their own genomes
+# Original Conjecture CC-264 — Phages may encode solitary restriction enzymes that target sites missing from their own genomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/264
-- Catalog version: 2 (2026-12-17T16:21:37Z)
-- Official content_sha256: 1348b9b8dc9dee7f9bebfb833669509c7c6a6b1e4f20c79599ee4e393c8d895e
+- **Official URL**: https://conjectures.claude.com/c/264
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:37Z
+- **Content SHA-256**: `1348b9b8dc9dee7f9bebfb833669509c7c6a6b1e4f20c79599ee4e393c8d895e`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-swaps-chart.svg` | HTTP 200 | 23258 bytes | SHA-256 `64c746c2a5fd3f40f896ace689f900c483c867c45ce05d762babd22b199f1e4d` | https://conjectures.claude.com/data/c/264/v2/files/64c746c2a5fd3f40f896ace689f900c483c867c45ce05d762babd22b199f1e4d-23258/figures/ev-swaps-chart.svg
+- `figures/ev-purge-chart.svg` | HTTP 200 | 18160 bytes | SHA-256 `76854b3ce1fa79f14c3ce8e8d0dcc2bca0eac330ca809ba69f6c469cc7969d9f` | https://conjectures.claude.com/data/c/264/v2/files/76854b3ce1fa79f14c3ce8e8d0dcc2bca0eac330ca809ba69f6c469cc7969d9f-18160/figures/ev-purge-chart.svg
+- `share.png` | HTTP 200 | 52262 bytes | SHA-256 `9696aebd9cc89e87567825bfc58fc36619c46f14f01daa6bb0ee18c92dcf01b8` | https://conjectures.claude.com/data/c/264/v2/files/9696aebd9cc89e87567825bfc58fc36619c46f14f01daa6bb0ee18c92dcf01b8-52262/share.png
+- `figures/ev-hosts-chart.svg` | HTTP 200 | 31989 bytes | SHA-256 `b20a399e3642e04a2f4cb696b9279b1fd4df8a96c65c6ca994cff2c9b6acb706` | https://conjectures.claude.com/data/c/264/v2/files/b20a399e3642e04a2f4cb696b9279b1fd4df8a96c65c6ca994cff2c9b6acb706-31989/figures/ev-hosts-chart.svg
+- `figures/ev-carriers-chart.svg` | HTTP 200 | 17720 bytes | SHA-256 `bbd4652b8d01667b2c80f87a6cdf541d805b919c9f166ef20de46a20c79764f7` | https://conjectures.claude.com/data/c/264/v2/files/bbd4652b8d01667b2c80f87a6cdf541d805b919c9f166ef20de46a20c79764f7-17720/figures/ev-carriers-chart.svg
+- `figure.svg` | HTTP 200 | 67704 bytes | SHA-256 `de82729173d193fb2f760eed557e69bbb949e8060048ecc20a8345160f4816e5` | https://conjectures.claude.com/data/c/264/v2/files/de82729173d193fb2f760eed557e69bbb949e8060048ecc20a8345160f4816e5-67704/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria use restriction enzymes to cut foreign DNA at short recognition sites and usually protect their own sites by methylation. Phages that lack such a site are generally thought to be evading a host enzyme. If the conjecture is correct, the missing site in some phages would be the target of a restriction enzyme that the phage itself encodes. Such an enzyme could cut host and rival DNA while sparing the phage. The absence of a sequence, rather than its methylation, would then mark DNA as self.
 
+### Block `sum`
+
 Some viruses pair a restriction enzyme with a protective methyltransferase [1], but solitary restriction enzymes, which lack this partner, have rarely been found in phages [2]. Such an enzyme could be lethal [2] unless the genome lacks its site, as reported for one bacterium [3] (Fig. 1a). Two haloarchaeal viruses likewise lack the sites of their own restriction enzymes, which were proposed to degrade host or rival DNA, although at least one of these viruses also encodes the matching methyltransferase [4]. Phage sequences, mostly metagenomic contigs, now link five of seven tested families of solitary nucleases to the near-total loss of one short DNA site each. Across these five families, 969 of 1,129 phage lineages carrying the nuclease had at most a tenth of the expected copies of the site (Fig. 1b). When related phages carried different nucleases at the same locus, the missing site tended to change with the nuclease. Like many restriction enzymes, the nucleases have a PD-(D/E)xK fold, and in bacteria, one of the nucleases usually occurred with a predicted methyltransferase for its site. These nucleases may therefore be restriction enzymes that spare the phage’s own DNA because their cleavage site is missing rather than methylated (Fig. 1a).
+
+### Block `fig`
 
 ![A bacterium methylates its own CCGG sites and cuts foreign DNA, whereas a phage with a nuclease gene but no methyltransferase nearly lacks the site and may cut host or rival DNA, above bars showing that most nuclease carriers lack the site and that the missing site tends to follow the nuclease.](figure.svg)
 
 Some phages may encode restriction enzymes that cut sites nearly absent from their own genomes. (a) Bacteria typically cut foreign DNA and protect their own sites, such as CCGG, by methylation (Me). Phages with a solitary nuclease, which has no partner methyltransferase, may instead be spared because they lack the nuclease’s site, having at most one-tenth of the expected copies. Host or rival DNA may be cut. Dashed lines mark proposed steps. (b) Across five of seven tested nuclease families, 969 of 1,129 phage lineages encoding the nuclease (carriers) lack its putative site. By comparison, 27 of 56 noncarrier sisters of CCGG-lacking carriers also lack CCGG, and 3–30% (low–high range) of random phage contigs in the same data (control) have no copy of these families’ sites. (c) Among 176 pairs of related phages with different nucleases at one locus, phages lack their own nuclease’s site in 86% of pairs and that of their relative’s nuclease (control) in 34%. The difference narrows in closely related pairs (83% vs. 55%, not plotted).
 
-### Phage sequences, mostly metagenomic contigs, link each of five solitary nuclease families to the near-total loss of one short DNA site.
+### Block `ev-carriers`: Phage sequences, mostly metagenomic contigs, link each of five solitary nuclease families to the near-total loss of one short DNA site.
 
 A census of phage sequences linked seven families of solitary PD-(D/E)xK nucleases to one missing site each, and for five of them the link recurred in lineages held out from this census (Fig. 2). The sites of these five families were CATG, CCGG, CCWGG (W is A or T), and, for two families, GATC. Of 1,129 held-out lineages with these nucleases (carriers), 969 lacked the corresponding site, meaning that they had at most a tenth of the expected copies. In each family, this site ranked first for loss among 184 candidate sites. All 43 stretches tested beyond the counted window around the gene lacked the site too. Random phage contigs had no copy of these sites in 3–30% of cases in the same data (Figs. 1b, 2) and lacked them in 3–10% in a separate count. In GenBank phage genomes, mostly whole and cultured, all 40 carrier groups lacked their family’s site (three belonged to a second CCWGG family), compared with 1–16% of noncarrier groups. Carriers were then paired with their nearest noncarrier relatives, which lacked the site less often. As this difference alone would predict, loss was far more often confined to the carrier (450 of 892 pairs) than to the relative (17 pairs). Among unselected pairs of related phages, the lead nuclease family for each of four sites was the gene most tied to that site’s loss, ranking above 102 to 193 other gene families. Although host restriction [4][5] or DNA repair [6] could also deplete sites, the link persisted for three families in phages of six host genera that rarely encode a known enzyme for the site. Among these phages, the site was missing from all 12 groups carrying one of the three nucleases, compared with 46 of 975 noncarrier groups. In this comparison, four genera gave one carrier group each, five groups were the *Pelagibacter* phages below, and in three *Pseudomonas* species 31 of 72 noncarrier groups also lacked CCWGG. Most carriers thus show the site loss that would let them tolerate a solitary restriction enzyme.
 
@@ -29,7 +44,7 @@ In five of seven nuclease families, most phage lineages encoding a solitary nucl
 - **Method** For each of the seven families, observed and expected site counts were compared in held-out lineages below 70% identity. Nearest noncarrier relatives, mostly less than 70% identical to the carrier, were identified from one shared gene. Hosts in the six genera were those recorded for cultured phages or for the isolate genomes that held the sequence, and known types of enzyme for the site occurred in under 10% of these genera’s genomes. The inconclusive host test predicted hosts from CRISPR spacers. Noncarrier sister phages were those with an empty nuclease locus. The held-out, nearest-relative, and sister tests were preset, unlike the exploratory census.
 - **Outputs** For each family, the analysis gave the percentage of carriers lacking the site and the rank of that site. Pairs were counted by which member lacked the site.
 
-### Genome comparisons show that when related phages carry different nucleases at the same locus, the missing site tends to change with the nuclease.
+### Block `ev-swaps`: Genome comparisons show that when related phages carry different nucleases at the same locus, the missing site tends to change with the nuclease.
 
 Site loss was compared within 176 pairs of related phages whose nucleases are linked to different sites. If the loss were simply inherited, both phages in a pair would lack the same site. However, phages lacked the site of their own nuclease in 86% of pairs, compared with 34% for the site of their relative’s nuclease (Figs. 1c, 3a). Within the CCWGG family (W is A or T), site loss also varied with a single amino acid in the nuclease’s active site: the substitution K54R was associated with the additional loss of CCSGG (S is C or G). All 14 held-out phages with this substitution, four of them from new lineages, lacked CCSGG, compared with 8 of 100 phages without it (Fig. 3b). The missing DNA site thus appears to vary with the nuclease family and, in one family, with the sequence of the enzyme’s active site.
 
@@ -44,7 +59,7 @@ The DNA site missing from a phage genome tends to change with the encoded nuclea
 - **Method** Related phages were paired if they carried different nucleases at the same locus or, in the further test, at any locus. Each phage was scored for loss of both nucleases’ sites, and pairs with at least 80% identity were counted as close. Phages with and without K54R were scored for loss of CCSGG. For the control nucleases, the preset expectation was CCWGG loss in at most 60% of lineages.
 - **Outputs** The analysis gave the percentage of pairs lacking each nuclease’s site, for all pairs and for close pairs, and the numbers of phages with and without K54R that lacked CCSGG.
 
-### Sequence variants indicate that new copies of CCGG continue to be purged from phages with the CCGG-family gene, and from relatives that lack both gene and site.
+### Block `ev-purge`: Sequence variants indicate that new copies of CCGG continue to be purged from phages with the CCGG-family gene, and from relatives that lack both gene and site.
 
 To test whether selection still acts against CCGG, phage sequences were searched for new synonymous or noncoding mutations that create the site. These mutations should accumulate normally if the loss of CCGG is merely a trace of past restriction, as proposed for prokaryotes [6]. However, only 4 such mutations were found near the CCGG-family nuclease gene, where 118 were expected (Fig. 4). Relatives without the gene (noncarriers) showed a similar deficit if they lacked CCGG (2 mutations, compared with 45 expected), but not if they retained it (93 mutations, compared with 92 expected; Fig. 4). The nuclease genes are themselves under purifying selection (dN/dS 0.08–0.106), and about 95% of the proteins retain their catalytic residues. If an intact nuclease helps to keep CCGG rare, the site should be free to return once the gene is disrupted. Consistent with this prediction, CCGG was missing from the DNA beside 265 of 285 intact solitary genes, compared with only 6 of 17 disrupted genes. Together, these results suggest that selection both conserves the nucleases and keeps CCGG rare.
 
@@ -59,7 +74,7 @@ New copies of CCGG appear to be purged from phages that lack the site. Solid bar
 - **Method** Observed and expected numbers of CCGG-creating mutations were compared separately near the nuclease gene, in noncarriers that lack CCGG, and in noncarriers that retain it. The dN/dS ratio was calculated for each pair of nuclease genes. Site loss was compared between the DNA beside intact solitary genes and the DNA beside disrupted genes, in a test that was preset for CCGG. The frequency of CCWGG in residual host DNA was compared between stocks of carriers and noncarriers.
 - **Outputs** The analysis gave observed and expected mutation counts for each group of phages, dN/dS for each set of gene pairs, and the frequency of site loss beside intact and disrupted genes of each family.
 
-### Genome sequences are consistent with two ways to carry the nucleases safely: GATC loss in cultured *Pelagibacter* phages and a predicted CCGG methyltransferase in bacteria.
+### Block `ev-hosts`: Genome sequences are consistent with two ways to carry the nucleases safely: GATC loss in cultured *Pelagibacter* phages and a predicted CCGG methyltransferase in bacteria.
 
 Genomes of cultured phages with and without a GATC-family gene were compared within one host genus, the marine bacterium *Pelagibacter* (SAR11). All 31 phages with the gene (carriers) lacked GATC, compared with 1 of 36 phages without it (noncarriers; Fig. 5a). These carriers avoid a site that host chromosomes retain, whereas the phages in an earlier survey avoided restriction sites less than their hosts did [7]. Some of the nucleases also occur in prokaryotes, where methylation could protect the site instead. Of 13 bacteria found with the CCGG-family gene, 11 encoded a predicted CCGG methyltransferase (six of the eight groups that their nucleases form at 50% identity), compared with 0.5 expected from their relatives (Fig. 5b). Similarly, some lineages that retain GATC encoded a methyltransferase next to a GATC-family gene, so the nucleases are not always solitary. Although protection by methylation is less certain for GATC than for CCGG, both the missing sites and the methyltransferases fit a role for the nucleases as restriction enzymes.
 
@@ -74,12 +89,14 @@ Site loss and methylation may protect genomes from their own nucleases, whose fa
 - **Method** Cultured carriers and noncarriers were scored for loss of the site. Prokaryotic genes were predicted with pyrodigal, and their domains were assigned with Pfam-A 38.2 at gathering thresholds. Co-occurrence of the CCGG-family gene with the predicted CCGG methyltransferase (broad N4/N6 family PF01555) was compared with that expected from related genomes. Methyltransferases were also sought beside GATC-family genes in lineages that retain GATC, and in prokaryotic genera (GTDB release 232) that retain GATC or CCWGG near a related nuclease gene.
 - **Outputs** The analysis gave the proportions of cultured carriers and noncarriers lacking GATC, and the presence or absence of a methyltransferase in each bacterial genome and beside each GATC-family gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some phages encode solitary restriction enzymes that cut sites nearly absent from their genomes…*
 
 1. **Do orphan methyltransferases such as Dam and Dcm shield bacterial chromosomes from phage restriction enzymes?** When the phage brings the restriction enzyme, DNA methylation alone could become a bacterial defense. Restriction enzymes of the algal virus PBCV-1 may help degrade host DNA [8], and methylation that blocks such cuts might buy time for other defenses. In *Escherichia coli*, Dam and Dcm lack restriction partners yet methylate GATC and CCWGG [9], sites linked to three of the five phage nuclease families. An answer could show whether phage attack, alongside gene regulation and defense against plasmid-borne restriction enzymes, keeps such orphan methyltransferases widespread in prokaryotes [10].
 2. **Do solitary restriction enzymes divide phages into separate gene pools, each defined by a missing site?** Because phages trade genes so readily, what keeps their lineages distinct is a puzzle. Tailed phages of marine *Vibrio* commonly recombine [11], but a hybrid inheriting a solitary enzyme from one parent and target sites from the other could cut its own unmethylated genome. This incompatibility may isolate relatives with different missing sites, much as mutual CRISPR targeting appears to promote speciation [12] among viruses of Sulfolobales archaea. An answer might reveal species boundaries drawn by the absence of one short sequence.
+
+### Block `refs`
 
 1. Jeudy et al. 2020, Nature Communications. “The DNA methylation landscape of giant viruses.” A marseillevirus restriction-modification system spared host DNA and was proposed to exclude competing viruses. [Link](https://doi.org/10.1038/s41467-020-16414-2)
 2. Oliveira et al. 2014, Nucleic Acids Research. “The interplay of restriction-modification systems with mobile genetic elements and their prokaryotic hosts.” Surveying 831 phage genomes, the study found only 12 solitary restriction endonucleases versus 143 solitary methyltransferases, noting solitary endonucleases may be lethal when genomic restriction sites remain. [Link](https://doi.org/10.1093/nar/gku734)
@@ -94,17 +111,17 @@ Site loss and methylation may protect genomes from their own nucleases, whose fa
 11. Kauffman et al. 2022, Nature Communications. “Resolving the structure of phage–bacteria interactions in the context of natural diversity.” Among tailed phages of marine *Vibrio*, recombination was common although overlap in the hosts killed was generally rare, suggesting exchange during cryptic coinfections. [Link](https://doi.org/10.1038/s41467-021-27583-z)
 12. Medvedeva et al. 2019, Nature Communications. “Virus-borne mini-CRISPR arrays are involved in interviral conflicts.” Closely related viruses of Sulfolobales archaea carried CRISPR spacers against each other, a form of superinfection exclusion that appeared to promote virus speciation. [Link](https://doi.org/10.1038/s41467-019-13205-2)
 
-### GTDB genomes
+### Block `dat1`: GTDB genomes
 
 One genome per species for 18,312 bacterial and archaeal species, GTDB releases 226 and 220, from NCBI GenBank and RefSeq
 
-### Pfam-A 38.2
+### Block `dat2`: Pfam-A 38.2
 
 Protein family profiles, including the CCWGG nuclease family and a broad N4/N6 methyltransferase family
 
 - [PF24579](https://www.ebi.ac.uk/interpro/entry/pfam/PF24579/)
 - [PF01555](https://www.ebi.ac.uk/interpro/entry/pfam/PF01555/)
 
-### Pelagibacter phage isolates
+### Block `dat3`: Pelagibacter phage isolates
 
 Cultured *Pelagibacter* phage genomes carrying the GATC-family nuclease gene

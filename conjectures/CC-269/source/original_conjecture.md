@@ -1,20 +1,34 @@
-# CC-269: A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase
+# Original Conjecture CC-269 — A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase
 
-- Official URL: https://conjectures.claude.com/genome-gazing/269
-- Catalog version: 3 (2026-12-17T16:21:39Z)
-- Official content_sha256: 1018a30df34140867e5660c114b12842cf028c2497be37bb0da936d55b094e00
+- **Official URL**: https://conjectures.claude.com/c/269
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:39Z
+- **Content SHA-256**: `1018a30df34140867e5660c114b12842cf028c2497be37bb0da936d55b094e00`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 43589 bytes | SHA-256 `18e09c801e60e7a27feda1ae3a3089f00c3e035665e77a1e4747a4566b62a728` | https://conjectures.claude.com/data/c/269/v3/files/18e09c801e60e7a27feda1ae3a3089f00c3e035665e77a1e4747a4566b62a728-43589/figure.svg
+- `figures/ev-residence-chart.svg` | HTTP 200 | 20683 bytes | SHA-256 `2c0700901542882f840c0370531819d11e6365091437ba589bf6f5bf42142112` | https://conjectures.claude.com/data/c/269/v3/files/2c0700901542882f840c0370531819d11e6365091437ba589bf6f5bf42142112-20683/figures/ev-residence-chart.svg
+- `share.png` | HTTP 200 | 45458 bytes | SHA-256 `3d06d1c8433f3a2c6bfcd7292697715253df36af2bd56fd4da07ca1d241efa4b` | https://conjectures.claude.com/data/c/269/v3/files/3d06d1c8433f3a2c6bfcd7292697715253df36af2bd56fd4da07ca1d241efa4b-45458/share.png
+- `figures/ev-conservation-chart.svg` | HTTP 200 | 35085 bytes | SHA-256 `4d19cd309ec9f7928dba82d5684599f48d4f596c12341ab1932d73554c7aaf53` | https://conjectures.claude.com/data/c/269/v3/files/4d19cd309ec9f7928dba82d5684599f48d4f596c12341ab1932d73554c7aaf53-35085/figures/ev-conservation-chart.svg
+- `figures/ev-pairing-chart.svg` | HTTP 200 | 18090 bytes | SHA-256 `acd2ecc633bc59c76bcbce8f8ae78ec73b00518cc5bfbdb658e83fe16598dccc` | https://conjectures.claude.com/data/c/269/v3/files/acd2ecc633bc59c76bcbce8f8ae78ec73b00518cc5bfbdb658e83fe16598dccc-18090/figures/ev-pairing-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria transcribe their genes with a multisubunit RNA polymerase, whose catalytic core is formed by two large subunits, β and β′. Alongside this ordinary polymerase, some species encode a much smaller version of the core as a single protein. If the conjecture is correct, this protein would be a miniature polymerase that, instead of transcribing genes, makes short RNAs or builds RNA largely without a template. Either role would add to the known uses of the polymerase core beyond transcribing genes, such as RNA silencing.
 
+### Block `sum`
+
 Single-protein relatives of the multisubunit polymerase are known [1], and one of them, the prophage enzyme YonO, transcribes phage genes [2]. Genome searches now reveal that about 240 bacterial species, mostly uncultured, encode a compact, fused homolog of β and β′ in addition to the ordinary subunits (Fig. 1a). This homolog is usually encoded just downstream of a sigma factor from the extracytoplasmic function (ECF) family. In a scan of eight whole phyla, 161 of 167 full-length homologs had an ECF sigma gene within three genes upstream, compared with 0.8% of similar-sized genes (Fig. 1b). Protein alignments show that the homolog itself nearly always retains the catalytic aspartates and is conserved at the positions where the multisubunit polymerase contacts RNA. Unlike YonO, however, the homolog is no more conserved than expected by chance at the positions that contact the DNA template. The homolog may therefore be a miniature RNA polymerase that makes short or largely untemplated RNAs.
+
+### Block `fig`
 
 ![Two large genes encode the ordinary RNA polymerase, which transcribes DNA, while an extra fused gene beside a sigma gene encodes a proposed miniature polymerase, with conserved catalytic aspartates and RNA contacts but poorly conserved template contacts, that may make short or largely untemplated RNAs, above bar charts of sigma pairing and contact conservation.](figure.svg)
 
 A fused homolog of RNA polymerase subunits β and β′ may be a miniature polymerase that makes short or largely untemplated RNAs. (a) About 240 bacterial species encode the homolog (about 1,040 residues) alongside the ordinary polymerase (β and β′ total 2,749 residues in E. coli). Triangles mark positions where the ordinary polymerase contacts RNA or template DNA, and D marks catalytic aspartates. Dashes indicate proposals, as RNA synthesis is untested. (b) An extracytoplasmic function (ECF) sigma factor gene lies within three genes upstream of 161 of 167 homolog genes, compared with 0.8% of similar-sized control genes. (c) Bars give the percentage of random sets of equally buried residues that are less conserved than the contacts (50% is chance). The homolog’s RNA contacts rank above 100% of sets, and its template contacts (19 positions) rank above only 23%, although template use is not excluded. The template contacts of the positive control YonO, a phage polymerase that transcribes phage genes, rank above 99.8%.
 
-### Genomes of 241 bacterial species encode a fused homolog of RNA polymerase β and β′, nearly always downstream of a distinct type of ECF sigma gene.
+### Block `ev-pairing`: Genomes of 241 bacterial species encode a fused homolog of RNA polymerase β and β′, nearly always downstream of a distinct type of ECF sigma gene.
 
 In the Genome Taxonomy Database (GTDB), the homolog occurred in at least nine phyla, mostly in metagenome-assembled genomes. The full-length protein has about 1,040 residues, whereas *Escherichia coli* β and β′ together have 2,749 (Fig. 1a). It does not replace the ordinary subunits, which were also encoded in all 53 single-contig genomes examined. Upstream of the homolog, 207 of the 212 species in which this region was assembled had an extracytoplasmic function (ECF) sigma gene, usually as the adjacent gene (Fig. 2a). Conversely, when one of these sigma factors was used as a search query, all 146 matches were encoded beside the homolog, as were most matches to a second query. The sigma genes paired with the homolog also differed in two ways from their closest unpaired relatives. First, a candidate promoter motif (GAAC-N15–17-GTGTC) preceded 21 of 22 paired genes but none of 57 unpaired ones (Fig. 2b). Second, most of the unpaired genes examined (39 of 47) were followed not by the homolog but by a known or inferred gene for an inhibitory anti-sigma factor (Fig. 2b). Together, these results indicate a dedicated ECF group that is rarely found without the homolog, whose gene takes the usual place of the anti-sigma gene.
 
@@ -29,7 +43,7 @@ A fused homolog of RNA polymerase β and β′ is nearly always encoded downstre
 - **Method** Homologs and sigma factors were sought with pyhmmer, using profile HMMs or single sigma factors as queries (E-value 1e−10 for the latter). Homolog searches were capped at 250 or 500 matches, and the eight-phylum scan counted only sigma genes on the same strand. Unpaired sigma factors were ranked by similarity to a profile of 206 paired ones. Target genes were sought by motif in 16 lineages (specified in advance) and in 105 genera, with SigL, sigma-W, and sigma-E as positive controls. A motif-free search used SigL, YonO, and T7 as positive controls.
 - **Outputs** Presence of an upstream ECF sigma gene for each homolog; profile score, promoter motif, and downstream neighbor for each sigma gene.
 
-### Protein alignments show that the homolog nearly always retains the catalytic aspartates and is conserved above chance at RNA contacts but not at template contacts.
+### Block `ev-conservation`: Protein alignments show that the homolog nearly always retains the catalytic aspartates and is conserved above chance at RNA contacts but not at template contacts.
 
 Homologs from GTDB lacked the flap, lobe 2, and trigger loop but retained the bridge helix and both double-psi β-barrels of the polymerase active site. Nearly all full-length homologs had the three catalytic aspartates, including the metal-binding D462 and D464, both present in 2,054 of 2,072 homologs from a wider set (Fig. 3a). In retaining these residues, the homolog resembles divergent two-barrel polymerases [3] rather than a possibly nonfunctional β′-like protein of *Beggiatoaceae* [4]. The homolog is also under purifying selection in the five phyla tested (dN/dS 0.12–0.23 in 18 genera and 0.53 in one other), which argues against gene decay. The positions that contact RNA or the DNA template in the multisubunit polymerase were then ranked by conservation against random sets of equally buried residues. In the homolog, the RNA contacts ranked above every random set (Figs. 1c, 3b). A polymerase that travels along DNA should also conserve its template contacts, and those of the prophage polymerase YonO ranked above 99.8% of the sets. The homolog’s template contacts, however, ranked above only 23% and were not conserved above chance in any of six alignments (Figs. 1c, 3b). This contrast between RNA and template contacts is more consistent with short or largely untemplated products than with gene transcripts.
 
@@ -44,7 +58,7 @@ A compact homolog of RNA polymerase β and β′ nearly always retains the catal
 - **Method** Aligned homologs were scored for structural elements and 12 active-site residues (β E813, D814, K1065, K1073, R1106, and H1237; β′ R425, N458, D460, D462, D464, and R780; *E. coli* numbering). Each class of contact was compared with random residue sets matched for burial. Substitution rates at contacts were compared with those at equally buried residues within close clades and, without a codon model, across 168 further lineages. Selection was estimated as dN/dS within genera.
 - **Outputs** Active-site residues and structural elements for each homolog; conservation percentile for each class of contact and polymerase family; dN/dS for each genus.
 
-### Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA polymerase but do not confidently predict sigma binding.
+### Block `ev-folding`: Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA polymerase but do not confidently predict sigma binding.
 
 The AlphaFold DB model of one homolog closely matched the β and β′ subunits of *E. coli* (TM-score 0.94), with an aspartate at each of the three catalytic positions. By contrast, the two surfaces through which these subunits bind a sigma factor were less well preserved. One, the β flap, was missing from every homolog whose sequence spans the region. The other, the β′ coiled coil, lacked the sigma-facing residues R275 and E295 in all 191 homologs examined, although it usually retained R278. The prediction program OpenDDE was then used to model three of the paired sigma factors with each possible partner, the homolog or the multisubunit polymerase. In all 45 models with the homolog, the sigma factor docked on the coiled coil, but less confidently than on the multisubunit polymerase (predicted error 8.3–15.7 Å, compared with 3.5–4.8 Å). Together with the altered surfaces, these models suggest that the sigma factor more likely works with the multisubunit polymerase than with the homolog.
 
@@ -55,7 +69,7 @@ The AlphaFold DB model of one homolog closely matched the β and β′ subunits 
 - **Method** TM-align was used for the superposition, with the score normalized to the model. OpenDDE 0.17.1 was run with alignments. ESMFold2 (public weights) was run on three pairs without alignments and, in a second test, five times on each fusion. Docking criteria were specified in advance. The negative controls were the other ECF sigma factors and, for OpenDDE, an archaeal coiled coil. Covariation was measured in two alignments of 1,651 sequence pairs.
 - **Outputs** TM-score and matched residues for the superposition; sigma position, predicted error and interface score (ipSAE) for each predicted complex.
 
-### Single-contig genomes of 53 species place the homolog gene on the chromosome, with the sigma gene upstream in 51, but leave open whether the pair is mobile.
+### Block `ev-residence`: Single-contig genomes of 53 species place the homolog gene on the chromosome, with the sigma gene upstream in 51, but leave open whether the pair is mobile.
 
 Recombinase and conjugation genes, which can mark integrated elements such as the prophage that encodes the polymerase YonO [2], were not found in the DNA around the homolog at any of the 53 loci (Fig. 4a). Database searches likewise did not find the homolog on plasmids or in viruses. In a combined search of GTDB and the viral database IMG/VR [5], for example, none of 255 high-scoring homologs was viral, compared with 428 of 500 matches to YonO (Fig. 4a). Within genera, the pair usually occupied the same position, and synonymous divergence indicated vertical inheritance of the homolog in all 20 genera that could be assessed. Between bacterial families, however, the homolog’s phylogeny indicated horizontal transfer, in at least one case together with the sigma gene. In 11 of 13 genera, gene order was also less conserved around the pair than around other ECF sigma genes (*P* = 0.022), which does not support stable residence in the chromosome. By this measure, the homolog (median 36th percentile of shared genes) ranked below even recombinase, conjugation, and phage genes (46th), although above mobile-element genes as a whole (14th; Fig. 4b). The pair thus shows signs of movement, but no element that carries it was found.
 
@@ -70,12 +84,14 @@ The RNA polymerase β–β′ homolog and extracytoplasmic function (ECF) sigma 
 - **Method** Sequence within 20 kb of each pair was scanned for defense systems and Pfam mobile-element domains, and domain counts were tested against the genome’s background rate (Poisson-binomial test). The combined IMG/VR and GTDB search was capped at 500 matches and counted homologs scoring at least 300 bits. Synteny scores were based on reciprocal best hits (DIAMOND) within 15 genes, and a sign test compared them across genera. A site was counted as an island if the shortest interval between shared flanking genes (a post hoc choice) contained eight or more extra genes. Inheritance was counted as vertical if synonymous divergence lay between the 5th and 95th percentiles of other shared genes.
 - **Outputs** Observed and expected loci for each class of mobile-element gene; viral or plasmid matches for each query; synteny percentile for each genus; extra genes at each site.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a miniature polymerase encoded beside a sigma factor makes short or largely untemplated RNAs…*
 
 1. **Does the miniature polymerase make primers that start transcription at its partner sigma factor’s promoters?** A polymerase could regulate genes without transcribing them, by supplying the first nucleotides of their transcripts. In *Escherichia coli*, RNAs a few nucleotides long can alter gene expression by priming transcription [6], preferentially at particular start-site sequences [7]. The partner sigma factor rarely occurs without the miniature polymerase yet seems to guide the ordinary polymerase, so the small enzyme might prime the large one. An answer could reveal promoters controlled by a dedicated primer supply instead of an inhibitory anti-sigma factor.
 2. **Do the miniature polymerase’s own amino acids dictate the sequence of the RNA it makes?** Some bacterial RNAs may have a defined sequence but no gene of their own. The miniature polymerase conserves the usual contacts with RNA but not with template DNA, so something else may choose each base. Proteins can take this role, as when a *Bacillus stearothermophilus* enzyme adds CCA to tRNA ends [8] or when yeast DNA polymerase Rev1 pairs its incoming nucleotide with an arginine [9]. Finding a protein template could show how a transcription enzyme evolves from copying sequences to dictating one.
+
+### Block `refs`
 
 1. Iyer & Aravind 2012, Journal of Structural Biology. “Insights from the architecture of the bacterial transcription apparatus.” Single-polypeptide RNA polymerases of fungal killer plasmids and bacterial proteins typified by *Corynebacterium glutamicum* NCgl1702 were closer to cellular DNA-dependent RNA polymerases. [Link](https://doi.org/10.1016/j.jsb.2011.12.013)
 2. Forrest et al. 2017, Nature Communications. “Single-peptide DNA-dependent RNA polymerase homologous to multi-subunit RNA polymerase.” The *Bacillus subtilis* SPβ prophage single-chain RNAP YonO transcribed 37 late phage genes, and chromosomal YonO-like homologs were speculated to transcribe stress-responsive gene sets. [Link](https://doi.org/10.1038/ncomms15774)
@@ -87,7 +103,7 @@ The RNA polymerase β–β′ homolog and extracytoplasmic function (ECF) sigma 
 8. Cho et al. 2006, Proceedings of the National Academy of Sciences. “Reengineering CCA-adding enzymes to function as (U,G)- or dCdCdA-adding enzymes or poly(C,A) and poly(U,G) polymerases.” Mutating the protein template of the *Bacillus stearothermophilus* CCA-adding enzyme made it incorporate UTP and GTP instead of CTP and ATP. [Link](https://doi.org/10.1073/pnas.0606961104)
 9. Nair et al. 2005, Science. “Rev1 Employs a Novel Mechanism of DNA Synthesis Using a Protein Template.” In a crystal structure of yeast Rev1, the template G was evicted from the DNA helix and the incoming dCTP paired with an arginine instead. [Link](https://doi.org/10.1126/science.1116336)
 
-### Carrier genome assemblies
+### Block `dat1`: Carrier genome assemblies
 
 GTDB r232 and NCBI assemblies of mostly uncultured carriers of the homolog and its sigma
 
@@ -101,7 +117,7 @@ GTDB r232 and NCBI assemblies of mostly uncultured carriers of the homolog and i
 - [GCA_021371935.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_021371935.1/)
 - [GCA_039679645.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_039679645.1/)
 
-### UniProt chain proteins
+### Block `dat2`: UniProt chain proteins
 
 Homolog and sigma proteins of the modeled uncultured carrier (A0A1F6CQV8) and of cultured *Capsulimonas* and *Dictyobacter* carriers, and the YonO comparator
 
@@ -119,29 +135,29 @@ Homolog and sigma proteins of the modeled uncultured carrier (A0A1F6CQV8) and of
 - [WP_119323856.1](https://www.ncbi.nlm.nih.gov/protein/WP_119323856.1)
 - [O31945](https://www.uniprot.org/uniprotkb/O31945)
 
-### RNA polymerase structure
+### Block `dat3`: RNA polymerase structure
 
 *Escherichia coli* RNA polymerase structure used to map β and β′ residues
 
 - [6ALH](https://www.rcsb.org/structure/6ALH)
 
-### IMG/VR v4.1
+### Block `dat4`: IMG/VR v4.1
 
 Collection of viral genomes and fragments searched for family members
 
-### Sediment RNA libraries
+### Block `dat5`: Sediment RNA libraries
 
 Public RNA libraries of lagoon sediment microcosms containing reads from both genes of one carrier
 
 - [PRJNA743546](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA743546)
 
-### Control genomes
+### Block `dat6`: Control genomes
 
 *Escherichia coli* K-12 and *Bacillus subtilis* 168 references with known mobile elements
 
 - [GCF_000005845.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000005845.2/)
 - [GCF_000009045.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000009045.1/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

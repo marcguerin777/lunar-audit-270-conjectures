@@ -1,22 +1,36 @@
-# CC-104: Sea anemones may somatically assemble and diversify a split SRCR receptor gene using silent exon copies
+# Original Conjecture CC-104 — Sea anemones may somatically assemble and diversify a split SRCR receptor gene using silent exon copies
 
-- Official URL: https://conjectures.claude.com/genome-gazing/104
-- Catalog version: 3 (2026-12-17T02:17:47Z)
-- Official content_sha256: 99b7091b0a3620b187e14f1457ea26c31d96be6665dd9547c7864ee233109461
+- **Official URL**: https://conjectures.claude.com/c/104
+- **Catalog Version**: v3 | **Released**: 2026-12-17T02:17:47Z
+- **Content SHA-256**: `99b7091b0a3620b187e14f1457ea26c31d96be6665dd9547c7864ee233109461`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 47071 bytes | SHA-256 `03e4cdee16a7f84a522c30207285b2f6cb4da377017b09bfef21013eb1469fff` | https://conjectures.claude.com/data/c/104/v3/files/03e4cdee16a7f84a522c30207285b2f6cb4da377017b09bfef21013eb1469fff-47071/share.png
+- `figure.svg` | HTTP 200 | 42775 bytes | SHA-256 `5c633b6f87d391ddf327d431ec36eea5dd773faca0448b8948f77ef3f3c3560c` | https://conjectures.claude.com/data/c/104/v3/files/5c633b6f87d391ddf327d431ec36eea5dd773faca0448b8948f77ef3f3c3560c-42775/figure.svg
+- `figures/ev-donors-chart.svg` | HTTP 200 | 34763 bytes | SHA-256 `6ad9dfdf3c8287f439fc9189952e7676b920fba7c23bf272b6a7af96e78e3ca4` | https://conjectures.claude.com/data/c/104/v3/files/6ad9dfdf3c8287f439fc9189952e7676b920fba7c23bf272b6a7af96e78e3ca4-34763/figures/ev-donors-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Anthropic
 
+### Block `sig`
+
 Vertebrates inherit their antigen receptor genes as separate segments, which lymphocytes assemble in many different combinations. If the conjecture is correct, somatic cells in some sea anemones would likewise assemble another kind of receptor gene, by deleting the DNA between its two halves. These cells would also copy nearby sequence into the gene, creating receptor variants that the animal did not inherit. Building a receptor repertoire by gene assembly would therefore not be unique to vertebrates.
 
+### Block `sum`
+
 Lampreys generate diverse antigen receptors by copying donor segments into an incomplete gene [1][2]. Among invertebrates, sea urchins and snails also appear to diversify immune genes somatically [3][4] but are not known to assemble them from parts. Genomes of actinioidean sea anemones now reveal a scavenger receptor cysteine-rich (SRCR) gene that is split into two distant halves. In a small fraction of long DNA reads from several genera, however, a deletion has joined the halves, and dozens of substitutions have rewritten the variable-domain exons (Fig. 1a). Across nine sequencing runs, rewriting appears in all 28 joined reads (from perhaps a dozen joining events) but in none of about 1,007 unjoined gene copies. In one animal, every rewritten molecule is different, and the new sequence mostly matches silent (unexpressed) exon copies on the same chromosome. Some actinioideans may thus assemble and diversify this receptor gene in somatic cells, using nearby silent copies as donors.
+
+### Block `fig`
 
 ![Next to a lamprey gene assembled from donor segments, a sea anemone's split SRCR gene appears in rare DNA reads with its halves joined by a deletion and its variable exons rewritten, while copying from silent exon copies and receptor variants on somatic cells are dashed as proposed, above bar charts showing that only joined genes are rewritten and that new sequence mostly matches silent copies on the same chromosome.](figure.svg)
 
 Some sea anemones may somatically assemble and diversify an inherited split scavenger receptor cysteine-rich (SRCR) gene. (a) Lamprey lymphocytes copy donor segments into an incomplete antigen receptor gene. In rare anemone DNA reads, a deletion (e.g., 143 kb) has joined the SRCR gene’s halves, and dozens of substitutions have rewritten its variable exons (white boxes). Tracts of new sequence (illustrative stripes) may be copied from among hundreds of silent exon copies. Dashes mark proposed steps and products. (b) All 28 joined long SRCR reads, representing perhaps a dozen joining events, were rewritten, compared with none of about 1,007 unjoined controls, which are gene copies lacking the deletion. (c) In 11 rewritten molecules from one *Anthopleura xanthogrammica*, 121 tracts (90 and 31 from the two haplotypes) matched silent copies on the same chromosome, whereas 2 matched silent copies on the homologous chromosome. About 17 tracts would match the homologous chromosome by chance if equally similar donors were drawn from both chromosomes.
 
-### Long DNA reads from several sea anemone genera reveal rare copies of the split SRCR gene with joined halves and rewritten variable exons.
+### Block `ev-joins`: Long DNA reads from several sea anemone genera reveal rare copies of the split SRCR gene with joined halves and rewritten variable exons.
 
 The front half of the gene contains two variable exons, which encode the variable domains of a predicted membrane receptor, and the back half encodes its constant domains. Genome assemblies place the halves tens to hundreds of kilobases apart, yet a few long reads ran directly from the front half into the back half. In a PCR-free library from one *Anthopleura xanthogrammica*, a 143-kb deletion had joined the halves in 7 of the 63 reads that crossed the front half. Six of these joined reads also covered the variable exons and revealed a second change: although the introns were still in place, each exon had been rewritten with 34–52 substitutions. By contrast, 44 unjoined reads from the same library had at most three substitutions per exon. Other actinioidean genera yielded similar joins, with three to five joined reads each in *Actinia*, *Paranemonia*, and *Stichodactyla* and one each in *Entacmaea*, *Anemonia*, and *Condylactis*. A tally across species found joins in seven of nine sequencing runs, with a total of 28 joined reads that represent perhaps a dozen joining events. All 28 were rewritten in every variable exon that they covered, whereas none of about 1,007 unjoined gene copies was rewritten (Fig. 1b). Joining and rewriting thus appear to be coupled.
 
@@ -27,7 +41,7 @@ The front half of the gene contains two variable exons, which encode the variabl
 - **Method** Reads were retrieved with k-mers from the locus, and custom programs compared them with the inherited gene. A read was counted as joined if it ran from a front half into a back half and lacked the DNA between them. Substitutions were counted per variable exon in both joined and unjoined reads. For loci with several front halves, the counts given for a species refer to the main front half.
 - **Outputs** Counts of joined and unjoined reads, the length and junction position of each deletion, and the number of substitutions per variable exon.
 
-### Long DNA reads show that this combination of joining and rewriting is far more frequent at the SRCR gene than at other repeated sequences.
+### Block `ev-controls`: Long DNA reads show that this combination of joining and rewriting is far more frequent at the SRCR gene than at other repeated sequences.
 
 To test for a general artifact of library preparation or sequencing, the front half of the SRCR gene was compared with control sites, which included other repeated genes and silent copies of the variable exons. At every site, a read counted as joined and rewritten only if it had both a large deletion and a heavily substituted exon. In 22 sequencing runs from actinioideans, 32 of the 2,879 reads at the front half (1.1%) met both criteria. At control sites, however, only 19 of 2.49 million read crossings (0.0008%) from these and eight other sea anemone runs did so. This contrast held within the PCR-free *Anthopleura xanthogrammica* library, in which 8 of 115 reads pooled over copies of the gene’s front half were joined and rewritten, compared with 0 of 154,035 read crossings of control sites. Moreover, the 32 joined, rewritten reads were spread over 11 runs, eight genera, five sequencing centers, and two platforms (PacBio HiFi and nanopore). This spread argues against an artifact of one center or platform, and the contrast with control sites argues against an artifact of repeated DNA in general.
 
@@ -38,7 +52,7 @@ To test for a general artifact of library preparation or sequencing, the front h
 - **Method** Sites were located in the assemblies with a Pfam domain search and an upstream sequence motif, and two front halves were added by their coordinates. The control sites were silent exon copies, other SRCR genes, positions offset from each front half, and 21 other domain families whose linked paralogs are 70–97% identical. Custom programs aligned the reads and applied preset thresholds. To count as joined and rewritten, a read needed a deletion of 3 kb to 2 Mb, and the site’s first exon needed at least 20 substitutions and a sequence that was rare in the run. At most three substitutions were allowed in the 300 bases upstream. On error-prone platforms, the exon instead needed at least 25 substitutions and at least three times the upstream substitution rate.
 - **Outputs** Counts of joined, rewritten reads among all reads scored at front halves and at control sites, for each run, sequencing center, and library type.
 
-### Hi-C reads from one *Aulactinia verrucosa* anemone show that the join seen in its long reads recurs in a separately prepared library.
+### Block `ev-libraries`: Hi-C reads from one *Aulactinia verrucosa* anemone show that the join seen in its long reads recurs in a separately prepared library.
 
 Two libraries from this animal were compared to test whether joining of the SRCR gene is reproducible. In the long-read library, 3 of the 21 reads that crossed one copy of the gene’s front half were joined by a 180-kb deletion and rewritten in both variable exons. The join reappeared in the amplified Hi-C library, in 6 of about 29 molecules that spanned the same site. If template switching during amplification had made these joins, it should have linked the halves equally often in the reverse order, but such reciprocal joins were not found (*P* = 0.03). The Hi-C library also contained rewritten molecules, defined as those with at least five substitutions because its short reads cover only part of an exon. With CpG transitions and out-of-register reads excluded, these molecules were 6.5 times as frequent at the variable exons (4 of 134 molecules) as at silent exon copies (111 of 24,015 molecules; *P* = 0.004). The rewritten sequences themselves, however, differed between the libraries. If the three sequences in the long reads were inherited alleles or products of one large cell clone, they should have recurred at a similar frequency in the Hi-C library, in about 15 molecules. These sequences were not detected, which argues against both origins.
 
@@ -49,7 +63,7 @@ Two libraries from this animal were compared to test whether joining of the SRCR
 - **Method** Read pairs were retrieved with exact 25-mers that flank the variable exons and the junction, and a wider search added 25-mers across both halves. Pairs with identical start positions were treated as one molecule. Custom programs aligned the exon sequence to the assembly and scored variable exons and silent exon copies alike. The preset criteria for *A. verrucosa* included at least three joined molecules and a tenfold excess of rewriting (*P* < 0.001). The post hoc analysis excluded CpG transitions and reads that aligned out of register with the exon. In *C. gigantea*, a rewritten molecule also needed an altered segment of 18 or more bases that was at least 85% identical to an SRCR exon copy. The preset criteria for this species were three or more such molecules, all different in sequence, and the same tenfold excess.
 - **Outputs** Counts of joined and unjoined molecules and of reciprocal joins, and the fraction of molecules rewritten at the variable exons and at silent exon copies.
 
-### Haplotype-resolved long reads from one *Anthopleura xanthogrammica* show that the new sequence in rewritten exons mostly matches silent exon copies on the same chromosome.
+### Block `ev-donors`: Haplotype-resolved long reads from one *Anthopleura xanthogrammica* show that the new sequence in rewritten exons mostly matches silent exon copies on the same chromosome.
 
 In this animal’s PCR-free library, the 11 rewritten molecules from the two haplotypes all differed from one another, which argues against an inherited allele. Their tracts of new sequence could instead come from the hundreds of silent exon copies around the SRCR gene, so each tract was compared with these potential donors. In molecules from one haplotype, 80 tracts matched copies on that same haplotype, and only 1 matched copies on the other (Fig. 2). Molecules from the second haplotype showed the same bias, with 30 tracts matching copies on their own haplotype and none matching copies on the other (Fig. 2). A second program reproduced these biases and found them stronger than expected if equally similar donors were drawn from both haplotypes (*P* = 0.0008 for one haplotype and 0.002 for the other; Fig. 1c). In a further test of copying, exact 20-nucleotide matches to sequence on the same haplotype accounted for all but about 9% of the substituted bases. Simulated copying left a similar share of bases unmatched, whereas 26–34% were unmatched when the silent exon copies themselves were tested as a control. These results suggest that the new sequence is copied from donors on the same chromosome, much as gene conversion transfers pseudogene sequence into chicken immunoglobulin genes [6].
 
@@ -64,12 +78,14 @@ In one sea anemone, *Anthopleura xanthogrammica*, new sequence in rewritten (hea
 - **Method** Tracts of new sequence were matched to silent exon copies by two separate custom programs, each of which counted the tracts favoring either haplotype. Expected counts came from drawing equally similar donors from both haplotypes. The fraction of substituted bases outside any exact 20-nucleotide match was compared with the fractions for simulated copying and for the silent exon copies, and with a preset ceiling of 6%.
 - **Outputs** Observed and expected numbers of tracts for each haplotype, with *P* values, and the fractions of bases left unmatched.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some sea anemones assemble and diversify a split SRCR receptor gene in somatic cells…*
 
 1. **Does a relative of the antibody-diversifying enzyme AID trigger both joining and rewriting of the gene?** Systems that assemble and diversify genes seem hard to evolve, yet they may begin with one repurposed enzyme. In vertebrate antibody genes, the deaminase AID is required for class switch recombination and, in chicken cells, gene conversion [7]. The anemone gene appears to couple similar changes (joining distant DNA and copying from donors), and related deaminases occur in cnidarians [8]. A single trigger could explain that coupling and show that anemones and vertebrates independently recruited the same enzyme family.
 2. **Does infection selectively multiply the anemone cells whose SRCR variant binds the invading microbe?** Rewritten genes would persist as cells divide, so even an animal without lymphocytes might remember specific infections. Lamprey lymphocytes with assembled receptors proliferate when stimulated by antigen [9], and some SRCR receptors help cattle γδ T cells respond to particular bacteria [10]. Microbes might likewise select among anemone cells, whose predicted membrane receptors would differ from cell to cell. Lasting expansion of microbe-binding cells could show that clonal selection, the basis of adaptive immunity, also evolved in cnidarians.
+
+### Block `refs`
 
 1. Pancer et al. 2004, Nature. “Somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey.” The study examined somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey. [Link](https://doi.org/10.1038/nature02740)
 2. Nagawa et al. 2006, Nature Immunology. “Antigen-receptor genes of the agnathan lamprey are assembled by a process involving copy choice.” Lamprey (*Lethenteron japonicum*) VLR genes were assembled by copy choice, with short homologies priming the copying of donor LRR-encoding germline segments into the recipient gene. [Link](https://doi.org/10.1038/ni1419)
@@ -82,7 +98,7 @@ In one sea anemone, *Anthopleura xanthogrammica*, new sequence in rewritten (hea
 9. Guo et al. 2009, Nature. “Dual nature of the adaptive immune system in lampreys.” Two sea lamprey lymphocyte populations, each assembling one allele of a different receptor gene, both proliferated in response to antigenic stimulation. [Link](https://doi.org/10.1038/nature08068)
 10. Hsu et al. 2015, The Journal of Immunology. “WC1 Is a Hybrid γδ TCR Coreceptor and Pattern Recognition Receptor for Pathogenic Bacteria.” Some cattle WC1 receptors were required for the γδ T cell response to *Leptospira*, and binding of WC1 SRCR domains to these bacteria correlated with that response. [Link](https://doi.org/10.4049/jimmunol.1402021)
 
-### SRA and ENA long DNA reads
+### Block `dat1`: SRA and ENA long DNA reads
 
 Whole-genome PacBio and nanopore runs of sea anemones
 
@@ -102,7 +118,7 @@ Whole-genome PacBio and nanopore runs of sea anemones
 - [SRR19252021](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19252021)
 - [SRR7651651](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7651651)
 
-### GenBank genome assemblies
+### Block `dat2`: GenBank genome assemblies
 
 Sea anemone assemblies used to locate the gene halves, silent exon copies and control sites
 
@@ -127,7 +143,7 @@ Sea anemone assemblies used to locate the gene halves, silent exon copies and co
 - [GCA_011057435.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_011057435.1/)
 - [GCA_054491775.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054491775.1/)
 
-### SRA and ENA short DNA reads
+### Block `dat3`: SRA and ENA short DNA reads
 
 Hi-C and whole-genome runs of Aulactinia, Condylactis, Anthopleura and Paranemonia
 
@@ -136,7 +152,7 @@ Hi-C and whole-genome runs of Aulactinia, Condylactis, Anthopleura and Paranemon
 - [ERR12737276](https://www.ebi.ac.uk/ena/browser/view/ERR12737276)
 - [ERR15006949](https://www.ebi.ac.uk/ena/browser/view/ERR15006949)
 
-### SRA long cDNA reads
+### Block `dat4`: SRA long cDNA reads
 
 Iso-Seq transcripts of Paracondylactis sinensis
 

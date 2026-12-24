@@ -1,20 +1,34 @@
-# CC-036: Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes
+# Original Conjecture CC-036 — Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/36
-- Catalog version: 4 (2026-12-17T16:19:08Z)
-- Official content_sha256: 209d3d2bb93e7ca2f35130bb0b508b2af21b29ea2034c09c5950608c2816c114
+- **Official URL**: https://conjectures.claude.com/c/36
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:19:08Z
+- **Content SHA-256**: `209d3d2bb93e7ca2f35130bb0b508b2af21b29ea2034c09c5950608c2816c114`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 64061 bytes | SHA-256 `2d46839a3f4de4a8b693d728a73f73824b11cb69024a55d2f55a073b2bb41b36` | https://conjectures.claude.com/data/c/36/v4/files/2d46839a3f4de4a8b693d728a73f73824b11cb69024a55d2f55a073b2bb41b36-64061/figures/ev-genomes-chart.svg
+- `figures/ev-proteins-chart.svg` | HTTP 200 | 53242 bytes | SHA-256 `44f31595d6bc24efe69d0fc6429c2820c44b235615a85b6b40e5334849f74072` | https://conjectures.claude.com/data/c/36/v4/files/44f31595d6bc24efe69d0fc6429c2820c44b235615a85b6b40e5334849f74072-53242/figures/ev-proteins-chart.svg
+- `share.png` | HTTP 200 | 43877 bytes | SHA-256 `8629bd422e2b66e9ce7c819fa9fdae13f58d91b54f8f9cfad37b3e1057c0d421` | https://conjectures.claude.com/data/c/36/v4/files/8629bd422e2b66e9ce7c819fa9fdae13f58d91b54f8f9cfad37b3e1057c0d421-43877/share.png
+- `figure.svg` | HTTP 200 | 57110 bytes | SHA-256 `c5c47e0af38ce8488f214077dc88f5ed224e17e0b18e6ec8ae2625ae57ebb86e` | https://conjectures.claude.com/data/c/36/v4/files/c5c47e0af38ce8488f214077dc88f5ed224e17e0b18e6ec8ae2625ae57ebb86e-57110/figure.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 34593 bytes | SHA-256 `fbfe2322c0196cc287f5e2cc6b66da48a6fe78ffb4dc904801ea9c21a1bedc5b` | https://conjectures.claude.com/data/c/36/v4/files/fbfe2322c0196cc287f5e2cc6b66da48a6fe78ffb4dc904801ea9c21a1bedc5b-34593/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Plants and microbes use the shikimate pathway to make chorismate, the precursor of the aromatic amino acids. Animals are generally thought to have lost this pathway early in their evolution and to rely on food for its products. However, some of the microscopic freshwater animals known as bdelloid rotifers carry genes for every step. If the conjecture is correct, these genes would enable them to make chorismate themselves. A textbook rule about what animals can synthesize would then have exceptions.
 
+### Block `sum`
+
 Genes of the seven-step shikimate pathway [1] have been reported in a sea anemone [2][3] and a nematode [4], but whether they belong to these animals or to associated microbes is uncertain [4][5]. Among bdelloid rotifers, which express many horizontally acquired genes [6], the pathway’s enzymes have been annotated in one species [7], and matches to phenylpropanoid and shikimate pathway genes (hydroxycinnamoyltransferases) were noted among foreign genes induced by a fungal pathogen [8]. An analysis of GenBank genome assemblies now shows that members of three bdelloid genera encode all seven steps (Fig. 1a). In *Adineta ricciae*, the pathway genes form a single cluster, and raw DNA reads link it to the flanking rotifer DNA. This cluster is weakly transcribed and, unlike typical bacterial genes, has introns that are spliced out (107 spliced RNA-seq reads compared with 7 unspliced; Fig. 1c). Moreover, the predicted enzymes of all three genera retain at least 91 of 92 nearly invariant active-site residues. Some bdelloids thus encode the entire pathway in their own DNA and may make chorismate.
+
+### Block `fig`
 
 ![Rows show that plants and microbes make chorismate in seven steps, typical animals lack the pathway, and some bdelloid rotifers encode all seven steps and may make chorismate, above bars showing that DNA reads span both junctions of the gene cluster in numbers within the range at control sites and that the cluster's introns are spliced out in RNA but not in control DNA.](figure.svg)
 
 Some bdelloid rotifers encode the entire shikimate pathway and may make chorismate, the precursor of aromatic amino acids. (a) Plants and microbes have this pathway, whereas typical animals rely on food for its products. Members of three bdelloid genera encode all seven steps (numbered arrows), although their synthesis of chorismate is only proposed (dashed lines). In *Adineta ricciae*, three clustered genes account for every step. (b) Junctions 1 and 2, where this cluster meets flanking rotifer DNA, are spanned by 58 and 43 DNA reads, respectively, within the range at 40 control sites in native *A. ricciae* DNA (33–134 reads). (c) At the three introns of the weakly transcribed *A. ricciae* cluster, 107 RNA reads are spliced and 7 are unspliced. Control genomic DNA, which does not undergo splicing, gives 0 spliced and 153 unspliced counts from 146 reads. Because bacteria lack spliceosomal introns, splicing argues against a bacterial contaminant as the source of the cluster.
 
-### Genome assemblies from three genera of bdelloid rotifers contain genes for all seven steps of the shikimate pathway.
+### Block `ev-genomes`: Genome assemblies from three genera of bdelloid rotifers contain genes for all seven steps of the shikimate pathway.
 
 In *Adineta ricciae*, three genes account for the whole pathway by encoding DAHP synthase (step 1), AROM (steps 2–6), and chorismate synthase (step 7). AROM appears to be five enzymes fused into one protein, an arrangement known from fungi and protists [9]. Together with two genes of unassigned function, the pathway genes form a single cluster that lies among rotifer genes and contains three introns. Members of two other genera, *Didymodactylos carnosus* and *Macrotrachela quadricornifera*, also encode every step, with introns at the same three positions. Moreover, low dN/dS ratios between *A. ricciae* and *M. quadricornifera* (0.09–0.18), which by Nei–Gojobori counting are near or below the median for 742 conserved reading frames (0.17), indicate that the pathway genes have been under purifying selection. By contrast, assemblies of a fourth genus, *Rotaria*, encode at most part of the pathway, and the AROM sequence of *R. sordida* is interrupted by stop codons, a sign of gene loss (Fig. 2). Beyond rotifers, searches found complete gene sets in at least six families of springtails and, on weaker evidence, in the annelid *Owenia fusiformis*. The complete set has thus been conserved in some bdelloids, although it appears to be neither universal among them nor confined to them.
 
@@ -29,7 +43,7 @@ Genome assemblies from three bdelloid rotifer genera encode all seven steps of t
 - **Method** Bdelloid assemblies were translated in six frames and searched with 30 protein queries by a custom stop-tolerant program (34 assemblies) or with profiles (the wider survey), and each intron was examined for GT-AG ends and in-frame stop codons. The dN/dS ratios were estimated both by Nei-Gojobori counting, with a custom program, and by pairwise maximum likelihood (Muse-Gaut model). Springtail assemblies were searched with pyhmmer 0.12.3, and 17 species of the order Poduromorpha served as a held-out test set.
 - **Outputs** The analysis recorded the pathway steps in each assembly, the genes flanking the cluster, and the intron positions and dN/dS of each gene.
 
-### DNA sequencing reads link the shikimate pathway genes to flanking rotifer DNA in *Adineta ricciae* and *Macrotrachela quadricornifera*.
+### Block `ev-reads`: DNA sequencing reads link the shikimate pathway genes to flanking rotifer DNA in *Adineta ricciae* and *Macrotrachela quadricornifera*.
 
 Because both genome assembly and DNA amplification can join unrelated sequences, the two junctions between the shikimate gene cluster of *A. ricciae* and its flanks were sought in raw reads of unamplified DNA. One junction was spanned by 58 reads and the other by 43, both within the range at control sites in native rotifer DNA (33–134 reads; Fig. 1b). A separate count from amplified DNA also fell within the range at its own control sites, and read depth did not change across either junction. In *M. quadricornifera*, the pathway genes were examined with linked reads, which carry the same barcode if they come from the same long DNA molecule. In three isolates, the genes shared 45–188 barcodes with the nearest flanking DNA on either side, whereas unlinked sites were expected to share 0.2 or fewer. Finally, a screen for 18S rRNA genes did not detect any other eukaryote in the DNA libraries tested. Together, these results argue against a eukaryotic contaminant as the source of the genes.
 
@@ -40,7 +54,7 @@ Because both genome assembly and DNA amplification can join unrelated sequences,
 - **Method** In one whole run of unamplified *A. ricciae* DNA, spanning reads were counted at both junctions and at 40 control sites. In amplified DNA, reads and read pairs were counted at both junctions and at 22 control sites. Barcodes shared by the *M. quadricornifera* genes and their flanks were counted, and 18S reads were classified by taxon.
 - **Outputs** The analysis recorded the reads spanning each junction and the barcodes shared with each flank.
 
-### Bulk RNA-seq shows that *Adineta ricciae* weakly transcribes its shikimate gene cluster and splices out the cluster’s three introns.
+### Block `ev-rna`: Bulk RNA-seq shows that *Adineta ricciae* weakly transcribes its shikimate gene cluster and splices out the cluster’s three introns.
 
 RNA reads from *A. ricciae* covered all five genes of the cluster at low depth (Fig. 3a) and came from the sense strand wherever their orientation was checked. The three pathway genes were also transcribed in a related bdelloid, *A. vaga*, where RNA-seq data from five studies placed their expression between the 10th and 71st percentiles of randomly chosen rotifer genes. At the three predicted introns of the *A. ricciae* cluster, 107 RNA reads were spliced and only 7 were unspliced, whereas control genomic DNA gave no spliced and 153 unspliced counts (146 reads; Fig. 3b). In addition, one assembled RNA contig lacked exactly the 855-nucleotide intron of AROM, the gene for steps 2–6. Because bacteria lack spliceosomal introns, this splicing argues against a bacterial contaminant as the source of the cluster.
 
@@ -55,7 +69,7 @@ The rotifer *Adineta ricciae* weakly transcribes its shikimate gene cluster and 
 - **Method** Spliced and unspliced reads were counted at the three introns in RNA and in control genomic DNA. RNA contigs were placed on the 2018 *A. ricciae* assembly [10], with the median unannotated region as background. The *A. vaga* pathway genes were ranked by expression against 300 random rotifer genes. The tests of five-gene coverage, covariation, and pathogen response (a twofold shift of at least two pathway genes in one direction) were specified in advance.
 - **Outputs** The analysis recorded the exon coverage and expression of each gene and the numbers of spliced and unspliced reads.
 
-### Protein database searches show that the predicted proteins of two rotifers best match shikimate enzymes and retain the enzymes’ most conserved active-site residues.
+### Block `ev-proteins`: Protein database searches show that the predicted proteins of two rotifers best match shikimate enzymes and retain the enzymes’ most conserved active-site residues.
 
 Each predicted protein domain was compared both with shikimate enzymes and with homologs that resemble them but have other functions. At each of the six steps for which such homologs are known (all except step 7), the domains of *Adineta ricciae* and *Didymodactylos carnosus* matched the shikimate enzyme best, by a margin of at least 30 bits in alignment score (Fig. 4a). Both species also retain all 92 nearly invariant active-site residues that contact a substrate or cofactor, and *Macrotrachela quadricornifera* retains 91 (Fig. 4b). By contrast, homologs with other functions retain medians of only 14–75% of these residues at four of the steps. Despite their conserved active sites, the rotifer proteins are at most 70.1% identical to any UniProt entry from outside rotifers. These proteins thus have the sequence features of true shikimate enzymes, but not the nearly exact database match expected of a known contaminant.
 
@@ -70,12 +84,14 @@ Predicted rotifer proteins have the sequence features of shikimate enzymes. (a) 
 - **Method** Queries were searched against Swiss-Prot with phmmer, using seven *E. coli* pathway enzymes as positive controls and seven homologs with other functions as negative controls. The 30-bit margin was specified in advance, after exploratory comparisons. Residues were scored at nearly invariant active-site positions across all seven steps and at sites annotated in Swiss-Prot, and a second measure compared active-site positions with equally conserved positions elsewhere. Identities came from searches of Swiss-Prot and TrEMBL, and nearest homologs were sought in UniRef50 with DIAMOND.
 - **Outputs** The analysis recorded the bit scores of each domain and, for each protein, the residues conserved and the highest identity outside rotifers.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bdelloid rotifers make chorismate with their own shikimate pathway…*
 
 1. **Do bdelloids turn their chorismate into antifungal compounds, using enzymes acquired from microbes?** Best known for making nutrients, the shikimate pathway could instead help an animal fight infection. Bdelloids challenged with a fungus upregulate foreign gene clusters [8] resembling those that make polyketide and nonribosomal peptide antibiotics in bacteria. Chorismate is a plausible raw material, since enzymes from similar clusters turn it into salicylates [13] in many bacteria and into 3-hydroxybenzoate [14] in *Streptomyces conglobatus*. A defensive product might explain why some bdelloids keep a pathway that most animals do without.
 2. **Do some springtails build their aromatic repellents with a shikimate pathway of their own?** Animals may build more of their defensive chemistry from scratch than has been assumed. The springtail *Ceratophysella denticulata* contains unusual benzene derivatives, including an ant deterrent [15], whose rings bear oxygen on at least three adjacent carbons. Gallic acid, which shares this pattern, can be made by a shikimate pathway enzyme [16] of walnut or *Escherichia coli*, and some springtails also appear to encode the whole pathway. An answer could show whether animals draw aromatic rings straight from this pathway, bypassing amino acids.
+
+### Block `refs`
 
 1. Herrmann & Weaver 1999, Annual Review of Plant Physiology and Plant Molecular Biology. “THE SHIKIMATE PATHWAY.” Reviewed the seven-step shikimate pathway to chorismate, stating it occurs only in microorganisms and plants, never in animals, and is glyphosate’s target. [Link](https://pubmed.ncbi.nlm.nih.gov/15012217/)
 2. Richter et al. 2018, eLife. “Gene family innovation, conservation and loss on the animal stem lineage.” The shikimic acid pathway for aromatic amino acid synthesis was lost on the animal stem lineage, retained by choanoflagellates, and, citing earlier reports including [3], said to be regained in cnidarians via bacterial horizontal transfer. [Link](https://doi.org/10.7554/elife.34226)
@@ -94,7 +110,7 @@ Predicted rotifer proteins have the sequence features of shikimate enzymes. (a) 
 15. Möllerke et al. 2024, Chemical Science. “Identification of unique highly hetero-substituted benzenes as chemical weapons of springtails by a combination of trace analytical methods with DFT calculations and synthesis.” The springtail *Ceratophysella denticulata* contained three highly substituted benzenes without precedent in nature, one of which was shown to deter the ant *Lasius niger*. [Link](https://doi.org/10.1039/d4sc03182b)
 16. Muir et al. 2011, Plant Molecular Biology. “Mechanism of gallic acid biosynthesis in bacteria (Escherichia coli) and walnut (Juglans regia).” Purified shikimate dehydrogenases of walnut and *Escherichia coli* produced gallic acid in vitro from 3-dehydroshikimate, an intermediate of the shikimate pathway. [Link](https://doi.org/10.1007/s11103-011-9739-3)
 
-### A. ricciae assemblies
+### Block `dat1`: A. ricciae assemblies
 
 Three *Adineta ricciae* genome assemblies from one clonal culture, 2018 and 2021
 
@@ -102,7 +118,7 @@ Three *Adineta ricciae* genome assemblies from one clonal culture, 2018 and 2021
 - [GCA_905250025.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905250025.1/)
 - [GCA_905250095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905250095.1/)
 
-### Other bdelloid assemblies
+### Block `dat2`: Other bdelloid assemblies
 
 Genome assemblies of *A. vaga*, *A. steineri*, *Didymodactylos*, *Macrotrachela*, and *Rotaria*
 
@@ -124,7 +140,7 @@ Genome assemblies of *A. vaga*, *A. steineri*, *Didymodactylos*, *Macrotrachela*
 - [GCA_905332095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905332095.1/)
 - [GCA_905332105.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905332105.1/)
 
-### Bdelloid sequencing runs
+### Block `dat3`: Bdelloid sequencing runs
 
 *A. ricciae* genomic DNA and RNA-seq runs
 
@@ -133,7 +149,7 @@ Genome assemblies of *A. vaga*, *A. steineri*, *Didymodactylos*, *Macrotrachela*
 - [ERR4467412](https://www.ebi.ac.uk/ena/browser/view/ERR4467412)
 - [PRJEB39927](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB39927)
 
-### Springtail assemblies
+### Block `dat4`: Springtail assemblies
 
 Genome assemblies of five Poduromorpha springtail species
 
@@ -143,13 +159,13 @@ Genome assemblies of five Poduromorpha springtail species
 - [GCA_046563535.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046563535.1/)
 - [GCA_046254475.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046254475.1/)
 
-### Annelid data
+### Block `dat5`: Annelid data
 
 *Owenia fusiformis* assembly
 
 - [GCA_903813345.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903813345.2/)
 
-### Metagenome contigs
+### Block `dat6`: Metagenome contigs
 
 South African and Japanese metagenomes carrying bdelloid-like shikimate gene clusters
 

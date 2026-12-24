@@ -1,20 +1,36 @@
-# CC-060: Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells
+# Original Conjecture CC-060 — Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/60
-- Catalog version: 3 (2026-12-17T16:19:27Z)
-- Official content_sha256: 99d2331c8ef267198209fd56e12a2d12eb5fa3f6bd2d999bfee3056dc2cc8119
+- **Official URL**: https://conjectures.claude.com/c/60
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:27Z
+- **Content SHA-256**: `99d2331c8ef267198209fd56e12a2d12eb5fa3f6bd2d999bfee3056dc2cc8119`
 
-## Verbatim Catalog Text
+## Official Published Figures (7 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 37355 bytes | SHA-256 `257bbdc7e9c2cb77757e5b980d2879791d41f4c6f154d0217fec4ba397e814a4` | https://conjectures.claude.com/data/c/60/v3/files/257bbdc7e9c2cb77757e5b980d2879791d41f4c6f154d0217fec4ba397e814a4-37355/share.png
+- `figures/ev-lines-chart.svg` | HTTP 200 | 36200 bytes | SHA-256 `3dd858ead0fe2d30bc344558fc2b3f308889d0cfb4a9ad77edfc0febc8436c89` | https://conjectures.claude.com/data/c/60/v3/files/3dd858ead0fe2d30bc344558fc2b3f308889d0cfb4a9ad77edfc0febc8436c89-36200/figures/ev-lines-chart.svg
+- `figures/ev-molecules-chart.svg` | HTTP 200 | 32820 bytes | SHA-256 `4f42c0135afa1315a5c9ad0fe0ae7bc7c9aee2bd42022a906294c1bb4e1c2a4e` | https://conjectures.claude.com/data/c/60/v3/files/4f42c0135afa1315a5c9ad0fe0ae7bc7c9aee2bd42022a906294c1bb4e1c2a4e-32820/figures/ev-molecules-chart.svg
+- `figures/ev-fragments-chart.svg` | HTTP 200 | 42102 bytes | SHA-256 `7f1564431be96b61be59fec149811676e2be607f9c1918a8c4af28886c4b88cc` | https://conjectures.claude.com/data/c/60/v3/files/7f1564431be96b61be59fec149811676e2be607f9c1918a8c4af28886c4b88cc-42102/figures/ev-fragments-chart.svg
+- `figure.svg` | HTTP 200 | 49245 bytes | SHA-256 `a45684ab70ab665f74c9bfb4a05ba8a9ca81353a913a4f03b24b78d2060e1a71` | https://conjectures.claude.com/data/c/60/v3/files/a45684ab70ab665f74c9bfb4a05ba8a9ca81353a913a4f03b24b78d2060e1a71-49245/figure.svg
+- `figures/ev-spacers.svg` | HTTP 200 | 28742 bytes | SHA-256 `d85fb2e87cf236681c864db23f8604b10b25afa27d780fc92dec90571cc8d611` | https://conjectures.claude.com/data/c/60/v3/files/d85fb2e87cf236681c864db23f8604b10b25afa27d780fc92dec90571cc8d611-28742/figures/ev-spacers.svg
+- `figures/ev-eggs-chart.svg` | HTTP 200 | 37359 bytes | SHA-256 `f59af5bdd8d3fe3e83ffa818cb17225d4b18219c585296ae9dd97ede72334a84` | https://conjectures.claude.com/data/c/60/v3/files/f59af5bdd8d3fe3e83ffa818cb17225d4b18219c585296ae9dd97ede72334a84-37359/figures/ev-eggs-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The ciliate *Paramecium* builds its somatic genome by cutting out many DNA segments and rejoining their flanks exactly. Such precise, genome-wide excision has not been established in animals, even in those that eliminate DNA. If the conjecture is correct, microscopic animals called bdelloid rotifers would provide an example, excising segments much as the ciliate does. Because few copies of their genome would remain intact, sequencing would mostly recover the shortened copies. An animal would thus routinely cut and precisely rejoin its own chromosomes at more than a thousand sites, building its body from an edited version of the genome it inherits.
 
+### Block `sum`
+
 Like *Paramecium* [1][2], some copepods eliminate DNA from their somatic genome [3][4] and appear to rejoin the remaining DNA [5][6]. Elimination has also been proposed in some bdelloids of the genus *Adineta* other than *A. vaga* [7], although earlier measurements of bdelloid DNA content did not detect a substantial loss [8]. A reanalysis of *Adineta vaga* sequencing reads and assemblies now shows that about 1,450 segments with transposon-like ends are missing from most DNA molecules of both haplotypes. Where a segment is missing, its flanks are usually joined exactly, and where a rare segment is retained, neighboring segments are usually retained too. These two forms of DNA, with and without the segments, coexist even in lines founded from a single egg. In most samples from these lines, segments are also detected as free DNA, the expected product of excision. Bdelloid rotifers may thus precisely excise hundreds of segments from most copies of one inherited genome, producing both forms anew within a few generations (Fig. 1a).
+
+### Block `fig`
 
 ![A typical animal keeps its DNA, Paramecium excises segments, and the rotifer Adineta vaga may do so too, leaving few intact genome copies, many shortened ones and free segments, above bars showing that neighboring segments tend to be kept together (97% against 1.5%) and that read pairs spanning a segment end to end far exceed chance (1,958 against 3).](figure.svg)
 
 Bdelloid rotifers may precisely excise DNA segments from most copies of their genome. (a) A typical animal keeps its genome intact, whereas the ciliate *Paramecium* excises segments to build its somatic genome. In the animal *Adineta vaga*, about 1,450 segments with transposon-like ends (inward arrowheads) are missing from most DNA molecules of both haplotypes, with flanks usually joined exactly; few copies are intact. Solid outlines mark observed DNA, and dashed lines mark proposed excision, which has not been shown in living cells. (b) In *A. vaga* nanopore reads, a rare middle segment (one found in under 25% of molecules) is present in 97% of cases when both neighboring segments are present, but in 1.5% when both are missing. (c) Read pairs that span a segment exactly from end to end indicate free segments, the expected product of excision. One segment-rich line of a second *Adineta* species yielded 1,958 such pairs, compared with 3 expected by chance.
 
-### Long reads and assemblies of *Adineta vaga* reveal about 1,450 segments that are missing from most DNA molecules of both haplotypes.
+### Block `ev-molecules`: Long reads and assemblies of *Adineta vaga* reveal about 1,450 segments that are missing from most DNA molecules of both haplotypes.
 
 In a reanalysis of published *A. vaga* data, including the reference genome [9], an estimated 1,350–1,650 sites occurred in two forms, with and without a segment (Fig. 3a). Where the segment was missing, its flanks were usually joined exactly (98% of junctions near segment ends in four short-read runs). If the two forms were ordinary alleles, each segment would be confined to one haplotype. Instead, the rarest segments nearly always occurred on both haplotypes, at similar overall frequencies (5.6% and 5.1% of molecules; Fig. 3b). Neighboring segments also tended to be retained together: in nanopore reads [10], an otherwise rare segment (under 25% of molecules) was present in 97% of cases when both neighbors were present, but in only 1.5% when both were missing (Fig. 1b). HiFi reads from a second culture of the same clone (AD008) reproduced this linkage for segments found in up to 15% of molecules. Finally, the segments share a degenerate motif at both ends, in opposite orientations. These ends remotely resemble those of Zator-like transposons, which, however, duplicate three nucleotides, whereas the segments’ junctions usually retain one or two. The ends occur in four bdelloid genera. In one of these, *Macrotrachela*, 851 sites with such ends likewise had two forms, and most (722) retained the segment in only 2–25% of molecules. By contrast, control inserts without these ends seldom fell in this range (20 of 151). In *Macrotrachela* as in *Adineta*, these ends thus mark hundreds of segments that most molecules lack.
 
@@ -35,7 +51,7 @@ In the rotifer *Adineta vaga*, about 1,450 segments are missing from most DNA mo
 - **Method** Segment ends (about 24 nucleotides) were identified with a sequence score trained on *Rotaria* assemblies, and a custom program scored each segment as present or missing on each molecule. Exactness was assessed for 1,951 junctions within four nucleotides of segment ends, allowing one or both flanking nucleotides to remain. The 114 tests of the conjecture, including that of linkage, were specified in advance but were selected afterward from about 1,500 predictions. The haplotype comparison and the nanopore count of three neighboring segments were exploratory. The unguided spacer alignment missed a decoy control specified in advance at four of six sites (all six, second parser); low-complexity decoys scored only at other phases. For the spacer counts, loci resembling toxin families were excluded, and loci were found by their end motif.
 - **Outputs** Presence or absence of each segment on each molecule, junction sequences, and segment frequencies for each haplotype and sample.
 
-### Short reads of 22 lines founded from single eggs suggest that DNA molecules with and without the segments come from one inherited genome.
+### Block `ev-lines`: Short reads of 22 lines founded from single eggs suggest that DNA molecules with and without the segments come from one inherited genome.
 
 In reanalyzed reads of *A. vaga* clone AD008 [10], every line founded from a single egg contained both forms of DNA, with the rarest segments present in 4–19% of reads. This result argues against a mixture of clones, because one egg gives rise to only one clone. However, each egg might carry the two forms as separately inherited genomes. In that case, a haplotype lost from one genome should survive in the other. To test this prediction, reads of the lost haplotype were counted in regions where a line had undergone loss of heterozygosity. In the main test, 16 regions yielded only 836 such reads, compared with 2,015 expected under separate inheritance (Fig. 4). Nearly all of the observed reads came from one region, and each of the other regions yielded under 35% of its expected reads. Lost haplotypes were already scarce (67 reads, compared with 317 expected) in four young lines that had grown for only about three to six generations (Fig. 4). These deficits suggest that one inherited genome gives rise to both forms anew within a few generations.
 
@@ -50,7 +66,7 @@ Scarce reads of lost haplotypes suggest that DNA with and without transposon-lik
 - **Method** Segment frequencies were calculated from read counts. Loss of heterozygosity was scored in 20 runs, and reads of lost haplotypes were counted beside segments in about 30 regions. Of these, 16 previously unexamined regions formed the main test. Each young line descended from one egg of an irradiated mother and was about a month old. Thresholds for the main test and the young lines were specified in advance. The pooled counts, the omission of the copy-number gain, and the water flea count were exploratory.
 - **Outputs** Segment frequencies in each run, and observed and expected reads of lost haplotypes in each region.
 
-### Sequencing reads from two *Adineta* species indicate that segments also occur as free DNA, the expected product of excision.
+### Block `ev-fragments`: Sequencing reads from two *Adineta* species indicate that segments also occur as free DNA, the expected product of excision.
 
 Published short-read data were searched for two signatures of a free segment: reads that start at its first nucleotide, and read pairs that span it exactly from end to end. Such end-to-end pairs appeared in 25 of 28 sequencing runs of *A. vaga* clone AD008 [10]. Line L9 [11], from a second *Adineta* species, showed both signatures and yielded 1,958 end-to-end pairs, compared with 3 expected by chance (Fig. 1c). Long reads of two AD008 cultures also captured 21 free molecules of 2,600–46,600 nucleotides. However, DNA extraction could itself have released the segments, so *A. vaga* samples that had been fixed with formaldehyde before extraction were also examined. In one such sample, ChIP-seq input DNA [12], read starts were still enriched 8.1-fold at segment ends, compared with 1.3-fold at similar but uncut control ends (Fig. 5). Another fixed sample, a Hi-C library [9], likewise contained an excess of end-to-end pairs. Together, these two fixed samples argue against release of the segments solely during sample preparation.
 
@@ -65,7 +81,7 @@ Sequencing reads start preferentially at segment ends, indicating that some segm
 - **Method** End-to-end pairs were compared with the number expected by chance. Read starts at the first nucleotide of a segment were compared with starts at surrounding positions and at control ends. A long molecule was counted as free if it was bounded by both ends of one segment (11 molecules) or by two ends of long-distance cuts (10 molecules, 5 of them on ends that no assembly links). The AD008, L9, ChIP-seq input, and Hi-C tests were specified in advance, as was the search that found four of the long molecules. The other long-molecule searches were exploratory.
 - **Outputs** End-to-end pairs and fold enrichment of read starts in each sample, and the number and length of free long molecules.
 
-### Long reads and Hi-C from other bdelloids show that rare segments are overrepresented in one egg library and appear confined to some nuclei.
+### Block `ev-eggs`: Long reads and Hi-C from other bdelloids show that rare segments are overrepresented in one egg library and appear confined to some nuclei.
 
 To test whether the germline retains segments that embryos excise, eggs and whole animals were compared in line L1 [11], which appears to belong to a second *Adineta* species. The comparison used 575 segments, chosen because they were rare in the animals (under 30% of short reads). In four runs of one published egg library [12], these segments were present in 23% of long reads, compared with 9% of short reads from the animals (Fig. 6a). Six further runs, scored for separately chosen segments, showed a similar difference (26% in eggs and 12% in animals), whereas ordinary indels scored in the same reads did not differ (51% and 49%; Fig. 6a). In a read-type control, long reads of *A. vaga* clone AD008 showed segments present in only 6.8% of calls (one read scored for one segment). To test whether only some nuclei retain the segments, DNA of wild bdelloids was examined in six Hi-C libraries of peat moss. Because Hi-C joins DNA from the same nucleus, segments confined to some nuclei should pair with one another, even across chromosomes. Indeed, rare segments (up to 12% of reads) formed 79 interchromosomal pairs, compared with 11 expected by chance (Fig. 6b). Such a segment was present in 63% of cases when the partner site on the other chromosome retained its segment, but in only 1% when that site did not. In these wild bdelloids, molecules with and without the segments thus appear to occupy different nuclei. Nuclei of two genome sizes were reported in *A. ricciae* [7], but these segments make up at most about 1% of the genome.
 
@@ -80,12 +96,14 @@ Rare segments, DNA stretches missing from most reads, are overrepresented in one
 - **Method** Lines L1 and L9, published as *A. vaga* [11], were assigned to a probable second species by sequence comparison. The 575 segments were drawn from those found in L9 and were scored once per egg molecule. The AD008 control was scored once per sequencing pass, for 251 of the rarest segments. The scoring rule and the 25% threshold were fixed before most egg reads were examined, whereas the first comparison with animals was post hoc. In Hi-C reads, segments were identified without an assembly and placed on chromosomes by *A. vaga* gene order. Hi-C thresholds were specified in advance, but the count of segment pairs was exploratory; the prespecified test, on read pairs, failed in one library.
 - **Outputs** Calls of presence or absence for each segment and sample, and Hi-C contacts within and between the two forms of DNA.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If bdelloid rotifers precisely excise hundreds of DNA segments from most copies of their genome…*
 
 1. **Has precise excision let transposons settle inside bdelloid genes that only somatic cells need?** Removing transposons from somatic cells could also shelter them in the inherited genome. Precisely excised sequences interrupt 47% of genes [16] in *Paramecium*, and DNA elements in certain cyanobacteria often interrupt genes used by the specialized cells that excise these elements [17]. If the bdelloid germline keeps the transposon-like segments, they should be harmful in genes used there but tolerated in genes needed only after excision. An answer might show whether bdelloids now depend on excision to make working genes.
 2. **Have bdelloids, like *Paramecium*, dedicated some of their duplicated DNA repair genes to excision?** Bdelloids are known for surviving accidental DNA breakage, but routinely cutting their own chromosomes may also have shaped their repair machinery. *Adineta vaga* keeps three to eight copies of end-joining repair genes [18], whereas nearly all other animals have one. Such copies can specialize: in *Paramecium*, even the cutting step requires a development-specific version [19] of the end-joining protein Ku80. A bdelloid counterpart could show that an animal independently evolved the same safeguard, excising DNA only when repair is ready.
+
+### Block `refs`
 
 1. Arnaiz et al. 2012, PLoS Genetics. “The *Paramecium* Germline Genome Provides a Niche for Intragenic Parasitic DNA: Evolutionary Dynamics of Internal Eliminated Sequences.” Sequencing *Paramecium tetraurelia* germline DNA cataloged about 45,000 internal eliminated sequences and showed that the domesticated *piggyBac* transposase PiggyMac is required for excising all of them. [Link](https://doi.org/10.1371/journal.pgen.1002984)
 2. Sellis et al. 2021, PLoS Biology. “Massive colonization of protein-coding exons by selfish genetic elements in *Paramecium* germline genomes.” Among conserved internal eliminated sequences of *Paramecium* germline genomes, one contained a protein-coding gene oriented opposite to its host gene and likely expressed before excision. [Link](https://doi.org/10.1371/journal.pbio.3001309)
@@ -107,7 +125,7 @@ Rare segments, DNA stretches missing from most reads, are overrepresented in one
 18. Hecox-Lea and Welch 2018, BMC Evolutionary Biology. “Evolutionary diversity and novelty of DNA repair genes in asexual Bdelloid rotifers.” In *Adineta vaga*, nonhomologous end-joining genes were retained in three to eight copies, compared with two to four for most loci, and some showed signs of divergent function. [Link](https://doi.org/10.1186/s12862-018-1288-9)
 19. Marmignon et al. 2014, PLoS Genetics. “Ku-Mediated Coupling of DNA Cleavage and Repair during Programmed Genome Rearrangements in the Ciliate Paramecium tetraurelia.” In *Paramecium tetraurelia*, depleting Ku80c, one of three Ku80 paralogs, abolished cutting at the ends of germline segments, which then remained in the somatic genome. [Link](https://doi.org/10.1371/journal.pgen.1004552)
 
-### AD008 line reads
+### Block `dat1`: AD008 line reads
 
 Short reads of 28 runs of 22 *A. vaga* AD008 lines and nanopore reads of one line
 
@@ -120,7 +138,7 @@ Short reads of 28 runs of 22 *A. vaga* AD008 lines and nanopore reads of one lin
 - [SRR23306593](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23306593)
 - [SRR23306607](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23306607)
 
-### Second AD008 culture
+### Block `dat2`: Second AD008 culture
 
 Accurate long reads of a second culture of the *A. vaga* AD008 clone
 
@@ -128,7 +146,7 @@ Accurate long reads of a second culture of the *A. vaga* AD008 clone
 - [SRP629282](https://www.ncbi.nlm.nih.gov/sra/?term=SRP629282)
 - [SRR35653256](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35653256)
 
-### Wild Adineta lines
+### Block `dat3`: Wild Adineta lines
 
 Short reads of wild *Adineta* lines, including L1 and L9, and an L1 assembly
 
@@ -140,7 +158,7 @@ Short reads of wild *Adineta* lines, including L1 and L9, and an L1 assembly
 - [SRR8135134](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8135134)
 - [GCA_013411005.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013411005.1/)
 
-### Eggs and fixed chromatin
+### Block `dat4`: Eggs and fixed chromatin
 
 PacBio reads of L1 egg DNA and chromatin input of *A. vaga* ground and then formaldehyde-fixed
 
@@ -152,7 +170,7 @@ PacBio reads of L1 egg DNA and chromatin input of *A. vaga* ground and then form
 - [SRR10408973](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10408973)
 - [GCA_021403095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_021403095.1/)
 
-### A. vaga assemblies
+### Block `dat5`: A. vaga assemblies
 
 Chromosome-scale, 2013 and 2018 *A. vaga* assemblies, Hi-C, noisy long reads, and 2013 sequencing runs
 
@@ -166,7 +184,7 @@ Chromosome-scale, 2013 and 2018 *A. vaga* assemblies, Hi-C, noisy long reads, an
 - [ERP002115](https://www.ncbi.nlm.nih.gov/sra/?term=ERP002115)
 - [ERR321927](https://www.ebi.ac.uk/ena/browser/view/ERR321927)
 
-### Moss Hi-C and rice-root libraries
+### Block `dat6`: Moss Hi-C and rice-root libraries
 
 Hi-C libraries of six *Sphagnum* species and a circle-enriched rice-root library, all containing wild bdelloid DNA
 
@@ -178,7 +196,7 @@ Hi-C libraries of six *Sphagnum* species and a circle-enriched rice-root library
 - [ERR12259833](https://www.ebi.ac.uk/ena/browser/view/ERR12259833)
 - [ERR10889851](https://www.ebi.ac.uk/ena/browser/view/ERR10889851)
 
-### Bdelloid spacer genes
+### Block `dat7`: Bdelloid spacer genes
 
 Assemblies of *Rotaria* and *Macrotrachela quadricornifera*, and reads of three *M. quadricornifera* clones (PRJNA773114)
 
@@ -197,7 +215,7 @@ Assemblies of *Rotaria* and *Macrotrachela quadricornifera*, and reads of three 
 - [SRR16518226](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16518226)
 - [SRR16518229](https://www.ncbi.nlm.nih.gov/sra/?term=SRR16518229)
 
-### Comparison rotifer assemblies
+### Block `dat8`: Comparison rotifer assemblies
 
 Nine *Rotaria socialis* assemblies and *Brachionus* assemblies of ten species
 
@@ -229,6 +247,6 @@ Nine *Rotaria socialis* assemblies and *Brachionus* assemblies of ten species
 - [GCA_006352485.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_006352485.1/)
 - [GCA_025491095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025491095.1/)
 
-### Acknowledgment
+### Block `dat9`: Acknowledgment
 
 We thank the Darwin Tree of Life Project (ERP150346, ERP173417), the Aquatic Symbiosis Genomics Project (ERP161972) and the Canadian BioGenome Project (SRP713649) for public reads.

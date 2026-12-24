@@ -1,20 +1,33 @@
-# CC-112: Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies
+# Original Conjecture CC-112 — Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies
 
-- Official URL: https://conjectures.claude.com/genome-gazing/112
-- Catalog version: 3 (2026-12-17T16:20:00Z)
-- Official content_sha256: cecae177d0cd3f95a193e03a8b6321c6b10f88bbe2abf13e4fd76472bb02b3c2
+- **Official URL**: https://conjectures.claude.com/c/112
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:00Z
+- **Content SHA-256**: `cecae177d0cd3f95a193e03a8b6321c6b10f88bbe2abf13e4fd76472bb02b3c2`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 42511 bytes | SHA-256 `08d3adb6755bea22d131d8330b14edcbf45235c0c01d1794c6acbfc81f076592` | https://conjectures.claude.com/data/c/112/v3/files/08d3adb6755bea22d131d8330b14edcbf45235c0c01d1794c6acbfc81f076592-42511/share.png
+- `figures/ev-codons-chart.svg` | HTTP 200 | 22533 bytes | SHA-256 `19de9f3683cde244c362d9f391097a3b2c1cdb09dd4fe777b9908a253cb3b7d3` | https://conjectures.claude.com/data/c/112/v3/files/19de9f3683cde244c362d9f391097a3b2c1cdb09dd4fe777b9908a253cb3b7d3-22533/figures/ev-codons-chart.svg
+- `figures/ev-peptides-chart.svg` | HTTP 200 | 33314 bytes | SHA-256 `2233f3d790f0ba104a5f1feabafb110726ccf1e296a5cd171fec09dcd21febaa` | https://conjectures.claude.com/data/c/112/v3/files/2233f3d790f0ba104a5f1feabafb110726ccf1e296a5cd171fec09dcd21febaa-33314/figures/ev-peptides-chart.svg
+- `figure.svg` | HTTP 200 | 34766 bytes | SHA-256 `c8fb754b7a4d32cafc79c6b929b9191c9a7cc5704ef099934d1ec2ad91845b2d` | https://conjectures.claude.com/data/c/112/v3/files/c8fb754b7a4d32cafc79c6b929b9191c9a7cc5704ef099934d1ec2ad91845b2d-34766/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Microbial mimicry of host proteins is known mainly from pathogens and often involves only a short motif. If the conjecture is correct, resident gut bacteria in horses would make and export longer, near-exact fragments of host proteins, including the gut’s main antibody, immunoglobulin A (IgA), and its transport receptor pIgR. In IgA-rich mucus, the exported fragments could act as decoys or signals. More broadly, antibody sequences in the gut would not always be made by the host.
 
+### Block `sum`
+
 Parasites and gut bacteria can encode host-like sequences, from short peptides [1][2] to a secreted ubiquitin homolog [3][4]. Antibody-like bacterial sequences have also been reported, but without a test for contamination [5]. Gut metagenomes of horses and other equids now reveal small, apparently bacterial genes predicted to encode exact or near-exact fragments of horse proteins. These fragments chiefly match antibodies and the polymeric immunoglobulin receptor pIgR, and one fragment is identical to 32 residues of the commonest IgA allele in domestic horses (Fig. 1a). Yet taken together, the tested fragments share only 28% of their codons with the horse, no more than expected by chance, which argues against contamination with horse DNA. Moreover, both assemblies and raw reads show such fragments joined to a bacteriocin-type export signal. Uncultured equid gut bacteria may thus encode and export fragments of secreted horse gut proteins, above all antibodies and pIgR.
+
+### Block `fig`
 
 ![A horse makes whole IgA and pIgR, while a gut bacterium carrying a small gene with mostly different codons may export matching fragments of them, above bar charts showing that predicted peptides match horse proteins more often than controls and that the fragments share the horse’s codons only at chance level.](figure.svg)
 
 Horse gut bacteria may encode and export fragments of host antibodies and the polymeric immunoglobulin receptor (pIgR). (a) Apparently bacterial genes are predicted to encode an export signal joined to a fragment matching a horse protein, such as immunoglobulin A (IgA; 32 identical residues in one example) or pIgR (exact or near-exact match). Wavy lines mark shared sequence, solid outlines mark observations, and dashes mark proposals, including peptide export (dashed arrow). (b) Of 9,830 predicted bacterial peptides that follow an export signal in equid gut metagenomes, 45 match horse proteins, including 13 at universally conserved motifs. In the controls, the same peptides give 13–26 matches to proteins of other hosts and, with their residues shuffled, 3 matches to horse proteins. (c) At 697 residues identical to those in horse antibodies or pIgR, pooled fragment genes share 194 codons (28%) with the horse, compared with 204 expected by chance. By contrast, the contamination control (metagenome sequences classed as horse DNA) shares 90–100% of codons, which argues against contamination as the source of the fragment genes. Pale bar extensions in b and c show ranges.
 
-### Metagenome assemblies from equid guts contain small, apparently bacterial genes predicted to encode exact or near-exact fragments of secreted horse proteins, chiefly antibodies and pIgR.
+### Block `ev-peptides`: Metagenome assemblies from equid guts contain small, apparently bacterial genes predicted to encode exact or near-exact fragments of secreted horse proteins, chiefly antibodies and pIgR.
 
 Equid metagenome assemblies from 14 studies, mostly of gut samples, were searched for genes encoding a double-glycine leader, which directs the export of many bacteriocins and of the plant hormone mimic RaxX [6]. The peptide that follows each leader (the core) was then compared with horse proteins, and 45 of 9,830 cores matched (Fig. 1b). By contrast, reversed cores gave only 1 match and shuffled cores gave 3 (Fig. 2a). After horse DNA was excluded, cores also matched horse proteins more often than small leaderless genes did. Thirteen of the 45 matches were to universally conserved motifs, but the rest were to fragments of secreted proteins: antibody chains, the polymeric immunoglobulin receptor (pIgR), or apolipoprotein A-I (Fig. 2a). To test whether the resemblance is specific to equid proteins, fragments from a separate discovery search were also compared with the proteins of an outgroup, the black rhinoceros (Fig. 2b). The equid protein was the closer match in 30 of 31 gene lineages (groups of genes that share DNA sequence). Two comparisons with more species also favored equids, although another animal matched at least as well for a minority of fragments (19 of 87 in one comparison and 10 of 40 in the other). Most fragments are thus closest to equid proteins, but often by a narrow margin.
 
@@ -29,7 +42,7 @@ Apparently bacterial genes from equid guts are predicted to encode horse protein
 - **Method** Custom programs compared the 9,830 cores and their controls with the horse proteome, and export was inferred from the leader. The outgroup comparison used lineages from a separate discovery search, and the wider comparisons covered about 90 animals (87 fragments) and nine other mammals (40 fragments). To test abundance, matches from the discovery search were compared with spectrum counts from human gut fluid, and matches to whole equid proteomes were compared with the hindgut expression of genes with a signal peptide. The threefold enrichment threshold and the test for host residues in six fragments were specified in advance. The choice of gene family (in which 334 of 6,053 cores matched other proteins) and the exclusion of horse DNA were exploratory.
 - **Outputs** Horse protein matches per 9,830 cores or control sequences, the length and amino acid identity of each fragment, and the best ungapped alignment scores against equid and rhinoceros proteins for each lineage.
 
-### Raw reads from four laboratories argue against chimeric assembly of these genes, which recur mostly in equid samples.
+### Block `ev-reads`: Raw reads from four laboratories argue against chimeric assembly of these genes, which recur mostly in equid samples.
 
 Because an assembly can join unrelated sequences, unassembled reads were searched for the junction between a putative export leader and a horse-matching fragment. In 11 sequencing runs, 75 reads spanned such a junction, showing that both parts are encoded on the same DNA molecule. In principle, this DNA could still be a contaminant, like the human DNA that occurs in many assemblies [7] and has produced spurious bacterial proteins [8]. However, the 75 reads did not share any 25-nucleotide sequence with the horse genome. Nor did the genes resemble laboratory constructs, as they lacked five features of synthetic libraries, including adapters and optimized codons. Moreover, junctions recurred in each of six runs from horse manure but were not found in horse serum, horse placenta, or 12 horse-free control runs. The fragments also recurred in an independent survey of 42 equid gut metagenomes chosen by metadata alone. After DNA identical to the horse reference genome was excluded, 35 of these metagenomes still encoded exact 12-residue stretches of horse IgA, pIgR, or antibody lambda light chain. Together, these results argue against contamination with either horse DNA or synthetic DNA.
 
@@ -40,7 +53,7 @@ Because an assembly can join unrelated sequences, unassembled reads were searche
 - **Method** Junction reads were identified by k-mer search, and every 25-mer in these reads and their mates was sought in the horse genome. The five features of synthetic libraries were fixed lengths, even tiling, adapters, optimized codons, and two tryptic ends. The host of the main horse study was inferred from another publication and from horse mitochondrial DNA. The independent survey searched reads in all six frames with a separate custom program and excluded one frequent peptide that belongs to an unrelated protein. The exclusions of this peptide and of the saliva samples were exploratory, whereas the thresholds for manure runs (at least four positive) and non-equid samples were specified in advance.
 - **Outputs** Counts of junction reads for each gene and run, of positive runs in each sample set, and of 25-mers shared with the horse genome.
 
-### Pooled codon comparisons show that the fragments share the horse’s codons only at chance level, arguing against contamination with horse DNA.
+### Block `ev-codons`: Pooled codon comparisons show that the fragments share the horse’s codons only at chance level, arguing against contamination with horse DNA.
 
 The fragments were compared with the horse’s genes codon by codon, because contaminating or recently captured horse DNA would retain the same synonymous codons. The comparison covered 40 gene lineages (groups of genes that share DNA sequence) from equid gut contigs. These lineages encoded fragments of IgA, pIgR, or the antibody lambda constant region, and most matched at least 14 horse residues exactly. Yet of 697 matching residues, only 194 (28%) had the same codon as in the horse (Figs. 1c, 3). This count lies within the 95% range expected by chance (181–226 codons), and a separate analysis also found chance-level identity. After Holm correction for multiple testing, individual lineages did not exceed chance either. Their codon identity was at most 64% (67% in one contig), compared with 90–100% in contig sequences classed as horse DNA (Fig. 3). These results argue against both contamination and recent capture.
 
@@ -55,7 +68,7 @@ Pooled gene fragments from equid gut contigs share the horse’s codons only at 
 - **Method** Contigs (Logan v1.2) were searched with protein k-mers for ungapped matches of at least 12 of 16 residues, or 14 overall. Matches were grouped into lineages if their DNA shared a 15-mer within the fragment. An overlapping set of genes from the discovery search was analyzed separately. Sequences at least 90% identical to horse or human sequences over 60 nucleotides were classed post hoc as animal DNA. Codons were compared at identical residues other than methionine and tryptophan, with each lineage counted once. The GC-matched null model used codon frequencies of the unmatched cores, and power was estimated from simulated copies. The codon test was specified in advance, whereas the analysis of the two IgA lineages was exploratory.
 - **Outputs** Observed and expected numbers of matching codons, for each lineage and pooled, and detection power at each level of synonymous divergence.
 
-### Genomic context and allele variation leave open whether the fragments arose de novo or through an old capture of host sequence.
+### Block `ev-origin`: Genomic context and allele variation leave open whether the fragments arose de novo or through an old capture of host sequence.
 
 Three routes of origin were examined for 35 families of horse-matching genes. Two of these routes would create the fragments de novo, as can occur for other host-like peptides [9]. In the first, a diversity-generating retroelement would hypermutate a gene by reverse transcribing a nearby template, and selection would follow. However, the expected templates and reverse transcriptase genes were not found near the 12 families that could be assessed. In the second route, stepwise selection would build each fragment through intermediates that only partly match the horse protein. This route has only partial support for the horse fragments, because their alleles clustered around a nearly complete match and no complete series was found, although changes at positions where equids have several alleles reached another equid allele about twice as often as expected (14 compared with 7.2), partly because these positions tolerate change. The third route is capture from the host, as proposed for genes of a coral symbiont [10]. Chance-level codon identity argues against a recent capture, and an old one would require strong purifying selection to preserve the amino acids while synonymous substitutions replaced the horse’s codons. Such long-term selection was neither shown nor ruled out by the few variants in nine gene lineages (ratio of nonsynonymous to synonymous polymorphism, pN/pS, 0.43; interval 0.15–1.24). The data thus do not demonstrate any of the three routes.
 
@@ -66,12 +79,14 @@ Three routes of origin were examined for 35 families of horse-matching genes. Tw
 - **Method** The routes were examined in different gene sets. Templates and reverse transcriptase genes were sought within 20 kb of each locus, and the codons of each allele were compared with the horse’s. The ratio of nonsynonymous to synonymous polymorphism (pN/pS) was estimated, with an exact interval, from raw-read pileups of nine gene lineages (10 nonsynonymous and 9 synonymous variants). The predictions of horse-like codons and of templates near at least five lineages were specified in advance for the 40 gene lineages of the codon comparison and then applied to the families. The comparison with known templates was exploratory. In another exploratory analysis, changes between genes differing at no more than three other codons, each form in at least two runs, were counted once per lineage, position and residue pair and compared with the substitution spectrum of unmatched cores.
 - **Outputs** Templates and reverse transcriptase genes near each family, the codon identity of each allele to the horse, and pN/pS.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If horse gut bacteria encode and export fragments of host antibodies and of the receptor pIgR…*
 
 1. **Do the fragments act as bacterial pheromones whose receptors also detect digested horse IgA or pIgR?** A host-like pheromone would let bacteria sense one another and their host through a single receptor. The fragments’ double-glycine export motif also occurs in a *Streptococcus pneumoniae* pheromone precursor [11], and group A *Streptococcus* can sense a short piece of a human peptide [12]. If a bacterial receptor first evolved to detect digested IgA, pheromones selected to fit it could come to resemble IgA without gene transfer. An answer might show whether host mimicry can serve communication among bacteria rather than immune evasion.
 2. **Does the same bacterial fragment calm or provoke T cells, depending on the horse’s IgA alleles?** Inherited differences in what counts as self could make individuals respond differently to one gut bacterium. Certain IgG peptides can activate human regulatory T cells [13], which calm immunity, whereas in a mouse model, gut *Bacteroides* peptides resembling heart myosin prime self-reactive T cells [14]. One fragment matches 32 residues of domestic horses’ commonest IgA allele, so horses with that sequence might tolerate it while others react. An answer could reveal whether immunity against imperfect copies keeps the mimicry so close.
+
+### Block `refs`
 
 1. Ludin et al. 2011, PLoS ONE. “Genome-Wide Identification of Molecular Mimicry Candidates in Parasites.” Parasite 14-mers fully identical to human proteins were found in *Brugia malayi* (4), *Cryptosporidium parvum* (1), *Plasmodium falciparum* (13), and *Schistosoma mansoni* (15), none from scrambled controls. [Link](https://doi.org/10.1371/journal.pone.0017546)
 2. Negi et al. 2017, PLoS ONE. “Gut bacterial peptides with autoimmunity potential as environmental trigger for late onset complex diseases: In–silico study.” A computational search of gut bacterial proteins found many short peptides identical to human ones and predicted to bind HLA class II. [Link](https://doi.org/10.1371/journal.pone.0180518)
@@ -88,7 +103,7 @@ Three routes of origin were examined for 35 families of horse-matching genes. Tw
 13. Groot et al. 2013, Clinical and Developmental Immunology. “Tregitope Peptides: The Active Pharmaceutical Ingredient of IVIG?” Certain peptides from the heavy and light chains of IgG activated regulatory T cells when added to human blood cells ex vivo. [Link](https://doi.org/10.1155/2013/493138)
 14. Gil-Cruz et al. 2019, Science. “Microbiota-derived peptide mimics drive lethal inflammatory cardiomyopathy.” In a mouse model of myocarditis, helper T cells reactive to cardiac myosin were initially primed by mimic peptides from commensal gut *Bacteroides*. [Link](https://doi.org/10.1126/science.aav3487)
 
-### Equid gut metagenomes
+### Block `dat1`: Equid gut metagenomes
 
 Public gut metagenome runs of horses, Przewalski’s horses, donkeys, onagers, and zebras
 
@@ -98,7 +113,7 @@ Public gut metagenome runs of horses, Przewalski’s horses, donkeys, onagers, a
 - [ERR4083928](https://www.ebi.ac.uk/ena/browser/view/ERR4083928)
 - [ERR6929699](https://www.ebi.ac.uk/ena/browser/view/ERR6929699)
 
-### Equid and rhinoceros genomes
+### Block `dat2`: Equid and rhinoceros genomes
 
 Genome assemblies of horse, Przewalski’s horse, donkey, zebra, and black rhinoceros
 
@@ -109,7 +124,7 @@ Genome assemblies of horse, Przewalski’s horse, donkey, zebra, and black rhino
 - [GCF_021613505.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_021613505.1/)
 - [GCF_020826845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020826845.1/)
 
-### Horse reference proteins
+### Block `dat3`: Horse reference proteins
 
 Horse pIgR, J chain, ApoA-I, albumin, transferrin, and pancreatic lipase proteins
 
@@ -121,13 +136,13 @@ Horse pIgR, J chain, ApoA-I, albumin, transferrin, and pancreatic lipase protein
 - [NP_001075415.2](https://www.ncbi.nlm.nih.gov/protein/NP_001075415.2)
 - [NP_001157421.1](https://www.ncbi.nlm.nih.gov/protein/NP_001157421.1)
 
-### Equid gut genome bins
+### Block `dat4`: Equid gut genome bins
 
 Genome bins of *Darwinimomas* and *Crickella* from equid gut metagenomes
 
 - [GCA_045600945.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_045600945.1/)
 - [GCA_045639825.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_045639825.1/)
 
-### Human transcripts
+### Block `dat5`: Human transcripts
 
 GENCODE v44 human transcripts used to flag animal DNA

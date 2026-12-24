@@ -1,20 +1,34 @@
-# CC-148: In some termite guts, a flagellate’s mRNAs may be edited mainly at adenosines followed by uridine
+# Original Conjecture CC-148 — In some termite guts, a flagellate’s mRNAs may be edited mainly at adenosines followed by uridine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/148
-- Catalog version: 1 (2026-12-17T16:20:28Z)
-- Official content_sha256: 948be7d680c5ef1c21b58e10a0c4399e851f621651af8efb9830b553fc7ca8e5
+- **Official URL**: https://conjectures.claude.com/c/148
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:28Z
+- **Content SHA-256**: `948be7d680c5ef1c21b58e10a0c4399e851f621651af8efb9830b553fc7ca8e5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 43696 bytes | SHA-256 `665a83a8dd5786ef411833250be6c459ddce3cb05217609b1691828bae9bf6df` | https://conjectures.claude.com/data/c/148/v1/files/665a83a8dd5786ef411833250be6c459ddce3cb05217609b1691828bae9bf6df-43696/share.png
+- `figures/ev-editing-chart.svg` | HTTP 200 | 19865 bytes | SHA-256 `c087fdf6a2dd0140efed5f9adde0b27070954c140c8d6da2e7d057a9dfefc278` | https://conjectures.claude.com/data/c/148/v1/files/c087fdf6a2dd0140efed5f9adde0b27070954c140c8d6da2e7d057a9dfefc278-19865/figures/ev-editing-chart.svg
+- `figure.svg` | HTTP 200 | 35084 bytes | SHA-256 `e1d8293bcae27da082f795f14e62d07fd7a8e75d71288f0fde9843d40ada54ba` | https://conjectures.claude.com/data/c/148/v1/files/e1d8293bcae27da082f795f14e62d07fd7a8e75d71288f0fde9843d40ada54ba-35084/figure.svg
+- `figures/ev-owner-chart.svg` | HTTP 200 | 59746 bytes | SHA-256 `e241733df0d2fd54dd29c57c757498cf37dd8893996bfe6ea2ea57b18c42747f` | https://conjectures.claude.com/data/c/148/v1/files/e241733df0d2fd54dd29c57c757498cf37dd8893996bfe6ea2ea57b18c42747f-59746/figures/ev-owner-chart.svg
+- `figures/ev-survey-chart.svg` | HTTP 200 | 49410 bytes | SHA-256 `ea37fd79bb1b40fc63993da134dd7d6b32569d204b277d14d6c811a029b80b44` | https://conjectures.claude.com/data/c/148/v1/files/ea37fd79bb1b40fc63993da134dd7d6b32569d204b277d14d6c811a029b80b44-49410/figures/ev-survey-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In A-to-I RNA editing, deaminases convert adenosine to inosine, which is read as guanosine and can alter the encoded protein. These enzymes typically recognize RNA structures, such as duplexes and hairpin loops. If the conjecture is correct, a deaminase proposed to act in a termite gut flagellate would recognize a simple sequence, adenosine followed by uridine, so its targets would include the start codon, AUG. Beyond altering proteins, RNA editing could thus erase the signal that starts their synthesis.
 
+### Block `sum`
+
 Even enzymes that recognize RNA structure favor certain nucleotides beside the edited adenosine [1][2][3][4][5], and editing in one fungus depends more on sequence than on structure [6]. However, natural editing is not known to single out adenosines followed by uridine (ApU sites). RNA-seq data now reveal A-to-G changes concentrated at these sites in some dissected guts of the termite *Reticulitermes flavipes* (Fig. 1a). The affected mRNAs trace to a single gut symbiont, an oxymonad flagellate. In one termite colony, rare copies of these mRNAs are changed at 67–93% of their ApU sites (counted in raw reads) but at few other adenosines (Fig. 1b). The changes turn AUG into GUG, and they extend to sites created by splicing, as expected of a process acting on RNA. In some termite guts, an unidentified deaminase may therefore edit the oxymonad’s mRNAs and erase their start codons, selecting adenosines by the following nucleotide rather than by RNA structure (Fig. 1a).
+
+### Block `fig`
 
 ![A typical deaminase edits an adenosine in an RNA hairpin, whereas an unidentified deaminase may edit adenosines followed by U in rare copies of an oxymonad mRNA and turn the AUG start codon into GUG, with bar charts showing that the changes concentrate at ApU sites and extend to sites created by splicing.](figure.svg)
 
 An unidentified deaminase may edit an oxymonad flagellate's mRNAs at adenosines followed by uridine (ApU sites) in some *Reticulitermes flavipes* termite guts. (a) Typical adenosine-to-inosine (A-to-I) editing targets RNA structure and keeps the start codon, whereas the proposed deaminase would target ApU sites in rare mRNA copies, erasing start codons and reducing protein synthesis. Inosine is read as G. Solid lines mark observations, and dashed lines mark proposals. (b) In one colony, assembled transcripts selected for heavy ApU change have G at 98% of ApU sites, compared with 9%, 10%, and 6% of adenosines followed by A, C, and G (other adenosines, the control). In raw reads, changed copies have G at 67–93% of ApU sites, depending on how the copies were selected. (c) All 8 ApU sites created by splicing (solid arrow) are read as G, compared with 4 of 37 other adenosines at exon junctions (control), suggesting that the changes arise in RNA after splicing. A-to-G, adenosines read as G.
 
-### Bulk RNA-seq of termite guts from two laboratories reveals rare mRNA copies in which most adenosines followed by uridine are read as G.
+### Block `ev-editing`: Bulk RNA-seq of termite guts from two laboratories reveals rare mRNA copies in which most adenosines followed by uridine are read as G.
 
 In one gut of a *Reticulitermes flavipes* colony (the main colony), the assembled transcripts (contigs) included 725 pairs, each comprising an mRNA and a copy of it with A-to-G changes. Whereas hyper-editing by ADAR is influenced by the nucleotide before an adenosine [3][7] and favors G or A after it [3], these changes depended mainly on a U after the adenosine. In contigs selected as heavily changed, 97% of adenosines followed by uridine (ApU sites) were read as G, compared with about 8% of other adenosines (Fig. 2a). Accordingly, nearly every AUG in these contigs (98%) was read as GUG, implying loss of start codons, because A-to-I editing of a reporter’s start codon lowered its output by about 80% in vitro [8]. In the main colony’s raw reads, too, changed molecules had G at most of their ApU sites (67–93%, depending on how the molecules were selected; Fig. 2b). The pattern recurred in a few molecules from a second laboratory’s colony (58–97% of ApU sites; Fig. 2b). In the sample from that colony, the changes lay almost entirely on the mRNA strand (40 of 42 stranded reads, from 24 fragments). This bias favors an origin in RNA, because changes made in double-stranded DNA would be expected to affect both strands, although transcription by a phage polymerase can bias a DNA deaminase toward one strand in vitro [9]. Further support came from ApU sites that arise only when exons are joined. All 8 of these sites were changed, compared with 4 of 37 other adenosines at exon junctions, showing that the change can follow splicing (Fig. 1c).
 
@@ -29,7 +43,7 @@ Rare mRNA copies in *Reticulitermes flavipes* guts have most adenosines followed
 - **Method** A custom program matched changed contigs to unchanged ones. The mRNA strand was identified from stranded reads and open reading frames, and at most 10% of changed molecules were expected on the opposite strand. In raw reads, the rate of change at ApU sites was estimated from 24-mer counts and from reads in which at least two of four such sites were changed. It was also measured by selecting molecules on one part of their sequence and counting changes in the remainder. The controls were A-to-G changes at other adenosines, T-to-C changes, and opposite-strand (ApU-to-ApC) changes. The indirect test for inosine compared the frequency of random priming at changed adenosines with that at genomic guanosines. Genes were classified by eye.
 - **Outputs** A-to-G rates by flanking nucleotide and splice-junction type, the strand of each read, and the share of changed copies by gene class.
 
-### Read depth and protein phylogeny trace the changed copies to one gut symbiont, an oxymonad flagellate related to *Pyrsonympha*.
+### Block `ev-owner`: Read depth and protein phylogeny trace the changed copies to one gut symbiont, an oxymonad flagellate related to *Pyrsonympha*.
 
 Because transcripts from one organism should vary together in abundance, the affected mRNAs were assigned to source organisms by the read depth of their unchanged copies across eight guts. Of the 178 contigs that could be assigned in this way, 167 tracked a single organism, which a tree of 19 proteins identified as an oxymonad, sister to a *Pyrsonympha*-like flagellate from the same gut (Fig. 3a). Changes introduced during library preparation or sequencing should affect every organism in a library, so the oxymonad was then compared with the parabasalids (another group of gut flagellates) and the termite. Among conserved genes, 9 of the oxymonad’s 112 contigs had a changed copy, whereas none of the 66 parabasalid and 81 termite contigs did (Fig. 3b). At the oxymonad’s rate, about 12 of those contigs would have had a changed copy, so the restriction to the oxymonad argues against a technical artifact.
 
@@ -44,7 +58,7 @@ In termite guts, mRNA copies with A-to-G changes trace to one oxymonad flagellat
 - **Method** Contigs whose read depths varied together across guts were assigned to the same organism. The tree was built with FastTree (LG+G model), and ribosomal proteins were also compared with those of the *Pyrsonympha* cells. Each candidate enzyme was scored against Pfam families, and its read depth was compared between affected and unaffected guts.
 - **Outputs** The source of each contig, the position of the oxymonad in the tree, the number of contigs with a changed copy in each organism, and the Pfam score and read depth of each candidate enzyme.
 
-### A wider RNA-seq survey finds the changed copies in only some dissected *R. flavipes* guts and not in whole termites.
+### Block `ev-survey`: A wider RNA-seq survey finds the changed copies in only some dissected *R. flavipes* guts and not in whole termites.
 
 To measure how widely the change occurs, raw RNA-seq reads were searched for short windows of the oxymonad’s mRNAs, either unchanged or changed at every adenosine followed by uridine (ApU site). In one gut of the strongly affected main colony, about 2% of the matching reads were changed (in genes chosen for having a changed copy; under 1% in unselected mRNAs), whereas guts from two other colonies were only weakly affected (Fig. 4a). A broader screen of 212 other sequencing runs with at least 20,000 oxymonad marker reads did not find a second strongly affected colony. A widespread change should also have appeared in whole termites sequenced by a third laboratory, but all 73,893 of their matching read pairs (summed over contigs) were unchanged (Fig. 4a). This contrast between guts and whole termites could be due to dissection, yet four other dissected guts were nearly free of the change. Because a search for fully changed windows seldom detects partial changes, these four guts were also searched for changes at any two ApU sites. A sample of their reads contained only one changed molecule, whereas 17 would be expected at the rate found in a weakly affected gut (Fig. 4b). Dissection alone is therefore not enough to cause the change.
 
@@ -59,7 +73,7 @@ Oxymonad mRNAs with A-to-G changes were found in only some dissected *Reticulite
 - **Method** For the first search, 3,356 windows were drawn from 297 unchanged main-colony contigs (SRR14212488), and a custom program counted the reads that matched each window in its unchanged or fully changed form. The search for changes at any two ApU sites used 22-nucleotide windows and 1.4 Gb of each run, and its expected count came from the rate in colony 16A23b. A run needed at least 5,000 unchanged reads to be evaluated. For whole termites, thresholds were specified in advance, both for wide occurrence (at least 10 changed reads on five or more contigs) and against it (none among 20,000 or more unchanged reads). The choice of windows was exploratory.
 - **Outputs** Numbers of changed and unchanged reads per run under each search.
 
-### Gut DNA reads from other colonies match the oxymonad’s unchanged mRNAs but not the changed copies.
+### Block `ev-dna`: Gut DNA reads from other colonies match the oxymonad’s unchanged mRNAs but not the changed copies.
 
 To test whether the changed copies are transcribed from mutated pseudogenes, five DNA-sequencing runs of *R. flavipes* guts were searched for short windows of the affected mRNAs, with and without their A-to-G changes. After probable bacterial sequences and one GC-rich repeat had been excluded, 821 reads matched the windows, and all were unchanged. By contrast, about 7–25 changed reads would be expected if changed copies were as common in this DNA as in the RNA of the strongly affected main colony (0.8–3.0%, depending on the mRNAs counted). Deamination of the opposite DNA strand would leave a different trace, turning ApT (the DNA form of ApU) into ApC, but the reads did not contain these changes either. For the colonies sampled, both results argue against a genomic origin of the changed copies.
 
@@ -70,12 +84,14 @@ To test whether the changed copies are transcribed from mutated pseudogenes, fiv
 - **Method** A custom program counted the raw reads that matched each window in its unchanged, changed, or opposite-strand (ApT-to-ApC) form, allowing A or G at other adenosines. Expected counts came from the share of changed reads in RNA, either in the 310 windows found in DNA (3.0%) or in unselected mRNAs (0.8–1%). The criteria against a genomic origin were specified in advance. They required at least 20 unchanged reads covering at least 10 genes, and they did not allow changed reads to exceed 1% of unchanged reads or to outnumber opposite-strand reads. The GC-rich repeat and nine probably bacterial windows were excluded post hoc.
 - **Outputs** Unchanged, changed, and opposite-strand DNA reads per window, and expected numbers of changed reads.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an ApU-selective deaminase edits an oxymonad’s mRNAs and erases their start codons…*
 
 1. **Does ApU editing defend the oxymonad against RNA viruses by erasing their start codons?** A cell might fight viruses without having to tell their RNA from its own. The oxymonad could replace edited mRNAs from its DNA, whereas an edited viral RNA genome would lose its start codons permanently. Sequence-specific defenses can leave traces: RNA phages of *Escherichia coli* underuse the site cut by its nuclease MazF [12], and many human viruses underuse motifs favored by APOBEC3 deaminases [13]. Finding oxymonad viruses that avoid ApU, perhaps even at start codons, could identify this editing as a form of immunity.
 2. **Does the deaminase also edit the initiator tRNA, making ACG a preferred start codon?** One tRNA sets where translation begins, so editing it could change which proteins a cell makes. This initiator’s CAU anticodon contains ApU and, once edited, would act as CGU and pair with ACG, a codon without ApU. In the fungus *Fusarium graminearum*, anticodon-editing enzymes can also edit mRNAs [14], and in *Escherichia coli*, initiator tRNAs with altered anticodons can start translation at matching codons [15]. An edited initiator that still carries an amino acid could show that editing redirects translation instead of halting it.
+
+### Block `refs`
 
 1. Feng et al. 2024, Nature Communications. “Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi.” In *Fusarium graminearum*, FgTad2-FgTad3 performed transcriptome-wide A-to-I mRNA editing requiring the sexual-stage partner Ame1, with tRNA-like base preferences and hairpin-loop enrichment. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11087585/)
 2. Elias et al. 2025, Nucleic Acids Research. “A-to-I mRNA editing recodes hundreds of genes in dozens of species and produces endogenous protein isoforms in bacteria.” Across 64 gammaproteobacterial species, TadA-dependent A-to-I mRNA edits were enriched in a UACG motif within a conserved YUACGAA stem-loop context, confirmed by mutating TadA in *Acinetobacter baylyi*. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255301/)
@@ -93,7 +109,7 @@ To test whether the changed copies are transcribed from mutated pseudogenes, fiv
 14. Wang et al. 2024, PLoS Pathogens. “Functions and mechanisms of A-to-I RNA editing in filamentous ascomycetes.” In *Fusarium graminearum*, FgTad2 and FgTad3 edited adenosine 34 of tRNA anticodons during vegetative growth and mediated mRNA editing during sexual reproduction. [Link](https://doi.org/10.1371/journal.ppat.1012238)
 15. Chattapadhyay et al. 1990, Biochemistry. “Initiation of in vivo protein synthesis with non-methionine amino acids.” In *Escherichia coli*, initiator tRNAs with the anticodon changed from CAU to GAC or GAA carried valine or phenylalanine and initiated protein synthesis at the complementary codons. [Link](https://doi.org/10.1021/bi00470a001)
 
-### Termite gut RNA-seq
+### Block `dat1`: Termite gut RNA-seq
 
 *Reticulitermes flavipes* dissected gut RNA from colonies 16A21, 16A23b, and others, including control guts and guts with removed or reestablished fauna
 
@@ -110,14 +126,14 @@ To test whether the changed copies are transcribed from mutated pseudogenes, fiv
 - [SRR14212511](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14212511)
 - [SRR14212504](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14212504)
 
-### Second laboratory gut RNA
+### Block `dat2`: Second laboratory gut RNA
 
 *R. flavipes* gut RNA from a second laboratory, NovaSeq, poly(A)+
 
 - [PRJNA1198669](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1198669)
 - [SRR33480224](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33480224)
 
-### Whole-body termite RNA
+### Block `dat3`: Whole-body termite RNA
 
 *R. flavipes* whole-body RNA from three populations, no dissection
 
@@ -125,7 +141,7 @@ To test whether the changed copies are transcribed from mutated pseudogenes, fiv
 - [SRR5341585](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5341585)
 - [SRR5341591](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5341591)
 
-### Termite gut DNA
+### Block `dat4`: Termite gut DNA
 
 Raw *R. flavipes* gut DNA reads from other colonies
 
@@ -136,7 +152,7 @@ Raw *R. flavipes* gut DNA reads from other colonies
 - [SRR8296339](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8296339)
 - [SRR8296340](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8296340)
 
-### Pyrsonympha single cells
+### Block `dat5`: Pyrsonympha single cells
 
 Single-cell transcriptomes of *Pyrsonympha* oxymonads used to place the affected oxymonad
 

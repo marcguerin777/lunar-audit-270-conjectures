@@ -1,22 +1,36 @@
-# CC-293: Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT
+# Original Conjecture CC-293 — Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT
 
-- Official URL: https://conjectures.claude.com/genome-gazing/293
-- Catalog version: 3 (2026-12-17T16:21:57Z)
-- Official content_sha256: ca6dc350ea8174b32d65c49974dde5d27de5ac1817f3ec3cb583cd76f3210544
+- **Official URL**: https://conjectures.claude.com/c/293
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:57Z
+- **Content SHA-256**: `ca6dc350ea8174b32d65c49974dde5d27de5ac1817f3ec3cb583cd76f3210544`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figures/ev-residues-chart.svg` | HTTP 200 | 424869 bytes | SHA-256 `51c7a5b6c56c411990655c0367f979378aa8ebe7c8bb7aa0fc1ffb5de11e7302` | https://conjectures.claude.com/data/c/293/v3/files/51c7a5b6c56c411990655c0367f979378aa8ebe7c8bb7aa0fc1ffb5de11e7302-424869/figures/ev-residues-chart.svg
+- `figure.svg` | HTTP 200 | 53291 bytes | SHA-256 `ca5bbbf4f5f737845c0b6b94bbbd70b58159b375d192d73c6fd3421038380c99` | https://conjectures.claude.com/data/c/293/v3/files/ca5bbbf4f5f737845c0b6b94bbbd70b58159b375d192d73c6fd3421038380c99-53291/figure.svg
+- `share.png` | HTTP 200 | 43273 bytes | SHA-256 `ec025d06321c90d16ce10d9f59a0040c3e04c08ae37d39ed075a640d530c319b` | https://conjectures.claude.com/data/c/293/v3/files/ec025d06321c90d16ce10d9f59a0040c3e04c08ae37d39ed075a640d530c319b-43273/share.png
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Johns Hopkins University
 
+### Block `sig`
+
 Eukaryotic cells build microtubules from α- and β-tubulin, which depend on the chaperonin CCT to fold. A few bacteria and archaea have tubulins that fold without CCT, but these proteins are only distant relatives of the eukaryotic pair. The tubulins of one marine bacterium are far closer relatives. If the conjecture is correct, they too would fold and dimerize without the chaperonin. A protein could thus become independent of its usual chaperone while keeping most of its sequence.
 
+### Block `sum`
+
 Eukaryotic tubulins require not only the chaperonin CCT but also five cofactors that assemble them into dimers [1]. This machinery is characteristic of eukaryotes, yet partial genomes of the bacterium *Beggiatoa* contain eukaryote-like tubulin genes [2]. A meeting abstract also reported that an epixenosome, a bacterial symbiont of ciliates [3], has two such genes but lacks known tubulin chaperones [4]. Metagenomes and metatranscriptomes of marine biofilms now show that a bacterium of the order Opitutales, probably itself an epixenosome, carries and transcribes adjacent α- and β-tubulin genes (Fig. 1a). The predicted β-tubulin is 91% identical to its closest animal homolog (Fig. 1b), and its few differences from eukaryotic β-tubulins lie mainly at buried residues and the dimer interface. Such a well-conserved tubulin would normally need CCT and the cofactors, but genes for these chaperones were not found in the bacterium’s draft genome. The two eukaryote-like tubulins may thus fold and dimerize without CCT.
+
+### Block `fig`
 
 ![Eukaryotic α- and β-tubulin pass through the chaperonin CCT and five cofactors to form a dimer, whereas a dashed arrow takes the tubulins of an Opitutales bacterium past both, above bar charts showing their 91% and 77% identity to animal tubulins and a draft genome in which most marker genes, but no CCT or cofactor genes, were found.](figure.svg)
 
 A marine Opitutales bacterium encodes eukaryote-like tubulins that may fold and dimerize without the chaperonin CCT. (a) In eukaryotes, CCT folds α- and β-tubulin, and five cofactors assemble them into dimers. The bacterium transcribes both tubulin genes. Solid lines mark observed components and steps, and dashed lines mark those proposed or not found. (b) The predicted Opitutales β- and α-tubulins (443 and 448 residues) share 91% and 77% amino acid identity, respectively, with their closest animal homologs. By comparison, two tubulin pairs known to fold without CCT (*Prosthecobacter* BtubA/B and a pair from Asgard archaea) share at most 43% with eukaryotic tubulins. (c) Searches of the Opitutales draft genome found no genes for CCT or the five cofactors but recovered 76 of 86 completeness markers (88%), single-copy genes that serve as a control for how much of the genome was assembled.
 
-### Marine biofilm metagenomes reveal genes for eukaryote-like α- and β-tubulins in an Opitutales bacterium, probably an epixenosome.
+### Block `ev-locus`: Marine biofilm metagenomes reveal genes for eukaryote-like α- and β-tubulins in an Opitutales bacterium, probably an epixenosome.
 
 A reanalysis of metagenomes from Hong Kong biofilms [5] found the two genes in tandem, 56 bp apart, on a 14.6-kb contig. Both lacked the introns typical of eukaryotes and were surrounded by bacterial genes. One of these, the 23S rRNA gene of an Opitutales bacterium, lay 5 kb away, and the locus also included a 145-bp mobile repeat characteristic of this organism. The same gene order was recovered in assemblies from two sequencing runs and was supported by the raw reads. When reads from five libraries were combined, every position between the 23S rRNA and α-tubulin genes was spanned by at least six read pairs, nearly as many as in control genes. Together, these results indicate that the tubulin genes belong to a bacterium and not to a eukaryote in the biofilm. To classify this bacterium further, the contigs binned with the tubulin locus were examined for 16S rRNA genes. The only intact Opitutales 16S gene among them was 98.4% identical to that of epixenosomes, but at most 89.1% identical to those of sequenced Opitutales genomes. The bacterium thus probably belongs to the epixenosomes, which live on the ciliate *Euplotidium* and contain microtubule-like tubules 22 nm wide [3].
 
@@ -27,7 +41,7 @@ A reanalysis of metagenomes from Hong Kong biofilms [5] found the two genes in t
 - **Method** The gene pair was found by screening the tubulins annotated in public metagenome assemblies for GTP-site substitutions known from other bacterial α-tubulins. The flanking genes were then identified, and their order was compared among four assemblies built from two sequencing runs. Reads were mapped by exact matching of 24-mers, and spanning pairs were counted at every tenth position, allowing spans of 60–1,000 nucleotides. The rRNA genes were compared by Smith-Waterman alignment.
 - **Outputs** A map of the tubulin locus, numbers of spanning read pairs, and rRNA sequence identities.
 
-### Metatranscriptomes show that both tubulin genes are transcribed in biofilms from the same waters.
+### Block `ev-rna`: Metatranscriptomes show that both tubulin genes are transcribed in biofilms from the same waters.
 
 Five years after the metagenome samples were collected, two other projects sampled Hong Kong biofilms, and their data contained transcripts of both genes. Four RNA libraries each had 7–25 α-tubulin reads, as well as β-tubulin reads. Such reads were almost absent from the DNA libraries of the same projects, which argues against carryover of DNA into the RNA samples. Fragments of both transcripts were also found far from Hong Kong, in RNA-seq data from Auckland. The α-tubulin fragment shared 56 of its 61 predicted residues with the Hong Kong protein, but at most 44 with any of 230 other α-tubulins. Moreover, the Auckland data included a 16S rRNA with 99.85% identity to the published sequence from epixenosomes. A related bacterium at this distant site therefore appears to transcribe both genes as well.
 
@@ -38,7 +52,7 @@ Five years after the metagenome samples were collected, two other projects sampl
 - **Method** k-mers from the bacterium’s genes were used to search public sequencing runs, and reads with exact matches were aligned with the tubulin and rRNA genes. The Auckland α-tubulin fragment was translated and compared with the Hong Kong protein and the other α-tubulins.
 - **Outputs** Counts of tubulin reads in each library, rRNA sequence identities, and an alignment covering residues 277–337 of α-tubulin.
 
-### Searches of the bacterium’s draft genome did not find genes for the chaperonin CCT or the cofactors on which eukaryotic tubulins depend.
+### Block `ev-chaperones`: Searches of the bacterium’s draft genome did not find genes for the chaperonin CCT or the cofactors on which eukaryotic tubulins depend.
 
 The draft genome, obtained by binning contigs from the biofilm metagenomes, spanned 2.34 Mb and contained 2,669 genes and gene fragments. These included 76 of the 86 single-copy marker genes used to assess completeness, none of them duplicated. Domain annotation of the predicted proteins identified the bacterial chaperonin GroEL and its co-chaperonin GroES, but did not detect CCT, the co-chaperone prefoldin, or any of the tubulin cofactors (Fig. 1c). Genes for cofactors C, D, and E were likewise not found in the annotations of 1,128 other Opitutales genomes. To fold inside this bacterium, the two tubulins would therefore have to be independent of the machinery that eukaryotes use.
 
@@ -49,7 +63,7 @@ The draft genome, obtained by binning contigs from the biofilm metagenomes, span
 - **Method** Overlapping contigs were joined and then binned by read depth and sequence composition, and single-copy marker genes were counted to assess completeness. Pfam annotations of the predicted proteins were searched for the chaperonin, prefoldin, and tubulin cofactor families.
 - **Outputs** A draft genome, with counts of its marker genes and a list of its chaperone genes.
 
-### Sequence comparisons show that the β-tubulin nevertheless remains close to its eukaryotic counterparts, differing mainly at buried residues and at the dimer interface.
+### Block `ev-residues`: Sequence comparisons show that the β-tubulin nevertheless remains close to its eukaryotic counterparts, differing mainly at buried residues and at the dimer interface.
 
 The predicted β-tubulin shared 91% identity with its closest animal homologs, and the α-tubulin shared 77% with a divergent homolog from the hydrozoan *Hydractinia*. By comparison, *Prosthecobacter* BtubA/B [6] and a characterized pair from Asgard archaea [7] share at most 43% with eukaryotic tubulins (Fig. 1b). In a phylogeny, the α-tubulin grouped with the hydrozoan lineage, suggesting an animal origin. The β-tubulin gene showed evidence of purifying selection, with copies from five sequencing runs differing by 102 synonymous but only 20 nonsynonymous substitutions, although these copies could come from other organisms. The protein was likewise well conserved, retaining all 21 residues of the taxol pocket (Fig. 2a) and at least 52 of the 53 that form microtubule lattice contacts. Overall, it differed from the eukaryotic consensus at only 27 of 396 positions. These changes were mostly internal, with 24 of the 27 positions at least partly buried or in contact with α-tubulin (Fig. 2b). Four of the changes made buried polar positions more hydrophobic, and all four recur in a group of tubulins that other bacteria acquired independently. The dimer’s two GTP sites were separately compared with those of cattle tubulin. Substitutions were found at 9 of the 24 residues enclosing the GTP of α-tubulin, but at none of the 21 around the exchangeable nucleotide of β-tubulin. These internal changes could have made the β-tubulin independent of the cofactors that assemble the dimer [1], and perhaps of CCT.
 
@@ -64,12 +78,14 @@ The predicted β-tubulin of the Opitutales bacterium differs little from the euk
 - **Method** Both proteins were aligned with their closest database matches, and the β-tubulin was also compared with the eukaryotic consensus. Residues were classified by their burial and by their contacts with GTP, drugs, other tubulin subunits, CCT, or the cofactors. Copies of the β-tubulin gene that lay directly downstream of an α-tubulin gene were used to count synonymous and nonsynonymous substitutions. The position of the α-tubulin in a maximum-likelihood tree was tested against trees constrained to place it elsewhere.
 - **Outputs** Amino acid identities, numbers of retained and changed residues by structural class, substitution counts, and a phylogeny of α-tubulins.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If eukaryote-like tubulins of a marine Opitutales bacterium fold without the chaperonin CCT…*
 
 1. **Do the substitutions found in this bacterial tubulin make microtubules shrink more slowly?** If tubulin can fold without CCT, the puzzle becomes why eukaryotes keep a version that cannot. One reason may be flexibility: in eukaryotic tubulin, a buried mutation greatly slowed microtubule shrinking [8] by suppressing a shape change. The Opitutales β-tubulin’s mostly internal substitutions might trade such flexibility for easier folding, although the more divergent *Prosthecobacter* tubulins fold unaided and build dynamic miniature microtubules [9]. Slower shrinking could mean that dependence on CCT is the price of full-sized microtubules that disassemble quickly.
 2. **Has the bacterial dimer loosened its hold on the GTP that eukaryotic tubulin traps between subunits?** Tubulin’s move into a bacterium offers a natural test of which conserved features are dispensable. In eukaryotic tubulin, magnesium at the trapped GTP stabilizes the dimer [10], and an assembly cofactor binds nearby [11]. The Opitutales pair, apparently lacking cofactors, has changed 9 of 24 residues around this GTP and might resemble chaperone-independent *Prosthecobacter* tubulins, which dimerize weakly yet polymerize [12]. An answer could show whether trapping GTP is essential to microtubules or a byproduct of how eukaryotes assemble dimers.
+
+### Block `refs`
 
 1. Nithianantham et al. 2015, eLife. “Tubulin cofactors and Arl2 are cage-like chaperones that regulate the soluble αβ-tubulin pool for microtubule dynamics.” Reconstituting yeast cofactors showed that TBCD, TBCE and Arl2 form a cage-like chaperone that binds αβ-tubulin and TBCC, among five conserved cofactors assembling heterodimers. [Link](https://doi.org/10.7554/elife.08811)
 2. Yutin & Koonin 2012, Biology Direct. “Archaeal origin of tubulin.” A phylogeny of the tubulin/FtsZ superfamily placed two distinct tubulins from partial *Beggiatoa* genomes within the eukaryotic alpha/beta tubulin branch, suggesting horizontal transfer from eukaryotes. [Link](https://doi.org/10.1186/1745-6150-7-10)
@@ -84,7 +100,7 @@ The predicted β-tubulin of the Opitutales bacterium differs little from the euk
 11. Taheri et al. 2025, Nature Communications. “Cryo-EM structures of the tubulin cofactors reveal the molecular basis of alpha/beta-tubulin biogenesis.” Cryo-electron microscopy showed tubulin cofactors forming a cage around αβ-tubulin, with cofactor C engaging the interface between the subunits near the GTP bound to α-tubulin. [Link](https://doi.org/10.1038/s41467-025-68142-0)
 12. Schlieper et al. 2005, Proceedings of the National Academy of Sciences. “Structure of bacterial tubulin BtubA/B: Evidence for horizontal gene transfer.” *Prosthecobacter* BtubA and BtubB folded without chaperones and dimerized weakly, yet closely resembled tubulin in structure and formed tubulin-like protofilaments. [Link](https://doi.org/10.1073/pnas.0502859102)
 
-### NCBI SRA, biofilm metagenomes
+### Block `dat1`: NCBI SRA, biofilm metagenomes
 
 Reads and assemblies of twelve Hong Kong marine biofilms
 
@@ -102,7 +118,7 @@ Reads and assemblies of twelve Hong Kong marine biofilms
 - [SRR6854720](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6854720)
 - [SRR6854721](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6854721)
 
-### NCBI SRA, later Hong Kong studies
+### Block `dat2`: NCBI SRA, later Hong Kong studies
 
 Further DNA and RNA sequencing runs from Hong Kong
 
@@ -117,7 +133,7 @@ Further DNA and RNA sequencing runs from Hong Kong
 - [SRR21130514](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21130514)
 - [SRR21185470](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21185470)
 
-### NCBI SRA, other sites
+### Block `dat3`: NCBI SRA, other sites
 
 RNA sequencing runs from Auckland and the Mediterranean
 
@@ -126,7 +142,7 @@ RNA sequencing runs from Auckland and the Mediterranean
 - [SRR35895467](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35895467)
 - [ERR4579594](https://www.ebi.ac.uk/ena/browser/view/ERR4579594)
 
-### ENA
+### Block `dat4`: ENA
 
 Epixenosome sequences of the 16S rRNA gene, hsp70 and groEL, and the region upstream of the 23S rRNA gene
 
@@ -134,28 +150,28 @@ Epixenosome sequences of the 16S rRNA gene, hsp70 and groEL, and the region upst
 - [AJ966881](https://www.ncbi.nlm.nih.gov/nuccore/AJ966881)
 - [EF650087](https://www.ncbi.nlm.nih.gov/nuccore/EF650087)
 
-### RNAcentral 28.0
+### Block `dat5`: RNAcentral 28.0
 
 Epixenosome 16S rRNA sequence
 
 - [URS0000261772](https://rnacentral.org/rna/URS0000261772)
 
-### SILVA 138.2
+### Block `dat6`: SILVA 138.2
 
 Ciliate 18S rRNA sequences
 
 - [DQ864734](https://www.ncbi.nlm.nih.gov/nuccore/DQ864734)
 - [Y19166](https://www.ebi.ac.uk/ena/browser/view/Y19166)
 
-### GTDB release 232
+### Block `dat7`: GTDB release 232
 
 1,128 Opitutales genomes and reference rRNA genes
 
-### Pfam 39
+### Block `dat8`: Pfam 39
 
 Protein families used to annotate the draft genome
 
-### NCBI RefSeq
+### Block `dat9`: NCBI RefSeq
 
 Hydrozoan and jellyfish α-tubulins
 
@@ -164,11 +180,11 @@ Hydrozoan and jellyfish α-tubulins
 - [XP_066930540.1](https://www.ncbi.nlm.nih.gov/protein/XP_066930540.1)
 - [XP_065059052.1](https://www.ncbi.nlm.nih.gov/protein/XP_065059052.1)
 
-### EukProt v3
+### Block `dat10`: EukProt v3
 
 Tubulin sequences of animals and unicellular eukaryotes
 
-### Protein Data Bank
+### Block `dat11`: Protein Data Bank
 
 Structures of microtubules and tubulin-drug complexes, including tubulin with nocodazole
 

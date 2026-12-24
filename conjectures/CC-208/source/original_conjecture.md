@@ -1,20 +1,34 @@
-# CC-208: Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells
+# Original Conjecture CC-208 — Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/208
-- Catalog version: 3 (2026-12-17T16:21:03Z)
-- Official content_sha256: 465e1dfc3387cc3f69cbca95af2300e2582eee32225c8506470b10d8c46e7776
+- **Official URL**: https://conjectures.claude.com/c/208
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:03Z
+- **Content SHA-256**: `465e1dfc3387cc3f69cbca95af2300e2582eee32225c8506470b10d8c46e7776`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-shape-chart.svg` | HTTP 200 | 266052 bytes | SHA-256 `4c08b9706b3077b0282b7d16dd144e6a86dda03fc85a8142651cecf53896701c` | https://conjectures.claude.com/data/c/208/v3/files/4c08b9706b3077b0282b7d16dd144e6a86dda03fc85a8142651cecf53896701c-266052/figures/ev-shape-chart.svg
+- `figures/ev-profiles-chart.svg` | HTTP 200 | 15301 bytes | SHA-256 `5fdf8b9c54635044a5531a63e73a949ba24ea258ce1c8984587910123f813a5a` | https://conjectures.claude.com/data/c/208/v3/files/5fdf8b9c54635044a5531a63e73a949ba24ea258ce1c8984587910123f813a5a-15301/figures/ev-profiles-chart.svg
+- `share.png` | HTTP 200 | 41669 bytes | SHA-256 `795fb3423167b092e28708c0429e4ed45614bfb5879445231fe5b4677012c37e` | https://conjectures.claude.com/data/c/208/v3/files/795fb3423167b092e28708c0429e4ed45614bfb5879445231fe5b4677012c37e-41669/share.png
+- `figures/ev-covariation-chart.svg` | HTTP 200 | 23496 bytes | SHA-256 `9c527c396a6289872df8e145270ad315e399d30abe95c031622be0bc28108d5f` | https://conjectures.claude.com/data/c/208/v3/files/9c527c396a6289872df8e145270ad315e399d30abe95c031622be0bc28108d5f-23496/figures/ev-covariation-chart.svg
+- `figure.svg` | HTTP 200 | 25932 bytes | SHA-256 `b5a54bc785655b8b8b44f08277254187b69ae854ae0ff8899629023e9bef04d4` | https://conjectures.claude.com/data/c/208/v3/files/b5a54bc785655b8b8b44f08277254187b69ae854ae0ff8899629023e9bef04d4-25932/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The Orai channel admits the calcium that activates T cells. It has almost no sequence similarity to other ion channels, and its evolutionary origin is unsettled. If the conjecture is correct, Orai would share its ancestry with a family of bacterial membrane proteins. Most of these proteins lack Orai’s calcium-selecting glutamate. If these proteins form pores, they could reveal which parts of Orai are ancestral and which make it selective. More broadly, a protein lineage essential to human immunity would extend into bacteria.
 
+### Block `sum`
+
 Orai occurs in animals [1] and other eukaryotes, including some plants [2], but searches for its prokaryotic relatives have given conflicting answers. One study proposed homologs in archaea [3], whereas another rejected them and traced Orai to metal carriers called cation diffusion facilitators [4]. A genome survey now identifies a different candidate, an uncharacterized membrane protein family encoded in 775 bacterial genomes (Fig. 1a). The family’s sequence profile, which summarizes the amino acids at each position, matches Orai with 96% probability, compared with 47% for the next-best protein family in the Pfam database (Fig. 1b). This match is reciprocal and includes the glycine–phenylalanine pair at Orai’s gate (Fig. 1a). The candidate family also matches a second, rarer clade of bacterial proteins, which in turn matches Orai. In addition, contacts predicted from residues that vary together partly support Orai-like packing of three of the family’s helices. Given these similarities, the family may be a distant bacterial homolog of Orai.
+
+### Block `fig`
 
 ![Orai and a bacterial protein family, joined by a dashed ancestral protein, share a Gly–Phe pair but mostly not the calcium-selecting glutamate, and lead to a calcium channel that activates T cells and to a dashed, inverted possible pore, above bar charts showing that Orai is the family’s best Pfam match and that predicted contacts partly fit fly Orai.](figure.svg)
 
 A bacterial membrane protein family may be a distant homolog of the calcium channel Orai. (a) Their sequence profiles, which summarize the amino acids at each position, match reciprocally. Most family members have a glycine–phenylalanine pair that aligns with Orai’s gating pair, but they lack Orai’s calcium-selecting glutamate and appear inverted in the membrane. Solid lines mark observations, and dashed lines mark proposals. (b) The bacterial profile matches Orai with 96% probability, compared with 47% for the next best of 53,275 families in the Pfam database. The control, the bacterial profile with its positions reversed, reaches 50% with its best hit. (c) Contacts are predicted from pairs of positions that vary together in the bacterial family, and they fit if the aligned residues lie within 8 Å in fly (*Drosophila*) Orai. Of 68 contacts, 36 fit under the actual alignment, compared with a median of 4 (bar) and a maximum of 32 (line) under control alignments with randomly shifted registers.
 
-### Sequence profile comparisons identify Orai and a family of bacterial membrane proteins as each other’s best match among Pfam families.
+### Block `ev-profiles`: Sequence profile comparisons identify Orai and a family of bacterial membrane proteins as each other’s best match among Pfam families.
 
 A search of the Genome Taxonomy Database (GTDB) found this candidate family in 775 bacterial genomes, which span 17 phyla but are concentrated in three. When the family’s profile was compared with 53,275 Pfam families, Orai ranked first, with a match probability of 96%, compared with 47% for the next family (Fig. 2). The reciprocal search likewise ranked the candidate family first (97% probability; Fig. 2). Among 400 comparable membrane families, only 2 matched a family outside their known relatives this strongly in a search of 2,161 membrane families. In a separate comparison, Orai had a higher profile score with the candidate family (57.1) than with Jiraiya (50.0), a proposed Orai paralog in animals [5]. By contrast, Orai’s score with prokaryotic cation diffusion facilitators, members of its proposed ancestral family [4], was only at noise level, arguing against a link to Orai through these carriers. The region of Orai matched by the candidate family includes the gating Gly–Phe pair (Gly98 and Phe99 in human ORAI1 [6]). In a weighted alignment of 3,411 family sequences, 96% had the glycine and 87% had the phenylalanine. However, only 4.2% had an acidic residue at the position of the calcium-selecting glutamate (Glu106; Fig. 1a), and the tail that binds Orai’s activator, STIM [1], was absent from all 791 members examined. Despite these differences, the reciprocal match suggests distant homology.
 
@@ -29,7 +43,7 @@ The calcium channel Orai and a bacterial membrane protein family are each other�
 - **Method** Profiles were compared in both directions, using reversed and scrambled profiles as controls, and Orai was scored against the candidate family and Jiraiya by the same procedure. Comparisons were repeated with single helices (against 37 families), with positions masked, and, in an exploratory analysis, with whole helices masked. The profiles of Orai and the candidate family were also used to search for individual proteins, and 86 family members were compared with Pfam both singly and as one profile. Residue frequencies were weighted to discount near-identical sequences.
 - **Outputs** For each comparison, the rank, score or probability, and aligned length. Weighted residue frequencies at each ORAI1 position, presence of a tail in each member with a measured C terminus, and number of genomes in each phylum.
 
-### Metagenome sequences reveal a second, rarer clade of bacterial proteins that matches both the candidate family and Orai.
+### Block `ev-bridge`: Metagenome sequences reveal a second, rarer clade of bacterial proteins that matches both the candidate family and Orai.
 
 Pfam’s Orai profile recognized about half (28–30) of the second clade’s 55 distinct proteins, whereas it did not recognize any individual member of the candidate family in the Genome Taxonomy Database. The two bacterial groups nevertheless resembled each other. In profile–profile comparisons with helix 1 masked, the second clade matched both the candidate family and Orai better than it matched any of 257 control membrane families. The same connections appeared in pairwise sequence comparisons, in which one second-clade protein (MDP3030322.1) matched members of the candidate family (E = 1 × 10⁻⁵). This protein also matched one member of an Orai branch found in algae and apicomplexans (E = 4 × 10⁻⁷) and, more weakly, canonical Orai (E = 1 × 10⁻³). By contrast, none of 320 control membrane families matched either bacterial group in these comparisons. The second clade thus links the candidate family to algal–apicomplexan Orai through a chain of sequence matches.
 
@@ -40,7 +54,7 @@ Pfam’s Orai profile recognized about half (28–30) of the second clade’s 55
 - **Method** Second-clade proteins were scored with Pfam’s Orai profile at its 25-bit gathering cutoff. Second-clade profiles were compared with other profiles and with individual sequences, with and without masking in helices 1 and 3. Sequences were compared pairwise at E-value thresholds of 10⁻³ and 10⁻⁵, and the linking proteins and 320 control families were assessed at 10⁻³. Contigs of at least 4 kb were counted as long. Five of the tests of the direct link were specified in advance, as was the main set of public sequences in the repeat analysis.
 - **Outputs** Pfam score for each protein, score or rank for each profile comparison, and E-value for each pair of sequences.
 
-### Residue covariation extends the comparison to structure, predicting contacts in the candidate family that partly fit those of fly Orai.
+### Block `ev-covariation`: Residue covariation extends the comparison to structure, predicting contacts in the candidate family that partly fit those of fly Orai.
 
 To test whether the candidate family’s helices pack like those of Orai, residue contacts were predicted from pairs of positions that vary together across 8,528 family sequences. These covarying pairs were then mapped onto the solved structure of fly (*Drosophila*) Orai by sequence alignment alone. In 36 of the 68 pairs, the two positions lay within 8 Å of each other (Fig. 3). By contrast, random shifts in the register of the alignment gave a median of only 4 such pairs and a maximum of 32 (Fig. 1c). Shifting one helix at a time traced the signal to helices 2, 3, and 4, each of which fit best without a shift in all 60 resamplings of the data. When all four helices were fitted jointly, however, 5–8 of the resamplings favored a shift of these three helices. Because Orai is a hexamer [7], a separate set of sequences was also examined for contacts between subunits. This set gave 11 covarying pairs between helices 2 and 4 that could be mapped onto Orai. Ten of these pairs lay within 12 Å across neighboring subunits, compared with one-quarter of background pairs (163 of 651; Fig. 3). Together, these results partly support Orai-like packing of helices 2–4.
 
@@ -55,7 +69,7 @@ Contacts predicted from covarying pairs, positions that vary together in the bac
 - **Method** The 14 most conserved or best-matching positions were excluded from the 8,528-member analysis. Covarying pairs within 8 Å on Orai were counted at the aligned register and after random shifts, and helices were shifted separately and jointly in 60 resamplings. The register of DUF6328 was either allowed to shift freely or taken from a forced sequence alignment. Contacts between subunits were counted at distances under 12 Å, and distances within one bacterial subunit were inferred from an AlphaFold model.
 - **Outputs** Distance for each covarying pair, number of contacts at each register, and best-fitting register for each helix in each resampling.
 
-### Predicted structures, however, add no independent evidence of homology, and charge distribution suggests that most family members are inverted in the membrane relative to Orai.
+### Block `ev-shape`: Predicted structures, however, add no independent evidence of homology, and charge distribution suggests that most family members are inverted in the membrane relative to Orai.
 
 Structures of 86 members of the candidate family were predicted with ESMFold2 and superimposed on fly Orai. All but one had four helices arranged in the same order as Orai’s, and the models’ median structural similarity to Orai (TM-score) was 0.63, compared with 0.43 for unrelated small membrane proteins (Fig. 4a, b). However, this resemblance was not specific, because the control family DUF6328 scored 0.61, and the members’ models still scored 0.55 when read in reverse chain order (Fig. 4b). The models were also used to locate the family’s Gly–Phe pair relative to the pair at Orai’s gate [8]. The two pairs were expected to superimpose, to within one residue, in at least 80% of the models. In fact, they superimposed in only 19 of the 86, compared with 11 of 13 scorable control models of Orai. In 65 of the family’s models, the pairs were instead one helical turn apart (Fig. 4a). The family also appeared to differ from Orai in membrane orientation, which was inferred from the tendency of positive charges to face the cytoplasm (the positive-inside rule). By this rule, 683 of 794 members were inverted, whereas 32 of 33 proteins of the second bacterial clade were oriented like Orai (Fig. 4c). The family’s apparent inversion counts against homology.
 
@@ -70,12 +84,14 @@ A candidate bacterial family resembles Orai nonspecifically in predicted structu
 - **Method** ESMFold2 predicted each member’s structure from a single sequence, whereas models of DUF6328, the unrelated proteins, and the distant Orai proteins came from AlphaFold DB. Models were superimposed on 4HKR and compared by TM-score. The test of the Gly–Phe position against fly Gly170–Phe171, with its 80% threshold, was specified in advance. The position was also assessed in models of 82 members, under different rules, with US-align (shape alone) and Foldseek (shape and amino acid identity). Orientation was assigned by the positive-inside rule.
 - **Outputs** For each predicted structure, the TM-score, helix order, and Gly–Phe offset. Inferred membrane orientation for each protein.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bacteria encode distant homologs of the calcium channel Orai…*
 
 1. **Is one glutamate enough to turn a bacterial homolog into a calcium channel?** Selecting calcium over more abundant ions is demanding, yet the ability might evolve in one step. A few acidic substitutions made a *Bacillus* sodium channel calcium-selective [10], and one glutamate per subunit might suffice in a pore like fly Orai’s, whose filter is a ring of glutamates [7]. Most bacterial homologs lack the corresponding glutamate, but about 4% of the main family have an acidic residue there. If glutamate at that position confers selectivity, Orai’s fold could have become a calcium channel repeatedly, including in bacteria.
 2. **Are the bacterial homologs held shut by an internal brake like that proposed for Orai?** A channel’s gate may be far older than the signal that now controls it. Single substitutions can open human Orai1 without its activator, STIM1 [11], or hold fly Orai open [8], and one Orai1 residue appears to act as a steric brake [12]. Most bacterial homologs share two of Orai’s gate residues and may pack their helices similarly. Because these proteins lack the STIM-binding tail, a conserved brake could mark them as sensors of another cue, perhaps membrane tension.
+
+### Block `refs`
 
 1. Prakriya & Lewis 2015, Physiological Reviews. “Store-Operated Calcium Channels.” This review described how ER Ca2+ depletion drives STIM to ER–plasma membrane junctions to activate Orai channels, covering their mechanisms, modulation, inhibitors, and physiological roles. [Link](https://doi.org/10.1152/physrev.00020.2014)
 2. Edel et al. 2017, Current Biology. “The Evolution of Calcium-Based Signalling in Plants.” Reviewed how plant calcium-signaling toolkits evolved, finding reduced diversity of plasma-membrane calcium-influx mechanisms relative to animals, alongside plant-specific decoder proteins. [Link](https://doi.org/10.1016/j.cub.2017.05.020)
@@ -90,17 +106,17 @@ A candidate bacterial family resembles Orai nonspecifically in predicted structu
 11. Yeung et al. 2023, eLife. “A pathogenic human Orai1 mutation unmasks STIM1-independent rapid inactivation of Orai1 channels.” Large amino acid substitutions at L138 or the nearby pore-helix residue T92 of human Orai1 evoked highly calcium-selective currents in the absence of STIM1. [Link](https://doi.org/10.7554/elife.82281)
 12. Yeung et al. 2018, Proceedings of the National Academy of Sciences. “Mapping the functional anatomy of Orai1 transmembrane domains for CRAC channel gating.” Mutations at 15 transmembrane positions activated Orai1 without STIM1, and further mutations suggested that one residue, H134, acted as a steric brake stabilizing the closed channel. [Link](https://doi.org/10.1073/pnas.1718373115)
 
-### GTDB release R232
+### Block `dat1`: GTDB release R232
 
 Genome Taxonomy Database proteomes (199,203) searched for family members
 
-### Pfam Orai family
+### Block `dat2`: Pfam Orai family
 
 Pfam’s Orai model, used as reference and cutoff
 
 - [PF07856](https://www.ebi.ac.uk/interpro/entry/pfam/PF07856/)
 
-### Solved fly Orai structures
+### Block `dat3`: Solved fly Orai structures
 
 Crystal and cryo-EM structures of fly (*Drosophila*) Orai used to place covarying pairs
 
@@ -113,7 +129,7 @@ Crystal and cryo-EM structures of fly (*Drosophila*) Orai used to place covaryin
 - [6BBI](https://www.rcsb.org/structure/6BBI)
 - [7KR5](https://www.rcsb.org/structure/7KR5)
 
-### Members in cultured bacteria
+### Block `dat4`: Members in cultured bacteria
 
 Family genes of *Moritella marina* ATCC 15381 (its protein is named phosphoadenosine phosphosulfate reductase in GenBank and UniProt, apparently in error) and *Christiangramia forsetii* KT0803
 
@@ -122,7 +138,7 @@ Family genes of *Moritella marina* ATCC 15381 (its protein is named phosphoadeno
 - [WP_041250095.1](https://www.ncbi.nlm.nih.gov/protein/WP_041250095.1)
 - [GCF_000060345.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000060345.1/)
 
-### Second-clade protein
+### Block `dat5`: Second-clade protein
 
 Protein of a rarer bacterial clade that links the family with algal-branch Orai
 

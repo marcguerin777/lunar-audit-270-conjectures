@@ -1,20 +1,34 @@
-# CC-315: Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes
+# Original Conjecture CC-315 — Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/315
-- Catalog version: 1 (2026-12-17T16:22:10Z)
-- Official content_sha256: fb89f189edbdb004748564a6ad6733640530b31f24ac39b8667229377ed3cef7
+- **Official URL**: https://conjectures.claude.com/c/315
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:10Z
+- **Content SHA-256**: `fb89f189edbdb004748564a6ad6733640530b31f24ac39b8667229377ed3cef7`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 30664 bytes | SHA-256 `77705398ddf658ba73385086bff43bc74dda082310020af98c5eb0b9d78e9369` | https://conjectures.claude.com/data/c/315/v1/files/77705398ddf658ba73385086bff43bc74dda082310020af98c5eb0b9d78e9369-30664/figure.svg
+- `share.png` | HTTP 200 | 40068 bytes | SHA-256 `7d623dd0dffc8ee8ee77a383d9800dc6547792422117f2235aaa03140bd376e1` | https://conjectures.claude.com/data/c/315/v1/files/7d623dd0dffc8ee8ee77a383d9800dc6547792422117f2235aaa03140bd376e1-40068/share.png
+- `figures/ev-docking-chart.svg` | HTTP 200 | 20852 bytes | SHA-256 `b48e54cca615308d6470b1808375d049e33edd66824187576f00eeb2841fec16` | https://conjectures.claude.com/data/c/315/v1/files/b48e54cca615308d6470b1808375d049e33edd66824187576f00eeb2841fec16-20852/figures/ev-docking-chart.svg
+- `figures/ev-kinship-chart.svg` | HTTP 200 | 18110 bytes | SHA-256 `c6b34cbc2ec48b034f28716f0452313351400c0729001e396b443a0089202e96` | https://conjectures.claude.com/data/c/315/v1/files/c6b34cbc2ec48b034f28716f0452313351400c0729001e396b443a0089202e96-18110/figures/ev-kinship-chart.svg
+- `figures/ev-cooccurrence-chart.svg` | HTTP 200 | 19950 bytes | SHA-256 `d9c3bb36980df8b391b9fc172b4b6c59668ae8c6a70ae6837b44999e54779435` | https://conjectures.claude.com/data/c/315/v1/files/d9c3bb36980df8b391b9fc172b4b6c59668ae8c6a70ae6837b44999e54779435-19950/figures/ev-cooccurrence-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In eukaryotes, the translocase XPB helps open DNA for both transcription initiation and nucleotide excision repair, and it is anchored in the TFIIH complex by its partner, p52. The same type of XPB occurs in certain bacteria, where it is thought to act without such a complex. If the conjecture is correct, a homolog of p52 would give some of these bacteria counterparts of both XPB and its anchor. If these counterparts bind each other, a core partnership of eukaryotic transcription and DNA repair could predate eukaryotes.
 
+### Block `sum`
+
 In human TFIIH, p52 contains the same fold as XPB’s N-terminal domain [1][2] and uses this fold to bind XPB [1]. The eukaryote-type XPB of bacteria also contains the fold but is thought to act without a TFIIH-like complex [3]. A survey of 18,625 bacterial genomes now shows that this XPB is co-inherited with a second protein that, like p52, shares the fold but lacks a helicase motor (Fig. 1a). This helicase-less protein was found in 2,942 of 2,979 genomes with XPB, but in only 29 of 520 genomes that lack XPB and come from the same phyla. In Actinomycetota, the phylum that supplied most examples, the protein was closer in sequence to eukaryotic XPB than to p52, but in other phyla it matched both, and searches did not consistently favor either (Fig. 1c). In addition, some phylogenies grouped the protein with p52 rather than with XPB. Outside Actinomycetota, some helicase-less proteins may thus be bacterial homologs of p52.
+
+### Block `fig`
 
 ![Eukaryotic p52 holds XPB fold to fold in TFIIH, and a bacterial helicase-less protein with the same fold is drawn dashed in p52’s place as its possible homolog, above bars showing that this protein nearly always accompanies XPB and that searches outside Actinomycetota split between p52 and XPB.](figure.svg)
 
 Some bacteria outside *Actinomycetota* may encode a homolog of p52. (a) In eukaryotes, p52 (blue) anchors the translocase XPB (gray) in the TFIIH complex through a fold that both proteins share. This fold also occurs in bacterial XPB and in a helicase-less protein, which lacks XPB’s motor and is often encoded nearby. Bacteria have no known TFIIH, and binding between the bacterial proteins is untested. Solid lines mark observations and dashed lines mark proposals. (b) The helicase-less protein occurs in 2,942 of 2,979 genomes with XPB, compared with 29 of 520 control genomes from the same phyla without XPB. (c) Bars show the closest eukaryotic match as a percentage of n searches with whole-protein sequence profiles built from overlapping subsets of helicase-less proteins. Outside *Actinomycetota*, 62 of 146 searches rank p52 first and 84 rank XPB first, whereas searches with the shared fold alone (not plotted) favor p52 over XPB by 91 to 52. Within *Actinomycetota*, all 67 whole-protein searches rank XPB first.
 
-### In bacterial genomes, eukaryote-type XPB is nearly always accompanied by a related, helicase-less protein, and the two are usually gained and lost together.
+### Block `ev-cooccurrence`: In bacterial genomes, eukaryote-type XPB is nearly always accompanied by a related, helicase-less protein, and the two are usually gained and lost together.
 
 Of 18,625 bacterial genomes searched, 2,979 encoded eukaryote-type XPB. Nearly all of these (2,942) also encoded a helicase-less protein, which shares XPB’s N-terminal domain but lacks a helicase motor. By contrast, the protein occurred in only 29 of 520 control genomes, which were drawn from the same phyla but lacked XPB (Fig. 1b). A separate count found the protein in 98–99% of 2,109 genomes with XPB versus 7.6% of 529 controls (Fig. 2a), and in 93–94% versus 24–25% within 64 families that include both kinds of genome. The same association was found in three further genome sets. The genes for XPB and the helicase-less protein were also often neighbors, lying within three genes of each other in 79% of 1,070 complete genomes that encode both (66–76% in other analyses). In *Mycobacterium tuberculosis*, for example, they are the adjacent genes *Rv0861c* (XPB) and *Rv0862c*. STRING already links these genes, and Pfam families built on *Rv0862c* are described as probably distantly related to XPB-like helicases, without naming p52. To trace gains and losses, bacterial groups that have XPB were then paired, by taxonomy rather than by a tree, with groups in the same GTDB taxon that lack XPB. The helicase-less protein had been gained or lost with XPB in 157 of 186 such pairs, compared with 51 of 190 pairs for the Pfam family with the best net agreement, XPB’s own two families aside (Fig. 2b). The measures differ, however, because the protein was detected with a profile built for it, and the other families were detected by Pfam annotation alone. Together, these patterns indicate that the two genes are co-inherited.
 
@@ -29,7 +43,7 @@ In bacteria, eukaryote-type XPB is co-inherited with a helicase-less protein, wh
 - **Method** A protein was counted as XPB if it matched the Pfam family Helicase_C_3 (PF13625) and either ERCC3_RAD25_C or ResIII at gathering thresholds. A protein without a motor was counted as the helicase-less protein if it scored at least 34.2 bits against Helicase_C_3 or matched a profile seeded with XPB N-terminal domains and expanded with helicase-less proteins over three rounds of searching. Distances refer to the nearest pair of genes on the same contig, regardless of strand. Pairs were formed by pooling the subgroups with and without XPB within each GTDB taxon (35 genera, 80 families, 71 higher taxa). A pair counted as shared if the shares of genomes encoding the protein differed by at least 0.5. In 93 of the 157 shared pairs, the group with XPB was a single genome. Gains and losses of XPB were compared with those of 17,307 Pfam families, and joint losses of the two genes were counted separately. The test of correlated evolutionary rates was specified in advance and counted the genes as lying apart if they were not within ten genes of each other.
 - **Outputs** For each genome, the presence of each gene and the distance between them. For each within-taxon pair and Pfam family, agreement with the presence of XPB.
 
-### Sequence searches identify p52 and XPB as the closest eukaryotic matches to helicase-less proteins from outside Actinomycetota, but do not consistently favor either.
+### Block `ev-kinship`: Sequence searches identify p52 and XPB as the closest eukaryotic matches to helicase-less proteins from outside Actinomycetota, but do not consistently favor either.
 
 Putative relatives of the helicase-less protein have been annotated as p52 (20 bacterial proteins in InterPro 111.0; see also [4]) or, in archaea, as XPB-like [5]. To test whether p52 or XPB is the closer match, whole-protein sequence profiles were built from overlapping subsets of helicase-less proteins and searched against eukaryotic proteins. All 67 profiles from the phylum Actinomycetota ranked XPB first. For the 146 profiles from other phyla, the top 15 hits were always p52 or XPB sequences, but their order varied. Of these profiles, 62 ranked p52 first and the other 84 ranked XPB first (Figs. 1c, 3). In 81 of these 84 cases, however, the top hit was the same microsporidian XPB. When this sequence was excluded, or when the profiles covered only the domain shared by all three proteins, the top hit was p52 in 96 and 91 of the 146 profiles, respectively (Fig. 3). Across all 146, neither count met the criterion set for it, as XPB still ranked first in 50 and 52 profiles, although without the microsporidian sequence p52 led all 33 profiles of the three length classes of 440 residues or more. Two other analyses also pointed toward p52. First, in a reciprocal search, a profile of whole p52 matched 80 of 746 helicase-less proteins from outside Actinomycetota but none of 84 from Actinomycetota or of 321 bacterial XPBs. Second, in one set of phylogenies of the shared domain, p52 grouped with the helicase-less proteins to the exclusion of all XPBs (96–100% support). Together, these results hint at a relationship between p52 and the helicase-less proteins from outside Actinomycetota but do not establish one.
 
@@ -44,7 +58,7 @@ Sequence searches with helicase-less proteins from bacteria outside Actinomyceto
 - **Method** Each subset contained 15–120 sequences (except four subsets with 162–388), one per genus in all but one subset, selected by length or phylum and aligned with FAMSA. HMMER profiles of the whole protein and of the shared domain were then used in separate searches (pyhmmer, E ≤ 10). The region that precedes the shared domain in p52 was sought in the 742 proteins of the GTDB set with at least 60 residues before that domain, using 490 held-out p52 regions as controls. The corresponding bacterial region was used in the profile-to-profile comparisons (HH-suite hhalign) and in the structure search. Descent from eukaryotic XPB was assessed with six topology tests and 100 simulated alignments, which, like the first set of phylogenies, used 137–138 alignment columns. The 146 subsets, the simulation test and the thresholds of the structure search were specified in advance.
 - **Outputs** For each profile, the ranks and E-values of the best p52, XPB and other protein. For each protein, detection of the region that precedes the shared domain in p52.
 
-### In structure predictions, the helicase-less protein docks on XPB in the same pose as p52, but control pairs adopt this pose about as often.
+### Block `ev-docking`: In structure predictions, the helicase-less protein docks on XPB in the same pose as p52, but control pairs adopt this pose about as often.
 
 To test whether the helicase-less protein could bind XPB as p52 does in human TFIIH [1], the protein’s shared domain and the small unit after it were modeled with the XPB N-terminal domain from the same genome (a native pair). For 15 of 17 native pairs, including 10 of the 12 pairs whose genomes supplied the controls, the program ESMFold2 predicted the pose that p52 and XPB adopt in TFIIH. However, it predicted the same pose for 98 of 132 control pairs whose two proteins came from different genomes (swapped pairs). The pose did not even require the helicase-less protein, as this pose also appeared in 55 of 66 control pairs made of two XPB N-terminal domains (XPB–XPB pairs; Fig. 4). Two other programs, OpenDDE and Boltz-2, likewise failed to distinguish native pairs from controls. The models therefore do not provide evidence that the helicase-less protein binds XPB.
 
@@ -59,7 +73,7 @@ In structure predictions, control pairs adopt the pose of p52 on XPB in human TF
 - **Method** Complexes were predicted by co-folding in ESMFold2, OpenDDE and Boltz-2. In one ESMFold2 set modeled without alignments, each control shared one protein with a native pair. OpenDDE built five models per input (three in the first run of the third set), and its results were judged by rules specified in advance. In the OpenDDE models, a native pair counted as docked if the shared domain reproduced the pose of p52 (residues 307–400) on XPB (residues 71–170) in human TFIIH, with a TM-score of at least 0.65.
 - **Outputs** For each protein pair and program, the presence of the TFIIH pose and the interface confidence.
 
-### In one published set of pull-downs from *Mycobacterium smegmatis*, the helicase-less protein was recovered with RNA polymerase but never in the same pull-down as XPB.
+### Block `ev-copurification`: In one published set of pull-downs from *Mycobacterium smegmatis*, the helicase-less protein was recovered with RNA polymerase but never in the same pull-down as XPB.
 
 A counterpart of the XPB–p52 complex was sought in a reanalysis of affinity-purification mass spectrometry data from *M. smegmatis* [6]. Four pull-downs had used the RNA polymerase subunit RpoA as bait, and 28 had used other baits. The helicase-less protein appeared only with RpoA, in three of the four pull-downs, whereas XPB appeared only with the other baits, in at least 17 of the 28. These data therefore do not support a complex between the two proteins in this species. Moreover, the two proteins were translated unequally in three ribosome profiling studies of *M. smegmatis*. Known one-to-one partners mostly had ribosome footprint densities within twofold of each other, whereas the density for the helicase-less protein was only 0.12–0.16 times that for XPB. Unless the helicase-less protein is longer-lived than XPB, this imbalance argues against a constitutive one-to-one complex in *M. smegmatis*.
 
@@ -70,12 +84,14 @@ A counterpart of the XPB–p52 complex was sought in a reanalysis of affinity-pu
 - **Method** In the original study, each bait was affinity-purified in a single step, and the recovered proteins were analyzed by high-resolution mass spectrometry [6]. In the reanalysis, the published peptide sequences were searched for matches to the helicase-less protein and XPB. Detection of each protein was judged from signal intensity, checked against peptide counts, and compared between RpoA and the other baits.
 - **Outputs** For each pull-down and species, detection of the helicase-less protein and of XPB.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some bacteria encode a homolog of p52, the TFIIH subunit that anchors XPB…*
 
 1. **Does the p52 homolog turn bacterial XPB into a motor that twists double-stranded DNA open?** Some bacteria may carry a stripped-down version of the machine that opens eukaryotic promoters. *Mycobacterium tuberculosis* XPB, from outside the phyla with the proposed homolog, needs a single-stranded tail to unwind DNA [3], whereas XPB in yeast TFIIH appears to twist double-stranded DNA open [7]. Twisting requires a motor held in place, and eukaryotic p52 anchors and helps regulate XPB [8], so a bacterial homolog might fasten XPB to DNA or a DNA-bound protein. An answer could show whether this mechanism predates eukaryotes, and how few proteins it needs.
 2. **Did TFIIH arise when a bacterial XPB–p52 pair joined an archaeal XPD helicase?** Eukaryotic transcription is usually traced to archaea, yet its promoter-opening motor, XPB, may have come from bacteria. TFIIH’s other motor, XPD, has a counterpart in the archaeon *Sulfolobus* [9], but *Sulfolobus* XPB pairs with a nuclease [10]. Some bacteria carry eukaryote-type XPB with a protein sharing p52’s fold (putative relatives also occur in some archaea) and could have passed both proteins to the lineage leading to eukaryotes, which apparently acquired numerous bacterial genes [11]. The two motors’ histories might show whether TFIIH is a hybrid whose imported XPB displaced an archaeal one.
+
+### Block `refs`
 
 1. Greber et al. 2019, eLife. “The complete structure of the human TFIIH core complex.” A 3.7 Å cryo-EM structure of human TFIIH core showed p52 clutch residues 306–399 adopt the XPB N-terminal-domain fold, forming a pseudo-symmetric dimer recruiting XPB. [Link](https://doi.org/10.7554/elife.44771)
 2. Luo et al. 2015, Molecular Cell. “Architecture of the Human and Yeast General Transcription and DNA Repair Factor TFIIH.” The study examined the architecture of the human and yeast general transcription and DNA repair factor TFIIH. [Link](https://doi.org/10.1016/j.molcel.2015.07.016)
@@ -89,35 +105,35 @@ A counterpart of the XPB–p52 complex was sought in a reanalysis of affinity-pu
 10. DuPrez et al. 2020, Nucleic Acids Research. “Structural basis of the XPB–Bax1 complex as a dynamic helicase–nuclease machinery for DNA repair.” Crystal structures showed XPB from the archaea *Archaeoglobus fulgidus* and *Sulfolobus tokodaii* bound to the nuclease Bax1, which regulated the ATPase activity of XPB. [Link](https://doi.org/10.1093/nar/gkaa324)
 11. Tobiasson et al. 2026, Nature. “Dominant contribution of Asgard archaea to eukaryogenesis.” Phylogenetic tests traced most conserved eukaryotic systems chiefly to Asgard archaea and implied numerous but sporadic gene acquisitions from bacteria, both before and after mitochondrial endosymbiosis. [Link](https://doi.org/10.1038/s41586-025-09960-6)
 
-### Pfam Helicase_C_3
+### Block `dat1`: Pfam Helicase_C_3
 
 XPB N-terminal domain family used to define XPB and the helicase-less companion
 
 - [PF13625](https://www.ebi.ac.uk/interpro/entry/pfam/PF13625/)
 
-### UniProt reviewed proteins
+### Block `dat2`: UniProt reviewed proteins
 
 199,540 reviewed eukaryotic proteins searched, including the microsporidian and fission yeast XPBs
 
 - [Q6E6J3](https://www.uniprot.org/uniprotkb/Q6E6J3)
 - [O13768](https://www.uniprot.org/uniprotkb/O13768)
 
-### Human TFIIH structure
+### Block `dat3`: Human TFIIH structure
 
 Human TFIIH core structure giving the XPB–p52 pose used for docking
 
 - [6RO4](https://www.rcsb.org/structure/6RO4)
 
-### Mycobacterial pull-down tables
+### Block `dat4`: Mycobacterial pull-down tables
 
 Affinity-purification mass spectrometry of *Mycobacterium smegmatis* and BCG protein complexes (Płociński 2014)
 
 - [A0R450](https://www.uniprot.org/uniprotkb/A0R450)
 
-### M. tuberculosis locus
+### Block `dat5`: M. tuberculosis locus
 
 *Mycobacterium tuberculosis* XPB and companion genes, adjacent (Rv0861c, Rv0862c)
 
-### GTDB genomes
+### Block `dat6`: GTDB genomes
 
 Bacterial genomes and phylum names used in the one-per-species survey

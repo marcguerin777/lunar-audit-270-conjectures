@@ -1,19 +1,25 @@
 # CC-026 — Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L
 
 - **Domain**: central-dogma | **Campaign**: Genome gazing / Structural comparison
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-026-143524611319995996
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-026-143524611319995996`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-026-C1 | A: Identity & Existence | Public source datasets cited for CC-026 (Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RN | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (4 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-026-C2 | B: Molecular Coherence | Bulk RNA-seq of stimulated A549 cells from three laboratories reveals mRNA deletions that are bounded by RNase L cleavag | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-026; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-026-C3 | C: Biological Context | Nanopore direct RNA sequencing of A549 cells with active RNase L shows that the deletion junctions exist in the RNA itse | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-026; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-026-C4 | B: Molecular Coherence | Ribosome footprints from one laboratory’s A549 cells span the deletion junctions and, in most analyses, are enriched at  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-026; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-026-C5 | C: Biological Context | Bulk RNA-seq of patients’ blood also reveals deletion junctions, which are more frequent after interferon treatment and  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-026; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-026-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-026: Human cells may religate and translate mRNAs cl | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-026-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-026: Human cells may religate and translat | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-026; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-026-C1` | `ev-knockout` | Bulk RNA-seq of stimulated A549 cells from three laboratories reveals mRNA deletions that are bounde | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-knockout-chart.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-026-0094-1469598103907921966` |
+| `CC-026-C2` | `ev-direct` | Nanopore direct RNA sequencing of A549 cells with active RNase L shows that the deletion junctions e | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-direct-chart.svg): 4 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-026-0095-1469598103908062214` |
+| `CC-026-C3` | `ev-footprints` | Ribosome footprints from one laboratory’s A549 cells span the deletion junctions and, in most analys | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 57/63 (90.47%) vs 29/123 (23.57%), delta=+66.90 pp, z=+8.66 | SVG label check (figures/ev-footprints-chart.svg): 12 numerical values | `LUNAR-25.1-CLM-026-0096-1469598103907781922` |
+| `CC-026-C4` | `ev-people` | Bulk RNA-seq of patients’ blood also reveals deletion junctions, which are more frequent after inter | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-people-chart.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-026-0097-1469598103908080822` |

@@ -1,20 +1,33 @@
-# CC-186: Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments
+# Original Conjecture CC-186 — Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments
 
-- Official URL: https://conjectures.claude.com/genome-gazing/186
-- Catalog version: 1 (2026-12-17T16:20:51Z)
-- Official content_sha256: 21c08e1e573ff90a051c82ade38ff0f669894cf0a5a994ea1c0f7740e9ef9fe3
+- **Official URL**: https://conjectures.claude.com/c/186
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:51Z
+- **Content SHA-256**: `21c08e1e573ff90a051c82ade38ff0f669894cf0a5a994ea1c0f7740e9ef9fe3`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-junctions-chart.svg` | HTTP 200 | 30777 bytes | SHA-256 `54825e760f7fa9d54c163a08032709999f6afd4acf19475d1ae76fda7159888f` | https://conjectures.claude.com/data/c/186/v1/files/54825e760f7fa9d54c163a08032709999f6afd4acf19475d1ae76fda7159888f-30777/figures/ev-junctions-chart.svg
+- `share.png` | HTTP 200 | 43827 bytes | SHA-256 `7142d09aa2eb13939b32bcbf52df540414f0b0b4a01fa54aeee1bc4f7edbb9b7` | https://conjectures.claude.com/data/c/186/v1/files/7142d09aa2eb13939b32bcbf52df540414f0b0b4a01fa54aeee1bc4f7edbb9b7-43827/share.png
+- `figures/ev-kept-chart.svg` | HTTP 200 | 18408 bytes | SHA-256 `b84ed734b20ee8aca68e81e66c26e4b92146cc40bc4cf51ac5069c10cf22b530` | https://conjectures.claude.com/data/c/186/v1/files/b84ed734b20ee8aca68e81e66c26e4b92146cc40bc4cf51ac5069c10cf22b530-18408/figures/ev-kept-chart.svg
+- `figure.svg` | HTTP 200 | 49111 bytes | SHA-256 `f4d74ae12cfea037c375059debfab00d0d53dd52fb4d7d79c847821dcd82e396` | https://conjectures.claude.com/data/c/186/v1/files/f4d74ae12cfea037c375059debfab00d0d53dd52fb4d7d79c847821dcd82e396-49111/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Cells process or destroy some mRNAs by cleaving them at specific sites. Several fungal enzymes known to do so recognize an RNA stem-loop or a short sequence. If the conjecture is correct, an additional nuclease proposed in some molds would instead prefer a longer sequence, as certain prokaryotic toxins do, and would release mRNA fragments that then close into circles. Some circular RNAs would thus be records of mRNA cleavage rather than products of splicing.
 
+### Block `sum`
+
 The eukaryotic nuclease Ire1 can cleave mRNAs at sequences of only two or three nucleotides [1][2], whereas an archaeal MazF toxin recognizes seven [3]. Cleavage sites can be mapped when an mRNA fragment circularizes, because the junction between its ends marks the cleaved phosphodiester bond (Fig. 1a). Public RNA-seq libraries, some treated with RNase R to deplete linear RNA, now reveal such junctions at the second bond of the seven-nucleotide motif AUACGUU (written AU|ACGUU). Four molds of the genera *Fusarium*, *Trichoderma*, and *Neurospora* each have 246–1,181 distinct junctions at this bond, compared with 1 or 2 at control sites nine nucleotides away (Fig. 1b). RNA fragments that begin at the same bond are enriched in another mold, *Clonostachys*, and the motif is retained in a few genes across three fungal classes. The four molds may thus cleave some mRNAs at AU|ACGUU, leaving upstream fragments that close into circles (Fig. 1a).
+
+### Block `fig`
 
 ![Yeast Ire1 cuts an mRNA at a three-nucleotide site, whereas a proposed mold nuclease cuts at AU|ACGUU and the upstream fragment closes into a circle, above bars showing that circle junctions in four molds cluster at the motif and that cut ends in Clonostachys are enriched there.](figure.svg)
 
 Four molds may cleave some mRNAs at the marked bond of AU|ACGUU, producing circular RNAs. (a) Fission yeast Ire1 nuclease cleaves a three-nucleotide site, and the linear fragments are degraded. In molds (*Fusarium*, *Trichoderma*, *Neurospora*), an unknown nuclease would cleave the seven-nucleotide motif, and the upstream fragment’s 3′ end would join its variable 5′ end, forming a circle junction. Solid outlines mark observed features (the downstream fragment was seen in *Clonostachys*), and dashed outlines mark proposed ones. (b) In RNA-seq, distinct circle junctions at the motif number 1,181 in *Fusarium graminearum* (from RNA treated with RNase R to deplete linear molecules), 406 in *Neurospora crassa*, 278 in *Trichoderma reesei*, and 246 in *F. asiaticum*, compared with 1 or 2 per species at control sites nine nucleotides away. (c) In another mold, *Clonostachys*, cut ends (uncapped RNA 5′ ends, as expected of downstream fragments) reach at least four times background at 87 of 204 motif sites (43%), compared with 1.2% of all positions regardless of sequence (control).
 
-### Public bulk RNA-seq places hundreds of circle junctions at one bond of the motif AU|ACGUU in each of four *Fusarium*, *Trichoderma*, and *Neurospora* species.
+### Block `ev-junctions`: Public bulk RNA-seq places hundreds of circle junctions at one bond of the motif AU|ACGUU in each of four *Fusarium*, *Trichoderma*, and *Neurospora* species.
 
 A read that spans a circle junction runs from the 3′ end of an RNA fragment back into its 5′ end, so it can map a cleavage to one bond. In *Fusarium graminearum*, such reads revealed 1,181 distinct junctions at 221 AU|ACGUU sites, with the 3′-terminal AU joined to various upstream positions (Fig. 2). There were 406 such junctions in *Neurospora crassa*, 278 in *Trichoderma reesei*, and 246 in *F. asiaticum*. By contrast, control sites shifted by nine nucleotides had only 1 or 2 junctions per species (Fig. 2). Across all genes, the motif ranked first of the 16,384 possible 7-mers by the fraction of its sites with junctions. By the ratio of junction reads to reads through the intact bond, the motif ranked first in three species but third in *N. crassa*. If the junctions were artifacts of library preparation, they should also appear in other fungi, yet four distantly related species, one with libraries prepared like those of *T. reesei*, did not show a similar excess of junctions. If they instead arose when reverse transcriptase switched between linear RNA molecules, the paired-end mates of junction reads should often fall outside the apparent circle. However, only 33 mates did so, compared with 683 expected from such template switching. These results argue against both artifacts.
 
@@ -29,7 +42,7 @@ Circle junctions, which join an RNA fragment’s 3′ end to its 5′ end, map t
 - **Method** A custom program found sense-strand sites that lay in or near annotated genes and followed a unique 20-mer. A read was counted as a junction read if at least 14 nucleotides after the bond exactly matched the same strand 30–6,000 nucleotides upstream. Junctions joining two copies of the motif were excluded from the totals. Controls were sites shifted by ±9 nucleotides, the 21 single-nucleotide variants, and other U|A bonds. By preset criteria, a positive species needed at least ten distinct junctions across three or more sites, at a junction rate at least three times that of the variants and five times those of the other controls. The all-gene analysis ranked every 7-mer and compared mate positions with those expected from template switching. In the time course, junction reads were regressed on reads through the bond within 150 sites, and the slope for a fixed share was simulated from the same counts.
 - **Outputs** Counts of junction reads, distinct junctions, and sites with junctions in each species, and junction rates at the motif and at each type of control.
 
-### RNA 5′-end reads from *Clonostachys* and some *Fusarium* samples show an excess of the downstream fragments expected from cleavage at AU|ACGUU.
+### Block `ev-ends`: RNA 5′-end reads from *Clonostachys* and some *Fusarium* samples show an excess of the downstream fragments expected from cleavage at AU|ACGUU.
 
 A cleavage that releases the upstream fragment to form a circle should also leave a downstream fragment that begins with ACGUU (Fig. 1a). Such fragments were sought in published libraries [5] of uncapped RNA 5′ ends (cut ends) from *Clonostachys*, a mold that preys on other fungi. Cut ends reached four times background at 87 of 204 AU|ACGUU sites but at only 1.2% of all positions (Fig. 1c). In each of four runs, the motif ranked first among 7-mers by the fraction of its sites that were cleaved. The signal was precise, as the peak was one nucleotide wide and none of the 21 single-nucleotide variants of the motif exceeded twice background. In one set of extracts containing *Fusarium*, the genes that yield circles also had 4.0 times the expected level of cut ends at the motif. Finally, eight extracts that contained both *Clonostachys* and its prey *Botrytis* provided a control for cleavage after extraction, which should affect the mRNAs of both fungi. In these extracts, however, cut ends at the motif were enriched on *Clonostachys* mRNAs (5.6–9.2 times the expected level) but not on *Botrytis* mRNAs (0.4–1.1 times). This difference suggests that the *Clonostachys* mRNAs were cleaved before the two RNA pools mixed.
 
@@ -40,7 +53,7 @@ A cleavage that releases the upstream fragment to form a circle should also leav
 - **Method** A custom program counted read 5′ ends at each 7-mer and, within each run, ranked the 7-mers (15,113 to 16,201 per run) by the fraction of sites cleaved. Single-nucleotide variants of the motif were the controls for sequence specificity. Where an extract contained both *Clonostachys* and *Botrytis*, the mRNAs of each were scored separately.
 - **Outputs** Rank of each 7-mer in each run, and cut-end enrichment for each site and for each species within an extract.
 
-### Coding sequences from three fungal classes show that a few genes retain AU|ACGUU more often than expected from the encoded proteins and codon usage.
+### Block `ev-kept`: Coding sequences from three fungal classes show that a few genes retain AU|ACGUU more often than expected from the encoded proteins and codon usage.
 
 To test whether the proposed cleavage motif has been retained during evolution, ten genes rich in AU|ACGUU sites were chosen in Hypocreales, the order that includes *Fusarium* and *Trichoderma* (class Sordariomycetes). Their orthologs from 88 genera of two other classes, Dothideomycetes and Leotiomycetes, contained 248 sites in coding sequence (Fig. 3a). This count far exceeded those obtained after shuffling synonymous codons (mean 52.8 sites, maximum 75), a control that preserves the encoded proteins and codon usage (Fig. 3a, b). By contrast, such enrichment was not seen for the reverse complement of the motif or in outgroup fungi. When genes were chosen and tested in the same way for nearly all 7-mers, the motif ranked seventh of 16,380 for enrichment in coding sequence (by z score). However, only some of the ten genes (two to about six per class) retained the motif outside Sordariomycetes. In Dothideomycetes, the enrichment was due to *FGSG_09412* and the kinase gene *RAN1*. Thus, *RAN1*, whose mRNA yields circle junctions in *Trichoderma reesei*, is among the genes that retain the motif most widely.
 
@@ -55,7 +68,7 @@ In three fungal classes, a few genes retain the proposed cleavage motif AU|ACGUU
 - **Method** DIAMOND reciprocal best hits to *F. graminearum* defined the orthologs. A custom program chose the ten genes by the Poisson *P* value of their site counts in coding sequence and flanks (200 nucleotides upstream and 400 downstream). The controls for coding sequence were 1,000 synonymous-codon shuffles and 200 shuffles that preserved dinucleotides at codon boundaries. The ranks in coding sequence and the count without the two strongest genes used ten shuffles. The control for flanks was the expectation from flanks genome-wide or the mean for single-nucleotide variants, whichever was larger. The tests of coding sequence, of flanks and of rank in flanks were preset, whereas the ranks in coding sequence and the analyses by gene and position were exploratory.
 - **Outputs** Observed and expected site counts for each gene and fungal group, aligned site positions, and ranks among 7-mers.
 
-### Genomes from three fungal classes often contain AU|ACGUU shortly after the stop codon of DUF6590, weakly implicating this MazF-like protein as the nuclease.
+### Block `ev-cutter`: Genomes from three fungal classes often contain AU|ACGUU shortly after the stop codon of DUF6590, weakly implicating this MazF-like protein as the nuclease.
 
 In Sordariomycetes (the class of *Fusarium*, *Trichoderma*, and *Neurospora*), the gene most often followed by AU|ACGUU encodes DUF6590, a protein of unknown function that is predicted to fold like the sequence-specific endoribonuclease MazF. The motif lay within 400 nucleotides after a DUF6590 stop codon in 31 of 54 genera, compared with 1.6 genera expected by chance. For comparison, the next-ranked gene, which is single-copy, had such a site in 14 of 53 genera. Per gene copy, however, the lead of DUF6590 was smaller, because only 33 of its 103 copies across these genera had a site. The motif also followed DUF6590 in two other fungal classes. Moreover, in libraries of uncapped RNA 5′ ends from the mold *Clonostachys*, the DUF6590 mRNA itself had a peak of such ends at the motif (756 reads, compared with 0–5 at eight upstream positions). Together, the predicted fold and the recurring site give weak support to a model in which DUF6590 cleaves its own and other mRNAs at the motif. In this model, tRNA ligase may then close the upstream fragments into circles.
 
@@ -66,12 +79,14 @@ In Sordariomycetes (the class of *Fusarium*, *Trichoderma*, and *Neurospora*), t
 - **Method** DUF6590 was sought with hmmsearch in annotated proteins (PF20233 gathering threshold) and in six-frame ORFs of at least 60 amino acids (E below 1e−5). Sites were counted within 400 nucleotides after stop codons, and read 5′ ends in *Clonostachys* DUF6590 mRNA were counted at the bond and at eight upstream positions. A one-sided Fisher exact test compared junction enrichment between the ten species with DUF6590 and the four distantly related species in which it was not detected. Expected junction reads were calculated from the *T. reesei* junction rate. A literature search covered reports of a motif-binding *Leishmania* nuclease [6], shared motifs at mRNA fragment ends in mice [7] and budding yeast [8], and unexplained mRNA end peaks in *F. oxysporum* [9].
 - **Outputs** Presence of DUF6590 in each genome, presence of a downstream site in each genus, and observed and expected junction reads in each species.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If certain molds cleave some mRNAs at a seven-nucleotide motif, producing circular RNAs…*
 
 1. **Do ribosomes stalled at the cleaved motif trigger a second cut that lets circles close?** Circular RNAs might preserve a record of stalled translation that mRNA decay normally erases. An mRNA’s cap blocks circle closure, but cleavage within a coding sequence would leave ribosomes queued, and such queues can trigger upstream cuts whose uncapped 5′ ends are phosphorylated by Trl1 [10] during no-go decay. Trl1 is the yeast tRNA ligase [11], whose mold counterpart might then close circles with lengths set by ribosome spacing. An answer could show that mRNA quality control seals some fragments instead of destroying them.
 2. **Can cuts at two copies of the motif splice an mRNA without the spliceosome?** A pathway that cuts and rejoins mRNA could change which protein a gene makes, not just how much. In budding yeast, tRNA ligase joins the base-paired exons [12] of *HAC1* mRNA after two cuts by the nuclease Ire1. RNA structure helps determine which yeast Ire1 targets are spliced [13], so motif-rich mold mRNAs might splice too if folding aligns the pieces and prevents recutting. Such splicing could explain why certain genes retain the motif.
+
+### Block `refs`
 
 1. Kimmig et al. 2012, eLife. “The unfolded protein response in fission yeast modulates stability of select mRNAs to maintain protein homeostasis.” Mapping Ire1-dependent cleavage sites in *Schizosaccharomyces pombe* mRNAs revealed a UG/C consensus, with 34 of 39 sites lying within open reading frames. [Link](https://doi.org/10.7554/elife.00048)
 2. Le Thomas et al. 2021, Nature Communications. “Decoding non-canonical mRNA decay by the endoplasmic-reticulum stress sensor IRE1α.” Mapping endomotif-independent cleavage of two RNAs by phosphorylated oligomeric human IRE1α showed less restricted but reproducible processing, mostly at GC sites (60/69 TNFAIP8L1 reads). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8674358/)
@@ -87,7 +102,7 @@ In Sordariomycetes (the class of *Fusarium*, *Trichoderma*, and *Neurospora*), t
 12. Gonzalez et al. 1999, The EMBO Journal. “Mechanism of non‐spliceosomal mRNA splicing in the unfolded protein response pathway.” In reconstituted splicing of *Saccharomyces cerevisiae* *HAC1* mRNA, the exons stayed base-paired after cleavage by Ire1 and were joined by tRNA ligase. [Link](https://doi.org/10.1093/emboj/18.11.3119)
 13. Li et al. 2018, eLife. “Engineering ER-stress dependent non-conventional mRNA splicing.” RNA structural features separated Ire1 splicing substrates from decay substrates, and a *Schizosaccharomyces pombe* cleavage substrate was engineered into a splicing substrate. [Link](https://doi.org/10.7554/elife.35388)
 
-### Fusarium RNA-seq runs
+### Block `dat1`: Fusarium RNA-seq runs
 
 RNase R-treated, total and poly(A) RNA-seq of *Fusarium graminearum*; total RNA-seq of *F. asiaticum*
 
@@ -102,7 +117,7 @@ RNase R-treated, total and poly(A) RNA-seq of *Fusarium graminearum*; total RNA-
 - [SRR27452104](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27452104)
 - [SRP399889](https://www.ncbi.nlm.nih.gov/sra/?term=SRP399889)
 
-### Trichoderma, Neurospora RNA-seq
+### Block `dat2`: Trichoderma, Neurospora RNA-seq
 
 rRNA-depleted or total RNA-seq of *Trichoderma reesei* and *Neurospora crassa*
 
@@ -124,7 +139,7 @@ rRNA-depleted or total RNA-seq of *Trichoderma reesei* and *Neurospora crassa*
 - [SRR8065410](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065410)
 - [SRR8065414](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065414)
 
-### DUF6590-lacking fungi RNA-seq
+### Block `dat3`: DUF6590-lacking fungi RNA-seq
 
 RNA-seq of *S. cerevisiae*, *Komagataella phaffii*, *Mycosarcoma maydis*, and *S. pombe*
 
@@ -172,7 +187,7 @@ RNA-seq of *S. cerevisiae*, *Komagataella phaffii*, *Mycosarcoma maydis*, and *S
 - [SRR36853385](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853385)
 - [SRR36853399](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853399)
 
-### Carrier fungi RNA-seq
+### Block `dat4`: Carrier fungi RNA-seq
 
 RNA-seq of DUF6590-carrying *Botrytis*, *Sclerotinia*, *F. oxysporum*, *Aspergillus*, and *Talaromyces* with 0–4 junction reads per species (only some of the listed runs were analyzed; SRR3482281 pools *Sclerotinia sclerotiorum* with *Macrophomina phaseolina* isolates, and its sample also lists *Colletotrichum truncatum*)
 
@@ -216,13 +231,13 @@ RNA-seq of DUF6590-carrying *Botrytis*, *Sclerotinia*, *F. oxysporum*, *Aspergil
 - [SRR5028789](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5028789)
 - [SRR5028790](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5028790)
 
-### Clonostachys 5′-end sequencing
+### Block `dat5`: Clonostachys 5′-end sequencing
 
 Degradome libraries of *Clonostachys rosea* confronted with itself or with *Botrytis* or *Fusarium*
 
 - [ERP135965](https://www.ncbi.nlm.nih.gov/sra/?term=ERP135965)
 
-### Fungal genome assemblies
+### Block `dat6`: Fungal genome assemblies
 
 RefSeq/GenBank assemblies of fungi with junctions and fungi with and without DUF6590 used for site and protein searches
 
@@ -244,7 +259,7 @@ RefSeq/GenBank assemblies of fungi with junctions and fungi with and without DUF
 - [GCF_000002655.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002655.1/)
 - [GCA_902827195.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902827195.2/)
 
-### Pfam DUF6590 family
+### Block `dat7`: Pfam DUF6590 family
 
 Protein family profile for DUF6590, the proposed MazF-fold cutter
 

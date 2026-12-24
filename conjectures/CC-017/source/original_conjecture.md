@@ -1,20 +1,35 @@
-# CC-017: Paddle worms may trans-splice signal-peptide-like exons onto RNAs from genes on other chromosomes
+# Original Conjecture CC-017 — Paddle worms may trans-splice signal-peptide-like exons onto RNAs from genes on other chromosomes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/17
-- Catalog version: 6 (2026-12-17T16:18:52Z)
-- Official content_sha256: 1a4f7e392e4a82edcfaf0decd7b57990451cee6ee0140711d3a14a54f1d2fe55
+- **Official URL**: https://conjectures.claude.com/c/17
+- **Catalog Version**: v6 | **Released**: 2026-12-17T16:18:52Z
+- **Content SHA-256**: `1a4f7e392e4a82edcfaf0decd7b57990451cee6ee0140711d3a14a54f1d2fe55`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 46520 bytes | SHA-256 `093d1a0c66c8c70527ca4d47f96fa47d3488c1f36ccfd4a7ed3a473ab24e2e2b` | https://conjectures.claude.com/data/c/17/v6/files/093d1a0c66c8c70527ca4d47f96fa47d3488c1f36ccfd4a7ed3a473ab24e2e2b-46520/figure.svg
+- `figures/ev-joins-chart.svg` | HTTP 200 | 37992 bytes | SHA-256 `150b89d23c642a144380c669937e86e421acd22997f3dd002844a720a0fe9dd6` | https://conjectures.claude.com/data/c/17/v6/files/150b89d23c642a144380c669937e86e421acd22997f3dd002844a720a0fe9dd6-37992/figures/ev-joins-chart.svg
+- `figures/ev-dna-chart.svg` | HTTP 200 | 28705 bytes | SHA-256 `42efd8e410bd4b2219087e37562fa6f11831f98c5986d8d834041556d011d816` | https://conjectures.claude.com/data/c/17/v6/files/42efd8e410bd4b2219087e37562fa6f11831f98c5986d8d834041556d011d816-28705/figures/ev-dna-chart.svg
+- `figures/ev-starts-chart.svg` | HTTP 200 | 23500 bytes | SHA-256 `6249350b5e840a2e72ac5c6fcca61148afbf1fccd3b94a826e92a92a8670ab16` | https://conjectures.claude.com/data/c/17/v6/files/6249350b5e840a2e72ac5c6fcca61148afbf1fccd3b94a826e92a92a8670ab16-23500/figures/ev-starts-chart.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 37048 bytes | SHA-256 `7ea1623b727c119a799c17d117d404751db64143b5bf096b24b84677dc410336` | https://conjectures.claude.com/data/c/17/v6/files/7ea1623b727c119a799c17d117d404751db64143b5bf096b24b84677dc410336-37048/figures/ev-genomes-chart.svg
+- `share.png` | HTTP 200 | 37764 bytes | SHA-256 `d66a9c83d78131db005312f32861081c844feaf0fe3e9d51484fa53700325efd` | https://conjectures.claude.com/data/c/17/v6/files/d66a9c83d78131db005312f32861081c844feaf0fe3e9d51484fa53700325efd-37764/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A secreted protein and the signal peptide that directs its export are normally encoded by the same gene. Trans-splicing can join RNAs from different genes, but it usually adds a leader with little or no coding sequence. If the conjecture is correct, trans-splicing in paddle worms of the annelid genus *Phyllodoce* would instead transfer a signal-peptide-like sequence from a small set of donor genes to the mRNAs of other genes. An animal could thus encode a protein and its destination in different parts of the genome.
 
+### Block `sum`
+
 Trans-splicing can sometimes supply coding sequence, such as a start codon in flatworms [1], an internal exon in mosquitoes [2], or shared 5′ coding exons that are joined to exons of many acceptor genes at the insect *mod(mdg4)* locus [3]. Chimeric RNAs that combine two genes have also been reported in animals from nematodes to mice [3][4][5][6], and some were proposed to give proteins a signal peptide [7][8]. Bulk RNA-seq data from the paddle worms *Phyllodoce laminosa* and *P. medipapillata* now reveal two signal-peptide-like exons (signal exons) joined at splice sites to a total of 45 exons (receivers) of other genes (Fig. 1a). In genomic DNA, however, signal exons and receivers were not found near each other. Forty receivers lie on a different chromosome from their signal exon, and none of 832 long DNA reads with a signal exon contains a receiver (Fig. 1b, c). The worms may therefore trans-splice signal exons onto receiver RNAs, giving proteins a signal-peptide-like N terminus encoded by a separate donor gene (Fig. 1a).
+
+### Block `fig`
 
 ![A typical gene encodes its own signal peptide, whereas paddle worms may trans-splice a signal exon from a donor gene onto another gene’s RNA, giving the protein a signal-peptide-like N terminus, and bar charts show 40 of 45 receiver exons on another chromosome and no receiver on 832 long DNA reads with a signal exon.](figure.svg)
 
 Two paddle worm species (*Phyllodoce*) may trans-splice signal-peptide-like exons (signal exons) from donor genes onto exons of other genes (receivers). (a) A secreted protein and its signal peptide are typically encoded by exons joined within one transcript (cis-splicing). In the worms, trans-splicing would instead join separate RNAs. The RNA junctions were observed at 45 receivers (solid), whereas trans-splicing and the resulting proteins are proposed (dashed). (b) Of 45 receivers, 40 lie on chromosomes lacking their signal exon and 5 share a chromosome with it. The dashed bar shows that cis-splicing would require all 45 to share one with their signal exon. (c) Bars count long DNA reads containing both elements, a test of linkage within about 7 kb. None of 832 reads with a signal exon contains a receiver (both exons). In the positive control for detecting linkage, 34 *P. laminosa* reads contain neighboring donor genes (donor pairs).
 
-### Bulk RNA-seq of two paddle worm species shows two signal-peptide-like exons joined at splice acceptor sites to 45 exons of other genes.
+### Block `ev-joins`: Bulk RNA-seq of two paddle worm species shows two signal-peptide-like exons joined at splice acceptor sites to 45 exons of other genes.
 
 RNA assembled from *Phyllodoce laminosa* and *P. medipapillata* reads contained two unrelated signal exons (termed first and second), each joined to multiple receivers. Joining occurred almost exclusively at a genomic acceptor AG, as expected if the spliceosome makes these junctions. This held for 8,635 of 8,642 joined read pairs in raw *P. laminosa* reads (Fig. 2). An independent search of both species’ reads, which did not require an AG, likewise found one before each of the 79 uniquely mapped sites. Joining was also selective, as signal exons were absent from 1.98 million read pairs at internal exons of housekeeping genes. The genes that did receive signal exons encode several kinds of protein, mostly C-type lectin-like proteins in *P. laminosa*. To add a peptide to these proteins, a signal exon must provide a start codon and be joined in frame. The first signal exon was indeed complete, including its ATG, in 3,978 of 3,991 sufficiently long *P. laminosa* reads. Moreover, 41 of 44 receivers (most preselected for an open frame) stayed open over the 24 codons tested in their signal exon’s frame. By comparison, 26 and 10 receivers did so in the other two frames. The joined RNAs could thus encode proteins that begin with a signal-peptide-like sequence.
 
@@ -29,7 +44,7 @@ In two *Phyllodoce* paddle worm species, two signal-peptide-like exons (signal e
 - **Method** Receivers were found by exploratory searches, which for 28 of the 45 required an AG and an open frame. Raw reads, with PCR duplicates retained, were scored by a custom k-mer program that matched the first 29 nucleotides of each receiver and read up to 24 nucleotides upstream. AG placement was scored for sequences that followed the last 24 nucleotides of a signal exon and were seen more than once. The independent search used separate code on the same libraries (ERR15381756 and ERR12653962) and mapped the 31 nucleotides after each signal exon, requiring at least three reads. An exon was counted as signal-peptide-like if a hydrophobic region followed its ATG, and protein domains were assigned with Pfam-A.
 - **Outputs** For each of 46 junctions (one receiver was joined to both signal exons), the acceptor position, length of the open frame, protein domains and supporting read pairs. For each housekeeping exon, any matches to a signal exon.
 
-### Genome assemblies trace the signal exons to small sets of donor genes and place most receivers on other chromosomes, arguing against cis-splicing.
+### Block `ev-genomes`: Genome assemblies trace the signal exons to small sets of donor genes and place most receivers on other chromosomes, arguing against cis-splicing.
 
 Chromosome-level assemblies of *P. laminosa* and *P. medipapillata* contained only 2–12 copies (donor genes) of each signal exon per species. Splicing within one transcript (cis-splicing) would require a copy upstream of each receiver, on the same strand. However, 40 of the 45 receivers lay on chromosomes that lacked their signal exon (Fig. 3). The same held for 67 of the 79 acceptor sites found by an independent search of the RNA-seq reads. In addition, the end of the signal exon was not detected on either haplotype within 1 Mb upstream of any tested receiver. The assemblies could have missed a local copy, but a single copy would supply its receiver with only one sequence variant of the signal exon. Instead, RNA-seq reads showed individual receivers joined to multiple variants from different donor genes. In *P. laminosa*, nearly every receiver of the second signal exon was joined to between four and seven variants from two chromosomes. In *P. medipapillata*, 22 of 25 receivers were joined to variants of the first signal exon from both chromosome 1 and chromosome 15. Together, the positions of the donor genes and the mixing of their variants support splicing between separate donor and receiver RNAs.
 
@@ -44,7 +59,7 @@ In two *Phyllodoce* genomes, most receivers (exons joined to a signal-peptide-li
 - **Method** Each assembly was searched for near matches to the signal exons, and copies were also counted from exact matches in DNA reads. On both haplotypes, the 1 Mb upstream of each tested receiver was searched for 14-nucleotide segments from the end of the signal exon. Junction reads were assigned to variants by their sequence differences.
 - **Outputs** Number and position of the donor genes for each signal exon and species. For each receiver, its chromosome and strand, any upstream matches and the variants joined to it.
 
-### Genomic DNA reads show neither the tested junctions nor any signal exon beside a receiver, which favors joining at the RNA level.
+### Block `ev-dna`: Genomic DNA reads show neither the tested junctions nor any signal exon beside a receiver, which favors joining at the RNA level.
 
 Junctions between signal exons and receivers were sought directly in paddle worm DNA reads, because a chimeric RNA can come from rearranged DNA that an assembly lacks, as shown for one gene fusion in sticklebacks that was confirmed in genomic DNA [9]. Of 14 short sequences (k-mers) that span such junctions, 12 were detected in RNA. None was detected in 11 deep DNA sequencing runs, although these runs covered the corresponding genes, as shown by k-mers from their introns (Fig. 4a). Eight of the runs consist of long (HiFi) reads, which can also link exons that lie several kilobases apart. Receivers were matched 3,459 times in these reads, but never in the 832 reads that contained a signal exon (Fig. 4b). In a positive control for linkage, neighboring donor genes did occur together on 34 *P. laminosa* reads. Finally, long-read depth showed too few signal exon copies for each receiver to have its own. *P. medipapillata* would need about 30 copies of the first signal exon per haploid genome but had an estimated 4.5. This estimate, like that for *P. laminosa* (4.4 copies), was close to the number of copies assembled (six in *P. laminosa*). The DNA reads therefore argue against unassembled signal exon copies and against a rearrangement that brings the exons close together.
 
@@ -59,7 +74,7 @@ Paddle worm reads favor RNA-level joining of signal-peptide-like exons (signal e
 - **Method** Exact matches to junction-spanning k-mers were sought in an index of public RNA and DNA runs (Logan), with intron k-mers from the same genes as a control for coverage. HiFi reads were scanned for signal exon and receiver k-mers, with neighboring donor genes of the second signal exon as a control for detecting linkage. Copy number was estimated from read depth. Hi-C read pairs were counted if they linked unique 28-nucleotide k-mers within 50 kb of donors and of receiver sites from the independent RNA-seq analysis. Sites within 100 kb were merged, and each tested pair consisted of one merged region and one signal exon. The counts were compared with a background from other window pairs on different chromosomes, with windows 50–150 kb from donors as a positive control. This background model is post hoc; the one specified in advance gave 14.7 and 4.1 expected contacts.
 - **Outputs** Presence or absence of each junction and intron k-mer in RNA and DNA. Matches to signal exons and receivers on each HiFi read.
 
-### RNA-seq read counts show that most receivers are spliced mainly to signal exons in the discovery libraries, but this dominance did not replicate.
+### Block `ev-starts`: RNA-seq read counts show that most receivers are spliced mainly to signal exons in the discovery libraries, but this dominance did not replicate.
 
 To test whether spliced receiver RNAs usually begin with a signal exon, reads were classified by the sequence immediately upstream of each receiver. In the libraries where most receivers were found (discovery libraries), signal exons were dominant, accounting for 88–100% of spliced read pairs at 36 of the 39 receivers with enough reads. However, finding and scoring receivers in the same library favors high shares, so receivers were also scored in a second *P. medipapillata* library from other individuals. Signal exons were again present, at 13 of the species’ 28 receivers (9 by a more conservative count). To determine whether dominance also replicated, receivers found in only one of the two *P. medipapillata* libraries were scored in the other, using a stricter measure of the share. Two-thirds of these receivers were expected to show dominance, but only two of the six with enough reads did (Fig. 5). Moreover, most RNA containing the first signal exon remained unjoined in the second library, where receiver RNA was also more often unspliced (27.6%, mostly from two receivers) than in the discovery library (5.0%). At control exons (normally spliced to their own upstream exon), under 1% of RNA in the second library was unspliced (0.4% at 12 control exons and 0.9% at housekeeping exons, mostly from one exon). The second library thus reproduced some of the junctions but did not confirm the dominance of signal exons.
 
@@ -74,11 +89,13 @@ Signal-peptide-like exons (signal exons) dominated splicing to exons of other ge
 - **Method** A signal exon was counted as present at a receiver if at least three read pairs joined them. A custom program calculated its share at receivers with at least 10 spliced read pairs, and the stricter measure was a start-corrected share. The replication test pooled receivers scored in the two *P. medipapillata* libraries. Lectin RNAs were counted as distinct expressed 5′ starts rather than molecules. The dominance tests, the replication test and the positive controls were specified in advance.
 - **Outputs** For each receiver and library, the number of read pairs that were spliced to a signal exon, spliced to another start or unspliced.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some paddle worms trans-splice signal-peptide-like exons onto the RNAs of other genes…*
 
 1. **Can a signal exon switch a lectin-like protein from a membrane-bound form to a secreted one?** Encoding a protein separately from its signal peptide could let cells choose the protein’s destination after transcription. In *Trypanosoma brucei*, alternative trans-splicing places one enzyme in two compartments [10], and in parasitic flatworms, trans-splicing and ordinary splicing often use the same acceptor sites [1]. In paddle worms, a signal exon may likewise compete with an ordinary first exon, which might encode a membrane anchor. Finding both forms could show that one lectin-like gene supplies a surface receptor and its secreted counterpart.
+
+### Block `refs`
 
 1. Calvelo et al. 2025, Molecular Biology and Evolution. “Evolution of SL-RNA Genes and Their Splicing Targets in Parasitic Flatworms.” Reported flatworm spliced leaders end in ATG, which can provide an alternative start codon. [Link](https://doi.org/10.1093/molbev/msaf228)
 2. Robertson et al. 2007, Genetics. “The Bursicon Gene in Mosquitoes: An Unusual Example of mRNA Trans-splicing.” The bursicon gene in *Anopheles gambiae* is encoded by two loci, and its mRNA receives an internal coding exon trans-spliced from another chromosome arm. [Link](https://doi.org/10.1534/genetics.107.070938)
@@ -91,39 +108,39 @@ Signal-peptide-like exons (signal exons) dominated splicing to exons of other ge
 9. Seear et al. 2015, Molecular Ecology. “The molecular evolution of spiggin nesting glue in sticklebacks.” Sequencing stickleback kidney transcripts and genomic DNA revealed spiggin B 5′ ends fused to sequence from chromosomes I, V, VII, or IX, absent from the draft assembly. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4989455/)
 10. Rettig et al. 2011, Nucleic Acids Research. “Dual targeting of isoleucyl-tRNA synthetase in Trypanosoma brucei is mediated through alternative trans-splicing.” In *Trypanosoma brucei*, alternative trans-splicing produced a mitochondrial isoleucyl-tRNA synthetase with an N-terminal presequence and a cytosolic form that lacked it. [Link](https://doi.org/10.1093/nar/gkr794)
 
-### P. laminosa genome
+### Block `dat1`: P. laminosa genome
 
 Assembly of *Phyllodoce laminosa*, chromosome-level main haplotype and scaffold-level alternate haplotype
 
 - [GCA_976987375.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_976987375.1/)
 - [GCA_976987355.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_976987355.1/)
 
-### P. medipapillata genome
+### Block `dat2`: P. medipapillata genome
 
 Assembly of *Phyllodoce medipapillata*, chromosome-level main haplotype and scaffold-level alternate haplotype
 
 - [GCA_964656445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964656445.1/)
 - [GCA_964656435.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964656435.1/)
 
-### P. laminosa RNA-seq
+### Block `dat3`: P. laminosa RNA-seq
 
 Poly(A) RNA-seq of one adult *Phyllodoce laminosa*, mid body, paired 151-nt reads
 
 - [ERR15381756](https://www.ebi.ac.uk/ena/browser/view/ERR15381756)
 
-### P. medipapillata RNA-seq
+### Block `dat4`: P. medipapillata RNA-seq
 
 Poly(A) RNA-seq of one *Phyllodoce medipapillata* animal, paired 151-nt reads
 
 - [ERR12653962](https://www.ebi.ac.uk/ena/browser/view/ERR12653962)
 
-### Second library RNA-seq
+### Block `dat5`: Second library RNA-seq
 
 A second *Phyllodoce medipapillata* RNA-seq library, from another laboratory, paired 101-nt reads
 
 - [SRR2016923](https://www.ncbi.nlm.nih.gov/sra/?term=SRR2016923)
 
-### Phyllodoce DNA runs
+### Block `dat6`: Phyllodoce DNA runs
 
 DNA runs of both species: HiFi (ERR15378438, ERR12666674 to ERR12666679, ERR14048067), Hi-C (ERR15381755, ERR14056181), and short reads (ERR12654654)
 

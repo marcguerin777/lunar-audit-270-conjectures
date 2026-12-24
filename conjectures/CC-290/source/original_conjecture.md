@@ -1,20 +1,35 @@
-# CC-290: Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors
+# Original Conjecture CC-290 — Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors
 
-- Official URL: https://conjectures.claude.com/genome-gazing/290
-- Catalog version: 2 (2026-12-17T16:21:55Z)
-- Official content_sha256: b4558934a5e289975a4fb21d944e1105b9cbf97f077c3b12ea0ac06f9556b9f6
+- **Official URL**: https://conjectures.claude.com/c/290
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:21:55Z
+- **Content SHA-256**: `b4558934a5e289975a4fb21d944e1105b9cbf97f077c3b12ea0ac06f9556b9f6`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-typing-chart.svg` | HTTP 200 | 36082 bytes | SHA-256 `0376978e6a155b15b8ed5308f24b2235bcf0e5c443349cf864fe71c0bb16cf50` | https://conjectures.claude.com/data/c/290/v2/files/0376978e6a155b15b8ed5308f24b2235bcf0e5c443349cf864fe71c0bb16cf50-36082/figures/ev-typing-chart.svg
+- `share.png` | HTTP 200 | 62216 bytes | SHA-256 `16a532da3c715103c32705742c9574fdf9819f0c6766c3b4fb3aa579c9d2af8a` | https://conjectures.claude.com/data/c/290/v2/files/16a532da3c715103c32705742c9574fdf9819f0c6766c3b4fb3aa579c9d2af8a-62216/share.png
+- `figures/ev-spectra-chart.svg` | HTTP 200 | 20460 bytes | SHA-256 `434e617006b37c626f1af2c9d705586c03f7a3d5ca3f380cf0f197c6976549d1` | https://conjectures.claude.com/data/c/290/v2/files/434e617006b37c626f1af2c9d705586c03f7a3d5ca3f380cf0f197c6976549d1-20460/figures/ev-spectra-chart.svg
+- `figure.svg` | HTTP 200 | 52699 bytes | SHA-256 `8d934e3d932bd40c3eb43d9ca023e3a7cb693ea97b43a9960bad409f73c026fe` | https://conjectures.claude.com/data/c/290/v2/files/8d934e3d932bd40c3eb43d9ca023e3a7cb693ea97b43a9960bad409f73c026fe-52699/figure.svg
+- `figures/ev-expression-chart.svg` | HTTP 200 | 18255 bytes | SHA-256 `9bc5ecab7a088720130478bc6c5e7f9632c0e40ac23e6a0feb2745ca913d36da` | https://conjectures.claude.com/data/c/290/v2/files/9bc5ecab7a088720130478bc6c5e7f9632c0e40ac23e6a0feb2745ca913d36da-18255/figures/ev-expression-chart.svg
+- `figures/ev-response-chart.svg` | HTTP 200 | 29004 bytes | SHA-256 `afe65d7423fdbeb2221e2dd5e0fa61dfef7e7d0dd338a412511b7032dbd3bd5a` | https://conjectures.claude.com/data/c/290/v2/files/afe65d7423fdbeb2221e2dd5e0fa61dfef7e7d0dd338a412511b7032dbd3bd5a-29004/figures/ev-response-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The MC38 cell line is a standard mouse model of colon cancer, widely used to test immune checkpoint inhibitors. Its stocks are thought to descend from a single carcinogen-induced tumor. If the conjecture is correct, the name MC38 would cover several unrelated tumors, each with different driver mutations, and the original colon tumor could be the rarest of them. Laboratories using MC38 may thus not all be studying the same tumor.
 
+### Block `sum`
+
 MC38 is usually traced to Colon 38, a dimethylhydrazine-induced tumor reported in 1975 [1][2]. Although MC38 stocks differ genetically [3][4], they should all retain that tumor’s founding mutations. Instead, public sequencing data from 126 studies place most MC38 samples in four groups with almost no mutations in common (Fig. 1a). Each group has a different *Kras* or *Trp53* mutation, and only 1 of 666 mutations genotyped in other genes is shared (Fig. 1b). The two largest groups even differ in germline variants, indicating origins in different mice. These two groups and a third one barely express intestinal genes, and their mutational spectra, rich in C-to-A substitutions, resemble damage from another carcinogen, methylcholanthrene. By contrast, the rare fourth group expresses some intestinal genes, carries *Apc* nonsense mutations, and has a C-to-T-rich spectrum that better fits dimethylhydrazine. Public MC38 samples may thus derive from at least four unrelated tumors, the rarest of which is a candidate for the original (Fig. 1a).
+
+### Block `fig`
 
 ![One mouse tumor giving rise to MC38 stocks that share its founding mutations and each gain a few of their own stands beside four proposed tumors giving rise to four MC38 groups with different mutations, the rarest perhaps the original, above bars showing that the groups share 1 of 666 mutations and that groups A and B differ at germline sites while two stocks of A do not.](figure.svg)
 
 Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors. (a) Cell stocks descended from one original tumor, Colon 38, should share its founding mutations even as each gains new ones (stars; all symbols illustrative). Instead, samples from 106 of 126 studies form four groups with almost no mutations in common, and the rarest group could represent the original tumor. Solid lines mark what is observed or usually accepted, and dashed lines mark proposed origins. (b) Bars count marker mutations (variants absent from normal cells) outside *Kras* and *Trp53*. Of 666 markers, 665 are unique to one group, and only 1, probably an RNA-editing site, is shared between groups as if from one tumor. (c) Bars show the percentage of germline sites that differ between samples. Groups A and B differ at 100 of 7,442 sites (1.3%), suggesting origins in different mice, whereas two stocks of A, the control for origin in one mouse, differ at 0 of 12,221.
 
-### Public sequencing data divide samples labeled MC38 into at least four groups with almost no mutations in common, suggesting descent from unrelated tumors.
+### Block `ev-typing`: Public sequencing data divide samples labeled MC38 into at least four groups with almost no mutations in common, suggesting descent from unrelated tumors.
 
 One sequencing run from each of 126 public MC38 studies, all but one released in 2024–2026, was genotyped for marker mutations (variants absent from normal cells). Most runs fell into four groups, termed tumors A, B, and C and the fourth tumor, each with a different *Kras* or *Trp53* mutation (Fig. 2a). Two driver mutations previously reported for MC38 also occurred in different groups: SHP2 G503V [5] in A and KRAS G13R [6] in C. A wider census again found all four tumors, and the fourth was rare (2 of 547 assignable studies). The testing laboratory IDEXX BioAnalytics had already found that three MC38 cell banks held genetically distinct cell lines, but genetic differences can also separate sublines of one tumor or clones that arose independently in one mouse. Sublines should still share their founding mutations, even after rapid divergence [7], yet the groups shared only 1 of 666 markers outside *Kras* and *Trp53* (Fig. 2b). This shared marker is probably an RNA-editing site in *Rpa1*, and sharing remained rare in studies not used to define the markers. Clones from one mouse should likewise share its germline variants, as two stocks of A did (0 of 12,221 germline sites differed). By contrast, A and B differed at 100 of 7,442 sites, indicating origins in different mice (Fig. 1c). Together, these comparisons argue against the groups being extremely diverged sublines or clones from one mouse.
 
@@ -29,7 +44,7 @@ Public samples labeled MC38 form at least four groups that share almost no mutat
 - **Method** Markers were called in 999 genes from raw RNA-seq reads, and variants were discarded if they occurred in normal cells or repeatedly in unrelated lines. A marker counted as shared if at least half of another tumor’s assessable runs contained it. Sharing was reassessed in studies not used to define the markers (51 of A, 43 of B, and one of C). The census searched raw reads and the Logan index of assembled reads for tumor-specific markers, 16 of which were excluded after a control failed. The census and the count of recurrent calls were exploratory.
 - **Outputs** A tumor assignment for each study, the driver mutations of each tumor, and the proportion of markers shared between tumors.
 
-### Mutational spectra of three tumors resemble damage from methylcholanthrene, whereas the spectrum of the fourth better fits dimethylhydrazine, the carcinogen usually reported for MC38.
+### Block `ev-spectra`: Mutational spectra of three tumors resemble damage from methylcholanthrene, whereas the spectrum of the fourth better fits dimethylhydrazine, the carcinogen usually reported for MC38.
 
 Because many carcinogens leave characteristic substitution spectra [9], the four tumors were compared with cancers induced by dimethylhydrazine or related DNA-methylating agents. In public RNA-seq data, these controls were dominated by C-to-T substitutions (57% in CT26, which was induced with another methylating agent and also had few C-to-A changes, and 69% in its published exome [2]). Tumors A, B, and C departed from this pattern, as 46–57% of their marker mutations were C-to-A, compared with 1% of the substitutions in two azoxymethane-induced controls analyzed separately (Fig. 3a). The three tumors instead resembled CT-2A, a glioma induced with the polycyclic hydrocarbon methylcholanthrene, in which C-to-A made up 57% of the published mutations [10]. The share was only 26% in a second such glioma, where germline variants diluted it. In tumor A, the C-to-A substitutions also showed the transcriptional strand bias expected from transcription-coupled repair of bulky DNA adducts, as did those of tumors B and C in separate counts. By contrast, the fourth tumor resembled the methylating-agent controls, as C-to-T made up 91% of the substitutions in its RNA (Fig. 3b). The corresponding share was 87% in the rat colon tumor CC531, the only control induced with dimethylhydrazine itself (the program used for CC531, with a different filter, gave 88% C-to-T in the fourth tumor and 41–42% C-to-A in A and B). Another control, the rectal cancer CMT-93, closely matched the fourth tumor’s spectrum but shared none of its mutations. The fourth tumor also carried nonsense mutations in *Apc*, whereas B and most C stocks had missense changes. The fourth tumor’s inherited variants also match those of Jackson Laboratory mice shipped in 1971–1974, although such matching dates colony splits rather than births, placed four known lines 13–25 years too early, and failed several dating tests. Together, these features make the fourth tumor a candidate for the original tumor, Colon 38.
 
@@ -44,7 +59,7 @@ Mutational spectra of three MC38 tumors resemble methylcholanthrene damage, wher
 - **Method** A custom program counted single-nucleotide substitutions by class, in separate analyses for the azoxymethane-induced cancers, CMT-93, CC531 (343 tumor-specific mutations), and the fourth tumor. For the fourth tumor, sequences resembling the human reference were excluded. To measure strand bias, coding-strand G-to-T and C-to-A substitutions were counted in expressed genes and, as a control, in silent genes. The match between spectra was scored by cosine similarity. Thresholds for the fourth tumor’s spectrum and for the CMT-93 analysis were specified in advance.
 - **Outputs** C-to-A and C-to-T shares and strand-specific counts for each tumor, and the cosine similarity of each pair of spectra.
 
-### RNA-seq data also set the fourth tumor apart, as it expresses some intestinal epithelial genes, whereas the other three express hardly any.
+### Block `ev-expression`: RNA-seq data also set the fourth tumor apart, as it expresses some intestinal epithelial genes, whereas the other three express hardly any.
 
 To assess intestinal identity, RNA-seq reads from 152 MC38 studies were searched for 60 short sequences selected from intestinal epithelial mRNAs. One of these studies used the fourth tumor, and its runs contained 43–50 of the sequences, compared with at most 29 in any other study. This difference extended to a broad panel of 877 sequences that are expressed in both normal colon and the rectal cancer line CMT-93. The fourth tumor expressed 31–44% of this panel, whereas A, B, and C expressed at most 13% when grown in culture or subcutaneously (Fig. 4). Two runs from a newer study of the fourth tumor reached 46% and 55%, but even these fell short of normal colon (75–83%). Moreover, the classic intestinal genes *Vil1* (villin), *Cdh17*, *Lgals4*, and *Hnf4a* were nearly silent in all four tumors but were also low in CMT-93. Of the four tumors, only the fourth strongly expressed *Epcam*, *Gpa33*, and the Wnt target *Axin2*. The fourth tumor thus expresses only part of the intestinal program, but more of it than the other three do.
 
@@ -59,7 +74,7 @@ The fourth MC38 tumor expresses some intestinal epithelial genes, whereas tumors
 - **Method** A custom program counted intestinal epithelial sequences in assembled reads. The 60 selected sequences were scored only in data deep enough to detect at least 40 of them in normal colon. A sequence entered the broad panel if it occurred in at least three CMT-93 cultures and two runs of colon epithelium but not in 25 runs of A, B, C, skin, CT26, and other lines. The rules for the broad panel and the threshold for B were specified in advance.
 - **Outputs** The number or percentage of intestinal epithelial sequences detected in each sample, for each panel.
 
-### Published growth curves attributed to the two most common tumors show similar inhibition by PD-1 or PD-L1 antibodies, despite the tumors’ different mutations.
+### Block `ev-response`: Published growth curves attributed to the two most common tumors show similar inhibition by PD-1 or PD-L1 antibodies, despite the tumors’ different mutations.
 
 Published outcomes of immunotherapy were compared between tumors A and B, because therapeutic T cell responses in mice can target neoepitopes created by a tumor’s mutations [11]. The main set of growth curves came from 63 laboratories, each assigned to a likely tumor from its own sequencing data. In this set, PD-1 or PD-L1 antibodies given alone reduced growth by 57% for A and by 52% for B (Fig. 5). The similarity held in a wider, exploratory set of 145 laboratories, assigned mostly from the reported source of their cells. Likewise, pairs of laboratories published conflicting immune results about as often when they used different tumors (28% of pairs) as when they used the same one (24%). By contrast, type I interferon-response transcripts in public RNA data were about 3.5 times as abundant in untreated A tumors as in B tumors (two to six times, depending on the subline of A). In addition, one set of T cell receptors, whose target is unknown, recurred in the B tumors of unvaccinated mice (20 of 27 laboratories) but was rare in other tumors (1 of 58 laboratories). The tumors thus differ in some immune features, but not detectably in growth inhibition.
 
@@ -74,12 +89,14 @@ Published growth curves attributed to the two most common MC38 tumors, A and B, 
 - **Method** Each laboratory was assigned a likely tumor from its own sequencing data or from the reported source of its cells. AI models blind to tumor identity read the results from figures and text. Laboratories assigned to A and to B were compared with and without other cell lines in the same papers as a baseline. The predictions about response were specified in advance. The equivalence margins and the main set were specified when results from 59 laboratories were already known, and further papers and assignments were exploratory.
 - **Outputs** The mean percentage reduction in tumor growth for laboratories likely to use A and for those likely to use B.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If samples of the mouse cancer line MC38 derive from at least four unrelated tumors…*
 
 1. **Do the mutations of three MC38 tumors trace them to connective tissue rather than gut lining?** A mouse tumor’s relevance to human cancer depends on the tissue the tumor came from. Mutations in tumors A–C resemble damage from methylcholanthrene, which can induce sarcomas [12] (connective tissue cancers) in mice, and C shares 391 mutations with two lines described as sarcomas. In human cancers, local mutation density reflects the chromatin of the likely founding cell type [13], so these three genomes might record a fibroblast origin. An answer could reveal whether immune mechanisms credited to colon cancer were discovered in sarcomas.
 2. **Does one mutant peptide make different mice attack tumor B with the same T cell receptors?** T cell receptors arise largely at random, yet immunity to some cancers may be predictable. A single mutant peptide dominated mouse CD8 T cell responses [14] to one MC38 stock, and the receptors recurring almost exclusively in tumor B may recognize a mutation unique to B. These receptors might prevail by arising unusually often, since antitumor responses in vaccinated mice depend partly on the initial frequency of matching T cells [15]. The answer could show why T cells reliably detect only some mutations.
+
+### Block `refs`
 
 1. Corbett et al. 1975, Cancer Research. “Tumor induction relationships in development of transplantable cancers of the colon in mice for chemotherapy assays, with a note on carcinogen structure.” Induced 82 colon tumors in four inbred mouse strains and established four serially transplantable lines suitable for chemotherapy trials, two highly metastatic. [Link](https://pubmed.ncbi.nlm.nih.gov/1149045/)
 2. Zhong et al. 2020, BMC Genomics. “Comparison of the molecular and cellular phenotypes of common mouse syngeneic models with human tumors.” Exome sequencing showed MC38, induced by dimethylhydrazine, was enriched for C>A;G>T transversions, whereas NMU-induced CT26 carried mostly C>T;G>A transitions. [Link](https://doi.org/10.1186/s12864-019-6344-3)
@@ -97,11 +114,11 @@ Published growth curves attributed to the two most common MC38 tumors, A and B, 
 14. Hos et al. 2019, OncoImmunology. “Identification of a neo-epitope dominating endogenous CD8 T cell responses to MC-38 colorectal cancer.” A peptide from mutated *Rpl18* strongly dominated the CD8 T cell response of mice to one MC38 stock, compared with a known mutant peptide from *Adpgk*. [Link](https://doi.org/10.1080/2162402x.2019.1673125)
 15. Laumont et al. 2018, Science Translational Medicine. “Noncoding regions are the main source of targetable tumor-specific antigens.” In mice vaccinated with tumor-specific antigens, the strength of antitumor responses was influenced by antigen expression and by the frequency of responsive T cells before immunization. [Link](https://doi.org/10.1126/scitranslmed.aau5516)
 
-### Logan assembled reads
+### Block `dat1`: Logan assembled reads
 
 Assembled public sequencing reads searched for tumor-specific sequences
 
-### Fourth tumor study
+### Block `dat2`: Fourth tumor study
 
 Bulk *Mus musculus* MC38-labeled tumor RNA, released 2021, holding the fourth tumor, with *Apc* nonsense mutations
 
@@ -109,29 +126,29 @@ Bulk *Mus musculus* MC38-labeled tumor RNA, released 2021, holding the fourth tu
 - [SRP304099](https://www.ncbi.nlm.nih.gov/sra/?term=SRP304099)
 - [GSE165889](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165889)
 
-### Fourth tumor second study
+### Block `dat3`: Fourth tumor second study
 
 Bulk *Mus musculus* MC38-labeled tumor RNA, released 2026, holding the fourth tumor, with *Apc* nonsense mutations
 
 - [PRJNA1378553](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1378553)
 - [SRP653953](https://www.ncbi.nlm.nih.gov/sra/?term=SRP653953)
 
-### Mouse reference genome
+### Block `dat4`: Mouse reference genome
 
 *Mus musculus* reference assembly used for filtering and coordinates
 
 - [https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/)
 
-### Cellosaurus MC-38 entry
+### Block `dat5`: Cellosaurus MC-38 entry
 
 Cell line record of MC-38 with STR profile
 
 - [https://www.cellosaurus.org/CVCL_B288](https://www.cellosaurus.org/CVCL_B288)
 
-### Published MC38 mutation lists
+### Block `dat6`: Published MC38 mutation lists
 
 Exome mutation lists of MC38 stocks from published studies
 
-### Carcinogen signature references
+### Block `dat7`: Carcinogen signature references
 
 Printed methylcholanthrene CT-2A and GL261 mutation list and environmental agent signatures

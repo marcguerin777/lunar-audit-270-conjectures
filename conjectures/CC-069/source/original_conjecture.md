@@ -1,20 +1,34 @@
-# CC-069: The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea
+# Original Conjecture CC-069 — The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea
 
-- Official URL: https://conjectures.claude.com/genome-gazing/69
-- Catalog version: 1 (2026-12-17T16:19:30Z)
-- Official content_sha256: e9d345e456dbad05b4ca0e529bf493017646ef44dc444292fd6aee41d8d9968a
+- **Official URL**: https://conjectures.claude.com/c/69
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:19:30Z
+- **Content SHA-256**: `e9d345e456dbad05b4ca0e529bf493017646ef44dc444292fd6aee41d8d9968a`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 40285 bytes | SHA-256 `50b02066686cb3a3a6dab4a488c03376d912154218c12e1fcfc5332c95a0bc83` | https://conjectures.claude.com/data/c/69/v1/files/50b02066686cb3a3a6dab4a488c03376d912154218c12e1fcfc5332c95a0bc83-40285/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 24020 bytes | SHA-256 `530e3814ba5b16d008283d284029c6ef6d94252e23d164825cf5d18065e4af84` | https://conjectures.claude.com/data/c/69/v1/files/530e3814ba5b16d008283d284029c6ef6d94252e23d164825cf5d18065e4af84-24020/figures/ev-census-chart.svg
+- `figures/ev-hairpins-chart.svg` | HTTP 200 | 45124 bytes | SHA-256 `58c1fab8e23a46b06b0e9e13fd406e69b449d3be08eeda5894fa1fddc346d23f` | https://conjectures.claude.com/data/c/69/v1/files/58c1fab8e23a46b06b0e9e13fd406e69b449d3be08eeda5894fa1fddc346d23f-45124/figures/ev-hairpins-chart.svg
+- `figure.svg` | HTTP 200 | 56371 bytes | SHA-256 `921c09f73400e78f13f4e4af1bf39af35c8e42858efc5e227d7b6d165f3863f7` | https://conjectures.claude.com/data/c/69/v1/files/921c09f73400e78f13f4e4af1bf39af35c8e42858efc5e227d7b6d165f3863f7-56371/figure.svg
+- `figures/ev-matched-chart.svg` | HTTP 200 | 30680 bytes | SHA-256 `96a33fc538b9c201b411da77add6eb70fcc10ea259cba23616e9d371b306fc19` | https://conjectures.claude.com/data/c/69/v1/files/96a33fc538b9c201b411da77add6eb70fcc10ea259cba23616e9d371b306fc19-30680/figures/ev-matched-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Splicing of mRNA is routine in eukaryotes, but in archaea it is known for very few genes. Archaea do, however, splice their tRNAs, using an endonuclease to cut out the intron and a ligase to join the exons. Asgard archaea are close relatives of eukaryotes. If the conjecture is correct, the same two enzymes would also splice the mRNAs of many genes in Asgard archaea, removing short introns that break the reading frame. Some prokaryotic genes that look broken would therefore still yield complete proteins.
 
+### Block `sum`
+
 Archaeal tRNA introns fold into a bulge-helix-bulge motif, which the endonuclease EndA cuts before the ligase RtcB joins the exons. Similar introns occur in crenarchaeal *cbf5* mRNAs [1][2][3] and one *Haloferax* mRNA [4], and an unreviewed note proposed hundreds more in Asgard mRNAs [5]. A census of Asgard genomes now raises the number of candidates to thousands (Fig. 1a). In two sediments, dozens of selected candidates are present in DNA but missing from most RNA reads. Even at loci not chosen for having intron-free RNA, 19 of 40 RNA reads from Aarhus Bay sediment lack the intron, compared with 3 of 605 DNA reads from the same samples (Fig. 1b). Moreover, orthologs disrupted by the same candidate intron show signs of purifying selection in the reading frame that splicing would restore. Asgard archaea, chiefly Lokiarchaea, may thus use EndA and RtcB to splice the mRNAs of many genes (Fig. 1a).
+
+### Block `fig`
 
 ![The enzymes EndA and RtcB stand between an archaeal tRNA, whose intron they remove, and an Asgard mRNA with a similar predicted motif, which they may splice to yield a complete protein, above bars showing introns missing from 48% of sediment and 98% of culture RNA reads but from almost no DNA reads, and low dN/dS in the restored reading frame but not in a shifted control.](figure.svg)
 
 Asgard archaea may use tRNA-splicing enzymes to remove introns from many mRNAs. (a) The endonuclease EndA cuts tRNAs at a bulge-helix-bulge motif, and the ligase RtcB joins the exons. Both enzymes may also act (dashed) on 4,666 candidate introns, which are gene interruptions predicted to form this motif. Splicing would restore the reading frame. (b) At sediment Asgard loci not chosen for intron-free RNA, 19 of 40 RNA reads lack the intron, compared with 3 of 605 control DNA reads from the same samples, although related archaea without these introns could supply such RNA. In cultured *Lokiarchaeum ossiferum*, 1,960 of 2,005 RNA reads and none of 956 DNA reads lack one intron. (c) In 1,155 ortholog pairs sharing one of 416 candidate introns, the ratio of nonsynonymous to synonymous substitution rates (dN/dS) suggests purifying selection in the frame that splicing would restore. This ratio is 0.11 in 5′ exons and 0.07 in 3′ exons, compared with 1.7 in downstream (3′) exons read in a shifted control frame.
 
-### Genome assemblies reveal thousands of candidate tRNA-type introns in Asgard protein-coding genes, and RNA contigs show exons joined at about 280 junctions.
+### Block `ev-census`: Genome assemblies reveal thousands of candidate tRNA-type introns in Asgard protein-coding genes, and RNA contigs show exons joined at about 280 junctions.
 
 Protein-coding genes in 1,330 Asgard assemblies were searched for introns like those that abound in the tRNA genes of some Asgard archaea [6]. This census found 4,666 candidates, at 2,679 distinct junctions, in 760 of the assemblies, counting an interruption in a gene as a candidate only if it was predicted to fold into the bulge-helix-bulge motif that the endonuclease EndA recognizes (Fig. 2a). Although the motif can arise by chance, shuffled sequences and other controls in a separate search suggest that false positives amount to a few percent of the total (Fig. 2b). The candidates are short, with a median length of 30 nucleotides, but most (56%) would shift the reading frame. The affected genes could yield their proteins only if ribosomes bypassed the intron or splicing removed it. Splicing would leave the exons joined in RNA but not in DNA, and a screen of public contigs for this pattern recovered about 280 exon junctions from 11 of the 16 named Asgard orders (Fig. 2a).
 
@@ -29,7 +43,7 @@ Asgard archaeal protein-coding genes contain candidate tRNA-type introns, interr
 - **Method** A custom program searched the assemblies by translated homology for tRNA-type introns, which are distinct from bacterial group II introns [7]. Candidates were interruptions of 13–70 nucleotides that shifted the reading frame or contained an in-frame stop codon. Each needed protein homology across the interruption, a named homolog of the spliced protein (in Swiss-Prot or, for 20 candidates, among annotated eukaryotic proteins), and a motif score of at least 17 out of 27. Tandem duplications and assembly errors were excluded. Candidates with identical sequence over the 24 nucleotides on each side of the intron were counted as one junction. The same score cutoff was applied to the decoys and to the 247 junctions that had been identified by homology. The analysis of overlap between decoy matches and true introns was exploratory.
 - **Outputs** Position, length, motif score, and protein match for each candidate intron. Candidate counts per genome and order. Motif matches per decoy set.
 
-### Sequencing reads show that introns present in DNA are mostly missing from RNA at about 40 selected loci in sediments and two in cultured *Lokiarchaeum*.
+### Block `ev-matched`: Sequencing reads show that introns present in DNA are mostly missing from RNA at about 40 selected loci in sediments and two in cultured *Lokiarchaeum*.
 
 Sediment metatranscriptomes were compared with matched metagenomes, because splicing would yield intron-free RNA but no intron-free DNA, whereas related archaea that lack the intron would yield both. At 23 Asgard loci in Aarhus Bay, the intron was missing from 419 of 433 RNA reads but from only 1 of about 960 DNA reads in the same samples (Fig. 3). Seventeen loci in oil-affected sediment, with DNA from the same study, gave similar results. This contrast partly reflects the choice of loci, which had to be intron-free in RNA but rarely in DNA. However, a smaller contrast persisted at Aarhus Bay loci not chosen for having intron-free RNA, where 19 of 40 RNA reads lacked the intron (Fig. 3), compared with 3 of 605 DNA reads. Moreover, intron-free RNA predominated in 39 of 41 intron families identified from DNA alone and chosen for having little intron-free DNA. The contrast extends to two introns of cultured *Lokiarchaeum ossiferum*, as reported in an unreviewed note that proposed EndA as the splicing enzyme [5]. A separate count of public reads agreed, with one of these introns missing from 1,960 of 2,005 RNA-seq reads but from none of 956 DNA reads (Fig. 3). Together, these results favor splicing at the selected loci.
 
@@ -44,7 +58,7 @@ Introns present in DNA are mostly missing from RNA at selected Asgard archaeal l
 - **Method** Custom programs counted 24- or 31-mers, or reads with a 20-nucleotide exon anchor and the next 9–12 nucleotides, spanning the exon junction (intron-free) or an exon-intron boundary (intron-bearing), with known *cbf5* introns as the positive control and reversed 31-mers as the negative control. The 23 Aarhus Bay loci were drawn from junctions already seen intron-free in RNA, and needed at least three RNA reads and under 5% intron-free DNA. The 17 oil-sediment loci met the same criteria. For the intron families, a read counted as intron-free if the 16–24 nucleotides after the upstream exon matched the downstream exon (at most 8 mismatches) better than the intron, and no more than 5% of DNA reads could be intron-free. Contigs of RNA and DNA from the same study were compared at 87 junctions. Intron-free RNA was also compared with Aarhus Bay DNA reads (phasing), with intron-bearing genomes, and with long DNA reads from more runs. The contig and genome comparisons were preset, whereas phasing and the DNA depth used for the families were exploratory. Statistical tests were not applied.
 - **Outputs** Counts of intron-free and intron-bearing reads per junction and locus, in RNA and DNA. The DNA allele matched by each intron-free RNA read.
 
-### In RNA-seq data from two Asgard archaea, introns are deleted but other hairpins almost never are, which argues against a skipping artifact of reverse transcription.
+### Block `ev-hairpins`: In RNA-seq data from two Asgard archaea, introns are deleted but other hairpins almost never are, which argues against a skipping artifact of reverse transcription.
 
 The intron-free reads were tested for a technical origin, because some apparent splicing in prokaryotic RNA-seq could be an artifact [8]. The introns are predicted to form hairpins, which reverse transcriptase can skip by switching templates, leaving a deletion that mimics splicing [9]. If the enzyme skipped hairpins in general, other hairpins would be deleted too. However, RNA from TEKIR-8, a salt-lake member of the Lokiarchaea, had deletions at 13 of 16 introns but at none of 618 other hairpins (Fig. 4). Likewise, in cultured *Lokiarchaeum ossiferum*, two introns were deleted in most reads, whereas only 2 of 7,199 stable hairpins elsewhere were precisely deleted in five or more reads. The unreviewed note reported a similar control in the same organism, in which none of 5,401 loci folding at least as stably as the shorter of the two introns showed a deletion in 1% or more of reads [5]. The 618 and 7,199 hairpins were not matched to the introns in structure, so a stricter control used segments of intact genes that resemble the introns in both bulge-helix-bulge motif and folding energy. Even these segments were almost never deleted (10 of 74,783 reads in TEKIR-8 and 5 of 7.7 million in *L. ossiferum*). To explain the intron-free reads, skipping would therefore have to be specific to the introns themselves.
 
@@ -59,7 +73,7 @@ RNA-seq data from two Asgard archaea argue against general hairpin skipping by r
 - **Method** In an exploratory analysis, custom programs identified TEKIR-8 hairpins with stems of at least 8 bp and searched RNA contigs for 31-mers representing the deleted and retained forms of each hairpin and intron. In *L. ossiferum*, deletions were taken from split reads, at hairpins that folded at −8 kcal/mol or lower in mRNAs covered at least 1,000-fold. Control segments had a motif score of at least 22, a folding energy of −10.1 kcal/mol or lower, and at least 20 reads. A repeat was counted if the two cut sites shared more than two nucleotides.
 - **Outputs** Deletion or retention of each hairpin and intron in each run. Shared nucleotides per junction.
 
-### Genome sequences of Asgard orthologs that share a frame-breaking intron show signs of purifying selection in the reading frame that splicing would restore.
+### Block `ev-selection`: Genome sequences of Asgard orthologs that share a frame-breaking intron show signs of purifying selection in the reading frame that splicing would restore.
 
 In a test that does not rely on RNA reads, substitution rates were measured in the exons of 1,155 ortholog pairs, each sharing one of 416 candidate introns that, unless removed, would cause a frameshift or a premature stop. If these genes were pseudogenes, or if the intron-free reads were artifacts, selection would not preserve the protein that splicing would yield. In the spliced frame, however, nonsynonymous substitutions were strongly depleted, with a dN/dS of 0.11 in upstream exons and 0.07 in downstream exons, compared with 1.7 in a shifted control frame (Fig. 1c). A downstream exon could still be conserved without splicing if it were translated from an internal start codon. Yet dN/dS was just as low (0.06) in the codons that such translation would miss, between the exon junction and the next possible start codon. The predicted RNA fold also appeared to be conserved, because changes to both nucleotides of a base pair nearly always preserved pairing, whereas only about 75% of simulated changes did so. Together, these signs of selection suggest that the introns must be removed for the genes to be expressed.
 
@@ -70,12 +84,14 @@ In a test that does not rely on RNA reads, substitution rates were measured in t
 - **Method** Custom programs paired candidates whose 75-nucleotide exon flanks differed at 4–30% of positions, and counted substitutions in the spliced frame and in a shifted frame. Candidates with a stop codon near the junction in the spliced frame were treated as likely pseudogenes. Covariation was counted at predicted base pairs in the exon-intron helix and the inner stem, and was compared with simulated changes that passed the same motif score. The criteria for dN/dS and covariation were preset.
 - **Outputs** dN/dS per site, exon, and reading frame. Paired changes per helix.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Asgard archaea use tRNA-splicing enzymes to remove short introns from many mRNAs…*
 
 1. **Do Lokiarchaea delay translation of new mRNAs until the introns are removed?** The nuclear envelope may have evolved to keep ribosomes off unspliced mRNA, yet Asgard archaea have no nucleus. In the archaeon *Thermococcus kodakaraensis*, translation appears to begin during transcription [10], and such early ribosomes could unfold Asgard introns before EndA cuts them. Splicing might gain time if transcription outpaces the first ribosome [11], as in *Bacillus subtilis*, or if DNA and ribosomes lie apart [12], as reported in uncultured Lokiarchaea. An answer could show whether these relatives of eukaryotes also separate transcription from translation.
 2. **Do Asgard archaea assemble some mRNAs by splicing together separately transcribed gene halves?** Prokaryotic genes are normally continuous, but splicing could let their parts separate and form new combinations. The archaeon *Caldivirga maquilingensis* builds some tRNAs by splicing separate transcripts [13], and in budding yeast, tRNA splicing can join two engineered mRNAs [14]. An Asgard gene split within its intron might likewise keep working, provided its two transcripts pair to form the bulge-helix-bulge motif. Such cases could show that some apparent gene fragments are exons, perhaps shared among several mRNAs.
+
+### Block `refs`
 
 1. Watanabe et al. 2002, FEBS Letters. “Introns in protein‐coding genes in Archaea.” Reported introns in *cbf5* genes of *Aeropyrum pernix*, *Sulfolobus solfataricus*, and *S. tokodaii*, spliced in vivo at bulge-helix-bulge-like boundaries, likely via the pre-tRNA splicing system. [Link](https://doi.org/10.1016/s0014-5793%2801%2903219-7)
 2. Yokobori et al. 2009, BMC Evolutionary Biology. “Gain and loss of an intron in a protein-coding gene in Archaea: the case of an archaeal RNA pseudouridine synthase gene.” Sequencing *cbf5* from 43 crenarchaeal species indicated intron gain in the Desulfurococcales–Sulfolobales ancestor with later losses; archaeal pre-mRNA splicing remained confirmed only for *cbf5*. [Link](https://doi.org/10.1186/1471-2148-9-198)
@@ -92,7 +108,7 @@ In a test that does not rely on RNA reads, substitution rates were measured in t
 13. Fujishima et al. 2009, Proceedings of the National Academy of Sciences. “Tri-split tRNA is a transfer RNA made from 3 transcripts that provides insight into the evolution of fragmented tRNAs in archaea.” In *Caldivirga maquilingensis*, separately transcribed tRNA fragments were *trans*-spliced, some in alternative combinations, and their intervening sequences resembled introns at the same positions in related species. [Link](https://doi.org/10.1073/pnas.0808246106)
 14. Segni et al. 2008, Proceedings of the National Academy of Sciences. “Cis- and trans-splicing of mRNAs mediated by tRNA sequences in eukaryotic cells.” In *Saccharomyces cerevisiae*, two mRNA sequences fused to pre-tRNA halves were spliced at the tRNA splice sites, producing a chimeric *STE3*-*STE2* mRNA. [Link](https://doi.org/10.1073/pnas.0800420105)
 
-### Aarhus Bay sediment
+### Block `dat1`: Aarhus Bay sediment
 
 Paired RNA and DNA runs from five same-BioSample Aarhus Bay sediment samples with Lokiarchaea
 
@@ -109,7 +125,7 @@ Paired RNA and DNA runs from five same-BioSample Aarhus Bay sediment samples wit
 - [SRR26215702](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215702)
 - [SRR26215687](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215687)
 
-### Oil-affected sediment
+### Block `dat2`: Oil-affected sediment
 
 RNA and DNA runs of one study of oil-affected shallow sediment, different samples
 
@@ -122,7 +138,7 @@ RNA and DNA runs of one study of oil-affected shallow sediment, different sample
 - [SRR31926128](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31926128)
 - [SRR31926144](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31926144)
 
-### Cultured *Lokiarchaeum ossiferum*
+### Block `dat3`: Cultured *Lokiarchaeum ossiferum*
 
 DNA and RNA runs of cultured *Lokiarchaeum ossiferum*
 
@@ -135,7 +151,7 @@ DNA and RNA runs of cultured *Lokiarchaeum ossiferum*
 - [SRR32148621](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32148621)
 - [SRR32148624](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32148624)
 
-### Hot spring, DNA-laden RNA
+### Block `dat4`: Hot spring, DNA-laden RNA
 
 Hot-spring enrichment RNA and DNA runs, plus studies whose RNA retains the intron as DNA does
 
@@ -155,7 +171,7 @@ Hot-spring enrichment RNA and DNA runs, plus studies whose RNA retains the intro
 - [PRJEB41764](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB41764)
 - [ERP125594](https://www.ncbi.nlm.nih.gov/sra/?term=ERP125594)
 
-### Salt-lake Lokiarchaea RNA
+### Block `dat5`: Salt-lake Lokiarchaea RNA
 
 RNA runs of salt-lake enrichments containing TEKIR-8, a member of the Lokiarchaea, used for the hairpin (genome GCA_046497275.1) and intron-like segment (genome GCA_964385245.1) controls
 
@@ -163,7 +179,7 @@ RNA runs of salt-lake enrichments containing TEKIR-8, a member of the Lokiarchae
 - [SRP606180](https://www.ncbi.nlm.nih.gov/sra/?term=SRP606180)
 - [SRR34851028](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34851028)
 
-### Asgard genome assemblies
+### Block `dat6`: Asgard genome assemblies
 
 GenBank Asgard assemblies (620 of 1,330 with GTDB r232 taxonomy), searched for protein-gene introns
 

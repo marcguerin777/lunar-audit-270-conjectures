@@ -1,20 +1,35 @@
-# CC-128: A reverse transcriptase in gut *Alistipes* bacteria may mutate surface-protein genes by recopying their 3′ ends
+# Original Conjecture CC-128 — A reverse transcriptase in gut *Alistipes* bacteria may mutate surface-protein genes by recopying their 3′ ends
 
-- Official URL: https://conjectures.claude.com/genome-gazing/128
-- Catalog version: 1 (2026-12-17T16:20:12Z)
-- Official content_sha256: 3af9cbd4540068550e51e0c75088c39cf5bc12da676d857ac27d14a52c66588b
+- **Official URL**: https://conjectures.claude.com/c/128
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:12Z
+- **Content SHA-256**: `3af9cbd4540068550e51e0c75088c39cf5bc12da676d857ac27d14a52c66588b`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-donors-chart.svg` | HTTP 200 | 31023 bytes | SHA-256 `2490798078f333119c0be7d050877edef87f19b93c94decb3724bf8618a14bd0` | https://conjectures.claude.com/data/c/128/v1/files/2490798078f333119c0be7d050877edef87f19b93c94decb3724bf8618a14bd0-31023/figures/ev-donors-chart.svg
+- `figures/ev-cohort-chart.svg` | HTTP 200 | 29517 bytes | SHA-256 `2cb1585c60fef9a1083ba65293a4960d863f43d86422ddf9a42cda6609230c90` | https://conjectures.claude.com/data/c/128/v1/files/2cb1585c60fef9a1083ba65293a4960d863f43d86422ddf9a42cda6609230c90-29517/figures/ev-cohort-chart.svg
+- `figures/ev-swap-chart.svg` | HTTP 200 | 32286 bytes | SHA-256 `5af14a3f4166979d3519d75637eedd8f2c188c867150d56c1266fab381468af6` | https://conjectures.claude.com/data/c/128/v1/files/5af14a3f4166979d3519d75637eedd8f2c188c867150d56c1266fab381468af6-32286/figures/ev-swap-chart.svg
+- `figures/ev-colonies-chart.svg` | HTTP 200 | 33169 bytes | SHA-256 `9c5c5cfe229feec20e23fc60e3fb9ab515abd96c5df2f850b921df6a7b0f4015` | https://conjectures.claude.com/data/c/128/v1/files/9c5c5cfe229feec20e23fc60e3fb9ab515abd96c5df2f850b921df6a7b0f4015-33169/figures/ev-colonies-chart.svg
+- `figure.svg` | HTTP 200 | 41714 bytes | SHA-256 `a0c52dd5a86c76fdbd13932c1e39d0261f6b7354358bd428e951b667f8cd6ac4` | https://conjectures.claude.com/data/c/128/v1/files/a0c52dd5a86c76fdbd13932c1e39d0261f6b7354358bd428e951b667f8cd6ac4-41714/figure.svg
+- `share.png` | HTTP 200 | 36457 bytes | SHA-256 `dfbf9218288781928d8fcecaba32f38051309367a36c10a8f366ba0e1b37c817` | https://conjectures.claude.com/data/c/128/v1/files/dfbf9218288781928d8fcecaba32f38051309367a36c10a8f366ba0e1b37c817-36457/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many bacteria use an error-prone reverse transcriptase to diversify specific proteins. In all known cases, the enzyme belongs to a diversity-generating retroelement and copies a separately stored template into the target gene. If the conjecture is correct, an uncharacterized reverse transcriptase in some gut *Alistipes* would instead recopy the ends of surface-protein genes in place, and its copying errors would create new protein variants. A gene could thus serve as the template for its own diversification.
 
+### Block `sum`
+
 The reverse transcriptases (RTs) that miscopy a stored template belong to diversity-generating retroelements (DGRs) [1][2][3], whose targets include pilus genes in gut *Bacteroides* [4] (Fig. 1a). Many other bacterial RTs remain uncharacterized [5][6]. Fecal metagenomes from one mouse cohort now reveal hypervariable 3′ ends in four surface-protein genes near one such RT in *Alistipes timonensis*. Like some DGR targets [7], these ends are tagged by a downstream hairpin. Together, they carried 69 variant alleles, whereas six untagged ends carried only one (Fig. 1b). In a genome-wide count, tagged ends were still about 20 times as variable as the untagged ends of other genes for predicted exported proteins. Gut metagenomes, mostly human, further show that tagged ends are more diverse in strains with this RT than in strains with a DGR in its place. Genome searches recovered the stored templates of these DGRs but did not find a stored template for the ends near the RT. The RT may instead mutate these ends by recopying them in place (Fig. 1a).
+
+### Block `fig`
 
 ![A diversity-generating retroelement miscopies a stored template into a gene's 3′ end, whereas in Alistipes no stored template was found and dashed arrows run from the end through a reverse transcriptase back to the same end and on to protein variants, above bars showing 69 variant alleles at hairpin-tagged ends against one at untagged ends and 12 to 21 distinct ends in strains with this enzyme against 2 to 8 in strains with the retroelement.](figure.svg)
 
 An uncharacterized reverse transcriptase (RT) in gut *Alistipes* may mutate surface-protein genes by recopying their 3′ ends. (a) Diversity-generating retroelements (DGRs) miscopy a stored template into target genes, whereas this RT may recopy ends in place with errors. Stripes mark illustrative mutations, and dashed elements are proposed or not found. (b) In fecal metagenomes from one mouse cohort, four *A. timonensis* gene ends located near the RT and tagged by a downstream hairpin carried 69 single-base variant alleles. The next 120 nt upstream (all ten genes pooled) carried none, and six untagged control ends, which lack intact hairpins, carried one. Genome-wide, tagged ends were about 20 times as variable as untagged ends of other genes for predicted exported proteins. (c) In draws of 25 gut metagenome studies, three tagged genes (one bar each) had 12, 20, and 21 distinct end sequences in *Alistipes* strains with this RT, compared with 2, 3, and 8 for the same genes in control *Alistipes* strains with a DGR in place of the RT. This contrast depends on the analysis used.
 
-### Fecal metagenomes from one mouse cohort show that hairpin-tagged *Alistipes* gene ends near an uncharacterized reverse transcriptase (RT) are far more variable than untagged ends.
+### Block `ev-cohort`: Fecal metagenomes from one mouse cohort show that hairpin-tagged *Alistipes* gene ends near an uncharacterized reverse transcriptase (RT) are far more variable than untagged ends.
 
 Single-base variant alleles were counted at the 3′ ends of ten *Alistipes timonensis* genes. Four of these ends, all in surface-protein genes clustered near the RT, are tagged by an intact downstream hairpin. Together, they carried 69 variant alleles, whereas the six untagged ends carried only one, a 105-fold excess per site (Fig. 2a). In a separate, genome-wide count, the excess was still about 20-fold over the untagged ends of other genes for predicted exported proteins and 15-fold over the ends of fimbrial-type surface genes (Fig. 2b). Although the tagged ends resemble some targets of diversity-generating retroelements (DGRs) in having a hairpin [7], the nearby RT is not part of a DGR and is instead distantly related to the UG38 group of RTs [8]. A prophage on the same chromosome does carry a DGR, whose variants were compared with those at the tagged ends to test for a shared signature. Relative to the consensus sequence, both sets included replacements of all four bases, so this feature did not distinguish them. However, variable sites in the DGR’s target avoided one codon position, whereas those in tagged ends fell about equally at all three (*P* = 0.007). Variation is thus focused on the tagged ends but lacks the codon signature of this DGR.
 
@@ -29,7 +44,7 @@ Hairpin-tagged ends of *Alistipes timonensis* surface-protein genes vary more th
 - **Method** A gene end was defined as the last 170 coding nucleotides. A custom program called a variant allele when a base differed from the major base of its bacterial lineage in at least three sequenced molecules from one cage, on both strands. For the comparison of replaced bases, the DGR’s alleles were likewise scored against the lineage’s sequence. One run was assigned to the cage whose sequences it matched rather than to its labeled cage. As specified in advance, the genome-wide count included patches of imported DNA.
 - **Outputs** Variant alleles per cage-site at tagged ends, untagged ends and stalks, with each allele classed as confined to one of the cohort’s three bacterial lineages or shared between them.
 
-### Gut metagenomes from 6 of 26 other rodent studies also show variants concentrated at tagged ends.
+### Block `ev-colonies`: Gut metagenomes from 6 of 26 other rodent studies also show variants concentrated at tagged ends.
 
 Other rodent studies that sampled *Alistipes* strains with the RT were screened for variant alleles at hairpin-tagged ends. Because targeted mutation should leave the surrounding DNA clonal, raw reads from the six studies with such alleles were then mapped to the whole cluster of surface-protein genes and its flanks. Alleles were eight times as dense at the tagged ends as in the upstream coding regions (stalks), and the flanks did not carry any once 29 calls in two stretches (the first 150 nt of a reference and a 0.6-kb patch judged multicopy), chosen after inspection, were set aside (Fig. 3a). Relative to the flanks and conserved genes combined, the excess at tagged ends was about 55-fold, or 25-fold at matched read depth. However, the bacterial clades that encode the RT were not equally variable. In a separate, wider comparison, tagged ends varied in 8 of 11 studies that sampled either of two sister clades, but in only 2 of 16 that sampled other clades (*P* = 0.003; Fig. 3b). The pattern seen in the mouse cohort thus recurs, but mainly in these two clades.
 
@@ -44,7 +59,7 @@ In 6 of 26 rodent gut studies, *Alistipes* variants concentrate at tagged ends, 
 - **Method** A custom program mapped the reads and called an allele when it had at least four supporting fragments, a frequency of at least 5%, and a read depth of at least 10. Tagged ends were taken as the window 260–100 nucleotides upstream of the hairpin. Allele densities were compared with and without adjustment to the read depth of the flanks. To identify known variants, reads from other studies were searched for 15-mers spanning each allele, with mock alleles as controls.
 - **Outputs** Alleles per kb in each region, their distribution within and between animals, and the number of studies with variable tagged ends in each clade.
 
-### Public gut metagenomes further show that tagged ends are more diverse in strains with the RT than in strains with a DGR in its place.
+### Block `ev-swap`: Public gut metagenomes further show that tagged ends are more diverse in strains with the RT than in strains with a DGR in its place.
 
 Because an ordinary DGR replaces the RT in about half of the *Alistipes* gene clusters examined, the same hairpin-tagged genes could be compared between RT strains and DGR strains. In draws of 25 gut metagenome studies, three of these genes each had about 12–21 distinct end sequences in RT strains but only 2–8 in DGR strains (Fig. 1c). Although RT strains also had more diverse upstream coding regions (stalks), the contrast persisted among pairs of strains with identical stalks. In a wider set of sequences, the ends differed in 55% of such pairs with the RT but in only 13% of those with a DGR (Fig. 4a). The contrast likewise held after controlling for divergence in the flanking DNA. Among the RT strains themselves, ends changed less often where a deletion had removed one of the enzyme’s catalytic motifs (motif A). Only 1 of 34 ends had changed beside this form of the RT, compared with 78 of 378 beside the intact form (one-sided *P* = 0.021; Fig. 4b). Together, these comparisons associate the variation with the RT.
 
@@ -59,7 +74,7 @@ In gut metagenomes, *Alistipes* gene ends tagged by a downstream hairpin vary mo
 - **Method** Custom programs counted distinct ends and assigned them to RT or DGR strains by contig linkage and k-mer typing. Strains were paired across studies, and near-clonal pairs (35 with the RT and 27 with a DGR) were identified from 28–51 kb of flanking sequence. Proportions were compared with Fisher’s exact tests. The main test of the motif A deletion permuted the 17 RT alleles, and the second test assessed its effect at the group level.
 - **Outputs** Distinct ends per gene in RT and DGR strains, and the fraction of strain pairs whose ends differ.
 
-### Genome assemblies did not reveal a stored template for the tagged ends near the RT, nor did raw reads identify the source of their variants.
+### Block `ev-donors`: Genome assemblies did not reveal a stored template for the tagged ends near the RT, nor did raw reads identify the source of their variants.
 
 Public *Alistipes* assemblies were searched for copies of the hairpin-tagged ends, because a stored template should resemble its target. The search recovered the known template in all 25 gene clusters with a DGR, but in clusters with the RT it did not detect a copy within the 40–55 kb examined (Fig. 5a). Because templates can apparently also act from remote loci [9], a second search covered the whole assembled genome of the mouse cohort’s strain. It recovered the template of a prophage DGR but, apart from one 35-nucleotide match, did not find a copy of any tagged end. The cohort’s raw reads likewise gave only one candidate template, which appeared to be a chance match. The reads were also searched for donors that could have supplied the variants by DNA exchange, but a near-exact donor was not found for any of the 41 testable alleles confined to individual *Alistipes* lineages. However, the lack of a detectable donor does not reveal how these alleles arose, because 32 of 39 alleles generated by the prophage DGR also lacked a detectable donor (Fig. 5b). Reverse transcription can mutate a gene carried by an engineered retroelement in yeast [10], and the searches leave open the possibility that the *Alistipes* RT recopies the ends themselves, a mechanism debated for antibody genes [11][12].
 
@@ -74,12 +89,14 @@ Searches found no stored template or donor for hairpin-tagged 3′ gene ends nea
 - **Method** Templates were sought in the assembled genome by alignment, and in the reads of 12 runs with paired 12-mer seeds. The sensitivity of this read search was measured with simulated templates at 10× depth. To find donors, a custom program searched all 64 runs. A donor required at least two read pairs that matched an allele exactly over 21 nucleotides but were under 80% identical to the locus. Of the 45 alleles confined to individual lineages, 41 could be tested in this way. The donor search, its thresholds, and recovery of the prophage template were specified in advance, whereas the template searches and the test on DGR-generated alleles were exploratory.
 - **Outputs** Candidate templates for each tagged end, donors for each class of allele, and recovery rates for the controls.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an Alistipes reverse transcriptase mutates surface-protein genes by recopying their ends in place…*
 
 1. **Does recopying let *Alistipes* surface proteins mature like antibodies, refining their binding step by step?** Cumulative, targeted mutation could tailor a gut bacterium’s surface to an individual host. Diversity-generating retroelements can vary ligand-binding residues of *Bacteroides* adhesins [4] but, like the *Bordetella* phage prototype, start from an invariant template [3]. Recopying would instead build on the latest variant, allowing the kind of stepwise evolution that raised one human antibody lineage’s effective affinity 1,000-fold [13]. Because other *Alistipes* strains have a diversity-generating retroelement at this locus, an answer might show when selection favors gradual improvement over repeated draws from one template.
 2. **Do genes become hypermutable by gaining the downstream hairpin, and stable again by losing it?** One simple tag could make rapid evolution a trait that individual genes acquire and shed. A DNA hairpin transplanted with another targeting sequence gave a *Bordetella* phage retroelement a new target gene [7], and RNA hairpins mark the templates of two zebrafish retrotransposons [14]. A recopied gene is both target and template, so one hairpin might suffice to recruit the enzyme. An answer could show whether genes with decayed hairpins, like two in *Alistipes timonensis*, once diversified and then locked in successful variants.
+
+### Block `refs`
 
 1. Paul et al. 2017, Nature Microbiology. “Retroelement-guided protein diversification abounds in vast lineages of Bacteria and Archaea.” Found diversity-generating retroelements, which drive site-specific protein hypervariability, prominent in genomically reduced candidate phyla radiation bacteria and uncultivated DPANN archaea. [Link](https://doi.org/10.1038/nmicrobiol.2017.45)
 2. Roux et al. 2021, Nature Communications. “Ecology and molecular targets of hypermutation in the global microbiome.” Surveying over 30,000 metagenomic DGRs, the study found all known DGRs mutate target variable repeats by error-prone, adenine-biased reverse transcription of a stored template repeat. [Link](https://doi.org/10.1038/s41467-021-23402-7)
@@ -96,7 +113,7 @@ Searches found no stored template or donor for hairpin-tagged 3′ gene ends nea
 13. Kepler et al. 2014, Frontiers in Immunology. “Reconstructing a B-Cell Clonal Lineage. II. Mutation, Selection, and Affinity Maturation.” In a reconstructed human antibody lineage, effective affinity for influenza hemagglutinin rose steadily, 1,000-fold from the unmutated ancestor to the best observed antibody. [Link](https://doi.org/10.3389/fimmu.2014.00170)
 14. Hayashi et al. 2014, Nucleic Acids Research. “Mechanism by which a LINE protein recognizes its 3′ tail RNA.” The reverse transcriptase-containing proteins of two zebrafish retrotransposons strictly recognized a stem-loop in the 3′ tail of their own RNA, an important step in retrotransposition. [Link](https://doi.org/10.1093/nar/gku753)
 
-### Mouse gut metagenomes
+### Block `dat1`: Mouse gut metagenomes
 
 Fecal metagenome runs of one mouse cohort carrying *Alistipes timonensis*, 64 runs, 15 cages
 
@@ -105,7 +122,7 @@ Fecal metagenome runs of one mouse cohort carrying *Alistipes timonensis*, 64 ru
 - [ERR16079310](https://www.ebi.ac.uk/ena/browser/view/ERR16079310)
 - [ERR16079824](https://www.ebi.ac.uk/ena/browser/view/ERR16079824)
 
-### Other rodent gut studies
+### Block `dat2`: Other rodent gut studies
 
 Six public projects with rodent gut metagenomes that carry the tagged *Alistipes* gene cluster
 
@@ -116,6 +133,6 @@ Six public projects with rodent gut metagenomes that carry the tagged *Alistipes
 - [PRJNA593830](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA593830)
 - [PRJNA1188274](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1188274)
 
-### Public gut *Alistipes* samples
+### Block `dat3`: Public gut *Alistipes* samples
 
 Public human and mouse gut metagenome runs carrying the *Alistipes* gene cluster, with RT or DGR

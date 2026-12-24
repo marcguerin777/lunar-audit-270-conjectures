@@ -1,20 +1,34 @@
-# CC-109: Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins
+# Original Conjecture CC-109 — Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins
 
-- Official URL: https://conjectures.claude.com/genome-gazing/109
-- Catalog version: 3 (2026-12-17T16:19:58Z)
-- Official content_sha256: 539b1f922d896c5cce6e6b79d18ffc2a089d247ffe78b849b98ad4c5f7535d99
+- **Official URL**: https://conjectures.claude.com/c/109
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:58Z
+- **Content SHA-256**: `539b1f922d896c5cce6e6b79d18ffc2a089d247ffe78b849b98ad4c5f7535d99`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-census-chart.svg` | HTTP 200 | 29337 bytes | SHA-256 `29dbd89e57f65e6b69e6e92f644b9ea85033b0889470ae8db717653dc29054e1` | https://conjectures.claude.com/data/c/109/v3/files/29dbd89e57f65e6b69e6e92f644b9ea85033b0889470ae8db717653dc29054e1-29337/figures/ev-census-chart.svg
+- `share.png` | HTTP 200 | 44411 bytes | SHA-256 `79c068cb101d29b75229d75303e6aa66cb985e8639431c9193cfefaeb5a4a60d` | https://conjectures.claude.com/data/c/109/v3/files/79c068cb101d29b75229d75303e6aa66cb985e8639431c9193cfefaeb5a4a60d-44411/share.png
+- `figures/ev-targets-chart.svg` | HTTP 200 | 27940 bytes | SHA-256 `a96931440703379544da6b0e65cba71890a4f4696d5bdedb8482be82afc121bd` | https://conjectures.claude.com/data/c/109/v3/files/a96931440703379544da6b0e65cba71890a4f4696d5bdedb8482be82afc121bd-27940/figures/ev-targets-chart.svg
+- `figure.svg` | HTTP 200 | 35131 bytes | SHA-256 `d23cf279a48282fd31b507388d6111cd7dfbff9d878c8fb11d7f571f635a8a6a` | https://conjectures.claude.com/data/c/109/v3/files/d23cf279a48282fd31b507388d6111cd7dfbff9d878c8fb11d7f571f635a8a6a-35131/figure.svg
+- `figures/ev-leaders-chart.svg` | HTTP 200 | 21007 bytes | SHA-256 `f98fbcf86d737133400e3b1ed99c877ad547bba7b7a094356a9561d10299eeff` | https://conjectures.claude.com/data/c/109/v3/files/f98fbcf86d737133400e3b1ed99c877ad547bba7b7a094356a9561d10299eeff-21007/figures/ev-leaders-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Eukaryotes are thought to control their tRNA genes collectively, and few tRNAs are known to have a dedicated regulator. If the conjecture is correct, the amoeboid protists called foraminifera would sense many tRNAs individually. When one charged tRNA is scarce, ribosomes waiting at its codon would change reading frame and make a corresponding zinc-finger protein. This protein could in turn regulate the gene for that tRNA. The genetic code would thus specify regulatory responses as well as amino acids.
 
+### Block `sum`
+
 Some bacteria sense individual tRNAs through mRNA leaders [1], and frameshifting has been proposed as another sensing mechanism [2][3]. Lack of one charged tRNA changes the reading frame on *E. coli dnaX* mRNA in vitro [3]. In yeast, a frameshift at the codon for a scarce tRNA [4] can take ribosomes from an upstream open reading frame into a gene [5]. Sequence assemblies from foraminifera now reveal a similar architecture in a family of zinc-finger genes, most of which lack an AUG start codon in the frame that encodes the fingers (Fig. 1a). Of 381 genes, 247 have a predicted +1 frameshift site in the frame needed to reach the fingers, whereas only 13 have it in another frame (Fig. 1b). The site ends in a variable codon, whose cognate tRNA differs among genes but is usually shared with the closest homologs in other genera. On average, the fingers are also predicted to favor the gene for this tRNA as a DNA target. Foraminifera may thus make most of these zinc-finger proteins through frameshifts, each triggered by the shortage of one charged tRNA (Fig. 1a).
+
+### Block `fig`
 
 ![A ribosome on a foraminiferal mRNA reads an upstream ORF to its stop when one charged tRNA is plentiful but may shift +1 and make a zinc-finger protein when it is scarce, above bars showing that the site usually lies in the needed frame and that nearest homologs usually share the tRNA.](figure.svg)
 
 Foraminifera may make zinc-finger proteins by frameshifting when individual charged tRNAs are scarce. (a) An upstream open reading frame (ORF) contains the predicted shift site, YRU CCC (Y, pyrimidine; R, purine) followed by a codon that varies among genes (about 30 tRNAs). When the charged tRNA reading this codon is plentiful, ribosomes would continue to the stop codon, making a peptide without zinc fingers (top). When this charged tRNA is scarce, waiting ribosomes would shift +1 and translate the zinc fingers (+1 frame, usually no AUG), which could regulate that tRNA’s gene (bottom). Solid outlines mark features observed in sequences, and dashed outlines mark proposed ones. Frameshifting and the response to tRNA supply have not been measured. (b) Of 381 zinc-finger genes, 247 have the site in the frame needed to reach the fingers, whereas 13 have it in the other two frames (control). (c) In 81 of 103 nearest-homolog pairs, the sites of both genes have codons for at least one shared tRNA, compared with about 7 pairs expected by chance (control).
 
-### Sequence assemblies from foraminifera reveal a family of zinc-finger genes with predicted +1 frameshift sites at codons for about 30 different tRNAs, mostly one tRNA per gene.
+### Block `ev-census`: Sequence assemblies from foraminifera reveal a family of zinc-finger genes with predicted +1 frameshift sites at codons for about 30 different tRNAs, mostly one tRNA per gene.
 
 Assemblies from 45 species contained 455 genes of this family. Of the 381 genes with enough upstream sequence, 331 lacked an AUG start codon between the first finger and the preceding in-frame stop codon. Ribosomes could instead reach the fingers by a +1 frameshift from an overlapping upstream open reading frame (uORF). The predicted frameshift site consists of YRU CCC (Y, pyrimidine; R, purine) followed by a variable codon (Fig. 2). The site lay in the frame needed for the shift in 247 of the 381 genes and in another frame in only 13 (Fig. 1b). This frame bias was discovered in four genera and recurred in others, as well as in newly released DNA sequences from three planktonic species. In those species, 48 of 84 genes had the site in the needed frame, compared with 2 and 0 in the other frames. The proposed trigger for the shift is a shortage of the charged tRNA that reads the variable codon (Fig. 1a). This cognate tRNA differed among genes, and the YRU CCC sites in the needed frame had codons for 27 of 39 elongator tRNAs, each in at least two genera. Closest homologs in other genera nevertheless shared at least one cognate tRNA in 81 of 103 pairs, compared with about 7 by chance (Fig. 1c), and had identical sets in 51. Moreover, the coding sequences avoided codons for their own cognate tRNA, whose shortage would trigger the shift. These codons occurred at only 0.51 times the expected frequency, compared with at least 0.94 times when tRNAs were shuffled among genes.
 
@@ -29,7 +43,7 @@ A family of foraminiferal zinc-finger genes carries predicted +1 frameshift site
 - **Method** Family members were identified by custom searches for arrays of C2H2 zinc fingers, together with a position weight matrix of finger residues. The frame of YRU CCC was scored in genes with at least 110 upstream nucleotides. Genes were classed by cognate tRNA using a wider set of sites, mainly CCC or GGG after any codon and GUU after YRY or YGG, omitting GGG before seven variable codons. Each held-out gene was compared with its best-scoring homolog in the discovery genera (70 of 103 share an ortholog group with a gene of those genera), and expected codon use was taken from same-genus paralogs in other ortholog groups. The held-out tests and the threshold for the planktonic species were specified in advance, and the rules for finding genes in those species were set on their contigs before any frame was counted. The search for new genes scored all C2H2 genes and two samples of genes lacking a start codon, the first of which was exploratory.
 - **Outputs** The site frame, variable codon, and cognate tRNA were recorded for each gene. Agreement in cognate tRNA was scored for each pair of closest homologs, and the ratio of observed to expected use of cognate codons was pooled over 183 genes.
 
-### Zinc-finger recognition codes predict that, on average, the foraminiferal proteins favor the gene for their cognate tRNA as a DNA target.
+### Block `ev-targets`: Zinc-finger recognition codes predict that, on average, the foraminiferal proteins favor the gene for their cognate tRNA as a DNA target.
 
 The DNA targets of 150 foraminiferal zinc-finger proteins were predicted with two recognition codes (A and B), which relate finger residues to preferred bases. Each target was then compared with the T arm of tRNA genes, a region that contains the B box of the internal promoter [7]. On average, the targets matched the gene for the cognate tRNA better than they matched other tRNA genes (*P* ≤ 5 × 10⁻⁵ for each code; Fig. 3). Under both codes, this preference persisted outside the four genera used for discovery. Although these comparisons used two fixed finger-to-DNA alignments, a reanalysis of all genera also found the preference when the fingers could align anywhere on the template strand. Such targeting has precedents in human ZZEF1 [8] and *Streptomyces* AdpA [9], which regulate particular tRNA genes. The tRNA controlled by AdpA in turn reads codons in the *adpA* mRNA [10], closing a feedback loop [11]. The foraminiferal proteins could likewise regulate the genes for their cognate tRNAs.
 
@@ -44,7 +58,7 @@ Predicted DNA targets of 150 foraminiferal zinc-finger proteins favor, on averag
 - **Method** Genes for tRNAs were recognized by their anticodon arms and T arms with a custom program. Each protein was scored against the tRNA genes of its own species or genus where these were recovered, and otherwise against one consensus per anticodon. Proteins with sites for several tRNAs were assigned to the first, and *Reticulomyxa* proteins were excluded. Both codes predicted base preferences from positions −1, 3, and 6 of the recognition helix, and code A drew on 21 modules [12]. Fingers 6 to 3 were matched to 12 nucleotides of the template strand in two alignments, and the better summed score was kept. Significance was assessed by comparing the double-centered score matrix with 20,000 shuffles of the classes. The codes and the prediction of a T-arm preference were specified in advance. In the reanalysis, the fingers could align at any position, either on the template strand alone or on both strands.
 - **Outputs** For each class, the cognate tRNA gene was scored and ranked against the other tRNA genes. Pooled z scores and *P* values were calculated for each code.
 
-### Dinoflagellate assemblies reveal a possible parallel in an unrelated family of AP2-like genes, most of which have an upstream open reading frame (uORF) ending in a run of codons for one tRNA.
+### Block `ev-leaders`: Dinoflagellate assemblies reveal a possible parallel in an unrelated family of AP2-like genes, most of which have an upstream open reading frame (uORF) ending in a run of codons for one tRNA.
 
 Assemblies from eight orders of core dinoflagellates contained a family of genes for AP2-like proteins, whose domains structurally resemble a plant AP2 DNA-binding domain. Of the 2,345 AP2-like contigs with enough 5′ sequence, 2,017 had a uORF that ended in a run of repeated codons (Fig. 4). By comparison, such runs were found in 85 of 542 contigs of a sister gene family and upstream of only 4 of 709 unrelated control ORFs. Because a gene can appear in several contigs, distinct AP2-like proteins were counted separately, and 1,216 of 1,570 (77%) had such a uORF. A run could stall ribosomes when the charged tRNA that reads it is scarce, and thus control downstream translation, as certain uORF codons do in yeast [13] and *Bacillus subtilis* [14]. The cognate tRNA of the run differed among genes, dividing the family into 36 classes across species. Nevertheless, a gene and its nearest homolog from another dinoflagellate order had the same cognate tRNA in 401 of 494 pairs (81%), compared with 3% by chance. The association of genes with particular tRNAs is therefore largely conserved, as it is in foraminifera.
 
@@ -59,7 +73,7 @@ Most dinoflagellate AP2-like genes have an upstream open reading frame (ORF) end
 - **Method** Family members were identified in translated contigs with a custom profile hidden Markov model. A uORF was considered to end in a run if one codon, codon pair, or codon box was enriched among its last 15–35 codons, and its gene was assigned to the most frequent codon class. This class was compared with that of the nearest homolog in another order, with Kareniaceae counted separately. ESMFold2 was used to predict complexes of tRNA gene or RNA segments with two sets of 16 AP2-like proteins. The 60% threshold and the other criteria of the independent reanalysis were specified in advance.
 - **Outputs** The presence and class of a codon run were recorded for each contig, and class agreement was scored for each pair of homologs. A pooled P value was calculated for each set of structure predictions.
 
-### Ribosome profiling of two dinoflagellates shows that ribosomes occupy the uORFs of AP2-like genes more densely than the main ORFs but accumulate inconsistently on the codon runs.
+### Block `ev-footprints`: Ribosome profiling of two dinoflagellates shows that ribosomes occupy the uORFs of AP2-like genes more densely than the main ORFs but accumulate inconsistently on the codon runs.
 
 Public ribosome profiling data from cycloheximide-treated cells [16][17] were reanalyzed to test whether the uORFs are translated. Footprints were denser on the uORF than on the main ORF in all 30 AP2-like genes examined in *Amphidinium carterae* and all 9 in *Lingulodinium polyedra*. The median excess in *A. carterae* was 25-fold, compared with 3-fold at the 5′ end of control genes, and chiefly reflected low translation of the main ORFs. Sensing a tRNA would also require ribosomes to stall on the codon run. In *L. polyedra*, footprints were twice as dense on the 5′ half of the runs as on the early part of the uORF, but in *A. carterae* they accumulated on only some runs. Finally, if a shortage of charged tRNA increases stalling, the ratio of main-ORF to uORF footprints should fall. When *A. carterae* was starved of nitrogen, this ratio changed beyond noise in only 2 of the 29 genes compared. It fell 12-fold for the gene with a run of histidine codons and 5-fold for the gene with a run of glycine (GGU or GGC) codons.
 
@@ -70,12 +84,14 @@ Public ribosome profiling data from cycloheximide-treated cells [16][17] were re
 - **Method** Footprint density on each uORF was compared with that on its main ORF, with the 5′ excess in control genes as the baseline, and density on the codon run was compared with that earlier in the uORF. Starvation responses were computed, with standard errors, as changes in mRNA level and in the ratio of main-ORF to uORF footprints. In the other studies, an mRNA decline was counted if it was among the three largest in the family. The predictions for uORF density, for accumulation on the runs and for this decline were specified in advance.
 - **Outputs** Footprint density ratios and starvation responses were recorded for each gene. For each study, the change in the mRNA with the histidine run was ranked within the family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If shortages of individual charged tRNAs trigger frameshifts that make zinc-finger proteins in foraminifera…*
 
 1. **Do the zinc-finger proteins also bind their tRNAs, distinguishing tRNA scarcity from amino acid starvation?** Ribosomes stall whether a tRNA or its amino acid is missing, yet the two shortages need different remedies. In *Escherichia coli*, amino acid starvation leaves particular tRNAs poorly charged [18], a state that in foraminifera could trigger frameshifts despite ample tRNA. If the resulting proteins activate tRNA genes, this uncharged tRNA might draw the proteins off the DNA, much as *Xenopus* 5S RNA can bind its own gene’s transcription factor [19]. An answer could reveal a circuit that makes more tRNA only when tRNA itself is lacking.
 2. **Does a self-adjusting tRNA supply let foraminifera evolve extreme codon bias without extra tRNA genes?** Genomes could evolve more freely if tRNA supply kept pace with changes in codon usage. Some *Escherichia coli* strains apparently met new codon demand by retaining extra tRNA genes [20]. Foraminifera, several lineages of which show extreme AT bias at silent codon positions [21], could instead adjust directly if their zinc-finger proteins boost whichever tRNAs run short. An answer might show whether feedback within a cell can replace the coevolution of codon usage and tRNA genes.
+
+### Block `refs`
 
 1. Grundy and Henkin 1993, Cell. “tRNA as a positive regulator of transcription antitermination in *B. subtilis*.” Most *Bacillus* tRNA synthetase genes share an antitermination mechanism; a single codon in each mRNA leader matches the amino acid, and mutations indicated that tRNA is the effector and that the codon is not read by translation. [Link](https://doi.org/10.1016/0092-8674%2893%2980049-K)
 2. Atkins et al. 2016, Nucleic Acids Research. “Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.” Reviewed ribosomal frameshifting and transcriptional slippage in synthesizing additional products, regulating genes such as polyamine control, and correcting indels, plus stimulatory mRNA and peptide signals; it raised the possibility of starvation-specific proteins made by frameshifts at codons short of charged tRNA. [Link](https://doi.org/10.1093/nar/gkw530)
@@ -99,7 +115,7 @@ Public ribosome profiling data from cycloheximide-treated cells [16][17] were re
 20. McDonald et al. 2015, BMC Evolutionary Biology. “The evolutionary dynamics of tRNA-gene copy number and codon-use in E. coli.” Two subgroups of the *Escherichia coli* and *Shigella* complex carried multicopy tRNA genes, with evidence that laterally acquired copies were retained in response to changed codon content. [Link](https://doi.org/10.1186/s12862-015-0441-y)
 21. Cote-L'Heureux et al. 2025, mBio. “Lost in translation: conserved amino acid usage despite extreme codon bias in foraminifera.” Foraminifera showed highly conserved amino acid usage despite divergent nucleotide composition, including extreme AT bias at silent sites in multiple nonsister lineages. [Link](https://doi.org/10.1128/mbio.03916-24)
 
-### Foraminiferal runs with Logan contigs
+### Block `dat1`: Foraminiferal runs with Logan contigs
 
 Foraminiferal RNA and DNA runs holding the zinc-finger genes, assembled as Logan contigs
 
@@ -176,14 +192,14 @@ Foraminiferal RNA and DNA runs holding the zinc-finger genes, assembled as Logan
 - [SRR7971198](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7971198)
 - [SRR8144083](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8144083)
 
-### Foraminiferal genome assemblies
+### Block `dat2`: Foraminiferal genome assemblies
 
 Genome assemblies of *Reticulomyxa filosa* and *Globobulimina* sp.
 
 - [GCA_000512085.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000512085.1/)
 - [GCA_003354225.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003354225.1/)
 
-### Foraminiferal DNA runs
+### Block `dat3`: Foraminiferal DNA runs
 
 Foraminiferal DNA runs used for tRNA genes and their neighbors
 
@@ -224,7 +240,7 @@ Foraminiferal DNA runs used for tRNA genes and their neighbors
 - [SRR8144089](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8144089)
 - [SRR8144090](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8144090)
 
-### Dinoflagellate ribosome footprints
+### Block `dat4`: Dinoflagellate ribosome footprints
 
 Ribosome footprint runs of *Amphidinium carterae* and *Lingulodinium polyedra*
 
@@ -254,7 +270,7 @@ Ribosome footprint runs of *Amphidinium carterae* and *Lingulodinium polyedra*
 - [SRR13386989](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13386989)
 - [SRR13386990](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13386990)
 
-### Acantharian RNA runs
+### Block `dat5`: Acantharian RNA runs
 
 Eight of the acantharian (radiolarian) transcriptome runs searched for homologs of the foraminiferal zinc-finger genes
 
@@ -267,7 +283,7 @@ Eight of the acantharian (radiolarian) transcriptome runs searched for homologs 
 - [SRR15902125](https://www.ncbi.nlm.nih.gov/sra/?term=SRR15902125)
 - [SRR15902130](https://www.ncbi.nlm.nih.gov/sra/?term=SRR15902130)
 
-### Reference structure and protein
+### Block `dat6`: Reference structure and protein
 
 TFIIIC bound to a tRNA gene; reference member of the dinoflagellate AP2-like family
 

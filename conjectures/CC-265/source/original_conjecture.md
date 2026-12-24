@@ -1,20 +1,35 @@
-# CC-265: Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG
+# Original Conjecture CC-265 — Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG
 
-- Official URL: https://conjectures.claude.com/genome-gazing/265
-- Catalog version: 1 (2026-12-17T16:21:36Z)
-- Official content_sha256: e51ddadd36d89521f7c4ec1e0a814a4700d22fa2bfd179f1f24389b9d3958b6c
+- **Official URL**: https://conjectures.claude.com/c/265
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:36Z
+- **Content SHA-256**: `e51ddadd36d89521f7c4ec1e0a814a4700d22fa2bfd179f1f24389b9d3958b6c`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-match-chart.svg` | HTTP 200 | 24567 bytes | SHA-256 `2426539eefd8baf60c709e39f213230b5fc892bd40915c277e16e991648a9591` | https://conjectures.claude.com/data/c/265/v1/files/2426539eefd8baf60c709e39f213230b5fc892bd40915c277e16e991648a9591-24567/figures/ev-match-chart.svg
+- `figure.svg` | HTTP 200 | 62957 bytes | SHA-256 `35d83a445955cc126fc801336bcb302fc6b2dfaffbc0e943bce38288db52ba18` | https://conjectures.claude.com/data/c/265/v1/files/35d83a445955cc126fc801336bcb302fc6b2dfaffbc0e943bce38288db52ba18-62957/figure.svg
+- `share.png` | HTTP 200 | 50033 bytes | SHA-256 `371aa2187fb73fbb51ca9709e23e153013e476187e75c1ce354d1c102afe032e` | https://conjectures.claude.com/data/c/265/v1/files/371aa2187fb73fbb51ca9709e23e153013e476187e75c1ce354d1c102afe032e-50033/share.png
+- `figures/ev-structure-chart.svg` | HTTP 200 | 22146 bytes | SHA-256 `656e0012ac657b9ac11f92604a7a886492d5983f64f225fc8f0dfe0e8ee39d7e` | https://conjectures.claude.com/data/c/265/v1/files/656e0012ac657b9ac11f92604a7a886492d5983f64f225fc8f0dfe0e8ee39d7e-22146/figures/ev-structure-chart.svg
+- `figures/ev-kin-chart.svg` | HTTP 200 | 20650 bytes | SHA-256 `90f1790f067866207ce3b7e50fb36526feafe49bd6a0bb0986adcdb048523889` | https://conjectures.claude.com/data/c/265/v1/files/90f1790f067866207ce3b7e50fb36526feafe49bd6a0bb0986adcdb048523889-20650/figures/ev-kin-chart.svg
+- `figures/ev-virusgroups-chart.svg` | HTTP 200 | 24263 bytes | SHA-256 `fa71e59e179ae3998a15caaf51705f84da437ed7964c3adaca82faae624b7f67` | https://conjectures.claude.com/data/c/265/v1/files/fa71e59e179ae3998a15caaf51705f84da437ed7964c3adaca82faae624b7f67-24263/figures/ev-virusgroups-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In bacteria, a dedicated initiator tRNA begins each protein, usually at the codon AUG, and other tRNAs then elongate the chain. Phages can also encode tRNAs, most of which are thought to assist elongation. If the conjecture is correct, a tRNA found in some gut phages would act as a second initiator, recognizing AGG. This codon normally specifies arginine, but it would also mark where certain phage proteins begin. A virus could thus add a start codon to its host’s genetic code.
 
+### Block `sum`
+
 AGG is at best a very weak start codon in *Escherichia coli* [1]. However, initiator tRNAs with engineered anticodons can start translation at codons other than AUG [2][3][4], including AGG in yeast [5]. A survey of cataloged human gut phage genomes now links predicted AGG starts to a natural tRNA that has the complementary anticodon, CCU, and an acceptor-stem mismatch typical of bacterial initiators (Fig. 1a). This initiator-like tRNA(CCU) was encoded by 134 of the 136 near-complete genomes with three or more predicted AGG starts, but by only 99 of the 52,444 with none (Fig. 1b). In separate alignments of phage genes with predicted AGG starts, the counterparts in close relatives without the tRNA usually had a standard start codon. Some gut phages, mostly those of *Lachnospiraceae* bacteria, may thus use this tRNA to start proteins at AGG.
+
+### Block `fig`
 
 ![A bacterial initiator tRNA starts a protein at AUG and an ordinary tRNA(CCU) reads an internal AGG as arginine, while a phage tRNA with the initiator’s mismatch and the same CCU anticodon may start a protein at AGG, and bars show that cataloged gut phages with three or more predicted AGG starts nearly always encode this tRNA and that multiple such starts are rare with the ordinary form.](figure.svg)
 
 Some gut phages encode a tRNA that may start translation at the arginine codon AGG. (a) In bacteria, the initiator tRNA has an acceptor-stem mismatch and starts proteins, usually at AUG, whereas ordinary tRNA(CCU) lacks the mismatch and reads AGG as arginine. The phage initiator-like tRNA(CCU) (predicted fold) combines the mismatch with the arginine anticodon 5′-CCU-3′. Dashes mark proposed initiation, and the question mark denotes the unknown first residue. (b) Among cataloged human gut phage genomes, initiator-like tRNA(CCU) is encoded by 134 of 136 with three or more predicted AGG starts, but by only 99 of 52,444 with none (control). (c) In the IMG/VR virus database, two or more predicted AGG starts occur in 206 of 353 species-level virus groups with initiator-like tRNA(CCU), but in only 4 of 2,030 with ordinary tRNA(CCU) (control). Both associations could reflect shared descent.
 
-### Cataloged human gut phage genomes with three or more predicted AGG start codons nearly always encode an otherwise rare, initiator-like tRNA(CCU).
+### Block `ev-virusgroups`: Cataloged human gut phage genomes with three or more predicted AGG start codons nearly always encode an otherwise rare, initiator-like tRNA(CCU).
 
 Among 55,444 near-complete phage genomes, 136 had three or more genes predicted to start at an AGG codon downstream of a Shine–Dalgarno motif. Most of these phages (107) had an assigned *Lachnospiraceae* host. Although the starts were predicted without reference to tRNAs, 134 of the 136 genomes encoded a tRNA(CCU) with the acceptor-stem mismatch of bacterial initiators. By contrast, this tRNA occurred in only 99 of the 52,444 genomes without a predicted AGG start (Fig. 2). A tRNA(CCU) could simply support elongation, because phage tRNAs tend to match codons that are common in the phage but rare in its host [6]. However, an ordinary tRNA(CCU), which lacks the mismatch, rarely accompanied multiple predicted AGG starts in the IMG/VR virus database. Only 4 of 2,030 species-level virus groups with the ordinary form had two or more such starts, whereas 206 of 353 groups with the initiator-like form did (Fig. 1c). In this database, predicted AGG starts are thus concentrated in viruses whose tRNA combines the CCU anticodon with an initiator-like acceptor stem.
 
@@ -29,7 +44,7 @@ Cataloged human gut phage genomes with three or more predicted AGG start codons 
 - **Method** All catalog genomes were scanned for a tRNA(CCU) with bases 1 and 72 mismatched, and a looser search of the remaining genomes rich in predicted AGG starts supplied ten of the 134 genomes with the tRNA and three or more such starts. IMG/VR groups were classified by tRNA type and anticodon. The permutation test shuffled CCU, CGU, and CUU anticodons among groups defined by the phage terminase. The IMG/VR search, the permutation test and the three tests of start codon changes were specified in advance, whereas the comparisons in the catalog and between IMG/VR classes were exploratory.
 - **Outputs** The tRNA class and the number of predicted AGG starts were recorded for each catalog genome. Each IMG/VR group was scored for the presence of two or more such starts.
 
-### Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise match the anticodon of a nearby initiator-like tRNA.
+### Block `ev-match`: Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise match the anticodon of a nearby initiator-like tRNA.
 
 A scan of bacterial genomes found 891 loci encoding an initiator-like tRNA with an anticodon other than the usual CAU. A nearby gene was counted as a match if its predicted start codon was nonstandard and complementary to this anticodon. Because relatives can share a match simply by descent, the loci were grouped into 253 lineages. With one locus drawn from each, an average of 23.5 lineages had at least one match, compared with 13.7 by chance (*P* = 0.005; Fig. 3a). No significant excess was seen at a control site four codons downstream (*P* = 0.70) or with the reversed-pairing control, which takes the anticodon sequence itself as the codon (*P* = 0.14). The overall excess of lineages with a match was 1.72-fold rather than the expected 3-fold, which left the test undecided. An excess was also seen when two or more matches per locus were required. Of the 20 loci that met this cutoff, 17 lay near prophage virion genes (Fig. 3b) and 13 were in *Lachnospiraceae*. In addition, 16 of the 20 encoded a tRNA with a CCU, CGU, or CUU anticodon, and 12 of these combined tRNA(CCU) with predicted AGG starts, as in the gut catalog.
 
@@ -44,7 +59,7 @@ In some bacterial genomes, predicted nonstandard start codons match (are complem
 - **Method** A custom program and Infernal identified tRNAs with bases 1 and 72 mismatched, the pairs G2:C71 and C3:G70, and a non-CAU anticodon. For genes called by pyrodigal within 20 kb, starts other than ATG, GTG, or TTG were predicted blind to the anticodon and required a Shine-Dalgarno motif. Loci sharing at least 20% of their genes at 30% protein identity (MMseqs2) were joined into lineages by single linkage, and lineages were merged into groups by terminase family or by any shared protein. The shuffles between and within lineages and the negative controls were specified in advance, whereas the two-match cutoff, host stratification and merged groups were exploratory. A preset requirement for a purine at tRNA position 37 was omitted post hoc. With this requirement, a scan of about 24,000 genomes missed three of four positive-control loci, and 7.7 lineages matched against 4.3 by chance (*P* = 0.054). The missed loci have U37, as do 13 of the 20 loci with two or more matches. The comparison with shuffles within families in further bacterial genomes was exploratory.
 - **Outputs** The anticodon, lineage, matching genes and nearby virion genes were recorded for each locus. Each test gave observed and chance numbers of matches and a permutation *P* value.
 
-### Alignments between related phages show that the same genes have predicted AGG starts more often in carriers of the initiator-like tRNA(CCU) than in noncarriers.
+### Block `ev-kin`: Alignments between related phages show that the same genes have predicted AGG starts more often in carriers of the initiator-like tRNA(CCU) than in noncarriers.
 
 Genes chosen for their predicted AGG starts were aligned with their counterparts in close relatives that lack the initiator-like tRNA(CCU). If the host initiator were sufficient to read AGG, these noncarriers could use the same starts. However, 178 of the 224 counterparts had a standard start codon (ATG, GTG, or TTG), and only 7 had AGG (Fig. 4a). Similarly, in 16 of 62 pairs of related phages, the carrier of the tRNA had predicted AGG starts where the noncarrier had standard ones, and the reverse did not occur (Fig. 4b). These 16 pairs form six sets of virus families that share no such genes. Most are distant (14 of the 32 pairs sharing under half of their genes, 2 of the 30 closer pairs), and in 24 of the 30 closer pairs the carrier had no predicted AGG start. This bias toward carriers was not seen with an ordinary tRNA(CCU). A further comparison focused on virion genes, in which some gut phages are known to recode stop codons [7]. In Bacillota prophages, 13% of virion genes near an initiator-like CCU, CGU, or CUU tRNA lacked a standard start, compared with 2.7% of those in other prophages (both lower bounds). Predicted AGG starts in particular were enriched near tRNA(CCU). Outside gut phages, analyses of an ejection gene in environmental phages and of conjugative elements in gut spirochetes showed, in some but not all tests, signs that start codon and anticodon change together.
 
@@ -59,7 +74,7 @@ Shared genes have predicted AGG starts more often in phages encoding the initiat
 - **Method** Start codons were compared in the genes shared by related phages. Predicted AGG starts per 100 genes were averaged within and then across genera, excluding a ninth genus whose only noncarrier is a truncated contig (with it, noncarriers 0.91 against carriers 0.69). The criterion for counting this result against the conjecture was specified in advance. The comparison of virion genes was limited post hoc to Bacillota. The analyses of the ejection gene and spirochete conjugative elements were partly exploratory.
 - **Outputs** A start codon was recorded for each aligned gene and virion gene, and starts were tallied by phage pair and genus.
 
-### Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature with initiators but rarely have the full initiator set of anticodon-stem G:C pairs.
+### Block `ev-structure`: Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature with initiators but rarely have the full initiator set of anticodon-stem G:C pairs.
 
 Because the acceptor stem had been used to identify some of the tRNAs, two other features of bacterial initiators were examined. One is a purine–pyrimidine pair at positions 11 and 24 (R11:Y24), which is linked to formylation. This pair occurred at 192 of the 231 bacterial and viral loci where multiple predicted starts matched a CCU, CGU, or CUU anticodon. By contrast, it occurred in only 10 of 1,315 ordinary tRNA(CCU) genes from gut phages (Fig. 5a). The other feature, found in most initiators, is a set of three consecutive G:C pairs in the anticodon stem, although *E. coli* can grow, if less well, with the middle pair alone [8]. In gut catalog phages with multiple predicted AGG starts, none of the 242 initiator-like tRNA(CCU) genes had the full set (Fig. 5b). The 56 such genes in the catalog that had the full set were confined to *Akkermansia* phages, whose starts the predictions largely miss. However, gut phages’ own initiator-like tRNA(CAU) genes also mostly lack the full set (280 of 1,141 had it in a separate count, although 935 had G31:C39, which none of the 242 has). Overall, the R11:Y24 pair suggests initiator ancestry, but the predicted structures leave a role in initiation unresolved.
 
@@ -74,12 +89,14 @@ Predicted tRNA structures are compared for two bacterial initiator features, mar
 - **Method** The acceptor stem, the 11:24 pair and the anticodon-stem pairs (G29:C41, G30:C40 and G31:C39) were scored in predicted cloverleaf folds. The 11:24 and anticodon-stem pairs were not used to select genes. In phages with the tRNA, 428 internal AGG codons were aligned with relatives. Ribosome footprints from the gut microbes of 37 people were searched for genes with predicted AGG starts.
 - **Outputs** The 11:24 pair was recorded for each locus, and the three anticodon-stem pairs were recorded for each tRNA gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some gut phages use their own tRNA to start translation at AGG…*
 
 1. **Do phages favor new start codons whose initiator tRNAs can still carry methionine?** A protein’s first amino acid may be harder for evolution to change than its start codon. Most tRNAs linked to predicted new starts have anticodons (CCU, CGU, CUU) that differ from methionine’s CAU only at the middle base. These tRNAs might still receive methionine, since some uncultivated Bacilli appear to read the arginine codon AGG as methionine [9], and *Escherichia coli* methionyl-tRNA synthetase weakly accepts two nonmethionine tRNAs, depending on their anticodons [10]. An answer could show whether this enzyme limits which start codons evolve.
 2. **Does the phage tRNA escape nucleases that cut the host’s initiator, giving AGG-started genes priority?** With its own initiator tRNA, a virus could profit when its host curbs translation. VapC nucleases of enteric bacteria cut the cell’s initiator beside nucleotide 39 [11], and in *Haemophilus influenzae*, anticodon-stem base pairs are key to VapC cleavage [12]. The gut phage tRNA usually lacks that stem’s G31:C39 pair and might be spared, much as phage T5’s lysine tRNA escapes an antiviral nuclease [13]. An answer could show whether a new start codon lets phages claim idle ribosomes without restarting host translation.
+
+### Block `refs`
 
 1. Hecht et al. 2017, Nucleic Acids Research. “Measurements of translation initiation from all 64 codons in *E. coli*.” Quantified *E. coli* translation initiation from all 64 codons with fluorescent and luciferase reporters, detecting 47 codons, with noncanonical starts at 0.007–3% of AUG levels. [Link](https://doi.org/10.1093/nar/gkx070)
 2. Varshney & RajBhandary 1990, Proceedings of the National Academy of Sciences. “Initiation of protein synthesis from a termination codon.” A mutant *Escherichia coli* initiator tRNA with a CUA anticodon initiated protein synthesis from a UAG start codon, likely with glutamine, at 60–70% of AUG efficiency. [Link](https://doi.org/10.1073/pnas.87.4.1586)
@@ -95,7 +112,7 @@ Predicted tRNA structures are compared for two bacterial initiator features, mar
 12. Walling and Butler 2017, Journal of Bacteriology. “Homologous VapC Toxins Inhibit Translation and Cell Growth by Sequence-Specific Cleavage of tRNA fMet.” Two VapC nucleases of nontypeable *Haemophilus influenzae* cleaved the initiator tRNA in its anticodon loop, and base pairs in the anticodon stem played a key role in cleavage. [Link](https://doi.org/10.1128/jb.00582-17)
 13. Burman et al. 2024, Nature. “A virally encoded tRNA neutralizes the PARIS antiviral defence system.” The nuclease of the antiviral system PARIS blocked infection by cleaving host lysine tRNA, and phage T5 restored infection by expressing a variant that was not cleaved. [Link](https://doi.org/10.1038/s41586-024-07874-3)
 
-### GTDB r232 representatives
+### Block `dat1`: GTDB r232 representatives
 
 Bacterial species-representative genomes scanned for tRNA genes; loci in *Lachnospiraceae* and other hosts listed
 
@@ -116,13 +133,13 @@ Bacterial species-representative genomes scanned for tRNA genes; loci in *Lachno
 - [GCA_045633955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_045633955.1/)
 - [GCF_014287435.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014287435.1/)
 
-### Rfam tRNA model
+### Block `dat2`: Rfam tRNA model
 
 Covariance model used to confirm tRNA gene calls
 
 - [RF00005](https://rfam.org/family/RF00005)
 
-### Pfam virion protein families
+### Block `dat3`: Pfam virion protein families
 
 Profiles for terminase, portal, and major capsid genes near the tRNAs
 
@@ -142,15 +159,15 @@ Profiles for terminase, portal, and major capsid genes near the tRNAs
 - [PF03864](https://www.ebi.ac.uk/interpro/entry/pfam/PF03864/)
 - [PF20036](https://www.ebi.ac.uk/interpro/entry/pfam/PF20036/)
 
-### IMG/VR
+### Block `dat4`: IMG/VR
 
 Virus genomes grouped at species level and searched for tRNA(CCU) and AGG-start genes
 
-### UHGV
+### Block `dat5`: UHGV
 
 Unified Human Gut Virome genomes, one per virus species (Zenodo record 17402089)
 
-### Stool proteome and metagenomes
+### Block `dat6`: Stool proteome and metagenomes
 
 Public mass spectra (Rechenberger et al. 2019, Proteomes 7:2) and shotgun DNA of the same adults’ stools (Djukovic et al. 2022, Nature Communications, doi 10.1038/s41467-022-33313-w); one cultured carrier genome
 
@@ -158,17 +175,17 @@ Public mass spectra (Rechenberger et al. 2019, Proteomes 7:2) and shotgun DNA of
 - [PRJNA877821](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA877821)
 - [CP048438.1](https://www.ncbi.nlm.nih.gov/nuccore/CP048438.1)
 
-### Newer NCBI genomes
+### Block `dat7`: Newer NCBI genomes
 
 Clostridia and other genomes released September 2025 to December 2026, read for tRNA features
 
-### Ejection-gene and conjugative-element records
+### Block `dat8`: Ejection-gene and conjugative-element records
 
 Contigs assembled from public metagenome runs (Logan, some joined or reassembled for this work), JGI metagenome assemblies, IMG/VR v4.1 records (for example, IMGVR_UViG_3300036761_002594), and spirochete genomes
 
 - [PRJNA691683](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA691683)
 - [JAEDCY010000002.1](https://www.ncbi.nlm.nih.gov/nuccore/JAEDCY010000002.1)
 
-### Acknowledgment
+### Block `dat9`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

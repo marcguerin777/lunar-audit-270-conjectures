@@ -1,20 +1,34 @@
-# CC-038: Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells
+# Original Conjecture CC-038 — Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/38
-- Catalog version: 3 (2026-12-17T16:19:10Z)
-- Official content_sha256: 204b2c5400d7d2c74cfdbb92a524f07e165a9a9bd0544fc2586d0797676e5b7e
+- **Official URL**: https://conjectures.claude.com/c/38
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:10Z
+- **Content SHA-256**: `204b2c5400d7d2c74cfdbb92a524f07e165a9a9bd0544fc2586d0797676e5b7e`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-spleen-chart.svg` | HTTP 200 | 41051 bytes | SHA-256 `2934d6b6cd1f13173468c98fb46193b7335138be75bffa547cff3732c026864d` | https://conjectures.claude.com/data/c/38/v3/files/2934d6b6cd1f13173468c98fb46193b7335138be75bffa547cff3732c026864d-41051/figures/ev-spleen-chart.svg
+- `figure.svg` | HTTP 200 | 61848 bytes | SHA-256 `34caf4c628d446f0f657704cb09605139b4eff7c11826d2dd231c077e70d8430` | https://conjectures.claude.com/data/c/38/v3/files/34caf4c628d446f0f657704cb09605139b4eff7c11826d2dd231c077e70d8430-61848/figure.svg
+- `share.png` | HTTP 200 | 50274 bytes | SHA-256 `42d1f504d839c739945db71f5c917425f91064c80d7fc8778ecd98127128f3cd` | https://conjectures.claude.com/data/c/38/v3/files/42d1f504d839c739945db71f5c917425f91064c80d7fc8778ecd98127128f3cd-50274/share.png
+- `figures/ev-libraries-chart.svg` | HTTP 200 | 55195 bytes | SHA-256 `9e1b5e37c2128e7f45ff8ee6202aa3cb3de37b572f2d2ef582d85013e07c2589` | https://conjectures.claude.com/data/c/38/v3/files/9e1b5e37c2128e7f45ff8ee6202aa3cb3de37b572f2d2ef582d85013e07c2589-55195/figures/ev-libraries-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 38211 bytes | SHA-256 `abe65b472039c911b6e315cf217927ec22dee845b8d3a641d370cd60ceee052e` | https://conjectures.claude.com/data/c/38/v3/files/abe65b472039c911b6e315cf217927ec22dee845b8d3a641d370cd60ceee052e-38211/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In nearly all vertebrates, cells display short peptides from their cytosolic proteins on major histocompatibility complex (MHC) class I molecules; in a virus-infected cell, the viral peptides among them let CD8 T cells recognize and kill it. This pathway is so widely conserved that the only wild vertebrates known to lack class I or CD8 are certain fishes. If the conjecture is correct, hummingbirds would lack both, while retaining the class II pathway that serves CD4 helper T cells. A major defense against pathogens and abnormal cells would thus be dispensable even for some land vertebrates.
 
+### Block `sum`
+
 Antigen presentation by MHC class I normally requires the subunit β2-microglobulin (B2M) and relies largely on the peptide transporter TAP. This pathway has degenerated in some anglerfishes, which have lost nearly all class I genes and the T cell coreceptor CD8 [1]. A lanternfish and a codlet lack U-lineage class I genes and both *CD8* genes [2]. A genome survey did not retrieve class I or II genes from Anna’s hummingbird but did not propose a loss [3]. Genome assemblies now show that genes of the class I pathway were disrupted in the hummingbird ancestor. Unlike the closely related swifts, eight hummingbird species share a frameshifting deletion in *B2M* and disabling deletions in both *CD8* genes (Fig. 1a, b). Their assemblies also lack detectable class I and TAP genes. Likewise, one search of spleen RNA-seq data did not find any class I reads in two Anna’s hummingbirds (compared with 20,057 in a swift, whose own sequences were the queries), although both hummingbirds expressed MHC class II. Hummingbirds may thus have lived for over 20 million years without class I presentation and, by inference from the genes, without CD8 T cells.
+
+### Block `fig`
 
 ![In swifts, intact genes let an infected cell present viral peptides to a CD8 T cell, whereas in hummingbirds the genes are broken or not found and the pathway is an empty dashed outline, above bars that show B2M and CD8, but not class II, disrupted in hummingbirds, and class I mRNA in other birds but intact mRNA in none of 72 hummingbird libraries.](figure.svg)
 
 Hummingbirds may lack major histocompatibility complex (MHC) class I presentation and CD8 T cells. (a) Swifts, close relatives of hummingbirds, retain the pathway in which the transporter TAP supplies viral peptides to class I, which, with β2-microglobulin (B2M), presents them to CD8 T cells. Eight of eight hummingbird species share deletions in *B2M*, *CD8A*, and *CD8B*. Solid outlines mark seen or known components, and dashed outlines mark those undetected or proposed absent. (b) Each of these three genes is disrupted in 8 of 8 hummingbird species, although a second mutation restores the *B2M* reading frame in three further species. Control genes (*CD4* and class II pathway genes, complete or partial sequences) are disrupted in none of 14–26 species per gene (14 for *CD4*). (c) RNA-seq detected class I mRNA (intactness not scored) in the positive controls (30 of 30 swift libraries and fibroblasts from 52 of 52 other bird species) but intact mRNA in 0 of 72 hummingbird libraries, excluding apparent contaminants.
 
-### Genome assemblies of eight hummingbird species share ancestral disruptions in *B2M*, *CD8A*, and *CD8B* and lack detectable class I and TAP genes.
+### Block `ev-assemblies`: Genome assemblies of eight hummingbird species share ancestral disruptions in *B2M*, *CD8A*, and *CD8B* and lack detectable class I and TAP genes.
 
 Alignment to a close relative, the common swift, revealed the same frameshifting 5-base deletion in *B2M* exon 2 of all eight hummingbird species (Fig. 1b). All eight had also lost parts of both *CD8* genes: *CD8A* lacked the sequence encoding the hinge, half of the membrane anchor, and part of the immunoglobulin domain, whereas *CD8B* lacked a splice donor as well as the exons encoding the anchor and tail (Fig. 1b). These disruptions were absent from all outgroups examined but present even in members of the two earliest-branching hummingbird clades, the topazes and hermits, and therefore date to the hummingbird ancestor, over 20 million years ago. Although all seven assemblies of related birds contained the genes for class I itself and for TAP, these genes were not detected in any of 13 hummingbird assemblies, apart from one unresolved match. Nor were they found in the rearranged MHC of the ruby-throated hummingbird at three positions that they occupy in other birds (two of these positions lay in gapless sequence). By contrast, *CD4* and the class II pathway genes did not show any disabling mutation in complete or partial sequences from 14–26 hummingbird species per gene (14 for *CD4*; Fig. 1b). Thus, of the two MHC pathways, only class I appears to be disrupted.
 
@@ -25,7 +39,7 @@ Alignment to a close relative, the common swift, revealed the same frameshifting
 - **Method** A custom program located each gene by its flanking genes, checked for assembly gaps, and aligned the swift’s exons with parasail. Disruptions were counted in the first 95% of each coding sequence, with *CD4*, *CD28*, and *LAG3* as intact controls. Class I and TAP genes were sought with potoo and chicken profiles and, in eight assemblies, with phmmer. Losses were counted among other class I-associated genes and among control genes, without blinding. The criteria for a disruption and the class II and *CD4* test were specified in advance, whereas the threshold for detecting an exon was exploratory.
 - **Outputs** For each gene and species, the exons found, the positions of disruptions, and whether the gene was intact or disabled; for each assembly, its class I and TAP matches.
 
-### Raw DNA reads show the *B2M* deletion in more species and do not reveal class I or TAP genes, apart from a few unresolved matches.
+### Block `ev-reads`: Raw DNA reads show the *B2M* deletion in more species and do not reveal class I or TAP genes, apart from a few unresolved matches.
 
 Because assemblies can contain errors, the *B2M* and *CD8* disruptions were also sought in raw reads. The *B2M* deletion, or a variant derived from it, was present in all 28 hummingbird species examined in reads, contigs, or assemblies (Fig. 2a), which rules out assembly errors for most clades. Reads likewise showed disruptions of both *CD8* genes in four species, including the giant hummingbird (in two others, the affected exons were not found). A separate concern is that bird assemblies often miss GC-rich genes [5], some of which can be recovered from reads [6]. Class I and TAP genes were therefore sought in the reads, using exons from related birds. In each of five swifts and a treeswift, this search retrieved 57–1,281 reads per gene (Fig. 2b). In six hummingbird species, by contrast, it detected class II but retrieved only one stray fragment of class I or TAP, which matched a cockatoo sequence (Fig. 2b); less stringent passes in two or three species added five single class I reads, mostly songbird-like or mammal-like. Falcons provided a second comparison, because their class I and TAP genes are also missing from assemblies but are present in reads. In reads from four hummingbirds, however, two conserved class I motifs were far rarer than expected from their frequency in falcons.
 
@@ -40,7 +54,7 @@ Raw DNA reads show the hummingbird *B2M* deletion but only a few unresolved matc
 - **Method** Reads or consensus sequences spanning each disruption were compared with the swift sequence. For the exon search, a custom program matched reads to exons of ten related species by paired 12-mers and local alignment, without blinding. For the falcon comparison, read pairs encoding each motif were counted and scaled to *BRD2*, with class II motifs and an antibody gene as positive controls. Of the two searches of translated reads, one compared reads from the long-tailed hermit (about 18-fold coverage) with other birds’ proteins in six frames, and the other covered 136 genes in five hummingbird species. Most criteria for the class I and TAP tests were specified in advance, although one class I test departed from its design. The choice of peptides in the falcon comparison, the alignment score for counting reads in the 136-gene search, the threshold for adequate read depth, and the assignment of matches to repeats or species were exploratory. The exclusion of error-rich rufous hummingbird reads was exploratory.
 - **Outputs** For each position, reads with the disruption, the swift sequence, or a third sequence; for each gene and species, reads above the score threshold; and for each read, its likely species of origin.
 
-### Bulk RNA-seq detects intact class I, TAP, *B2M*, and *CD8* mRNAs in a swift spleen but not in two Anna’s hummingbird spleens.
+### Block `ev-spleen`: Bulk RNA-seq detects intact class I, TAP, *B2M*, and *CD8* mRNAs in a swift spleen but not in two Anna’s hummingbird spleens.
 
 RNA-seq can reveal genes that an assembly misses, and both Anna’s hummingbird spleens contained intact mRNA for one such gene, *CD5*. For class I and TAP, however, one search of the raw data found thousands of reads in a swift spleen (20,057 for class I, 1,264 for *TAP1*, and 2,562 for *TAP2*) but did not find any in the two hummingbird spleens (Fig. 3a). Likewise, although the levels of control mRNAs predicted 8,000–20,000 *B2M* read pairs in each hummingbird, neither bird gave any spliced pairs or any pairs from exons 2 and 3 (Fig. 3a). For *CD8A* and *CD8B*, the swift had intact mRNAs, whereas the remnants of these genes in the two hummingbirds were weakly transcribed (*CD8B* at 5% and 9% of the swift’s normalized level) and sometimes aberrantly spliced (Fig. 3b). By contrast, both hummingbirds expressed class II, and they expressed its invariant chain (*CD74*) and the T cell markers *CD3E*, *CD4*, and *CD28* at 0.6–2 times the swift’s level (Fig. 3b). These markers indicate that the spleens contained T cells, even though intact *CD8* mRNA was not found.
 
@@ -55,7 +69,7 @@ RNA-seq detected intact MHC class I pathway mRNAs in one swift spleen but not in
 - **Method** A gene was counted as found when contigs covered its protein at 55% identity or more. The charted counts came from one search of raw reads for exact 24-nucleotide matches, in which the class I and TAP queries were the swift’s own sequences. Such queries gave only 8 and 7 reads in the two hummingbirds for the retained MHC gene *SKIC2* (2,199 in the swift), so the zeros rest on searches with other birds’ sequences. A second search used reads translated in six frames. *B2M* read pairs were counted by paired 12-mers and scaled to four control mRNAs, and *CD8B* was normalized to *CD3E*. A GC-rich mRNA was considered well recovered if it reached one-third of the control level. The search of translated reads and the test of GC-rich mRNAs were specified in advance, and a third spleen with few lymphocyte mRNAs was excluded post hoc.
 - **Outputs** Contig depth and read pairs for each gene and spleen, the source gene of each pair, and the fraction of GC-rich mRNAs that were well recovered from each spleen.
 
-### Public RNA-seq libraries from more hummingbird tissues and species likewise do not yield intact *B2M* or class I mRNA, except for apparent contaminants.
+### Block `ev-libraries`: Public RNA-seq libraries from more hummingbird tissues and species likewise do not yield intact *B2M* or class I mRNA, except for apparent contaminants.
 
 Outside hummingbirds, *B2M* and class I mRNAs were found in all 30 swift libraries and in fibroblasts from each of 52 other bird species (Figs. 1c, 4a). In hummingbird libraries, by contrast, intact mRNA of hummingbird origin was not found for either *B2M* (75 libraries from 21 species) or class I (72 libraries from 19 species; Figs. 1c, 4a). The annotated *B2M* gene also lacked reads in reanalyzed data from nonlymphoid tissues of Anna’s hummingbird [7]. One hummingbird, a black-throated mango, did express spliced *B2M* in its liver (70- to 300-fold below the swift’s level), but all 15 reads spanning the ancestral deletion were frameshifted. Even in the gray-breasted sabrewing, a hummingbird in which a second mutation restores the *B2M* reading frame, the liver did not yield any exon 2 reads (about 11,000 reads were expected from a functional gene). An apparent exception was one library from a hermit hummingbird, which contained intact *B2M* mRNA and class I fragments. However, these sequences matched those of an antbird, a passerine (100% identity over *B2M* exons 1–2 and 97–100% for class I), which points to contamination (Fig. 4b).
 
@@ -70,12 +84,14 @@ Public RNA-seq libraries did not yield intact β2-microglobulin (*B2M*) or MHC c
 - **Method** A custom program aligned contigs to bird proteins, and a gene was counted as found when alignments of at least 55% identity covered at least half of its protein (in the 52 other birds, when one alignment reached 50% identity over at least 35 residues for *B2M* or 40 for class I). Sensitivity was tested on three distantly related birds and on GC-rich mRNAs. *B2M* reads were counted by paired 12-mers and scaled to control mRNAs. The wider search looked in raw reads for 12-residue sequences of other birds’ proteins, and matches were expected to stay below 10% of the *CD74* count. Sequences in the hermit library were compared with public antbird sequences, and their amounts were compared with predictions based mostly on the blood of one cotinga, which like the antbird is a suboscine passerine. The contig search of hummingbirds, swifts, and other relatives, the test on distant birds, and the 10% threshold were specified in advance, whereas the criteria for the 52 other birds (the *B2M* length was lowered from 50 to 35 residues after two species fell short), the tracing of reads, and the interpretation of the hermit library were exploratory.
 - **Outputs** For each library and gene, whether intact mRNA was detected, the contig depth, the number of read pairs, and the likely source species of each match.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If hummingbirds live without MHC class I antigen presentation and CD8 T cells…*
 
 1. **Have hummingbirds evolved a form of MHC class II that does the job of class I?** Hummingbirds may reveal how an immune system with one MHC class tells infected cells from those that merely engulfed a virus. Class II usually displays engulfed proteins but can present an internally made Epstein–Barr virus antigen [8] and, in class I-deficient mice, guide CD4 killer cells [9]. Atlantic cod lost class II and multiplied its class I genes [10], and hummingbirds might have done the reverse. A widely expressed class II form reserved for internal antigens could show that the MHC’s division of labor evolved again within class II.
 2. **Did losing class I leave hummingbird T cell receptor genes specialized for class II?** Losing an MHC class offers a natural test of how far T cell recognition is inherited rather than learned in the thymus. T cell receptors contact MHC partly through inherited V segments, whose use in adult mice varies with the MHC recognized [11]. Some mammals have lost an invariant receptor’s segment, apparently before losing its class I-like target [12], whereas hummingbirds, having lost the target first, would have had over 20 million years to shed or reshape segments suited to class I. Differences from swifts could reveal built-in rules for recognizing each class.
+
+### Block `refs`
 
 1. Isakov 2022, Life (a review; the primary report is Swann et al. 2020, Science, https://doi.org/10.1126/science.aaz9445). “Histocompatibility and Reproduction: Lessons from the Anglerfish.” Permanently attaching anglerfishes lacked functional *cd8α/cd8β* genes, and multi-male attaching species had lost functional *mhc1u* and nearly all other class I genes. [Link](https://doi.org/10.3390/life12010113)
 2. Malmstrøm et al. 2016, Nature Genetics. “Evolution of the immune system influences speciation rates in teleost fishes.” Genome surveys of teleosts found that the lanternfish *Benthosema glaciale* and the codlet *Bregmaceros cantori* lack MHC class I U-lineage genes and both *cd8a* and *cd8b*, while the codlet keeps a few Z-lineage class I genes. [Link](https://doi.org/10.1038/ng.3645)
@@ -90,7 +106,7 @@ Public RNA-seq libraries did not yield intact β2-microglobulin (*B2M*) or MHC c
 11. Rowell et al. 2024, eLife. “Distinct T-cell receptor (TCR) gene segment usage and MHC-restriction between foetal and adult thymus.” In mouse CD4 and CD8 thymocytes, MHC restriction influenced the use of T cell receptor V regions, more strongly in young adults than in fetuses. [Link](https://doi.org/10.7554/elife.93493)
 12. Boudinot et al. 2016, Proceedings of the National Academy of Sciences. “Restricting nonclassical MHC genes coevolve with TRAV genes used by innate-like T cells in mammals.” Among mammals, the receptor segment *TRAV1* was absent only from species lacking its class I-like target, MR1, suggesting that losing *TRAV1* relaxed selection on MR1. [Link](https://doi.org/10.1073/pnas.1600674113)
 
-### Hummingbird genome assemblies
+### Block `dat1`: Hummingbird genome assemblies
 
 NCBI assemblies of 12 hummingbird species, with the common swift and red-legged seriema for comparison. Five of the assemblies listed were produced by the Bird 10,000 Genomes (B10K) Project (Feng et al. 2020, Nature; GigaScience 15:giag045, 2026) and five by or for the Vertebrate Genomes Project (Rhie et al. 2021, Nature). The black jacobin assembly and a common swift assembly are described by Osipova et al. (2024, bioRxiv, doi 10.1101/2024.08.30.610474; since published in Science 391:eadt1522)
 
@@ -111,7 +127,7 @@ NCBI assemblies of 12 hummingbird species, with the common swift and red-legged 
 - [GCA_982290565.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_982290565.1/)
 - [GCA_982303525.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_982303525.1/)
 
-### Raw DNA reads
+### Block `dat2`: Raw DNA reads
 
 SRA whole-genome runs of hummingbirds, swifts, a treeswift, three falcons, a frogmouth, a sea eagle, and a European nightjar (released by the Wellcome Sanger Institute’s Tree of Life programme, PRJEB44823). Several were produced and released by the Bird 10,000 Genomes (B10K) Project (GigaScience 15:giag045 and 15:giag078, 2026; Feng et al. 2020, Nature; Zhang et al. 2014, Science) and the Vertebrate Genomes Project
 
@@ -157,7 +173,7 @@ SRA whole-genome runs of hummingbirds, swifts, a treeswift, three falcons, a fro
 - [SRR38399836](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38399836)
 - [ERR17981783](https://www.ebi.ac.uk/ena/browser/view/ERR17981783)
 
-### Spleen and organ RNA
+### Block `dat3`: Spleen and organ RNA
 
 Organ RNA of Anna’s hummingbird (*Calypte anna*) and the common swift (*Apus apus*)
 
@@ -167,7 +183,7 @@ Organ RNA of Anna’s hummingbird (*Calypte anna*) and the common swift (*Apus a
 - [SRR26486731](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26486731)
 - [SRR26500052](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26500052)
 
-### Hummingbird liver RNA
+### Block `dat4`: Hummingbird liver RNA
 
 Liver RNA of a black-throated mango and a gray-breasted sabrewing, among other hummingbirds
 
@@ -176,14 +192,14 @@ Liver RNA of a black-throated mango and a gray-breasted sabrewing, among other h
 - [SRR10852850](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10852850)
 - [PRJNA811496](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA811496)
 
-### Bird fibroblast RNA
+### Block `dat5`: Bird fibroblast RNA
 
 Cultured fibroblasts of 53 bird species, including the ruby-throated hummingbird
 
 - [PRJNA1330895](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1330895)
 - [SRR35569315](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35569315)
 
-### Andean hummingbird RNA
+### Block `dat6`: Andean hummingbird RNA
 
 RNA of twelve Andean hummingbirds, including a hermit library
 

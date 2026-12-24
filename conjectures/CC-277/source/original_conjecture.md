@@ -1,20 +1,35 @@
-# CC-277: Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments
+# Original Conjecture CC-277 — Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments
 
-- Official URL: https://conjectures.claude.com/genome-gazing/277
-- Catalog version: 1 (2026-12-17T16:21:48Z)
-- Official content_sha256: a4be94536e675d09da50234d24b129808c15e88d94ca5dd69261a04fc3975df4
+- **Official URL**: https://conjectures.claude.com/c/277
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:48Z
+- **Content SHA-256**: `a4be94536e675d09da50234d24b129808c15e88d94ca5dd69261a04fc3975df4`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 52478 bytes | SHA-256 `236aad0cae23e1de67fb25958fc550ecd0643ab8563e411196368c9c1d1960b3` | https://conjectures.claude.com/data/c/277/v1/files/236aad0cae23e1de67fb25958fc550ecd0643ab8563e411196368c9c1d1960b3-52478/figure.svg
+- `figures/ev-sharing-chart.svg` | HTTP 200 | 21253 bytes | SHA-256 `71a3c3aac5423f3c21e5e420fd0dd2de745959e906608c5478485fbab315b909` | https://conjectures.claude.com/data/c/277/v1/files/71a3c3aac5423f3c21e5e420fd0dd2de745959e906608c5478485fbab315b909-21253/figures/ev-sharing-chart.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 306538 bytes | SHA-256 `72b8b9cf62825a8959a4bb2cbcc75b50a6e2e4b104537e20750acdbc81e785a3` | https://conjectures.claude.com/data/c/277/v1/files/72b8b9cf62825a8959a4bb2cbcc75b50a6e2e4b104537e20750acdbc81e785a3-306538/figures/ev-fold-structure.svg
+- `figures/ev-circularity-chart.svg` | HTTP 200 | 17414 bytes | SHA-256 `a35bebdb55bc9b421b31ffe014870c68b85cdcbbe248707cd68e0bccca4ea36e` | https://conjectures.claude.com/data/c/277/v1/files/a35bebdb55bc9b421b31ffe014870c68b85cdcbbe248707cd68e0bccca4ea36e-17414/figures/ev-circularity-chart.svg
+- `share.png` | HTTP 200 | 77345 bytes | SHA-256 `af2ddd91da7c20e005c35fd93bbf2a6e256ded09a92186324354a4e549831151` | https://conjectures.claude.com/data/c/277/v1/files/af2ddd91da7c20e005c35fd93bbf2a6e256ded09a92186324354a4e549831151-77345/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 20600 bytes | SHA-256 `e618008832ec926d7f283e13fb38b24d140d31cc2afe8563b36f43811083661c` | https://conjectures.claude.com/data/c/277/v1/files/e618008832ec926d7f283e13fb38b24d140d31cc2afe8563b36f43811083661c-20600/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Multipartite viruses divide their genomes into segments that are packaged in separate particles. Known examples have few segments, and each additional one is thought to lower the chance that a cell receives them all. If the conjecture is correct, some small DNA viruses would, despite this cost, have hundreds of circular segments, many with a single gene. Even their replication protein would be encoded in halves, on two different circles. A virus could therefore carry many genes without a long chromosome.
 
+### Block `sum`
+
 The multipartite nanoviruses have eight segments, each a single-gene DNA circle [1], and sequencing has uncovered other circles that could be viral segments [2][3][4] (Fig. 1a). Yet no virus that replicates its own genome is known to exceed 16 segments [5], although two polydnaviruses copied from wasp chromosomes package over 100 circles [6]. Public metagenomes, mostly from soil, mud, and peat, now reveal thousands of small DNA circles that share a sequence motif, and many of the circles carry one gene in a ciliate genetic code. Rather than varying independently across samples, 6,770 of these circles form 19 sets whose members rise and fall together in abundance (Fig. 1b), and sets defined at one site recur at others. A few members are predicted to encode a viral capsid or replication protein (Rep), with the nickase and helicase halves of Rep on separate circles. In the main clustering model, sets contain exactly one nickase and one helicase circle more often than chance predicts. Such sets may therefore be the genomes of small DNA viruses, each with a split Rep and several hundred single-gene segments (Fig. 1a).
+
+### Block `fig`
 
 ![A nanovirus genome of eight single-gene DNA circles, with a whole replication protein and eight particles, is compared with a proposed soil or peat virus genome of hundreds of circles, with a split replication protein and hundreds of particles, above bars showing that most of the widely detected circles fall into 19 sets and that sets hold exactly one nickase and one helicase more often than chance in the main clustering.](figure.svg)
 
 Sets of hundreds of DNA circles may be viral genomes. (a) A nanovirus packages eight single-gene circles separately, and one encodes a replication protein (Rep) with nickase (dark yellow) and helicase (light yellow) domains. A set (dashed box), a group of circles whose abundances rise and fall together, may form a similar genome of a soil or peat virus, with predicted Rep halves and capsid encoded on separate circles. Solid outlines mark observed features, and dashed outlines mark proposed ones. (b) Of 9,256 circles found in at least 4 of 180 metagenomic libraries and compared by abundance, a read-count model (the main clustering) places 6,770 in 19 sets (hundreds each) and 2,486 in none. (c) Bars count sets with exactly one nickase and one helicase circle, as expected of one virus, and arrows span ranges. Depending on the fit, 7–12 of 17–23 sets qualify in the main clustering, compared with 2–4 by chance (a control that assigns these circles to sets at random). An alternative clustering of the same read counts yields only 0–7 qualifying sets.
 
-### Metagenome assemblies, mostly from soil, mud, and peat, contain thousands of small circles that share a motif, including a few with virus-like genes.
+### Block `ev-census`: Metagenome assemblies, mostly from soil, mud, and peat, contain thousands of small circles that share a motif, including a few with virus-like genes.
 
 In assemblies of 84,100 public sequencing runs, candidate circles were identified as closed contigs, whose two ends match. About 13,000 distinct circles, each 400–800 nucleotides long, were selected because they share a motif (ATTATATAAT) that lies roughly 50 nucleotides upstream of a start codon. These circles came from 73 libraries, mainly of soils and wetland mud in China and of peat in Sweden. To control for chance matches, five libraries were also searched for shuffled motifs, which on average occurred in no more than 11 small closed contigs per library. The shared motif was far more common, occurring in 2,032 of 2,256 such contigs from paddy soil (Fig. 2a). A further paddy site (site 1) likewise yielded 1,023–3,138 circles with the shared motif per sample, compared with at most 135 with shuffled motifs. The libraries often included a few circles that encoded a predicted nickase, helicase, or capsid protein, and these core circles were never found without the others, termed cargo. If the samples were mixtures of many viruses, each with a few segments, core circles would be common. However, each of the three core types made up only 1.3–2.4 of every 1,000 circles (Fig. 2b), which argues against such mixtures.
 
@@ -29,7 +44,7 @@ Thousands of small circles in metagenome assemblies share a motif, and a few hav
 - **Method** The libraries of paddy sites 1 and 2 (PRJDB44552, PRJNA1222776) were assembled from the public reads with a custom program. Custom programs identified contigs of 300–6,000 nucleotides with matching 30-nucleotide ends and searched them for motifs shared within a library. Circles were distinguished by the 15 nucleotides on each side of the motif. In five libraries, the motif was compared with six shuffled motifs across all closed contigs of 400–800 nucleotides. Closed core circles were counted by profile search, and their co-occurrence was tested in the ten libraries with at least 600 circles. A second test, at the further paddy sites, used the 22 samples with at least 200 circles, and random groups of other circles served as controls in both tests. The motif search was exploratory, whereas the co-occurrence tests were specified in advance.
 - **Outputs** A catalog of motif-bearing circles with 2,911 gene families, and the numbers of circles and of closed core circles in each library.
 
-### Read pairs and DNA libraries from peat provide evidence that the assembled circles correspond to circular DNA molecules.
+### Block `ev-circularity`: Read pairs and DNA libraries from peat provide evidence that the assembled circles correspond to circular DNA molecules.
 
 Circularity was tested in a peat RNA library made without phi29 amplification, a step that is biased toward small circles and can produce spurious closed contigs. If a closed contig is a true circle rather than an assembly artifact, read pairs should span the junction between its two ends. Across 520 circles, about half of the distinct read pairs (2,132 of 4,157) spanned this junction, close to the number expected of circular molecules. In unclosed contigs of similar size, by contrast, only 2 of 466 read pairs at one end reached the opposite end (Fig. 3a). These counts support circularity, but circles in an RNA library could be either RNA or residual single-stranded DNA. The same circles were therefore sought in public DNA libraries of three peat filtrates, each prepared with two kits (of nine such library pairs searched, these were the three in which protein searches found circles). One kit, which captures both single- and double-stranded DNA, recovered fragments of the circles from every filtrate. The other, which captures only double-stranded DNA, did not recover any, although double-stranded circles should have yielded about 20 fragments in total (Fig. 3b). Known single-stranded DNA viruses gave the same pattern. This contrast between kits suggests that the peat circles are DNA and argues against an exclusively double-stranded form.
 
@@ -44,7 +59,7 @@ Read pairs and DNA libraries suggest that 520 assembled peat circles are circula
 - **Method** After PCR duplicates were collapsed, junction-spanning read pairs were compared with the number expected from fragment and circle lengths. In raw filtrate reads, distinct fragments were counted by exact 31-mer matches to the 520 circles and to closed contigs of single-stranded DNA viruses. The number expected of double-stranded circles was estimated from double-stranded control contigs of similar G+C content (26–36%). A difference between kits was counted as clear if it was tenfold, or zero against at least 20 fragments, while the double-stranded controls stayed within threefold. For strand counts, only the first read of each pair was used, oriented relative to the gene. The kit criteria (for the 520 circles together with the filtrates’ own closed contigs) and the 85% strand threshold were specified in advance, whereas the comparison of the 520 circles alone with the expected 20 fragments and the count of fragments exactly one circle long were exploratory.
 - **Outputs** Junction-spanning read pairs and strand ratios for each library, and distinct fragments for each filtrate and kit.
 
-### Sequence alignments and structure predictions suggest that many circles encode proteins in a ciliate genetic code, including a split replication protein and a capsid.
+### Block `ev-proteins`: Sequence alignments and structure predictions suggest that many circles encode proteins in a ciliate genetic code, including a split replication protein and a capsid.
 
 Many circles carry a single gene, in which the standard stop codons TAA and TAG align with glutamine in homologous proteins. Such a genetic code is known from ciliates, small DNA viruses of thawing permafrost peat [7], at least five cruciviruses [8], and some giant viruses [9]. Translated with this code, three types of gene gave predicted protein folds like those of circular Rep-encoding single-stranded (CRESS) DNA viruses (Fig. 4). These viruses normally combine a nickase and a helicase in one replication protein (Rep), but the circles appear to encode the two halves separately. One type of circle encodes a predicted nickase with the characteristic HUH motif, and another encodes a predicted superfamily 3 helicase. Database searches with the helicase domain alone returned only CRESS Reps. The third type encodes a predicted jelly-roll fold that most resembles circovirus capsids. These three core genes were not found combined in a search of closed contigs from public libraries. Signs of protein coding extend well beyond the core genes, as 43% of circles with the shared motif (the main lineage; 4,329 of 9,964 tested) showed codon periodicity, compared with 5% expected by chance. Some non-core genes are predicted to encode histones H3 and H4, TFIIB, and Rab GTPases, but most gene families (2,772 of 2,911) lack a Pfam assignment. Nevertheless, dN/dS was below 1 in nearly all measurable families (637 of 643), indicating purifying selection.
 
@@ -59,7 +74,7 @@ Separate circles are predicted to encode a nickase, helicase, and jelly-roll pro
 - **Method** Genes were predicted under alternative genetic codes with a custom program, and codon periodicity was tested against shuffled sequences. Homologs were sought with jackhmmer, phmmer, and DIAMOND, and the helicase domain was also queried alone from four sequences. Catalytic motifs were examined in 17 nickase and 18 helicase sequences, and core proteins were compared with Pfam profiles using hhalign. Folds were assigned by Foldseek searches with structures predicted by ESMFold2 and OpenDDE, and the closed capsid was modeled with OpenDDE alone. For dN/dS, circles of the same family from different projects were compared under several cutoffs for pairwise identity.
 - **Outputs** Domain and fold assignments and dN/dS for each gene family, codon periodicity for each circle, and core gene matches in each candidate host dataset.
 
-### Read counts in 180 public libraries group most of the widespread circles into about 20 sets of several hundred that can recur between sites.
+### Block `ev-sharing`: Read counts in 180 public libraries group most of the widespread circles into about 20 sets of several hundred that can recur between sites.
 
 Circles that belong to one virus should rise and fall together in abundance, whereas those in a pool shared among viruses should vary independently. A model of the read counts placed 6,770 of the 9,256 most widely detected circles in 19 sets whose members did vary together (Fig. 5a). Three of the four sets at the richest site (paddy site 1) also reappeared at paddy site 3, which contained 68–78% of their circles but only 9% of the fourth set, compared with 45–66% for matched random groups of circles (Fig. 5b). Both covariation and recurrence argue against a pool shared freely among the viruses of one site. If a set instead belongs to one virus, it should include one nickase and one helicase, termed a Rep pair. Each of the four sets at site 1 had one such pair, although gene content played no part in defining these sets. In the main model of all sites, 7–12 of about 20 sets had exactly one pair, depending on the fit (Fig. 1c). Only about 2 such sets would be expected by chance (*P* ≤ 0.001). The median fraction with a protein homolog at another site was 1.00 for core genes but only 0.40 for the other (cargo) circles. The cargo value missed the 0.70 expected of one genome shared across sites and met the criterion for a pool (at most 0.50), although whole sites, which can contain several sets, were compared. A set of several hundred circles may nonetheless form the genome of one virus.
 
@@ -74,12 +89,14 @@ Most widespread DNA circles form sets, groups whose read counts rise and fall to
 - **Method** Reads containing 25-mers chosen as unique to one circle were counted for 21,682 of the 25,522 circles in an extended catalog. Circles found in at least four of the 180 richest libraries were grouped by a latent-class model of presence and log counts, and classes with at least 150 confidently assigned circles counted as sets. The model was fitted with 24–50 classes and did not use gene content. For the fit with 19 sets, the number of classes and those to be merged were then chosen by eye with the core genes in view (a class of 142 circles with a Rep pair was kept, and two larger ones without core circles were not counted). The four sets of site 1 came from k-means clustering of that site’s read counts. Core circles were identified by profile search, and chance was estimated by assigning them to sets at random. Sets were traced between sites by exact 34-nucleotide matches around the motif, and homologs were sought by six-frame protein searches corrected for sample completeness. This tracing, the counts of Rep pairs, and a comparison of whole circles between sets by global edit distance were exploratory. The criteria for cargo homologs between sites (at least 0.70 for one shared genome, at most 0.50 for a pool) and the test for a pool at sites 1 and 2, which used separate assemblies and clusters, were specified in advance.
 - **Outputs** The set membership of each circle, the share of each set in each library, core circles per set, and the fraction of cargo with a protein homolog for each pair of sites.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some soil and peat viruses divide their genomes among hundreds of single-gene DNA circles…*
 
 1. **Did these viruses reach hundreds of segments by capturing host genes, one circle at a time?** Despite its cost, packaging segments separately might let a virus keep adding genes without enlarging its capsid. Circles with predicted histone or Rab GTPase genes hint at borrowing from hosts, the route by which giant klosneuviruses apparently grew from a much smaller virus [10]. A single-stranded DNA virus of beet suggests a mechanism, capturing noncoding host DNA in small circles [11] that replicate and are packaged. An answer could show whether highly divided genomes are built up gradually or split from one chromosome.
 2. **Does the small size of the circles force these viruses to encode many proteins in pieces?** These genomes offer a natural experiment in how segment size constrains gene structure. A circle of 400–800 nucleotides encodes at most about 260 amino acids in one turn, perhaps explaining why the replication protein appears split. Splitting can go further: a fungal RNA virus apparently encodes one polymerase domain as two proteins [12], and mitochondria of the protist *Diplonema* join transcripts from nine circles into one mRNA [13]. Finding similar splits might reveal familiar enzymes hidden among the soil viruses’ many unrecognized proteins.
+
+### Block `refs`
 
 1. Sicard et al. 2016, PLoS Pathogens. “The Strange Lifestyle of Multipartite Viruses.” This review noted nanoviruses carry eight ssDNA segments each encoding one gene, that the assumed cost of co-infecting cells rises with segment number, and that related isolates reassort by exchanging homologous segments. [Link](https://doi.org/10.1371/journal.ppat.1005819)
 2. Tisza et al. 2020, eLife. “Discovery of several thousand highly diverse circular DNA viruses.” Virion-enriched sequencing of animal samples yielded 2514 complete circular DNA genomes, including 609 unclassifiable circles, which the authors suggested might sometimes be divergent segments of multipartite viruses. [Link](https://doi.org/10.7554/elife.51971)
@@ -95,7 +112,7 @@ Most widespread DNA circles form sets, groups whose read counts rise and fall to
 12. Sutela et al. 2020, Virus Evolution. “The virome from a collection of endomycorrhizal fungi reveals new viral taxa with unprecedented genome organization.” Sequencing of mycorrhizal fungi gave evidence of an RNA virus that split the palm domain of its polymerase into two proteins, encoded on separate segments. [Link](https://doi.org/10.1093/ve/veaa076)
 13. Vlcek et al. 2010, Nucleic Acids Research. “Systematically fragmented genes in a multipartite mitochondrial genome.” In *Diplonema papillatum* mitochondria, all ten recognized protein-coding genes were fragmented, with *cox1* spread over nine circular chromosomes whose transcripts were joined by trans-splicing. [Link](https://doi.org/10.1093/nar/gkq883)
 
-### Farm field soil
+### Block `dat1`: Farm field soil
 
 Three soil samples of one farm field, with an estimated 1,200 circles
 
@@ -104,28 +121,28 @@ Three soil samples of one farm field, with an estimated 1,200 circles
 - [SRR29230222](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29230222)
 - [SRR29230223](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29230223)
 
-### Paddy soil viral fraction
+### Block `dat2`: Paddy soil viral fraction
 
 Paddy soil virus-particle fraction with the richest library of the main survey, 2,141 circles
 
 - [PRJNA997447](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA997447)
 - [SRR27161145](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27161145)
 
-### Wetland mud
+### Block `dat3`: Wetland mud
 
 Wetland mud metagenome with 1,355 motif-sharing circles
 
 - [PRJNA1079017](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1079017)
 - [SRR28040981](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28040981)
 
-### Peat RNA library
+### Block `dat4`: Peat RNA library
 
 Stordalen Mire peat RNA library made without phi29 amplification
 
 - [PRJNA1137330](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1137330)
 - [SRR31152998](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31152998)
 
-### Peat filtrates, paired kits
+### Block `dat5`: Peat filtrates, paired kits
 
 Three peat filtrates, each sequenced with two library kits
 
@@ -136,14 +153,14 @@ Three peat filtrates, each sequenced with two library kits
 - [SRR8676596](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8676596)
 - [SRR8676597](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8676597)
 
-### Pooled amoeba cells
+### Block `dat6`: Pooled amoeba cells
 
 Library amplified from 20 pooled cells of the amoeba *Pompholyxophrys*, with an estimated 670 circles
 
 - [PRJNA517920](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA517920)
 - [SRR8520209](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8520209)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

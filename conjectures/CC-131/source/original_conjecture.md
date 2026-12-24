@@ -1,20 +1,34 @@
-# CC-131: Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts
+# Original Conjecture CC-131 — Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts
 
-- Official URL: https://conjectures.claude.com/genome-gazing/131
-- Catalog version: 1 (2026-12-17T16:20:13Z)
-- Official content_sha256: 9c52160b7dd947fb089cdbb70c6690ac877b74cc78d3bc2d0af38995625221cb
+- **Official URL**: https://conjectures.claude.com/c/131
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:13Z
+- **Content SHA-256**: `9c52160b7dd947fb089cdbb70c6690ac877b74cc78d3bc2d0af38995625221cb`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-pieces-chart.svg` | HTTP 200 | 36955 bytes | SHA-256 `130fdc4f8f68a11dd96480bb23678e64e75fd87414ec5214c92c91c547ad4385` | https://conjectures.claude.com/data/c/131/v1/files/130fdc4f8f68a11dd96480bb23678e64e75fd87414ec5214c92c91c547ad4385-36955/figures/ev-pieces-chart.svg
+- `figures/ev-genome-chart.svg` | HTTP 200 | 27258 bytes | SHA-256 `7d6977d6de6bebe1d94e052dfadf5002c69dc93421f80e3808a2a33897e05f50` | https://conjectures.claude.com/data/c/131/v1/files/7d6977d6de6bebe1d94e052dfadf5002c69dc93421f80e3808a2a33897e05f50-27258/figures/ev-genome-chart.svg
+- `share.png` | HTTP 200 | 49017 bytes | SHA-256 `83ac7376f840409941c4d9f763bb90058c5ed59f0c559012269cf96850c4a43d` | https://conjectures.claude.com/data/c/131/v1/files/83ac7376f840409941c4d9f763bb90058c5ed59f0c559012269cf96850c4a43d-49017/share.png
+- `figures/ev-carriage-chart.svg` | HTTP 200 | 40949 bytes | SHA-256 `f4c22140f8be83c117088c85e61b3712c8414ffbda02b6dfc1af76bfff998b27` | https://conjectures.claude.com/data/c/131/v1/files/f4c22140f8be83c117088c85e61b3712c8414ffbda02b6dfc1af76bfff998b27-40949/figures/ev-carriage-chart.svg
+- `figure.svg` | HTTP 200 | 72950 bytes | SHA-256 `f929c054f726839beaa4ecc58bfeb94b573bbf1f35d1d4450568f904cfcd1b15` | https://conjectures.claude.com/data/c/131/v1/files/f929c054f726839beaa4ecc58bfeb94b573bbf1f35d1d4450568f904cfcd1b15-72950/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many bacteria resist viruses by storing fragments of viral DNA, called spacers, between the repeats of a CRISPR array. Spacers are added sequentially, forming a heritable record of past infections. If the conjecture is correct, this record in some bacteria of the mouth and nose would also include fragments of the animal host’s chromosomes. The order of these fragments could even reveal successive contacts with DNA from different animals. An antiviral defense would thus give animal DNA a route into bacterial genomes.
 
+### Block `sum`
+
 Spacer acquisition favors replicating DNA [1], and most spacers are attributed to mobile elements [2][3], although some come from neighboring prokaryotes [4]. A survey of archaea [5] and an uncontrolled analysis of one *Acinetobacter* plasmid [6] have even hinted at eukaryotic sources. Metagenomes from cats, dogs, and pigs now show that hundreds of spacers exactly match the chromosomes of the animal host, many more than expected by chance. In cat mouth and nose samples, such matches account for 327 of 4,253 spacers in arrays with a repeat shared by the bacteria *Bergeyella* and *Capnocytophaga*. When an array also matches a second animal species, its host-matching spacers are commonly, though not always, the newer ones. Some mucosal bacteria may thus take spacers from host chromosomes, and their descendants would inherit a record of contact with the host species (Fig. 1a).
+
+### Block `fig`
 
 ![A typical bacterium captures a CRISPR spacer from viral DNA, while a mouth or nose bacterium holds a spacer that exactly matches a cat, dog or pig chromosome, with its capture and inheritance dashed as proposed, above bars showing far more host matches than in reversed controls and the same one-sided motif at cat and viral sites.](figure.svg)
 
 Some mucosal bacteria may acquire CRISPR spacers, the DNA fragments stored between repeats, from host chromosomes. (a) Bacteria typically capture viral spacers (left). Exact matches to cat, dog, and pig chromosomes (right) are observed (solid), whereas capture and inheritance are proposed (dashed). (b) Among n metagenomic spacers beside a repeat shared by *Bergeyella* and *Capnocytophaga*, 327 match the cat genome and 49 match only the dog genome. Beside *Treponema pedis* repeats, 61 spacers match the pig genome over 26 nucleotides. Reversed spacers (counted separately for cat) control for chance. (c) NRR (any base, then two purines, shown in yellow), a possible protospacer adjacent motif (PAM), lies on one side of 358 of 489 viral sites and 457 of 507 cat sites (orange) matched by spacers. NRR lies on the other side (control) of 119 and 139 sites, respectively. However, the longer, predicted PAM flanks only 53 of 124 host sites (at least 75% expected, not shown).
 
-### Metagenomic reads from cats, dogs, and pigs contain CRISPR spacers that exactly match the host’s chromosomes.
+### Block `ev-pieces`: Metagenomic reads from cats, dogs, and pigs contain CRISPR spacers that exactly match the host’s chromosomes.
 
 Ten uncultured cat samples (nine from mouths and noses and one of unrecorded site), including published swab pools [7], were searched for arrays with a repeat shared by *Bergeyella zoohelcum* and *Capnocytophaga*. Of the 4,253 spacers in these arrays, 327 matched the cat genome (Figs. 1b, 2a). A second count, in partly overlapping samples, gave a similar proportion (290 of 3,483 spacers), as did a larger search. In dog mouths, 49 of 5,512 spacers beside the same repeat matched only the dog genome. In pigs, 61 of 6,430 spacers beside the *Treponema pedis* repeat likewise matched only the pig genome (Figs. 1b, 2a). By contrast, reversed spacers, a control for chance, matched the host once in dogs and never in cats or pigs. One sample set was also checked for library chimeras, which would sometimes join host DNA to just one repeat. However, in three cat samples and one pig sample, 1,494 reads, from 183 spacers (counted per sample), had host DNA between two repeats, whereas none of the 1,081 reads with an apparently lone repeat was judged to continue into host DNA. Among these 1,081 reads, 387 had a second, misread repeat, and 14 initial matches were excluded on inspection, 7 of them cat reads resembling a repeat end by chance. In a partly different set of cat samples, NRR, a possible protospacer adjacent motif (PAM), lay on one side of 108 of 121 matched cat sites but on the other side of only 34 (Fig. 2b). These cat matches thus show two features expected of genuine spacers: flanking repeats and a PAM-like motif (Figs. 1c, 2b).
 
@@ -29,7 +43,7 @@ Some CRISPR spacers from animal metagenomes exactly match host chromosomes. (a) 
 - **Method** A custom program extracted spacers by locating their repeats (47 nucleotides in *Bergeyella* and *Capnocytophaga*), and the second count used separate code. The 327 cat matches combine three differently counted batches, and three pools came from one swab group. Distinct spacers and their reversed controls were matched exactly to animal genomes. Matches spanned the whole spacer, 28 nucleotides for the 49 dog matches, or 26 nucleotides for partial spacers at read ends and in the larger search. The 61 pig matches came from that search and were counted only if absent from ten other animal genomes. The two PAM predictions were specified in advance, whereas the count of whole spacers in part of the plaque study was exploratory. The NRR motif was exploratory.
 - **Outputs** Counts of spacers and animal matches in each sample or strain, of reads with host DNA between two repeats, and of motifs flanking the matched sites.
 
-### In assembled arrays that also match a second animal species, the spacers that match the host are commonly newer.
+### Block `ev-order`: In assembled arrays that also match a second animal species, the spacers that match the host are commonly newer.
 
 Because arrays grow at one end [9], the relative age of each animal-matching spacer was inferred from its position. In seven arrays, six of which formed separately, all host-matching spacers were newer than those matching a second species. This second species was the dog in cat arrays with the *Bergeyella* and *Capnocytophaga* repeat (two assigned to *B. zoohelcum*) and the pig in *Treponema pedis* from cattle. Three of the cat arrays did not share any spacers and so appear independent, yet each had a dog-matching spacer that predated every match to cats or other felids. Chance would produce the same order one time in nine if the dog-matching spacers could lie anywhere in these arrays. In the cattle isolate T3552B, three of the five newest spacers matched cattle or other ruminants, whereas four older spacers matched pig and lay too far apart in the array to reflect a single contact. Likewise, versions of another *T. pedis* array, from a Japanese cattle lesion, the cattle isolate KS1 (CP061839, distinct from *T. phagedenis* KS1), and elk hooves, shared a pig-matching spacer that predated any ruminant matches in their assembled parts. In these parts, KS1 lacked ruminant matches, and the one ruminant match in the elk array differed from the elk genome by two nucleotides. Spacer order in both genera thus suggests successive contacts with DNA from different animals.
 
@@ -40,7 +54,7 @@ Because arrays grow at one end [9], the relative age of each animal-matching spa
 - **Method** A custom program aligned arrays on their shared spacers, with the end next to *cas2* taken as the growing end. The T3552B and elk arrays were reassembled independently from raw reads, and spacer order in KS1 was checked on 29 PacBio reads. Predictions for the search for more cat arrays and for the Japanese lesion were specified in advance, whereas the analysis of the three cat arrays was exploratory.
 - **Outputs** The order of spacers in each array and PacBio read, and the animal genomes matched by each spacer.
 
-### Metagenomic reads from pig mouths reveal relatives of an elk *Treponema pedis* array, as predicted from its pig-matching spacer.
+### Block `ev-carriage`: Metagenomic reads from pig mouths reveal relatives of an elk *Treponema pedis* array, as predicted from its pig-matching spacer.
 
 A *T. pedis* array from elk hooves has an older part, which ends with a pig-matching spacer, and a short newer part. If this spacer was acquired in a pig, bacteria in pigs should carry the older part but lack the newer one. This prediction was tested in 58 sequencing runs, each an amplified subsample of pooled pig saliva. Arrays in the combined runs indeed contained at least 107 of the 138 older spacers but none of the five newer ones (Fig. 3). This sharing was not confined to amplified DNA, because four unamplified pig samples from other studies each contained 10–16 older spacers, ordered as in the elk array (seen on 3–6 DNA molecules per sample). For a partial assembly of the related array of the cattle isolate KS1, 72 of the 89 older spacers but none of the eight newer ones were likewise found beside a repeat in the 58 pig saliva runs. In a parallel test, dog samples were searched for the spacers of four cat arrays with the *Bergeyella* and *Capnocytophaga* repeat (two assigned to *B. zoohelcum*), each with a dog-matching spacer that predates its cat-matching spacers. These samples contained 9 of the 36 older spacers but only 2 of the 71 newer ones (*P* = 0.0008). Most older spacers of the elk array thus occur in pigs, and some older spacers of the cat arrays occur in dogs.
 
@@ -55,7 +69,7 @@ Pig saliva contained most older spacers of a *Treponema pedis* CRISPR array from
 - **Method** A custom program searched raw reads for each repeat end joined to 21 nucleotides of a spacer, with reversed spacers as controls. The main test of origin traced spacer-matching DNA outside arrays to pig or ruminant samples, and a second test counted how often pig and ruminant arrays matched the other host. Divergences between arrays were counted with and without an exploratory requirement for linkage on at least two molecules. The predictions for pigs and dogs, the main test, and the thresholds for early divergence were specified in advance, after some related pig samples had been examined.
 - **Outputs** Read counts for each spacer and sample, the order of spacers on each read, and divergences from the shared order in each host species.
 
-### Allele counts indicate that *Treponema pedis* in the sampled pigs is not closely related to KS1, a cattle isolate with many of the same spacers.
+### Block `ev-genome`: Allele counts indicate that *Treponema pedis* in the sampled pigs is not closely related to KS1, a cattle isolate with many of the same spacers.
 
 To test whether the shared array with the pig-matching spacer had spread within one bacterial clone, reads from cattle, elk, and pigs were searched for KS1 sequences outside this array. In a Japanese cattle lesion and six elk samples, KS1-specific sequences did accompany the array, and a published tree without pig strains groups elk genomes with KS1 and one other cattle strain [10]. In pig mouths, by contrast, KS1 alleles were barely associated with the array. Clonal spread predicted that these alleles would be at least three times as frequent in sequencing runs with the array as in runs without it, but the difference was only 1.1-fold (Fig. 4). In a positive control, the same method did detect another clone, whose specific alleles reached frequencies of 0.46–0.59 in four runs without the array. The region that the pig bacteria shared with KS1 spanned only about 10 kb, comprising the array and about 200 nucleotides beyond its growing (leader) end. Such local sharing could reflect horizontal transfer of the array or prolonged recombination around it. In either case, spacer order would trace the history of the array, which need not be that of the bacterium.
 
@@ -70,12 +84,14 @@ To test whether the shared array with the pig-matching spacer had spread within 
 - **Method** A custom program counted reads with the KS1 allele at each of the 418 sites. The array was scored as present in runs with at least ten of its spacers, and as absent from runs with at most two. Recovery of 200 short KS1-specific sequences was scaled to that of conserved sequences in the same sample. The predictions for pigs and elk were specified in advance, whereas the analysis of the growing end was exploratory.
 - **Outputs** The KS1 allele fraction in each sample and group of pig runs, and the scaled recovery of KS1-specific sequences in each sample.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some mucosal bacteria acquire CRISPR spacers from the chromosomes of their animal hosts…*
 
 1. **Do these bacteria also take spacers from DNA viruses that infect the animal?** An animal’s viral infections might leave a heritable trace in its resident bacteria. Infected tissue may shed viral DNA along with its own, and saliva carries cell-free papillomavirus DNA [11] in some people with head and neck cancer. In cat mouths, *Bergeyella* could thus gain spacers from feline herpesvirus, creating the kind of match used to assign viruses to microbial hosts [12]. Such spacers might show that exposure alone can make an animal virus appear to infect bacteria.
 2. **Are spacers from animal DNA lost sooner than spacers that protect against phages?** Bacteria gradually lose immune memories, and it is unclear whether usefulness or chance mainly determines which remain. Old spacers can last thousands of generations [13] in acid mine drainage microbes and disproportionately target local prophages [14] in human gut microbes, suggesting that selection preserves these spacers. Like synonymous sites in genes, animal-derived spacers could offer a neutral baseline, since they presumably neither help nor harm. If antiviral spacers of similar age outlast them, the difference might show how long immunity stays useful.
+
+### Block `refs`
 
 1. Levy et al. 2015, Nature. “CRISPR adaptation biases explain preference for acquisition of foreign DNA.” Spacer acquisition depended on replication, with breaks at stalled forks promoting it; denser Chi sites on the chromosome and more forks on foreign DNA favored foreign acquisition. [Link](https://doi.org/10.1038/nature14302)
 2. Shmakov et al. 2017, bioRxiv. “The CRISPR spacer space is dominated by sequences from the species-specific mobilome.” A comprehensive spacer analysis found that the overwhelming majority of persisting CRISPR spacers derived from viruses and other mobile elements, suggesting selection against self-targeting. [Link](https://doi.org/10.1101/137356)
@@ -92,7 +108,7 @@ To test whether the shared array with the pig-matching spacer had spread within 
 13. Weinberger et al. 2012, PLoS Computational Biology. “Persisting Viral Sequences Shape Microbial CRISPR-based Immunity.” CRISPR arrays in an acid mine drainage community conserved ancestral spacers across thousands of generations, and simulations linked this conservation to an advantage against persistent viruses. [Link](https://doi.org/10.1371/journal.pcbi.1002475)
 14. López-Beltrán et al. 2024, The ISME Journal. “Dynamics of CRISPR-mediated virus–host interactions in the human gut microbiome.” In human gut metagenomes, older regions of CRISPR arrays were enriched in potentially functional spacers that targeted crAss-like phages and local prophages. [Link](https://doi.org/10.1093/ismejo/wrae134)
 
-### Pig oral metagenomes
+### Block `dat1`: Pig oral metagenomes
 
 58 runs of amplified saliva subsamples (43 from a pool of six Duroc boars, 15 from a pool of six Tibetan boars) searched for the elk *Treponema pedis* array
 
@@ -107,7 +123,7 @@ To test whether the shared array with the pig-matching spacer had spread within 
 - [SRR28738716](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28738716)
 - [SRR28738757](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28738757)
 
-### Cattle and elk arrays
+### Block `dat2`: Cattle and elk arrays
 
 Elk hoof sample, cattle strain KS1 short and long reads, Japanese and US cattle foot lesions, and strain T3552B
 
@@ -119,7 +135,7 @@ Elk hoof sample, cattle strain KS1 short and long reads, Japanese and US cattle 
 - [SRR13765540](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13765540)
 - [SRR24886678](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24886678)
 
-### Other pig studies
+### Block `dat3`: Other pig studies
 
 A Neijiang pig, minipigs, further pigs, US piglet tonsils, and a Hainan pig
 
@@ -131,7 +147,7 @@ A Neijiang pig, minipigs, further pigs, US piglet tonsils, and a Hainan pig
 - [PRJNA854341](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA854341)
 - [PRJNA1015378](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1015378)
 
-### Cat and dog metagenomes
+### Block `dat4`: Cat and dog metagenomes
 
 Pooled Chinese cat swabs and dog and cat samples carrying *Bergeyella* array spacers
 
@@ -143,7 +159,7 @@ Pooled Chinese cat swabs and dog and cat samples carrying *Bergeyella* array spa
 - [SRR40553890](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40553890)
 - [SRR33696115](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33696115)
 
-### Host reference genomes
+### Block `dat5`: Host reference genomes
 
 Pig, cattle, sheep, cat, dog, and elk assemblies used for exact spacer matching
 

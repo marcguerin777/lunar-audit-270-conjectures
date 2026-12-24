@@ -1,20 +1,35 @@
-# CC-170: A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins
+# Original Conjecture CC-170 — A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins
 
-- Official URL: https://conjectures.claude.com/genome-gazing/170
-- Catalog version: 3 (2026-12-17T16:20:40Z)
-- Official content_sha256: 3caf5ce0cc9c141b6f18b68bfadd18cd23b62f4d3d8cc7fa4b92b8a0552595e9
+- **Official URL**: https://conjectures.claude.com/c/170
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:40Z
+- **Content SHA-256**: `3caf5ce0cc9c141b6f18b68bfadd18cd23b62f4d3d8cc7fa4b92b8a0552595e9`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 65231 bytes | SHA-256 `2e15c0bc50b815d15a982d0fd41b542d51a54552caed94f166a24e8456829db2` | https://conjectures.claude.com/data/c/170/v3/files/2e15c0bc50b815d15a982d0fd41b542d51a54552caed94f166a24e8456829db2-65231/share.png
+- `figures/ev-neighbours-chart.svg` | HTTP 200 | 22725 bytes | SHA-256 `640f8a94500577f9b5ae416daa4848eff3ba786186ad67c35d34c53b6861ef27` | https://conjectures.claude.com/data/c/170/v3/files/640f8a94500577f9b5ae416daa4848eff3ba786186ad67c35d34c53b6861ef27-22725/figures/ev-neighbours-chart.svg
+- `figure.svg` | HTTP 200 | 202494 bytes | SHA-256 `9fca7a598e6e59723f9cda9853be76350f247ae0e75e921f6c231c461f520f34` | https://conjectures.claude.com/data/c/170/v3/files/9fca7a598e6e59723f9cda9853be76350f247ae0e75e921f6c231c461f520f34-202494/figure.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 354078 bytes | SHA-256 `a0156647c58e0f071736d1e8c0dfc64e1adf13d23832bb07959cfdb88d29b82b` | https://conjectures.claude.com/data/c/170/v3/files/a0156647c58e0f071736d1e8c0dfc64e1adf13d23832bb07959cfdb88d29b82b-354078/figures/ev-fold-structure.svg
+- `figures/ev-cooccurrence-chart.svg` | HTTP 200 | 22729 bytes | SHA-256 `bc26906a76667af77eedb9feaf84adcba1ec0cf16824dce2e60d7c2d4a290aad` | https://conjectures.claude.com/data/c/170/v3/files/bc26906a76667af77eedb9feaf84adcba1ec0cf16824dce2e60d7c2d4a290aad-22729/figures/ev-cooccurrence-chart.svg
+- `figures/ev-complementarity-chart.svg` | HTTP 200 | 17743 bytes | SHA-256 `dcbf99dfdc48724569e0b8367a22d5f946d1a14d54fed2d6c6d3353baa9f2648` | https://conjectures.claude.com/data/c/170/v3/files/dcbf99dfdc48724569e0b8367a22d5f946d1a14d54fed2d6c6d3353baa9f2648-17743/figures/ev-complementarity-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many bacteria mark sets of exported proteins with a shared C-terminal tag, usually a sorting signal. If the conjecture is correct, such a tag in some species would be one β-strand of a domain whose other strands lie in a separate protein. This partner would complete its fold by binding the tag, giving each tagged protein either a stable dock or a carrier during export. A naturally split domain could thus allow one protein to recognize dozens of others, and could yield a new protein tagging tool.
 
+### Block `sum`
+
 One protein can bind another by donating a β-strand, as shown or proposed for pili and other complexes [1][2][3][4][5][6], and some proteins accept strands from many donors [7][8]. Genome searches now identify a candidate acceptor protein, termed the socket, which occurs mostly in Xanthomonadales and Acidobacteriota and is predicted to contain a jelly roll without its first strand. The candidate donors are exported proteins, often dozens per genome, whose C-terminal tag (an IFxDGFE-like motif) resembles that strand. Tags and sockets tend to occur together, as 478 of 546 genomes with a socket had at least three tags, compared with only 250 of 198,668 genomes without a socket. Tags and sockets are also usually complementary, with longer tags where the socket lacks more of the domain, and structure models place tags in the missing strand’s position. The tags may thus supply this strand and complete the fold, allowing one socket to bind dozens of exported proteins (Fig. 1a).
+
+### Block `fig`
 
 ![A usual jelly roll with its own first strand is compared with a socket protein whose missing first strand may be supplied by the tag of any of dozens of exported proteins, above bars showing that tags tend to occur in genomes with a socket and that tags are usually longer where the socket lacks more of the domain, with one predicted structure superposed on a solved one.](figure.svg)
 
 C-terminal tags of exported bacterial proteins may complete the socket, a protein predicted from its observed gene to contain a jelly roll lacking its first β-strand. (a) Tags are IFxDGFE-like motifs, often on dozens of proteins, that resemble this strand and may replace it, letting one socket bind these proteins. The completed fold would comprise two proteins rather than the usual one. Broad arrows represent selected strands, solid outlines mark observed features, and dashes mark proposed folds and binding. One example of a predicted whole domain, not a socket (orange, AlphaFold DB A0A7C5G353), is superposed on a solved structure (gray, PDB 8Q2A chain A), with TM-score 0.65 normalized by the solved structure’s length. (b) At least three tags occur in 478 of 546 genomes with a socket, compared with 250 of 198,668 control genomes without one. (c) Long tags include a conserved tryptophan of the jelly roll, whereas short tags end before it. Genomes whose socket keeps this tryptophan (smaller gap) encode 12,769 short and 61 long tags, whereas genomes whose socket lacks it (larger gap) encode 34 short and 6,887 long tags. Tags of neither type are omitted. The patterns in (b) and (c) could both reflect shared descent.
 
-### Genome searches show that bacteria with many proteins ending in an IFxDGFE-like tag usually also encode a socket.
+### Block `ev-cooccurrence`: Genome searches show that bacteria with many proteins ending in an IFxDGFE-like tag usually also encode a socket.
 
 Of 199,214 bacterial and archaeal genomes surveyed, 546 (mostly Xanthomonadales and Acidobacteriota) encoded a socket, a protein predicted to contain a jelly roll without its first strand. Of these 546 genomes, 478 also encoded at least three proteins ending in a tag, an IFxDGFE-like motif that resembles the missing strand. Among the other 198,668 genomes, only 250 did so (Fig. 1b). A separate analysis of nine clades showed that the motif is indeed concentrated at C termini. In 508 socket-encoding genomes from these clades, 21,187 motifs ended within 19 residues of a stop codon, compared with 421 in the preceding window of equal length. The same genomes had a median of 36 tagged proteins, most of them with a predicted export signal (76%, compared with 35% of all proteins). Across the nine clades, with metagenomes excluded, all 40 tag-rich genomes (eight or more tags; all Xanthomonadales) encoded a socket, compared with only 5 of 710 tag-poor genomes (at most one tag; Fig. 2). The association also appeared in phylogenetic contrasts, which compare tag-rich genomes with their tag-poor relatives: the socket accompanied the tags in 17 of 20 contrasts, and the pattern was not reversed in any.
 
@@ -29,7 +44,7 @@ Bacteria with many tags (C-terminal IFxDGFE-like motifs) usually encode a socket
 - **Method** Sockets were detected with three hidden Markov models (HMMs) that start after the first strand. In the nine clades, candidates with the motif upstream were excluded as whole domains, and motifs were scored with a nine-position matrix trained only on whole domains. Contrasts were drawn on a species tree of 1,046 genomes (a sample of 170 for C25 proteases). The test was repeated with genomes outside this tree, and with genomes carrying 2–7 tags counted as tag-poor. The expected maxima for other protein families and a ten-genus minimum for the comparison within genera were specified in advance. Xanthomonadales denotes the GTDB order, which NCBI’s taxonomy divides in two.
 - **Outputs** The analysis gave motif counts for each 20-residue window and each genome, and socket presence by tag count and genus.
 
-### Sequence comparisons further show that a genome’s tags and its socket usually carry complementary parts of one jelly-roll domain.
+### Block `ev-complementarity`: Sequence comparisons further show that a genome’s tags and its socket usually carry complementary parts of one jelly-roll domain.
 
 Where the jelly-roll domain occurs whole, in a single chain, a tryptophan nearly always lies 4–11 residues after the IFxDGFE-like motif (445 of 450 domains examined). This conserved residue served as a landmark for the cut point that divides the domain between tag and socket: if the two parts are complementary, only one of them should carry the tryptophan (Fig. 3). Indeed, in genomes whose socket keeps the tryptophan, tags were usually short and ended before it (12,769 short tags compared with 61 long ones). In genomes whose socket lacks the tryptophan, tags were instead usually long enough to include it (6,887 long tags compared with 34 short ones; Figs. 1c, 3). The match between the parts extended to coevolutionary couplings, which indicate contacts between residues. In whole domains, 7 of the motif’s 25 strongest couplings were to the last strand, which sockets retain, compared with 1.4 expected by chance. Moreover, at the most strongly coupled positions, tags and sockets from the same genome had more compatible residues than did pairs shuffled within taxonomic families (z = 3.5). Both lines of evidence thus link a genome’s tags to its socket, and the matching cut points suggest that tag and socket interact.
 
@@ -44,7 +59,7 @@ A genome’s tags (C-terminal motifs of exported proteins) and socket (their can
 - **Method** Tags were classified as short, long, or other, and sockets were classified by the presence of a cysteine followed by a tryptophan ahead of the core. For the comparison by position, a tag’s end was its length from the motif’s first residue, and a socket’s start was found by aligning the chain after its predicted signal peptide to a socket HMM whose first column is position 11 of the whole domain. The 20 strongest couplings were scored in same-genome pairs and in pairs shuffled within taxonomic families or within genera.
 - **Outputs** The analysis gave tag counts by cut point and socket type, and a z-score for each shuffling scheme.
 
-### Structure models predict that the socket is a jelly roll missing its first strand, and that a tag can take this strand’s place.
+### Block `ev-models`: Structure models predict that the socket is a jelly roll missing its first strand, and that a tag can take this strand’s place.
 
 When AlphaFold models were compared with solved structures, whole domains best matched TtX122B [9], a jelly roll similar to Cip1 [10], and aligned with it from its first residue (Fig. 1a). Sockets matched structures of the same fold (E ≤ 4 × 10⁻⁵) but appeared to lack its beginning (Fig. 4), as three of four socket models aligned with TtX122B only from a point between its residues 39 and 50 (the fourth did not align). The unmatched segment includes the first strand, and a reanalysis of the TtX122B crystal structure showed that this strand carries the IFxDGFE-like motif and lies against the last strand. Because sockets retain the last strand, a tag could fill the gap beside it. Sockets were therefore co-folded with tags from the same genome using ESMFold2. Long tags, which include the conserved tryptophan, fit the gap with the correct register in 33 of 34 tag–socket pairs (three models each), and short tags did so in 14 of 17. Reversed or shuffled control tags also reached the gap, but never with confidence (none of 48 pairs). These predictions suggest that a socket can accommodate its tags, much as the jelly rolls of archaeal filaments accept a neighboring subunit’s strand [11][12].
 
@@ -59,7 +74,7 @@ A socket is predicted to form a jelly roll without the first strand of TtX122B. 
 - **Method** Models were compared with PDB structures in Foldseek, using 3Di structural-alphabet strings. Residues within 6 Å of the first strand of TtX122B were counted as its contacts. The ESMFold2 controls were tags from other genera, reversed or shuffled tags, and tags with single-residue changes. For the second predictor, OpenDDE, the controls were tags of the other candidate pairs (at most 10% expected to be placed) and untagged protein ends (at most 15%). In related whole domains, the motif and an exploratory looser motif were sought in the 30 residues before the socket-like region.
 - **Outputs** Each single-chain model gave a best fold match, an E-value, and a first aligned TtX122B residue. Each pair was modeled three times, and each class of peptide gave the fraction of pairs with the peptide confidently in place and, where it carries the motif, in register.
 
-### Domain searches also show that homologs of some tagged proteins carry the whole jelly roll, and that a minority of sockets end in potential anchors.
+### Block `ev-neighbours`: Domain searches also show that homologs of some tagged proteins carry the whole jelly roll, and that a minority of sockets end in potential anchors.
 
 To test whether the tag derives from a jelly roll, homologs of tagged proteins were searched for the whole domain in place of the tag. Homologs with the whole domain at the corresponding position existed for 771 of 3,744 tagged proteins, compared with 79 of 7,200 untagged exported proteins (Fig. 5a). The sockets, in turn, were searched for anchors that could allow them to function as docks for tagged proteins. Most sockets (325 of 536) lacked a known anchor, but 42 ended in S-layer homology (SLH) domains, which bind the cell wall (Fig. 5b). The other 169 ended in a dockerin, which attaches to the cohesin domains of scaffold proteins, so these sockets were expected to be accompanied by a cohesin. Indeed, a neighboring gene encoded a cohesin for 135 of the 169 dockerin sockets, compared with none of the SLH sockets and only 8 of the unanchored ones. Some sockets could thus be anchored to the cell wall or to a scaffold protein (Fig. 5b).
 
@@ -74,12 +89,14 @@ Homologs of some tagged proteins carry the whole jelly roll, whose first strand 
 - **Method** Domains were assigned with Pfam, and dockerins were also identified by their calcium-binding loop motif. Cohesins were sought in the two genes after each socket gene with Pfam and a custom HMM, and genomes were searched for exosortase H genes. The closest untagged homologs were required to have at least 40% identity. RNA read depth of the socket gene was compared with that of tagged genes, and tagged proteins were sought in the proteomic data.
 - **Outputs** The analysis gave the whole-domain homologs of each protein, the anchor class and neighboring cohesins of each socket, and the sorting enzymes of each genome.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If C-terminal tags on some exported bacterial proteins complete the fold of one socket protein…*
 
 1. **Did the socket let many proteins independently shrink a whole domain to a single strand?** Protein interaction networks might arise through loss of sequence, without new binding sites evolving. Homologs of some tagged proteins carry the whole jelly roll, and a stop codon after its first strand could leave a tag that borrows the rest from a socket. Some *Arabidopsis* RNA editing factors are likewise proposed to borrow a domain from one shared partner [15], and theory suggests such dependence is unlikely to reverse [16]. Finding repeated truncations, not copies of one tag, could reveal a socket-driven evolutionary ratchet.
 2. **Does a cohesin tether dozens of proteins to the cell indirectly, using dockerin-bearing sockets as adaptors?** Bacterial surface anchors may determine the location of far more proteins than they bind. About a third of sockets bear a dockerin, and the cohesin protein encoded beside most of these sockets might anchor them, thereby holding their tagged partners. In *Ruminococcus flavefaciens*, a cohesin protein with a sortase signal appears to help anchor the cellulosome [17], an enzyme complex to which a dockerin-bearing adaptor seems to attach further proteins [18]. An answer could reveal one control point for keeping or releasing dozens of exported proteins.
+
+### Block `refs`
 
 1. Sauer et al. 1999, Science. “Structural Basis of Chaperone Function and Pilus Biogenesis.” The 2.4 Å PapD-PapK structure showed the chaperone donating its G1 strand to complete the subunit’s immunoglobulin-like fold, suggesting subunits complete neighbors’ folds in pili. [Link](https://doi.org/10.1126/science.285.5430.1058)
 2. Denic et al. 2026, bioRxiv. “A short C-terminal plug motif in a conserved type 4 pilus component controls pilus-tip localisation and filament biogenesis.” In *Neisseria meningitidis*, crystallography showed PilC’s 12-residue C-terminal plug binding minor pilin PilK by β-strand augmentation, stabilizing PilK and enabling pilus-tip localization and biogenesis. [Link](https://doi.org/10.64898/2026.09.18.752573)
@@ -100,31 +117,31 @@ Homologs of some tagged proteins carry the whole jelly roll, whose first strand 
 17. Rincon et al. 2005, Journal of Bacteriology. “Unconventional Mode of Attachment of the Ruminococcus flavefaciens Cellulosome to the Cell Surface.” *Ruminococcus flavefaciens* ScaE carried a sortase anchoring signal and a cohesin that bound the dockerin of ScaB, and appeared to help anchor the cellulosome to the cell envelope. [Link](https://doi.org/10.1128/jb.187.22.7569-7578.2005)
 18. Rincón et al. 2004, Journal of Bacteriology. “ScaC, an Adaptor Protein Carrying a Novel Cohesin That Expands the Dockerin-Binding Repertoire of the Ruminococcus flavefaciens 17 Cellulosome.” Binding results suggested that *Ruminococcus flavefaciens* ScaC is an adaptor that attaches to the scaffold ScaA through its dockerin and expands the range of proteins bound. [Link](https://doi.org/10.1128/jb.186.9.2576-2585.2004)
 
-### GTDB genome set
+### Block `dat1`: GTDB genome set
 
 199,214 genomes, one per species, bacteria and archaea, searched for sockets, tags, and whole domains
 
-### Ahniella affigens chromosome
+### Block `dat2`: Ahniella affigens chromosome
 
 Closed *Ahniella affigens* chromosome with the socket operon and 87 tagged genes
 
 - [GCF_003015185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003015185.1/)
 - [NZ_CP027860.1](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP027860.1)
 
-### Multivoradales tag, socket
+### Block `dat3`: Multivoradales tag, socket
 
 Multivoradales contigs with a Trp-carrying tag and a Trp-less socket
 
 - [JALCBJ010000087.1](https://www.ncbi.nlm.nih.gov/nuccore/JALCBJ010000087.1)
 - [JALCBJ010000144.1](https://www.ncbi.nlm.nih.gov/nuccore/JALCBJ010000144.1)
 
-### Fen-336 whole domain
+### Block `dat4`: Fen-336 whole domain
 
 Fen-336 contig carrying a whole jelly-roll domain
 
 - [JBGPBV010000002.1](https://www.ncbi.nlm.nih.gov/nuccore/JBGPBV010000002.1)
 
-### AlphaFold structure models
+### Block `dat5`: AlphaFold structure models
 
 Predicted models of whole domains, sockets, and the cohesin-like partner
 
@@ -135,7 +152,7 @@ Predicted models of whole domains, sockets, and the cohesin-like partner
 - [A0A1G6YD17](https://www.uniprot.org/uniprotkb/A0A1G6YD17)
 - [A0A7W8FZL3](https://www.uniprot.org/uniprotkb/A0A7W8FZL3)
 
-### Reference crystal structures
+### Block `dat6`: Reference crystal structures
 
 Cip1, TtX122B, one socket model’s best match (6SXT), and a cohesin (2Y3N)
 

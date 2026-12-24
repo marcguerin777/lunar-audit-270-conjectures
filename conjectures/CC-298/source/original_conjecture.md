@@ -1,22 +1,36 @@
-# CC-298: Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene
+# Original Conjecture CC-298 — Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene
 
-- Official URL: https://conjectures.claude.com/genome-gazing/298
-- Catalog version: 3 (2026-12-17T16:22:00Z)
-- Official content_sha256: 0c2ee2bd837533ae3da9fc21717b43a2aa2df9131e52e639ada530564c500b79
+- **Official URL**: https://conjectures.claude.com/c/298
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:22:00Z
+- **Content SHA-256**: `0c2ee2bd837533ae3da9fc21717b43a2aa2df9131e52e639ada530564c500b79`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figures/ev-fold-chart.svg` | HTTP 200 | 50426 bytes | SHA-256 `092f5d255ca7179b66e845f199265d3fd6333877f403a8597e2f18741f846724` | https://conjectures.claude.com/data/c/298/v3/files/092f5d255ca7179b66e845f199265d3fd6333877f403a8597e2f18741f846724-50426/figures/ev-fold-chart.svg
+- `share.png` | HTTP 200 | 57266 bytes | SHA-256 `85c57a51daf04f9296c1e7e9d6b60d6e90252ec6115928a697135c659b0fda35` | https://conjectures.claude.com/data/c/298/v3/files/85c57a51daf04f9296c1e7e9d6b60d6e90252ec6115928a697135c659b0fda35-57266/share.png
+- `figure.svg` | HTTP 200 | 95094 bytes | SHA-256 `b596c26799976a037cff6f2fe8b7521d5543134d272b1d9d970c66bb9d44f353` | https://conjectures.claude.com/data/c/298/v3/files/b596c26799976a037cff6f2fe8b7521d5543134d272b1d9d970c66bb9d44f353-95094/figure.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested** *by* Indiana University Bloomington
 
+### Block `sig`
+
 Obelisks are apparently circular, viroid-like RNAs that replicate in bacteria by an unknown mechanism. Bacteria normally start RNA synthesis at DNA promoters, but obelisks have no known DNA form. If the conjecture is correct, many obelisks would instead carry a promoter made of RNA, a stem-loop within the gene for their protein Oblin-1. The same nucleotides would then both encode protein and set where copying starts. Through such a promoter, the enzyme that transcribes bacterial DNA could also replicate an RNA genome.
 
+### Block `sum`
+
 *Escherichia coli* RNA polymerase can use RNA templates [1][2] and, in vitro, accepts a viroid hairpin as a promoter [3], but where obelisk copying starts is unknown [4]. Data from one existing direct RNA sequencing run now show that long, linear minus (noncoding) strands of the *Streptococcus sanguinis* SK36 obelisk mostly begin and end at one site on the circular genome (Fig. 1a). Among near-full-length strands, 94% had exactly the same 3′ end. On the plus-strand template, this site lies beside a predicted stem-loop, which is formed by conserved Oblin-1 codons and recurs in most sampled obelisk families. Minus strands also began at the corresponding site in 15 of 17 obelisks from a termite gut library. In one mouse gut obelisk, this position resembled a transcription start site in RNA-seq enriched for 5′ triphosphates, which mark initiation. The stem-loop may thus set both ends of the minus strand and act as an RNA promoter for its synthesis.
+
+### Block `fig`
 
 ![RNA polymerase on a bacterial DNA promoter is drawn above a dashed polymerase on the dashed stem-loop of a circular obelisk RNA, whose minus strand runs once around from a G to the adjacent U, with bar charts showing that 94% of near-full-length minus strands end at that U and that the stem-loop is predicted in most sampled obelisk families.](figure.svg)
 
 Obelisks, viroid-like RNAs of bacteria, may use a conserved stem-loop as an RNA promoter. (a) Bacterial RNA polymerase normally initiates transcription at DNA promoters (top). In *Streptococcus sanguinis* (bottom), most long, linear minus (noncoding) strands begin and end beside a predicted stem-loop in the obelisk’s Oblin-1 gene. The rod-shaped circular genome (plus strand) is shown open, and dashes mark proposed features, including copying by host RNA polymerase. (b) In one nanopore run, 2,529 of 2,704 near-full-length minus strands (94%) end at one U beside the stem-loop, whereas 175 end elsewhere. (c) Across three folding methods, 105–141 of 187 obelisk families include a lineage with the predicted stem-loop at conserved Oblin-1 codons, compared with 27–38 at control codons, drawn at random from elsewhere in the gene. Lineages and families group obelisks at 65% and 33% Oblin-1 amino acid identity, respectively.
 
-### Direct RNA sequencing of *Streptococcus sanguinis* SK36 maps both ends of most long, linear minus strands to one site on the circular obelisk genome.
+### Block `ev-ends`: Direct RNA sequencing of *Streptococcus sanguinis* SK36 maps both ends of most long, linear minus strands to one site on the circular obelisk genome.
 
 To locate the ends of individual RNA molecules, reads from one existing nanopore run were aligned to the 1,137-nucleotide genome of the SK36 obelisk [5]. Among near-full-length minus strands, 94% (2,529 of 2,704) had the same 3′ end, the U of a UpG dinucleotide (Fig. 1b). Reads from a separate part of the run showed that this end is precise. Of the 1,350 reads that ended within six nucleotides of the U, 1,299 ended exactly on it, and none of the others extended beyond it. The 5′ end, by contrast, had to be inferred, because nanopore reads miss the first 10–20 nucleotides of any RNA. Of the minus-strand reads that approached the G of the same UpG, 95–97% stopped short of it by this distance, as expected if the strands begin there. Only 3% of long minus strands (125 of 3,669) exceeded one genome length. A typical full-length minus strand is therefore a monomer, one complete copy of the genome from the G to the preceding U.
 
@@ -27,7 +41,7 @@ To locate the ends of individual RNA molecules, reads from one existing nanopore
 - **Method** Reads were aligned to the obelisk with a custom program that uses exact 14-nucleotide matches. The first match defined the 5′ end of a read, and the last match defined the 3′ end if the added poly(A) tail followed it. The expected positions of both ends were preset from the sequence. Near-full-length reads had at least 850 nucleotides, whereas long reads had at least 800 matched nucleotides and a readable 5′ end. Long reads above 1.05 genome lengths were counted as exceeding the genome.
 - **Outputs** For each read, its strand, its first and last nucleotides, and its length relative to the genome.
 
-### Computational folding of obelisk genomes predicts that Oblin-1 codons form a stem-loop, which lies beside this site and recurs in most sampled families.
+### Block `ev-fold`: Computational folding of obelisk genomes predicts that Oblin-1 codons form a stem-loop, which lies beside this site and recurs in most sampled families.
 
 In *S. sanguinis* SK36, minus strands begin and end at a UpG near the codons for the Oblin-1 motif R-G-Y-x-D-x-G, a region whose nucleotide sequence is conserved among some marine obelisks [6]. When cataloged obelisks [5] were computationally folded, the motif’s codons paired across the rod-shaped plus strand to form a stem-loop comprising a loop, a bulge, and a helix of about 10 base pairs (Fig. 2a). Consistent with this predicted pairing, variable positions in the helix covaried with their partners. The stem-loop was widespread, occurring in 42–72% of lineages, depending on the folding method. These lineages spanned most sampled families (105–141 of 187), whereas control codons elsewhere in the gene formed the same structure in far fewer families (27–38; Figs. 1c, 2b). The UpG also occupied a consistent position. In SK36, the base that templates the G lies about 10 nucleotides from the bulge and 22 nucleotides from the base facing the motif’s first glycine codon. Across obelisks, 93% of lineages had a minus-strand UpG within a five-nucleotide window at the equivalent position, compared with 25% expected by chance. Both the stem-loop and its spacing from a UpG are therefore widely conserved among obelisks with the motif.
 
@@ -42,7 +56,7 @@ A predicted stem-loop and nearby UpG dinucleotide recur across obelisks. (a) In 
 - **Method** Obelisks were grouped into lineages and families by Oblin-1 amino acid identity. Each plus strand was folded as an unbranched rod by two versions of a custom program, and a third method counted possible base pairs without using energies. The stem-loop was scored as present when its loop, helix, and bulge were all found. For each method, control codons were drawn 2,000 times.
 - **Outputs** For each lineage and family, the presence of the loop, helix, bulge, and UpG, and for each base, the fraction of lineages in which it is paired.
 
-### RNA 5′-end sequencing pinpoints where the minus strand begins in *S. sanguinis* SK36 and shows that the stem-loop predicts this position in termite gut obelisks.
+### Block `ev-position`: RNA 5′-end sequencing pinpoints where the minus strand begins in *S. sanguinis* SK36 and shows that the stem-loop predicts this position in termite gut obelisks.
 
 Unlike nanopore reads, template-switching RNA-seq reads begin at the first nucleotide of an RNA. In a reanalysis of such reads from three SK36 library types [5], 17–28% of minus-strand 5′ ends fell on one nucleotide, the G beside the stem-loop. In RNase R-treated RNA, for example, 58,255 of 210,834 minus-strand reads began there, compared with at most 2,968 at any other position. If the stem-loop sets this end, it should mark the same end in other obelisks. The corresponding G was therefore predicted in 12 obelisks from a termite gut library, using the G’s distance from the stem-loop or, in one case, a sequence profile. In all 12, more minus strands began at the predicted G than at any nearby position. Three more obelisks had shown this end before the predictions were made, bringing the total to 15 of the library’s 17. Finally, nine termite gut libraries were surveyed for circular sequences with one dominant 5′ end. Among these sequences, nearly all obelisks (15 of 16) had a strand beginning at the G of a UpG, compared with one-fifth of other RNAs (49 of 244). The fixed 5′ end is thus not confined to SK36, and its position can be predicted from sequence.
 
@@ -53,7 +67,7 @@ Unlike nanopore reads, template-switching RNA-seq reads begin at the first nucle
 - **Method** The first nucleotide of each template-switching read was taken as the 5′ end of its RNA. A custom program aligned the reads by strand, and these ends were counted at each position. The predictions for the 12 termite gut obelisks were preset before their reads were counted. In the survey of circular sequences, each dominant 5′ end was scored for whether it was a G preceded by a U.
 - **Outputs** For each strand of each obelisk, the number of reads beginning at each position, compared with the predicted first nucleotide.
 
-### Triphosphate-enriched RNA-seq shows that, in one mouse gut obelisk, the predicted 5′ end resembles a transcription start site.
+### Block `ev-phosphate`: Triphosphate-enriched RNA-seq shows that, in one mouse gut obelisk, the predicted 5′ end resembles a transcription start site.
 
 Initiation at the G beside the stem-loop would leave a 5′ triphosphate on the minus strand, whereas cleavage would leave a monophosphate or a hydroxyl. To distinguish these origins, one obelisk was examined in a reanalysis of triphosphate-enriched (Cappable-seq) libraries from the guts of two mice [8]. About half of its minus-strand reads began at the predicted G (84 of 169 in one mouse and 14 of 30 in the other). By contrast, in monophosphate libraries of small RNA, only 5 minus-strand reads (under 1%) began at the G, even though 390 ended at the preceding U. At the G, the ratio of triphosphate-enriched to monophosphate reads was between 13 and 16. This ratio was far above that at cleaved ends of mouse RNAs (at most 0.05), although below that at known triphosphate ends (35–480). One bacterial 23S rRNA end, however, also gave a high ratio (120). The UpG sequence also fits a start site, because bacterial transcription tends to initiate at a purine that follows a pyrimidine [8]. The copying enzyme was not identified, however, and obelisk 3′ ends in one mouse gut run-on library did not match the sequence preference of bacterial RNA polymerase. Together, the 5′ ends are consistent with initiation on an RNA template and make the adjacent stem-loop a candidate promoter (Fig. 1a).
 
@@ -64,12 +78,14 @@ Initiation at the G beside the stem-loop would leave a 5′ triphosphate on the 
 - **Method** The G was predicted from a sequence profile and from its distance to the stem-loop. Reads were aligned with a custom program by exact 20-nucleotide matches (18 nucleotides in small-RNA libraries), and their first nucleotides were counted by position and strand. The position of the adapter defined each 3′ end, and the read layout was used to infer the type of small-RNA kit.
 - **Outputs** For each strand, mouse, and library type, the number of reads beginning or ending at each position, and the ratio of triphosphate-enriched to monophosphate reads at the G and at reference ends.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a stem-loop of Oblin-1 codons sets both ends of the obelisk minus strand…*
 
 1. **Do ribosomes translating Oblin-1 unfold the stem-loop and so control when an obelisk is copied?** An RNA that is both message and genome must keep translation and replication from colliding. In poliovirus, translating ribosomes inhibit minus-strand synthesis [10] in vitro, and a viral protein represses translation and promotes copying [11]. Obelisks may avoid collisions more simply, because every ribosome making Oblin-1 should unfold the stem-loop, their proposed promoter. Copying that waits for the stem-loop to refold could show that overlap with a gene is enough to turn a replication signal into a switch.
 2. **Do noncoding RNA circles use the same stem-loop to replicate as satellites of obelisks?** Bacteria may harbor replicating RNAs that are even simpler than obelisks and encode no protein. The noncoding potato spindle tuber viroid replicates using host proteins [12], and RNA structures within hepatitis E virus genes recruit a replication protein [13] that can be supplied separately. If the stem-loop is the main replication signal, noncoding circles retaining it might borrow an intact obelisk’s Oblin-1. Such satellites, recognizable by the fold and fixed ends, could show that viroid-like RNAs can arise by gene loss.
+
+### Block `refs`
 
 1. Chen et al. 2017, Molecular Cell. “6S RNA Mimics B-Form DNA to Regulate *Escherichia coli* RNA Polymerase.” A cryo-EM structure of *Escherichia coli* 6S RNA bound to σ70-holoenzyme showed the RNA mimicking B-form promoter DNA, with inhibition relieved by 6S RNA-templated RNA synthesis. [Link](https://doi.org/10.1016/j.molcel.2017.09.006)
 2. Galls et al. 2025, RNA. “A general RNA-templated RNA extension activity of *E. coli* RNA polymerase.” Using *E. coli* RNA polymerase, the study found general RNA-templated extension, where RNA 3′ ends folded back to self-prime and were extended within minutes. [Link](https://doi.org/10.1261/rna.080238.124)
@@ -85,42 +101,42 @@ Initiation at the G beside the stem-loop would leave a 5′ triphosphate on the 
 12. Mudiyanselage et al. 2018, Viruses. “Potato Spindle Tuber Viroid RNA-Templated Transcription: Factors and Regulation.” A review reported that potato spindle tuber viroid, a noncoding RNA circle, needed a splice variant of transcription factor IIIA to be replicated by plant RNA polymerase II. [Link](https://doi.org/10.3390/v10090503)
 13. Ju et al. 2020, PLoS Pathogens. “Identification of functional cis-acting RNA elements in the hepatitis E virus genome required for viral replication.” A screen that supplied hepatitis E virus ORF1 protein in trans identified two coding-region RNA structures that interacted with this protein and were required for genome replication. [Link](https://doi.org/10.1371/journal.ppat.1008488)
 
-### Obelisk catalog
+### Block `dat1`: Obelisk catalog
 
 Obelisk sequences and hammerhead ribozyme annotations from Zheludev et al., 2024
 
-### SK36 direct RNA sequencing
+### Block `dat2`: SK36 direct RNA sequencing
 
 One nanopore run of Streptococcus sanguinis SK36
 
 - [SRR30678949](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30678949)
 - [PRJNA1161710](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1161710)
 
-### SK36 RNA-seq
+### Block `dat3`: SK36 RNA-seq
 
 Ribosome-depleted, RNase R-treated and total RNA libraries
 
 - [PRJNA1129866](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1129866)
 
-### SK36 small RNA
+### Block `dat4`: SK36 small RNA
 
 One small-RNA library that captures 5′ monophosphate ends
 
 - [SRR1713039](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1713039)
 
-### Termite gut RNA-seq
+### Block `dat5`: Termite gut RNA-seq
 
 A template-switching library that contains 17 obelisks
 
 - [SRR11867987](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11867987)
 
-### Mouse gut Cappable-seq
+### Block `dat6`: Mouse gut Cappable-seq
 
 Triphosphate-enriched cecal RNA from two mice
 
 - [PRJEB9717](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB9717)
 
-### Mouse fecal small RNA
+### Block `dat7`: Mouse fecal small RNA
 
 Two libraries that capture 5′ monophosphate ends
 
@@ -128,13 +144,13 @@ Two libraries that capture 5′ monophosphate ends
 - [SRR10051070](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10051070)
 - [SRR10051071](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10051071)
 
-### Oral community culture
+### Block `dat8`: Oral community culture
 
 5′-end and Term-seq libraries of one microbial community
 
 - [ERP014057](https://www.ncbi.nlm.nih.gov/sra/?term=ERP014057)
 
-### Mouse gut run-on sequencing
+### Block `dat9`: Mouse gut run-on sequencing
 
 One ChRO-seq library of large intestine (Chou et al. 2022, eLife)
 

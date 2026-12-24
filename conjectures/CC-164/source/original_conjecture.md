@@ -1,20 +1,35 @@
-# CC-164: Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells
+# Original Conjecture CC-164 — Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/164
-- Catalog version: 1 (2026-12-17T16:20:36Z)
-- Official content_sha256: ad1a60c94e9ce9f0781320cf9f18f4a83745bf854ae3a097c3b2d1c81197ab5c
+- **Official URL**: https://conjectures.claude.com/c/164
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:36Z
+- **Content SHA-256**: `ad1a60c94e9ce9f0781320cf9f18f4a83745bf854ae3a097c3b2d1c81197ab5c`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 41092 bytes | SHA-256 `3f72f31d8e9dcdc6efe064e8e5a3d70e864a84fb3c5c05134d9068f674df8256` | https://conjectures.claude.com/data/c/164/v1/files/3f72f31d8e9dcdc6efe064e8e5a3d70e864a84fb3c5c05134d9068f674df8256-41092/share.png
+- `figures/ev-singles-chart.svg` | HTTP 200 | 28326 bytes | SHA-256 `8f292e7a9cd6c35ba95c7d06994500fe1dc2c60693d41b579a09622cf619a3c8` | https://conjectures.claude.com/data/c/164/v1/files/8f292e7a9cd6c35ba95c7d06994500fe1dc2c60693d41b579a09622cf619a3c8-28326/figures/ev-singles-chart.svg
+- `figures/ev-forms-chart.svg` | HTTP 200 | 40752 bytes | SHA-256 `9c8e8a0eeb41769a0e51dcf297d2bac06fa5e5d93a5c572efa176e59e520e8de` | https://conjectures.claude.com/data/c/164/v1/files/9c8e8a0eeb41769a0e51dcf297d2bac06fa5e5d93a5c572efa176e59e520e8de-40752/figures/ev-forms-chart.svg
+- `figures/ev-germ-chart.svg` | HTTP 200 | 32431 bytes | SHA-256 `c9b7d595f49e24421aaaf673ee34319222a6f7652b42b4bab562ed25acd262d1` | https://conjectures.claude.com/data/c/164/v1/files/c9b7d595f49e24421aaaf673ee34319222a6f7652b42b4bab562ed25acd262d1-32431/figures/ev-germ-chart.svg
+- `figure.svg` | HTTP 200 | 39688 bytes | SHA-256 `d465efbd248496b7c42d4ac8377c3bc3512fd3ead6fd0c7e02f64198284652b2` | https://conjectures.claude.com/data/c/164/v1/files/d465efbd248496b7c42d4ac8377c3bc3512fd3ead6fd0c7e02f64198284652b2-39688/figure.svg
+- `figures/ev-middles-chart.svg` | HTTP 200 | 45120 bytes | SHA-256 `e539c4d2dc2f07c09eb7767535748f018f98ede2cbf8c181359ed84e4891933f` | https://conjectures.claude.com/data/c/164/v1/files/e539c4d2dc2f07c09eb7767535748f018f98ede2cbf8c181359ed84e4891933f-45120/figures/ev-middles-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Most animals carry the same genome in nearly every cell. In a few animals, however, somatic cells eliminate DNA, mostly repeats, chromosome segments, or whole genes. Single-celled ciliates go further and are the only eukaryotes known to eliminate DNA from within genes throughout the genome. If the conjecture is correct, marine copepods called oncaeids would be among the first animals found to do likewise. The same genes would then be long in the germline but short in the rest of the body.
 
+### Block `sum`
+
 Some animals rearrange immune genes in somatic cells [1], chromosome breakage cuts some nematode genes [2], and the transposase-derived gene *Pgbd5* is reported to promote somatic DNA rearrangements in mouse brain [3]. Certain copepods eliminate somatic DNA [4][5], mainly repeats [6][7], but reports differ on whether they also lose coding sequence [8][9]. Long DNA reads from plankton now show that genes of an *Oncaea*-like copepod occur in two versions. The rare version carries transposon-like inserts, as germline genes do in *Paramecium* [10][11], whereas in the common version, each insert is missing and its flanks meet at a junction (Fig. 1a). If inherited, this junction should be identical in any two molecules of the same haplotype. However, within each of ten putatively single oncaeids of related species, junctions in introns differ in 19–51% of such pairs, compared with less than 6% in most controls (Fig. 1b). Moreover, many oncaeid germ-cell genes and some expressed exons are nearly absent from bulk DNA, which should be mostly somatic. Oncaeids may thus retain certain exons and transposon-filled parts of introns in the germline but excise them independently in different somatic cells (Fig. 1a).
+
+### Block `fig`
 
 ![Most animals keep the same gene in germline and somatic cells, whereas an oncaeid copepod may cut a transposon-like insert and an exon out of a long germline gene, leaving short genes with different junctions in different somatic cells, and bar charts show different junctions in 19–51% of oncaeid DNA pairs against 6% or less in most controls and 90 expressed exons at 4% of full copy number against 98% for controls.](figure.svg)
 
 Oncaeid copepods may excise exons and transposon-filled parts of introns (inserts) from somatic DNA. (a) Unlike most animals, an *Oncaea*-like copepod may convert long germline genes, rare in DNA reads, into common short somatic versions. Solid outlines mark observations, and dashed outlines mark proposals or expectations. (b) Junctions (ticks in a), where a missing segment’s flanks meet, should be identical in same-haplotype DNA pairs if inherited. However, intron junctions differ more often in 10 related oncaeids (putatively single animals, 19–51% of pairs) than in most controls (other animals, including nine noncopepods at 0–3% and other copepods at 1–6%), as expected if each cell makes its own cuts. The highest controls, including other crustaceans (14%) and an apparently pooled sample (21%), come from a replication test. (c) In one bulk, presumably somatic, oncaeid DNA sample, 90 exons chosen for scarcity elsewhere fall below the copy number expected (4% vs. about 50% of full) if one female carried them in all her cells (clear in 1 of 3 samples), unlike matched controls (retained sequences, 98%). Somatic cells may lack these exons. Long DNA reads from three other plankton samples also nearly lacked these exons (9 molecules, 8 at one repeat gene; at least 956 expected), but a check of the female’s DNA share and tests on further females missed their thresholds.
 
-### Long reads from pooled plankton reveal rare oncaeid gene copies with transposon-like inserts, alongside common insert-free copies that often vary in length.
+### Block `ev-forms`: Long reads from pooled plankton reveal rare oncaeid gene copies with transposon-like inserts, alongside common insert-free copies that often vary in length.
 
 Three PacBio HiFi runs contained about 1,700 DNA molecules in which genes of an *Oncaea*-like copepod carried inserts in their introns or coding sequence. These insert-bearing copies were a small minority, between 1 in 450 and about 1 in 5,000 gene copies, and the rest were insert-free and about 90% shorter. The inserts could themselves be new introns, which transposons can generate in copepods [12], but only 9 of 233 inserts with precise boundaries had the GT-AG ends typical of introns. If the inserts are cut out of DNA rather than spliced out of RNA, imprecise excisions should leave different amounts of sequence at the junction between the two flanks (Fig. 2a). Indeed, otherwise identical insert-free molecules often differed in length by at least 8 bases of nonrepetitive sequence (153 of 444 pairs; Fig. 2b). By contrast, such differences were rare in two sets of other animals (18 of 2,018 and 2 of 167 pairs). The insert-free copies thus vary as the products of separate excisions would.
 
@@ -29,7 +44,7 @@ Insert-free gene copies of an *Oncaea*-like copepod often vary in length. (a) Ra
 - **Method** Custom programs located inserts and junctions by aligning insert-bearing molecules to insert-free molecules and mRNAs. The count of gaps between substitution-free molecules was exploratory, and the copepod was itself selected by these gaps. The separate test compared junction lengths between near-identical molecules at 104 loci, and its post hoc filter required both molecules to span the site.
 - **Outputs** Copies of each gene with and without inserts, and the percentage of molecule pairs that differ in junction length in each class of locus.
 
-### The same long reads show an excess of single-base differences at junctions where hAT-type transposons are missing, as expected from repeated excision.
+### Block `ev-middles`: The same long reads show an excess of single-base differences at junctions where hAT-type transposons are missing, as expected from repeated excision.
 
 Some inserts of the *Oncaea*-like copepod are hAT-type transposons, flanked by two imperfect copies of an 8-bp target site. In molecules without the insert, a single copy of this site forms the junction. Near-identical molecules should share this junction if it is inherited, whereas junctions from independent hAT excisions can differ by one base, as in *Arabidopsis* [13] (Fig. 3a). Across 7,580 candidate junctions, mostly outside known genes, near-identical reads showed 45 differences at the two middle bases of the target site. Only 7.2 such differences were expected by chance, giving a 6.3-fold excess (95% interval 4.0–9.8; Fig. 3b). By contrast, differences at control sites stayed near chance (1.1-fold). The excess at junctions persisted when only pairs of reads without any other substitution were counted and when CpG transitions were excluded. If the differences were inherited, this excess should grow as the reads in a pair become more divergent, but it stayed roughly constant. The excess was concentrated in pairs that also differed at an imprecise junction (41 differences, compared with 5.7 expected) and nearly absent from pairs that shared all such junctions. Together, these patterns fit independent excisions of the same inserts.
 
@@ -44,7 +59,7 @@ Near-identical reads (at most one substitution per kb) from an *Oncaea*-like cop
 - **Method** Insert ends in short reads were used to locate junctions, without reference to the middle bases. A custom program counted two long reads as near-identical if they had at most one substitution per kb over at least 1.5 kb. The expected number of differences was twice the mean number at 12 flanking positions. Tests of the first of three junction sets, the other loci and the other samples were specified in advance, whereas pooling the sets and excluding CpG transitions were exploratory. The junction count was not independent of the reads in which the excess was found.
 - **Outputs** Observed and expected base differences by junction set, position around the junction, pair divergence, and control class.
 
-### Short reads from what appear to be single oncaeids show that junctions in introns differ even between DNA molecules of the same haplotype.
+### Block `ev-singles`: Short reads from what appear to be single oncaeids show that junctions in introns differ even between DNA molecules of the same haplotype.
 
 Within one animal, DNA molecules of the same haplotype should share every inherited junction but could differ at junctions made in separate cells (Fig. 4a). Pairs of same-haplotype molecules were therefore compared in ten oncaeids captured on seawater filters, with each oncaeid inferred to be a relative of the *Oncaea*-like copepod and the only animal of its species on its filter. Depending on the animal, 19–51% of pairs had different junctions in introns, seen as gaps in their alignment (Fig. 4b). Such gaps were much rarer in other copepods (1–6% of pairs) and in nine noncopepod animals (0–3%), and they were nearly absent between PCR duplicates (0.3%). This contrast recurred in a replication test, in which 12 of 30 pairs differed in a further oncaeid, compared with 38 of 4,118 in other copepods from the same cruises. The varied junctions could thus arise within individual oncaeids.
 
@@ -59,7 +74,7 @@ Intron junctions, where a missing insert’s flanks meet, often differ between s
 - **Method** A custom program tested for single animals by comparing the rate of third alleles in read trios with the sequencing error rate. Of 15 oncaeids, ten (from three species) had enough reads and were inferred to be single. Molecule pairs were phased by shared alleles, and their junctions counted as different when the sequences diverged and realigned three or more bases apart. The phasing rule of the main count was post hoc, whereas the replication test and the 17-sample test were specified in advance.
 - **Outputs** For each animal, the third-allele rate and the percentages of same-haplotype pairs and PCR duplicates with different junctions.
 
-### In bulk plankton DNA, many oncaeid germ-cell genes and some expressed exons are nearly absent, as expected if only the germline retains them.
+### Block `ev-germ`: In bulk plankton DNA, many oncaeid germ-cell genes and some expressed exons are nearly absent, as expected if only the germline retains them.
 
 Bulk DNA, which should be mostly somatic, was used to estimate the copy number of germ-cell genes from nine chosen families. Across five oncaeid species, these genes were nearly absent in 44 of 71 gene–species combinations, compared with 0 of 38 in two co-sampled copepod species (Fig. 5a). Individual exons were then examined in three samples that provided both RNA and DNA. In each, an inferred single female or her brood was estimated to supply about half of her species’ DNA. An exon present in all her cells should thus reach about 50% of full copy number even if only she carried it. However, some exons of the females’ putative oocyte mRNAs reached just 5% in the DNA of the three samples combined (Fig. 5b). A second count, of expressed exons chosen for their scarcity in other datasets, clearly agreed in only one of the samples, where 90 such exons reached 4% (about 4 of 91 expected reads; Fig. 1c). By contrast, matched control sequences reached 98% (74–134%), or 117% in a second draw. Where a scarce exon had an alternative, transcripts carrying one or the other shared most flanking alleles, suggesting that part of the gene is missing rather than a whole gene copy. Loss from somatic DNA could explain the scarce exons, whereas ordinary transposon excision or unstable introns could not.
 
@@ -74,12 +89,14 @@ Many oncaeid germ-cell genes and some expressed exons are nearly absent from bul
 - **Method** Copy number was measured against control genes with a custom program. Each female’s share of the DNA was estimated from alleles private to her oocyte transcripts, and flanking alleles were compared at 150 pairs of alternative exons. Insert-bearing reads were counted at about 1,300 exonic sites, and exon skipping was compared between transcripts with oocyte-type and somatic-type spliced leaders. The tests of exon skipping and of insert enrichment in further samples were specified in advance, whereas the selection of the three samples was partly exploratory. The mitochondrial check was exploratory, and the other exon selection, which gave agreement in one of the remaining two samples of the second count, was post hoc.
 - **Outputs** Relative copy number by gene class and species, and the percentage of insert-bearing reads by sample class.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If oncaeid copepods excise exons and transposon-filled parts of introns from their somatic genomes…*
 
 1. **Does excision switch on somatic genes that transposon-like inserts keep inactive in the germline?** DNA elimination in animals is often seen as a way to silence genes, but it could also activate them. The nematode *Ascaris suum* discards germline-expressed genes from its soma [17], whereas the bacterium *Bacillus subtilis* restores an interrupted gene by excising a prophage [18] during sporulation. Some oncaeid inserts likewise interrupt coding sequence, so the affected genes may work only after precise somatic excision. Finding conserved inserts in differentiation genes could show that transposons help stop germ cells from adopting somatic fates.
 2. **Does a domesticated hAT transposase excise inserts by cutting at transposon ends?** Parasitic DNA may have given an animal both the enzyme and the signals for reshaping genes throughout its genome. The ciliate *Paramecium* needs a domesticated transposase to eliminate DNA [19], and in the yeast *Kluyveromyces lactis*, a domesticated hAT transposase cuts at probable remnants of transposon ends [20]. Some oncaeid inserts are hAT-type transposons, so cuts at their ends by a similar enzyme could remove them. An answer might show whether copepods and ciliates recruited different transposase families for the same task.
+
+### Block `refs`
 
 1. Oren et al. 2019, Frontiers in Immunology. “Individual Sea Urchin Coelomocytes Undergo Somatic Immune Gene Diversification.” Single-cell genome amplification showed purple sea urchin coelomocytes carried somatically altered *SpTrf* immune gene repertoires via deletions, duplications and SNPs, unlike segmental vertebrate V(D)J recombination. [Link](https://doi.org/10.3389/fimmu.2019.01298)
 2. Wang et al. 2017, Genome Research. “Comparative genome analysis of programmed DNA elimination in nematodes.” Germline and somatic genomes of *Ascaris*, *Parascaris* and *Toxocara* showed that repeats and 5–10% of genes were eliminated, and suggested sequence-independent chromosome breakage followed by telomere healing. [Link](https://doi.org/10.1101/gr.225730.117)
@@ -102,7 +119,7 @@ Many oncaeid germ-cell genes and some expressed exons are nearly absent from bul
 19. Baudry et al. 2009, Genes & Development. “PiggyMac, a domesticated piggyBac transposase involved in programmed genome rearrangements in the ciliate Paramecium tetraurelia.” In *Paramecium tetraurelia*, the domesticated *piggyBac* transposase PiggyMac was required for programmed genome rearrangements, and silencing its gene abolished DNA cleavage. [Link](https://doi.org/10.1101/gad.547309)
 20. Rajaei et al. 2014, Proceedings of the National Academy of Sciences. “Domesticated transposase Kat1 and its fossil imprints induce sexual differentiation in yeast.” In *Kluyveromyces lactis*, the domesticated hAT transposase Kat1 induced mating-type switching by cutting at sites that were most likely remnants of a lost transposon’s terminal inverted repeats. [Link](https://doi.org/10.1073/pnas.1406027111)
 
-### Pacific plankton HiFi runs
+### Block `dat1`: Pacific plankton HiFi runs
 
 PacBio HiFi long reads of pooled Pacific plankton holding the *Oncaea*-like copepod
 
@@ -111,7 +128,7 @@ PacBio HiFi long reads of pooled Pacific plankton holding the *Oncaea*-like cope
 - [ERR16662439](https://www.ebi.ac.uk/ena/browser/view/ERR16662439)
 - [ERR16662440](https://www.ebi.ac.uk/ena/browser/view/ERR16662440)
 
-### Tara Oceans plankton nets
+### Block `dat2`: Tara Oceans plankton nets
 
 Short reads of plankton net tows examined for insert-bearing reads (the germ-cell gene count shown used other runs)
 
@@ -121,7 +138,7 @@ Short reads of plankton net tows examined for insert-bearing reads (the germ-cel
 - [ERR1700911](https://www.ebi.ac.uk/ena/browser/view/ERR1700911)
 - [ERR4691754](https://www.ebi.ac.uk/ena/browser/view/ERR4691754)
 
-### Seawater filter runs
+### Block `dat3`: Seawater filter runs
 
 Short reads of seawater filters, mostly of 100 mL, some inferred to hold single oncaeids
 
@@ -144,7 +161,7 @@ Short reads of seawater filters, mostly of 100 mL, some inferred to hold single 
 - [SRR5788374](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788374)
 - [PRJNA1196485](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1196485)
 
-### Plankton short-read runs
+### Block `dat4`: Plankton short-read runs
 
 37 of the 38 plankton short-read runs of other samples (32 BioSamples), used to test the join differences
 

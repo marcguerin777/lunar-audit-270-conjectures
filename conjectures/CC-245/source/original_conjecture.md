@@ -1,20 +1,35 @@
-# CC-245: Bacteria of many phyla may use an inherited phage terminase to transfer chromosomal fragments between cells
+# Original Conjecture CC-245 — Bacteria of many phyla may use an inherited phage terminase to transfer chromosomal fragments between cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/245
-- Catalog version: 3 (2026-12-17T16:21:25Z)
-- Official content_sha256: 8a5762e2574faaae419c371404d95049439c7267a321bc1056a236b3beb7d94b
+- **Official URL**: https://conjectures.claude.com/c/245
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:25Z
+- **Content SHA-256**: `8a5762e2574faaae419c371404d95049439c7267a321bc1056a236b3beb7d94b`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-tracts-chart.svg` | HTTP 200 | 20390 bytes | SHA-256 `00b83e23eae07aae60f232f3e794f6a62be4710403fbdafb82ffa51be9b9655b` | https://conjectures.claude.com/data/c/245/v3/files/00b83e23eae07aae60f232f3e794f6a62be4710403fbdafb82ffa51be9b9655b-20390/figures/ev-tracts-chart.svg
+- `figures/ev-particles-chart.svg` | HTTP 200 | 30132 bytes | SHA-256 `131ae766981582b9e04cf262d56798a2a75ca6b994af7ce638fe68b8481a30bc` | https://conjectures.claude.com/data/c/245/v3/files/131ae766981582b9e04cf262d56798a2a75ca6b994af7ce638fe68b8481a30bc-30132/figures/ev-particles-chart.svg
+- `figure.svg` | HTTP 200 | 55337 bytes | SHA-256 `2c0d3df1d09c2f8d04ce9f74a1cf0dd36bb41685603fbbff1d3588e7453f7e55` | https://conjectures.claude.com/data/c/245/v3/files/2c0d3df1d09c2f8d04ce9f74a1cf0dd36bb41685603fbbff1d3588e7453f7e55-55337/figure.svg
+- `share.png` | HTTP 200 | 64298 bytes | SHA-256 `8a8fa518405b6e79ffb45875a880511ebd59a8179d44279b93da22cdbd67a8c5` | https://conjectures.claude.com/data/c/245/v3/files/8a8fa518405b6e79ffb45875a880511ebd59a8179d44279b93da22cdbd67a8c5-64298/share.png
+- `figures/ev-loss-chart.svg` | HTTP 200 | 20089 bytes | SHA-256 `b6fab27bcab1731e3252f4237772322fa24635f0335c0ca7edcebeb6942d83c8` | https://conjectures.claude.com/data/c/245/v3/files/b6fab27bcab1731e3252f4237772322fa24635f0335c0ca7edcebeb6942d83c8-20089/figures/ev-loss-chart.svg
+- `figures/ev-census-chart.svg` | HTTP 200 | 33170 bytes | SHA-256 `ff32dc6aa7f055081d91952dca9d8cc2e9bcf41a1a534f9723c68884af28aac4` | https://conjectures.claude.com/data/c/245/v3/files/ff32dc6aa7f055081d91952dca9d8cc2e9bcf41a1a534f9723c68884af28aac4-33170/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Phages pack DNA into their capsids with a motor protein, the large terminase. Some bacteria have domesticated this machinery to make gene transfer agents, particles that carry fixed-length chromosomal fragments between cells. If the conjecture is correct, many more bacteria, from diverse phyla, would use a vertically inherited terminase in the same way, and in some, mostly gut bacteria, particle capacity would help set the length of DNA that strains exchange. Domesticated viruses could thus provide a widespread route of gene flow among bacteria.
 
+### Block `sum`
+
 Gene transfer agents have arisen at least three times [1], and outside Alphaproteobacteria they have been found experimentally in *Brachyspira*, *Desulfovibrio*, and the archaeon *Methanococcus voltae* [2]. They appear to be common in Alphaproteobacteria [3] and the gut [4], but their contribution to natural recombination is unresolved [5][6]. A genome census now shows that about one bacterial species in seven inherits a phage large terminase (TerL) like an ordinary host gene (Fig. 1a). In one town’s sewage viromes, 69 of 87 analyzable genera that carry this TerL (broadly defined) yielded chromosomal fragments of one genus-specific length, compared with 21 of 139 other genera. In strain genomes, the segments acquired by recombination become abruptly rarer above roughly this length in one-third to one-half of the genera tested, mostly in gut Clostridia (Fig. 1c). Moreover, genera that have lost several genes for receiving DNA rarely retain TerL. The inherited TerL may therefore package fixed-length chromosomal fragments into particles that, like gene transfer agents, carry genes between cells (Fig. 1a).
+
+### Block `fig`
 
 ![A typical phage's terminase packs phage DNA for infection, while a terminase inherited by about one in seven bacterial species may pack fixed-length chromosomal fragments into particles that reach another cell, above bars showing one fragment length in 69 of 87 carrier genera against 21 of 139 others, and an abrupt drop in longer acquired segments in 21 of 42 genera against 1 of 91 controls.](figure.svg)
 
 Inherited phage large terminases (TerL) may package chromosomal DNA for gene transfer. (a) A typical phage TerL packages phage DNA into capsids (top). In 28,710 bacterial species, TerL is inherited like a host gene and may package chromosomal fragments into particles (light orange) that reach other cells (bottom). Dashes mark proposed elements, and drawn DNA lengths are illustrative. (b) In one town’s sewage viromes, 69 of 87 genera carrying an inherited TerL (broadly defined) yielded chromosomal fragments of one genus-specific length, compared with 21 of 139 other genera. (c) Fragment transfer should produce an abrupt drop in the frequency of segments acquired by recombination above the fragment length (right). Strain genomes showed a drop near this length in 21 of 42 genera with fixed-length DNA, mostly in gut Clostridia. A drop at any scanned length occurred in 1 of 91 control genera, which lack an inherited TerL and were sampled less deeply.
 
-### Bacterial genomes from at least 41 phyla encode a phage large terminase (TerL) that is inherited like an ordinary host gene.
+### Block `ev-census`: Bacterial genomes from at least 41 phyla encode a phage large terminase (TerL) that is inherited like an ordinary host gene.
 
 A genome census identified 28,710 species as carriers of an inherited TerL, about one in seven of the 189,801 bacterial species in the Genome Taxonomy Database (Fig. 2b). TerL was counted as inherited in a lineage if it followed the host phylogeny and usually occurred as a single intact copy, away from the integration and replication genes that mark a prophage (Fig. 2a). These criteria excluded all P2, lambda, Mu, and P22 prophage groups of Enterobacteriaceae but recovered 10 of 14 known or candidate gene transfer agents (GTAs), without using similarity to these positive controls (Fig. 2b). The criteria also accepted two known false positives, a *Borrelia* plasmid prophage and the archaeal phage phiCh1. In Alphaproteobacteria, carriers made up 59% of the species surveyed, close to the 57.5% of genomes reported to contain *Rhodobacter*-type GTA clusters [3], although a second census gave 50%. Outside this class, carriers still made up about one species in nine, including 5,799 species of Clostridia, but were nearly absent from several other large groups. The inherited TerL genes are under purifying selection (median dN/dS 0.11) and seldom occur alone, as 406 of 433 bacterial families with carriers also inherit a capsid or portal gene. Vertical inheritance of phage particle genes thus extends far beyond Alphaproteobacteria.
 
@@ -29,7 +44,7 @@ About one bacterial species in seven inherits a phage large terminase (TerL). (a
 - **Method** Proteomes were searched with pyhmmer, using Pfam profiles and custom jackhmmer profiles. A TerL group was counted as inherited if it occurred in at least half of a genus, family, or order, and was single-copy in 80% of carriers and intact in 85%. At most 25% of its loci could lie within 20–35 genes of an integrase, Mu transposase, or phage replication gene. The group also had to agree with the host tree in 70% of resolved quartets, wherever at least ten were resolved, and 70% of its copies had to be closer to another carrier than to any virus. A full set of particle genes comprised portal, capsid, neck, and tail genes within 25 genes of TerL. The second census covered a stratified draw of 16,011 species.
 - **Outputs** Carrier status was recorded per species, family, and phylum. Carriers were 16.5% of the 174,399 bacterial species surveyed and 15.1% of all those in GTDB (12.8% in the second census). False-positive rates, estimated from prophage-like groups that met all other criteria, were 6.5% at family rank and 8.1% at genus rank.
 
-### Long reads from sewage viromes show that most analyzable genera with an inherited TerL release chromosomal fragments of one genus-specific length.
+### Block `ev-particles`: Long reads from sewage viromes show that most analyzable genera with an inherited TerL release chromosomal fragments of one genus-specific length.
 
 In a reanalysis of DNase-treated sewage viromes from one town, the lengths of bacterial DNA fragments formed a single peak in 69 of 87 genera that carry an inherited TerL, compared with 21 of 139 other genera (Figs. 1b, 3). The fragments came from across the chromosome, and their peak length, termed the packaged length, ranged from 3.7 to 17 kb among genera. Similar fragments have been reported in stool [4], and a reanalysis of other stool viromes [8] largely reproduced the packaged lengths of 30 genera, nearly all of them gut Clostridia. Three of these lengths were already published [4], and a supplementary table of that study lists such fragments for at least two more of the 30 genera. The strongest stool peak lay within 20% of the packaged length in 24 of these genera, compared with 8.7 expected by chance, and longer fragments were usually depleted. Some packaged lengths also recurred in raw sewage from Quebec City that was sequenced with cells present and without nuclease treatment. Sharp peaks appeared there in only 20 genera, fewer than one-third of those examined. However, all 20 peaks lay within 8% of the packaged length, compared with 3.6 such matches expected by chance. Many carrier genera thus release DNA of uniform length, as they should if their TerL fills capsids.
 
@@ -44,7 +59,7 @@ Most analyzable bacterial genera (at least three reads) with an inherited phage 
 - **Method** A custom program assigned sewage virome reads to genera by eight-residue peptide matches. A peak required half of a genus’s reads (at least three in all) to lie within a 1.3-fold window under 20 kb, with at most one-tenth much longer. The peak rested on two or three reads in 18 of the 69 carrier genera with a peak and in 13 of the 21 others. With five or more reads, peaks occurred in 47 of 58 carrier genera, against 8 of 90 others. Of the 87 carrier genera, 69 were Clostridia or Alphaproteobacteria; in other classes, peaks occurred in 11 of 18 carrier genera, against 17 of 130 others. Peaks were counted, and the spread of fragments across the chromosome was judged from the overlap between reads. The broad definition of carriers adds four genera that the census excludes, including *Faecalibacterium*, to 83 that it accepts (66 with a peak). Stool and Quebec City reads were assigned by nucleotide matches and compared with the length distribution of their sequencing run (for Quebec City, that of the run’s assigned reads of at least 1.5 kb). Packaged lengths tested in stool were predicted from virome reads or, for some genera, from recombined tracts. The phage search compared phage and host read counts in 91 genus–sample pairs from stool. A sewage test on 2,385 reads and the test for depletion of longer fragments were specified in advance, whereas the strongest-peak measure, the use of the Quebec City data, and one rule of the phage search were exploratory.
 - **Outputs** The analysis gave read-length histograms per genus and run, and packaged lengths for 88 genera from 28 orders and 11 phyla (69 from peaks, 16 from pairs of reads, and 3 from stool).
 
-### Strain genomes suggest that the fragments reach other cells, because recombined tracts become abruptly rarer near the packaged length in 21 of 42 genera, mostly in gut Clostridia.
+### Block `ev-tracts`: Strain genomes suggest that the fragments reach other cells, because recombined tracts become abruptly rarer near the packaged length in 21 of 42 genera, mostly in gut Clostridia.
 
 Genomes of closely related strains, mostly assembled from metagenomes, were compared to find recombined tracts, the segments that a strain has acquired from others. A particle cannot deliver more DNA than it holds [9], so transfer of fixed-length fragments should leave an excess of tracts just below the packaged length measured in viromes. This excess appeared in 17 of the 24 genera tested (pooled *P* < 0.00005, against shuffled packaged lengths). A larger set of genera was then scanned for a step, a length above which tracts become abruptly rarer (Fig. 4a). Steps occurred in 21 of 42 genera with a known packaged length, but in only 1 of 91 noncarrier control genera (Fig. 4b). Controls were sampled less deeply, however (a median of 398 tracts per genus, compared with 749), and steps were found mostly in genera with many tracts. Among genera with at least 700 tracts, 17 of 22 had a step, compared with 1 of 22 controls, and among those with fewer, 4 of 20 did, compared with 0 of 69 controls. Although the scan was blind to the packaged length, all 21 steps fell within 20% of it, compared with 7.6 such matches expected by chance (Fig. 4b). At a stricter threshold, set at the 95th percentile of its controls, a second scanning program found steps in 16 of 45 genera (compared with 6 of 110 controls), and again all 16 steps lay near the packaged length. In these genera, viromes and genomes thus point to the same length, which suggests that the packaged fragments contribute to recombination. The question of whether the *Faecalibacterium* gene transfer agent contributes to that genus’s high genome plasticity had been raised and left open [4].
 
@@ -59,7 +74,7 @@ Strain genomes suggest that packaged DNA fragments reach other cells. (a) Recomb
 - **Method** A custom program defined a tract as a stretch with at least eight sequence differences between two strains, bounded by conserved flanks. The excess was measured, as specified in advance, by comparing tract counts at 0.75–1.03 and 1.1–1.5 times the packaged length. The blind scan used one random subsample of tracts (25 others gave 20–25 steps, 95% of them near the packaged length, and 0–4 steps in controls) and counted a drop between 3.2 and 16 kb as a step at z above 3. The second scanning program required z above 5.4, and the other programs for detecting tracts were applied unblinded. Census carriers were pooled with other species that retain a terminase, an exploratory choice.
 - **Outputs** The analysis gave the lengths of 462,736 recombined tracts, with a step length and z score per genus. The 21 genera with a matching step span six orders and three phyla and contain 970 (3.4%) of the 28,710 carrier species.
 
-### Gene content comparisons show that genera rarely retain TerL after losing several competence genes, suggesting a link between TerL and the ability to receive DNA.
+### Block `ev-loss`: Gene content comparisons show that genera rarely retain TerL after losing several competence genes, suggesting a link between TerL and the ability to receive DNA.
 
 Within lineages that inherit TerL, 2,308 Pfam protein families were ranked by how often genera had lost them together with TerL. The top six, ahead even of the particle genes, were domains of four competence proteins, which import and recombine DNA. One is the uptake channel ComEC, and the others (ComM, YraN, and DprA) act after DNA entry. Two proteins that act earlier, by bringing free DNA to the channel, ranked only 379th (the pilus ATPase) and 804th (the receptor ComEA). This pattern fits DNA that arrives in a particle and then enters through ComEC, a route shown for the *Rhodobacter* and *Bartonella* gene transfer agents [5][10] but untested in most carriers. Recipients of both agents also use DprA [5][11], and those of the *Bartonella* agent also use ComM [5]. Across 293 alphaproteobacterial genomes, *comEC*, *comF*, and *dprA* were already found to covary in evolutionary rate with the genes of the *Rhodobacter* agent [12]. Retention of TerL was then measured in 186 genera, from 12 phyla, in which at least one species had lost three or more of the four top-ranked competence genes (a single species in 111 genera), counting only those species. Only 14 (8%) retained TerL, compared with a mean of 78% among other species of the same families, and retention remained rare when Alphaproteobacteria were excluded. A shared regulon or lifestyle could cause such joint loss, but TerL persisted in 77% of 545 control genera that had lost the flagellum instead (Fig. 5). Such a link with competence is expected if TerL serves gene transfer, because a lineage that cannot receive DNA would not need to package it.
 
@@ -74,12 +89,14 @@ Bacterial genera rarely retain the inherited phage large terminase (TerL) after 
 - **Method** Pfam families were ranked, without selecting candidates, by how often the genera that lost each family also lost TerL. Retention of TerL after loss of competence genes, the flagellum or sporulation was then compared with the share of carriers among other species of the same family. TerL was also compared with other phage terminases and the contractile sheath in 111 genera with larger genomes (at least 2.5 Mb). Highly contiguous genomes had at most five contigs. The cutoff of three lost genes out of four was chosen post hoc, whereas the test specified in advance used the loss of *comEC* and one other gene.
 - **Outputs** The analysis gave a joint-loss rank for each Pfam family and the fraction of genera that retained TerL after each kind of gene loss.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If many bacteria use an inherited phage terminase to package chromosomal DNA for gene transfer…*
 
 1. **Do gene transfer particles erase prophages that are too long to fit inside them?** Gene transfer may matter as much for removing DNA as for adding it. Particles holding 3.7–17 kb would rarely fit a whole prophage, yet might erase one by delivering an uninfected donor’s empty insertion site. Natural transformation in *Streptococcus pneumoniae* can remove 10-kb insertions using 2-kb fragments [13] and delete prophages [14], and *Rhodobacter capsulatus* imports particle DNA through transformation-related machinery [10]. An answer could show whether domesticated phages evict parasitic ones, with capsid size shaping which insertions persist.
 2. **Do bacteria with an inherited terminase lose immune receptors that could detect it?** A bacterium that builds virus-like particles must keep its defenses from killing it before the particles are assembled. One known defense senses an RNA from the terminase genes of staphylococcal phages [15], and bacterial Avs immune receptors recognize viral proteins by conserved folds and active sites [16]. A working terminase must retain its viral fold, so a receptor that detected it could halt particle production and be selected against. Recurrent receptor loss might reveal that bacteria trade some phage resistance for gene exchange.
+
+### Block `refs`
 
 1. Kogay et al. 2022, Virus Evolution. “Formal recognition and classification of gene transfer agents as viriforms.” Phylogenies of terminase and capsid proteins placed functional gene transfer agents in at least three clades arising from independent exaptations of distinct caudoviricete ancestors, proposing three viriform families. [Link](https://doi.org/10.1093/ve/veac100)
 2. Fogg 2024, Molecular Microbiology. “Gene transfer agents: The ambiguous role of selfless viruses in genetic exchange and bacterial evolution.” This review noted that gene transfer agents distinct from those of Alphaproteobacteria had been found experimentally in *Brachyspira*, *Desulfovibrio* and the archaeon *Methanococcus voltae*, though each had been characterized only briefly. [Link](https://doi.org/10.1111/mmi.15251)
@@ -98,11 +115,11 @@ Bacterial genera rarely retain the inherited phage large terminase (TerL) after 
 15. Banh et al. 2023, Nature. “Bacterial cGAS senses a viral RNA to initiate immunity.” Staphylococcal phages produced a structured RNA from their terminase subunit genes that bound a bacterial cyclase and activated the CBASS antiphage defense. [Link](https://doi.org/10.1038/s41586-023-06743-9)
 16. Gao et al. 2022, Science. “Prokaryotic innate immunity through pattern recognition of conserved viral proteins.” Bacterial and archaeal Avs receptors recognized conserved folds, active-site residues, and ligands of hallmark viral proteins, allowing one receptor to detect a wide variety of viruses. [Link](https://doi.org/10.1126/science.abm4096)
 
-### GTDB release r232
+### Block `dat1`: GTDB release r232
 
 Bacterial and archaeal genomes and proteomes for the TerL census and recombined-tract scan
 
-### Sewage long-read viromes
+### Block `dat2`: Sewage long-read viromes
 
 Six DNase-treated sewage virome long-read runs from one town
 
@@ -114,24 +131,24 @@ Six DNase-treated sewage virome long-read runs from one town
 - [SRR20000438](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20000438)
 - [SRR20000439](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20000439)
 
-### Stool virus-like particles
+### Block `dat3`: Stool virus-like particles
 
 97 PacBio long-read runs of stool virus-like particles from healthy volunteers
 
 - [PRJNA835720](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835720)
 
-### IMG/VR v4.1
+### Block `dat4`: IMG/VR v4.1
 
 Closed virus genomes whose terminases served as wild relatives in the census
 
-### Pfam-A 39.0
+### Block `dat5`: Pfam-A 39.0
 
 Protein family profiles for terminase annotation
 
-### Sandpiper 2.0 profiles
+### Block `dat6`: Sandpiper 2.0 profiles
 
 Community profiles used to measure enrichment of carrier DNA in viromes
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

@@ -1,20 +1,35 @@
-# CC-054: Naidid worms may precisely excise DNA between direct repeats in nerve cells
+# Original Conjecture CC-054 — Naidid worms may precisely excise DNA between direct repeats in nerve cells
 
-- Official URL: https://conjectures.claude.com/genome-gazing/54
-- Catalog version: 3 (2026-12-17T16:19:22Z)
-- Official content_sha256: 3c077d21572d2202d7e1900cd0011df07ab9699e70c2bf62d59ea39ab83c7a67
+- **Official URL**: https://conjectures.claude.com/c/54
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:22Z
+- **Content SHA-256**: `3c077d21572d2202d7e1900cd0011df07ab9699e70c2bf62d59ea39ab83c7a67`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-cells-chart.svg` | HTTP 200 | 52118 bytes | SHA-256 `09e200d1aff51b948584a69960030a131c42cc41363c0e547087571b498d9b0c` | https://conjectures.claude.com/data/c/54/v3/files/09e200d1aff51b948584a69960030a131c42cc41363c0e547087571b498d9b0c-52118/figures/ev-cells-chart.svg
+- `share.png` | HTTP 200 | 34101 bytes | SHA-256 `2d2e0403fcdac922f017277e506378dd330077e80fa9174820b860cf9ac0109a` | https://conjectures.claude.com/data/c/54/v3/files/2d2e0403fcdac922f017277e506378dd330077e80fa9174820b860cf9ac0109a-34101/share.png
+- `figures/ev-germline-chart.svg` | HTTP 200 | 37477 bytes | SHA-256 `4f65af06c0ee6d3f8d9bbf90c70e10dc1c8a2c9dd7c2d14be3d04b0e57ecbab2` | https://conjectures.claude.com/data/c/54/v3/files/4f65af06c0ee6d3f8d9bbf90c70e10dc1c8a2c9dd7c2d14be3d04b0e57ecbab2-37477/figures/ev-germline-chart.svg
+- `figures/ev-dna-chart.svg` | HTTP 200 | 56184 bytes | SHA-256 `56c06e2223429663d523306f1c360e518b2a824021efbe9454aa6a0c27e2a078` | https://conjectures.claude.com/data/c/54/v3/files/56c06e2223429663d523306f1c360e518b2a824021efbe9454aa6a0c27e2a078-56184/figures/ev-dna-chart.svg
+- `figure.svg` | HTTP 200 | 54658 bytes | SHA-256 `5c81a2aaef015f9585f5b487416b07982f5ecc53a9d10aeff1622e39d1bcae06` | https://conjectures.claude.com/data/c/54/v3/files/5c81a2aaef015f9585f5b487416b07982f5ecc53a9d10aeff1622e39d1bcae06-54658/figure.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 41467 bytes | SHA-256 `ae999b6acb9ca91b7ce64dc34700b6569796b5c305202fa2f491b26ac5d2898c` | https://conjectures.claude.com/data/c/54/v3/files/ae999b6acb9ca91b7ce64dc34700b6569796b5c305202fa2f491b26ac5d2898c-41467/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The cells of an animal usually differ in gene expression rather than in gene sequence. Lymphocytes, which assemble genes by programmed DNA rearrangement, are an exception, and the same has long been proposed for neurons. If the conjecture is correct, naidid worms, a group of small annelids, would provide a further exception: some of their somatic cells, perhaps nerve cells, would alter many genes by excising short DNA segments. Gene rearrangement could thus set cell types apart even outside the immune system.
 
+### Block `sum`
+
 Somatic cells are known to lose DNA in some copepods [1] and in *Drosophila* salivary glands [2]. In the mouse nervous system, evidence for recurrent rearrangements is mixed [3][4], but rare deletions do occur between short direct repeats [5]. DNA reads from whole or pooled worms now show that such deletions recur at specific sites in three naidid lineages, with 1,484 sites in one species alone. The deletions can lie on both haplotypes, as expected if they arise anew in each worm. They affect only a minority of genome copies, yet at many loci in *Olavius algarvensis* they appear in most transcripts. In single-cell RNA-seq of another naidid, *Pristina*, transcripts from 14 of 16 loci carry the deletion more often in nerve cells (neurons and ciliated sensory cells) than in other cells. Some somatic cells, perhaps nerve cells, may thus create the deletions by precisely excising the DNA between the repeats (Fig. 1a).
+
+### Block `fig`
 
 ![Most cells of a naidid worm keep a DNA segment between two direct repeats while some, perhaps nerve cells, may excise it and leave one repeat, above bars that show deletions in a minority of genome copies in three naidid lineages but none found in a control annelid, and deletions in most nerve-cell and muscle transcripts of the affected Pristina loci but few or none elsewhere.](figure.svg)
 
 Naidid worms may precisely excise DNA between direct repeats in some somatic cells, perhaps nerve cells (neurons and ciliated sensory cells). (a) Each deletion removes one repeat and the intervening segment. Solid outlines mark observations, and dashed outlines mark proposals. Only RNA was traced to cell types: it is intact in most cell types, with deletions mainly in nerve cells. (b) In DNA from whole or pooled worms, deletions affect 4–27% of genome copies across gutless worm species (for *O. geniculatus* and *Inanidrilus*, at loci found in other worms), 7–9% across three *Tubifex* library types, and a median of 8.5% at 39 *Pristina* loci. None were found in the non-naidid control, the annelid *Enchytraeus*. (c) In *Pristina* single-cell RNA-seq pooled over 29 loci, deletions appear in 95 of 126 nerve-cell transcripts and 8 of 12 muscle transcripts, but in few or no transcripts from the remaining cell types (other cells, the control).
 
-### DNA reads from three naidid lineages reveal recurrent deletions between direct repeats in a minority of genome copies.
+### Block `ev-dna`: DNA reads from three naidid lineages reveal recurrent deletions between direct repeats in a minority of genome copies.
 
 At certain loci in *Tubifex*, *Pristina*, and gutless marine worms (*Olavius* and *Inanidrilus*), some DNA reads lacked one of two direct repeats and the segment between them (Fig. 2). In *O. geniculatus*, 1,484 such deletions recurred in different worms. Deletions affected 4–27% of genome copies in gutless worms (depending on the species), 7–9% in *Tubifex*, and a median of 8.5% at the 39 loci found in *Pristina* (Figs. 1b, 2). Among gutless worms, the frequency was 4–8% in *O. algarvensis*. At loci found in other worms, it was 11–20% in *O. geniculatus* and 19–27% in two *Inanidrilus* species other than *I. leukodermatus*, compared with 30–35% in the worm in which a locus was found. Template switching remains a possible artifact in amplified libraries, but deletions appeared even in PCR-free *Tubifex* reads and were not found in the non-naidid annelid *Enchytraeus*. Two other explanations, contamination and inheritance, were tested by examining flanking alleles in 149 individually sequenced *O. algarvensis* worms. Contaminating DNA from another worm would lack the alleles of the sequenced individual, yet reads with a deletion carried these alleles as often as intact reads did (ratio 0.98, interval 0.71–1.29). An inherited deletion would be confined to one haplotype, but both haplotypes were affected at 18 of 21 loci. These results point to deletions that arise within each worm. In *Tubifex* nanopore reads, 186 of 214 molecules with a deletion also lacked a neighboring segment at 22 flanks chosen for such gaps, compared with 3 of 337 intact molecules.
 
@@ -29,7 +44,7 @@ Deletions between direct repeats recur in a minority of genome copies in three n
 - **Method** Worm contigs were searched for exact direct repeats, 12–25 nt long and 45–520 nt apart. The *Pristina* contigs (SRR41965454) and the *Tubifex* contigs used to count neighboring segments (SRR37716318) were assembled from the public reads with a custom program. A custom program then counted k-mers that span each deletion junction or the edges of the intact segment. In *O. geniculatus*, a deletion was called recurrent if two or more worms had it, at loci where the intact form’s depth was 0.4–2 times the median and the deletion’s share was under one-half; 30 of the 1,484 recurrent deletions, all among the 173 found as pairs of assembled forms, have repeats of 10–11 nt. Deletion frequencies were pooled over loci, except in *Pristina* (median of 39 loci). In *Tubifex*, nanopore reads were compared with contigs by unique 11-mers at 80 loci, and loss of a neighboring segment was counted at the 22 flanks where two or more reads showed such a gap. Mismatched repeats (12–13 matching bases, 30–200 nt apart) were classed as forming stable or weak mispairs, and stable mispairs were assumed to anneal better. The test of flanking alleles had a target power specified in advance and was repeated independently from raw reads, with positive and negative controls. Inheritance in *O. algarvensis* was judged post hoc from the distribution of each deletion among worms.
 - **Outputs** Reads with and without the deletion were counted for each locus and library. The haplotype and neighboring deletions were recorded for each molecule, and the fraction of repeat pairs with a deletion was calculated for each mispair class.
 
-### Bulk RNA-seq of *Olavius algarvensis* shows that the deletions, although uncommon in DNA, predominate in RNA at about half to three-quarters of the affected loci.
+### Block `ev-rna`: Bulk RNA-seq of *Olavius algarvensis* shows that the deletions, although uncommon in DNA, predominate in RNA at about half to three-quarters of the affected loci.
 
 At 90 deletion loci in whole worms, the repeat-flanked segment was absent from a median of 80% of RNA reads but from only 7.5% of DNA reads (Fig. 3a). This excess of deletions in RNA could arise if transcripts come mainly from the few genome copies that lack the segment. Another possible cause is an artifact of reverse transcription, which can skip the sequence between direct repeats [7]. This artifact should also affect repeats without a DNA deletion, yet at 432 of 440 such control repeats, fewer than 10% of RNA reads lacked the segment (Fig. 3a). The segments are also unlikely to be conventional introns, because they had GT-AG ends no more often than expected by chance. Separately, bulk RNA-seq of 12 tissues from another annelid, the earthworm, linked many of the affected genes to the nervous system. Of 225 earthworm orthologs of genes with deletions, 118 were expressed most strongly in ganglion or nerve cord, compared with only 20 of 298 control genes (*P* = 3 × 10⁻³³; Fig. 3b).
 
@@ -44,7 +59,7 @@ Deletions uncommon in *Olavius algarvensis* DNA often predominate in RNA. (a) Ac
 - **Method** A custom program counted raw reads with and without each segment, using k-mers at the deletion junction and the segment edges. For one set of loci chosen from DNA, the deletion had to occur in two or more of five DNA libraries and in under 30% of DNA reads, at single-copy depth, and the 90 loci compared had four or more RNA reads. The expectation of 60% was specified in advance. Reads were also counted at 103 loci chosen from RNA, and incompletely spliced (intron-retaining) transcripts were compared with spliced ones. Earthworm orthologs were quantified through nine-residue peptides that annelids share and that occur only once in *Pristina*. Expression was called strongest in a tissue that had ten or more reads and at least four times the mean level of the other tissues.
 - **Outputs** The fractions of RNA and DNA reads that lack the segment were calculated for each locus. Splice-site matches were recorded for each segment, and the tissue of strongest expression was recorded for each ortholog.
 
-### Single-cell RNA-seq of *Pristina* traces transcripts with the deletions mainly to neurons, ciliated sensory cells, and perhaps muscle.
+### Block `ev-cells`: Single-cell RNA-seq of *Pristina* traces transcripts with the deletions mainly to neurons, ciliated sensory cells, and perhaps muscle.
 
 In a single-cell atlas of the naidid *Pristina* [8], transcripts from the deletion loci usually lacked the repeat-flanked segment in nerve cells (neurons and ciliated sensory cells) but retained it in most other cell types (Figs. 1c, 4a). Because this comparison pools different genes, it was repeated within each locus. At 14 of the 16 loci that could be tested, transcripts again lacked the segment more often in nerve cells than in other cells (z = 10.5). A link to neurons also emerged in gutless worms, although their deletions affect an almost entirely separate set of genes. Cell-type data are lacking for these naidids, but one-third of their deletion loci could be matched to a homolog in the *Pristina* atlas. Of these homologs, 61% were neuron-specific, compared with 11% of control genes (Fig. 4b). Repeat-rich gene families could explain part of this enrichment, but 26–34% of other genes in the same families and 46% of the homologs’ nearest paralogs (265 of 571) were neuron-specific, lower percentages than among the homologs themselves. Together, these results make nerve cells a candidate source of the DNA deletions.
 
@@ -59,7 +74,7 @@ Single-cell RNA-seq traces deletion-bearing transcripts mainly to nerve cells an
 - **Method** Atlas cells were labeled using published markers [8]. Mantel-Haenszel tests compared nerve cells with other cells within each locus that had transcripts from both groups, with and without the segment. Reads that map outside known transcripts were examined in two separate analyses, one of them partly exploratory. The *Pristina* homolog of each gutless-worm protein was its best DIAMOND hit (E < 10⁻⁵), and the search was repeated with phmmer. A gene with 20 or more UMIs was called neuron-specific if neurons expressed it most strongly, at four or more times the mean of other cell types. Control genes came from repeats without deletions, from random coding sites and, at matched expression depth, from the same families. Nearest paralogs were the *Pristina* genes ranked second to fourth among the hits of a deletion locus that were not the best hit of any locus (one analysis). The enrichment thresholds and the expectation of 80% were specified in advance.
 - **Outputs** Transcripts with and without the segment were counted for each locus and cell class. The *Pristina* homolog and its cell-type specificity were recorded for each gutless-worm gene.
 
-### Genome assemblies of *Tubifex* and gutless worms show that the shortest deletion-prone repeats are underrepresented in the coding sequences of neural genes.
+### Block `ev-germline`: Genome assemblies of *Tubifex* and gutless worms show that the shortest deletion-prone repeats are underrepresented in the coding sequences of neural genes.
 
 If neurons excise DNA between direct repeats, the deletions could damage genes that neurons need. Purifying selection should then make deletion-prone repeats scarce in the coding sequences of neural genes. In *Tubifex*, the shortest such repeats are 11 nt long, and closely spaced repeats of 11–12 nt were indeed scarce in its neural genes. These repeats were about a third as numerous as expected after shuffling synonymous codons (ratio 0.34, 95% interval 0.16–0.54; Fig. 5). This deficit was not found for shorter repeats (8–9 nt), which rarely undergo deletion. Nor was it found in genes of other tissues or in neural genes of 11 other annelids. In gutless worms, a second naidid lineage, the shortest deletion-prone repeats are slightly longer (12 nt), and the deficit began at this greater length. The pattern in both lineages thus fits the predicted selection. It adds indirect evidence, from inherited gene sequences, that neurons may be where the segments are removed.
 
@@ -74,12 +89,14 @@ The shortest deletion-prone repeats are underrepresented in *Tubifex* neural gen
 - **Method** A custom translated search with *Pristina* proteins located each gene, and one locus per gene was kept. Coding stretches were trimmed by 15 nt, cleared of low-complexity sequence, and scored for the presence of exact repeats 30–200 nt apart. Scoring was repeated on 12 shuffles of synonymous codons that kept the next nucleotide fixed, and genes were bootstrapped to obtain intervals. The repeat-length bins were exploratory, but the criteria for a deficit and the codon, CpG, and intron predictions were specified in advance.
 - **Outputs** Observed and expected numbers of repeats were recorded by species group, expression class, and repeat length.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If naidid worms precisely excise DNA between direct repeats in some cells, perhaps nerve cells…*
 
 1. **Have naidid neural genes accumulated disabling insertions that nerve cells must now remove?** DNA rearrangement diversifies genes in lymphocytes, but in neurons it might mend genes. The ciliate *Paramecium* restores genes by precisely excising insertions [9], and certain cyanobacteria remove insertions from nitrogen-fixation genes as nitrogen-fixing cells form [10]. Naidid deletions seem concentrated in neuron-specific genes, where a short transposon that creates suitable flanking repeats could be nearly harmless, because the cells using the gene would remove the transposon. An answer might show how parasitic DNA commits a nervous system to editing its genome.
 2. **Does transcription determine which segments are excised, giving each type of neuron its own genome?** A neuron that edited the genes it used would carry its identity in its DNA sequence. In budding yeast, transcription can stimulate deletion between direct repeats [11], and in human neurons, somatic deletions are more frequent in highly expressed genes [12]. If naidids exploit this link, each segment would be excised mainly in neurons that transcribe it, helping explain why deletion frequencies vary among loci. The answer could show whether a hazard of transcription has become a step in neuronal differentiation.
+
+### Block `refs`
 
 1. Sun et al. 2014, BMC Genomics. “Billions of basepairs of recently expanded, repetitive sequences are eliminated from the somatic genome during copepod development.” In *Mesocyclops edax*, repetitive sequences, mostly transposable elements or likely TE-derived repeats, accounted for about 11 of about 12 Gb eliminated from the somatic genome, with younger elements disproportionately excised. [Link](https://doi.org/10.1186/1471-2164-15-186)
 2. Yarosh & Spradling 2014, Genes & Development. “Incomplete replication generates somatic DNA alterations within *Drosophila* polytene salivary gland cells.” Each of 112 underreplicated regions in *Drosophila* salivary gland polytene cells carried many distinct 10–500 kb deletions, giving each cell hundreds of unique deletions. [Link](https://doi.org/10.1101/gad.245811.114)
@@ -94,7 +111,7 @@ The shortest deletion-prone repeats are underrepresented in *Tubifex* neural gen
 11. Thomas and Rothstein 1989, Cell. “Elevated recombination rates in transcriptionally active DNA.” In budding yeast, constitutive transcription caused a 15-fold increase in the rate at which an integrated plasmid was lost by recombination between directly repeated *GAL10* sequences. [Link](https://doi.org/10.1016/0092-8674%2889%2990584-9)
 12. Kim et al. 2022, Nature Communications. “Prevalence and mechanisms of somatic deletions in single human neurons during normal aging and in DNA repair disorders.” Sequencing of 107 single neurons from 18 neurotypical people showed that somatic deletions increased with age and were more frequent in highly expressed genes. [Link](https://doi.org/10.1038/s41467-022-33642-w)
 
-### Gutless worm DNA reads
+### Block `dat1`: Gutless worm DNA reads
 
 Whole-worm DNA of *Olavius* and *Inanidrilus* species, with one *O. algarvensis* PacBio long-read set and short reads of 314 single *O. algarvensis*
 
@@ -111,7 +128,7 @@ Whole-worm DNA of *Olavius* and *Inanidrilus* species, with one *O. algarvensis*
 - [PRJEB42310](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB42310)
 - [PRJEB55913](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB55913)
 
-### Olavius RNA reads
+### Block `dat2`: Olavius RNA reads
 
 RNA of *Olavius algarvensis* (32 libraries, five studies) and *O. ilvae* (nine libraries)
 
@@ -157,7 +174,7 @@ RNA of *Olavius algarvensis* (32 libraries, five studies) and *O. ilvae* (nine l
 - [ERR9682785](https://www.ebi.ac.uk/ena/browser/view/ERR9682785)
 - [ERR9682786](https://www.ebi.ac.uk/ena/browser/view/ERR9682786)
 
-### Tubifex reads, assemblies
+### Block `dat3`: Tubifex reads, assemblies
 
 Short-read, nanopore, Hi-C, and RNA runs of one *Tubifex tubifex* sample, and genome assemblies
 
@@ -170,7 +187,7 @@ Short-read, nanopore, Hi-C, and RNA runs of one *Tubifex tubifex* sample, and ge
 - [GCA_059746215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_059746215.1/)
 - [GCA_059746165.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_059746165.1/)
 
-### Pristina DNA and atlas
+### Block `dat4`: Pristina DNA and atlas
 
 PacBio HiFi DNA of a pooled clonal *Pristina leidyi* culture and its single-cell RNA atlas
 
@@ -178,7 +195,7 @@ PacBio HiFi DNA of a pooled clonal *Pristina leidyi* culture and its single-cell
 - [SRP759492](https://www.ncbi.nlm.nih.gov/sra/?term=SRP759492)
 - [GSE230505](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230505)
 
-### Annelid comparison assemblies
+### Block `dat5`: Annelid comparison assemblies
 
 Assemblies of other annelids and 22 single gutless worms used for repeat counts
 
@@ -216,7 +233,7 @@ Assemblies of other annelids and 22 single gutless worms used for repeat counts
 - [3300005652](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300005652)
 - [3300005653](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300005653)
 
-### Other annelid reads
+### Block `dat6`: Other annelid reads
 
 Tissue RNA of *Lumbricus rubellus*; DNA of *Enchytraeus*, *Lumbriculus*, and *Metaphire* without deletion junctions
 
@@ -226,6 +243,6 @@ Tissue RNA of *Lumbricus rubellus*; DNA of *Enchytraeus*, *Lumbriculus*, and *Me
 - [SRR37601534](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37601534)
 - [SRR12458316](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12458316)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

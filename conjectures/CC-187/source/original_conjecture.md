@@ -1,20 +1,34 @@
-# CC-187: A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites
+# Original Conjecture CC-187 — A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites
 
-- Official URL: https://conjectures.claude.com/genome-gazing/187
-- Catalog version: 1 (2026-12-17T16:20:51Z)
-- Official content_sha256: c6babe4806d942c5b61252d5950d136955cd18abb765a6cd35cf9099c71fefdd
+- **Official URL**: https://conjectures.claude.com/c/187
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:51Z
+- **Content SHA-256**: `c6babe4806d942c5b61252d5950d136955cd18abb765a6cd35cf9099c71fefdd`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 51903 bytes | SHA-256 `110afc82f064df6411eadb9fe81419f9337479a6640c4e612a18a965c4290b66` | https://conjectures.claude.com/data/c/187/v1/files/110afc82f064df6411eadb9fe81419f9337479a6640c4e612a18a965c4290b66-51903/figure.svg
+- `figures/ev-layout-chart.svg` | HTTP 200 | 32146 bytes | SHA-256 `289626b3376e13c61b661f4db7fb2b9638f9cac2de4d57f14e3a83eb7a7cab94` | https://conjectures.claude.com/data/c/187/v1/files/289626b3376e13c61b661f4db7fb2b9638f9cac2de4d57f14e3a83eb7a7cab94-32146/figures/ev-layout-chart.svg
+- `share.png` | HTTP 200 | 42155 bytes | SHA-256 `442765865851c00a4362ebe02a7fc7418659071ab42e69443a15e17f4aaba396` | https://conjectures.claude.com/data/c/187/v1/files/442765865851c00a4362ebe02a7fc7418659071ab42e69443a15e17f4aaba396-42155/share.png
+- `figures/ev-junction-chart.svg` | HTTP 200 | 29539 bytes | SHA-256 `c9d2c15c00deca1322870cbb5882724f9ed4e62f553bf732b62cf963392c6f6b` | https://conjectures.claude.com/data/c/187/v1/files/c9d2c15c00deca1322870cbb5882724f9ed4e62f553bf732b62cf963392c6f6b-29539/figures/ev-junction-chart.svg
+- `figures/ev-readback-chart.svg` | HTTP 200 | 17512 bytes | SHA-256 `d93cf99ff7398c81d412d21bb8131ac982f64c493972055cadabde234f5823a7` | https://conjectures.claude.com/data/c/187/v1/files/d93cf99ff7398c81d412d21bb8131ac982f64c493972055cadabde234f5823a7-17512/figures/ev-readback-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Group II introns are catalytic RNAs that normally join two exons of the same transcript. In plant organelles, some instead join exons from separate transcripts, a reaction called trans-splicing. If the conjecture is correct, a trans-splicing intron in *Brevibacillus borstelensis* would be a natural example in bacteria, giving a predicted surface protein an alternative C terminus. The new terminus could change how the protein is anchored or what it presents to phages. More broadly, trans-splicing would let distant parts of a bacterial chromosome encode one protein.
 
+### Block `sum`
+
 In organelles, most trans-splicing group II introns assemble from two separately transcribed halves [1]. In *Lactococcus*, engineered split introns trans-splice [2], and an intact intron can join separate mRNAs [3]. Trans-splicing was proposed for a maturase-less *Clostridium tetani* intron that self-splices [4] and joins its 5′ exon to any of four nearby exons [5][6]; partial copies in other Bacillota were interpreted as inactivated remnants [5]. RNA-seq data from *Brevibacillus borstelensis* now reveal a junction between the 5′ exon of another maturase-less intron and a far exon, which lies over a megabase away in related strains. In one cold-shocked culture, 87 RNA fragments contained these exons joined exactly and in frame, compared with none at control sites shifted by two nucleotides. The junction recurred in bacterial RNA from maize-root and corn-silage samples but was not found in DNA from related strains. Moreover, the far exon follows an extra copy of the intron’s 3′ half, and read pairs almost never placed this exon on the same RNA as the 5′ half. The intron may therefore trans-splice, capturing the far exon from a separate transcript (Fig. 1a, b).
+
+### Block `fig`
 
 ![A usual group II intron joins two exons of one RNA, whereas the Brevibacillus borstelensis intron may join its 5′ exon to a far exon from a second RNA, with charts showing 87 exact RNA junctions against none at control sites, and no fragments linking the far exon to the intron’s 5′ half in a maize-root library.](figure.svg)
 
 A *Brevibacillus borstelensis* group II intron may join exons from separate RNAs (trans-splicing). (a) Group II introns usually join exons within one RNA (left). Here, a second RNA could dock and supply the intron’s 3′ half and the far exon, which lies over a megabase away in six of eight related genomes. The joined mRNA was seen in three studies. Dashes mark proposed or expected features, and RNA folds are generic and not to scale. (b) In one cold-shocked culture, 87 RNA fragments contained the 5′ and far exons joined exactly at the splice sites, compared with none at control sites shifted by two nucleotides. (c) In one library from maize-root bacteria, 261 fragments linked the intron’s 5′ half to the adjacent exon, which directly follows the intron and serves as the control. None linked this half to the far exon, although about 128 were expected if both lay on one RNA. The culture gave one such fragment, compared with roughly 325 expected (not plotted).
 
-### RNA-seq data from three studies contain an exact junction between the 5′ exon of the *B. borstelensis* intron and one far exon.
+### Block `ev-junction`: RNA-seq data from three studies contain an exact junction between the 5′ exon of the *B. borstelensis* intron and one far exon.
 
 RNA from one cultured isolate was compared with the draft genome of a close relative, the sister isolate. In this genome, the complete intron lies between a predicted surface-protein exon (the 5′ exon) and an adjacent exon, whereas other scaffolds contain five extra copies of the intron’s 3′ half (domains V and VI). Of the sequences that follow these distant halves, only one, termed the far exon, was clearly joined to the 5′ exon in RNA. In a cold-shocked culture, 87 RNA fragments contained the two exons joined at the exact splice sites, compared with none at shifted control sites (Fig. 2b). The same junction recurred in two other studies, appearing in three nonindependent maize-root libraries and in 4 of 13 corn-silage libraries (six fragments in one library, one in each of three others; Fig. 2a). False junctions can arise when reverse transcriptase switches templates at stretches of homology, but the unspliced RNAs share only one nucleotide at this junction. Its exact recurrence therefore favors splicing over template switching. The junction is also in frame and would add 98 C-terminal codons. The evidence extends to the protein level in *Lysinibacillus*, a genus with related introns, where public proteomes of two type strains contained peptides spanning junctions between the surface-protein exon and four distant exons.
 
@@ -29,7 +43,7 @@ Bacterial RNA from three studies contains an exact junction between a *Brevibaci
 - **Method** Read pairs were retrieved by 21-mer matching with a custom program, which searched the whole assembly for junctions without assuming splice sites. A junction required at least 15 matching nucleotides on each side, with two isolated mismatches allowed. Criteria specified in advance required five distinct fragments at one pair of sites, with off-site and unrelated junctions each below 10% and no junctions in at least 300 DNA reads. Counting was not blind, and different criteria were used for the maize-root libraries. Mass spectra were searched against six-frame translations and predicted junction peptides.
 - **Outputs** For each library, the numbers of reads and distinct fragments that join the 5′ exon to the far exon, to the adjacent exon, or to shifted control sites, and the numbers that cross unspliced splice sites.
 
-### Complete genomes place a version of the far exon over a megabase from the intron in six of eight related strains.
+### Block `ev-layout`: Complete genomes place a version of the far exon over a megabase from the intron in six of eight related strains.
 
 In the draft genome of the sister isolate, a close relative of the cultured *B. borstelensis* isolate, the intron’s 5′ half and the far exon lie on different scaffolds, so only a minimum distance between them (about 404 kb) is known. The distance was therefore measured in eight other strains with complete genomes. Two of these genomes lack the far exon, whereas the other six contain a version of it 1.07–2.07 Mb from the 5′ half (Fig. 3). In two of the six, this exon is identical to that seen in RNA. In addition, maize-root libraries contained nine variants of the 5′ exon joined to the far exon, and four of these variants occur in genomes with the megabase separation. In one library, the variants differed in which of the far exon’s two alleles they joined (*P* < 0.0001), and one variant joined only the rarer allele (20 of 20 cases), which argues against random joining between strains but also fits a nearby copy in each strain. If the strains that yielded the RNA share the megabase separation, the joined exons would come from separate transcripts.
 
@@ -44,7 +58,7 @@ The far exon, a distant exon joined to the 5′ exon in RNA, has versions that l
 - **Method** Intron halves were located by BLASTN, with queries from *B. brevis* NEB573, and the far exon was sought by BLASTN in all eight genomes. In all but isolate #36, a custom program also searched for this exon by its first 20 nucleotides and measured its distance from the nearest 5′ half. For the draft genome, the distance is the shortest that any order of scaffolds allows. Substitution rates were estimated for codons upstream of the first possible start codon in exons at least 100 kb from any 5′ half, and for whole exons that lie at least 20 kb from any 5′ half and lack a start codon with a ribosome-binding site. The distance measurements were exploratory, whereas the gene-layout test and the expected maximum for amino acid change upstream of start codons (0.5 of the neutral rate) were specified in advance.
 - **Outputs** Presence of the far exon in each complete genome, with its strand and distance relative to the nearest 5′ half. Minimum distance in the draft genome.
 
-### DNA reads from related strains did not reveal a fusion or rearrangement that would explain the junction without trans-splicing.
+### Block `ev-dna`: DNA reads from related strains did not reveal a fusion or rearrangement that would explain the junction without trans-splicing.
 
 The junction could arise without trans-splicing if the 5′ exon and the far exon were already fused in DNA. It could also arise by splicing in cis, if a rearrangement had placed the far exon and its 3′ intron half just downstream of the 5′ half. Both changes were sought in the sister isolate, a close relative of the cultured isolate. None of 763 DNA reads across the 5′ splice site contained the fusion. Likewise, none of 819 reads across the end of the 5′ half showed the rearrangement (upper 95% bound on its frequency, 0.4%). The rearrangement was detected, however, when simulated at a frequency of 1%. The search also covered nine other *B. borstelensis* strains that share 30 nucleotides of a 5′ exon end joined in RNA, although none has the end counted in the cold-shocked culture. Again, the fusion was not found in their 2,071 DNA fragments and 343 long reads across the splice site, or in 81 further *Brevibacillus* genomes. Nor was the rearrangement seen in 477 long reads from three strains, as none of these reads contained both the 5′ half and the far exon. The DNA sequences examined therefore do not account for the junction seen in RNA.
 
@@ -55,7 +69,7 @@ The junction could arise without trans-splicing if the 5′ exon and the far exo
 - **Method** Custom programs were used to analyze reads mapped with minimap2. In the sister isolate, a fusion required at least 15 nucleotides on each side of the junction, and a rearrangement required split reads with 20 nucleotides on each side and three distinct fragments at a breakpoint. For these short reads, a minimum coverage of 300 fragments and an expected upper 95% bound below 1% were specified in advance. Six random loci provided the background, without a random splice-donor control, and simulated read pairs served as the positive control. The 477 long reads came from two of the nine other strains and from FSL L8-0520.
 - **Outputs** For each strain, the number of reads that cover the 5′ half, the numbers that show a fusion or rearrangement, and the upper 95% bound on rearrangement frequency.
 
-### RNA-seq read pairs almost never place the far exon on the same molecule as the intron’s 5′ half, suggesting that the two are transcribed separately.
+### Block `ev-readback`: RNA-seq read pairs almost never place the far exon on the same molecule as the intron’s 5′ half, suggesting that the two are transcribed separately.
 
 Splicing in cis requires a precursor carrying both the intron’s 5′ half and the downstream exon, so some RNA fragments should link the two (Fig. 4a). In one maize-root library, 261 fragments linked the 5′ half to the adjacent exon. By contrast, none linked it to the far exon, although about 128 were expected from such a precursor (Figs. 1c, 4b). The cold-shocked *B. borstelensis* culture likewise gave only one such fragment, compared with roughly 325 expected if the far and adjacent exons splice at equal rates (Fig. 4b). In this culture, the unjoined far exon lay instead on an RNA of about 400 nucleotides. This RNA could dock on the 5′ half and supply the 3′ half (domains V and VI) of a two-RNA ribozyme (Fig. 1a), much as a small RNA is proposed to assist trans-splicing in *Chlamydomonas* chloroplasts [8]. Support for this model comes from an unsequenced *B. brevis* relative that also uses an apparently distant exon. In this strain, 15 RNA fragments contained a junction between the intron halves themselves, from the end of domain VI to a site inside the 5′ half (a domain VI junction). Thirteen of these fragments involved 3′ halves that are distant in related genomes. In *Exiguobacterium* sp. AT1b, a pure culture with a complete genome and a related intron that had been interpreted as an inactivated remnant [5], RNA of the 5′ half ends at a hairpin. Only 6 distinct fragments continued past this end, whereas 1,079 joined the 5′ exon to three nearby exons, two-thirds of them to exons 2.8 and 3.6 kb downstream. Most junctions probably formed from two RNAs, although these could be pieces of one precursor cut early and could have joined after lysis. Thus, although partial introns in *Brevibacillus* were considered inactive [5], some could participate in trans-splicing, as previously speculated [6].
 
@@ -70,12 +84,14 @@ RNA-seq read pairs almost never link the intron’s 5′ half to the far exon (d
 - **Method** For the cold-shocked culture, read pairs containing exon-end 21-mers were retrieved with a custom program and mapped with minimap2. Different criteria were used to count maize-root linking fragments and to locate the ends of the unjoined far-exon RNA. Expected counts were based on the adjacent exon. In the cold-shocked culture, that exon’s ratio of linking to spliced fragments was applied to the spliced far-exon fragments. All linking counts were exploratory, whereas the positions at which domain VI junctions were sought in the 110 further libraries were specified in advance. The Exiguobacterium junction analysis was exploratory.
 - **Outputs** Numbers of linking, spliced and unjoined fragments for each exon and library, and fragment start positions.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a group II intron joins distant exons by trans-splicing in Brevibacillus borstelensis…*
 
 1. **Could a prophage remodel the *Brevibacillus* surface protein by supplying an exon of its own?** Exons that work from a distance would let incoming DNA alter a host protein without touching its gene. A new C terminus could block competing phages, much as some *Pseudomonas aeruginosa* prophages exclude rivals by altering the cell surface [9]. Because halves of a yeast group II intron trans-splice in vitro using a conserved domain [10], a phage RNA carrying a compatible half and an exon might suffice. An answer could reveal exons as units of horizontal transfer in bacteria.
 2. **Do environmental signals select the surface protein’s C terminus by switching on different distant exons?** Regulated splicing would let a whole bacterial population change its surface on cue, without rearranging DNA. Growth conditions did not greatly change alternative splicing [5] in *Clostridium tetani*, but trans-spliced exons can have independent promoters [11], as in the *Drosophila* gene *mod(mdg4)*. In one *B. borstelensis* isolate’s RNA, only one of five candidate distant exons identified in a close relative’s genome was clearly joined, so any others the isolate carries might await induction by starvation or phage attack. Finding such triggers could show that bacteria regulate alternative splicing with ordinary transcription factors.
+
+### Block `refs`
 
 1. Zimmerly & Semper 2015, Mobile DNA. “Evolution of group II introns.” This review of group II intron forms noted no bacterial trans-splicing introns, rare bacterial ORF-less introns, and organellar trans-splicing breaks mostly in domain IV. [Link](https://doi.org/10.1186/s13100-015-0037-5)
 2. Belhocine et al. 2008, RNA. “Trans-splicing versatility of the *Ll.LtrB* group II intron.” A Tn5-based screen in *Lactococcus lactis* showed that Ll.LtrB fragmented at numerous sites throughout the intron accurately trans-spliced its flanking exons in vivo. [Link](https://doi.org/10.1261/rna.1083508)
@@ -89,7 +105,7 @@ RNA-seq read pairs almost never link the intron’s 5′ half to the far exon (d
 10. Jarrell et al. 1988, Molecular and Cellular Biology. “Group II Intron Domain 5 Facilitates a trans-Splicing Reaction.” Halves of a yeast mitochondrial group II intron trans-spliced in vitro without re-forming domain IV, relying instead on an interaction made by the highly conserved domain V. [Link](https://doi.org/10.1128/mcb.8.6.2361)
 11. Beginyazova et al. 2025, International Journal of Molecular Sciences. “Promoter Specificity and Transcription Levels Modulate Trans-Splicing Efficiency at the mod(mdg4) Locus in Drosophila.” Over 30 *Drosophila* *mod(mdg4)* isoforms were described as products of trans-splicing between common exons and alternative 3′ exons transcribed from independent promoters. [Link](https://doi.org/10.3390/ijms262311609)
 
-### Borstelensis RNA libraries
+### Block `dat1`: Borstelensis RNA libraries
 
 *Brevibacillus borstelensis* RNA-seq at two temperatures, plus two Ion Torrent runs
 
@@ -99,7 +115,7 @@ RNA-seq read pairs almost never link the intron’s 5′ half to the far exon (d
 - [SRR900788](https://www.ncbi.nlm.nih.gov/sra/?term=SRR900788)
 - [SRR900789](https://www.ncbi.nlm.nih.gov/sra/?term=SRR900789)
 
-### Maize-root RNA libraries
+### Block `dat2`: Maize-root RNA libraries
 
 Stranded RNA-seq of root bacteria from maize seedlings
 
@@ -108,7 +124,7 @@ Stranded RNA-seq of root bacteria from maize seedlings
 - [SRR8141523](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8141523)
 - [SRR8141517](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8141517)
 
-### Corn-silage RNA libraries
+### Block `dat3`: Corn-silage RNA libraries
 
 RNA-seq of whole-plant corn silage from a study of its aerobic stability, with DNA from the same experiment
 
@@ -117,7 +133,7 @@ RNA-seq of whole-plant corn silage from a study of its aerobic stability, with D
 - [SRR25888818](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25888818)
 - [PRJNA1006369](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1006369)
 
-### Sister isolate DNA
+### Block `dat4`: Sister isolate DNA
 
 Illumina DNA reads and draft assembly of *B. borstelensis* cifa_chp40
 
@@ -127,7 +143,7 @@ Illumina DNA reads and draft assembly of *B. borstelensis* cifa_chp40
 - [JPRB01000009.1](https://www.ncbi.nlm.nih.gov/nuccore/JPRB01000009.1)
 - [JPRB01000006.1](https://www.ncbi.nlm.nih.gov/nuccore/JPRB01000006.1)
 
-### Finished borstelensis genomes
+### Block `dat5`: Finished borstelensis genomes
 
 Eight finished *B. borstelensis* genome assemblies used for exon layout
 
@@ -140,7 +156,7 @@ Eight finished *B. borstelensis* genome assemblies used for exon layout
 - [GCF_049817545.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049817545.1/)
 - [GCF_964020885.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964020885.1/)
 
-### Long-read carrier DNA
+### Block `dat6`: Long-read carrier DNA
 
 PacBio and Nanopore reads of *Brevibacillus* and *Lysinibacillus fusiformis* carriers
 

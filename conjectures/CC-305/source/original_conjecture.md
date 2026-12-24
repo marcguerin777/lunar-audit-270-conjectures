@@ -1,20 +1,32 @@
-# CC-305: A retrocopy in paternally cloned ants may derive from maternal mRNA of another species
+# Original Conjecture CC-305 — A retrocopy in paternally cloned ants may derive from maternal mRNA of another species
 
-- Official URL: https://conjectures.claude.com/genome-gazing/305
-- Catalog version: 1 (2026-12-17T16:22:05Z)
-- Official content_sha256: fddce2dd333ad8fae3c5b5b3a622ea8d61411f145de822034aef2c48353a889d
+- **Official URL**: https://conjectures.claude.com/c/305
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:05Z
+- **Content SHA-256**: `fddce2dd333ad8fae3c5b5b3a622ea8d61411f145de822034aef2c48353a889d`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 39676 bytes | SHA-256 `4f39b0be470b6256c15003c8f75a9ebdb4f07d7aedf42957c8dcfcee377d5301` | https://conjectures.claude.com/data/c/305/v1/files/4f39b0be470b6256c15003c8f75a9ebdb4f07d7aedf42957c8dcfcee377d5301-39676/share.png
+- `figure.svg` | HTTP 200 | 60231 bytes | SHA-256 `dbcc25898b99fb00d6d09063d2d544d56292bd73e6bde6f23b5349cc6575eb7a` | https://conjectures.claude.com/data/c/305/v1/files/dbcc25898b99fb00d6d09063d2d544d56292bd73e6bde6f23b5349cc6575eb7a-60231/figure.svg
+- `figures/ev-copy-chart.svg` | HTTP 200 | 58792 bytes | SHA-256 `e17f524b44e3d3bb638308d87b58e5accf4cc67cec2da36a8f3402a6d8c96d76` | https://conjectures.claude.com/data/c/305/v1/files/e17f524b44e3d3bb638308d87b58e5accf4cc67cec2da36a8f3402a6d8c96d76-58792/figures/ev-copy-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Queens of the harvester ant *Messor ibericus* clone males of another species, *M. structor*, whose sperm they need to produce hybrid workers. Although these cloned sons develop from the queens’ eggs, they are thought to inherit nuclear genes only from their father. If the conjecture is correct, one clonal line would be an exception, with a queen’s mRNA copied into a son’s genome and the copy inherited by later clones. Maternal mRNA could thus carry gene sequences between animal species.
 
+### Block `sum`
+
 Nuclear genes occasionally pass between species, for example into a parasitic plant [1] or paternally cloned clams [2]. Some transfers are proposed to have occurred through RNA [3], including maternal cytoplasmic retrotransposon RNA entering androgenetic stick insect offspring [4]. Because mRNA can be reverse-transcribed into a genome [5], such a transfer could leave an intron-free gene copy (retrocopy) that matches the donor species. A reanalysis of published genomic reads [6] now reveals a retrocopy of a lipoprotein-receptor gene in 24 cloned *M. structor* males of one line, but not in their wild, nonclonal conspecifics (Fig. 1a). Although inserted in *M. structor* DNA, this retrocopy matches *M. ibericus* at eight of ten sites that distinguish the two species (Fig. 1b). The matching nucleotides are absent from the males’ endogenous gene and could not be traced to any allele sampled from wild *M. structor*. The retrocopy may instead derive from an *M. ibericus* queen’s mRNA that was copied into the DNA of her cloned sons (Fig. 1a).
+
+### Block `fig`
 
 ![An M. ibericus queen’s spliced mRNA is proposed to be reverse-transcribed into the DNA of her cloned M. structor sons, which carry a retrocopy at a site that is empty in wild M. structor, above charts showing that the retrocopy, unlike the endogenous gene, matches M. ibericus at eight of ten sites and that it was not found in wild M. structor or three related species.](figure.svg)
 
 A retrocopy (intron-free gene copy) in one line of cloned *Messor structor* males may derive from an *M. ibericus* queen’s mRNA. (a) Queens clone these males from sperm. In the proposed route (dashed), a queen’s spliced lipoprotein-receptor mRNA would have been reverse-transcribed into a son’s genome, although no exact source allele was found. The observed retrocopy (solid) occupies a site that is empty in wild, nonclonal *M. structor*. Boxes mark exons (not to scale). (b) In 24 males of one clonal line, the retrocopy matches *M. ibericus* at eight of ten sites that distinguish the species and matches *M. structor* at two. All eight *M. ibericus* matches lie in the retrocopy’s first 45%. The males’ endogenous, intron-containing gene (control) matches *M. structor* at all ten. (c) The retrocopy was found in all 24 cloned males but in none of 68 sequencing runs in which the empty site was read (of 69 runs examined from wild *M. structor* and three related species).
 
-### Genomic reads show that one line of cloned *M. structor* males carries a lipoprotein-receptor retrocopy whose 5′ part matches the queens’ species, *M. ibericus*.
+### Block `ev-copy`: Genomic reads show that one line of cloned *M. structor* males carries a lipoprotein-receptor retrocopy whose 5′ part matches the queens’ species, *M. ibericus*.
 
 Published reads from 24 cloned males [6] contained two forms of a lipoprotein-receptor gene: the endogenous gene, with its introns, and a 2,147-nucleotide retrocopy that spans ten exon junctions. The retrocopy is inserted in *M. structor* DNA and has a 4-nucleotide target-site duplication, but it lacks the poly(A) tail seen when LINE-1 retrotransposons copy host mRNA into poxvirus genomes [7]. Consistent with a single insertion, the retrocopy’s read depth was 0.9–1.4 times that of the endogenous gene. If the retrocopy had been made from this gene, the two should have the same nucleotides. However, the endogenous gene matched *M. structor* at all ten diagnostic sites that distinguish the two species, whereas the retrocopy matched *M. ibericus* at the first eight. Over its whole length, the retrocopy differed from the gene at 15 positions, and at 14 of these it had the nucleotide that is common in *M. ibericus*. All 14 positions lie in the first 45% of the retrocopy (Fig. 2), so this part derives from an *M. ibericus*-type sequence.
 
@@ -29,7 +41,7 @@ In 24 cloned *Messor structor* males, the 5′ part of a lipoprotein-receptor re
 - **Method** A custom program used allele-neutral 24-mers to retrieve read pairs, which were aligned with BWA-MEM and deduplicated. A fragment was assigned to the endogenous gene if it extended at least 10 nucleotides into an intron, and to the retrocopy if it extended equally far into the next exon or a flank. Nucleotides were then counted at ten sites that distinguish most sampled *M. ibericus* from wild *M. structor*. Support for the conjecture required that at least 95% of reads have the *M. structor* nucleotide at nine or more endogenous sites, in at least three males separately. It also required successful controls and, for the retrocopy at diagnostic sites 2394, 2961, and 2973 (labels, not positions in the retrocopy), at least 95% of reads with the *M. ibericus* nucleotide. This test, the search for a wild source allele, and a search of other ants’ eggs for the retrocopy’s exon 4–5 splice form were specified in advance, after contigs from one clone had been seen.
 - **Outputs** Reads with each species’ nucleotide at each diagnostic site, counted separately for the retrocopy and the endogenous gene. Read-depth ratio at each diagnostic site (males pooled), and nucleotide counts in the flanking DNA.
 
-### Genomic reads from wild *M. structor* and three related species do not reveal the retrocopy or any allele from which it could have been made.
+### Block `ev-wild`: Genomic reads from wild *M. structor* and three related species do not reveal the retrocopy or any allele from which it could have been made.
 
 Published sequencing runs from wild ants [6] were used to test whether the retrocopy could have arisen without any transfer between species. Its insertion site was empty in 68 of 69 runs (Fig. 1c), and the remaining run had too few reads to be genotyped. The retrocopy could nevertheless have been made from an *M. structor* allele with the same eight diagnostic *M. ibericus* nucleotides, but these were nearly absent from the pooled *M. structor* runs (at most 2 reads per site, compared with at least 941 with the *M. structor* nucleotide). Runs from the three related species did not reveal a matching allele either. Although six of the eight nucleotides do occur in other species, the remaining two, which lie 12 nucleotides apart and so form one linked mark, appear specific to *M. ibericus* among the *Messor* species examined. Neither of these two nucleotides was seen on more than one read in any of the 65 wild runs with sufficient coverage of the gene. Moreover, the retrocopy as a whole was closer to *M. ibericus* (3 nucleotide differences) than to the related *M. ponticus* (7) or to *M. structor* (14). None of 34 other species-specific retrocopies in wild *Messor* mostly matched *M. ibericus*, although this is too few to show a difference in rate. Together, these results argue against any sampled wild allele as the retrocopy’s source.
 
@@ -40,7 +52,7 @@ Published sequencing runs from wild ants [6] were used to test whether the retro
 - **Method** A custom program counted exon junctions and, using 27- to 37-mers, both alleles at each diagnostic site in whole runs. A run was genotyped if it had at least four reads at two or more of sites 2394, 2961, and 2973. Finding *M. ibericus* nucleotides at two of these sites in any nonhybrid *M. structor* run would have counted against the conjecture. Fragments were retrieved from up to 4 Gb per run, and the empty insertion site was detected by exact match or through a single-nucleotide variant. Specificity to *M. ibericus* was assessed in public *Messor* runs and genomes available up to November 2026.
 - **Outputs** Allele counts at each site, exon-junction reads, and empty-site reads for each run. Numbers of fragments assigned to the retrocopy or the endogenous gene.
 
-### Genomic reads from *M. ibericus* and its hybrids suggest that the retrocopy arose from an unidentified allele after cloning began, with workers’ sons as one possible route of transfer.
+### Block `ev-ibericus`: Genomic reads from *M. ibericus* and its hybrids suggest that the retrocopy arose from an unidentified allele after cloning began, with workers’ sons as one possible route of transfer.
 
 Published sequencing runs from queens, males, and hybrid workers [6] were examined to date the retrocopy and trace its source. The retrocopy was absent from pure *M. ibericus* runs and from an apparently cloned male of another *M. structor* line. One worker’s reads also revealed an empty insertion site in her apparently cloned father, who carried four of the five other retrocopies in the 24 cloned males’ line. Because this father lies on the deepest branch of the clones’ phylogeny, the retrocopy probably arose within the clonal line. The retrocopy’s exact source allele, however, was not found in *M. ibericus*-type ants (searches of 91 runs and of 231 genomes), even in one ant predicted to carry it. The closest allele matched the retrocopy at nine of ten diagnostic sites. An unsampled *M. ibericus* allele could still match fully, because the *M. structor* nucleotides at the retrocopy’s last two diagnostic sites are ancestral in *Messor* and occur in southern *M. ibericus*. Such an allele could have reached the clones through a queen’s mRNA or through hybrid workers, which in *Messor* can produce sons with genes from both parental lineages [8]. In *M. ibericus*, such sons were not found in the field, but three were reported from queenless laboratory colonies [6]. On reanalysis, all three had chromosome tracts from both species, and one carried the retrocopy.
 
@@ -51,12 +63,14 @@ Published sequencing runs from queens, males, and hybrid workers [6] were examin
 - **Method** Custom programs genotyped the ten diagnostic sites with 27-mers, using five pure *M. ibericus* runs and three hybrid workers as controls. The source allele was sought in 91 retrocopy-free runs and, separately, in 231 genomes, all of the *M. ibericus* type. The ancestry of selected males was estimated in an exploratory analysis of 60 markers in 24 random 1,000-nucleotide segments of the *M. oertzeni* genome, and in a second test on 200 random 500-nucleotide segments. Mitochondrial ancestry was assigned from 170 nucleotides of *cox1*. Because his divergence was even along the genome, the father on the deepest branch was inferred to be a clone.
 - **Outputs** Genotypes at the diagnostic sites and presence of the retrocopy or the empty insertion site in each run. Species ancestry of each segment and mitochondrial type for selected males.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a queen ant’s mRNA became a gene copy in cloned males of another species…*
 
 1. **Can a queen’s mRNA also overwrite genes that her cloned sons already have?** A clonal lineage cannot shed harmful mutations through sex, but maternal mRNA that reaches the lineage’s DNA might occasionally correct one. In human cells, mRNA can template DNA repair [9], and in *Dictyostelium* amoebae, lost introns suggest gene conversion by reverse-transcribed mRNA [10]. Such copying within a single exon is mostly invisible because RNA and gene normally match, but a queen’s mRNA would leave patches of *Messor ibericus* sequence confined to *M. structor* exons. These patches could reveal how often RNA rewrites an animal’s germline DNA.
 2. **Do the queens’ retrotransposons repeatedly invade the cloned males’ genome through the egg?** Transposons jump between species by largely unknown routes, and cross-species cloning may provide a recurring one. If an ordinary mRNA crossed, retrotransposon RNAs, which encode their own insertion machinery, should cross more readily. In transgenic rodents, such RNA persisted through fertilization [11] and made somatic insertions, and in *Drosophila*, two retrotransposons were expressed in ovaries after Piwi knockdown but inserted into embryonic chromatin [12], one probably after renewed expression in the embryo. Since insects more often exchange DNA transposons [13] than retrotransposons, an influx of mainly retrotransposons might show that reproductive mode shapes which parasites a genome acquires.
+
+### Block `refs`
 
 1. Yoshida et al. 2010, Science. “Horizontal Gene Transfer by the Parasitic Plant *Striga hermonthica*.” A nuclear gene conserved among grasses occurred in the eudicot witchweed *Striga hermonthica*, was absent from other eudicots, and clustered phylogenetically with its host sorghum’s genes. [Link](https://doi.org/10.1126/science.1187145)
 2. Hedtke et al. 2011, Proceedings of the National Academy of Sciences. “Rare gene capture in predominantly androgenetic species.” Mitochondrial and nuclear gene trees showed otherwise androgenetic *Corbicula* lineages occasionally captured low levels of maternal nuclear DNA from other species. [Link](https://doi.org/10.1073/pnas.1106742108)
@@ -72,13 +86,13 @@ Published sequencing runs from queens, males, and hybrid workers [6] were examin
 12. Varoqui et al. 2025, Nucleic Acids Research. “Temporal and spatial niche partitioning in a retrotransposon community of the Drosophila melanogaster genome.” The *Drosophila* retrotransposons *gtwin* and *ZAM* were expressed in somatic cells of the female gonad and inserted into chromatin that was accessible during embryogenesis. [Link](https://doi.org/10.1093/nar/gkaf516)
 13. Peccoud et al. 2017, Proceedings of the National Academy of Sciences. “Massive horizontal transfer of transposable elements in insects.” A survey of 195 insect genomes inferred at least 2,248 horizontal transfers of transposable elements, with DNA transposons transferring more often than retrotransposons. [Link](https://doi.org/10.1073/pnas.1621178114)
 
-### Messor genome reads
+### Block `dat1`: Messor genome reads
 
 Illumina genome reads of cloned *M. structor* males, wild *M. structor*, *M. ibericus*, and related species
 
 - [PRJNA1145159](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1145159)
 
-### Cloned male reads
+### Block `dat2`: Cloned male reads
 
 Genome reads of 24 cloned *M. structor* males of one clone line
 
@@ -107,7 +121,7 @@ Genome reads of 24 cloned *M. structor* males of one clone line
 - [SRR30210843](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210843)
 - [SRR30210846](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210846)
 
-### Wild structor, kin reads
+### Block `dat3`: Wild structor, kin reads
 
 Genome reads of 51 wild *M. structor* and 18 *M. ponticus*, *M. mcarthuri*, and *M. muticus*
 
@@ -181,7 +195,7 @@ Genome reads of 51 wild *M. structor* and 18 *M. ponticus*, *M. mcarthuri*, and 
 - [SRR30210788](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210788)
 - [SRR30210789](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210789)
 
-### Other typed males
+### Block `dat4`: Other typed males
 
 Genome reads of a cloned-type male of another line and three apparent sons of hybrid workers
 
@@ -190,13 +204,13 @@ Genome reads of a cloned-type male of another line and three apparent sons of hy
 - [SRR30210748](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210748)
 - [SRR30210753](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30210753)
 
-### M. ibericus long reads
+### Block `dat5`: M. ibericus long reads
 
 PacBio genome reads of one *M. ibericus*
 
 - [SRR35647191](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35647191)
 
-### Messor oertzeni genome
+### Block `dat6`: Messor oertzeni genome
 
 Reference assembly used for gene, insertion-site, and marker coordinates
 

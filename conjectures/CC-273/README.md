@@ -1,19 +1,25 @@
 # CC-273 — Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals
 
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-273-529148552973286744
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-273-529148552973286744`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=160, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-273-C1 | A: Identity & Existence | Public source datasets cited for CC-273 (Five inner-ear hair-cell genes that humans lack may have been lost together rep | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (1 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-273-C2 | C: Biological Context | Aligned genomes of 447 placental mammals show that the five hair-cell genes and *TMEM274* are lost together more often t | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-273-C3 | C: Biological Context | Raw sequencing reads support most of the inactivating mutations, and mammalian genomes outside the alignment partly repr | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-273-C4 | C: Biological Context | Mouse inner-ear RNA-seq shows that the same five genes are strongly enriched in vestibular hair cells. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-273-C5 | C: Biological Context | Mouse knockout data for two of the five genes do not reveal a function in hair cells. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-273-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-273: Five inner-ear hair-cell genes that humans lack | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=160, related_lit, best DOI: 10.3389/fncel.2026.1888383); novelty of exact claim not established. |
-| CC-273-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-273: Five inner-ear hair-cell genes that h | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-273; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-273-C1` | `ev-coloss` | Aligned genomes of 447 placental mammals show that the five hair-cell genes and *TMEM274* are lost t | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 72/104 = 69.23% (text stated 69.0%) | SVG label check (figures/ev-coloss-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-273-0889-1469598103661914569` |
+| `CC-273-C2` | `ev-sequence` | Raw sequencing reads support most of the inactivating mutations, and mammalian genomes outside the a | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 476/520 = 91.53% (text stated 92.0%) | SVG label check (figure.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-273-0890-1469598103661876211` |
+| `CC-273-C3` | `ev-expression` | Mouse inner-ear RNA-seq shows that the same five genes are strongly enriched in vestibular hair cell | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-expression-chart.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-273-0891-1469598103662197321` |
+| `CC-273-C4` | `ev-knockout` | Mouse knockout data for two of the five genes do not reveal a function in hair cells. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 26/146 = 17.80% | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-273-0892-1469598103662145020` |

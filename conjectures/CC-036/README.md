@@ -1,19 +1,25 @@
 # CC-036 — Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes
 
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
-- **Overall Status**: INSUFFICIENT_EVIDENCE | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-036-400897624198219897
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-036-400897624198219897`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-036-C1 | A: Identity & Existence | Public source datasets cited for CC-036 (Some bdelloid rotifers may make chorismate through a complete shikimate pathway | **PARTIALLY_SUPPORTED** | 3 ENA runs (ERR2135445, ERR2135447, ERR2135448) resolve in ENA (valid read_run/read_experiment) with blank scientific_name and return 0 records in NCBI SRA esea |
-| CC-036-C2 | C: Biological Context | Genome assemblies from three genera of bdelloid rotifers contain genes for all seven steps of the shikimate pathway. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-036-C3 | C: Biological Context | DNA sequencing reads link the shikimate pathway genes to flanking rotifer DNA in *Adineta ricciae* and *Macrotrachela qu | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-036-C4 | B: Molecular Coherence | Bulk RNA-seq shows that *Adineta ricciae* weakly transcribes its shikimate gene cluster and splices out the cluster’s th | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-036-C5 | B: Molecular Coherence | Protein database searches show that the predicted proteins of two rotifers best match shikimate enzymes and retain the e | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-036-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-036: Some bdelloid rotifers may make chorismate thro | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-036-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-036: Some bdelloid rotifers may make chori | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-036; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-036-C1` | `ev-genomes` | Genome assemblies from three genera of bdelloid rotifers contain genes for all seven steps of the sh | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 7/7 = 100.00% | SVG bar geometry (figures/ev-genomes-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars verified) | `LUNAR-25.1-CLM-036-0140-1469598103901549447` |
+| `CC-036-C2` | `ev-reads` | DNA sequencing reads link the shikimate pathway genes to flanking rotifer DNA in *Adineta ricciae* a | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-036-0141-1469598103901577563` |
+| `CC-036-C3` | `ev-rna` | Bulk RNA-seq shows that *Adineta ricciae* weakly transcribes its shikimate gene cluster and splices  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 107/114 (93.85%) vs 0/153 (0.00%), delta=+93.85 pp, z=+15.48 | SVG label check (figures/ev-rna-chart.svg): 3 numerical values matche | `LUNAR-25.1-CLM-036-0142-1469598103901543762` |
+| `CC-036-C4` | `ev-proteins` | Protein database searches show that the predicted proteins of two rotifers best match shikimate enzy | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 91/92 = 98.91% | SVG label check (figures/ev-proteins-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-036-0143-1469598103901440072` |

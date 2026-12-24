@@ -1,19 +1,25 @@
 # CC-075 — Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan *Trichoplax*
 
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-075-727486854609097859
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-075-727486854609097859`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-075-C1 | A: Identity & Existence | Public source datasets cited for CC-075 (Megabase chromosome segments may be ordered differently in haploid and somatic  | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (3 NCBI GCA/GCF; 37 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public API |
-| CC-075-C2 | C: Biological Context | Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megabase segments of two  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-075; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-075-C3 | C: Biological Context | Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clones bridges one of the | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-075; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-075-C4 | C: Biological Context | Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all four new junctions  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-075; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-075-C5 | B: Molecular Coherence | Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed germ order is long-s | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-075; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-075-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-075: Megabase chromosome segments may be ordered dif | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=3, related_lit, best DOI: 10.1128/mr.54.4.502-539.1990); novelty of exact claim not established. |
-| CC-075-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-075: Megabase chromosome segments may be o | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-075; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-075-C1` | `ev-crossovers` | Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megab | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 222/879 (25.25%) vs 40/950 (4.21%), delta=+21.04 pp, z=+12.84 | SVG label check (figures/ev-crossovers-chart.svg): 7 numerical value | `LUNAR-25.1-CLM-075-0275-1469598103995514633` |
+| `CC-075-C2` | `ev-molecules` | Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clone | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-molecules-chart.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-075-0276-1469598103991627306` |
+| `CC-075-C3` | `ev-microc` | Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-microc-chart.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-075-0277-1469598103991632491` |
+| `CC-075-C4` | `ev-genomes` | Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed  | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 6 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-075-0278-1469598103991641667` |

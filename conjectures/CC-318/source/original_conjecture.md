@@ -1,20 +1,34 @@
-# CC-318: A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers
+# Original Conjecture CC-318 — A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers
 
-- Official URL: https://conjectures.claude.com/genome-gazing/318
-- Catalog version: 1 (2026-12-17T16:22:12Z)
-- Official content_sha256: 352f5340ea469048f58c1e0cc32a2b4533df99ca540a2db0ad0f64427f371829
+- **Official URL**: https://conjectures.claude.com/c/318
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:12Z
+- **Content SHA-256**: `352f5340ea469048f58c1e0cc32a2b4533df99ca540a2db0ad0f64427f371829`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-transcript-chart.svg` | HTTP 200 | 34991 bytes | SHA-256 `0658fdb5bf69581f17e9bf4b9dc2c93e18fa8214603e1697d67dcd6d00f58c95` | https://conjectures.claude.com/data/c/318/v1/files/0658fdb5bf69581f17e9bf4b9dc2c93e18fa8214603e1697d67dcd6d00f58c95-34991/figures/ev-transcript-chart.svg
+- `figures/ev-family-chart.svg` | HTTP 200 | 33551 bytes | SHA-256 `4e1737c727bbacac50d23899f9b627c6e19bf5498029788bd6204b0f9381194f` | https://conjectures.claude.com/data/c/318/v1/files/4e1737c727bbacac50d23899f9b627c6e19bf5498029788bd6204b0f9381194f-33551/figures/ev-family-chart.svg
+- `share.png` | HTTP 200 | 47704 bytes | SHA-256 `59e9c497d407a8e7cb2d16b07b05c1b7f5964bda39baeacdd06da196b341b2ed` | https://conjectures.claude.com/data/c/318/v1/files/59e9c497d407a8e7cb2d16b07b05c1b7f5964bda39baeacdd06da196b341b2ed-47704/share.png
+- `figures/ev-searches-chart.svg` | HTTP 200 | 37633 bytes | SHA-256 `892f93bb90e4987d571f0a547cf5c287e563763210056fc583219410c72ce464` | https://conjectures.claude.com/data/c/318/v1/files/892f93bb90e4987d571f0a547cf5c287e563763210056fc583219410c72ce464-37633/figures/ev-searches-chart.svg
+- `figure.svg` | HTTP 200 | 60059 bytes | SHA-256 `ed565f1eb8ab00c4ba05014630f1618ad0690c2691ffb40a9184410e159e9236` | https://conjectures.claude.com/data/c/318/v1/files/ed565f1eb8ab00c4ba05014630f1618ad0690c2691ffb40a9184410e159e9236-60059/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 B cells of the immune system damage their DNA in two steps: a deaminase converts cytosine to uracil, and a separate uracil-DNA glycosylase excises the uracil, leaving an abasic site. To build certain base editors, engineers have fused both kinds of enzyme to a DNA-binding module. If the conjecture is correct, a marine alga would make such a fusion naturally, with variable zinc fingers selecting the target. Targeted DNA damage of this kind would thus extend beyond animal immunity.
 
+### Block `sum`
+
 Nucleic acid deaminases occur in diverse eukaryotes, including algae [1], and some are fused to DNA-binding domains or CCCH zinc fingers and have been proposed as possible DNA mutators [2]. Certain engineered C-to-G base editors [3] combine a deaminase and a DNA-binding domain with a third component, uracil-DNA glycosylase (UNG) [4], which excises uracil to leave an abasic site. Bulk RNA-seq of the alga *Pelagomonas calceolata* now reveals a similar combination: one spliced mRNA encodes zinc fingers, a predicted deaminase and UNG in a single reading frame (Fig. 1a). Two cultures express this mRNA well above background (2,621 sense reads compared with 24 antisense reads in one of them; Fig. 1b). The encoded UNG retains its catalytic residues, and the predicted active site of the deaminase is conserved in related genes from ocean metagenomes. The alga may therefore make a base editor–like protein whose zinc fingers direct cytosine deamination and uracil excision to specific DNA sequences, leaving abasic sites or breaks more often than base changes.
+
+### Block `fig`
 
 ![The separate deaminase and UNG of a B cell and their fusion in an engineered base editor are lined up with one observed algal mRNA, whose proposed protein would bind target DNA, turn cytosine into uracil and excise it, above bars showing sense reads far above antisense reads in two cultures and few codon changes at the predicted active site in related genes.](figure.svg)
 
 The marine alga *Pelagomonas calceolata* may make a base editor–like protein. (a) A deaminase and uracil-DNA glycosylase (UNG) are separate enzymes in immune B cells but are fused to a DNA binder in certain base editors. One spliced algal mRNA encodes a similar fusion, which may bind target DNA, deaminate cytosine, and excise the resulting uracil, although searches found no linked mutation pattern. Dashes mark the proposed protein and steps. (b) Sense reads of the fused gene outnumber antisense reads (control), which measure opposite-strand background, by 2,621 to 24 in culture G5Pe63 and 1,677 to 3 in RCC706. (c) In 459 wild gene fragments (about 100 alleles) of related genes (the expressed gene was not sampled), 0.3% of codons changed at the predicted deaminase active site (zinc ligands and catalytic glutamate). Among control codons, 3.2% changed elsewhere in the deaminase’s zinc-binding half and 5.2% elsewhere in the whole deaminase. The difference between the active site and the rest of the zinc-binding half was not significant (n.s.).
 
-### Bulk RNA-seq shows that two *P. calceolata* cultures express a spliced mRNA encoding zinc fingers, a predicted deaminase and UNG in one reading frame.
+### Block `ev-transcript`: Bulk RNA-seq shows that two *P. calceolata* cultures express a spliced mRNA encoding zinc fingers, a predicted deaminase and UNG in one reading frame.
 
 A reanalysis of the reference genome (strain RCC100) [5] identified three genes that fuse a predicted deaminase to UNG. In one of these fused genes, *1P04010*, an intron contains two stop codons, so only a spliced mRNA could encode the full-length protein. Public RNA-seq data revealed such an mRNA in two cultures, G5Pe63 and RCC706, whose alleles diverge considerably from the reference. In both cultures, a single reading frame (923 and 932 codons, respectively) encodes zinc fingers, the predicted deaminase, a small CW-type finger and UNG, in that order (Fig. 2a). The splice junction that links the deaminase to UNG was crossed by 58 reads in one culture and 46 in the other. For the gene as a whole, sense reads far outnumbered the antisense background, by 2,621 to 24 in G5Pe63 (594 to 7 distinct fragments) and by 1,677 to 3 in RCC706 (825 to 2; Fig. 2b). Expression in G5Pe63 was ordinary, at the 45th percentile of 91 random genes. Beyond these cultures, seawater RNA contained seven spliced fragments of similar alleles, and the gene is intact in the genome assembly of strain RCC986. Together, the reads and this assembly argue that the fusion is not an error of gene prediction.
 
@@ -29,7 +43,7 @@ Two *Pelagomonas calceolata* cultures express a spliced mRNA encoding zinc finge
 - **Method** Custom programs searched the raw reads for unique sequences of 22–30 nucleotides from the assembled transcript. Strands were oriented with sets of 9 and 12 housekeeping genes, and reads with the same fragment ends were counted as one distinct fragment. A separate count recorded the reads that crossed the splice junction and the distinct fragments that spanned each 120-nucleotide window.
 - **Outputs** Numbers of sense reads, antisense reads, distinct fragments and splice-junction reads for each gene and culture.
 
-### Structure models predict a zinc-binding deaminase fold that only weakly resembles known deaminases, and the fused UNG retains its catalytic residues.
+### Block `ev-fold`: Structure models predict a zinc-binding deaminase fold that only weakly resembles known deaminases, and the fused UNG retains its catalytic residues.
 
 The predicted deaminase was modeled with zinc, because its active site would need a zinc ion beside a catalytic glutamate. All 30 models built with OpenDDE formed such a site, with one histidine and two cysteines as zinc ligands. The glutamate lay 2.4–4.4 Å from the zinc ion, compared with 3.7–4.0 Å in deaminase crystal structures. In each of 21 further models, the glutamate and the three ligands aligned structurally with those of a known deaminase, whereas the same motif in 51 unrelated proteins did not. OpenDDE predicted the surrounding fold confidently (pLDDT 78–91; threshold 70), whereas ESMFold2 was less confident (64–85). Of 39 deaminase structures, the closest match was the DYW domain of a plant RNA-editing enzyme, but even this match scored little above the best unrelated control (TM-score 0.55–0.56, compared with 0.48–0.50). In a wider search, the closest deaminase was usually DddB, which acts on double-stranded DNA. Neither match identifies the substrate, because deaminases with other substrates also resemble DYW [6] or DddB. A clue comes instead from UNG, whose catalytic residues are intact in all three fused genes of the reference genome and both expressed alleles. Because UNG acts only on DNA, its presence favors DNA as the deaminase’s substrate.
 
@@ -40,7 +54,7 @@ The predicted deaminase was modeled with zinc, because its active site would nee
 - **Method** Each predicted deaminase was modeled with zinc and a sequence alignment in OpenDDE and ESMFold2. ESMFold2 was also run without either input, and further modeling used Boltz-2. Strand pairing was also predicted from single sequences with ESM-2 3B. A confident model with a zinc site was defined in advance by a pLDDT of at least 70, three ligands within 2.6 Å of zinc and the glutamate within 5 Å. One OpenDDE model per domain was compared with the set of PDB entries in TM-align, with scores normalized by the known structure’s length. Two wider searches, also specified in advance, covered ESM Atlas and the 39,295 PDB chains (scored by query length), whereas the DddB match used a different, exploratory scale. Pfam was searched with HMMER and HH-suite.
 - **Outputs** pLDDT and zinc distances for each model, TM-scores against each PDB entry, and the best sequence matches.
 
-### Ocean metagenomes show that related genes conserve the predicted active site, and genomes of a second alga encode a deaminase–UNG fusion in reverse order.
+### Block `ev-family`: Ocean metagenomes show that related genes conserve the predicted active site, and genomes of a second alga encode a deaminase–UNG fusion in reverse order.
 
 Ocean metagenomes provided about 100 wild alleles of the gene family (fused genes and related deaminase genes without UNG), although none came from the expressed gene, *1P04010*. In 459 gene fragments of these alleles, the predicted active site was nearly invariant, as expected of a functional deaminase. Codons for the zinc ligands and catalytic glutamate had changed in only 5 of 1,584 observations (0.3%), compared with 5.2% for other deaminase codons (Figs. 1c, 3a). The difference was smaller within the zinc-binding half of the deaminase (0.3% compared with 3.2%), where it was not significant in a per-residue test. This half as a whole, however, was under purifying selection (dN/dS below the neutral value of 1; *P* = 0.0002). Unlike the active site, the zinc fingers of the fused genes varied in a way that could alter a DNA target. Two finger positions that are presumed to contact DNA bases, as in GATA transcription factors, had an excess of nonsynonymous substitutions (dN/dS 2.8–3.7, compared with 0.9–1.2 at other positions). Finally, the related alga *Aureococcus anophagefferens* has two fused genes in which UNG precedes rather than follows the deaminase, an order supported by DNA reads across both junctions (Fig. 3b). The domains may therefore have fused twice in evolution, which would fit enzymes that act in one pathway.
 
@@ -55,7 +69,7 @@ Relatives of the expressed *Pelagomonas* fused gene conserve the predicted deami
 - **Method** Relatives were identified with a profile hidden Markov model. After alignment of contigs to RCC100 with minimap2, each distinct variant was counted once. Binomial tests took their neutral expectation from fourfold-degenerate sites, and the dN/dS threshold was specified in advance. The fingers, several of which have GATA-type cysteine spacing, were compared with GATA factors, a family reported lost from the alga’s lineage, the stramenopiles [7]. A position was presumed to contact bases if its side chain lies within 3.9 Å of a base in GATA crystal structures. Finger dN/dS came from Nei-Gojobori counts along a minimum spanning forest. Dispensability was inferred from the absence of fused genes in RCC985, RCC108 and *Aureoumbra*.
 - **Outputs** dN/dS for each region and group of finger positions, reads across each junction, and the chromosomal site of each copy.
 
-### Five searches of DNA and RNA sequences did not find any mutation pattern linked to the fused genes or their relatives.
+### Block `ev-searches`: Five searches of DNA and RNA sequences did not find any mutation pattern linked to the fused genes or their relatives.
 
 RNA and DNA were first searched for runs of C-to-T changes on one strand, a possible trace of deamination. Dense runs were not found in about 200 million RNA molecules from five *Pelagomonas* strains, although the search recovered 30–90% of simulated runs. Nor were long runs found in DNA from wild populations, and a giant virus of *Aureococcus*, a related alga with fused genes, also lacked runs. Short runs did occur in *Pelagomonas* genomes, but not detectably more often in three strains with fused genes or their relatives (12–15 runs each) than in one strain without them (12 runs; Fig. 4). Uracil excision could instead leave C-to-G or C-to-A changes, but 64 million sequence differences in wild populations did not show this signature. Finally, an enzyme targeted to a DNA motif should place mutations at a fixed distance from the motif. This pattern was not found in DNA reads from three cultures and two seawater pools, although it was detected in 10 of 10 simulations (each with 40 targeted mutations among 10,000 background mutations). These negative results argue against widespread, lasting deamination in the samples examined (Fig. 4).
 
@@ -70,12 +84,14 @@ Five searches found no mutation pattern linked to fused genes, which encode a pr
 - **Method** Reads were aligned to their own contigs or to a genome with custom programs. A dense run in RNA was defined as eight or more C-to-T changes affecting half of the cytosines, a short run between strains as four or more changes, and a long run as 12 or more. Simulated RNA runs had at least half of their cytosines changed over 60 or more nucleotides. In the fixed-distance search, short motifs were learned from half of the data and tested at each distance in the other half. The definitions of a long run and a short run were exploratory, and the other thresholds were specified in advance.
 - **Outputs** The number of C-to-T runs in each dataset, the recovery rate of simulated runs, and the number of new mutations at each distance from a motif.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a Pelagomonas zinc-finger protein deaminates cytosine and excises uracil at specific DNA sequences…*
 
 1. **Do the variable zinc fingers determine which giant viruses an algal strain can resist?** Immunity that reads DNA sequence could explain why viruses kill some algae and spare close relatives. In human cells, a deaminase and UNG trigger degradation of foreign DNA [8], and some bacterial restriction enzymes create abasic sites at specific sequences [9]. Finger variants might aim such damage at different giant viruses, and *Aureococcus*, another alga with fused genes, has both virus-resistant and susceptible strains [10]. An answer could reveal an algal counterpart of restriction enzymes, one that destroys rather than mutates viral genomes.
 2. **Are the algal zinc fingers interchangeable modules that read DNA by a new recognition code?** *Pelagomonas* might contain one of the few protein families that read DNA by simple, predictable rules. In TAL effectors of *Xanthomonas* bacteria, two hypervariable residues per repeat recognize one base pair [11], and some plant RNA-editing proteins aim their deaminase through pairs of base-reading residues [12]. The algal fingers, several of them GATA-like, are unusually variable at two presumed base contacts, which might set each finger’s preference independently. Such a code could identify each natural variant’s target from that variant’s protein sequence alone.
+
+### Block `refs`
 
 1. Krishnan et al. 2018, Proceedings of the National Academy of Sciences. “Diversification of AID/APOBEC-like deaminases in metazoa: multiplicity of clades and widespread roles in immunity.” Sequence analysis uncovered AID/APOBEC-like deaminases across metazoa, dictyosteliids, and algae, laterally transferred to various algae, with several clades diversifying rapidly, possibly through conflicts with viruses. [Link](https://doi.org/10.1073/pnas.1720897115)
 2. Iyer et al. 2011, Nucleic Acids Research. “Evolution of the deaminase fold and multiple origins of eukaryotic editing and mutagenic nucleic acid deaminases from bacterial toxin systems.” Classified the deaminase-like fold, identifying many new nucleic acid deaminase clades as bacterial toxins repeatedly acquired by eukaryotes as RNA editors and mutators of genes, viruses, and selfish elements. [Link](https://doi.org/10.1093/nar/gkr691)
@@ -90,7 +106,7 @@ Five searches found no mutation pattern linked to fused genes, which encode a pr
 11. Boch et al. 2009, Science. “Breaking the Code of DNA Binding Specificity of TAL-Type III Effectors.” Two hypervariable residues in each repeat of *Xanthomonas* TAL effectors recognized one base pair, and predicted recognition sequences were confirmed experimentally. [Link](https://doi.org/10.1126/science.1178811)
 12. Hayes and Santibanez 2020, Journal of Biological Chemistry. “A plant pentatricopeptide repeat protein with a DYW-deaminase domain is sufficient for catalyzing C-to-U RNA editing in vitro.” A purified moss protein combining a DYW deaminase with pentatricopeptide repeats, which read bases through residue pairs, was sufficient to edit its cognate RNA in vitro. [Link](https://doi.org/10.1074/jbc.ra119.011790)
 
-### Pelagomonas RNA-seq runs
+### Block `dat1`: Pelagomonas RNA-seq runs
 
 Strand-specific RNA reads of *Pelagomonas calceolata* cultures G5Pe63 and RCC706, and of other *Pelagomonas* strains
 
@@ -103,7 +119,7 @@ Strand-specific RNA reads of *Pelagomonas calceolata* cultures G5Pe63 and RCC706
 - [ERR3497225](https://www.ebi.ac.uk/ena/browser/view/ERR3497225)
 - [ERR12768843](https://www.ebi.ac.uk/ena/browser/view/ERR12768843)
 
-### Pelagomonas genome and proteins
+### Block `dat2`: Pelagomonas genome and proteins
 
 Reference genome of *P. calceolata* RCC100 and the three fused proteins
 
@@ -115,7 +131,7 @@ Reference genome of *P. calceolata* RCC100 and the three fused proteins
 - [A0A8J2SEF5](https://www.uniprot.org/uniprotkb/A0A8J2SEF5)
 - [A0A8J2X1M4](https://www.uniprot.org/uniprotkb/A0A8J2X1M4)
 
-### Aureococcus genomes and reads
+### Block `dat3`: Aureococcus genomes and reads
 
 *Aureococcus anophagefferens* assemblies, gene records, bloom RNA and DNA reads for the reverse-order genes
 
@@ -139,7 +155,7 @@ Reference genome of *P. calceolata* RCC100 and the three fused proteins
 - [SRR847292](https://www.ncbi.nlm.nih.gov/sra/?term=SRR847292)
 - [SRR27225910](https://www.ncbi.nlm.nih.gov/sra/?term=SRR27225910)
 
-### Strain and seawater DNA
+### Block `dat4`: Strain and seawater DNA
 
 DNA reads of *Pelagomonas* strains and seawater metagenomes used in the searches for mutation patterns
 
@@ -151,7 +167,7 @@ DNA reads of *Pelagomonas* strains and seawater metagenomes used in the searches
 - [SRR20450860](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20450860)
 - [SRR20336967](https://www.ncbi.nlm.nih.gov/sra/?term=SRR20336967)
 
-### Reference protein structures
+### Block `dat5`: Reference protein structures
 
 Deaminase, DYW, SsdA, DddA, nucleoside deaminase, and human UNG structures used for comparison
 
@@ -174,6 +190,6 @@ Deaminase, DYW, SsdA, DddA, nucleoside deaminase, and human UNG structures used 
 - [1AKZ](https://www.rcsb.org/structure/1AKZ)
 - [9K3E](https://www.rcsb.org/structure/9K3E)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

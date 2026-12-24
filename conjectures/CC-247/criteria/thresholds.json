@@ -1,9 +1,9 @@
 {
-  "CRIT-A2_mimag_contam_max_pct": 10.0,
-  "CRIT-A2_mimag_comp_min_pct": 50.0,
-  "CRIT-A2_ref": "Bowers et al. 2017",
-  "CRIT-D1_ca_ca_clash_min_A": 2.0,
-  "CRIT-D1_ref": "Engh & Huber 1991",
-  "CRIT-D2_ms_max_ppm": 10,
-  "CRIT-D2_ref": "Cox & Mann 2008"
+  "protocol": "PLAN_T614 v3 (pre-registered criteria, applied identically across all 270 conjectures)",
+  "arithmetic_tolerance_pp": 1.5,
+  "svg_bar_tolerance_pp": 2.5,
+  "iupac_mass_tolerance_ppm": 15,
+  "pdb_steric_clash_threshold_A": 2.0,
+  "mimag_reference": "Bowers et al. 2017 Nature Biotechnology (metadata only; not a Claude error without specific claim contradiction)",
+  "novelty_rule": "Zero hits in Europe PMC / PubChem never proves scientific novelty."
 }

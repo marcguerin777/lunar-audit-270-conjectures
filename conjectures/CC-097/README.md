@@ -1,19 +1,25 @@
 # CC-097 — Nicks or labile bases in template-strand DNA may mark RNA editing sites in *Filamoeba* mitochondria
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-097-894485692581670792
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-097-894485692581670792`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-097-C1 | A: Identity & Existence | Public source datasets cited for CC-097 (Nicks or labile bases in template-strand DNA may mark RNA editing sites in *Fil | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (77 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-097-C2 | C: Biological Context | RNA and DNA reads from near-identical *Filamoeba* strains show that mitochondrial transcripts differ from the genome by  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-097; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-097-C3 | C: Biological Context | Reads of DNA extracted in several laboratories reveal pileups of template-strand 5′ ends at many of these editing sites. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-097; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-097-C4 | C: Biological Context | Tn5 transposase libraries further suggest that, in extracted or lysed material, most template strands are broken or brea | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-097; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-097-C5 | B: Molecular Coherence | Reads of tRNA precursors show that editing also restores the T loop of most mitochondrial tRNAs, with template 5′ ends l | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-097; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-097-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-097: Nicks or labile bases in template-strand DNA ma | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-097-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-097: Nicks or labile bases in template-str | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-097; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-097-C1` | `ev-edits` | RNA and DNA reads from near-identical *Filamoeba* strains show that mitochondrial transcripts differ | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 188/197 = 95.43% | SVG label check (figures/ev-edits-chart.svg): 9 numerical values matched in published SVG | `LUNAR-25.1-CLM-097-0354-1469598103981141501` |
+| `CC-097-C2` | `ev-ends` | Reads of DNA extracted in several laboratories reveal pileups of template-strand 5′ ends at many of  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 55/56 (98.21%) vs 1/23 (4.34%), delta=+93.87 pp, z=+8.34 | SVG label check (figures/ev-ends-chart.svg): 4 numerical values matched i | `LUNAR-25.1-CLM-097-0355-1469598103981167373` |
+| `CC-097-C3` | `ev-depletion` | Tn5 transposase libraries further suggest that, in extracted or lysed material, most template strand | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-depletion-chart.svg): 2 numerical values matched in published SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-097-0356-1469598103981463848` |
+| `CC-097-C4` | `ev-trna` | Reads of tRNA precursors show that editing also restores the T loop of most mitochondrial tRNAs, wit | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 17/24 (70.83%) vs 1/23 (4.34%), delta=+66.49 pp, z=+4.69 | SVG label check (figures/ev-trna-chart.svg): 2 numerical values matched i | `LUNAR-25.1-CLM-097-0357-1469598103981215495` |

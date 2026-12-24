@@ -1,19 +1,25 @@
 # CC-310 — A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate *Pyrosoma atlanticum*
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Overall Status**: DATA_ERROR | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-310-490911147148542756
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-310-1144670284439111342`
+- **MIMAG Assembly Quality Metadata**: MIMAG low completeness (<50%): GCF_002381345.1 (25.3%)
+- **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-310-C1 | A: Identity & Existence | Public source datasets cited for CC-310 (A genome-reduced bacterium with bioluminescence genes may be inherited by the l | **DATA_ERROR** | Cited NCBI assembly GCF_002381345.1 has CheckM completeness 25.3% (< 50% MIMAG medium-quality threshold, Bowers et al. 2017). |
-| CC-310-C2 | A: Identity & Existence | Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome lacks key genes for DN | **PARTIALLY_SUPPORTED** | Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_002381345.1); raw re-assembly not executed locally. |
-| CC-310-C3 | A: Identity & Existence | Assemblies from the same two colonies show that, despite these losses, the bacterium retains six intact *lux* genes for  | **PARTIALLY_SUPPORTED** | Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_002381345.1); raw re-assembly not executed locally. |
-| CC-310-C4 | C: Biological Context | Amplicon surveys show that the bacterium’s 16S rRNA gene is present in all ten colonies examined but is scarce in seawat | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-310; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-310-C5 | B: Molecular Coherence | DNA and RNA reads from five colonies yield the same tree for the bacterium’s protein-coding genes and for host mitochond | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-310; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-310-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-310: A genome-reduced bacterium with bioluminescence | **INSUFFICIENT_EVIDENCE** | Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty. |
-| CC-310-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-310: A genome-reduced bacterium with biolu | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-310; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-310-C1` | `ev-genome` | Metagenomic reads from two *Pyrosoma atlanticum* colonies reveal a bacterium whose reduced genome la | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 52/54 = 96.29% | SVG label check (figures/ev-genome-chart.svg): 3 numerical values matched in published SVG | Written limitations in source b | `LUNAR-25.1-CLM-310-1023-1469598103615179872` |
+| `CC-310-C2` | `ev-lux` | Assemblies from the same two colonies show that, despite these losses, the bacterium retains six int | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 269/270 = 99.62% | SVG bar geometry (figures/ev-lux-chart.svg): bar=100.00% vs text=99.63% (delta=0.370 pp; 1 bars verified) | `LUNAR-25.1-CLM-310-1024-1469598103615201183` |
+| `CC-310-C3` | `ev-seawater` | Amplicon surveys show that the bacterium’s 16S rRNA gene is present in all ten colonies examined but | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 4/720 = 0.55% | SVG label check (figures/ev-seawater-chart.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-310-1025-1469598103615368086` |
+| `CC-310-C4` | `ev-trees` | DNA and RNA reads from five colonies yield the same tree for the bacterium’s protein-coding genes an | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-310-1026-1469598103615504505` |

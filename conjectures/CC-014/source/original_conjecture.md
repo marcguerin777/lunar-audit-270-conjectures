@@ -1,20 +1,34 @@
-# CC-014: Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes
+# Original Conjecture CC-014 — Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/14
-- Catalog version: 7 (2026-12-17T16:18:50Z)
-- Official content_sha256: 0c75707af77465f32abef8954b04f03b2305bb365f5395dec59943c518dc950b
+- **Official URL**: https://conjectures.claude.com/c/14
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:50Z
+- **Content SHA-256**: `0c75707af77465f32abef8954b04f03b2305bb365f5395dec59943c518dc950b`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 55756 bytes | SHA-256 `2a4247e802cb3f283559e9e306ca7b5e48eba260266fefd0060937cc277d0a79` | https://conjectures.claude.com/data/c/14/v7/files/2a4247e802cb3f283559e9e306ca7b5e48eba260266fefd0060937cc277d0a79-55756/figure.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 55916 bytes | SHA-256 `92c70485ddc05bd249765499c608df4fd862109cbd545b6bf9bf234bc402b1ee` | https://conjectures.claude.com/data/c/14/v7/files/92c70485ddc05bd249765499c608df4fd862109cbd545b6bf9bf234bc402b1ee-55916/figures/ev-rna-chart.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 27734 bytes | SHA-256 `c62228cb5851b7b7d3de31b9cb3634b1074a864d0e93dbcd617a5b9a3a6bcfd8` | https://conjectures.claude.com/data/c/14/v7/files/c62228cb5851b7b7d3de31b9cb3634b1074a864d0e93dbcd617a5b9a3a6bcfd8-27734/figures/ev-reads-chart.svg
+- `share.png` | HTTP 200 | 46224 bytes | SHA-256 `cac8bca6310b923af81a6252674a88cbeb98f671ed973b62e9c74f729940a497` | https://conjectures.claude.com/data/c/14/v7/files/cac8bca6310b923af81a6252674a88cbeb98f671ed973b62e9c74f729940a497-46224/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 39469 bytes | SHA-256 `fd873d5587517b61440e2c707cb6fd90344258a81e12a43af7a5e0548d129e49` | https://conjectures.claude.com/data/c/14/v7/files/fd873d5587517b61440e2c707cb6fd90344258a81e12a43af7a5e0548d129e49-39469/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 T cells form two ancient lineages, alpha-beta and gamma-delta, named for the paired chains of their antigen receptors. Gamma-delta T cells are common in skin and gut epithelia and are thought to occur in all mammals. If the conjecture is correct, loss of gamma and delta receptor genes in some jerboas would make these desert rodents the first known natural exception. An entire T-cell lineage would then be dispensable for a mammal living in the wild.
 
+### Block `sum`
+
 Although gamma-delta T cells are conserved across most jawed vertebrates [1], lizards and snakes lost them, apparently through deletion of the T-cell receptor gamma and delta genes [2], and the axolotl lacks the gamma genes [3]. A draft jerboa genome also appeared to lack gamma and delta variable-region genes [4], but its constant-region genes were not examined. New searches of seven genome assemblies from three jerboa genera (*Jaculus*, *Dipus*, and *Orientallactaga*) did not find the delta constant gene or any gamma gene (Fig. 1a, b). The gamma and delta constant genes were also undetectable in raw DNA reads and in bulk RNA-seq data from all three genera. By contrast, the related pygmy jerboa retains these genes, and a genome survey found gamma variable genes in all 156 other mammals examined. Like lizards and snakes, the three jerboa genera may therefore lack gamma-delta T cells, having lost genes for both receptor chains (Fig. 1a).
+
+### Block `fig`
 
 ![Other mammals have alpha, beta, gamma and delta receptor genes and both kinds of T cell, whereas in three jerboa genera the gamma and delta genes are not found and the gamma-delta T cell may be absent, above bar charts with zero gamma and delta counts in jerboa genome assemblies and spleen RNA.](figure.svg)
 
 Three jerboa genera may lack gamma-delta T cells. (a) Other mammals have receptor genes for both T-cell lineages, whereas gamma and delta constant genes were not found in these jerboas. Dashed outlines mark undetected genes and cells whose absence is only inferred. (b) Bars show the percentage of genome assemblies containing either indicated gene. Other mammals have gamma variable genes (156 of 156) and the delta constant gene (155 of 155 assessable). The jerboas showed neither (0 of 7, from three genera) but retain the control alpha and beta constant genes (6 of 6). (c) Bars count constant-gene RNA reads. Gerbil spleen, the positive control, yielded 748 gamma and 439 delta reads, whereas spleen of the jerboa *Orientallactaga sibirica* yielded none. Dashed ranges mark the expected jerboa reads, given the ratios in gerbil and mouse spleens.
 
-### Genome assemblies of four jerboa species did not contain any detectable T-cell receptor gamma gene or delta constant gene.
+### Block `ev-assemblies`: Genome assemblies of four jerboa species did not contain any detectable T-cell receptor gamma gene or delta constant gene.
 
 Six assemblies from the genera *Jaculus*, *Dipus*, and *Orientallactaga* were translated and compared with reference proteins. This search found the alpha and beta constant genes in all six, but it did not find gamma variable, gamma constant, or delta constant genes at the chosen score cutoff of 40 bits. A separate search did not find these genes in a seventh assembly either (Fig. 1b). By contrast, the same genes scored 94–160 bits in the related pygmy jerboa and were also found in a jumping mouse, a more distant relative. Alignment to the pygmy jerboa genome revealed deletions at the site of the missing gamma genes and, in *Jaculus* and *Orientallactaga sibirica*, at the delta locus, although remnants of delta-like variable genes survive and both *Orientallactaga* species retain a disabled delta joining segment. In principle, the deletion of the delta locus could be somatic, because T cells excise this locus when they rearrange the alpha locus that surrounds it. However, the alpha locus in the reference assembly of the lesser Egyptian jerboa (*Jaculus jaculus*) is gapless and unrearranged, with intact recombination signals, which argues against such excision. Together, these results point to germline gene loss, whether in a common ancestor or in separate events.
 
@@ -25,7 +39,7 @@ Six assemblies from the genera *Jaculus*, *Dipus*, and *Orientallactaga* were tr
 - **Method** Six assemblies were searched with DIAMOND blastx, and a gene was counted if it was a region’s best match and scored at least 40 bits. Six-frame translations were also searched with 93 sequence profiles in pyhmmer (cutoffs of 30 bits for constant genes and 40 bits for gamma variable genes) and with a custom profile program. The seventh assembly was searched by tblastn with 33 exons and 16 variable genes. Recombination signals were examined at all 15 complete variable genes of the reference alpha locus, and deletion breakpoints were placed by alignment to pygmy jerboa contigs. The long-read test required at least five reads to span each interval of the alpha/delta region at the assembled spacing, and it counted insertions of 1,000 or more bases as evidence against the conjecture. Both criteria were specified in advance, as were the cutoffs and positive controls for the six assemblies. The rejection of false matches and the search for the joining segment were exploratory.
 - **Outputs** Gene class, position, and bit score were recorded for each match, and deletion ends were recorded for three species.
 
-### Raw DNA reads from the four jerboa species did not yield the missing gamma or delta constant genes, which argues against assembly error.
+### Block `ev-reads`: Raw DNA reads from the four jerboa species did not yield the missing gamma or delta constant genes, which argues against assembly error.
 
 Because an assembly can omit a gene, raw reads from one animal per species were searched, using the constant exons of other species as sequence probes. In each of five short-read runs from these four animals (two runs from the lesser Egyptian jerboa), the probes detected the two constant genes known to be present, alpha (37–63 read pairs per run) and beta (70–127 per run; Fig. 2). The probes also recovered 50 gamma and 68 delta read pairs from the pygmy jerboa, a relative that retains both genes. In the four test animals, by contrast, the only strong gamma or delta matches were 16 read pairs from the lesser Egyptian jerboa, all of which were assigned to mouse or bat contamination (Fig. 2). Two separate searches widened the test. The first extended it to the variable and joining segments of the gamma locus but did not find these segments in five animals from the three jerboa genera, even though it did find single-copy control exons. The second covered 113 public sequencing runs from at least 84 *Dipus* jerboas, and it likewise did not find the gamma variable exon or the first exons of the gamma and delta constant genes. In *Dipus*, the absence therefore extends beyond the one animal whose genome was assembled.
 
@@ -40,7 +54,7 @@ Raw DNA reads from four jerboa species did not yield the T-cell receptor gamma o
 - **Method** Reads from the four animals were screened against 37 probes and aligned, and a strong match required at least 60 aligned positions and a score of at least 60. Sensitivity was simulated at 21-fold coverage. A read was counted as a contaminant if it scored closer to gerbil, mouse, rat, or human than to the pygmy jerboa, or if its sequence occurred at less than one-tenth of the single-copy depth. This rule and the depth threshold, required of one animal per genus, were specified in advance, whereas the unit of depth and the assignment of contaminants to species were exploratory. The deeper *Dipus* run was searched with a different program. The searches of the five animals and of the 113 runs (each read to four- to fivefold coverage) shared one tool and a set of pygmy jerboa probes. A further analysis searched translated raw reads and contigs, using an exploratory panel of exon probes for the reads.
 - **Outputs** Single-copy depth and the number of reads matching each constant gene were recorded for each animal, and a source species was recorded for each contaminant pair.
 
-### Bulk RNA-seq data from three jerboa species did not show gamma or delta constant transcripts, even in tissues that contained T cells.
+### Block `ev-rna`: Bulk RNA-seq data from three jerboa species did not show gamma or delta constant transcripts, even in tissues that contained T cells.
 
 Published RNA-seq data [5] were searched for gamma and delta constant transcripts, because finding either in these jerboas would refute the gene loss. The search recovered 748 gamma and 439 delta reads from gerbil spleen, the positive control (Fig. 1c). From the spleen of one five-toed jerboa (*Orientallactaga sibirica*), it recovered 6,197 beta constant reads, showing that T cells were present (Fig. 3). At the ratios of gamma and delta to beta reads seen in gerbil and mouse spleens, this sample should also have yielded 340–640 gamma reads and 140–380 delta reads (Fig. 1c). However, it yielded none, apart from one read that has two short probe matches and lies elsewhere in this jerboa’s genome. Pooled tissues from one *Dipus* jerboa, including spleen, likewise yielded beta reads but not gamma or delta reads, apart from about 600 reads with only short matches to one gamma probe, which remain unidentified. Beta but not gamma or delta reads were also found in a separate analysis of six lung pools from 24 further *O. sibirica*, once matches to other transcripts had been set aside. In further counts, RNA from tail-vertebra growth cartilage of 16-day-old lesser Egyptian jerboas likewise gave 261 alpha and 256 beta reads but no gamma or delta reads. By comparison, the same tissue of 7-day-old mice from the same study gave 92 gamma and 422 delta reads beside 257 alpha and 401 beta. The V(D)J junctions of rearranged receptor transcripts were also sought, in a way that did not rely on known gamma or delta sequences. A rat spleen control had 521 beta junctions and 66 gamma or delta junctions. By contrast, the *Dipus* sample had 192 beta junctions but did not have any gamma or delta junctions (Fig. 3). The RNA data thus agree with the gene loss indicated by the genomes.
 
@@ -55,7 +69,7 @@ RNA-seq from three jerboa species showed T-cell receptor beta but no gamma or de
 - **Method** Reads were retained if they had two consistently spaced 13-nucleotide matches to one of 37 constant-exon probes, and a subset was aligned. Gerbil and mouse controls were processed identically, and gerbil reads were counted without gerbil probes. The lung pools and control lungs were counted in a separate analysis, and the tail-cartilage libraries were counted in another, by a different rule. The *O. sibirica* runs that are filed as gerbil or mouse were identified by their match to the genome of this jerboa, and the *Dipus* tissue assignments follow the publication [5]. Two searches for rearranged transcripts used the same jerboa runs, and junctions were counted by one rule in *Dipus* and rat and by another in the pygmy jerboa. The probe cutoffs and the rule that counted flagged groups of reads against the conjecture were specified in advance.
 - **Outputs** Read counts and contig depths were recorded for each constant gene and run, and gamma and delta counts were also expressed per 100 beta reads.
 
-### A survey of 157 mammal genomes detected gamma variable genes in all but the one jerboa included.
+### Block `ev-census`: A survey of 157 mammal genomes detected gamma variable genes in all but the one jerboa included.
 
 The genome of the lesser Egyptian jerboa (*Jaculus jaculus*) did not show any complete gamma variable gene, whereas each of the other 156 genomes contained 2–48 such genes (Fig. 4a). The delta constant gene was likewise found in all 155 other genomes that could be assessed, but not in the jerboa (Fig. 1b). Because an assembly gap could conceal the gamma locus, its usual site between the genes *AMPH* and *STARD3NL* was examined. In the jerboa, this interval is gapless and spans only 18,764 bp, compared with a median of 149,615 bp across the mammals measured (Fig. 4b). It still contains a relic of the locus, a stretch of about 350 bp that matches DNA downstream of the gamma constant gene in the related pygmy jerboa. To look for similar losses in other mammals, a second survey searched 833 assemblies for gamma variable genes. It found them in all but three assemblies, and for these exceptions, reads from the same species showed gamma genes. Even a putative loss reported in elk affects only one gamma constant gene, whereas another is still transcribed [6]. The loss seen in the jerboa is therefore rare among mammals.
 
@@ -70,12 +84,14 @@ Complete T-cell receptor gamma variable genes were detected in all 157 mammal ge
 - **Method** Constant genes were sought in overlapping 100 kb windows with DIAMOND blastx. A match had to cover at least 40 amino acids, score at least 60 bits and exceed other gene classes by 10 bits. Complete gamma variable genes were counted in a separate search, only between *AMPH* and *STARD3NL* or within annotated gamma loci. For the comparison with the pygmy jerboa, the interval was measured between the last coding exons of these two genes. The criterion of the second survey was specified in advance, whereas the read searches for its three exceptions were exploratory.
 - **Outputs** The number of complete gamma variable genes and the status of the gamma and delta constant genes were recorded for each genome. Interval length was recorded for the 113 genomes that have both flanking genes on one sequence.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If three jerboa genera have lost gamma-delta T cells and their receptor genes…*
 
 1. **Did these jerboas also lose ligands of gamma-delta T cells, including ligands not yet identified?** Much of what gamma-delta T cells recognize is unknown, and genes lost with them could supply clues. Receptors and ligands can disappear together, as mammals that lost the alpha-chain gene *TRAV1* also lack the matching ligand, MR1 [7]. These jerboas may likewise have lost butyrophilin-like proteins that select epithelial gamma-delta cells in mice [8], although related genes outlasted gamma-delta cells in lizards and snakes [9]. Losses not shared with the pygmy jerboa, which retains the receptor genes, could uncover other surface proteins dedicated to engaging these cells.
 2. **Do these jerboas still make gamma-delta-like cells by assembling alpha-beta receptors earlier in T-cell development?** Evolution might preserve an ancient cell type while replacing the receptor that defines it. Lampreys have gamma-delta-like lymphocytes despite lacking T-cell receptors [10], and mouse T-cell precursors made to express an alpha-beta receptor early can mature with gamma-delta properties [11]. Assembling an alpha gene deletes the delta genes nested in its locus, so these jerboas, with no delta chain to lose, might have evolved earlier assembly. Cells arising this way could show which gamma-delta functions depend on lineage rather than receptor.
+
+### Block `refs`
 
 1. Sanchez Sanchez et al. 2024, Nature Communications. “Invariant γδTCR natural killer-like effector T cells in the naked mole-rat.” The long-lived rodent *Heterocephalus glaber* retained γδ T cells dominated by an invariant Vγ4-2/Vδ1-4 TCR with NK-like cytotoxic programs, lineages conserved across jawed vertebrates except squamates. [Link](https://doi.org/10.1038/s41467-024-48652-z)
 2. Morrissey et al. 2022, The Journal of Immunology. “Comparison of Reptilian Genomes Reveals Deletions Associated with the Natural Loss of γδ T Cells in Squamates.” Loss of γδ T cells in the skink *Tiliqua rugosa* stemmed from large genomic deletions of TCRγ and TCRδ loci, apparently conserved across squamates, unlike tuatara. [Link](https://doi.org/10.4049/jimmunol.2101158)
@@ -89,7 +105,7 @@ Complete T-cell receptor gamma variable genes were detected in all 157 mammal ge
 10. Sutoh et al. 2018, Frontiers in Immunology. “Origin and Evolution of Dendritic Epidermal T Cells.” Lampreys, which lack T-cell receptors, were reported to have gamma-delta-like lymphocytes resembling the dendritic epidermal T cells of mice. [Link](https://doi.org/10.3389/fimmu.2018.01059)
 11. Terrence et al. 2000, The Journal of Experimental Medicine. “Premature Expression of T Cell Receptor (Tcr)αβ Suppresses Tcrγδ Gene Rearrangement but Permits Development of γδ Lineage T Cells.” In transgenic mice expressing an alpha-beta receptor early in T-cell development, precursors matured both in the alpha-beta pathway and as CD4-negative, CD8-negative cells with gamma-delta lineage properties. [Link](https://doi.org/10.1084/jem.192.4.537)
 
-### Jerboa genome assemblies
+### Block `dat1`: Jerboa genome assemblies
 
 Three *Jaculus jaculus* assemblies, *Dipus sagitta*, two *Orientallactaga sibirica*, and *O. bullata*
 
@@ -101,7 +117,7 @@ Three *Jaculus jaculus* assemblies, *Dipus sagitta*, two *Orientallactaga sibiri
 - [GCA_041429955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041429955.1/)
 - [GCA_004027895.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004027895.1/)
 
-### Relatives’ genome assemblies
+### Block `dat2`: Relatives’ genome assemblies
 
 Pygmy jerboa *Salpingotus crassicauda*, jumping mice *Zapus hudsonius*, and birch mouse *Sicista trizona*
 
@@ -110,7 +126,7 @@ Pygmy jerboa *Salpingotus crassicauda*, jumping mice *Zapus hudsonius*, and birc
 - [GCA_057945955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_057945955.1/)
 - [GCA_982266845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_982266845.1/)
 
-### Jerboa RNA reads
+### Block `dat3`: Jerboa RNA reads
 
 Spleen, lung, six-tissue, and kidney RNA of *O. sibirica*, *Dipus sagitta*, the pygmy jerboa, and *Jaculus jaculus*
 
@@ -124,7 +140,7 @@ Spleen, lung, six-tissue, and kidney RNA of *O. sibirica*, *Dipus sagitta*, the 
 - [PRJNA935758](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA935758)
 - [PRJNA1233673](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1233673)
 
-### Control rodent RNA
+### Block `dat4`: Control rodent RNA
 
 Spleen RNA of a gerbil, *Meriones meridianus*, of laboratory mice, and of a rat, and lung RNA of two voles and three zokors
 
@@ -138,7 +154,7 @@ Spleen RNA of a gerbil, *Meriones meridianus*, of laboratory mice, and of a rat,
 - [SRR31258678](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31258678)
 - [SRR31258698](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31258698)
 
-### Raw jerboa DNA reads
+### Block `dat5`: Raw jerboa DNA reads
 
 Whole-genome reads of *Jaculus jaculus*, *O. bullata*, *O. sibirica*, wild and assembled *Dipus*, and the pygmy jerboa
 
@@ -160,7 +176,7 @@ Whole-genome reads of *Jaculus jaculus*, *O. bullata*, *O. sibirica*, wild and a
 - [SRR13319723](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13319723)
 - [SRR29313576](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29313576)
 
-### Mammal reference genomes
+### Block `dat6`: Mammal reference genomes
 
 RefSeq and GenBank assemblies used for the gamma-locus survey and contamination checks, incl. dolphin and *Saccopteryx leptura*
 

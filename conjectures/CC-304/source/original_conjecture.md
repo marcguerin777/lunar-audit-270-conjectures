@@ -1,22 +1,39 @@
-# CC-304: RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies
+# Original Conjecture CC-304 — RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies
 
-- Official URL: https://conjectures.claude.com/genome-gazing/304
-- Catalog version: 2 (2026-12-22T02:57:11Z)
-- Official content_sha256: 654f1e99581f76dc98aa0946bdd217b787392a353f836bf087d3de3696eaa478
+- **Official URL**: https://conjectures.claude.com/c/304
+- **Catalog Version**: v2 | **Released**: 2026-12-22T02:57:11Z
+- **Content SHA-256**: `654f1e99581f76dc98aa0946bdd217b787392a353f836bf087d3de3696eaa478`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-human-chart.svg` | HTTP 200 | 20810 bytes | SHA-256 `05cb1ca29f36816dc61bb2d9511064f1a424ed3246b5e8f1f5735ee48aee660d` | https://conjectures.claude.com/data/c/304/v2/files/05cb1ca29f36816dc61bb2d9511064f1a424ed3246b5e8f1f5735ee48aee660d-20810/figures/ev-human-chart.svg
+- `figures/ev-adarloss-chart.svg` | HTTP 200 | 32604 bytes | SHA-256 `0ff1d442541af3494987328feda90c1683184bc862fb82c9ad678973ca116d61` | https://conjectures.claude.com/data/c/304/v2/files/0ff1d442541af3494987328feda90c1683184bc862fb82c9ad678973ca116d61-32604/figures/ev-adarloss-chart.svg
+- `share.png` | HTTP 200 | 48254 bytes | SHA-256 `38c4bb6c0f8870b8e52ed99049ef4e2c4f6546f261ba6d20925a19441ddd6782` | https://conjectures.claude.com/data/c/304/v2/files/38c4bb6c0f8870b8e52ed99049ef4e2c4f6546f261ba6d20925a19441ddd6782-48254/share.png
+- `figures/ev-rhesus-chart.svg` | HTTP 200 | 39356 bytes | SHA-256 `6afc8938fbcd62fe5d68a7bf23feb7456c14b28204f8c788dc577ad5a0ea897a` | https://conjectures.claude.com/data/c/304/v2/files/6afc8938fbcd62fe5d68a7bf23feb7456c14b28204f8c788dc577ad5a0ea897a-39356/figures/ev-rhesus-chart.svg
+- `figure.svg` | HTTP 200 | 66854 bytes | SHA-256 `9b8091c1bca3b547bc51792fba3e25ba20c5486b59948a3e4362ca4f2f1684dd` | https://conjectures.claude.com/data/c/304/v2/files/9b8091c1bca3b547bc51792fba3e25ba20c5486b59948a3e4362ca4f2f1684dd-66854/figure.svg
+- `figures/ev-census-chart.svg` | HTTP 200 | 33863 bytes | SHA-256 `b7e1fd307f39d3b80158f9f35f7c556c6e12a1917dac8abe4b78e2fb00ca6d2d` | https://conjectures.claude.com/data/c/304/v2/files/b7e1fd307f39d3b80158f9f35f7c556c6e12a1917dac8abe4b78e2fb00ca6d2d-33863/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 ADAR enzymes edit double-stranded RNA by converting adenosine (A) to inosine, which is read as guanosine (G). These edits normally disappear with the RNA, but LINE-1 retrotransposons occasionally copy an mRNA back into the genome, creating a retrocopy. If the conjecture is correct, edits from the mRNA would survive in some human retrocopies as A-to-G changes in DNA and could provide a record of past editing. RNA editing would thus be a source of heritable mutation in new gene copies.
 
+### Block `sum`
+
 Reverse transcription has been proposed to copy RNA edits into DNA [1][2][3], with possible examples from plant mitochondrial genes [4][5], a provirus [6], Alu repeats [7], and new retrocopies in cultured cells [8]. In human mRNAs, editing by ADAR is widespread where two inverted Alu repeats form a hairpin [3] (Fig. 1a). A search of the human genome now shows that some inherited retrocopies carry excess A-to-G changes in these hairpin sequences. Across 89 putative retrocopies, 11.4% of hairpin adenosines had become G, whereas the complementary T-to-C change affected only 2.4% of thymines (Fig. 1b). Wider surveys of animal genomes link similar changes to the presence of ADAR and to an RNA intermediate. In 96 mammalian assemblies, for example, hairpins copied from RNA (mostly not from identified mRNAs) carried dense A-to-G clusters far more often than hairpins duplicated as DNA. Some human retrocopies may thus carry ADAR edits that were made in an Alu hairpin, reverse transcribed, and then inherited (Fig. 1a).
+
+### Block `fig`
 
 ![An mRNA Alu hairpin that ADAR edits from adenosine to inosine normally decays but may be copied by LINE-1 into a retrocopy that has G where the parent gene has A, and bars show 11.4% A-to-G against 2.4% T-to-C change in the hairpin arms (mostly Alu) of human retrocopies, and dense A-to-G clusters in 7.5% of mammalian RNA-derived copies with one or both hairpin arms against 0.15% of hairpins duplicated as DNA.](figure.svg)
 
 Some human retrocopies (reverse-transcribed gene copies) may carry inherited ADAR edits. (a) ADAR (yellow) converts adenosine (A) to inosine (I) in an mRNA hairpin formed by inverted Alu repeats. Edits normally disappear with the RNA, but reverse transcription by LINE-1 could preserve them as guanosine (G). The parent gene is unchanged. Dashes mark proposed steps, and bases are illustrative. (b) In putative human retrocopies (n, copies), A-to-G changes exceed the complementary T-to-C control in hairpin arms, which are mostly Alu (11.4% of parent adenosines vs. 2.4% of thymines), but not in nonrepetitive sequence (2.34% vs. 2.39%). This excess depends on few genes. (c) Across 96 mammalian genome assemblies, dense clusters occur in 131 of 1,750 RNA-derived copies with one or both hairpin arms (7.5%, mostly not from identified mRNAs) and 2 of 1,337 control hairpins duplicated as DNA (0.15%). A dense cluster is five or more A-to-G changes making up at least 70% of a hairpin’s changes.
 
-### In the human reference genome, some retrocopies carry excess A-to-G changes where the parent mRNA folds into an Alu hairpin.
+### Block `ev-human`: In the human reference genome, some retrocopies carry excess A-to-G changes where the parent mRNA folds into an Alu hairpin.
 
 In 89 putative retrocopies with one or both hairpin arms, 11.4% of parent adenosines in these arms had become G. The complementary T-to-C change served as the control and affected only 2.4% of thymines (Fig. 2). This A-to-G excess (9.0 percentage points, 95% confidence interval 6.3–11.8) persisted in three reanalyses and recurred in a separate set of ape and monkey copies with both arms. By contrast, the excess was small in Alus that are unpaired in the mature mRNA. The excess in hairpins appears to date from insertion, because nearly all of it was shared with each human copy’s most distant ortholog among 14 primates. The A-to-G changes were unevenly distributed, with 41% coming from the top five genes (76% in one reanalysis). These changes were also concentrated in a minority of copies, forming dense clusters in 21 of 87 copies scored with ten primate outgroups, whereas T-to-C clusters were not found. Moreover, the changed sites resembled ADAR targets in two respects. Clustered sites (at a relaxed threshold for this test) matched the enzyme’s 5′ neighbor preference, and parent mRNAs in H9 embryonic stem cells were edited more at the changed sites (12.8%) than at context-matched adenosines (5.0%). Both levels fell below 1% after ADAR1 knockdown. In human eggs, changed sites were also edited more (34.7% compared with 15.0%). Together, these patterns are consistent with copied ADAR edits.
 
@@ -31,7 +48,7 @@ Some human retrocopies (reverse-transcribed gene copies) carry excess A-to-G cha
 - **Method** Each retrocopy was aligned to its parent gene with a custom program, and changes were counted on the mRNA strand. Hairpins were defined as inverted repeats within the mature mRNA. The direction of each change was inferred from outgroups, and CpG and low-complexity sites were excluded. The confidence interval for the excess was bootstrapped over copies. A dense cluster required a binomial *P* below 0.0001, which was relaxed to 0.001 (31 copies) to analyze neighboring bases. The test of the excess, the H9 test, and the ape and monkey test were specified in advance, whereas the hairpin definition, the low-complexity filter, and the classes of copies with one arm were chosen post hoc.
 - **Outputs** Rates of A-to-G and T-to-C change were obtained for each sequence class, gene and retrocopy, and the substitution spectrum and neighboring bases were tabulated for the clusters.
 
-### In the rhesus macaque genome, one hairpin sequence shows an A-to-G excess when copied through RNA but not when duplicated as DNA.
+### Block `ev-rhesus`: In the rhesus macaque genome, one hairpin sequence shows an A-to-G excess when copied through RNA but not when duplicated as DNA.
 
 A *ZNF669*-like sequence with an Alu hairpin has been copied in rhesus macaque by two routes, retrotransposition and DNA duplication. RNA edits like those proposed for human retrocopies would reach only the copies made through RNA, whereas mutation of the hairpin DNA would affect both kinds of copy. Five copies were recognized as RNA-derived because they end in poly(A) tails at the same polyadenylation site. Consistent with this origin, four are flanked by target-site duplications and three have lost an intron. In the hairpin arms of these five copies, 15.0% of adenosines had become G, whereas only 1.6% of thymines had become C. In the arms of 62 DNA duplicates, by contrast, both rates were 1.4% (Fig. 3). Two other analyses reproduced this difference between the routes. For this sequence, the difference argues against mutation of the hairpin DNA as the cause of the A-to-G excess.
 
@@ -46,7 +63,7 @@ A rhesus macaque *ZNF669*-like hairpin, whose arms are two inverted Alu repeats,
 - **Method** RNA-derived copies were recognized by poly(A) tails (7–27 nucleotides), target-site duplications (10–17 nucleotides), and intron loss. Both kinds of copy were scored against the same parent nucleotides. For the reported rates, the direction of each change was inferred from the human sequence, and T-to-C served as the control.
 - **Outputs** Rates of A-to-G and T-to-C change in the hairpin arms were obtained for each copying route, as was the number of changes shared by each pair of RNA-derived copies.
 
-### Across 96 mammalian genome assemblies, dense A-to-G clusters are likewise far more common in hairpins copied through RNA than in those duplicated as DNA.
+### Block `ev-census`: Across 96 mammalian genome assemblies, dense A-to-G clusters are likewise far more common in hairpins copied through RNA than in those duplicated as DNA.
 
 The A-to-G excess of human retrocopies also appears in other mammals. One analysis found it in retrocopies of mRNAs and other RNAs from all 39 mammals with enough data, and the excess was clear in 26 of them. In a separate survey of 96 assemblies, RNA-derived copies of any kind were recognized by structural signs of retrotransposition, without regard to their substitutions. About 270 of these copies had both hairpin arms and were young, meaning absent from another assembly of the same or a closely related species. In their hairpins, A-to-G changes outnumbered T-to-C changes roughly tenfold (711 compared with 72), whereas at the unpaired positions of all young copies they occurred at about the same rate per base (ratio 1.01; Fig. 4b). The A-to-G changes in young copies also peaked about 35 nucleotides upstream of mismatches in the hairpin stem, resembling the published spacing of ADAR1 edits [9][10]. Hairpins duplicated as DNA lacked this peak, and only 2 of 1,337 (0.15%) had a dense A-to-G cluster. By contrast, 131 of 1,750 (7.5%) RNA-derived copies with one or both hairpin arms from all 64 pairs of assemblies had such clusters (Figs. 1c, 4a). This difference links the clusters to an RNA intermediate.
 
@@ -61,7 +78,7 @@ Mammalian hairpins copied through RNA carry dense A-to-G clusters more often tha
 - **Method** Custom programs recognized an RNA-derived copy by an empty orthologous site, a target-site duplication of at least 7 nucleotides, and a single poly(A) tail. Changes were scored where the source sequence agreed between assemblies, excluding CpG sites and simple repeats. A hairpin required at least 35 paired nucleotides, with arms less than 3 kb apart. A dense cluster required five or more A-to-G changes that made up at least 70% of the changes in the hairpin. The 1,750 copies are those with at least 20 paired adenosines, and up to 36 cattle copies among them are counted twice. Dispersed DNA duplicates of hairpins, which do not have a defined RNA strand, were compared by their clusters rather than their ratios. The ratio, cluster, and ADAR1 tests were specified in advance, whereas some other measures were exploratory.
 - **Outputs** The survey gave ratios of A-to-G to T-to-C by hairpin class and divergence time, cluster frequencies by copying route, and counts of changes by distance from mismatches in the stem.
 
-### Animal genome assemblies show that long runs of A-to-G changes are nearly absent from the young repeats of species without a functional ADAR.
+### Block `ev-adarloss`: Animal genome assemblies show that long runs of A-to-G changes are nearly absent from the young repeats of species without a functional ADAR.
 
 Parasitic flatworms (flukes and tapeworms) appear to have lost ADAR. The ADAR gene was not found in any of 43 genomes or 31 gene sets from these parasites, whereas free-living flatworms have two ADAR genes. Losses of this kind provide a natural test of whether clustered A-to-G changes, like those in human retrocopies, depend on the enzyme. The young (recently copied) repeats of flatworms and other animals were therefore searched for runs of at least 20 A-to-G changes. In this main search, 92 genomes with ADAR yielded 300 runs. By contrast, 76 genomes without a functional ADAR did not yield any, although about 40 runs were expected from genome content (Fig. 5). A second, blind search compared four free-living flatworms with ten parasitic ones. It found 93 runs in the free-living species but only 5 in the parasites, a difference of about 20-fold per megabase of repeats searched. Plants provide a further comparison, because they too lack ADAR. In one separate analysis, which counted shorter runs (at least 8 changes) unique to one copy, 20 plant genomes yielded 2 weak runs, compared with about 430 expected (Fig. 5). Together, these comparisons link long A-to-G runs to the presence of ADAR.
 
@@ -76,12 +93,14 @@ Long runs of A-to-G changes are nearly absent from young (recently copied) repea
 - **Method** Two custom programs searched young repeats for runs. Each was applied once to flukes and tapeworms, and the second search was blind. Expected counts were calculated from genome content. Long DNA reads were compared with 50 randomly chosen runs of at least 15 changes and 10 selected runs in one planarian, all A-to-G runs of at least 8 changes in a second planarian, and all runs of at least 20 changes plus three smaller selected runs in the comb jellies. The animal survey was exploratory and used a post hoc threshold, whereas the plant hairpin comparison used a threshold specified in advance.
 - **Outputs** Observed and expected numbers of runs were obtained for each group of genomes, and long-read support was scored for each sampled locus.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If RNA edits made by ADAR are inherited as DNA changes in some human retrocopies…*
 
 1. **Do some retrotransposon subfamilies descend from a single RNA edited by ADAR?** An edited retrocopy affects one locus, but an edited retrotransposon could spread its changes genome-wide. Adenosine editing in animals mainly targets double-stranded RNA from young repeats [13], which may explain the long A-to-G runs in planarian repeat DNA. In vertebrates, DNA editing by APOBEC enzymes can diversify retrotransposons but also damage their reading frames [14], whereas ADAR’s edits cannot create premature stop codons and might leave copies mobile. A subfamily defined by one A-to-G run could show that a host enzyme sometimes starts new retrotransposon lineages.
 2. **Do inherited edits restore CpG methylation sites that Alu repeats have lost to mutation?** Mutations usually move a sequence away from its ancestral state, yet some inherited edits might move it back. In vertebrates, methylated CpG sites mutate rapidly to TpG or CpA [15], and a CpA facing an intact CpG across an Alu hairpin forms an A:C mismatch. Because mammalian ADAR1 and ADAR2 favor A:C mismatches [16], editing can restore the lost CpG in RNA, and edited retrocopies should carry it into DNA. An answer could show whether this partial repair, once inherited, changes how new gene copies are methylated.
+
+### Block `refs`
 
 1. Herbert & Rich 1999, Nature Genetics. “RNA processing and the evolution of eukaryotes.” Discussed how RNA processing has shaped the evolution of eukaryotes, and proposed that edited RNA can enter genomes by reverse transcription. [Link](https://doi.org/10.1038/6780)
 2. Steele & Lindley 2017, DNA Repair. “ADAR deaminase A-to-I editing of DNA and RNA moieties of RNA:DNA hybrids has implications for the mechanism of Ig somatic hypermutation.” Argued that strand-biased A>>T and G>>C somatic hypermutation patterns in B cells are best explained by an RNA/reverse transcriptase mechanism, in which RNA edits, including ADAR A-to-I edits, are copied back into DNA. [Link](https://doi.org/10.1016/j.dnarep.2017.04.004)
@@ -100,26 +119,26 @@ Long runs of A-to-G changes are nearly absent from young (recently copied) repea
 15. Sun et al. 2020, Theoretical Biology and Medical Modelling. “Methylation-driven model for analysis of dinucleotide evolution in genomes.” A model based on the high mutation rate of methylated CpG to TpG or CpA matched most trends in dinucleotide frequency in ten vertebrate genomes. [Link](https://doi.org/10.1186/s12976-020-00122-x)
 16. WONG et al. 2001, RNA. “Substrate recognition by ADAR1 and ADAR2.” In substrates derived from four editing sites, ADAR1 and ADAR2 edited A:C mismatches more efficiently than A:U pairs or A:A and A:G mismatches. [Link](https://doi.org/10.1017/s135583820101007x)
 
-### Human reference genome
+### Block `dat1`: Human reference genome
 
 *Homo sapiens* GRCh38 assembly with GENCODE v44 annotation
 
 - [GCF_000001405.40](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/)
 
-### Rhesus macaque genome
+### Block `dat2`: Rhesus macaque genome
 
 *Macaca mulatta* Mmul_10 assembly with NCBI Annotation Release 103; hairpin locus on NC_041754.1
 
 - [GCF_003339765.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003339765.1/)
 - [NC_041754.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_041754.1)
 
-### Cynomolgus macaque genome
+### Block `dat3`: Cynomolgus macaque genome
 
 *Macaca fascicularis* T2T-MFA8v1.1 assembly, outgroup for polarizing human changes
 
 - [GCF_037993035.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037993035.2/)
 
-### Mammal assembly census
+### Block `dat4`: Mammal assembly census
 
 96 mammal genome assemblies, paired within species and across close and farther relatives
 

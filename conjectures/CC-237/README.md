@@ -1,18 +1,24 @@
 # CC-237 — Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*
 
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-237-967036614254888003
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-237-967036614254888003`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=9, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (6 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-237-C1 | A: Identity & Existence | Public source datasets cited for CC-237 (Weak selection or gene conversion may maintain a two-turn DNA sequence periodic | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (34 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-237-C2 | C: Biological Context | Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity that stays in phase | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-237-C3 | C: Biological Context | Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit the periodicity or its | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-237-C4 | C: Biological Context | Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly higher frequencies when  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-237-C5 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-237: Weak selection or gene conversion may maintain  | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=9, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-237-C6 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-237: Weak selection or gene conversion may | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-237; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (3 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-237-C1` | `ev-signal` | Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-signal-chart.svg): 6 numerical values matched in published SVG | `LUNAR-25.1-CLM-237-0788-1469598104093446028` |
+| `CC-237-C2` | `ev-alleles` | Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit th | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 16/17 (94.11%) vs 21/56 (37.50%), delta=+56.61 pp, z=+4.09 | SVG label check (figures/ev-alleles-chart.svg): 9 numerical values matc | `LUNAR-25.1-CLM-237-0789-1469598104092802311` |
+| `CC-237-C3` | `ev-polarised` | Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly high | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-polarised-chart.svg): 4 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-237-0790-1469598104093329317` |

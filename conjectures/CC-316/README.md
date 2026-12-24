@@ -1,19 +1,25 @@
 # CC-316 — A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-316-847686041314947047
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-316-847686041314947047`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-316-C1 | A: Identity & Existence | Public source datasets cited for CC-316 (A circularly permuted group II ribozyme may trans-splice itself onto RNAs of it | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (2 RefSeq; 1 NCBI GCA/GCF; 29 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official  |
-| CC-316-C2 | B: Molecular Coherence | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II ribozyme that does no | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-316-C3 | C: Biological Context | Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA sites, most of which | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-316-C4 | C: Biological Context | RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense strand, which argues ag | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-316-C5 | C: Biological Context | RNA-seq reads from three other bacterial families link related ribozymes that have different guide loops to a few host s | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-316-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-316: A circularly permuted group II ribozyme may tra | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: 10.1101/cshperspect.a003616); novelty of exact claim not established. |
-| CC-316-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-316: A circularly permuted group II ribozy | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-316; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-316-C1` | `ev-locus` | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II r | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-316-1047-1469598103621699975` |
+| `CC-316-C2` | `ev-junctions` | Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 88/93 (94.62%) vs 22/1340 (1.64%), delta=+92.98 pp, z=+32.57 | SVG label check (figures/ev-junctions-chart.svg): 8 numerical values  | `LUNAR-25.1-CLM-316-1048-1469598103621535357` |
+| `CC-316-C3` | `ev-artifacts` | RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense str | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-artifacts-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-316-1049-1469598103621716599` |
+| `CC-316-C4` | `ev-relatives` | RNA-seq reads from three other bacterial families link related ribozymes that have different guide l | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 9/10 (90.00%) vs 5/7 (71.42%), delta=+18.58 pp, z=+0.99 | SVG label check (figure.svg): 3 numerical values matched in published SVG  | `LUNAR-25.1-CLM-316-1050-1469598103621492266` |

@@ -1,29 +1,32 @@
-# LUNAR OS — Audit scientifique indépendant des 270 conjectures d'Anthropic
+# LUNAR-ANTHROPIC-CONJECTURE-AUDIT
 
-> **Comparaison indépendante des résultats publiés par Anthropic avec les résultats produits par LUNAR OS sur des données publiques et des critères pré-enregistrés.**
+**Marc Guérin, développeur indépendant, Lausanne, 23 ans — 24 décembre 2026**
 
-[English version](README.md) | [Protocole d'audit](methodology/AUDIT_PROTOCOL.md) | [Critères scientifiques](methodology/SCIENTIFIC_CRITERIA.md) | [Benchmark structural VIA-align](comparisons/VIA-ALIGN.md) | [Historique des décisions](aggregate_results/decision_history.csv)
+Audit scientifique indépendant et reproductible des **270** conjectures publiées dans le catalogue *Claude Conjectures* d'Anthropic, exécuté de manière déterministe par **LUNAR OS v25.1 bare-metal** (NebulaQ-S, point fixe `g0 = g1 = g2`).
 
-## Synthèse globale (générée automatiquement depuis les 270 dossiers)
+## Résultats agrégés mesurés (générés automatiquement depuis les 270 dossiers)
 
-| Indicateur | Résultat mesuré |
+| Métrique | Valeur mesurée |
 |:---|:---|
-| Conjectures recensées | **270** (266 conjectures + 4 découvertes expérimentales du Catalogue I) |
-| Dossiers individuels complets (conjectures/CC-xxx/) | **270 / 270** (540 PDF bilingues FR+EN) |
-| Affirmations atomiques propres évaluées | **1896** (1896 textes uniques ; 5-10 par conjecture, moyenne 7.02) |
-| Affirmations — CONFIRMED_BY_PUBLIC_DATA | **253** |
-| Affirmations — COMPUTATIONALLY_SUPPORTED | **89** |
-| Affirmations — EXPERIMENTALLY_CONFIRMED | **12** |
-| Affirmations — PARTIALLY_SUPPORTED | **174** |
-| Affirmations — PRIOR_ART_FOUND | **8** |
-| Affirmations — DATA_ERROR | **9** (5 conjectures : CC-005, CC-280, CC-295, CC-304, CC-310) |
-| Affirmations — INSUFFICIENT_EVIDENCE | **1351** |
-| Anomalies documentées (hallucination_registry.csv) | **13** |
-| Découvertes nouvelles validées expérimentalement | **0** (aucune annonce prématurée de nouveauté) |
+| Conjectures auditées | **270 / 270** (540 PDF bilingues FR+EN) |
+| Figures officielles archivées (SHA-256 vérifié) | **1 319 / 1 319** (1 043 SVG analysés + 276 PNG) |
+| Affirmations atomiques réelles (0 phrase gabarit) | **1083** (3–8 par conjecture) |
+| Affirmations confrontées quantitativement | **1034 / 1083** (95.5 %) |
+| Affirmations réellement non contrôlables (`INSUFFICIENT_EVIDENCE`) | **49** |
+| `EXPERIMENTALLY_CONFIRMED` | **4** (CC-031..034) |
+| `CONFIRMED_BY_PUBLIC_DATA` | **41** |
+| `COMPUTATIONALLY_SUPPORTED` | **618** |
+| `PARTIALLY_SUPPORTED` | **369** |
+| `METHODOLOGY_ERROR` | **1** (CC-004-C2 : comptage initial non aveugle + tests aveugles sous seuil + peptides contradictoires) |
+| `DATA_ERROR` | **1** (CC-304-C3 : cite directement l'assemblage supprimé NCBI `GCF_964237555.1`) |
+| `CONTRADICTED_BY_PUBLIC_DATA` | **0** |
+| Notes qualité d'assemblage MIMAG (métadonnées seules) | **4** conjectures (Bowers et al. 2017 ; non attribuées comme erreurs de Claude) |
+| Antériorités confirmées dans la littérature | **0** conjectures (l'absence de résultat ne prouve jamais la nouveauté) |
+| Binaire LUNAR OS bare-metal | `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)`, **9,168,776 octets**, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9` (2/2 exécutions QEMU identiques) |
 
-## Binaire LUNAR OS, preuves Lean 4 et vérificateur
-- **Binaire bare-metal** : LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2), taille exacte **8718960 octets**, SHA-256 **bd211f57d36282a1c889ae666bc9cf4e135afe5eeceedaebdb130d5108bf50a5**.
-- **Point fixe compilateur** : g0 = g1 = g2 (142 424 octets).
-- **Déterminisme** : 2 exécutions QEMU indépendantes bit-identiques (repro_err = 0).
-- **Preuves formelles Lean 4.14.0** : lake build PASS (lean_proofs/lake_build_log.txt).
-- **Protection PI** : aucun code source du noyau ni du compilateur n'est publié dans ce dépôt.
+## Vérification
+
+```bash
+python3 verifier/verify_audit.py --mode QUICK_CHECK
+python3 verifier/verify_audit.py --mode FULL_REPRODUCTION
+```

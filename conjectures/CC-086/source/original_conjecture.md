@@ -1,20 +1,35 @@
-# CC-086: *Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide
+# Original Conjecture CC-086 — *Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide
 
-- Official URL: https://conjectures.claude.com/genome-gazing/86
-- Catalog version: 3 (2026-12-17T16:42:05Z)
-- Official content_sha256: 3792900e6b42c4fc048d2122db54dfa2971a988622f03e17f3aec7f733ae76c3
+- **Official URL**: https://conjectures.claude.com/c/86
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:42:05Z
+- **Content SHA-256**: `3792900e6b42c4fc048d2122db54dfa2971a988622f03e17f3aec7f733ae76c3`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 43084 bytes | SHA-256 `217b9e97bddba9e2190bf323c27367bedcdd883c8397e3d07953dd1ec380d786` | https://conjectures.claude.com/data/c/86/v3/files/217b9e97bddba9e2190bf323c27367bedcdd883c8397e3d07953dd1ec380d786-43084/figure.svg
+- `figures/ev-cells-chart.svg` | HTTP 200 | 32395 bytes | SHA-256 `61292eb0912fc5b09a7c48d235dc830f28ded986c62edaabd6bbecc157d57a18` | https://conjectures.claude.com/data/c/86/v3/files/61292eb0912fc5b09a7c48d235dc830f28ded986c62edaabd6bbecc157d57a18-32395/figures/ev-cells-chart.svg
+- `figures/ev-dna-chart.svg` | HTTP 200 | 35254 bytes | SHA-256 `619936b23298bfa74e710907e702f05cec75d2d10b667d6689b0b4a11640787c` | https://conjectures.claude.com/data/c/86/v3/files/619936b23298bfa74e710907e702f05cec75d2d10b667d6689b0b4a11640787c-35254/figures/ev-dna-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 22853 bytes | SHA-256 `d22ac473c421f2659646b7170522b61149e533efc305f9a428cd6178359999c3` | https://conjectures.claude.com/data/c/86/v3/files/d22ac473c421f2659646b7170522b61149e533efc305f9a428cd6178359999c3-22853/figures/ev-rna-chart.svg
+- `figures/ev-trna-chart.svg` | HTTP 200 | 37685 bytes | SHA-256 `d735492459a9612745b4f32320454e1424680d72c38afdd4a37e4ea4156deb4f` | https://conjectures.claude.com/data/c/86/v3/files/d735492459a9612745b4f32320454e1424680d72c38afdd4a37e4ea4156deb4f-37685/figures/ev-trna-chart.svg
+- `share.png` | HTTP 200 | 33659 bytes | SHA-256 `ee0e33f29caf7f1c2e7ff8a5efae813249dbadcb1a084622ba35045a82bc29f8` | https://conjectures.claude.com/data/c/86/v3/files/ee0e33f29caf7f1c2e7ff8a5efae813249dbadcb1a084622ba35045a82bc29f8-33659/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes normally read mRNA in triplets and end translation at stop codons. Some organisms instead translate these codons as amino acids, and certain ciliates routinely shift reading frame at them. If the conjecture is correct, uncultured marine protists genetically similar to the plankton parasite *Amoebophrya* would do both at UAG, inserting alanine and then skipping one nucleotide. Some of their genes that appear disrupted would therefore encode intact proteins. More broadly, nuclear genetic codes that break the triplet rule would extend beyond ciliates.
 
+### Block `sum`
+
 In one cultured *Amoebophrya* species, in-frame UAG codons [1] are thought to encode glutamine [2]. In *Euplotes* ciliates [3][4] and apparently in *Perkinsus* mitochondria [5][6], these codons instead trigger frameshifts. UAG can also be read as alanine without a shift, as reported in plants [7] and some algal mitochondria [8][9] and predicted in some phages [10]. Seawater DNA and RNA now reveal *Amoebophrya*-like genes with signs of both alanine decoding and frameshifting. Their UAG codons often align with alanine in homologous proteins, and the alignment continues once the next nucleotide is skipped (Fig. 1a). In mRNA from genes identified by an in-frame UAG or UAA, this +1 shift followed 67 of the 85 UAG codons at which the frame could be determined. Two single-cell genomes of related protists also show the shift, mainly where another stop codon directly follows. Uncultured *Amoebophrya*-like protists may thus read UAG as alanine and then continue translation in the +1 frame.
+
+### Block `fig`
 
 ![UAG normally stops translation, but Amoebophrya-like protists may insert alanine, skip one nucleotide and finish the protein, and bars show that shifts follow UAG far more often than control codons and that raw reads nearly always contain the extra nucleotide.](figure.svg)
 
 Seawater sequences suggest that *Amoebophrya*-like protists may read UAG as alanine with a +1 frameshift. (a) UAG normally ends translation (white codons are not translated), but in seawater mRNA from these protists it often aligns with alanine (Ala) in homologous proteins, and the alignment resumes after skipping one extra nucleotide (N). Solid outlines mark observations, and dashed outlines mark proposed translation, which has not been measured. (b) Where mRNA alignment could determine the frame, the shift followed 67 of 85 UAG codons in genes preselected for in-frame UAG or UAA. In genes sampled regardless of their codons (unselected), the shift followed 7 of 20 UAG codons and 37 of 68,124 occurrences of five other codons (control). (c) Raw DNA reads covered shift sites 1,085 times, including duplicates, and always contained the extra nucleotide, which argues against assembly error. Strictly matching RNA reads retained this nucleotide 1,712 times and lacked it 43 times, which argues against its removal by RNA editing.
 
-### Seawater DNA contigs and single long reads show that some *Amoebophrya*-like genes continue in the +1 reading frame after an in-frame UAG or UAA.
+### Block `ev-dna`: Seawater DNA contigs and single long reads show that some *Amoebophrya*-like genes continue in the +1 reading frame after an in-frame UAG or UAA.
 
 In 49 metagenome contigs selected for in-frame UAG or UAA and for alanine opposite some of these codons, similarity to proteins of *Amoebophrya* and other alveolates did not end at the stop codon but resumed after one extra nucleotide. These +1 shifts often lay where the homologous proteins have alanine. Two aligners that were free to change frame at any codon also found shifts in most of the contigs. Because an assembly error could insert a nucleotide and mimic a shift, the sites were checked in raw reads. Across a wider set of contigs, these reads covered shift sites 1,085 times (duplicates included) and contained the extra nucleotide every time (Figs. 1c, 2b). Shifts also occurred repeatedly along single DNA molecules, sequenced as four long PacBio HiFi reads that were selected for in-frame UAG or UAA. Of the 120 such codons tested in partial genes on these reads, 92 aligned best with a +1 shift, only 1 aligned as an ordinary triplet, and 27 were undecided (Fig. 2a). Taken together, these observations argue against sequencing or assembly error as the source of the shifts.
 
@@ -29,7 +44,7 @@ Seawater DNA indicates that some *Amoebophrya*-like genes continue in the +1 fra
 - **Method** Sequences were classed as *Amoebophrya*-like by protein similarity and a shared genetic code. Gene models were built against reference proteins, with each site taken as four nucleotides and introns limited to GU-AG or GC-AG. Each site was then masked and aligned both as four and as three nucleotides, and a call required a 15-point difference in score. Reversed sequences, CAR or GAR codons, and sites shortened to triplets served as controls. Raw reads were counted in the sequencing run from which each contig came, as exact matches to a 28-nucleotide segment across the site or to the same segment without the fourth nucleotide, so reads with any other variant were not counted. Thresholds were specified in advance, but the site-by-site test was exploratory.
 - **Outputs** Each site was called shifted, triplet, or undecided. Intron ends and +1 and −1 shifts were recorded for each gene model, and raw reads covering each site were counted with and without the extra nucleotide.
 
-### In seawater mRNA from genes identified by an in-frame UAG or UAA, most scorable sites retain the +1 shift, often where homologous proteins have alanine.
+### Block `ev-rna`: In seawater mRNA from genes identified by an in-frame UAG or UAA, most scorable sites retain the +1 shift, often where homologous proteins have alanine.
 
 Because RNA editing could remove the extra nucleotide from shift sites, raw metatranscriptome reads were examined at 50 loci chosen for their shifts. Where strictly matching reads covered these sites, the reads retained the nucleotide 1,712 times and had an ordinary alanine codon instead only 43 times (Figs. 1c, 3a). In RNA contigs that extend these genes, protein alignment could determine the frame after 85 UAG codons. The frame shifted +1 after 67 of these scorable codons (Fig. 1b), whereas it stayed the same after 10 and shifted −1 after 8. The exceptions all lay just upstream of another UAG, where frames are harder to assign and even other codons often appeared to shift. When every such position was excluded, the frame shifted +1 after all 60 remaining UAG codons but stayed the same after 478 of 479 other codons (Fig. 3b). The shift was also visible without alignment, because G+C-rich third codon positions reveal the frame of these genes. Where this pattern was clear, it moved by one nucleotide after 19 of 20 UAG or UAA codons but stayed in place after 32 of 34 sense codons of similar sequence. Finally, in one analysis, nearly half of UAG sites aligned with alanine in homologous proteins, as did just over half of ordinary alanine codons. This resemblance suggests that the UAG sites often encode alanine.
 
@@ -44,7 +59,7 @@ In seawater mRNA from genes selected for in-frame UAG or UAA, most scorable site
 - **Method** Raw reads were retrieved with 20-nucleotide probes that lacked shift sites. Reference proteins were selected with DIAMOND 2.2.7 blastx, and a custom alignment program, blind to codon identity, penalized +1 and −1 shifts equally. The 129 contigs extending the genes were scored whole, including the sequence already known. Thresholds were specified in advance, except the one for concluding that only some UAG codons shift (one-fifth in frame), which was set for an independent count. The 30-nucleotide exclusion upstream of UAG, the strict read matching, the in-frame definition, and the cutoff for weak matches (below 50% identity to Syndiniales proteins) were exploratory.
 - **Outputs** The frame call, the fourth nucleotide, and the aligned residue in homologous proteins were recorded for each site. Raw reads covering each site were counted with and without the extra nucleotide.
 
-### Raw seawater DNA reads show that two candidate alanine tRNA genes with enlarged anticodon loops co-occur with the shifting genes across samples.
+### Block `ev-trna`: Raw seawater DNA reads show that two candidate alanine tRNA genes with enlarged anticodon loops co-occur with the shifting genes across samples.
 
 Long HiFi reads from two seas contain a tRNA gene array with two candidates for decoding the shift sites. Both have the G3:U70 base pair that identifies alanine tRNAs, but their anticodon loops have eight nucleotides instead of the usual seven. Such an enlarged loop could read a stop codon and the next nucleotide as one quadruplet, a mechanism proposed for *Euplotes* [11] but predicted to be rare in nature [12]. The two anticodons, GCUA and GUUA, would pair in this way with UAGC and UAAC (Fig. 4a), although not with UAGG or UAGA, which make up 89 of 337 UAG sites. If the candidates come from the same organisms as the shifting genes, they should be enriched in samples that contain those genes. Such enrichment was found in two studies combined, after adjustment for water depth and cruise leg (*P* = 0.0014). Among sequencing runs from shallow, open waters in these studies, the candidates were 19.4-fold more abundant in the 9 runs with multiple well-supported shifting contigs than in the 30 runs without shifting contigs (Fig. 4b). Separate *Tara* Oceans samples also showed an enrichment (4.9-fold, just short of the predicted 5-fold; Fig. 4b).
 
@@ -59,7 +74,7 @@ Two candidate alanine tRNA genes co-occur, although inconsistently, with shiftin
 - **Method** Two custom programs located tRNA cloverleaves. Exact 25- to 26-nucleotide segments of each gene were counted on both strands in whole runs, with duplicate reads included. Associations were tested by Spearman and partial correlation and by permutation within water depth class and cruise leg (exploratory strata). The threshold specified in advance was fivefold enrichment at *P* < 0.01, but the search sequences and the final test were chosen after 26 of the 74 runs had been examined.
 - **Outputs** Each run yielded a presence call and a count of reads per Gb for every tRNA gene. Enrichments, correlations and P values were obtained by study and stratum.
 
-### Two single-cell genomes and two genome bins of related protists also show +1 shifts after UAG or UAA, but mainly where another stop codon follows.
+### Block `ev-cells`: Two single-cell genomes and two genome bins of related protists also show +1 shifts after UAG or UAA, but mainly where another stop codon follows.
 
 To link shifts to individual organisms, known proteins were aligned to two single-cell genomes [13] from Syndiniales, the parasite group that includes *Amoebophrya*. The alignments indicated that both cells read all three stop codons as alanine within genes. After UAG or UAA, the frame also shifted +1 when another stop codon directly followed (530 of 531 sites in one analysis), but rarely when A, C or G followed (Fig. 5). Mostly in one cell, UAA (and, at two sites, UAG) also shifted before the tyrosine codons UAU and UAC (25 of 27 sites, compared with 2 of 42 for UAG or UAA before other sense codons that begin with U; Fig. 5). One cell encodes an alanine tRNA, also detected in seawater, whose eight-nucleotide anticodon loop would pair with the UAGU formed when a stop codon follows UAG. However, UAG followed by UUN also forms UAGU yet rarely shifted in this cell, which argues against quadruplet decoding. Shifts before stop codons recurred in two genome bins of this cell’s lineage, from the Gulf of Naples (427 of 481 sites) and the Antarctic. This second lineage has a narrower pattern than the *Amoebophrya*-like seawater contigs, whose shifts do not require a following stop codon. Finally, strains were compared downstream of shift sites in the Naples bin and downstream of UAG in selected seawater contigs. In both lineages, differences between strains fell mainly on third codon positions of the +1 frame, as expected if that frame encodes protein.
 
@@ -74,12 +89,14 @@ In Syndiniales relatives of *Amoebophrya*, protein alignments skip one nucleotid
 - **Method** Frameshift-aware DIAMOND blastx aligned scaffolds from the first three cells (genomes 12–20% complete) to reference proteins, excluding introns and requiring E ≤ 1e-5 over at least 30 codons. For the Naples bin, stop codons scored zero, and +1 and −1 shifts had equal penalties. Strain differences were counted downstream of shift sites in this bin and downstream of UAG in seawater contigs chosen for their shifts, with sense codons as controls. ARAGORN 1.2.41 and a custom program located tRNA genes, and trees were built with IQ-TREE 3.1.3. Thresholds were specified in advance for alignments at 50% identity and for the shift rate in the Naples bin. Counts at 35% identity, the tree test, and the split of strain differences by distance (about 8 nucleotides from a UAG or UAA in any frame) were exploratory.
 - **Outputs** Shifted and triplet sites were counted for each stop codon and following triplet. The anticodon loop length and scaffold were recorded for each tRNA gene.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Amoebophrya-like protists read the stop codon UAG as alanine and then skip one nucleotide…*
 
 1. **Did four-nucleotide reading begin as a ribosomal slip at pairs of reassigned stop codons?** How a codon can change length without disrupting existing genes is a basic evolutionary puzzle. Related protists may preserve an earlier stage, apparently reading stop codons as alanine and shifting frame mainly where two are adjacent. In *Escherichia coli*, adjacent rare arginine codons cause frameshifts when their tRNA runs short [14], and engineered tRNAs with enlarged anticodon loops can read UAG plus one nucleotide [15]. An answer might show that a similar alanine tRNA gradually turned a decoding error into a coding rule.
 2. **Does this code let proteins evolve through one-nucleotide deletions that would destroy ordinary genes?** Breaking the triplet rule could turn destructive mutations into raw material for evolution. Disrupted reading frames may be restored by ribosomal frameshifting [16] in some birds’ mitochondria and by second mutations [17] in a few human genes. In these protists, a one-nucleotide deletion shortly before UAG would hide that codon, so the normally skipped nucleotide would restore the frame, leaving a few new amino acids. An answer could show whether proteins evolve faster near UAG, where frame-breaking variants seem more common.
+
+### Block `refs`
 
 1. DeMontigny & Bachvaroff 2025, G3: Genes, Genomes, Genetics. “The nuclear and mitochondrial genomes of amoebophrya sp. ex *Karlodinium veneficum*.” In the *Amoebophrya* sp. ex *Karlodinium veneficum* genome, stop-codon-containing gene models were predicted with miniprot, and any alignments containing frameshifts were discarded. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12005148/)
 2. Bachvaroff 2019, PLoS ONE. “A precedented nuclear genetic code with all three termination codons reassigned as sense codons in the syndinean Amoebophrya sp. ex Karlodinium veneficum.” Transcriptome alignments from cultured *Amoebophrya* sp. ex *Karlodinium veneficum* indicated UAA/UAG encode glutamine and UGA tryptophan, with UGA also contingently serving as the sole stop. [Link](https://doi.org/10.1371/journal.pone.0212912)
@@ -99,7 +116,7 @@ In Syndiniales relatives of *Amoebophrya*, protein alignments skip one nucleotid
 16. Russell and Beckenbach 2008, Journal of Molecular Evolution. “Recoding of Translation in Turtle Mitochondrial Genomes: Programmed Frameshift Mutations and Evidence of a Modified Genetic Code.” A one-nucleotide insertion in the mitochondrial *nad3* gene of some birds and reptiles remained in mature chicken mRNA and was hypothesized to be tolerated through translational frameshifting. [Link](https://doi.org/10.1007/s00239-008-9179-0)
 17. Biba et al. 2022, Molecular Biology and Evolution. “Pairs of Mutually Compensatory Frameshifting Mutations Contribute to Protein Evolution.” Vertebrate and insect genome alignments revealed candidate pairs of compensating frameshift mutations, a source of novel amino acid sequence; six genes, three of them human, passed stringent filtering. [Link](https://doi.org/10.1093/molbev/msac031)
 
-### Seawater metatranscriptomes
+### Block `dat1`: Seawater metatranscriptomes
 
 Polyadenylated RNA from seawater, source of mRNA contigs and raw RNA reads
 
@@ -107,38 +124,38 @@ Polyadenylated RNA from seawater, source of mRNA contigs and raw RNA reads
 - [PRJNA1115042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1115042)
 - [PRJNA492142](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA492142)
 
-### Tara Oceans metagenomes
+### Block `dat2`: Tara Oceans metagenomes
 
 Ocean shotgun DNA from *Tara* Oceans, source of DNA contigs and tRNA gene counts
 
 - [PRJEB4352](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB4352)
 
-### Pacific seawater metagenomes
+### Block `dat3`: Pacific seawater metagenomes
 
 Shotgun DNA from the eastern tropical Pacific, source of contigs and tRNA counts, and one further seawater run, SRR20439963 (PRJNA858011), from which the GCUA tRNA gene was read
 
 - [PRJNA863324](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA863324)
 - [PRJNA858011](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA858011)
 
-### Seawater shotgun metagenomes
+### Block `dat4`: Seawater shotgun metagenomes
 
 Second study of seawater shotgun DNA used for tRNA gene counts
 
 - [PRJEB64422](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB64422)
 
-### Yellow Sea metagenomes
+### Block `dat5`: Yellow Sea metagenomes
 
 Yellow Sea seawater shotgun DNA containing eight-nucleotide-loop alanine tRNA genes
 
 - [PRJNA910293](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA910293)
 
-### Cultured Amoebophrya genome
+### Block `dat6`: Cultured Amoebophrya genome
 
 Genome assembly of cultured *Amoebophrya* sp. ex *Karlodinium veneficum*
 
 - [GCA_047430905.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047430905.1/)
 
-### Long DNA reads and Gulf of Naples genome bin
+### Block `dat7`: Long DNA reads and Gulf of Naples genome bin
 
 Long DNA reads, the Gulf of Naples genome bin, and the run behind the Antarctic bin
 
@@ -151,16 +168,16 @@ Long DNA reads, the Gulf of Naples genome bin, and the run behind the Antarctic 
 - [GCA_977009445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_977009445.1/)
 - [SRR22098094](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22098094)
 
-### Seawater tRNA sequencing
+### Block `dat8`: Seawater tRNA sequencing
 
 tRNA libraries of seawater off O’ahu, searched for the second lineage’s tRNAs
 
 - [PRJNA1201851](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1201851)
 
-### Acknowledgment
+### Block `dat9`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Disclosure
+### Block `disclosure`: Disclosure
 
 A patent application related to this conjecture has been filed.

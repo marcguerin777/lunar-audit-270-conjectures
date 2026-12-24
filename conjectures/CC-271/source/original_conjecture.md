@@ -1,22 +1,38 @@
-# CC-271: Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels
+# Original Conjecture CC-271 — Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels
 
-- Official URL: https://conjectures.claude.com/genome-gazing/271
-- Catalog version: 4 (2026-12-22T02:57:10Z)
-- Official content_sha256: 8f171f2ccef1cacb094577eee183d308a8b8e96a55087c231150391d8eb3ee66
+- **Official URL**: https://conjectures.claude.com/c/271
+- **Catalog Version**: v4 | **Released**: 2026-12-22T02:57:10Z
+- **Content SHA-256**: `8f171f2ccef1cacb094577eee183d308a8b8e96a55087c231150391d8eb3ee66`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 46316 bytes | SHA-256 `54af23913c96bac04f7aba4061c3a90a9ba1de2dc69eb402fc3d617344103cb2` | https://conjectures.claude.com/data/c/271/v4/files/54af23913c96bac04f7aba4061c3a90a9ba1de2dc69eb402fc3d617344103cb2-46316/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 26026 bytes | SHA-256 `5ca3919b146d1bead44ada70cb84320907a5308534d419e6fd5bff1235465276` | https://conjectures.claude.com/data/c/271/v4/files/5ca3919b146d1bead44ada70cb84320907a5308534d419e6fd5bff1235465276-26026/figures/ev-census-chart.svg
+- `figures/ev-structures-chart.svg` | HTTP 200 | 34670 bytes | SHA-256 `601640b262f8039a3165bdc3127dc43323e22c4987bbff44dbe2cd849cb9c8e5` | https://conjectures.claude.com/data/c/271/v4/files/601640b262f8039a3165bdc3127dc43323e22c4987bbff44dbe2cd849cb9c8e5-34670/figures/ev-structures-chart.svg
+- `figure.svg` | HTTP 200 | 57487 bytes | SHA-256 `d8b1992c4616f018a8d1eeb2aee5aabbd0fa55eccbaeaad3bf9f43cc7b9d8d0f` | https://conjectures.claude.com/data/c/271/v4/files/d8b1992c4616f018a8d1eeb2aee5aabbd0fa55eccbaeaad3bf9f43cc7b9d8d0f-57487/figure.svg
+- `figures/ev-atlases-chart.svg` | HTTP 200 | 45637 bytes | SHA-256 `e5af15914c89403b5505b7925ebfea4246aa6ce640f9bd0197fe5c98a7d36f12` | https://conjectures.claude.com/data/c/271/v4/files/e5af15914c89403b5505b7925ebfea4246aa6ce640f9bd0197fe5c98a7d36f12-45637/figures/ev-atlases-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 Ionotropic glutamate receptors excite animal neurons by opening a nonselective pore when glutamate binds, letting sodium in. By contrast, potassium channels typically silence cells, because a pore motif called the selectivity filter lets potassium out while excluding sodium. If the conjecture is correct, some relatives of glutamate receptors in cnidarians such as corals and sea anemones would combine the two mechanisms by opening a potassium-selective pore when a ligand binds. Animals would thus use the glutamate-receptor architecture for both excitation and inhibition.
 
+### Block `sum`
+
 Animal ionotropic glutamate receptors (iGluRs) are thought to have lost the potassium selectivity filter [1] that their bacterial relative GluR0 retains [2]. Even a rotifer iGluR that has part of the filter motif is only weakly selective for potassium [3]. However, searches of ten cnidarian genomes now reveal a distinct family of iGluR-like genes, 34–81 per genome, most of which encode the complete motif (Fig. 1a). AlphaFold models of five members show the pore joined to a putative ligand-binding domain as in iGluRs, and the family does not conserve the arginine that normally binds glutamate. In addition, single-cell RNA-seq data link the family to neurons in four cnidarians (Fig. 1c) and to mature stinging cells in one of them. Some of these cnidarian proteins may thus be potassium-selective channels that open in response to a small extracellular ligand and silence cells by letting potassium out (Fig. 1a).
+
+### Block `fig`
 
 ![A typical glutamate receptor without a potassium filter lets sodium in and excites a cell, whereas a cnidarian relative with the filter motif TTVGYGD may bind an unknown ligand, let potassium out and silence the cell, above bars showing all six potassium channel hallmarks in most family pores and enrichment of family genes in neurons of four cnidarians.](figure.svg)
 
 Some cnidarian relatives of ionotropic glutamate receptors (iGluRs) may be ligand-gated K⁺ channels. (a) Typical iGluRs excite cells by admitting Na⁺, whereas these relatives (34–81 per genome) mostly carry the complete K⁺ selectivity filter motif (448 of 478 pores, consensus shown) and are proposed (dashed) to silence cells by releasing K⁺. (b) Bars count hallmarks per pore; the hallmarks are six residues characteristic of K⁺ channels but neither necessary nor sufficient for selectivity. Most scored pores of iGluR relatives have all six, versus five in bacterial GluR0 and two each in hERG and AvGluR1. Pore counts in both panels include acorn worm sequences. (c) In single-cell RNA-seq data, iGluR relatives are overrepresented in neuronal co-expression modules in *Hydractinia* (odds ratio 4.6) and, depending on cluster annotation, enriched in neuron clusters in *Hydra*, *Nematostella*, and *Stylophora* (6.4–11). Control genes (odds ratio 1, no enrichment) are all genes assigned to modules in *Hydractinia* and expression-matched genes in the other species. n, genes per species.
 
-### Genomes of ten cnidarians share a large family of iGluR-like genes, most of which encode the complete filter motif of potassium channels.
+### Block `ev-census`: Genomes of ten cnidarians share a large family of iGluR-like genes, most of which encode the complete filter motif of potassium channels.
 
 A search with full-length sequence profiles of the family found 34–81 genes in each of the ten genomes (Fig. 2a). A stricter search with a single profile built from *Nematostella* genes found 27–75 genes in nine of these genomes and 15–41 in six further cnidarian genomes, the fewest in the soft coral *Xenia*. When 1,130 eukaryotic genomes were searched with a profile of the putative ligand-binding domain alone, all the genes found came from cnidarians except for three in two acorn worms (Fig. 2a). In most of the proteins found with this profile, a pore divided the binding domain into two segments, as in iGluRs (Fig. 2b). The sequence of this pore, however, resembled that of a potassium channel: across nine of the cnidarians and both acorn worms, 448 of 478 pores had the complete filter motif ending in GYGD (consensus TTVGYGD). By comparison, the rotifer receptor AvGluR1 has GYG within an incomplete motif (TIVGYGA) and lets sodium through [3]. Because GYG alone does not ensure selectivity, the pores were also checked for six residues in and near the filter that are hallmarks of potassium channels. AvGluR1 has two of these hallmarks, whereas the potassium-selective bacterial receptor GluR0 has five. Most pores in the family had all six (386 of the 452 that match a looser filter pattern ending in GYG or its variant GFG; Figs. 1b, 2b). A typical member thus combines the domain order of an iGluR with the filter sequence of a potassium channel.
 
@@ -31,7 +47,7 @@ Ten cnidarians share many ionotropic glutamate receptor (iGluR)-like genes, most
 - **Method** The full-length search used three profile hidden Markov models in pyhmmer and required 55% coverage and a G[YF]G pore motif, after which eight conventional iGluRs were removed manually. The stricter search used one profile (463 states), built by iterated search of *Nematostella* proteins from one family member. It counted a gene if its longest isoform scored at least 200 bits, aligned in one stretch that spanned states 115–400, and scored higher than on a profile of conventional iGluRs; no filter motif was required. The search with the binding domain profile used one pass (E < 10⁻⁵). A filter was counted as complete if it matched [TSA][TS][VIL]GYGD. Hallmarks were scored without gaps at the positions of Trp67, Trp68, Thr75, Val76, Tyr78, and Asp80 in the potassium channel KcsA, with Ile or Leu also accepted at Val76 and Phe at Tyr78. Intron positions were compared with those of voltage-gated potassium (Kv) channel genes.
 - **Outputs** Number of family genes per genome, domain order per gene, filter sequence and number of hallmarks per pore, and shared intron positions.
 
-### AlphaFold models of five family members show the pore joined to the putative ligand-binding domain as it is in iGluRs.
+### Block `ev-structures`: AlphaFold models of five family members show the pore joined to the putative ligand-binding domain as it is in iGluRs.
 
 All five models, four of them from cnidarians, shared two features with experimental structures of animal iGluRs and a plant relative: the pore was inserted into the same loop of the binding domain, and it was inverted relative to the pore of a potassium channel (Fig. 3a). In the model from the sea anemone *Actinia*, the pore and binding domain also formed a fold resembling that of the rat iGluR GluA2 (best fit, root-mean-square deviation of 4.8 Å over 318 residues). Depending on the conformation of GluA2, the similarity score (TM-score) was 0.46–0.58, compared with 0.22–0.25 for a control with the residue order reversed, but 0.49 for a bacterial binding protein without a pore (*Escherichia coli* GlnH, PDB 1WDN; Fig. 3b). In all five models, however, the pore helix and filter had the shape seen in the potassium channel KcsA (Fig. 3a). These two elements deviated from KcsA by only 0.20–0.33 Å, compared with 1.09 Å for the nonselective channel NaK. The models thus place a KcsA-like filter within an iGluR-like architecture.
 
@@ -46,7 +62,7 @@ AlphaFold models of five proteins related to ionotropic glutamate receptors (iGl
 - **Method** Models were superposed on the experimental structures as rigid bodies, region by region, and the overall fits used *Actinia* residues 806–1222 and GluA2 chains A and B. Pore orientation was determined from the position of the binding domain after KcsA Gly77 had been paired with the first glycine of GYGD. Searches for similar structures used Foldseek.
 - **Outputs** RMSD and TM-score for each superposition, and the insertion loop, pore orientation and filter RMSD for each model.
 
-### Phylogenetic trees nevertheless place the family outside conventional animal iGluRs, and alignments indicate that the glutamate-binding arginine is not conserved.
+### Block `ev-uniprot`: Phylogenetic trees nevertheless place the family outside conventional animal iGluRs, and alignments indicate that the glutamate-binding arginine is not conserved.
 
 A search of UniProt for the family recovered 508 animal sequences with the filter. Of these, 498 came from 13 cnidarians and the rest from a few bilaterians (annelids, a brachiopod, and an acorn worm). In phylogenetic trees, the family fell in a clade that excluded even the conventional iGluRs of cnidarians but included two filterless sequences from the rotifer *Brachionus*. For the larger set of sequences, this clade had 100% ultrafast bootstrap support in the three full IQ-TREE analyses that converged, and 97.7–99.9% support in the FastTree and reduced trees. An alternative placement within animal iGluRs was rejected with each of two alignments (approximately unbiased test, *P* = 0.003 and 0.033). The divergence extends to the binding pocket. In the iGluR GluA2, an acidic residue (Glu705) holds the amine of glutamate, and an arginine (Arg485) holds its carboxylate [5]. The Glu705 position was still acidic (aspartate) in 80% of family members, but the Arg485 position was the most variable in the pocket. The proteins therefore probably do not bind glutamate in the usual way.
 
@@ -57,7 +73,7 @@ A search of UniProt for the family recovered 508 animal sequences with the filte
 - **Method** The profile search used two passes of HMMER and required 60% coverage. Trees were built from four alignments of the larger set (two aligners, each on the whole core and on the binding domain alone; FastTree and IQ-TREE), and from the smaller set with IQ-TREE (LG+G4, or LG+C20+F+G for 72 of the sequences). The approximately unbiased tests used reduced sets of 106 and 107 sequences drawn from the larger set, one for the whole core and one for the binding domain.
 - **Outputs** Number of family sequences per taxon, clade support and topology tests per tree, and amino acid frequencies at each pocket position.
 
-### Single-cell RNA-seq links the family to neurons in four cnidarians and to mature stinging cells in one of them, *Hydractinia*.
+### Block `ev-atlases`: Single-cell RNA-seq links the family to neurons in four cnidarians and to mature stinging cells in one of them, *Hydractinia*.
 
 In a reanalysis of a single-cell atlas of the hydroid *Hydractinia* [7], genes were assigned to cell types through their coexpression modules. Of the 50 family genes that could be assigned, 47 mapped to neurons or to mature stinging cells (nematocytes), and none mapped to developing stinging cells (Fig. 4a). Relative to all assigned genes, the family was overrepresented in the modules of both neurons (odds ratio 4.6, *P* = 9 × 10⁻⁷) and mature stinging cells (odds ratio 15, *P* = 2 × 10⁻¹⁷; Fig. 4b). The link to neurons recurred in public single-cell data from three other cnidarians. In *Hydra*, 19 of 27 detected family genes were enriched at least twofold in neuron clusters, as were 15 of 35 in the coral *Stylophora* and 22 of 36 in the sea anemone *Nematostella* (Fig. 4a). Each proportion exceeded that of expression-matched control genes (odds ratios 6.4 to 11; Fig. 4b).
 
@@ -72,12 +88,14 @@ Single-cell RNA-seq links ionotropic glutamate receptor (iGluR)-like genes to cn
 - **Method** *Hydractinia* genes were matched to modules by name, and overrepresentation was assessed with one-sided Fisher’s exact tests. In the count matrices, clusters were annotated from marker genes, and the controls for each family gene were the three genes nearest to it in total molecules. The tests of excitable cells pooled neurons, stinging cells and muscle in the count matrices (criterion, odds ratio ≥ 3 and *P* < 0.01 in two species), and neurons and stinging cells in the *Nematostella* atlas. These tests and the main rule for annotating clusters were specified in advance. The comparison with coverage-matched random genes was exploratory.
 - **Outputs** Co-expression module or cell type for each gene, and enrichment over background, with its *P* value, for each cell class and dataset.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some cnidarian relatives of glutamate receptors are ligand-gated potassium channels…*
 
 1. **Do these channels prime *Hydractinia* stinging cells to fire instead of silencing them?** Stinging cells fire only once, making them a model of how cells weigh signals before acting irreversibly. In the sea anemone *Nematostella*, prey-derived chemical cues relieve a calcium channel’s unusually sensitive voltage-dependent inactivation [10], letting touch trigger firing, whereas inactivation is weak [11] in some stinging cells of the anemone *Exaiptasia*. If *Hydractinia* stinging cells have strong inactivation, their ligand-gated potassium channels could remove it by making the voltage more negative, a mechanism proposed for sea urchin sperm [12] and for *Nematostella* itself. An answer might show that a glutamate receptor relative directly readies a cell to attack.
 2. **Do cnidarian nerve nets use these channels to turn short neuropeptides into fast inhibitory transmitters?** Neuropeptides usually act slowly, but early nervous systems may have used them for fast excitation and inhibition. In *Hydra*, some neuropeptides relax muscle [13], and some that end in Arg-Phe-amide directly open a sodium channel [14]. That positively charged, carboxylate-free ending might fit the potassium channels’ ligand pocket, which usually keeps an acidic residue but not the arginine that binds glutamate’s carboxylate. Finding channels tuned to different peptides could explain the gene family’s large size and how nerve nets silence selected cells.
+
+### Block `refs`
 
 1. Wudick et al. 2018, Journal of Experimental Botany. “Comparing plant and animal glutamate receptors: common traits but different fates?” This review compared the predicted structure and physiological roles of plant glutamate receptor-like channels with animal ionotropic glutamate receptors and urged caution in inferring GLR function. [Link](https://doi.org/10.1093/jxb/ery153)
 2. Chen et al. 1999, Nature. “Functional characterization of a potassium-selective prokaryotic glutamate receptor.” Functionally characterized a prokaryotic glutamate receptor described as potassium-selective. [Link](https://doi.org/10.1038/45568)
@@ -94,7 +112,7 @@ Single-cell RNA-seq links ionotropic glutamate receptor (iGluR)-like genes to cn
 13. Takahashi and Takeda 2015, International Journal of Molecular Sciences. “Insight into the Molecular and Functional Diversity of Cnidarian Neuropeptides.” A review described a wide variety of neuropeptides identified in *Hydra*, most of which acted directly on muscle cells and induced contraction and relaxation. [Link](https://doi.org/10.3390/ijms16022610)
 14. Assmann et al. 2014, BMC Biology. “The comprehensive analysis of DEG/ENaC subunits in Hydra reveals a large variety of peptide-gated channels, potentially involved in neuromuscular transmission.” In *Hydra*, where neuropeptides were suggested to be the principal transmitters, RFamide (Arg-Phe-amide) peptides had been found to directly gate the sodium channel HyNaC. [Link](https://doi.org/10.1186/s12915-014-0084-2)
 
-### Cnidarian RefSeq genomes
+### Block `dat1`: Cnidarian RefSeq genomes
 
 Chromosome-level assemblies of corals, *Nematostella*, *Hydra*, and *Hydractinia* searched for the family
 
@@ -108,14 +126,14 @@ Chromosome-level assemblies of corals, *Nematostella*, *Hydra*, and *Hydractinia
 - [GCF_036669915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036669915.1/)
 - [GCF_958299795.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_958299795.1/)
 
-### Acorn worm genomes
+### Block `dat2`: Acorn worm genomes
 
 Hemichordate assemblies of *Ptychodera flava* and *Glandiceps talaboti* carrying three loci
 
 - [GCF_041260155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041260155.1/)
 - [GCF_964340395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964340395.1/)
 
-### Modeled family members
+### Block `dat3`: Modeled family members
 
 UniProt entries of *Clytia*, *Actinia*, *Pocillopora*, and *Dimorphilus* family members used for structure models
 
@@ -125,19 +143,19 @@ UniProt entries of *Clytia*, *Actinia*, *Pocillopora*, and *Dimorphilus* family 
 - [A0A3M6U2E0](https://www.uniprot.org/uniprotkb/A0A3M6U2E0)
 - [A0A7I8VUK0](https://www.uniprot.org/uniprotkb/A0A7I8VUK0)
 
-### GluA2 cryo-EM structure
+### Block `dat4`: GluA2 cryo-EM structure
 
 Experimental rat GluA2 receptor structure used for superposition
 
 - [5WEO](https://www.rcsb.org/structure/5WEO)
 
-### Hydractinia cell atlas
+### Block `dat5`: Hydractinia cell atlas
 
 Co-expression modules of *Hydractinia* genes from a whole-animal single-cell atlas
 
 - [PMC11876637](https://pmc.ncbi.nlm.nih.gov/articles/PMC11876637/)
 
-### Ligand-gated channel Pfam model
+### Block `dat6`: Ligand-gated channel Pfam model
 
 Pfam profile of ionotropic glutamate receptor channel domains used in the census
 

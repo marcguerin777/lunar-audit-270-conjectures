@@ -1,20 +1,34 @@
-# CC-281: A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin
+# Original Conjecture CC-281 — A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin
 
-- Official URL: https://conjectures.claude.com/genome-gazing/281
-- Catalog version: 4 (2026-12-17T16:42:09Z)
-- Official content_sha256: 960bf42c5c86c2c8828469c76c472340e8d0061a58f7e7aa626ddaf1fb9bdf2a
+- **Official URL**: https://conjectures.claude.com/c/281
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:42:09Z
+- **Content SHA-256**: `960bf42c5c86c2c8828469c76c472340e8d0061a58f7e7aa626ddaf1fb9bdf2a`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 38897 bytes | SHA-256 `6ab2ca1036d6b1033cdee95d472cf8b38d4e8203f9fe16b9149e8bc1fcfc4f49` | https://conjectures.claude.com/data/c/281/v4/files/6ab2ca1036d6b1033cdee95d472cf8b38d4e8203f9fe16b9149e8bc1fcfc4f49-38897/figure.svg
+- `share.png` | HTTP 200 | 32170 bytes | SHA-256 `6b3e368dfa2a85e6ce50c18c33097416e6b4713992cbeba3578e69b4adc04e1d` | https://conjectures.claude.com/data/c/281/v4/files/6b3e368dfa2a85e6ce50c18c33097416e6b4713992cbeba3578e69b4adc04e1d-32170/share.png
+- `figures/ev-splicing-chart.svg` | HTTP 200 | 33492 bytes | SHA-256 `7b2462be2dd1dfcb6917300051b5b8627605e8074a118e70bdcd5d01f9744f61` | https://conjectures.claude.com/data/c/281/v4/files/7b2462be2dd1dfcb6917300051b5b8627605e8074a118e70bdcd5d01f9744f61-33492/figures/ev-splicing-chart.svg
+- `figures/ev-frame-chart.svg` | HTTP 200 | 29757 bytes | SHA-256 `c05820286a6a1c6b63e9340b4d7b91597d4f5bc0f4ef6be9ec687635bdb0dd9c` | https://conjectures.claude.com/data/c/281/v4/files/c05820286a6a1c6b63e9340b4d7b91597d4f5bc0f4ef6be9ec687635bdb0dd9c-29757/figures/ev-frame-chart.svg
+- `figures/ev-genotypes-chart.svg` | HTTP 200 | 31459 bytes | SHA-256 `d9158d51905d2a25e80ffbc71dfcb2b1f0b62438ca420caf1171a41086bb3cff` | https://conjectures.claude.com/data/c/281/v4/files/d9158d51905d2a25e80ffbc71dfcb2b1f0b62438ca420caf1171a41086bb3cff-31459/figures/ev-genotypes-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Muscle makes short and long forms of sarcalumenin, a calcium-binding protein of the sarcoplasmic reticulum. However, the human reference genome carries a common allele that frameshifts the long form. Splicing can bypass the frameshift. If the conjecture is correct, people with two copies would still make this form, but in smaller amounts and mostly without one internal segment. This deficit could underlie the allele’s association with a subtle electrocardiogram change. A frameshift would thus alter a gene’s mix of proteins without inactivating the gene.
 
+### Block `sum`
+
 Loss-of-function variants affect many human genes [1][2] and occur even in the reference genome [3]. In the sarcalumenin gene, *SRL*, the reference allele is frameshifted by an extra base in an exon unique to the long form (Fig. 1a). Computational translation shows that only the deletion allele, a natural variant without this base, encodes the full-length protein. Yet the reference allele is common, with 22.8% of genomes in the gnomAD database carrying two copies. This allele also yields less long-form mRNA: in heart and skeletal muscle RNA-seq from heterozygotes, it gives 0.39 times as many reads from the long-form exon as the deletion allele (Fig. 1b). Most of the long-form mRNA that the reference allele does yield is spliced at an upstream site, which bypasses the frameshift but shortens the encoded protein. People with two reference alleles may thus produce less long-form sarcalumenin in heart and skeletal muscle, and most of this protein would be shortened.
+
+### Block `fig`
 
 ![The SRL deletion allele, with four guanines, yields full-length long-form sarcalumenin, whereas the reference allele, with a fifth, yields less long-form mRNA, mostly spliced upstream of the frameshift, and is proposed to make less and shorter protein, above bar charts of allelic read ratios and of spliced reads by allele.](figure.svg)
 
 A common *SRL* frameshift may reduce long-form sarcalumenin in heart and skeletal muscle. (a) An extra guanine (G), absent from the apparently ancestral deletion allele, frameshifts the reference allele in the end (yellow) of the exon unique to the long form; 22.8% of people carry two copies (gnomAD). Most long-form mRNA from the reference allele is spliced upstream of this guanine (splicing bypass) and encodes a shortened protein (857 compared with 932 residues). Dashes mark proposed outcomes, protein lengths are predicted, and exon sizes and molecule counts are illustrative. (b) In 58 heterozygotes, the reference allele gives 0.39 times as many RNA-seq reads from the long-form exon as the deletion allele (95% interval 0.35–0.44). Control exons, which are shared with the short form, have allelic ratios of 1.04–1.08 (bar tip). (c) The reference allele gives more bypass reads than the deletion allele (665 compared with 143) but fewer full-exon reads (45, frameshifted, compared with 3,649). Bars compare alleles, not splice sites, because bypass reads were less often assignable to an allele. Reads in (b) and (c) are from heart and muscle.
 
-### Genome sequences show that the human reference allele of *SRL* is frameshifted in the long-form exon, and that a natural one-base deletion restores the reading frame.
+### Block `ev-frame`: Genome sequences show that the human reference allele of *SRL* is frameshifted in the long-form exon, and that a natural one-base deletion restores the reading frame.
 
 In the reference genome (GRCh38), the exon unique to the long form is one base too long to preserve the reading frame. Computational translation of the reference allele with the full exon therefore reached a premature stop codon after only 486 residues (Fig. 2). This stop codon lies far upstream of the last exon junction, consistent with GENCODE’s nonsense-mediated decay annotation and the frameshift UniProt already flags. By contrast, the deletion allele (rs58255304), which lacks one of five consecutive guanines, encoded all 932 residues of the long form. This allele appears to be ancestral, because it has the same number of bases around the variant site as 125 of 126 nonhuman primate species, and the same reading frame as mouse and rabbit. Despite its frameshift, the reference allele can still yield in-frame long-form mRNA, because use of an annotated upstream 5′ splice site removes the end of the exon together with the extra base. The resulting mRNA encodes a shortened, 857-residue version of the long form (Fig. 2). In long-read RNA-seq of adult heart and skeletal muscle, 695 of 759 long-form mRNAs from the reference allele (92%) encoded this version or others of similar length. Reference homozygotes therefore probably retain some long-form protein, mostly as a shortened version.
 
@@ -29,7 +43,7 @@ An extra guanine (G) frameshifts the human *SRL* reference allele in the exon un
 - **Method** A custom program translated GRCh38 along the GENCODE 44 exon boundaries, with and without rs58255304 (chr16:4,206,754, TC to T), and the stop codon was located relative to the downstream exon junctions. The residues encoded at the 3′ end of the exon were compared directly among UniProt entries. Macaque exon ends were translated and compared with GRCh38, and nucleotide spacing was compared across primates.
 - **Outputs** Stop codon position and predicted protein length for each allele and splice site, and reading frame for each species.
 
-### Population genotypes show that the frameshifted reference allele is common, with 22.8% of gnomAD genomes carrying two copies.
+### Block `ev-genotypes`: Population genotypes show that the frameshifted reference allele is common, with 22.8% of gnomAD genomes carrying two copies.
 
 In genomes from the gnomAD database, the reference allele had a frequency of about 45%, which argues against an error in the reference assembly, and 17,298 of 75,984 participants were homozygous for this allele (Fig. 3). The proportion of reference homozygotes varied widely with genetic ancestry, from 6.2% in the African group to 52.3% in the East Asian group (Fig. 3), and matched Hardy–Weinberg expectation in each group. Reference homozygotes were also common (30.2%) in a separate set of 152,292 exomes. In principle, a second insertion or deletion in the long-form exon could restore the reading frame of the reference allele, but all other frameshifting variants in this exon were very rare in the genome dataset (allele frequency at most 0.0002). In most reference homozygotes, both copies of the exon therefore appear to remain out of frame.
 
@@ -44,7 +58,7 @@ The frameshifted *SRL* reference allele is common in the gnomAD database. Bars s
 - **Method** Genotype counts were derived from the reported allele count, allele number and number of deletion homozygotes. Within each genetic ancestry group, the percentage of reference homozygotes was compared with Hardy-Weinberg expectation. Variants in the exon, which gnomAD and ClinVar label as intronic on the short-form transcript, were reclassified in the long-form frame by a custom program, as has been done for variants in newly annotated coding regions [4].
 - **Outputs** Allele frequency and observed and expected percentages of reference homozygotes, for each dataset and ancestry group. Predicted consequence and allele frequency of each variant in the exon.
 
-### RNA-seq of heart and skeletal muscle shows that the reference allele yields less long-form mRNA, even though splicing can bypass its frameshift.
+### Block `ev-splicing`: RNA-seq of heart and skeletal muscle shows that the reference allele yields less long-form mRNA, even though splicing can bypass its frameshift.
 
 In GTEx bulk RNA-seq of left ventricle and skeletal muscle, the reference allele was associated with fewer reads from the long-form exon. Four other datasets from these tissues showed this deficit within heterozygotes, whose two alleles were distinguished by a linked marker (rs9924822). Across 58 heterozygotes, the reference allele gave only 0.39 times as many reads from the exon as the deletion allele (95% interval 0.35–0.44; Fig. 1b). By contrast, allelic ratios were nearly balanced (1.04–1.08) in people heterozygous for control variants in exons shared with the short form. Splice-site use in the long-form exon also differed between the reference and deletion alleles. The reference allele gave very little mRNA with the full exon (45 spliced reads, compared with 3,649 from the deletion allele; Figs. 1c, 4b), a loss that nonsense-mediated decay (NMD) could explain. Conversely, the reference allele gave more mRNA spliced at the upstream site that bypasses the frameshift (665 spliced reads compared with 143; Figs. 1c, 4b), a gain that NMD alone cannot explain. The gain was measured among the 31% of upstream-site reads that could be assigned to an allele, compared with 79% of full-exon reads. This gain did not offset the loss, however: in skeletal muscle from women, in-frame long-form mRNA made up 6% of *SRL* mRNA in reference homozygotes, compared with 16% in deletion homozygotes (Fig. 4a). Ventricles, mostly from failing hearts, showed a similar difference (13% compared with 32%; Fig. 4a). Reference homozygotes thus appear to lose part, but not all, of their long-form mRNA.
 
@@ -59,7 +73,7 @@ The *SRL* reference allele, frameshifted by an extra base (+1), yields less long
 - **Method** Exon associations were taken from Open Targets and splicing associations from GTEx v10. Exon inclusion was calculated as inclusion reads divided by the sum of inclusion and skipping reads, pooled across donors. The 140 samples were genotyped from RNA reads at rs9924822, which precedes both splice sites, and reads were counted by allele and splice site (full-exon reads by the guanine run itself, upstream-site reads by rs13334970 or rs9932378). Heterozygotes were called at a cutoff of 10% and also at 4–5% (61 heterozygotes). The threshold for splicing into the exon was preset, whereas the 10% cutoff and the analysis of the upstream splice site were exploratory.
 - **Outputs** Effect size and *P* value for each QTL, exon inclusion for each tissue, read counts for each allele in heterozygotes, and percentage of in-frame long-form mRNA for each homozygous genotype.
 
-### Genetic association data link the reference allele to lower plasma levels of a long-form peptide and to a slightly shorter QRS duration on the electrocardiogram.
+### Block `ev-traits`: Genetic association data link the reference allele to lower plasma levels of a long-form peptide and to a slightly shorter QRS duration on the electrocardiogram.
 
 In published mass spectrometry data from plasma, the level of a long-form peptide was 0.47 standard deviations lower per copy of the reference allele of the linked marker rs9924822 (*P* = 2×10⁻³²), and plasma sarcalumenin was likewise lower with this allele in a second cohort. A change in the long form could also affect the heart, because mice that lack sarcalumenin have impaired calcium transients in their cardiomyocytes [5]. In people of European ancestry, a genome-wide association study identified the frameshift site (rs58255304) as a lead variant for QRS duration, the time that the ventricles take to depolarize [6]. This interval was 0.21 ms shorter per copy of the reference allele (*P* = 2.5×10⁻¹²). Linked variants have also been associated with heart rate [7] and, in a multi-trait analysis only, with hypertrophic cardiomyopathy [8]. In Open Targets data, the signals for all three cardiac traits and for plasma sarcalumenin colocalized with quantitative trait loci for use of the long-form exon. For QRS duration and exon use in left ventricle, the probability of a shared causal variant was 0.996, as calculated from the lead variant alone. The frameshift thus belongs to a group of linked variants associated with exon use, plasma sarcalumenin and several cardiac traits.
 
@@ -70,12 +84,14 @@ In published mass spectrometry data from plasma, the level of a long-form peptid
 - **Method** Per-allele effects on QRS duration and plasma peptides (residues 54–74, upstream of both splice sites and the frameshift) were taken as published. A signal was assigned to *SRL* at a locus-to-gene score of at least 0.05 and counted as colocalized at a posterior probability (H4) of at least 0.5. Individual variants were assessed by their colocalization posterior probability (CLPP), and pulse rate was fitted jointly on rs58255304 and the linked variant rs889807. Peptides specific to the full exon, which the shortened version lacks, were compared among ungenotyped tissue donors, and the overall level of the long form was taken from a peptide upstream of both splice sites. Associations with total sarcalumenin in atria were assessed at a 5% false discovery rate. The tests of the second plasma peptide (threshold *P* = 5×10⁻⁸) and of peptide differences between donors in two datasets were preset.
 - **Outputs** Effect direction, H4 and CLPP for each trait signal, and a z score for each variant in the pulse rate model. Plasma peptide effect per allele, and peptide detection or relative level in each tissue sample.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a common SRL frameshift reduces and shortens long-form sarcalumenin in heart and skeletal muscle…*
 
 1. **Does a shortage of long-form sarcalumenin destabilize the heart’s calcium pump under sustained load?** A variant with little effect at rest may shape how the heart copes with prolonged strain. Sarcalumenin prolongs the half-life of the calcium pump SERCA2a [9] in cultured human cells and limits loss of this pump in pressure-overloaded mouse hearts. Endurance training raises cardiac SERCA2a in normal mice but lowers it in mice lacking sarcalumenin [10]. Because the frameshift disrupts only the long form, people with two copies of the frameshift who train hard or have hypertension could reveal whether this form protects the pump.
 2. **Across genes, do frameshifts that lengthen a guanine run promote the splicing that bypasses them?** Some mutations may limit their own damage, which would change how their severity is predicted. The *SRL* frameshift lengthens a guanine run between two 5′ splice sites, and this change or a linked variant appears to favor the upstream, frame-restoring site. Silencer sequences between such sites usually shift splicing upstream [11] in mammalian cells, and some guanine runs may act as silencers [12] in a human gene. If silencing grows with run length, frameshifts that extend similarly placed runs could prove milder than those that shorten them.
+
+### Block `refs`
 
 1. Lopes-Marques et al. 2024, Human Genetics. “Polymorphic pseudogenes in the human genome - a comprehensive assessment.” A curated survey identified 232 human polymorphic pseudogenes from 1000 Genomes data, counting only LoF variants in canonical transcripts and excluding alternatively spliced exons. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11576641/)
 2. MacArthur et al. 2012, Science. “A Systematic Survey of Loss-of-Function Variants in Human Protein-Coding Genes.” Filtering 2951 putative loss-of-function variants from 185 human genomes estimated about 100 genuine variants per genome, with roughly 20 genes completely inactivated. [Link](https://doi.org/10.1126/science.1215040)
@@ -90,7 +106,7 @@ In published mass spectrometry data from plasma, the level of a long-form peptid
 11. Wang et al. 2006, Molecular Cell. “General and Specific Functions of Exonic Splicing Silencers in Splicing Control.” Almost all exonic splicing silencers in a diverse panel altered splice site choice when placed between competing sites, consistently inhibiting the site nearer the intron. [Link](https://doi.org/10.1016/j.molcel.2006.05.018)
 12. Rimoldi et al. 2013, PLoS ONE. “Dual Role of G-runs and hnRNP F in the Regulation of a Mutation-Activated Pseudoexon in the Fibrinogen Gamma-Chain Transcript.” Deletion analysis of a mutation-activated pseudoexon in the human fibrinogen gamma-chain transcript suggested that guanine runs may either enhance or silence splicing of the same exon. [Link](https://doi.org/10.1371/journal.pone.0059333)
 
-### GENCODE *SRL* transcripts
+### Block `dat1`: GENCODE *SRL* transcripts
 
 Human *SRL* transcript models on GRCh38, including the nonsense-mediated-decay long-exon transcript
 
@@ -99,7 +115,7 @@ Human *SRL* transcript models on GRCh38, including the nonsense-mediated-decay l
 - [CCDS42113.1](https://www.ncbi.nlm.nih.gov/CCDS/CcdsBrowse.cgi?REQUEST=CCDS&DATA=CCDS42113.1)
 - [NM_001435440](https://www.ncbi.nlm.nih.gov/nuccore/NM_001435440)
 
-### UniProt sarcalumenin entries
+### Block `dat2`: UniProt sarcalumenin entries
 
 Human, *Mus musculus*, and rabbit sarcalumenin long and short isoforms; human frameshifted cDNA
 
@@ -109,7 +125,7 @@ Human, *Mus musculus*, and rabbit sarcalumenin long and short isoforms; human fr
 - [I3L4D6](https://www.uniprot.org/uniprotkb/I3L4D6)
 - [CAD89901.1](https://www.ncbi.nlm.nih.gov/protein/CAD89901.1)
 
-### gnomAD v4.1.1
+### Block `dat3`: gnomAD v4.1.1
 
 Genome and exome genotype counts at rs58255304 by genetic-ancestry group
 
@@ -117,13 +133,13 @@ Genome and exome genotype counts at rs58255304 by genetic-ancestry group
 - [rs201805957](https://www.ncbi.nlm.nih.gov/snp/rs201805957)
 - [rs9924822](https://www.ncbi.nlm.nih.gov/snp/rs9924822)
 
-### GTEx
+### Block `dat4`: GTEx
 
 Open-access summary tables: junction read counts and splicing QTLs for human heart and skeletal muscle
 
 - [GTEx Portal](https://gtexportal.org/home/downloads/adult-gtex)
 
-### Macaque RefSeq genomes
+### Block `dat5`: Macaque RefSeq genomes
 
 *Macaca mulatta* and *Macaca fascicularis* *SRL* regions and predicted long forms
 
@@ -132,12 +148,12 @@ Open-access summary tables: junction read counts and splicing QTLs for human hea
 - [XP_028697439.1](https://www.ncbi.nlm.nih.gov/protein/XP_028697439.1)
 - [XP_073884839.1](https://www.ncbi.nlm.nih.gov/protein/XP_073884839.1)
 
-### QRS GWAS summary statistics
+### Block `dat6`: QRS GWAS summary statistics
 
 QRS-duration association results of Young et al. 2022
 
 - [GCST90179162](https://www.ebi.ac.uk/gwas/studies/GCST90179162)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 The data used for the analyses described in this manuscript were obtained from: the GTEx Portal on 08/11/26.

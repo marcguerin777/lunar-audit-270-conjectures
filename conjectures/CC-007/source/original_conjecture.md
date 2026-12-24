@@ -1,22 +1,37 @@
-# CC-007: CRISPR-like arrays in diverse microbes may capture whole foreign genes
+# Original Conjecture CC-007 — CRISPR-like arrays in diverse microbes may capture whole foreign genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/7
-- Catalog version: 8 (2026-12-17T16:18:43Z)
-- Official content_sha256: 74714933f99be00042425f116f0b5a508cf021eb3c6b8da406ad95299e22dbe7
+- **Official URL**: https://conjectures.claude.com/c/7
+- **Catalog Version**: v8 | **Released**: 2026-12-17T16:18:43Z
+- **Content SHA-256**: `74714933f99be00042425f116f0b5a508cf021eb3c6b8da406ad95299e22dbe7`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 41725 bytes | SHA-256 `009bd3b7fb186b0e6458b312f131b841491195c577b751cab484f68014fa51c1` | https://conjectures.claude.com/data/c/7/v8/files/009bd3b7fb186b0e6458b312f131b841491195c577b751cab484f68014fa51c1-41725/figure.svg
+- `share.png` | HTTP 200 | 36648 bytes | SHA-256 `184e791abbf001634685730bab43e898210e4bf9ab9723678106f7aee6363f90` | https://conjectures.claude.com/data/c/7/v8/files/184e791abbf001634685730bab43e898210e4bf9ab9723678106f7aee6363f90-36648/share.png
+- `figures/ev-spacers-chart.svg` | HTTP 200 | 30359 bytes | SHA-256 `bdab3f46110f8211da1f2c6801f1dc777253e592e3c81c1242ae510dda33b9da` | https://conjectures.claude.com/data/c/7/v8/files/bdab3f46110f8211da1f2c6801f1dc777253e592e3c81c1242ae510dda33b9da-30359/figures/ev-spacers-chart.svg
+- `figures/ev-origin-chart.svg` | HTTP 200 | 17693 bytes | SHA-256 `d9fe5aadd703881c900cb4a472d99ac6a2da949ae6b1ae88099bf4fbd520e8fa` | https://conjectures.claude.com/data/c/7/v8/files/d9fe5aadd703881c900cb4a472d99ac6a2da949ae6b1ae88099bf4fbd520e8fa-17693/figures/ev-origin-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Being tested**
 
+### Block `sig`
+
 Many bacteria defend themselves against foreign DNA by storing fragments of it between the repeats of a CRISPR array. These fragments, called spacers, are normally far too short to contain a gene. If the conjecture is correct, a CRISPR-like array in a bacterium from decaying wood would instead hold foreign fragments long enough to carry whole genes. Other bacteria and methanogens (methane-producing archaea) also have arrays with long inserts, although they may not all capture genes by the same route. Loci that resemble defense systems could thus be entry points for horizontal gene transfer. If Cas1 and Cas2 prove to insert these long pieces, they could serve as a tool for adding whole genes to a genome.
 
+### Block `sum`
+
 A typical CRISPR spacer is 30–40 bp of viral or plasmid DNA [1][2]. Once integrated at one end of an array [2] by the proteins Cas1 and Cas2 [3][4][5][6], the spacer directs immunity against matching DNA or RNA [7]. Most Patescibacteria (bacteria of the candidate phyla radiation) lack this defense [8], although some use it against phages [9]. Long reads from a decaying-wood metagenome now show an unusual array on one contig assigned to a small Patescibacteria genome. The array resembles a CRISPR locus, with six identical repeats beside *cas1* and a putative *cas2*. In place of spacers, however, it has five DNA segments of 1.4–10.9 kb, long enough to carry whole genes. One segment is identical at all 2,180 nucleotides to part of another bacterium’s mobile element. Sequence assemblies from other bacteria and methanogens reveal a second system, with long spacers beside three clades of *cas1-cas2* genes. In this system’s arrays with at least four repeats, 770 of 772 spacers exceed 100 nucleotides. Such long spacers often contain whole genes, including one predicted to protect cells from a viral toxin. These arrays show signs of growth at one end, as expected if Cas1-Cas2 builds them. In the decaying-wood array, by contrast, the segment that should be oldest is still identical to the copy in the other bacterium, which fits either entry by recombination or a young array. CRISPR-like arrays may thus capture whole foreign genes, possibly by more than one route.
+
+### Block `fig`
 
 ![A typical CRISPR array with short viral spacers is compared with a Patescibacteria array of five long segments that may hold foreign genes, one identical to part of another bacterium’s mobile element, above bars showing that segment genes have nearest hits outside Patescibacteria more often than flanking genes do and that long reads support only the assembled order.](figure.svg)
 
 A CRISPR-like array in a Patescibacteria genome may contain foreign genes. (a) A typical array stores short spacers (30–40 bp) that direct antiviral immunity, whereas the Patescibacteria array carries five long segments (DNA between identical repeats, 1.4–10.9 kb). Segment 5 exactly matches part of another bacterium’s mobile element in the same sample, although the direction of transfer is unresolved. Solid lines mark observed features, and dashed lines mark proposed ones. Segment sizes and genes (orange) are illustrative. (b) Among genes with a database hit, the nearest hit lies outside Patescibacteria for 15 of 17 segment genes, compared with 1 of 20 control genes flanking the array. This contrast is weak evidence of foreign origin. (c) At each of the six repeats, 25–37 spanning long reads support the assembled order, whereas none support the 30 other pairings of sequences bordering the repeats. These other pairings control for misassembly.
 
-### The sequence of one contig assigned to Patescibacteria shows a CRISPR-like array with kilobase-scale DNA segments in place of spacers.
+### Block `ev-array`: The sequence of one contig assigned to Patescibacteria shows a CRISPR-like array with kilobase-scale DNA segments in place of spacers.
 
 The contig, binned from a decaying-wood metagenome, carries six identical 36-bp direct repeats beside *cas1* and a putative *cas2*. This arrangement resembles a CRISPR locus, and the encoded Cas1 retains its catalytic residues. However, the five segments between the repeats are far longer than spacers: they measure 1.4–10.9 kb (Fig. 1a), whereas an ordinary CRISPR array on the same contig, near a second annotated *cas1*, has spacers of 31–32 bp. Long inserts of about 2 kb [10] and 899 bp [11] are known from CRISPR arrays of the archaeon *Sulfolobus*, but each occurs alone, unlike the five consecutive segments of the Patescibacteria array. Other genomes were searched both for the repeat itself and for the same layout of repeats and long segments. The exact repeat was not found in any other array among 2,382 genomes from the same order of Patescibacteria. The layout, however, did recur, with segments of about 0.14–12 kb. Depending on the search method, it was found in 12 genomes of this order or in 9 genomes from two phyla, the decaying-wood genome included. Outside Patescibacteria, multiple long inserts occurred at 54 of 91 loci in one Cas1 clade, compared with 0 of 140 in its sister clade. Related arrays thus exist beyond this one genome.
 
@@ -27,7 +42,7 @@ The contig, binned from a decaying-wood metagenome, carries six identical 36-bp 
 - **Method** The array was found in an exploratory search of genomes. Its repeats were sought on both strands of a 64-kb window, with eight mismatches allowed. Predicted proteins were scored against the Pfam and TIGRFAM profiles, and the catalytic residues of Cas1 (E181, H241, D253, and E256) were compared across 28 Cas1 sequences. The 2,382 genomes were searched with a 23-bp repeat pattern. Related arrays were sought by two methods, one based on a shared repeat pattern and the other on proximity to genes for similar Cas1 proteins.
 - **Outputs** Number of repeats, lengths and order of the segments, neighboring *cas* genes, and spacer lengths in the ordinary array. Number of genomes with related arrays.
 
-### Long reads from the decaying-wood metagenome confirm that the repeats and segments lie in the assembled order.
+### Block `ev-x1`: Long reads from the decaying-wood metagenome confirm that the repeats and segments lie in the assembled order.
 
 To test whether the Patescibacteria array is an assembly artifact, which can arise when an assembler joins unrelated sequences that share a repeat, long reads were mapped across all six repeats. Each read comes from a single DNA molecule and so shows which two sequences actually border a repeat. At each repeat, 25–37 reads supported the assembled order, whereas none supported a different pairing of segments (Fig. 1c). Each of the five segments was also spanned from end to end by 9–29 reads. Misassembly at the repeats is therefore unlikely.
 
@@ -38,7 +53,7 @@ To test whether the Patescibacteria array is an assembly artifact, which can ari
 - **Method** A read was counted as supporting the assembled order if it exactly matched the 84 bp covering a repeat and the sequences on either side. The reads were also searched for alternative structures, namely all 30 other pairings of these sequences, junctions lacking a repeat, and missing segments.
 - **Outputs** Numbers of reads that support the assembled order or a different pairing at each repeat, span a whole segment, or show gain or loss of a segment.
 
-### Sequence searches match one segment exactly to part of another bacterium’s mobile element and give weak evidence that other segments are foreign.
+### Block `ev-origin`: Sequence searches match one segment exactly to part of another bacterium’s mobile element and give weak evidence that other segments are foreign.
 
 One segment of the Patescibacteria array was identical at all 2,180 nucleotides to part of a mobile element in another bacterium from the same sample (Figs. 1a, 2a). Long reads supported both copies, so the match is unlikely to be an assembly error. Five reads from a close relative of that bacterium lack the element and the segment, so the element’s insertion site is variable and the bacterium itself need not be the source. Nevertheless, the borders of this shared segment are consistent with its having come from the element. In the array, a repeat truncates a gene at each border, whereas in the element both genes continue uninterrupted by a repeat, as do their homologs in a third genome (Bacteroidota, GCA_040384965.1; Fig. 2a). The segment thus matches only a fragment of the element, and this fragment lacks terminal inverted repeats, so the array is less likely to have formed by insertion of whole elements, such as tandem casposons (Cas1-encoding transposons) [12][13][14]. More broadly, many genes in the segments appeared foreign in database searches: of the 17 with a hit, 15 had their nearest hit outside Patescibacteria, compared with 1 of 20 genes flanking the array (Fig. 1b). This contrast narrowed but persisted in a second count, which used the Genome Taxonomy Database alone. The contrast also held across five arrays with long segments (54 of 62 segment genes vs. 4 of 101 flanking genes; Fig. 2b). Foreign DNA may therefore extend beyond the shared segment.
 
@@ -53,7 +68,7 @@ One segment (DNA between repeats) of a CRISPR-like Patescibacteria array exactly
 - **Method** Possible sources were identified by exact matches to proteins encoded in the segments. The nucleotide sequence of the shared segment was then aligned with the other bacterium’s contig, and its borders there were inspected for the array’s repeat and for terminal inverted repeats. For each gene, the nearest database hit of its protein was scored as inside or outside Patescibacteria. The test of the direction of transfer was specified in advance, whereas the comparison with the Bacteroidota genome was exploratory.
 - **Outputs** Location and borders of the shared segment in the other bacterium. Fraction of nearest hits that lie outside Patescibacteria, for segment genes and for flanking genes.
 
-### Sequence assemblies from other bacteria and methanogens reveal a second system, whose arrays have unusually long spacers and show signs of growth at one end.
+### Block `ev-reads`: Sequence assemblies from other bacteria and methanogens reveal a second system, whose arrays have unusually long spacers and show signs of growth at one end.
 
 A search of selected public sequence assemblies found 166 CRISPR-like arrays beside three clades of *cas1-cas2* genes, two from bacteria and one from methanogens. In arrays with at least four repeats, 770 of 772 spacers exceeded 100 nucleotides, a length reached by under 1% of spacers in the clades’ closest relatives (Fig. 3a). Ordinary arrays grow at one end, beside a sequence called the leader, so repeats far from the leader should be older and carry more mutations. Among long-spacer arrays with at least five repeats, 56 showed this pattern and only 3 showed the reverse (ties excluded; Fig. 3b). The repeats had also diverged in step with the neighboring Cas1, a finding that links the two. No genes for effectors (proteins that recognize invaders) were detected near *cas1-cas2* at any of 102 loci, yet both *cas1* and *cas2* remained under purifying selection, which removes harmful mutations. Together, these findings suggest that Cas1-Cas2 may build the arrays by adding long DNA at the leader end. In the decaying-wood Patescibacteria array, by contrast, the segment that should be oldest is still identical to a copy in another bacterium, and the reads revealed no gain or loss of segments. This array’s segments could therefore have entered by recombination, although a young or recently transferred array would look the same. The two systems may thus capture genes differently, but neither route has been tested experimentally.
 
@@ -68,7 +83,7 @@ CRISPR-like arrays beside three *cas1-cas2* clades have unusually long spacers a
 - **Method** Effector genes were sought within 4.5 kb of *cas1-cas2*, and dN/dS was estimated for each gene and clade. A custom program searched 1,920 selected sequence windows for three or more direct repeats that had at most two mismatches and began within 600 nt of *cas1-cas2*. An array beside a control gene was counted as long if every spacer reached 90 nt. Repeat decay was compared between the two halves of each array. Raw reads were searched for rare inserts in a separate catalog of long-spacer arrays from 85 Cas1 groups.
 - **Outputs** Spacer lengths and the half with more repeat decay were recorded for each array, and the sequence identity of repeats and of Cas1 proteins was recorded between loci.
 
-### DNA and RNA sequences show that long inserts in CRISPR arrays often contain whole genes and that some of these genes are transcribed.
+### Block `ev-x4`: DNA and RNA sequences show that long inserts in CRISPR arrays often contain whole genes and that some of these genes are transcribed.
 
 Long CRISPR inserts often contain whole genes. Among gut bacterial inserts traced to other genomes, 37 of 62 contained at least one whole gene, compared with 15 for random fragments of the same length, although fewer than a third of these inserts lay in arrays found beside *cas1*. For example, an immunity gene was captured whole from two viruses that infect methane-producing microbes (in other viruses, it was occasionally cut). This gene is predicted to protect cells from a toxin that the virus carries. A repressor gene, predicted to keep a bacterial virus dormant, was also captured whole several times, but all of these inserts came from one study. An insert of 13.5 kb lay first behind the leader of a soil Patescibacteria array, as expected if Cas1-Cas2 added it, and contained seven whole genes, most of them predicted to encode cell-surface proteins or sugar-processing enzymes. Some inserted genes are also transcribed: in the cultured microbe *Methanocatella smithii*, 7 of 11 matched or exceeded a typical gene’s RNA level.
 
@@ -79,12 +94,14 @@ Long CRISPR inserts often contain whole genes. Among gut bacterial inserts trace
 - **Method** Inserts were aligned to source DNA, and those traced end to end were compared with length-matched random fragments for whole genes. Distinct insert ends were mapped onto viral genomes and scored as inside or beside genes. Controls were neighboring windows for the immunity gene and the rest of the phage for the repressor, which was identified by position and protein family (Pfam). Patescibacteria inserts were measured in assemblies and nanopore reads. RNA levels of inserted genes were compared with that of the median gene.
 - **Outputs** Lengths, sources, and whole genes were recorded for inserts, and insert ends were counted inside and beside viral genes. Relative RNA levels were recorded for 11 inserted genes.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a CRISPR-like array in a Patescibacteria genome contains foreign genes in place of spacers…*
 
 1. **Does the array’s Cas1 escape the spacer length limit by handling DNA like a transposase?** CRISPR memory is thought to have evolved from transposition, and that transition may be reversible. In *Escherichia coli*, Cas1–Cas2 forms a ruler that sets spacer length [16], whereas a Cas1-related *Methanosarcina mazei* transposase binds and inserts transposon ends [17] in vitro. If the array’s Cas1 inserted the segments, altered Cas2 contacts may let it grip both ends of each segment while the middle loops out. Outside Patescibacteria, sister Cas1 clades with and without similar arrays could reveal what turns immune memory into gene capture.
 2. **Do such arrays collect DNA from host cells, recording the microbes that Patescibacteria live on?** Patescibacteria are a vast group thought to depend on other microbes, yet few of their hosts are known. One member, *Vampirococcus lugosii*, absorbs its host’s cytoplasm [18], and others, cultivated Saccharibacteria, naturally take up DNA [19]. The arrays may therefore mainly collect DNA from hosts and their mobile elements, much as symbiotic DPANN archaea appear to have exchanged genes with their hosts [20]. If segments accumulate in order, as spacers do, their sources could reveal a lineage’s present and past hosts.
+
+### Block `refs`
 
 1. Makarova et al. 2011, Biology Direct. “Unification of Cas protein families and a simple scenario for the origin and evolution of CRISPR-Cas systems.” Described CRISPR-Cas adaptation as integration of roughly 30-bp protospacers from viruses or plasmids, selected via 3–4-nt adjacent PAMs, within a Cas protein family reclassification. [Link](https://doi.org/10.1186/1745-6150-6-38)
 2. Koonin & Makarova 2019, Philosophical Transactions of the Royal Society B. “Origins and evolution of CRISPR-Cas systems.” Spacers were described as typically 30–40 bp, and ancestral CRISPR repeats and leaders were proposed to derive from casposon terminal inverted repeats or duplicated target sites. [Link](https://doi.org/10.1098/rstb.2018.0087)
@@ -107,14 +124,14 @@ Long CRISPR inserts often contain whole genes. Among gut bacterial inserts trace
 19. Wang et al. 2023, Cell. “Genetic manipulation of Patescibacteria provides mechanistic insights into microbial dark matter and the epibiotic lifestyle.” Cultivated Saccharibacteria, which are Patescibacteria that grow on host Actinobacteria, showed natural competence. [Link](https://doi.org/10.1016/j.cell.2023.08.017)
 20. Dombrowski et al. 2020, Nature Communications. “Undinarchaeota illuminate DPANN phylogeny and the impact of gene transfer on archaeal evolution.” Phylogenomic analyses suggested that DPANN archaea had exchanged core genes with their hosts, sometimes enough for routes of transfer to identify known symbiont–host clades. [Link](https://doi.org/10.1038/s41467-020-17408-w)
 
-### Binned CPR genome
+### Block `dat1`: Binned CPR genome
 
 Patescibacteria genome bin from a decaying-wood metagenome carrying the repeat-segment locus
 
 - [GCA_037200965.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037200965.1/)
 - [JBBCGK010000001.1](https://www.ncbi.nlm.nih.gov/nuccore/JBBCGK010000001.1)
 
-### Co-assembly contigs
+### Block `dat2`: Co-assembly contigs
 
 Co-assembly of four deadwood samples holding the locus contig and the co-occurring bacterium’s 4.0-Mb contig with the shared segment
 
@@ -122,25 +139,25 @@ Co-assembly of four deadwood samples holding the locus contig and the co-occurri
 - [JBBCBH010010897.1](https://www.ncbi.nlm.nih.gov/nuccore/JBBCBH010010897.1)
 - [JBBCBH010010880.1](https://www.ncbi.nlm.nih.gov/nuccore/JBBCBH010010880.1)
 
-### Metagenome sequencing run
+### Block `dat3`: Metagenome sequencing run
 
 Reads of the source metagenome spanning each repeat of the locus (Richy et al. 2024, Environmental Microbiome, doi:10.1186/s40793-024-00639-5)
 
 - [SRR28211700](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28211700)
 
-### GTDB release R232
+### Block `dat4`: GTDB release R232
 
 Genome Taxonomy Database representatives used for nearest-hit taxonomy and repeat searches
 
-### IMG/VR
+### Block `dat5`: IMG/VR
 
 Viral genome database searched for segment gene hits
 
-### Long-spacer arrays
+### Block `dat6`: Long-spacer arrays
 
 Arrays drawn from 157 samples in ENA, NCBI, and JGI
 
-### Metagenomes and RNA for whole-gene inserts
+### Block `dat7`: Metagenomes and RNA for whole-gene inserts
 
 Primate gut and soil metagenomes and RNA of cultured *Methanocatella smithii*
 
@@ -148,6 +165,6 @@ Primate gut and soil metagenomes and RNA of cultured *Methanocatella smithii*
 - [ERP194922](https://www.ebi.ac.uk/ena/browser/view/ERP194922)
 - [SRP004631](https://www.ncbi.nlm.nih.gov/sra/?term=SRP004631)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

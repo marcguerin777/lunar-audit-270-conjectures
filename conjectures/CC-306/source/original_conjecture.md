@@ -1,20 +1,32 @@
-# CC-306: Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues
+# Original Conjecture CC-306 — Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues
 
-- Official URL: https://conjectures.claude.com/genome-gazing/306
-- Catalog version: 1 (2026-12-17T16:22:04Z)
-- Official content_sha256: 4f33d889c7177b6e905adbba6bdc04b02eb5d46fef69b79fe2baa73306fc633c
+- **Official URL**: https://conjectures.claude.com/c/306
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:04Z
+- **Content SHA-256**: `4f33d889c7177b6e905adbba6bdc04b02eb5d46fef69b79fe2baa73306fc633c`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 26852 bytes | SHA-256 `76c799fce6ca96e6eedf934ea61df421975503cf9b7de6b60f2636219d351e56` | https://conjectures.claude.com/data/c/306/v1/files/76c799fce6ca96e6eedf934ea61df421975503cf9b7de6b60f2636219d351e56-26852/figure.svg
+- `share.png` | HTTP 200 | 43687 bytes | SHA-256 `8a199abd46ea150d996efb9746084eb1f12648e5feb2162f912b745fe57f7703` | https://conjectures.claude.com/data/c/306/v1/files/8a199abd46ea150d996efb9746084eb1f12648e5feb2162f912b745fe57f7703-43687/share.png
+- `figures/ev-census-chart.svg` | HTTP 200 | 20102 bytes | SHA-256 `913390501f3c5352ba40c51852fc34b57e841a9b3fdc06d3d04e70f94dd5d8f1` | https://conjectures.claude.com/data/c/306/v1/files/913390501f3c5352ba40c51852fc34b57e841a9b3fdc06d3d04e70f94dd5d8f1-20102/figures/ev-census-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Split inteins allow one protein to be built from two genes. Each gene product carries an intein fragment, and these fragments pair, excise themselves and splice the products together. The N-terminal fragment is usually long, but in a few known natural inteins it is just a short peptide. If the conjecture is correct, many more such inteins, now predicted from phages and metagenomes, would splice ribonucleotide reductases and ATPases. A seemingly rare form of splicing would thus be a recurring way to assemble enzymes.
 
+### Block `sum`
+
 Protein *trans*-splicing [1] usually pairs an N-terminal intein fragment (N-intein) of about 100 residues with a C-terminal partner (C-intein). Much shorter N-inteins can also splice [2][3][4], including some engineered ones of 11–12 residues [5], but the shortest reported in nature has 15 residues [6]. A reanalysis of the *Acinetobacter* phage KARL-1 genome [7] now predicts a natural N-intein of only 12 residues in ribonucleotide reductase, and independently sequenced relatives share this fragment. A search of public genomes and metagenomes extends this prediction to 195 groups of related sequences with similarly short N-inteins, in this enzyme and in ATPases (Fig. 1a). In 188 of these groups, the N-intein begins with the cysteine used in splicing, although the search did not require this residue (Fig. 1b). Moreover, a sample of the C-inteins is under purifying selection, which argues against their decay. The predicted N-inteins, only 12–20 residues long, may thus pair with their C-inteins to splice the enzymes that carry them.
+
+### Block `fig`
 
 ![A usual N-intein of about 100 residues pairs with its C-intein and splices two enzyme halves, predicted N-inteins of only 12–20 residues may do the same, and bars show that nearly all begin with cysteine and that sampled C-inteins are under purifying selection.](figure.svg)
 
 Predicted split inteins with unusually short N-terminal fragments (N-inteins) may splice enzymes. (a) An N-intein usually pairs with a C-terminal fragment (C-intein), and both excise themselves, joining the enzyme halves. Short N-inteins in 195 predicted groups of related sequences may do likewise. Brackets mark gene products, dashes mark proposed features, beads represent residues (12 in phage KARL-1; 15 in the shortest N-intein known in nature), and only N-intein boxes are to scale. (b) The splicing cysteine, which the search did not require, begins the N-intein in 188 of these 195 groups, compared with 7 of 19 other search hits. These hits are groups assigned to neither enzyme’s insertion site and are a weak control because many have doubtful intein boundaries. (c) The ratio of nonsynonymous to synonymous substitution rates (dN/dS) is 0.13 for C-inteins at 16 loci (whisker, 95% interval 0.09–0.21), compared with 0.05 for the adjoining enzyme sequence (control) and about 1 expected under decay.
 
-### Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a split ribonucleotide reductase subunit, NrdA.
+### Block `ev-karl`: Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a split ribonucleotide reductase subunit, NrdA.
 
 Phage KARL-1 encodes the large subunit of aerobic ribonucleotide reductase (NrdA) in two genes, separated by a gap of 879 nucleotides. Although the published annotation [7] does not mention an intein, a reanalysis predicted that the first gene ends with an N-intein and the second begins with a C-intein. Together, the two genes encode the motifs used in splicing: an initial cysteine (Cys1), two internal motifs (the block B histidine and block F), and a terminal His–Asn followed by cysteine. A contiguous intein can appear split because of sequencing errors, but relatives from four independent projects shared KARL-1’s N-intein, gap length, and C-intein start, which argues against such errors. The length of the N-intein depends on where NrdA ends and the intein begins, so this boundary was inferred from unsplit homologs and then checked against sister phages that lack the intein. Compared with these phages, and with all 36 public phage genomes that closely match the intein’s flanking sequences, KARL-1 carries an in-frame insertion of exactly 1,308 nucleotides. This insertion spans both intein fragments and begins just 12 codons before the first gene’s stop codon. The predicted N-intein is thus shorter than the reported natural minimum of 15 residues [6] (Fig. 1a).
 
@@ -25,7 +37,7 @@ Phage KARL-1 encodes the large subunit of aerobic ribonucleotide reductase (NrdA
 - **Method** The boundary between NrdA and the N-intein was located by protein alignment to unsplit homologs and by DNA alignment to intein-free sister phages. C-inteins were aligned with MAFFT (localpair, up to 1,000 iterations) to identify their motifs. A custom program counted, by dynamic programming, the fewest single-nucleotide frameshifts and stop-codon read-throughs needed to fuse the two genes. The recurrence, error-count and motif tests were specified in advance, but relatives were selected at 85% or greater nucleotide identity rather than the planned 70% amino acid identity in the C-intein.
 - **Outputs** N-intein length, gap length, and minimum number of errors needed for fusion in each assembly. Splicing motifs in KARL-1, and the length of its insertion relative to intein-free sister phages.
 
-### Public genomes and metagenomes extend the prediction to 195 groups of short N-inteins (12–20 residues), nearly all beginning with the cysteine used in splicing.
+### Block `ev-census`: Public genomes and metagenomes extend the prediction to 195 groups of short N-inteins (12–20 residues), nearly all beginning with the cysteine used in splicing.
 
 An exploratory search for additional short N-inteins, seeded with KARL-1 and with *Pseudomonas aeruginosa* jumbo phages of the PA5oct group, yielded 40 candidate loci. Nearly all lay at one of two insertion sites, either in NrdA or, like the known VidaL split inteins, in the ATP-binding P-loop of ATPases. Of the 40 candidates, 38 (31 distinct N-inteins) had an intact C-intein and the splicing motifs, but this first search had in effect selected for some of those motifs. By contrast, a larger search started from C-intein genes and kept N-inteins of up to 20 residues without selecting for motifs. At the same two sites, it predicted 364 loci with short N-inteins, which fell into 195 groups at 90% identity (C-intein plus 80 adjoining enzyme residues). The N-intein began with cysteine (Cys1) in 188 of these groups, compared with 7 of 19 further groups not assigned to either site (Fig. 2a) (five of the unassigned groups do lie at the two sites, four of them with Cys1). This cysteine also persisted when its codon mutated: all 51 substitutions in the codon were synonymous, whereas nearly a quarter of those in the next codon were not (Fig. 2b). These substitution counts omitted 14 loci with uncertain boundaries, including all 12 without Cys1, so they could not show a nonsynonymous change at Cys1; including those 12 would add at least five such changes. In 23 groups, adjacent boundaries fit equally well and a fixed rule that ignores the residue chose between them (cysteine in 20); without these groups, 168 of 172 began with cysteine. Nearly all groups thus conserve a splicing residue that the search did not require.
 
@@ -40,7 +52,7 @@ Predicted short N-inteins (N-terminal intein fragments) nearly always begin with
 - **Method** Intein boundaries were inferred by aligning the halves of each split protein to unsplit homologs, and a custom program counted the errors needed for fusion. Candidates from the first search were retained if at least two errors were needed for fusion and if they had Cys1, the block B histidine, and a terminal Asn followed by Cys, Ser, or Thr. One was then excluded post hoc for a frameshift in its C-intein. For the larger search, it was predicted in advance that at least 90% of groups would have Cys1 and that at most 10% would have cysteine at each of ten control positions (shifted boundaries). Substitutions were counted by parsimony on one tree per family, without the 14 loci of uncertain boundary; the fewest changes that these would add at Cys1 is the number of other first residues among them (two in NrdA, three in ATPases). In the separate search, a whole C-intein needed a Thr-x-x-His pattern, a terminal Asn followed by Cys, Ser, or Thr, and an open reading frame in the adjoining protein (preset threshold, 85% of groups). N-inteins from this search were measured against intein-free relatives at least 75% identical on both sides.
 - **Outputs** N-intein, C-intein, and gap lengths, splicing motifs, and minimum number of errors needed for fusion at each locus. Numbers of distinct N-inteins and of groups, and the frequency of Cys1 among groups.
 
-### Raw sequencing reads from related phages support a genuine split, rather than an assembly error, at two of the NrdA loci.
+### Block `ev-reads`: Raw sequencing reads from related phages support a genuine split, rather than an assembly error, at two of the NrdA loci.
 
 To test whether the splits are assembly errors, raw reads were examined at 15 of the 40 candidate loci from the first search. Such an error should make the reads disagree with the assembly near the N-intein’s stop codon or the C-intein’s start codon, which flank the gap between the genes. Across two sequencing runs of KARL-1 relatives, however, all eight reads that spanned each codon supported the split, without any indels. Reads also supported the split at a second NrdA locus, whose gap contains a nuclease gene, as in some other phage split inteins [9]. These reads came from a variant phage that had lost the nuclease gene, shortening the gap from 1,071 to 227 nucleotides. The variant nevertheless retained both codons, and it would take four sequencing errors to explain its split. In this phage, the split has thus survived the loss of the nuclease gene.
 
@@ -51,7 +63,7 @@ To test whether the splits are assembly errors, raw reads were examined at 15 of
 - **Method** In a test specified in advance, reads were mapped to each locus with minimap2 (through mappy, short-read settings) and scored for agreement at the N-intein stop codon and the C-intein start codon. Agreement was also checked by exact matching of the flanking sequences. The variant was reassembled from the reads of SRR23702527. For splits that two errors could explain, independent support meant at least 10 reads, or relatives in two sequencing projects.
 - **Outputs** Numbers of spanning reads, agreeing reads and indels at each end of the gap, by locus and run. Gap length and minimum number of errors needed for fusion in the reassembled variant.
 
-### Comparisons of coding sequences indicate that purifying selection maintains the C-inteins and codons 2–12 of the NrdA N-inteins.
+### Block `ev-selection`: Comparisons of coding sequences indicate that purifying selection maintains the C-inteins and codons 2–12 of the NrdA N-inteins.
 
 Related coding sequences were compared to test whether the predicted split inteins are merely decaying relics. A relic would be released from purifying selection, so its ratio of nonsynonymous to synonymous substitution rates (dN/dS) should approach 1. Instead, the C-inteins at 16 loci had a ratio of only 0.13 (95% interval 0.09–0.21), much closer to the value for the adjoining enzyme sequence (0.05; Fig. 1c). In a separate analysis, the N-inteins in NrdA had a similarly low ratio at codons 2–12 (0.15), although the ratio was higher at codons 14–19 of the longer N-inteins. In addition, a search of 58 long contigs carrying a split *nrdA* gene found no intact copy of the gene that could replace the split one. Together, these results argue against decay, at least for the C-inteins examined.
 
@@ -62,12 +74,14 @@ Related coding sequences were compared to test whether the predicted split intei
 - **Method** In a test specified in advance, a custom program estimated dN/dS by the Nei-Gojobori method. Each locus was compared with one relative of 80% to under 100% nucleotide identity and the counts were pooled across loci, rather than taken from the planned independent pairs with dS between 0.05 and 1.5. Each region (C-intein, N-intein or adjoining enzyme sequence) was given a separate estimate and 95% interval.
 - **Outputs** Numbers of synonymous and nonsynonymous substitutions in each sequence pair, and dN/dS with a 95% interval for each region.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If about 200 split inteins from phages and metagenomes splice using unusually short N-terminal fragments…*
 
 1. **Do coinfecting phages splice together hybrid enzymes, or can a 12-residue N-intein reject foreign partners?** Indiscriminate splicing would let viruses that share a cell recombine proteins without recombining genes. Ribonucleotide reductases with inteins at the same insertion site might swap halves, since an engineered *Synechocystis* C-intein spliced with short N-inteins from two other inteins [10]. Yet mixing proteins can be costly, as when spindle components of two coinfecting jumbo phages interact and impair reproduction [11]. An answer might show whether faulty hybrids drive inteins to diverge, and how much specificity a dozen residues can encode.
 2. **Have phages evolved three-piece inteins whose middle piece acts as a separate splicing factor?** By breaking apart, a self-splicing element might become machinery that splices other molecules. Self-splicing group II introns of bacteria and organelles resemble the spliceosome [12], and some can splice in three pieces [13], hinting at how the spliceosome arose. Because phage inteins may be split by invading nuclease genes [9], one with a short N-intein could break again at the usual site near residue 100, leaving a middle piece attached to neither enzyme half. Natural examples could show whether one such piece can assemble several different enzymes.
+
+### Block `refs`
 
 1. Aranko et al. 2014, Protein Engineering Design and Selection. “Nature's recipe for splitting inteins.” Reviewed over 100 natural and engineered split inteins used for protein trans-splicing, outlining empirical and rational strategies for constructing new split inteins. [Link](https://doi.org/10.1093/protein/gzu028)
 2. Humberg et al. 2026, ChemBioChem. “Generating Ultra‐Fast Protein trans‐Splicing of a Cysteine‐Less and Semisynthetic Split Intein for Chemical Protein Labeling.” Naturally atypically split inteins carry 15–37-residue N-fragments split after β2 or α1, including PolB16 (15 aa) and VidaL (16 aa); artificially split CL was optimized. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13014065/)
@@ -83,7 +97,7 @@ Related coding sequences were compared to test whether the predicted split intei
 12. Zimmerly and Semper 2015, Mobile DNA. “Evolution of group II introns.” A review described group II introns as ribozymes of bacteria and organelles and summarized the structural and biochemical parallels supporting their hypothesized relationship to the spliceosome. [Link](https://doi.org/10.1186/s13100-015-0037-5)
 13. Ritlop et al. 2012, PLoS ONE. “Isolation and Characterization of Functional Tripartite Group II Introns Using a Tn5-Based Genetic Screen.” Splicing by some group II introns fragmented into two or three pieces was cited as support for the theory that spliceosomal RNAs evolved from portions of such introns. [Link](https://doi.org/10.1371/journal.pone.0041589)
 
-### KARL-1 genome
+### Block `dat1`: KARL-1 genome
 
 GenBank genome of *Acinetobacter* phage KARL-1 and its two NrdA proteins
 
@@ -92,7 +106,7 @@ GenBank genome of *Acinetobacter* phage KARL-1 and its two NrdA proteins
 - [YP_009881478.1](https://www.ncbi.nlm.nih.gov/protein/YP_009881478.1)
 - [YP_009881480.1](https://www.ncbi.nlm.nih.gov/protein/YP_009881480.1)
 
-### KARL-1 relative assemblies
+### Block `dat2`: KARL-1 relative assemblies
 
 Metagenome runs carrying KARL-1 relatives with the same split NrdA
 
@@ -104,7 +118,7 @@ Metagenome runs carrying KARL-1 relatives with the same split NrdA
 - [PRJNA903810](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA903810)
 - [PRJNA591725](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA591725)
 
-### Relative raw reads
+### Block `dat3`: Relative raw reads
 
 Raw reads of KARL-1 relatives, intein-free sister phages and the variant phage at the second NrdA locus
 
@@ -114,7 +128,7 @@ Raw reads of KARL-1 relatives, intein-free sister phages and the variant phage a
 - [SRR23702527](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23702527)
 - [SRR11702762](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11702762)
 
-### Other subject records
+### Block `dat4`: Other subject records
 
 Further public records for the two intein families
 
@@ -124,14 +138,14 @@ Further public records for the two intein families
 - [A0A6J5L144](https://www.uniprot.org/uniprotkb/A0A6J5L144)
 - [A0A6J5NUF0](https://www.uniprot.org/uniprotkb/A0A6J5NUF0)
 
-### INPHARED phage genomes
+### Block `dat5`: INPHARED phage genomes
 
 Curated GenBank phage genomes used for neighboring-gene controls
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 Data of run ERR10789811 (study PRJEB40383) were provided by the Wellcome Sanger Institute and can be obtained from the European Nucleotide Archive.
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

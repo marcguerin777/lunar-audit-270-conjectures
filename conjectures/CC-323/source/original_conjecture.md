@@ -1,22 +1,37 @@
-# CC-323: Some mobile elements of Desulfobulbales bacteria may be inserted by CRISPR-guided tyrosine recombinases
+# Original Conjecture CC-323 — Some mobile elements of Desulfobulbales bacteria may be inserted by CRISPR-guided tyrosine recombinases
 
-- Official URL: https://conjectures.claude.com/genome-gazing/323
-- Catalog version: 2 (2026-12-22T02:57:13Z)
-- Official content_sha256: e80d468877ba80b83a8eb8981a7dd3f6da4a46abc25982eaf629e6d3f0ad2529
+- **Official URL**: https://conjectures.claude.com/c/323
+- **Catalog Version**: v2 | **Released**: 2026-12-22T02:57:13Z
+- **Content SHA-256**: `e80d468877ba80b83a8eb8981a7dd3f6da4a46abc25982eaf629e6d3f0ad2529`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 27569 bytes | SHA-256 `21edcf3d60a1312459969860d32dad3c9fc944c76cf21ab959751cf51090cf6d` | https://conjectures.claude.com/data/c/323/v2/files/21edcf3d60a1312459969860d32dad3c9fc944c76cf21ab959751cf51090cf6d-27569/figure.svg
+- `figures/ev-spacer-chart.svg` | HTTP 200 | 17911 bytes | SHA-256 `62417e4538f640ff8d55111ec0b9009de2cdf55c18568a0c5b080ee23db557fd` | https://conjectures.claude.com/data/c/323/v2/files/62417e4538f640ff8d55111ec0b9009de2cdf55c18568a0c5b080ee23db557fd-17911/figures/ev-spacer-chart.svg
+- `share.png` | HTTP 200 | 40699 bytes | SHA-256 `65af50cf77d36a32f66f59d1582473ce7bfeb17f36a535dd0b7d7f188b34cb44` | https://conjectures.claude.com/data/c/323/v2/files/65af50cf77d36a32f66f59d1582473ce7bfeb17f36a535dd0b7d7f188b34cb44-40699/share.png
+- `figures/ev-linkage-chart.svg` | HTTP 200 | 18352 bytes | SHA-256 `c3d27866aa8bdacd5316e2e7fc5810fa7ea102da584843d3070826ed46a903ef` | https://conjectures.claude.com/data/c/323/v2/files/c3d27866aa8bdacd5316e2e7fc5810fa7ea102da584843d3070826ed46a903ef-18352/figures/ev-linkage-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 Some transposons use a CRISPR guide RNA to direct their transposase to an insertion site. Tyrosine recombinases, which include Cre and lambda integrase, can also insert mobile elements, but they select their sites through protein–DNA contacts. If the conjecture is correct, some tyrosine recombinases in Desulfobulbales bacteria would instead be positioned by a guide RNA, so a new guide would send an element to a new site. Natural CRISPR-guided insertion would thus extend beyond transposases to an unrelated enzyme family.
 
+### Block `sum`
+
 Some Tn7-like transposons encode Cascade, a CRISPR complex that uses a spacer (guide sequence) to bind target DNA without cleaving it [1][2]. These transposons insert beside this target, and in one subtype a spacer, usually the last in their CRISPR array, matches the flanking host DNA [3] (Fig. 1a). Some Mu transposons encode an inactive Cas12 or a Cas3-less type I-A Cascade, and one with Cas12 has a putative homing spacer matching DNA 68 bp past its right end [4]. Guided non-Tn7 elements that encode a type I-E Cascade but lack the Cas3 nuclease have also been proposed [5]. Metagenome contigs now reveal spacer matches beside Desulfobulbales mobile elements with a Cas3-less type I-E Cascade. In the discovery dataset, the last spacer partially matched the flanking DNA on 27 of 29 contigs, whereas only 3 of 223 control spacers from canonical I-E systems did (Fig. 1b). Spacer matches recurred, although less often, at other insertion sites. Unlike the Tn7-like transposons, however, the elements did not encode a Tn7 transposase in the DNA searched, and some instead lay near genes for tyrosine recombinases. These recombinases may take the place of the transposase, inserting an element at the site specified by its last spacer (Fig. 1a).
+
+### Block `fig`
 
 ![A Tn7-like transposon and a Desulfobulbales element each lie beside host DNA that matches their last CRISPR spacer, where Cascade with its guide RNA directs a transposase in the first and, as a dashed proposal, a tyrosine recombinase in the second, above bars in which spacer matches and nearby recombinase genes are more frequent for the elements than for controls.](figure.svg)
 
 CRISPR-guided tyrosine recombinases may insert some *Desulfobulbales* mobile elements. (a) In some Tn7-like transposons, the Cascade complex binds DNA matching a spacer and directs a transposase to insert the transposon. In *Desulfobulbales* elements, no Tn7 transposase was found. Cascade may direct a recombinase instead, although the recombinase gene may lie outside the element. Dashes mark proposed features. (b) Last spacers partially matched flanking host DNA on 27 of 29 discovery contigs (those first examined), versus 3 of 223 control spacers from canonical I-E systems (encoding Cas1 or Cas3). In a separate test without located element ends, spacers matched at 11 of 22 sites (at least 80% expected if guided), versus 4 of 460 swapped pairings of a site with another element’s last spacer. (c) Genes for tyrosine recombinases resembling those of mobile GMT islands lay near Cascade genes in 14 of 34 lineages (groups of closely related elements), including 8 of 11 with long contigs (spanning the element or extending at least 15 kb upstream), versus 0 of 42 canonical I-E systems.
 
-### Metagenome contigs show that Cas3-less type I-E elements of Desulfobulbales often lie 50–59 nucleotides from host DNA that matches their last spacer.
+### Block `ev-spacer`: Metagenome contigs show that Cas3-less type I-E elements of Desulfobulbales often lie 50–59 nucleotides from host DNA that matches their last spacer.
 
 To look for signs of guided insertion, each element’s spacers were compared with the host DNA past its right end (the end nearest the CRISPR array). The first comparison used 29 contigs on which this end could be located (the discovery contigs). On 27 of these contigs, the last spacer in the array partially matched the host DNA, whereas only 3 of 223 control spacers from canonical I-E systems had such a match (Fig. 2). In a second control, 2 of 1,160 other I-E arrays (from outside these elements) had a match in nearby DNA. The 27 matches shared one orientation, with the protospacer-adjacent motif (PAM) on the side away from the element, and lay at a nearly constant distance from its end. To test whether this distance recurs, 16 further insertion sites were then examined. At 14 of them, the last spacer matched host DNA 50–59 nucleotides (nt) past the end, whereas the last spacers of other elements, from other spacer families, rarely matched there (8 of 451 pairings of a site with such a spacer; Fig. 2). This distance is similar to that predicted between CRISPR-associated Tn7-like transposons and their targets [6]. Moreover, within one host gene, *comEC*, three closely related I-E elements occupied different sites, yet each lay 54–56 nt from the sequence that matches its own last spacer. The insertion site thus varies with the spacer while the distance and orientation of the match remain consistent, a pattern that fits guided insertion.
 
@@ -31,7 +46,7 @@ Cas3-less type I-E elements of Desulfobulbales often lie 50–59 nucleotides (nt
 - **Method** Spacers (about 30 nt) were aligned to the DNA past each right end, and distances were measured to the near edge of the match. At the 16 further sites, ends were located before any spacer was compared. In the test without located ends, a custom program searched both strands for ungapped matches. In the search for new spacer families, ends were located by a sequence motif. The criteria of this search, the 80% threshold, and the control with other I-E arrays were specified in advance. The discovery count and the 450-nt window (specified value, 300 nt) were exploratory. The raw-read search for element pairs and the wastewater junction comparison were exploratory and limited to known sites.
 - **Outputs** The number of mismatches, the distance from the right end, and the PAM orientation were recorded for each contig or site, and a match rate was calculated for each control.
 
-### Assembled contigs place tyrosine recombinase genes upstream of the Cascade genes of some I-E elements.
+### Block `ev-linkage`: Assembled contigs place tyrosine recombinase genes upstream of the Cascade genes of some I-E elements.
 
 To identify the enzyme that inserts the I-E elements, the DNA upstream of their Cascade genes (toward the left end) was searched for mobility genes. Although other Cascades are associated with Tn7-like [1] or telomeric transposons [7][8], the annotated DNA between Cascade and the recombinases, or upstream on contigs without the recombinases, did not encode the Tn7 transposase or any other intact DDE transposase. Instead, tyrosine recombinase genes were found in 14 of 34 lineages (groups of closely related elements; Fig. 1c). The predicted enzymes resemble the recombinases of GMT islands, a known class of mobile elements [9]. The genes for these GMT-type recombinases lay 0.7–23 kb upstream, so a short contig could end before reaching them. In 11 lineages, however, the contigs extended at least 15 kb upstream or spanned the whole element. Eight of these lineages had a GMT-type recombinase, whereas these recombinases were not found beside any of 42 canonical I-E loci of Desulfobulbales, 21 of which were assembled to 15 kb upstream (Fig. 3). Complete elements were rarely recovered, but one (24.7 kb) contained a recombinase gene together with the Cascade gene *cas6* and the CRISPR array. The tyrosine recombinases are therefore candidates for the inserting enzyme.
 
@@ -46,7 +61,7 @@ Genes for GMT-type tyrosine recombinases, which resemble those of mobile GMT isl
 - **Method** Genes were predicted with pyrodigal-gv and searched with pyhmmer against Pfam-A (E ≤ 0.001) and a profile of the Tn7 transposase TnsB. Longer assemblies were searched with tblastn. Only matches to the family’s own two GMT-type recombinases were counted (profiles, at least 60 bits; on longer assemblies, same-strand tblastn matches to one of them, at least 150 bits). Other mobility genes were sought between Cascade and the recombinases, or upstream on contigs without them. Lineages were defined at 90% Cas7 or Cas8 identity. The thresholds for linkage (80%) and against it (50%) were specified in advance. The use of longer assemblies, the distance for rejecting linkage (25 kb) and the comparison of the 24.7-kb element with its empty insertion site were exploratory. At the specified distance of 15 kb, the estimate was 49%, or 52% if one 154-residue integrase fragment is counted, on either side of the threshold.
 - **Outputs** The length of upstream sequence, the position and strand of the nearest recombinase gene, and any other mobility genes were recorded for each lineage. The Kaplan-Meier estimate was calculated by distance from *cas8*.
 
-### Assembled contigs reveal a second family of elements, of type I-C, in which some lineages have tyrosine recombinase genes and weaker spacer matches.
+### Block `ev-junction`: Assembled contigs reveal a second family of elements, of type I-C, in which some lineages have tyrosine recombinase genes and weaker spacer matches.
 
 Features of the Desulfobulbales elements recur in a divergent clade of type I-C systems (the I-C family), whose identified hosts are Lachnospiraceae. Like a separate I-C system described in an earlier survey [4], this family appears to lack Cas3; that survey also listed a Y1 tyrosine recombinase among putative CRISPR auxiliary genes [4]. Although Tn7-like transposons carry other I-C systems [5], searches of the family’s available sequence did not find the Tn7 genes *tniQ* or *tnsC*. Instead, some lineages encoded tyrosine recombinases in the same operon as Cascade. The recombinase genes lay directly upstream of the Cascade genes at 18 of the family’s 41 loci, but at only 1 of several hundred other I-C loci. To look for signs of guided insertion, spacers were then compared with the host DNA past ten right ends, on discovery contigs from five lineages. At nine of these ends, exactly one spacer matched the host gene that the element interrupts, whereas none of 43 control spacers matched significantly. The nine matches were only partial (19–23 of 29 nt identical). In three of the five lineages, however, the match began at nearly the same distance from the end (41–47 nt), even though their spacers are unrelated. Some I-C lineages thus resemble the I-E elements, although their spacer matches are weaker.
 
@@ -57,7 +72,7 @@ Features of the Desulfobulbales elements recur in a divergent clade of type I-C 
 - **Method** The family was delimited in a Cas7 tree (node support 0.987) and divided into lineages at 60% identity. Its neighboring genes were annotated as far as the sequence allowed, which was 8 kb upstream at 15 loci. Spacers were aligned to the flanking host DNA, matches with *P* ≤ 0.01 were counted as significant, and distances were measured to the near edge of the match. Two other analyses used reversed or swapped spacers as controls.
 - **Outputs** Gene content was recorded for each locus, and the identity, strand and distance of any spacer match were recorded for each right end.
 
-### Raw metagenome reads reveal spacer matches at additional insertion sites in both families, although fewer than half of these sites matched a known spacer.
+### Block `ev-heldout`: Raw metagenome reads reveal spacer matches at additional insertion sites in both families, although fewer than half of these sites matched a known spacer.
 
 To measure how often spacers match beyond the discovery contigs, additional insertion sites (held-out sites) were sought in raw reads that span an element end. A site was counted as matching if any known spacer of a related element matched host DNA at about the same distance from the end as on the discovery contigs. In the I-C family, 37 of 83 held-out sites matched (45%), whereas only about 1–4% would do so by chance. The rate also exceeded that for spacers swapped between elements (13%), a control that was measured separately on contigs. The I-E test was narrower, covering one wastewater lineage and its close relatives and excluding *comEC*, a host gene in which insertions were already known. Outside this gene, 4 of 12 sites matched (33%), two of them already known. These four matches were exact or nearly so, but they involved spacers other than the last in the array. Spacer matches therefore recur at the held-out sites, although at rates far below the roughly 90% seen on the discovery contigs.
 
@@ -68,12 +83,14 @@ To measure how often spacers match beyond the discovery contigs, additional inse
 - **Method** An I-C match required at least 22 of 32 nt identical to a spacer already known from the same lineage or its close relatives, 40–50 nt from the end. An I-E match required at least 26 of 32 nt identical to any known spacer of the family (22 for a last spacer), at the expected distance. The I-E thresholds (40% for support and 15% for rejection), the per-batch I-C threshold and a minimum of five sequenced fragments from rare insertions were specified in advance. The I-C match cutoff and distance window, and the pooling of spacers and batches, were exploratory.
 - **Outputs** The best spacer match and its distance from the end were recorded for each site. Match rates were calculated by batch and family, and fragments from rare insertions were counted in whole runs.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If CRISPR-guided tyrosine recombinases insert some mobile elements of Desulfobulbales bacteria…*
 
 1. **Did an ability to join unrelated DNA sequences let these recombinases adopt a CRISPR guide?** RNA guidance may evolve most readily in enzymes that can act wherever a guide sends them. The tyrosine recombinase of phage lambda relies on a short identical sequence [11] in both DNAs it joins, whereas that of the bacterial transposon Tn1549 needs almost no match [12]. The Desulfobulbales elements often lie 50–59 nucleotides from varied guide targets, as if distance mattered more than local sequence. If their closest unguided relatives already join unrelated sequences, this trait could predict which other recombinases have adopted guides.
 2. **Do the elements target *comEC* because blocking DNA uptake stops their hosts from deleting them?** CRISPR guides can steer mobile elements to harmless sites but could also disarm the host. Natural transformation (recombination with imported DNA) can delete prophages [13] in *Streptococcus pneumoniae*, and some genomic islands in *Acinetobacter baumannii* suppress transformation by interrupting a host gene [14]. Three related Desulfobulbales elements with distinct guides occupy different sites within the DNA uptake gene *comEC*, hinting that selection favored breaking it. Any other genes that such elements repeatedly interrupt might then be unrecognized defenses against mobile DNA.
+
+### Block `refs`
 
 1. Faure et al. 2019, Nature Reviews Microbiology. “CRISPR–Cas in mobile genetic elements: counter-defence and beyond.” Surveyed CRISPR-Cas components in mobile elements, finding three Tn7-like transposon groups encoding minimal type I systems capable of target recognition but not cleavage, possibly guiding transposon integration. [Link](https://doi.org/10.1038/s41579-019-0204-7)
 2. Peters et al. 2017, Proceedings of the National Academy of Sciences. “Recruitment of CRISPR-Cas systems by Tn7-like transposons.” Many Tn7-like transposons carry minimal type I-F or I-B CRISPR-Cas systems, inferred from their genes to bind but not cleave targets, and proposed to direct transposition to the sites that their spacers match. [Link](https://doi.org/10.1073/pnas.1709035114)
@@ -90,13 +107,13 @@ To measure how often spacers match beyond the discovery contigs, additional inse
 13. Kwun et al. 2025, Molecular Biology and Evolution. “Chromosomal Curing Drives an Arms Race Between Bacterial Transformation and Prophage.” In naturally competent pneumococci, recombination with imported DNA deleted each of three prophages about as efficiently as it transferred base substitutions. [Link](https://doi.org/10.1093/molbev/msaf259)
 14. Godeux et al. 2020, Antimicrobial Agents and Chemotherapy. “Scarless Removal of Large Resistance Island AbaR Results in Antibiotic Susceptibility and Increased Natural Transformability in Acinetobacter baumannii.” In two *Acinetobacter baumannii* strains, removing AbaR islands restored high natural transformability, and the data indicated that island insertion inactivated the transformation gene *comM*. [Link](https://doi.org/10.1128/aac.00951-20)
 
-### GTDB release 232
+### Block `dat1`: GTDB release 232
 
 Representative Desulfobulbales genomes searched for Cascade and recombinase genes; one has the 7-kb element’s flanking genes 3 kb apart, without the element
 
 - [GCF_005116575.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005116575.1/)
 
-### NCBI and ENA assemblies
+### Block `dat2`: NCBI and ENA assemblies
 
 Public metagenome assemblies carrying Desulfobulbales element contigs, including the closed recombinase-less element
 
@@ -108,7 +125,7 @@ Public metagenome assemblies carrying Desulfobulbales element contigs, including
 - [ERZ23499850](https://www.ebi.ac.uk/ena/browser/view/ERZ23499850)
 - [ERZ27256991](https://www.ebi.ac.uk/ena/browser/view/ERZ27256991)
 
-### Logan contigs
+### Block `dat3`: Logan contigs
 
 Assemblies of public SRA runs carrying element contigs
 
@@ -118,7 +135,7 @@ Assemblies of public SRA runs carrying element contigs
 - [SRR35023089](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35023089)
 - [SRR35213559](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35213559)
 
-### Sequence Read Archive
+### Block `dat4`: Sequence Read Archive
 
 Public runs assembled for deeper views upstream of the I-E Cascade
 
@@ -130,7 +147,7 @@ Public runs assembled for deeper views upstream of the I-E Cascade
 - [SRR29786057](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29786057)
 - [SRR33214769](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33214769)
 
-### Pfam
+### Block `dat5`: Pfam
 
 Protein domain profiles for Cascade, Cas1, recombinase, and transposase genes
 
@@ -143,6 +160,6 @@ Protein domain profiles for Cascade, Cas1, recombinase, and transposase genes
 - [PF00589](https://www.ebi.ac.uk/interpro/entry/pfam/PF00589/)
 - [PF09299](https://www.ebi.ac.uk/interpro/entry/pfam/PF09299/)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

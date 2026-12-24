@@ -1,19 +1,25 @@
 # CC-085 — RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Overall Status**: PARTIALLY_SUPPORTED | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-085-1068014615433336892
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-085-1068014615433336892`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-085-C1 | A: Identity & Existence | Public source datasets cited for CC-085 (RNA of some toti-like viruses may enter the nucleus and acquire host exons by t | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (47 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs. |
-| CC-085-C2 | B: Molecular Coherence | Bulk RNA-seq of eight toti-like viruses reveals chimeras in which host exons are joined to one splice acceptor in each v | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-085; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-085-C3 | B: Molecular Coherence | Genomic DNA from four hosts argues against the alternative that the chimeras are transcribed from viral copies integrate | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-085; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-085-C4 | B: Molecular Coherence | RNA-seq also shows that one flower bug virus itself contains two introns and needs splicing to encode its full-length fi | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-085; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-085-C5 | B: Molecular Coherence | Stranded RNA-seq shows that minus strands of this flower bug virus almost always retain the introns, suggesting that spl | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-085; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-085-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-085: RNA of some toti-like viruses may enter the nuc | **PARTIALLY_SUPPORTED** | Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established. |
-| CC-085-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-085: RNA of some toti-like viruses may ent | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-085; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-085-C1` | `ev-junctions` | Bulk RNA-seq of eight toti-like viruses reveals chimeras in which host exons are joined to one splic | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 269/270 (99.62%) vs 347/354 (98.02%), delta=+1.60 pp, z=+1.77 | SVG bar geometry (figures/ev-junctions-chart.svg): bar=100.00% vs te | `LUNAR-25.1-CLM-085-0315-1469598103988977577` |
+| `CC-085-C2` | `ev-dna` | Genomic DNA from four hosts argues against the alternative that the chimeras are transcribed from vi | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 17/19 (89.47%) vs 54/66 (81.81%), delta=+7.66 pp, z=+0.79 | SVG label check (figures/ev-dna-chart.svg): 3 numerical values matched i | `LUNAR-25.1-CLM-085-0316-1469598103989320061` |
+| `CC-085-C3` | `ev-introns` | RNA-seq also shows that one flower bug virus itself contains two introns and needs splicing to encod | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 67/102 = 65.68% | `LUNAR-25.1-CLM-085-0317-1469598103989138596` |
+| `CC-085-C4` | `ev-strands` | Stranded RNA-seq shows that minus strands of this flower bug virus almost always retain the introns, | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 26/277 (9.38%) vs 0/292 (0.00%), delta=+9.38 pp, z=+5.36 | SVG label check (figures/ev-strands-chart.svg): 5 numerical values matche | `LUNAR-25.1-CLM-085-0318-1469598103985397299` |

@@ -1,20 +1,32 @@
-# CC-201: Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites
+# Original Conjecture CC-201 — Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites
 
-- Official URL: https://conjectures.claude.com/genome-gazing/201
-- Catalog version: 1 (2026-12-17T16:20:57Z)
-- Official content_sha256: e376736cf162a1a3ea689bbac580391caebc77b4b1cd14b95f29714e1544d73e
+- **Official URL**: https://conjectures.claude.com/c/201
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:57Z
+- **Content SHA-256**: `e376736cf162a1a3ea689bbac580391caebc77b4b1cd14b95f29714e1544d73e`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figures/ev-scale-chart.svg` | HTTP 200 | 33237 bytes | SHA-256 `a9f0e90ff0e6a551f0d0a051d33420dac1ce00d42415cc48261130b417260005` | https://conjectures.claude.com/data/c/201/v1/files/a9f0e90ff0e6a551f0d0a051d33420dac1ce00d42415cc48261130b417260005-33237/figures/ev-scale-chart.svg
+- `share.png` | HTTP 200 | 42549 bytes | SHA-256 `cf245c7ed98533cb8043ad87d2711dca0addac7988ec952f91e0ac6f8c85b424` | https://conjectures.claude.com/data/c/201/v1/files/cf245c7ed98533cb8043ad87d2711dca0addac7988ec952f91e0ac6f8c85b424-42549/share.png
+- `figure.svg` | HTTP 200 | 52612 bytes | SHA-256 `d5282efefde53312d179987f5dba4a8aac7ced3190f30c14d8da7d91687dbe49` | https://conjectures.claude.com/data/c/201/v1/files/d5282efefde53312d179987f5dba4a8aac7ced3190f30c14d8da7d91687dbe49-52612/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 TasR proteins use guide RNAs to recognize DNA, but their natural targets are unknown. In archaea, small mobile elements that encode TasR often carry a two-part copy of the host site that they interrupt. That site is intact only in chromosomes lacking the element. If the conjecture is correct, a guide made from the copy would direct TasR to those chromosomes. Mobile DNA could thus spread or persist by encoding its own insertion site.
 
+### Block `sum`
+
 Genetic mobility and biased inheritance of mobile elements are among the roles suggested for TasR and related proteins [1]. Some transposons promote their persistence and spread by directing the RNA-guided nuclease TnpB to the empty site, the host sequence without the insertion [2][3]. Directing TasR to such a site would require a guide RNA with two spacers, one for each DNA strand [1]. Genomic assemblies of closely related archaea now show that small *tasR* elements often carry two short sequences that together match their empty site (Fig. 1a). Such pairs occurred at 33 of 53 loci, compared with 2.7 expected by chance (Fig. 1b). In one TasR family, the pairs also predicted the elements’ ends, and all 11 predictions were correct at the eight loci where these ends were cleanly resolved. Hot-spring metatranscriptomes further indicate that, in three families, a segment containing both sequences is spliced out of *tasR* mRNA. The two sequences may thus form the spacers of one guide RNA that directs TasR to the empty site, helping the element spread or persist (Fig. 1a).
+
+### Block `fig`
 
 ![Below a transposon that guides TnpB to its empty site, an archaeal tasR element carries two site-matching sequences that are spliced out of mRNA and may guide TasR to both strands of its own empty site, while bar charts show that such pairs match far above chance and predict element ends in one family.](figure.svg)
 
 Some archaeal mobile elements may encode RNAs that guide the TasR protein to their empty site, the host sequence without the insertion. (a) Some transposons spread and persist by using a one-spacer RNA to guide TnpB nuclease to empty sites. In *tasR* elements, sequences A and B match opposite strands of the empty site (double arrows). In three TasR families, a segment containing this pair appears to be spliced out of mRNA. Dashed steps are proposed: a two-spacer guide RNA may help the element spread or persist. (b) Pairs matched the empty site at 33 of 53 selected *tasR* loci (2.7 expected by chance) and in 9 of 267 separately surveyed control inserts unrelated to *tasR* (8.9 expected). (c) In one TasR family, element ends (triangles) were predicted where flanking DNA matched A or B. At eight loci where occupied and empty alleles differed by one *tasR*-containing segment, all 11 predictions were correct, compared with 2–4% of control positions taken from other loci. A ninth locus, whose missing segment did not include the pair, was excluded.
 
-### Archaeal genomic assemblies show that small *tasR* elements often carry a pair of short sequences that together match their empty site.
+### Block `ev-scale`: Archaeal genomic assemblies show that small *tasR* elements often carry a pair of short sequences that together match their empty site.
 
 At each of 53 loci, a *tasR* element was compared with its empty site, the uninterrupted host sequence in a close relative from which the element is precisely absent. The DNA around the 3′ end of *tasR* was searched for two short sequences that together match this site, one on each strand, as the spacers of a TasR guide would [1] (Fig. 2a). In a similar way, IS110 and IS1111 elements encode RNAs that match both strands of their target site [4][5]. A matching pair was found at 33 loci, compared with 2.7 expected by chance (Fig. 2b). Of the 53 loci, 22 passed a stricter test, which required both sides of the insertion point to contribute to the match. Control pairs with both sequences on the same strand also matched often, because one long sequence can supply most of a match. However, when each sequence had to be at least 8 nt long, pairs matched opposite strands at 30 loci and the same strand at only 4 (Fig. 2b). The pairs also diverged between related elements at different sites, as do the target-matching regions of IS1111 elements [4] and group II introns [6]. In comparisons drawn mostly from two subfamilies, the pairs shared only 41% identity, compared with 75% for the surrounding DNA. This divergence suggests that the two sequences could be the spacers of one guide RNA.
 
@@ -29,7 +41,7 @@ Small archaeal *tasR* elements often carry two short sequences that together mat
 - **Method** Custom programs searched from 130 nt upstream to 220 nt downstream of the stop codon for two exact matches that together span the site (each at least 6 nt long, 20–120 nt apart) and scored their summed length. Known loci were used to develop the score (three loci) and the search window (eight loci). A locus counted as matching if no more than one of the other 52 sites reached the score of its empty site. The unblinded attachment-core test used the 28 of 62 realigned sites with two exact matches of 8 nt or more, and required the matches to extend 3 nt beyond both edges of a generously delimited repeat (21–26 passed with alternative repeat boundaries). This test and the main test were specified in advance, whereas the stricter test and the strand and identity analyses were exploratory.
 - **Outputs** For the best pair at each locus, its score and empirical *P* value, the lengths of its two sequences, its span on the empty site (13–22 bp for matching pairs), and its distance from the stop codon.
 
-### Public genomes reveal matching pairs in further *tasR* elements, whereas unrelated inserts from three archaeal species match only at chance level.
+### Block `ev-public`: Public genomes reveal matching pairs in further *tasR* elements, whereas unrelated inserts from three archaeal species match only at chance level.
 
 To test the match in a second set of loci, empty sites were identified in public genomes from the flanking host DNA, without reference to the pairs. Of 79 *tas* gene calls (which include *tasR*), 16 had a matching pair (15 of 67 distinct sites), compared with at most 2 expected by chance. All 16, like most of the others, belonged to four types of small archaeal *tasR* element, including two types absent from the first set. Under a looser criterion that allowed one mismatch, elements of these four types had a matching pair at 24 of 57 distinct sites, compared with 1 expected. Matches were rarer when the empty site came from a distant relative, but for close relatives, the match rate did not differ significantly from that in the first set (*P* = 0.26). A survey of three archaeal species also sought pairs in polymorphic inserts, whatever genes these carried. In *Calditenuis fumarioli*, which was chosen because it hosts *tasR*, 6 of the 10 *tasR* inserts had a matching pair, compared with 0.6 expected. By contrast, only 9 of the 267 inserts unrelated to *tasR* (mostly from *Saccharolobus islandicus*) had a matching pair, compared with 8.9 expected (Fig. 1b). In these species, matching pairs are therefore not a general feature of inserts.
 
@@ -40,7 +52,7 @@ To test the match in a second set of loci, empty sites were identified in public
 - **Method** An empty site was called where the distance between two neighboring collinear blocks was at least 300 nt shorter in a related genome. Each element’s match to its empty site was first ranked against its matches to other sites. The looser criterion, applied in a wider window, required a 9-nt sequence for each strand. Relatives counted as close if they shared 60% or more of flanking 14-mers and as distant if they shared less than 30%. The insert survey required exact matches of at least 8 nt. The tests at tRNA genes (an insertion sequence had been reported at one such gene in *Caldiarchaeum subterraneum* [7]) required at least five nonredundant loci, with matches at half of them. The ranking and tRNA tests were specified in advance, whereas the looser criterion, the comparison of relatives, and the adjacent-gene criterion were exploratory.
 - **Outputs** For each gene call, distinct site, and insert, the presence of a matching pair and the chance expectation. For each relative, the similarity of the flanks.
 
-### In contigs from one TasR family, the pair also predicts one or both ends of the element at all eight cleanly resolved loci.
+### Block `ev-junctions`: In contigs from one TasR family, the pair also predicts one or both ends of the element at all eight cleanly resolved loci.
 
 An element splits its empty site in two, so the host DNA beside each end should match one sequence of the pair. In a TasR family whose pairs consist of two 9-nt sequences, an end was therefore predicted wherever the flanking DNA matched either sequence. The actual ends were then mapped, blind to the predictions, from related contigs that lack the element. Eight loci were cleanly resolved, meaning that the occupied and empty alleles differed by one segment containing *tasR*. All 11 ends predicted at these loci were correct, compared with 2–4% of control positions taken from other loci (Fig. 1c). At three loci, both ends had been predicted, and together the predictions gave the length of the element (1,798–2,257 nt) to within 2 nt. At the other five, only one end had been predicted, but the second sequence of the pair also proved to match the empty site, with at most one mismatch. Control sequences from other loci matched as closely in only 2 of 480 trials. At all eight loci, the pair inside the element thus behaved as a two-part copy of the empty site.
 
@@ -51,7 +63,7 @@ An element splits its empty site in two, so the host DNA beside each end should 
 - **Method** Matches to the pair were sought in the flanking DNA, 0.6–4.5 kb upstream and 12–612 nt downstream, and the ends of each element were mapped with a custom split-alignment program. A prediction was scored as correct if the end fell within the matching flanking sequence or up to 3 nt from its edge nearer to *tasR*, and predictions were required to hold at 60% or more of cleanly resolved loci. These criteria and the condition that excluded the ninth locus were specified in advance. Where only one sequence of the pair matched the flanking DNA, the other was checked without blinding.
 - **Outputs** For each end, the distance between its predicted and observed positions. For each locus, the length of the element (1,798–3,521 nt), the length of the repeat at its ends (1–8 nt) and the identity of the pair to the empty site.
 
-### Hot-spring metatranscriptomes indicate that, in three TasR families, a segment containing the pair is spliced out of *tasR* mRNA.
+### Block `ev-reads`: Hot-spring metatranscriptomes indicate that, in three TasR families, a segment containing the pair is spliced out of *tasR* mRNA.
 
 Eight metatranscriptomes from Yellowstone hot springs contained 2,503 spliced *tasR* RNA molecules, each lacking an internal segment of 78–167 nt. The splice junctions were not found in two DNA controls, although DNA coverage was low for some alleles. Spliced molecules made up 25–44% of *tasR* mRNA in one TasR family and 6–14% in two others combined, depending on the counting method. The excised segment was itself detected in 4,017 molecules joined end to start, and it contains both sequences of the pair (positions inferred by alignment in the first family), as a guide RNA would. Stem-loop guide arrays can also lie within *tas* coding sequences, and guide RNAs from one such array, inside a *Bifidobacterium longum* gene for the related protein TasA, were detected when the locus was expressed in *E. coli* [8]. The splice junctions recurred in all 14 further metatranscriptomes examined. Some reads crossed the end-to-start junction twice, as expected of circular RNA, and both junction types used the same cleavage sites, arguing against reverse transcriptase artifacts. Splicing occurred at a structural motif known as a bulge-helix-bulge, which was present in 69% of gene copies in the first family and 38% in the other two, against 7% of random genes. Because the same motif directs the removal of archaeal tRNA introns, host tRNA-splicing enzymes could free the segment from the mRNA for TasR to bind. Bulge-helix-bulge elements also mark most archaeal box C/D small RNAs [9], and in most Desulfurococcales and Sulfolobales, the pre-mRNA of *cbf5* carries an intron with such a motif, which the splicing endonuclease removes in the species tested [10].
 
@@ -62,12 +74,14 @@ Eight metatranscriptomes from Yellowstone hot springs contained 2,503 spliced *t
 - **Method** After the motif was seen in end-to-start joins, its cleavage sites were predicted from DNA. Distinct RNA read starts were then counted on 20-nt sequences spanning the splice or circle junctions, by family rather than by locus with a matching pair. DNA reads were scored for presence of the element, circular forms, new insertions, and homing. This scoring and the motif search in the fourth family were specified in advance, whereas the splicing analysis and the check of empty sites for the whole match were exploratory. Repeated insertion was assessed from host variation around the elements, in long reads from one *Calditenuis* population (with measures chosen post hoc) and in the further short-read runs.
 - **Outputs** For each family, the fraction of *tasR* mRNA that was spliced and the frequency of the motif. For each site, the fraction of DNA reads carrying the element and the counts of junctions from circular forms or new insertions.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some archaeal mobile elements encode RNAs that guide TasR to their empty insertion sites…*
 
 1. **Can a guide spread on its own, as a tiny intron that borrows TasR?** An element encoding only a guide RNA would be among the simplest genetic parasites. In three TasR families, the site-matching sequences appear to lie in introns, so an element reduced to its intron could spread by directing another element’s TasR to cut intron-free alleles. TasR structurally resembles box C/D complexes [1], which methylate RNA, and in the archaeon *Haloferax*, one box C/D guide is a tRNA intron that targets both flanking exons [11]. An answer could reveal mobile introns that guide a borrowed nuclease to both strands of their insertion site.
 2. **Do phages use TasR-like proteins to target rival alleles in their close relatives?** RNA-guided nucleases are best known for defense, but TasR’s family may specialize in competition among kin. An empty-site guide would single out relatives that differ at one locus, and some phages encode TasR-like proteins with arrays of guides [1] whose natural targets are unknown. Such rivalry has precedents: certain archaeal viruses carry CRISPR spacers against close relatives [12], and phage T4 displaces a phage T2 allele by cutting it [13]. The answer might show whether one nuclease can bias inheritance at many loci during coinfection.
+
+### Block `refs`
 
 1. Faure et al. 2025, Science. “TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.” Described TIGR arrays, whose two-spacer guides target both DNA strands, and Nop-domain Tas proteins, including RuvC-fused TasR, whose *Thermoproteota* ortholog made 8-nt 3′-overhang double-strand breaks and drove plasmid loss; natural targets remained unidentified. [Link](https://doi.org/10.1126/science.adv9789)
 2. Meers et al. 2023, Nature. “Transposon-encoded nucleases use guide RNAs to promote their selfish spread.” TnpB and IscB nucleases cut the empty site left by excision of their transposon, promoting its retention and spread. [Link](https://doi.org/10.1038/s41586-023-06597-1)
@@ -83,7 +97,7 @@ Eight metatranscriptomes from Yellowstone hot springs contained 2,503 spliced *t
 12. Medvedeva et al. 2019, Nature Communications. “Virus-borne mini-CRISPR arrays are involved in interviral conflicts.” A study of Sulfolobales found that some archaeal viruses carried mini-CRISPR arrays and that closely related viruses in the same population carried spacers against each other. [Link](https://doi.org/10.1038/s41467-019-13205-2)
 13. Belle et al. 2002, Genes & Development. “Intronless homing: site-specific endonuclease SegF of bacteriophage T4 mediates localized marker exclusion analogous to homing endonucleases of group I introns.” The phage T4 endonuclease SegF preferentially cleaved gene *56* of the related phage T2, and repair left the T4 version predominant among the progeny of mixed infections. [Link](https://doi.org/10.1101/gad.960302)
 
-### Public archaeal assemblies
+### Block `dat1`: Public archaeal assemblies
 
 GenBank assemblies (three archaeal bins and one hot-spring metagenome), one with one of the 53 elements and the other three with its empty site
 
@@ -96,7 +110,7 @@ GenBank assemblies (three archaeal bins and one hot-spring metagenome), one with
 - [GCA_053499835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053499835.1/)
 - [JBRCRS010000071.1](https://www.ncbi.nlm.nih.gov/nuccore/JBRCRS010000071.1)
 
-### Yellowstone spring metagenomes
+### Block `dat2`: Yellowstone spring metagenomes
 
 Single-sample metagenomes containing filled and empty alleles at three previously known sites of one TasR family
 
@@ -104,7 +118,7 @@ Single-sample metagenomes containing filled and empty alleles at three previousl
 - [3300059601](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300059601)
 - [3300077104](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300077104)
 
-### Other metagenome contigs
+### Block `dat3`: Other metagenome contigs
 
 Public metagenome assemblies and projects containing example filled and empty sites
 
@@ -114,7 +128,7 @@ Public metagenome assemblies and projects containing example filled and empty si
 - [PRJEB91609](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB91609)
 - [SAMN06251743](https://www.ncbi.nlm.nih.gov/biosample/SAMN06251743)
 
-### Junction-test contigs
+### Block `dat4`: Junction-test contigs
 
 Public genomes holding one of the eight junction-test loci, with the element (GCA_038741315.1) and without it (GCA_030059665.1), then eight metagenome assemblies holding the empty site at the other seven loci (two assemblies at one locus) and six holding the element at those loci (two loci in 3300047264)
 
@@ -137,7 +151,7 @@ Public genomes holding one of the eight junction-test loci, with the element (GC
 - [3300047244](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047244)
 - [3300047264](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047264)
 
-### Yellowstone RNA read sets
+### Block `dat5`: Yellowstone RNA read sets
 
 Public SRA runs: eight hot-spring metatranscriptomes and 14 further ones used to recheck the junctions, followed by the two DNA runs used as splicing controls
 
@@ -166,7 +180,7 @@ Public SRA runs: eight hot-spring metatranscriptomes and 14 further ones used to
 - [SRR35608299](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35608299)
 - [SRR35626489](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35626489)
 
-### Yellowstone DNA read sets
+### Block `dat6`: Yellowstone DNA read sets
 
 Public SRA runs searched for element movement: eight short-read runs from five pools, followed by three long-read runs
 
@@ -182,7 +196,7 @@ Public SRA runs searched for element movement: eight short-read runs from five p
 - [SRR35816485](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816485)
 - [SRR35816491](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816491)
 
-### Further Yellowstone DNA read sets
+### Block `dat7`: Further Yellowstone DNA read sets
 
 Public SRA short-read runs (11 sample sets) used to assess repeated insertion
 
@@ -199,13 +213,13 @@ Public SRA short-read runs (11 sample sets) used to assess repeated insertion
 - [SRR35626489](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35626489)
 - [SRR35908516](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35908516)
 
-### Caldarchaeaceae binned genome
+### Block `dat8`: Caldarchaeaceae binned genome
 
 Binned genome labeled *Candidatus* Caldarchaeaceae archaeon, host of one filled site
 
 - [GCA_053501175.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053501175.1/)
 
-### Calditenuis fumarioli genomes
+### Block `dat9`: Calditenuis fumarioli genomes
 
 Three of the 22 *Calditenuis fumarioli* genomes used in the gene-blind insert survey
 
@@ -213,7 +227,7 @@ Three of the 22 *Calditenuis fumarioli* genomes used in the gene-blind insert su
 - [GCA_038741315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038741315.1/)
 - [GCA_030059665.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030059665.1/)
 
-### Caldiarchaeum-group genomes
+### Block `dat10`: Caldiarchaeum-group genomes
 
 Public genomes of the group checked for four-acid *tasR* genes
 
@@ -222,7 +236,7 @@ Public genomes of the group checked for four-acid *tasR* genes
 - [GCA_038831915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038831915.1/)
 - [GCA_937934305.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_937934305.1/)
 
-### Guaymas Basin runs
+### Block `dat11`: Guaymas Basin runs
 
 Public metagenome DNA reads from Guaymas Basin (Gulf of California): Southern Trench sediments and mats, and subseafloor and other sediments
 
@@ -244,6 +258,6 @@ Public metagenome DNA reads from Guaymas Basin (Gulf of California): Southern Tr
 - [SRR6301444](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6301444)
 - [SRR6301445](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6301445)
 
-### Acknowledgment
+### Block `dat12`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

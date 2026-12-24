@@ -1,20 +1,34 @@
-# CC-120: Some uncultured DNA viruses may organize long stretches of their genomes in 7-bp steps
+# Original Conjecture CC-120 — Some uncultured DNA viruses may organize long stretches of their genomes in 7-bp steps
 
-- Official URL: https://conjectures.claude.com/genome-gazing/120
-- Catalog version: 1 (2026-12-17T16:20:06Z)
-- Official content_sha256: 3634d50d8490c3cc632f764b42767d5acf036b5fbbad0559503a3c395c73169d
+- **Official URL**: https://conjectures.claude.com/c/120
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:06Z
+- **Content SHA-256**: `3634d50d8490c3cc632f764b42767d5acf036b5fbbad0559503a3c395c73169d`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 39293 bytes | SHA-256 `09d329a839d6b3718dbad9c94f747adf70c8b065b0449baa4916aec65cd161bc` | https://conjectures.claude.com/data/c/120/v1/files/09d329a839d6b3718dbad9c94f747adf70c8b065b0449baa4916aec65cd161bc-39293/share.png
+- `figures/ev-cassettes-chart.svg` | HTTP 200 | 21108 bytes | SHA-256 `2cba5a6afc8cc724fee6fa6dfc96c2bf03aa2873acb92b235df87da42e371695` | https://conjectures.claude.com/data/c/120/v1/files/2cba5a6afc8cc724fee6fa6dfc96c2bf03aa2873acb92b235df87da42e371695-21108/figures/ev-cassettes-chart.svg
+- `figures/ev-protein-chart.svg` | HTTP 200 | 40927 bytes | SHA-256 `9ecce07932c03dfc8cc005e2e7834cf30a5fcd7b1ddb9471d7ddf9569a91b376` | https://conjectures.claude.com/data/c/120/v1/files/9ecce07932c03dfc8cc005e2e7834cf30a5fcd7b1ddb9471d7ddf9569a91b376-40927/figures/ev-protein-chart.svg
+- `figures/ev-readends-chart.svg` | HTTP 200 | 20621 bytes | SHA-256 `a3052e878b2f338d70f62c9aeaae9ad7c9b52993b090a2427f686a2470c92134` | https://conjectures.claude.com/data/c/120/v1/files/a3052e878b2f338d70f62c9aeaae9ad7c9b52993b090a2427f686a2470c92134-20621/figures/ev-readends-chart.svg
+- `figure.svg` | HTTP 200 | 30947 bytes | SHA-256 `e186232545594ccb4f1ad190a9c4d6aa7758c6c7d47d1c3450c23d4976833a0f` | https://conjectures.claude.com/data/c/120/v1/files/e186232545594ccb4f1ad190a9c4d6aa7758c6c7d47d1c3450c23d4976833a0f-30947/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Coding sequences change length in whole codons, whereas other sequences are generally thought to vary freely in length. Measles virus is an exception, because a protein coats its RNA in fixed steps and the genome must span a whole number of them. If the conjecture is correct, some DNA viruses would likewise organize long stretches of their genomes in fixed steps. Here too, a coating protein could set the steps, guiding where the DNA breaks and recombines. Such genomes would carry a second kind of frame besides the reading frame.
 
+### Block `sum`
+
 DNA can be cleaved at regular intervals [1][2], and some viral genomes change length in regular steps [3] or contain periodic sequence motifs [4][5][6]. Metagenomic data from uncultured viruses now reveal signs of all three patterns, each with a 7-bp period. In four viruses from peat and lake sediment, the ends of sequencing reads, interpreted as DNA breaks, modestly favor every seventh base and keep one register (phase) over long stretches. In marine relatives of these viruses, 89% of 950 gene cassettes (segments between selected recombination sites) have lengths divisible by seven, compared with 14% by chance. In one branch of these relatives, part of the genome outside the cassettes tends to change in net length by multiples of 7 bp and is depleted of cytosine at every seventh base of one strand. Together, these patterns suggest that some DNA viruses may organize their genomes in 7-bp steps that stay in phase over tens of kilobases (Fig. 1a).
+
+### Block `fig`
 
 ![Unlike typical DNA, peat and lake viruses have a modest excess of breaks at every seventh base and marine relatives have cassettes mostly of whole 7-bp steps, which suggests a genome coated by a protein (dashed) every 7 bp, and bars show the period in four viruses but none of 82 control sequences and lengths divisible by seven in 89% of cassettes against 11% of cellular segments.](figure.svg)
 
 Some DNA viruses may organize their genomes in 7-bp steps. (a) Sequencing read ends (arrowheads), interpreted as breaks, modestly favor every seventh base in peat and lake viruses. In marine relatives, most gene cassettes (segments between selected recombination sites) have lengths divisible by seven. Both patterns suggest steps, in phase over tens of kilobases, that an unconfirmed coating protein could set (dashed). (b) The 7-bp break period appears in all four viruses used to define it, compared with 0 of 8 unrelated viral segments and 0 of 74 bacterial and archaeal contigs from libraries showing the viral period. In two peat viruses, favored bases hold 19–24% of read ends on the more periodic strand, compared with 14% by chance. (c) Lengths are divisible by seven in 845 of 950 mostly short marine virus cassettes (89%), compared with 30 of 282 control segments between recombination sites in cellular DNA (11%) and 14% by chance.
 
-### Metagenomic read ends of four peat and lake-sediment viruses show a modest 7-bp period that stays in phase for up to tens of kilobases.
+### Block `ev-readends`: Metagenomic read ends of four peat and lake-sediment viruses show a modest 7-bp period that stays in phase for up to tens of kilobases.
 
 The 5′ ends of sequencing reads, which mark the ends of DNA fragments, were interpreted as DNA breaks and scanned for periodicity. Three viruses from one peatland had an excess of ends at every seventh base (the read-end period), and a fourth, from Yellowstone Lake, showed this period on one strand in one sample. A blinded reanalysis of three of the original libraries again found the period in all four viruses and showed that it kept one register (phase) over stretches of up to 25–35 kb (Fig. 2a, b). By contrast, the period was absent from eight unrelated viral segments in that reanalysis (Figs. 1b, 2b). Of the 29 control contigs in the original peat scan, which included these eight, one was periodic (the 46.5-kb virus, one of the four); in the other 28, five of which had read-end periods of 10–12 bp, the 7-bp period was absent. It was also absent from 74 bacterial and archaeal contigs in three libraries where the viruses showed it (Fig. 2b), which excludes an artifact of library preparation that affects all DNA alike. In a confirmatory test, two of the peat viruses were predicted to show the excess at the same positions in further libraries, and both did. These positions, which would hold one in seven ends (14%) by chance, held 19–24% of the ends on the more periodic strand (Figs. 1b, 2a). On the other strand, for which no position was predicted, the most frequent position held 16–19%; this position matched the original libraries in three of four regions. In eight of the 16 further libraries, six control segments of other contigs scored z = −1.3 to 1.7 for the period, compared with 10–26 for size-matched segments of the two viruses. Finally, the period appeared in two additional viral lineages, in ancient-DNA libraries from a second lake.
 
@@ -29,7 +43,7 @@ Four peat and lake-sediment viruses show a modest excess of 5′ read ends at ev
 - **Method** A custom program counted distinct 5′ read ends in the original libraries, with repeats masked, and also split them by the preceding base. For each period from 2 to 30 bases, a chi-square statistic on end position was converted to a z score against nulls matched on the surrounding four or six bases; the 29 control contigs were scored without this matching. The blinded reanalysis mapped raw reads to 16 unlabeled contigs, and the two additional lineages were found with a sequence profile of the candidate DNA-coating protein. For the 55.7-kb virus, the amplitude of the 7-bp period on the more periodic strand, at the phase found in one original library (SRR12951261; positions 20–55.5 kb), was compared with the share of ends that follow a purine. This comparison used a Spearman correlation across libraries with at least 1,500 distinct ends on that strand and was specified after a similar trend was seen in the 46.5-kb virus. The confirmatory test required pooled z ≥ 5 at the predicted position in both regions of one virus, and z below 4 for unrelated periods in the original libraries. The scan of the negative control (81.8 kb), the reclassification of another control (46.5 kb), the phase mapping, and the dismissal of the 17-bp period were exploratory. Expectations for the other viruses and the criteria of the confirmatory test were specified in advance, but with the original results already known.
 - **Outputs** A z score for each contig, strand, library, and period; the share of read ends at each of the seven positions; and the phase along each genome.
 
-### Metagenome assemblies of related marine viruses reveal a second 7-bp pattern, in which most short gene cassettes have lengths divisible by seven.
+### Block `ev-cassettes`: Metagenome assemblies of related marine viruses reveal a second 7-bp pattern, in which most short gene cassettes have lengths divisible by seven.
 
 Marine relatives of the four peat and lake viruses carry arrays of recombination sites, and the DNA between adjacent sites was counted as a cassette. Of 950 cassettes between selected viral sites, 845 (89%) had lengths divisible by seven (Fig. 1c), compared with 14% by chance. By contrast, only 30 of 282 control segments between sites in cellular chromosomes had such lengths (10 of the 80 segments up to 1 kb, the size of 900 of the viral cassettes; Figs. 1c, 3). This difference could be inflated, because the viral sites were selected (by their central sequence) from the data that revealed the length pattern. However, the pattern recurred in separate test data (169 of 207 cassettes, which are included in the 950, compared with 676 of 743 in the discovery runs) and held in 69% of segments when all viral and chromosomal sites were counted, so the choice of sites does not create it. The pattern also held in apparently unrelated cassettes (219 of the 241 that shared no 16-base sequence with any other), which argues against common descent as its cause. Between related cassettes, most net length differences were multiples of 7 bp (89 of 125), whereas single indels were such multiples only at the chance rate. The constraint therefore appears to act on the total length of a cassette rather than on each indel.
 
@@ -44,7 +58,7 @@ Most short gene cassettes of marine viruses have lengths divisible by seven. A c
 - **Method** A custom program located sites matching CGTRTAA-N6-TTAYACG (two inverted 7-bp half-sites around a variable 6-bp spacer) and measured each distinct cassette from the start of one site to the start of the next. The main count required both sites to have one of 15 selected viral spacers. Divisibility by each integer from 2 to 24 was compared with chance, with sites in cellular chromosomes as controls. The analysis of the 66 runs was exploratory, whereas divisibility by seven was specified in advance for the test data.
 - **Outputs** The length of each distinct cassette, its remainder on division by seven, and the share of lengths divisible by seven for each dataset, spacer group, and length class.
 
-### Genome comparisons in one marine branch also reveal 7-bp patterns outside the cassettes, in net length changes and base composition over part of the genome.
+### Block `ev-register`: Genome comparisons in one marine branch also reveal 7-bp patterns outside the cassettes, in net length changes and base composition over part of the genome.
 
 To test whether the 7-bp pattern is imposed only by the recombinase that acts at the recombination sites, DNA outside the cassettes was compared between a 76.9-kb marine reference genome and eight related contigs. These genomes carry replication genes on one arm and capsid genes on the other. In the replication arm, 62 of 111 net length changes between conserved blocks (56%) were multiples of 7 bp, compared with 11 of 50 (22%) in the capsid arm and 14% by chance (between arms, one-sided *P* = 5 × 10⁻⁵). With one change counted per locus, the counts were 27 of 51 in the replication arm compared with 9 of 43 in the capsid arm. Two of the eight contigs belong to a sister branch, which lacks the pattern (7 of 46 changes over both arms; 2 of the 40 found only in that branch). In the other six contigs, which with the reference make seven genomes, the counts were 61 of 82 (74%) in the replication arm compared with 10 of 39 (26%) in the capsid arm. Five of these ten multiples of 7 bp, all in one contig, are the only changes that these six contigs show in the last 4.4 kb of the reference. This stretch begins at an AAA ATPase gene, and in three related contigs it is contiguous with the start of the replication arm. With this stretch counted in the replication arm, the figures were 66 of 87 (76%) compared with 5 of 34 (15%), and 53 of 59 (90%) compared with 3 of 19 with the strictest of four block definitions. A second program, which excluded neither cassettes nor the sister branch and followed the capsid arm in one contig only, gave 74 of 107 compared with 4 of 24. Changes in multiples of 7 bp, few of which involved tandem 7-bp repeats, keep the downstream sequence in phase, much as triplet indels preserve a reading frame. Base composition also had a 7-bp period in six marine genomes (five whole contigs and the first 17 kb of the reference), but in only 2 of 743 other viral contigs. In these six genomes, one strand was depleted of cytosine at every seventh base (frequency 0.17–0.21, compared with 0.23–0.26 at other positions, in the most periodic stretch of each genome: the whole sequence in three, a part chosen after inspection in three), and this depletion kept one phase over 14–26 kb. A related peat virus that lacks recombination sites altogether nevertheless shared the phase of the marine genomes, but only within two parts of its replication arm. In that arm, the phase was conserved at 15 of 23 gene junctions, compared with 0 of 4 in the other arm. Recombination sites therefore do not appear to set the phase in these genomes.
 
@@ -55,7 +69,7 @@ To test whether the 7-bp pattern is imposed only by the recombinase that acts at
 - **Method** Eight contigs were aligned to the reference with a custom program. Conserved blocks were gap-free alignments of at least 40 bp (25, 60, and 100 bp in the other definitions); net length changes were measured between successive blocks up to 1 kb apart, and a change shared by several contigs was counted once. Stretches between recombination sites up to 3 kb apart and changes within 40 bp of a site were excluded. These rules and a single border between the arms, at 38.5 kb on the reference, were fixed before this count. The position of that border, the separation of the sister branch, and the assignment of the last 4.4 kb to the replication arm were exploratory. All three were set after length changes in these same genomes had been seen, and the last two were applied after the count. Base composition across the seven positions was tested by chi-square and expressed as a z score. A contig was counted as periodic above z = 4, and its phase was followed in 4-kb windows. The expectation for the 743 viral controls was specified in advance, whereas the delimitation of the two parts of the peat virus’s replication arm was exploratory.
 - **Outputs** The remainder on division by seven for each net length change and gene junction, a base-composition z score for each contig, and the cytosine-poor position in each window.
 
-### Gene content points to a small basic protein that could coat the DNA, but neither of two comparisons significantly links this candidate to the read-end period.
+### Block `ev-protein`: Gene content points to a small basic protein that could coat the DNA, but neither of two comparisons significantly links this candidate to the read-end period.
 
 The four peat and lake viruses with the 7-bp read-end period share genes for two proteins, a basic protein of about 77 residues and an MCM-like ATPase. Five control contigs with the ATPase alone did not show the period, leaving the basic protein, which marine relatives also encode, as the candidate (Fig. 4a). One hypothesis is that this protein polymerizes along the DNA from a fixed site, at 7 bp per subunit, forming a coat that guides both breaks and recombination (Figs. 1a, 4a). Such a coat has precedents in proteins that cover viral DNA [7][8][9] or bind DNA in seven-base steps [10][11], and a parallel in the six-nucleotide phase of paramyxovirus RNA genomes [12]. If the candidate forms this coat, viruses that encode it should show the period more often than others. In a first comparison, 4 of 43 viruses counted as encoding the candidate were periodic (the gene was detected in 38; the other five are partial contigs of marine relatives), compared with 0 of 23 without the protein (Fig. 4b). In a second comparison, which was not used to choose the candidate, 2 of 42 further species that encode it were periodic, compared with 0 of 93 control contigs (Fig. 4b). However, neither difference was significant (one-sided *P* = 0.17 and 0.10). Pooling the two comparisons, which used different criteria, gave a significant difference (*P* = 0.005) only when the four viruses used to define the period were included. A link between the candidate and the period therefore remains unconfirmed.
 
@@ -70,12 +84,14 @@ A small basic protein could coat viral DNA, but its link to the 7-bp period (seq
 - **Method** Shared genes were identified with phmmer (E < 1e-3) and annotated with hmmscan against Pfam-A (E < 50), and genomes encoding the candidate were found by profile search with hmmsearch, except the five partial contigs, which were included by lineage. Read ends of the 43 viruses and 23 controls were scored by the chi-square statistic of the original scan without its sequence-matched null (periodic above z = 5 with the protein and above z = 6 for controls), and the groups were compared by Fisher’s exact test. The independent analysis of 13 viruses used only ends that follow a purine. The choice of the candidate and the detection of its divergent homolog in a control (the 46.5-kb peat virus; E = 8e-12) were exploratory.
 - **Outputs** The presence of the candidate gene and of the read-end period in each contig.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some uncultured DNA viruses organize their genomes in seven-base-pair steps…*
 
 1. **Do cytosines mutate faster at every seventh base, gradually writing the steps into the sequence?** The way a genome is packed could steer where it mutates. A DNA-coating protein might unpair one base per step, much as an *Escherichia coli* CRISPR complex turns every sixth nucleotide out of an RNA–DNA hybrid [13]. In phage M13 DNA, cytosine deaminates about 140 times faster when the DNA is single-stranded [14], so C-to-T mutations at unpaired bases may explain the periodic cytosine shortage in some marine viruses. An answer could distinguish such damage from selection, which appears to maintain periodic sequences in *Drosophila* nucleosomes [15].
 2. **Do promoters and replication origins work only when aligned with the seven-base steps?** An ordinary reading frame spans one gene, but a shift in the seven-base frame could affect other genes kilobases away. A protein complex on the replication origins of *Bacillus* phage φ29 works only when correctly positioned [16], and protein-coated paramyxovirus RNA genomes replicate efficiently only at lengths divisible by six [17]. If a coating protein spreads from one site and hides part of each step, one inserted base could mask a distant promoter. Such effects might explain why, in one marine viral lineage, net length changes tend to keep part of the genome in phase.
+
+### Block `refs`
 
 1. Prieto et al. 1988, Proceedings of the National Academy of Sciences. “Interaction of the bacteriophage phi 29 protein p6 with double-stranded DNA.” DNase I footprints of phage phi29 protein p6 on terminal phi29 DNA fragments showed hypersensitive bands spaced about 24 nucleotides apart. [Link](https://doi.org/10.1073/pnas.85.2.314)
 2. Der Sarkissian et al. 2015, Philosophical Transactions of the Royal Society B. “Ancient genomics.” This review described a 10-bp periodicity in ancient human DNA, attributed to preferential cleavage of DNA facing away from the nucleosome, and purine enrichment upstream of sequence starts, attributed to depurination. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4275894/)
@@ -95,19 +111,19 @@ A small basic protein could coat viral DNA, but its link to the 7-bp period (seq
 16. Serrano et al. 1990, Science. “A Novel Nucleoprotein Complex at a Replication Origin.” Protein p6, needed to start replication of *Bacillus subtilis* phage φ29, formed a complex with DNA at the origins, and the protein’s activity required correct positioning of that complex. [Link](https://doi.org/10.1126/science.2111580)
 17. Kolakofsky et al. 1998, Journal of Virology. “Paramyxovirus RNA Synthesis and the Requirement for Hexamer Genome Length: the Rule of Six Revisited.” Paramyxovirus RNA genomes were described as replicating efficiently only at lengths that are multiples of six nucleotides, the number that each nucleocapsid protein was predicted to bind. [Link](https://doi.org/10.1128/jvi.72.2.891-899.1998)
 
-### Periodic viral contigs
+### Block `dat1`: Periodic viral contigs
 
 IMG/VR v4.1 contigs of the four peat and lake-sediment viruses with periodic read ends (IMGVR_UViG_3300038424_000592, IMGVR_UViG_3300038416_000459, IMGVR_UViG_3300031862_000631, IMGVR_UViG_3300038424_000539)
 
-### Length-rule viral genomes
+### Block `dat2`: Length-rule viral genomes
 
 Peat-branch virus, 76.9-kb marine reference genome, and a complete circular marine relative (IMGVR_UViG_3300038429_000542, Ga0209977_10000006, IMGVR_UViG_3300028835_002692)
 
-### Comparison viral contigs
+### Block `dat3`: Comparison viral contigs
 
 IMG/VR v4.1 contigs with other periods: one virus (11 bases) and two contigs with the ATPase alone (12 and 10 bases); and one virus that encodes the candidate protein but shows no period (IMGVR_UViG_3300038425_000425, IMGVR_UViG_3300038417_000279, IMGVR_UViG_3300038427_000394, IMGVR_UViG_3300032069_000045)
 
-### Peat and lake libraries
+### Block `dat4`: Peat and lake libraries
 
 Five peat and four Yellowstone Lake sediment metagenome libraries used for read-end counts. Of the lake libraries, SRR9617644 holds the lake virus and shows the period; SRR9617863 does not hold it; SRR9651086 and SRR11722086 hold it and show no period. The 2014 library with 100-base reads named under Inputs is SRR1157607
 
@@ -121,7 +137,7 @@ Five peat and four Yellowstone Lake sediment metagenome libraries used for read-
 - [SRR9651086](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9651086)
 - [SRR11722086](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11722086)
 
-### Held-out peat libraries
+### Block `dat5`: Held-out peat libraries
 
 Fourteen of the 16 runs in the confirmatory test of the read-end period, same Minnesota peatland. SRR13021904, also listed above, was used there only for other contigs, not for the two viruses tested
 
@@ -140,6 +156,6 @@ Fourteen of the 16 runs in the confirmatory test of the read-end period, same Mi
 - [SRR7028199](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7028199)
 - [SRR7028477](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7028477)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

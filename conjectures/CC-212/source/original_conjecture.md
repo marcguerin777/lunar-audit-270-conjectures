@@ -1,22 +1,38 @@
-# CC-212: Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC
+# Original Conjecture CC-212 — Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC
 
-- Official URL: https://conjectures.claude.com/genome-gazing/212
-- Catalog version: 2 (2026-12-22T02:57:07Z)
-- Official content_sha256: 6ac283047e377e1a9a2d878721261facab65cb868ab24ad3d839550fc5fdb114
+- **Official URL**: https://conjectures.claude.com/c/212
+- **Catalog Version**: v2 | **Released**: 2026-12-22T02:57:07Z
+- **Content SHA-256**: `6ac283047e377e1a9a2d878721261facab65cb868ab24ad3d839550fc5fdb114`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-depletion-chart.svg` | HTTP 200 | 19680 bytes | SHA-256 `0f9c051ae5c8f1e17e4358f869e54689d36bff10cb6d33c8c38a348db01eb91e` | https://conjectures.claude.com/data/c/212/v2/files/0f9c051ae5c8f1e17e4358f869e54689d36bff10cb6d33c8c38a348db01eb91e-19680/figures/ev-depletion-chart.svg
+- `figures/ev-gene-chart.svg` | HTTP 200 | 437673 bytes | SHA-256 `224f6a9248165dae0e2c326c37ed5865d7078e2ba0bd63b01f49902d1631b224` | https://conjectures.claude.com/data/c/212/v2/files/224f6a9248165dae0e2c326c37ed5865d7078e2ba0bd63b01f49902d1631b224-437673/figures/ev-gene-chart.svg
+- `share.png` | HTTP 200 | 47409 bytes | SHA-256 `4c7962341f871e0332decb59b11e81e955ade09447d5dc6f1d80857ee949354e` | https://conjectures.claude.com/data/c/212/v2/files/4c7962341f871e0332decb59b11e81e955ade09447d5dc6f1d80857ee949354e-47409/share.png
+- `figure.svg` | HTTP 200 | 60307 bytes | SHA-256 `60f83039f23939521e7e46efe3655f3ea94d971c27a9b94fa374b2c323a24203` | https://conjectures.claude.com/data/c/212/v2/files/60f83039f23939521e7e46efe3655f3ea94d971c27a9b94fa374b2c323a24203-60307/figure.svg
+- `figures/ev-promoter-chart.svg` | HTTP 200 | 21322 bytes | SHA-256 `a0501b6d6d85a4ee7f691e20742cb1aec197401626db2c6fddfdcb4695bc3756` | https://conjectures.claude.com/data/c/212/v2/files/a0501b6d6d85a4ee7f691e20742cb1aec197401626db2c6fddfdcb4695bc3756-21322/figures/ev-promoter-chart.svg
+
+## Verbatim Original Text
+
+### Block `outcome`
 
 **Grant in review**
 
+### Block `sig`
+
 Restriction enzymes cut DNA at short recognition sites and are known mostly from microbes and their viruses. If the conjecture is correct, hagfish would show that a vertebrate can encode a restriction enzyme as a stand-alone protein. The enzyme’s gene is carried by Mavericks (Polintons), DNA viruses that integrate into chromosomes and multiply in the germ line. Inherited viruses would thus be a route by which restriction enzymes enter animal genomes.
 
+### Block `sum`
+
 Mavericks, or Polintons, encode capsid proteins [1] and occur in many vertebrates [2]. Some related viruses of algae [3] and some giant viruses [4] pair a restriction enzyme with a protective methyltransferase. Protection could also come from an absence of recognition sites, as proposed for a bacterium whose enzyme lacks such a partner [5][6]. A genome assembly of the Atlantic hagfish now reveals thousands of intact genes for a predicted restriction enzyme, mostly within Mavericks. The enzyme’s homologs in giant viruses point to GTNAC (N, any base) as its recognition site. The usual partner methyltransferase was not found in the assembly, but the site itself is scarce in Mavericks with an intact enzyme gene (Fig. 1a). These Mavericks are nearly all from one lineage. In those of up to 22 kb, GTNAC occurs at 0.04 times its expected frequency (0.14 with longer ones included; 0.12 in a separate count), compared with 0.88 in host DNA (Fig. 1b). Hagfish Mavericks may therefore encode a restriction enzyme that cuts GTNAC, a sequence that they have largely lost.
+
+### Block `fig`
 
 ![A giant virus pairs a restriction enzyme with a methyltransferase that protects its sites, whereas a Maverick virus in a hagfish chromosome has a homologous enzyme gene, no detected methyltransferase and few GTNAC sites, and its predicted enzyme may cut GTNAC, with bar charts below of GTNAC frequency and gene counts.](figure.svg)
 
 Mavericks, DNA viruses integrated in hagfish chromosomes, may encode a restriction enzyme that cuts GTNAC (N, any base). (a) Some giant viruses pair a restriction enzyme with methylation (Me) that may protect cut sites. Hagfish Mavericks have few GTNAC sites and encode a homologous enzyme, but the partner methyltransferase was not found. Block arrows mark genes. Dashes mark proposed or undetected features. Site and cut positions are illustrative, and cleavage is untested. (b) The ratio of observed GTNAC sites to those expected by chance from sequence composition is 0.88 in Atlantic hagfish host DNA (control), 0.14 in Mavericks with an intact enzyme gene, and 0.04 in the subset of these Mavericks up to 22 kb long. The gene has not been shown to cause this depletion, which also occurs in the consensus of a 41-copy sister family without the gene (0 sites, 21 expected). (c) Of 2,869 intact enzyme genes in Atlantic hagfish, 2,378 lie within mapped Mavericks and 491 lie elsewhere. The gene was not found in five genome assemblies of lampreys (control), the closest relatives of hagfishes.
 
-### A genome assembly shows that the Atlantic hagfish has thousands of intact genes for a predicted restriction enzyme, most of them within Mavericks.
+### Block `ev-gene`: A genome assembly shows that the Atlantic hagfish has thousands of intact genes for a predicted restriction enzyme, most of them within Mavericks.
 
 The assembled genome of the Atlantic hagfish (*Myxine glutinosa*) was searched with a sequence profile of predicted restriction enzymes from giant viruses. The profile identified 2,869 intact copies of a homologous gene, 2,378 of them within mapped Mavericks (207 in regions mapped by viral genes alone, where no inverted repeats were found; Fig. 1c). Only 27 of the 2,869 lay more than 12 kb from another Maverick gene. A separate count from raw PacBio HiFi reads was lower, at about 2,000 full-length copies per haploid genome (Fig. 2b). Intact copies also occur in three *Eptatretus* hagfishes, but a search for a short enzyme motif, which gave hundreds to thousands of exact matches per assembly in five hagfish species, did not find the gene in lampreys, the closest relatives of hagfishes. Three observations suggest that the encoded protein is a restriction enzyme that recognizes GTNAC. First, its predicted fold and active site resemble those of PD-(D/E)XK nucleases such as Hjc, FokI, and BamHI, although an asparagine (N81) occupies the normally acidic D/E position, as in nearly all of its giant-virus homologs (Fig. 2a). Second, a profile of its viral homologs matches MaeIII, an archaeal restriction enzyme that cuts GTNAC. Third, 27 of its 29 closest giant-virus homologs (50–57% amino acid identity) are paired with an adenine methyltransferase, and metagenomic nanopore reads suggest that such methyltransferases modify GTNAC. In hagfish, by contrast, searches of two assemblies (*M. glutinosa* and *E. okinoseanus*) did not find this methyltransferase, so the enzyme appears to lack its usual partner (Fig. 1a).
 
@@ -31,7 +47,7 @@ The Atlantic hagfish has thousands of genes for a predicted restriction enzyme, 
 - **Method** Six-frame translations were searched in pyhmmer with the enzyme profile (threshold, 22 bits) and seven giant-virus methyltransferase profiles (25 bits). A gene was counted as intact if it covered at least 150 of the 211 profile columns (1,924 of the 2,378 intact genes in Mavericks retain all four predicted catalytic residues). A custom program mapped Mavericks from their inverted repeats and target-site duplications or, for 207 of the genes, from viral genes alone. Motif searches used back-translated GxGGxQxR[ST]LRE for assemblies and HNECEKYQ for reads. The structures of five enzyme variants were predicted with ESMFold2. A site was counted as modified in nanopore reads if at least 4 of the 9 bases scored at the site had a quality of Q15 or less. The looser measures (39–41 of 49 contigs modified) were exploratory, and a stricter criterion, specified in advance, was narrowly missed (34 of 59 contigs). The prediction of site loss where no methyltransferase gene lies within 4 kb was also specified in advance.
 - **Outputs** Counts of intact genes and motif matches in each assembly, the state of the enzyme gene in each Maverick, and the predicted fold and catalytic residues (E28, D72, N81, and K83).
 
-### Genome assemblies and DNA reads show that hagfish Mavericks encoding the enzyme have largely lost its predicted recognition site, GTNAC, whereas host DNA retains the site.
+### Block `ev-depletion`: Genome assemblies and DNA reads show that hagfish Mavericks encoding the enzyme have largely lost its predicted recognition site, GTNAC, whereas host DNA retains the site.
 
 Hagfish Mavericks were tested for restriction-site avoidance, which is common, though not universal, among prokaryotic viruses [7][8]. In *M. glutinosa* Mavericks with an intact enzyme gene, nearly all of which belong to one main lineage, the most depleted of 768 short DNA motifs was GTNAC. In such Mavericks of up to 22 kb, this palindrome occurred at 0.04 times the frequency expected from sequence composition (0.14 with longer ones included; 0.12 in a separate, untrimmed count), compared with 0.88 in host DNA (Fig. 3). The depletion was also seen in raw HiFi reads and in Mavericks from three *Eptatretus* hagfishes. It extended to a clam, *Verpa penis*, whose distantly related Mavericks carry a homolog of the gene and are strongly depleted of GTNAC (0 sites compared with 371 expected in 12 copies; Fig. 3). Three other counts of the same assembly gave 76 sites compared with 3,877 expected, 71 compared with 2,950, and, in wider windows, 599 compared with 5,628. By contrast, in 56 other animal assemblies, Mavericks without the gene generally retained the site. To test whether the loss continues, GTNAC sites newly created by mutation were counted in *M. glutinosa* Mavericks. Of these new sites, those confined to one Maverick copy were about as common as expected, whereas those shared by ten or more copies were scarce (4 sites compared with 15.4 expected). Thus, as the Mavericks multiply, new sites arise but spread less often than expected, which suggests continuing selection against GTNAC.
 
@@ -46,7 +62,7 @@ Hagfish Mavericks (integrated viruses) encoding a predicted restriction enzyme h
 - **Method** A custom program, masking low-complexity sequence in host DNA only, counted 768 motifs (four nucleotides with a central gap of zero to two) on both strands. Expected counts were derived from the three-nucleotide components of each motif. The main set comprised 1,845 *M. glutinosa* Mavericks of up to 22 kb with inverted repeats and an intact gene; 326 longer ones were excluded, and with them the ratio is 0.14. The ratio rose with length, from 0.01 in the 1,058 Mavericks of 17–18 kb (the usual length) to 0.23 at 20–22 kb and 0.45 above 22 kb. By contrast, separate counts restricted to sequence shared among Mavericks, which leaves out later insertions, gave 0.02 and 0.008. The main set was counted over whole Mavericks, and counts in HiFi reads covered the 8 kb upstream of the gene. A site was counted as new if it was formed by a minority base in a 19-nucleotide context where at least 80% of copies agreed, and the rate of each mutation class gave the expected number. GTNAC was predicted from giant-virus sequences alone and was specified in advance. Also specified in advance were a maximum ratio of 0.35 for new sites shared by five or more *E. stoutii* copies and a maximum median ratio of 0.50 for 182 clusters of viral and metagenomic sequences with the gene. Most of these clusters carry the gene beside a methyltransferase gene, and 141 of them were each paired with a related sequence without the gene.
 - **Outputs** GTNAC observed/expected ratios for each Maverick class and host genome, a ranking of the 768 motifs, and numbers of single-copy and shared new sites.
 
-### DNA sequences upstream of most hagfish Maverick genes, including the enzyme gene, contain TAAAT, a motif that resembles the late promoter of poxviruses.
+### Block `ev-promoter`: DNA sequences upstream of most hagfish Maverick genes, including the enzyme gene, contain TAAAT, a motif that resembles the late promoter of poxviruses.
 
 Gene starts were examined in 60 *M. glutinosa* Mavericks to explore how these viruses are transcribed. Among the genes that the Mavericks share, the motif TAAAT lay just upstream of, or overlapped, 98% of start codons but only 9% of internal ATGs (Fig. 4). As in poxvirus late promoters, it was usually preceded by a run of thymines. In the enzyme gene itself, the motif overlapped the start codon (TAAATG) in at least 90 of 92 *M. glutinosa* copies and in every copy examined from two *Eptatretus* hagfishes. All 140 copies of the homologous gene in the clam *V. penis* likewise began with a poxvirus-like motif, usually in a longer form, TAAATAAAATG. However, TAAAT was not a general feature of Mavericks: in 56 other animal assemblies, it preceded a median of only 10% of Maverick genes (Fig. 4). The hagfish Mavericks instead resembled two hagfish-associated poxviruses, in which the motif preceded or overlapped the start codon of 78% of genes (Fig. 4). A comparable case is mavirus, an integrated virophage whose promoters resemble those of late genes in the giant virus that reactivates it [9]. Moreover, relatives of Mavericks have been proposed to parasitize insect poxviruses [10]. These parallels raise the possibility that the RNA polymerase of an infecting poxvirus transcribes the enzyme gene.
 
@@ -61,7 +77,7 @@ The motif TAAAT, which resembles poxvirus late promoters, precedes most genes sh
 - **Method** In this exploratory analysis, a custom program scored the 12 nucleotides before each start codon and its first two nucleotides for TAAAT and TAAATG, using genes shared among Maverick copies. Internal ATGs of these genes were scored in the same way. The longer form of the motif consisted of T, four to eight A and then TG.
 - **Outputs** Motif frequency at start codons and at internal ATGs in each set of Maverick or poxvirus sequences.
 
-### Bulk RNA-seq shows that the enzyme gene is transcribed but, despite its poxvirus-like motif, was not induced during two low-level poxvirus infections.
+### Block `ev-rna`: Bulk RNA-seq shows that the enzyme gene is transcribed but, despite its poxvirus-like motif, was not induced during two low-level poxvirus infections.
 
 RNA from the enzyme gene was detected in every sampled tissue of *M. glutinosa* and *Eptatretus burgeri*, and some transcripts contained the entire open reading frame (32 of 133 long cDNA reads from the sense strand). Reads from barbels, the sensory tentacles around the mouth, also revealed two poxvirus infections, one in *Myxine phantasma* and one in an *Eptatretus* hagfish. These infections offered a way to test whether poxviruses activate the gene and whether the enzyme targets these viruses. If the poxvirus polymerase recognized the TAAAT motif upstream of Maverick genes, RNA from these genes should increase during infection and gain the 5′ poly(A) leader typical of poxvirus late mRNAs. However, infected and uninfected barbels contained comparable amounts of Maverick RNA, and this RNA did not show the leader. Similarly, if the enzyme cut poxvirus DNA at GTNAC, the two poxviruses should avoid this sequence, yet they had 75 sites in 45 kb, close to the 81 expected by chance. These results argue against poxviruses as the target and leave open whether the enzyme would cut the DNA of another virus or of the host.
 
@@ -72,12 +88,14 @@ RNA from the enzyme gene was detected in every sampled tissue of *M. glutinosa* 
 - **Method** Gene-specific sequences were counted in raw reads with a custom program, and strands were assigned by the dUTP convention. Poxvirus contigs were annotated with Pfam profiles and scored for observed and expected GTNAC sites. A poly(A) leader was scored in a flatworm read if at least eight adenosines lay directly before the gene start. Cleavage of hagfish DNA was tested indirectly as enrichment of GTNAC at deletions and duplications between haplotypes, at DNA read starts and in germline-restricted DNA.
 - **Outputs** Read counts for each gene, strand and run, the runs that contain poxvirus, the number of reads with a leader at each gene start, and poxvirus GTNAC counts.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Maverick viruses in hagfish chromosomes encode a restriction enzyme that cuts GTNAC…*
 
 1. **Do nucleosomes switch the enzyme off, protecting hagfish chromosomes in place of a methyltransferase?** An animal that encodes a restriction enzyme must somehow avoid cutting its own genome. EcoRI cuts chromosomes when made in yeast [11], yet hagfish retain GTNAC and seem to lack the usual protective methyltransferase. Chromatin does restrain some enzymes: histones shield DNA from a nuclease [12] of the archaeon *Methanocaldococcus* in vitro, and nucleosomes directly inhibit the human DNA sensor cGAS [13]. Finding a similar brake on the hagfish enzyme could show that restriction can use chromatin to tell self from naked viral DNA.
 2. **Does the enzyme exclude rival Mavericks that cannot lose every GTNAC without changing their proteins?** Which viruses can colonize an animal may depend on those it has already inherited. Mavericks have often jumped between cyprinid fish species [2], but the hagfish enzyme could cut newcomers, much as phage ΦPA3 uses a nuclease against a coinfecting phage [14]. Codons for valine followed by threonine (GTN ACN) always spell GTNAC, so a rival could lose sites in this reading frame only by altering its proteins. An answer might show whether the genetic code gives resident viruses a lasting advantage.
+
+### Block `refs`
 
 1. Krupovic et al. 2014, Biology Direct. “Conservation of major and minor jelly-roll capsid proteins in Polinton (Maverick) transposons suggests that they are bona fide viruses.” Sequence and structural analyses of 72 Polinton (Maverick) transposons found conserved major double jelly-roll and minor penton capsid proteins, suggesting these elements are genuine viruses ("Polintoviruses"). [Link](https://doi.org/10.1186/1745-6150-9-6)
 2. Barreat & Katzourakis 2021, Molecular Biology and Evolution. “Phylogenomics of the Maverick Virus-Like Mobile Genetic Elements of Vertebrates.” Across 143 osteichthyan genomes, vertebrate *Mavericks* looked like ancient aquatic dsDNA viruses, and the authors speculated they might provide virophage-derived immunity against iridoviruses. [Link](https://doi.org/10.1093/molbev/msaa291)
@@ -94,7 +112,7 @@ RNA from the enzyme gene was detected in every sampled tissue of *M. glutinosa* 
 13. Kujirai et al. 2020, Science. “Structural basis for the inhibition of cGAS by nucleosomes.” A structure of human cGAS bound to nucleosomes showed that its three known DNA-binding sites were repurposed or inaccessible and that its dimerization was inhibited. [Link](https://doi.org/10.1126/science.abd0237)
 14. Birkholz et al. 2024, Science. “An intron endonuclease facilitates interference competition between coinfecting viruses.” The homing endonuclease gp210 of phage ΦPA3 targeted a specific sequence in the coinfecting phage ΦKZ and prevented the assembly of its progeny. [Link](https://doi.org/10.1126/science.adl1356)
 
-### Hagfish genome assemblies
+### Block `dat1`: Hagfish genome assemblies
 
 *Myxine glutinosa* and *Eptatretus* assemblies searched for the gene and used for GTNAC counts
 
@@ -108,14 +126,14 @@ RNA from the enzyme gene was detected in every sampled tissue of *M. glutinosa* 
 - [GCA_035128595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_035128595.1/)
 - [GCA_061346295.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_061346295.1/)
 
-### Hagfish long DNA reads
+### Block `dat2`: Hagfish long DNA reads
 
 *M. glutinosa* HiFi reads used to check GTNAC absence before the gene
 
 - [ERR12303933](https://www.ebi.ac.uk/ena/browser/view/ERR12303933)
 - [ERR12303934](https://www.ebi.ac.uk/ena/browser/view/ERR12303934)
 
-### Hagfish species reads
+### Block `dat3`: Hagfish species reads
 
 One run for each of 16 filed species names, searched for the gene’s protein motif; SRR13370929, filed as *E. stoutii*, matches Atlantic *Myxine* (*M. glutinosa*, *M. limosa*)
 
@@ -136,7 +154,7 @@ One run for each of 16 filed species names, searched for the gene’s protein mo
 - [SRR11679490](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11679490)
 - [SRR26437255](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26437255)
 
-### Hagfish RNA reads
+### Block `dat4`: Hagfish RNA reads
 
 *M. glutinosa* tissue RNA runs and poxvirus-infected barbel runs of *M. phantasma* and a hagfish filed as *E. burgeri*
 
@@ -164,7 +182,7 @@ One run for each of 16 filed species names, searched for the gene’s protein mo
 - [SRR22514611](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22514611)
 - [SRR22514593](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22514593)
 
-### Flatworm and clam data
+### Block `dat5`: Flatworm and clam data
 
 *Macrostomum gabriellae* RNA runs, infected and uninfected, and the *Verpa penis* clam assembly
 
@@ -172,13 +190,13 @@ One run for each of 16 filed species names, searched for the gene’s protein mo
 - [SRR11928666](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11928666)
 - [GCA_048126915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048126915.1/)
 
-### Related viral protein
+### Block `dat6`: Related viral protein
 
 Unnamed protein, the nearest database entry to the enzyme’s predicted fold
 
 - [A0A6C0IDZ0](https://www.uniprot.org/uniprotkb/A0A6C0IDZ0)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 

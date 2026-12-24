@@ -1,20 +1,32 @@
-# CC-191: Some inovirus-like phages may use their own tRNA to read a serine codon as glycine
+# Original Conjecture CC-191 — Some inovirus-like phages may use their own tRNA to read a serine codon as glycine
 
-- Official URL: https://conjectures.claude.com/genome-gazing/191
-- Catalog version: 3 (2026-12-17T16:20:54Z)
-- Official content_sha256: 4b3f99dbf78abebfd95643db17e7a3e8394aaf617787bb9f4bd0f10d46332707
+- **Official URL**: https://conjectures.claude.com/c/191
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:54Z
+- **Content SHA-256**: `4b3f99dbf78abebfd95643db17e7a3e8394aaf617787bb9f4bd0f10d46332707`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figures/ev-lake-chart.svg` | HTTP 200 | 30577 bytes | SHA-256 `19ef8167bf66762efc19b34d3c7bce41e1cf46d170ac410fe22ebe9f4f053abc` | https://conjectures.claude.com/data/c/191/v3/files/19ef8167bf66762efc19b34d3c7bce41e1cf46d170ac410fe22ebe9f4f053abc-30577/figures/ev-lake-chart.svg
+- `figure.svg` | HTTP 200 | 55201 bytes | SHA-256 `5e74ccb0dfb81a5580f3f9de38ed89e9cf77929972e6665f27fb267c852ec859` | https://conjectures.claude.com/data/c/191/v3/files/5e74ccb0dfb81a5580f3f9de38ed89e9cf77929972e6665f27fb267c852ec859-55201/figure.svg
+- `share.png` | HTTP 200 | 47482 bytes | SHA-256 `a022167491717900f01987c88624f0a17d73cea8a9ce040bf6bf3611e709a01c` | https://conjectures.claude.com/data/c/191/v3/files/a022167491717900f01987c88624f0a17d73cea8a9ce040bf6bf3611e709a01c-47482/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Phages make their proteins on host ribosomes, yet some alter the genetic code with tRNAs of their own. In the known cases, these tRNAs reassign a stop codon. If the conjecture is correct, the tRNA of certain inovirus-like phages would instead reassign a sense codon, which already encodes an amino acid. It would insert glycine at a serine codon, even in a bacterium that uses the standard code. One codon would then specify different amino acids for a virus and its host.
 
+### Block `sum`
+
 Sense codons are known or inferred to have changed meaning in some bacteria [1][2] and mitochondria [3][4][5]. This can happen when a tRNA acquires a new anticodon but keeps the identity elements that determine its amino acid [6][7]. Metagenomes from mammals, forest soil, and a lake now reveal signs of three such reassignments in phages, each accompanied by a matching tRNA gene. In the clearest case, 20 inovirus-like phages encode a tRNA that combines features of glycine tRNAs with the anticodon for the serine codon UCG. All 63 UCG codons in their coat protein genes lie where homologous proteins have glycine, but none of the 135 other serine codons do. This pattern recurs in further phages identified by the tRNA gene alone, whereas relatives in which this gene was not detected use UCG mainly for serine. Inovirus-like phages that encode this tRNA may therefore use it to read UCG as glycine.
+
+### Block `fig`
 
 ![Two tRNA cloverleaves match the same UCG codon, a bacterial one adding serine and an inovirus-like phage's own tRNA proposed to add glycine, with bars showing that coat-gene UCG aligns with glycine in phages that have the tRNA gene and mainly with serine in relatives where it was not found.](figure.svg)
 
 Some inovirus-like phages may use their own tRNA to read the serine codon UCG as glycine. (a) The phage tRNA shares the anticodon 5′-CGA-3′ with a bacterial serine tRNA but has features of glycine tRNAs (the G1:C72 base pair and U73). Dashed lines mark proposed charging and decoding, which have not been measured. (b) In 20 phages encoding this tRNA, all 63 coat-gene UCG codons (nine protein positions) align with glycine in homologous proteins, compared with 0 of 135 other coat-gene serine codons (control) and 0 of 13 UCG codons in other genes. (c) Bars show the shares of coat-gene UCG codons aligned with glycine or serine in homologs, excluding other residues. In further phages identified by the tRNA gene alone, 34 codons align with glycine and none with serine. In 441 relatives in which the tRNA gene was not found downstream of the coat gene, 2 codons align with glycine and 229 with serine. n, number of codons.
 
-### Coat protein alignments show that inovirus-like phages with a tRNA for the serine codon UCG use this codon where homologs have glycine.
+### Block `ev-livestock`: Coat protein alignments show that inovirus-like phages with a tRNA for the serine codon UCG use this codon where homologs have glycine.
 
 In 20 uncultured inovirus-like phages from metagenomes of livestock and other mammals, the coat gene is followed by a tRNA gene. The encoded tRNA has features of glycine tRNAs (the G1:C72 base pair and U73), but its CGA anticodon matches the serine codon UCG (Fig. 1a). An *Escherichia coli* glycine tRNA engineered to have this anticodon inserts glycine at UCG in a strain lacking the tRNAs that normally read this codon [8]. If the phage tRNA does the same, UCG should lie where homologous proteins have glycine. This was true of the coat genes, in which all 63 UCG codons aligned with glycine, compared with 0 of 135 other serine codons (Fig. 1b). To test whether the tRNA predicts this pattern, its anticodon loop alone was used to retrieve phages from seven other studies. In their coat genes, all 34 UCG codons again aligned with glycine (Fig. 1c), compared with 0 of 84 other serine codons. By contrast, in 441 relatives without a downstream tRNA gene, UCG aligned 229 times with serine but only twice with glycine (Fig. 1c). Likewise, in a larger set of coat genes without a detected tRNA(CGA) gene, 1,019 UCG codons aligned with serine, compared with 53 that aligned with glycine. These comparisons link the preference for glycine to the phage tRNA, which may read UCG as glycine.
 
@@ -25,7 +37,7 @@ In 20 uncultured inovirus-like phages from metagenomes of livestock and other ma
 - **Method** Each serine codon was classified by the aligned residues of homologs, and UCG codons outside the coat gene were counted separately. The identity of the tRNA was inferred from its sequence. The test in phages retrieved by the anticodon loop was specified in advance and covered UCG at seven distinct positions.
 - **Outputs** Counts of UCG and other serine codons aligned with glycine or serine, in phages with and without the tRNA gene.
 
-### Protein alignments extend the pattern to a forest-soil phage that has a proline-type tRNA for the leucine codon CUG and uses this codon preferentially at proline positions.
+### Block `ev-forest`: Protein alignments extend the pattern to a forest-soil phage that has a proline-type tRNA for the leucine codon CUG and uses this codon preferentially at proline positions.
 
 An uncultured tailed phage from a forest-soil virome encodes a tRNA that combines the anticodon for CUG with proline identity elements (C1:G72 and A73). Similar tRNAs from actinomycetes insert proline at nonproline codons in *E. coli* [10]. Consistent with such an activity, 126 of 345 CUG codons in the phage aligned with proline in homologs and only 5 aligned with leucine, whereas most of the rest lay at variable positions. The other leucine codons showed the reverse preference, aligning 825 times with leucine but only 11 times with proline. The proline preference of CUG recurred in a second, closely related soil phage, in which 14 CUG codons aligned with proline and none with leucine, whereas CUG favored leucine in other relatives. A codon-by-codon comparison was possible with one distant relative, in which the tRNA gene was not found. Where the forest-soil phage had CUG, this relative had a proline codon 122 times but a leucine codon only 5 times. Conversely, where the relative had CUG, the forest-soil phage had a leucine codon 23 times but a proline codon only once. CUG may thus encode leucine in the relative but proline in the phage with the matching tRNA.
 
@@ -36,7 +48,7 @@ An uncultured tailed phage from a forest-soil virome encodes a tRNA that combine
 - **Method** CUG codons were masked before protein alignment. Each position with at least four homologs was scored by the residue found in at least half of the homologs, or as variable if there was none. The five other leucine codons (1,840 positions) served as controls. The more distant relative was compared in pairwise gene alignments, with CUG masked in both phages. The identity of the tRNA(CAG) was inferred from its sequence. The criteria for the main CUG counts were chosen post hoc, whereas a confirming count against other databases was specified in advance.
 - **Outputs** Counts of CUG and other leucine codons aligned with proline or leucine, and the identity elements of the tRNA.
 
-### Protein alignments add a third case, a lake phage that has an alanine-type tRNA for the arginine codon AGA and uses this codon preferentially at alanine positions.
+### Block `ev-lake`: Protein alignments add a third case, a lake phage that has an alanine-type tRNA for the arginine codon AGA and uses this codon preferentially at alanine positions.
 
 A temperate phage from a Swedish lake mesocosm encodes a tRNA that combines the anticodon for AGA with alanine identity elements (G3:U70 and A73; Fig. 2a), a combination inferred to read AGA as alanine in basidiomycete mitochondria [5]. When the phage’s proteins were compared with homologs encoded in the standard code, 21 of the 46 AGA codons that could be aligned (of 107 in the genome) faced alanine and only 1 faced arginine (Fig. 2b). This preference persisted under other counting methods (lowest alanine-to-arginine ratio, 23:9). It was not shared by the phage’s CGN arginine codons, which aligned 294 times with arginine but only 15 times with alanine (Fig. 2b). Nor is it a general property of AGA, which favored arginine in standard-code phages without the tRNA and in the bacterial class inferred to include the host. To test whether the alanine preference extends beyond one genome, eight related phage lineages were assembled from public reads and pooled. Of their 55 distinct AGA positions, 21 aligned with alanine and 5 with arginine (Fig. 2b). These relatives therefore appear to share the preference, but only in part. Summed over the lineages, their AGA codons favored alanine in predicted late but not early genes. Overall, these codons also favored alanine less strongly than GCN alanine codons did (*P* = 0.02). Both results are consistent with mixed decoding, in which the phage tRNA and the host’s arginine tRNA would compete for AGA.
 
@@ -51,7 +63,7 @@ A lake phage uses the arginine codon AGA preferentially at alanine positions. (a
 - **Method** Lake phage proteins were aligned pairwise with homologs, using a custom program or BLASTP. Related phages (67–75% DNA identity to the lake phage) were assembled with MEGAHIT and grouped into lineages at 90% identity. Their proteins were aligned to 53 profiles (MAFFT, pyhmmer) with AGA masked. For the comparison with GCN, each position was counted once per lineage, and a Fisher exact test treated shared positions as independent. A second, blind count overlapped the data of the main count and included 179 related contigs. A custom program identified the tRNA(UCU), and the host was inferred from an imperfect attachment-site match. Tests of individual lineages (five or more positions each), unrelated phages, and replication in new data were specified in advance, whereas the comparison of early and late genes was exploratory.
 - **Outputs** The most frequent homolog residue at each position, alanine and arginine counts for each codon class and lineage, and the identity elements of each tRNA.
 
-### Protein alignments from four T4-like phages give weaker evidence that CGN arginine codons may encode another amino acid in genes with a reassigned stop codon.
+### Block `ev-tfour`: Protein alignments from four T4-like phages give weaker evidence that CGN arginine codons may encode another amino acid in genes with a reassigned stop codon.
 
 Four uncultured T4-like phages have genes in which the stop codon UAG is inferred to encode glutamate, as in some other phages [12], rather than the glutamine reported elsewhere [13]. At least two of the four also encode a tRNA that combines an anticodon for CGN with an alanine identity element (G3:U70). To assess whether CGN has likewise changed meaning, UAG-containing genes from a pair of phages in one lineage were compared with homologs. At conserved positions, only 1 of 17 CGN codons aligned with arginine, compared with 68 of 84 other arginine codons (AGA and AGG). Instead, 10 of the 17 CGN codons aligned with alanine, close to the proportion for GCN alanine codons (53 of 84). This shift was not seen in eight genes without UAG from the remaining two phages, in which 10 of 11 CGN codons aligned with arginine. CGN therefore seems to keep its standard meaning in genes without UAG but possibly encodes alanine in genes where UAG encodes glutamate.
 
@@ -62,12 +74,14 @@ Four uncultured T4-like phages have genes in which the stop codon UAG is inferre
 - **Method** Homolog residues were counted at conserved positions of aligned proteins, with AGA and AGG as the arginine control and GCN as the alanine control. A separate count covered genes without UAG. The comparison of codons within the pair and the attempted replication in the remaining two phages, which required at least 15 positions, were specified in advance.
 - **Outputs** Counts of arginine and alanine at conserved positions for each codon class.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some inovirus-like phages use their tRNA to read the serine codon UCG as glycine…*
 
 1. **Does the phage tRNA switch on the coat protein while turning down other phage proteins?** A codon with two meanings could let a virus control its genes without regulatory proteins. Reassignment can enable translation, as when some human gut phages read a stop codon as glutamine [14], or corrupt translation, as when recoded *Escherichia coli* mistranslates viral proteins [15]. Here, UCG aligns with glycine only in the coat gene, so the phage tRNA might supply the coat’s glycines while impairing proteins that need serine at UCG. An answer could show whether tRNA abundance balances virion assembly against replication.
 2. **Do some tailed phages complete a codon reassignment by destroying the competing host tRNAs?** By erasing a codon’s old meaning, a virus could impose its genetic code on its host. The yeast *Ascoidea asiatica* rarely uses a codon it reads ambiguously [16], yet the forest-soil phage often uses the leucine codon CUG at proline positions. This phage might prevent ambiguity by destroying the host’s CUG-reading tRNAs, much as a defense nuclease cuts an *Escherichia coli* tRNA but spares phage T5’s version [17]. Such cleavage could reveal that one nuclease and one tRNA can redefine a codon.
+
+### Block `refs`
 
 1. Fakih et al. 2026, Microbial Genomics. “A threonine-to-aspartate ACA codon reassignment in uncultivated Acidimicrobiales bacteria.” Comparative genomics predicted that ACA, normally threonine, encodes aspartate in a monophyletic clade of uncultivated Acidimicrobiales, supported by conserved-aspartate alignments and an altered tRNA_UGU. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13819129/)
 2. Kim et al. 2026, bioRxiv. “Sense-to-sense changes in bacterial genetic codes: Experimental validation by cell-free translation and native-host proteomics.” Bacterial tRNAs predicted to read CGG, normally arginine, as tryptophan did so in an *E. coli* cell-free system, where native *E. coli* synthetases sufficed, and proteomics of *Anaerococcus prevotii* found tryptophan at CGG codons. [Link](https://doi.org/10.64898/2026.11.10.764470)
@@ -87,7 +101,7 @@ Four uncultured T4-like phages have genes in which the stop codon UAG is inferre
 16. Mühlhausen et al. 2018, Current Biology. “Endogenous Stochastic Decoding of the CUG Codon by Competing Ser- and Leu-tRNAs in Ascoidea asiatica.” The yeast *Ascoidea asiatica* read CUG as serine and leucine about equally, and the codon was rare and never occurred at conserved serine or leucine residues. [Link](https://doi.org/10.1016/j.cub.2018.04.085)
 17. Belukhina et al. 2025, Philosophical Transactions of the Royal Society B. “Specificity and mechanism of tRNA cleavage by the AriB Toprim nuclease of the PARIS bacterial immune system.” The PARIS defense nuclease AriB, previously shown to target an *Escherichia coli* lysine tRNA but not a phage T5 variant, also cleaved host threonine and asparagine tRNAs. [Link](https://doi.org/10.1098/rstb.2024.0074)
 
-### Reactor and wastewater reads
+### Block `dat1`: Reactor and wastewater reads
 
 Reactor DNA and RNA reads, and wastewater vesicle DNA (PRJEB91364), containing a related phage line and a tRNA(UCU) gene that a few reads link to it
 
@@ -102,7 +116,7 @@ Reactor DNA and RNA reads, and wastewater vesicle DNA (PRJEB91364), containing a
 - [SRR30282149](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30282149)
 - [ERR15362294](https://www.ebi.ac.uk/ena/browser/view/ERR15362294)
 
-### Deep lake metagenomes
+### Block `dat2`: Deep lake metagenomes
 
 Freshwater reads of one related phage lineage
 
@@ -111,7 +125,7 @@ Freshwater reads of one related phage lineage
 - [SRR8894381](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8894381)
 - [SRR8894382](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8894382)
 
-### Other relative metagenomes and metatranscriptomes
+### Block `dat3`: Other relative metagenomes and metatranscriptomes
 
 Aquatic, lake, soil, wetland, and sediment projects containing six related phage lineages
 
@@ -123,7 +137,7 @@ Aquatic, lake, soil, wetland, and sediment projects containing six related phage
 - [PRJNA1340436](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1340436)
 - [ERR4603490](https://www.ebi.ac.uk/ena/browser/view/ERR4603490)
 
-### Further relative runs
+### Block `dat4`: Further relative runs
 
 Public SRA runs whose assemblies contain pieces of the related phages
 
@@ -138,18 +152,18 @@ Public SRA runs whose assemblies contain pieces of the related phages
 - [SRR14932659](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14932659)
 - [ERR15362291](https://www.ebi.ac.uk/ena/browser/view/ERR15362291)
 
-### Host class genomes
+### Block `dat5`: Host class genomes
 
 796 GTDB R232 genomes of class Vicinamibacteria, the inferred host class
 
-### Forest-soil virome and metagenome runs
+### Block `dat6`: Forest-soil virome and metagenome runs
 
 Forest-soil virome containing the phage with CUG at proline positions, and the forest-soil metagenome containing its relative
 
 - [SRR35107111](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35107111)
 - [SRR7097862](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7097862)
 
-### Livestock and other animal runs
+### Block `dat7`: Livestock and other animal runs
 
 Largest of the five studies with the 20 inovirus-like phages (14 of 20 runs), followed by the seven studies of the further test, including wild herbivores (PRJNA1285886) and horse worms (PRJEB63274)
 
@@ -162,6 +176,6 @@ Largest of the five studies with the 20 inovirus-like phages (14 of 20 runs), fo
 - [PRJNA1478216](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1478216)
 - [PRJEB63274](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB63274)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

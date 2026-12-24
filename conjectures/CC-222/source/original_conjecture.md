@@ -1,20 +1,34 @@
-# CC-222: Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria
+# Original Conjecture CC-222 — Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria
 
-- Official URL: https://conjectures.claude.com/genome-gazing/222
-- Catalog version: 1 (2026-12-17T16:21:09Z)
-- Official content_sha256: f1ee1a70667b961e92c1733f5eb9ef398dca9568e9d23ab495abda538d701379
+- **Official URL**: https://conjectures.claude.com/c/222
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:09Z
+- **Content SHA-256**: `f1ee1a70667b961e92c1733f5eb9ef398dca9568e9d23ab495abda538d701379`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 33961 bytes | SHA-256 `148f9209cff0d20cd4fba790c7cc4558309f058ed72ee6f30533781d1ea87ffc` | https://conjectures.claude.com/data/c/222/v1/files/148f9209cff0d20cd4fba790c7cc4558309f058ed72ee6f30533781d1ea87ffc-33961/figures/ev-genomes-chart.svg
+- `figure.svg` | HTTP 200 | 40648 bytes | SHA-256 `47bdd5a71ef3a2596eee8f3d9d1cf6dbc5da60fa9331739d300a48c0d1b69a44` | https://conjectures.claude.com/data/c/222/v1/files/47bdd5a71ef3a2596eee8f3d9d1cf6dbc5da60fa9331739d300a48c0d1b69a44-40648/figure.svg
+- `share.png` | HTTP 200 | 32561 bytes | SHA-256 `47def7df7c883498745264b0b8ac78a4f190f1a83049163f4bdac41897e6e5d6` | https://conjectures.claude.com/data/c/222/v1/files/47def7df7c883498745264b0b8ac78a4f190f1a83049163f4bdac41897e6e5d6-32561/share.png
+- `figures/ev-contigs-chart.svg` | HTTP 200 | 29175 bytes | SHA-256 `91021b0b2fc4437c698001be1ed8291970dc1b94fb73e5ff532d64cdafafb348` | https://conjectures.claude.com/data/c/222/v1/files/91021b0b2fc4437c698001be1ed8291970dc1b94fb73e5ff532d64cdafafb348-29175/figures/ev-contigs-chart.svg
+- `figures/ev-rna-chart.svg` | HTTP 200 | 29920 bytes | SHA-256 `c48cf5024ec58a8d91fa3b1bfd7271e6c1d948ac62745263ab1e889cd31b6cad` | https://conjectures.claude.com/data/c/222/v1/files/c48cf5024ec58a8d91fa3b1bfd7271e6c1d948ac62745263ab1e889cd31b6cad-29920/figures/ev-rna-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes normally read an mRNA one codon after another. In some genes of phages and yeast mitochondria, however, ribosomes skip inserts that break the reading frame, a process called translational bypassing. If the conjecture is correct, the same process would operate in a cluster of conserved chromosomal genes in a few marine SAR11 bacteria. Some lineages could depend on it to make translation initiation factor IF-1, which is essential in other bacteria. Even core bacterial genes could thus appear broken yet remain functional.
 
+### Block `sum`
+
 Unlike introns, bypassed inserts remain in the mRNA, as in phage T4 gene 60 [1][2] and in mitochondrial genes of one yeast [3]. Bypassing is also predicted [4] or experimentally supported [5] in other phages, but the evidence is mixed for a reported case in the bacterium *Prevotella loescheii* [6][7]. Genome assemblies now reveal that short, hairpin-forming inserts break the reading frames of nine conserved genes in a few SAR11 bacteria (Fig. 1a). As bypassing would require, these inserts mostly remain in sampled mRNAs, appearing in 326 of the 328 ocean RNA reads that closely matched the sequences on both sides of an insert (Fig. 1b). Sequence variation in metagenomes further indicates that purifying selection still acts on two of the nine genes, those encoding IF-1 and a thioredoxin-like protein. Ribosomes may thus bypass the retained inserts, allowing these bacteria to make full-length IF-1 and other proteins from interrupted genes (Fig. 1a).
+
+### Block `fig`
 
 ![A ribosome reads intact infA mRNA codon by codon in most SAR11 bacteria but may hop over a retained hairpin insert in a few to make full-length IF-1, above bars showing that inserts remain in nearly all RNA reads, unlike algal introns, and that two interrupted genes lack the new stop codons expected without selection.](figure.svg)
 
 Ribosomes may bypass inserts that interrupt nine conserved genes across a few marine SAR11 bacteria. Dashes mark proposed or predicted features. (a) Intact *infA*, read codon by codon, encodes translation initiation factor IF-1. In interrupted *infA*, an insert predicted to form a hairpin breaks the reading frame, but ribosomes may skip this insert to make full-length IF-1. (b) Of 328 ocean RNA reads that closely match an insert-carrying genome on both sides of the insertion site, 326 retain the insert. By contrast, retention is about 1% for the splicing control, 60 separately analyzed introns of the alga *Micromonas*. (c) In contigs from 2,164 metagenome runs, the interrupted *infA* and thioredoxin-like genes have no true new stop codons, whereas about 30–35 and 60–90, respectively, are expected without selection. This deficit indicates that purifying selection acts on both genes.
 
-### Genome assemblies show that hairpin inserts interrupt nine conserved genes in a few SAR11 bacteria.
+### Block `ev-genomes`: Genome assemblies show that hairpin inserts interrupt nine conserved genes in a few SAR11 bacteria.
 
 A search of 1,251 SAR11 genomes in the Genome Taxonomy Database (GTDB) found at least 55 inserts in 48 genomes (Fig. 2b), and a second search with other profiles found 86 inserts in 70 genomes. Inserts were not found in GTDB’s 66 cultured strains, and 75 of 79 carriers among 2,208 GTDB genomes were single-cell genomes from one project. However, inserts did occur in 138 of 8,644 newer genomes from at least 12 projects, including one from a transient culture (Fig. 2b). The GTDB inserts are predicted to fold into hairpins and, unlike the palindromic repeats in *Rickettsia* genes [8], break the reading frame (Fig. 2a). At 42–54 nucleotides (38–54 in the second search, which allowed 20–110; 25–62 in a third, which allowed 1–130), they are similar in length to the insert bypassed in phage T4 [2]. To cross that insert, the ribosome takes off from one codon and lands on a matching codon downstream [2][9]. Candidate take-off and landing triplets likewise matched in about two-thirds of the SAR11 inserts scored, where a match required only that the triplets be synonymous and share two nucleotides. The interrupted genes include the ribosomal protein gene *rpsA*, a thioredoxin-like gene, and *infA*, which encodes IF-1. Although intact and interrupted *infA* alleles occur in the same populations, a second, intact copy was not found in genomes with an *infA* insert (13 from GTDB and 54 newer ones). Raw reads also lacked an intact copy in 37 of 38 single cells with interrupted *infA*, all from one project and most from one lineage. Four other single-copy genes were detected in 61% of checks in these cells, so about 23 of the 38 would have shown a second copy if all had one. These cells could thus depend on bypassing or other recoding to make IF-1.
 
@@ -29,7 +43,7 @@ Inserts predicted to form hairpins interrupt nine conserved genes in a few SAR11
 - **Method** A custom program located GC-rich hairpins in the GTDB genomes, and the 600 nucleotides on each side were searched with tblastn. An insert locus required a stem of at least 9 Watson-Crick pairs, a hit of at least 20 bits on each flank, and an insert of 38–60 nucleotides. The nine genes were chosen from the candidate hits, and their profiles were used to search the newer genomes. The two-insert allele was analyzed separately, and intact *infA* was sought in assemblies, raw single-cell reads, and long DNA molecules. Triplets were compared in three differently scored sets of inserts, and counts are from the first.
 - **Outputs** The GTDB search gave the gene, length, and hairpin stem of 55 inserts (53 distinct), whereas other detection methods found 75–105 inserts. Two loci with thioredoxin-type flanks were assumed to belong to the thioredoxin-like gene (HTCC1062 gene 484).
 
-### Ocean metatranscriptome reads show that the sampled inserts mostly remain in SAR11 mRNA.
+### Block `ev-rna`: Ocean metatranscriptome reads show that the sampled inserts mostly remain in SAR11 mRNA.
 
 In 105 public RNA-seq runs, 328 reads closely matched an insert-carrying genome on both flanks of the insertion site, and 326 of them retained the insert (Fig. 3). A close match was required because related bacteria with intact alleles yield insert-free reads that could be mistaken for spliced mRNA. Seven strand-specific studies, analyzed separately, gave 265 closely matching sense reads from six of the nine genes, and all of these reads retained the insert. By contrast, introns of the alga *Micromonas*, the splicing control in two of these studies, were about 99% spliced (Fig. 3). In seven further runs, 396 closely matching reads (395 of them sense reads) retained an insert, whereas *Micromonas* introns in the same runs were 97% spliced, and all 5 reads that lacked an insert matched an intact *rpsA* allele (Fig. 3). Contaminating DNA would give reads in both orientations, but in four of the strand-specific studies every insert-containing read was a sense read, which argues against contamination there. A wider survey found 24 insert-free reads, but none of them came from *infA*. At that gene, 75 reads crossed one boundary of the insert and 93 crossed the other. Together, these counts indicate that the inserts at the roughly 35 sampled loci are not usually spliced out and so meet a precondition for bypassing.
 
@@ -44,7 +58,7 @@ Sampled inserts that interrupt SAR11 bacterial genes mostly remain in mRNA. Bars
 - **Method** Runs were selected if they contained an insert boundary or the insert-free sequence, and a custom program classified each read with an exact flanking 24-mer as insert-containing or insert-free. A close match required at least 30 nucleotides of each flank, with at most one mismatch per flank. The seven further runs (Tara Oceans study ERP006155) were counted separately, with at least 24 nucleotides on each side of one insert boundary and at most one mismatch per read. Reads were treated as independent in two-sided Fisher exact tests and in 95% Clopper-Pearson upper limits on splicing. A threshold of 90% retention and the comparison with DNA were preset, whereas the mismatch cutoff and the choice of strand-specific studies were exploratory.
 - **Outputs** Reads with and without the insert were counted by locus, study and strand. The strand-specific reads covered 32 loci.
 
-### Ocean metagenomes also contain the inserts and indicate that nearly all insert-free reads come from related bacteria with intact alleles.
+### Block `ev-dna`: Ocean metagenomes also contain the inserts and indicate that nearly all insert-free reads come from related bacteria with intact alleles.
 
 Sequences spanning the insert boundaries were found in hundreds of unamplified metagenomes. This recurrence argues against assembly or sequencing artifacts, such as homopolymer errors in the nanopore reads used to build some SAR11 genomes [11]. Moreover, the insert was present in all 68 ocean DNA reads that matched both flanks of interrupted *infA*. Because DNA is not spliced, metagenome reads also serve as a control for the RNA counts. When a close match to the insert-carrying genome was not required, insert-free reads were common in both RNA and DNA. However, nearly all of them differed from that genome at six or more positions (in DNA, 1,404 of the 1,451 reads compared). In a separate alignment that allowed at most five differences, the share of insert-free reads was similarly low in RNA (2.3%) and DNA (2.5%; *P* = 0.87). Insert-free reads are therefore better explained by intact alleles in related bacteria than by splicing.
 
@@ -55,7 +69,7 @@ Sequences spanning the insert boundaries were found in hundreds of unamplified m
 - **Method** A custom program selected reads with an exact flanking 24-mer located 6 nucleotides from the insert, and classified them as insert-containing or insert-free from the next 26 nucleotides, allowing up to three mismatches. Divergence from the insert-carrying genome was scored in reads that covered at least 30 nucleotides of each flank, and differences across whole reads were counted by realignment with edlib 1.3.9. Shares of insert-free reads in RNA and DNA were compared at each flank with Fisher exact tests.
 - **Outputs** Reads with and without the insert were counted at each flank in DNA and RNA, and mismatches to the insert-carrying genome were recorded for each read.
 
-### Assembled contigs indicate that two interrupted genes are under purifying selection, even though the sampled inserts mostly remain in RNA.
+### Block `ev-contigs`: Assembled contigs indicate that two interrupted genes are under purifying selection, even though the sampled inserts mostly remain in RNA.
 
 RNA contigs, which represent the major form of a transcript, were examined at 20 SAR11 loci chosen to limit the contribution of intact alleles. Insert boundaries were detected hundreds of times, whereas the insert-free sequence was detected only once and came from an intact allele. By contrast, the spliced form predominated for 56 of 60 introns of the alga *Micromonas*, the splicing control. If a retained insert simply inactivated its gene, that gene would accumulate nonsynonymous changes and new stop codons (nonsense mutations). In metagenome contigs, however, closely related interrupted *infA* alleles differed mainly by synonymous changes (162, compared with 36 nonsynonymous changes; Fig. 4a). The same was true of intact alleles (118 compared with 32). New stop codons were not found in interrupted *infA*, although about 30–35 were expected without selection (Fig. 4b). The interrupted thioredoxin-like gene likewise lacked true new stop codons (60–90 expected). Raw *infA* reads from other runs had a higher share of nonsynonymous changes than the contigs but contained only 2 new stop codons among changes seen in at least two runs (about 15 expected). These signs of purifying selection argue against inactivation of either gene (Fig. 1c).
 
@@ -70,12 +84,14 @@ Two SAR11 genes interrupted by inserts show signs of purifying selection in cont
 - **Method** Runs were classified as RNA or DNA according to their library source, and a custom program counted those whose contigs contained a 31-mer spanning an insert boundary or the joined flanks. To test for selection, contigs were retrieved by the insert sequence alone, and changes among closely related interrupted alleles were compared with changes among intact alleles.
 - **Outputs** RNA and DNA runs containing each 31-mer were counted at each locus. For each gene, differences between alleles were tallied as synonymous changes, nonsynonymous changes, new stop codons or frameshift mutations.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If ribosomes bypass hairpin inserts in conserved genes of a few marine SAR11 bacteria…*
 
 1. **Do the inserts spread by shielding their genes from nucleases that cut intact alleles?** Like splicing, bypassing may let selfish DNA invade core bacterial genes without disabling them. In phage T4, the bypassed insert protects against a homing endonuclease [12], a DNA-cutting enzyme that helps spread its own gene and the insert. SAR11 strains can recombine frequently [13], and some populations contain both intact and interrupted *infA*, so a cut allele might gain the insert during repair. Finding such nucleases encoded nearby could explain why inserts persist in streamlined genomes and gather in one gene cluster.
 2. **Does cold water select against SAR11 cells that need bypassing to make initiation factor IF-1?** A single step in protein synthesis may help determine where in the ocean a bacterium thrives. On phage T4 mRNA, bypassing depends on temperature [9], and cold makes artificially lengthened inserts harder to cross. Protein variants in one SAR11 subclade sort by ocean temperature [14], and *infA* alleles might do likewise if cold leaves insert carriers short of IF-1. Rarer inserts in colder seas could reveal an ecological cost of bypassing, whereas abundant carriers there might indicate cold-adapted ribosomes.
+
+### Block `refs`
 
 1. Weiss et al. 1990, Cell. “A nascent peptide is required for ribosomal bypass of the coding gap in bacteriophage T4 gene 60.” Ribosomal bypass of the coding gap in bacteriophage T4 gene 60 required a nascent peptide. [Link](https://doi.org/10.1016/0092-8674%2890%2990245-a)
 2. Herr et al. 2000, Annual Review of Biochemistry. “Coupling of Open Reading Frames by Translational Bypassing.” Few genes were known to use translational bypassing; in phage T4 gene 60, a complex set of signals drove ribosomes to bypass 50 nucleotides between ORFs. [Link](https://doi.org/10.1146/annurev.biochem.69.1.343)
@@ -92,7 +108,7 @@ Two SAR11 genes interrupted by inserts show signs of purifying selection in cont
 13. Vergin et al. 2007, Environmental Microbiology. “High intraspecific recombination rate in a native population of Candidatus Pelagibacter ubique (SAR11).” Among nine SAR11 strains from one seawater sample, recombination rates were much higher than point mutation rates. [Link](https://doi.org/10.1111/j.1462-2920.2007.01361.x)
 14. Delmont et al. 2019, eLife. “Single-amino acid variants reveal evolutionary processes that shape the biogeography of a global SAR11 subclade.” Amino acid variants in a widespread SAR11 subclade divided ocean metagenomes into two main groups that matched the temperatures of large-scale currents. [Link](https://doi.org/10.7554/elife.46497)
 
-### Insert-carrying SAR11 genomes
+### Block `dat1`: Insert-carrying SAR11 genomes
 
 48 Pelagibacterales assemblies from GTDB release 232 carrying inserts, plus the two-insert *infA* genome
 
@@ -146,14 +162,14 @@ Two SAR11 genes interrupted by inserts show signs of purifying selection in cont
 - [GCA_902627745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902627745.1/)
 - [GCA_902584915.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902584915.1/)
 
-### SAR11 reference genome
+### Block `dat2`: SAR11 reference genome
 
 *Pelagibacter ubique* HTCC1062 genome and proteins used to map genes and inserts
 
 - [GCF_000012345.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000012345.1/)
 - [NC_007205.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_007205.1)
 
-### Stranded ocean metatranscriptomes
+### Block `dat3`: Stranded ocean metatranscriptomes
 
 Seven strand-specific marine RNA studies used for sense-read counts at insert loci
 
@@ -165,7 +181,7 @@ Seven strand-specific marine RNA studies used for sense-read counts at insert lo
 - [SRP364995](https://www.ncbi.nlm.nih.gov/sra/?term=SRP364995)
 - [SRP388825](https://www.ncbi.nlm.nih.gov/sra/?term=SRP388825)
 
-### Other ocean RNA, DNA
+### Block `dat4`: Other ocean RNA, DNA
 
 Further marine metatranscriptome and metagenome studies used for read counts and DNA baseline
 
@@ -187,12 +203,12 @@ Further marine metatranscriptome and metagenome studies used for read counts and
 - [SRP509749](https://www.ncbi.nlm.nih.gov/sra/?term=SRP509749)
 - [SRP541958](https://www.ncbi.nlm.nih.gov/sra/?term=SRP541958)
 
-### Micromonas reference genome
+### Block `dat5`: Micromonas reference genome
 
 *Micromonas commoda* genome whose spliceosomal introns served as splicing control
 
 - [GCF_000090985.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090985.2/)
 
-### Logan assembled contigs
+### Block `dat6`: Logan assembled contigs
 
 Contigs assembled from public SRA runs, searched for boundary and joined 31-mers

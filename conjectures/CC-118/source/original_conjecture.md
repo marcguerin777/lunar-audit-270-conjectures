@@ -1,20 +1,34 @@
-# CC-118: Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon
+# Original Conjecture CC-118 — Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon
 
-- Official URL: https://conjectures.claude.com/genome-gazing/118
-- Catalog version: 2 (2026-12-17T16:42:05Z)
-- Official content_sha256: 5fd80c115ef8cf364223401d9a6c61356b2c9691ec16831b1329630b2d6568ac
+- **Official URL**: https://conjectures.claude.com/c/118
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:42:05Z
+- **Content SHA-256**: `5fd80c115ef8cf364223401d9a6c61356b2c9691ec16831b1329630b2d6568ac`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-trna-chart.svg` | HTTP 200 | 34558 bytes | SHA-256 `07b19957d353d010929cdf73ba25226d8e648cbfbb07786cf54c0187e298c117` | https://conjectures.claude.com/data/c/118/v2/files/07b19957d353d010929cdf73ba25226d8e648cbfbb07786cf54c0187e298c117-34558/figures/ev-trna-chart.svg
+- `figures/ev-frame-chart.svg` | HTTP 200 | 18934 bytes | SHA-256 `0e41bdee3fb2f0ba460bd9211eb7198445976b803c78168d3c39e504ff2d872a` | https://conjectures.claude.com/data/c/118/v2/files/0e41bdee3fb2f0ba460bd9211eb7198445976b803c78168d3c39e504ff2d872a-18934/figures/ev-frame-chart.svg
+- `share.png` | HTTP 200 | 39346 bytes | SHA-256 `47e0ff09fb1f4250b28cd638cfbd4ba6b4db2635994e9d2e0b44cc658d563a47` | https://conjectures.claude.com/data/c/118/v2/files/47e0ff09fb1f4250b28cd638cfbd4ba6b4db2635994e9d2e0b44cc658d563a47-39346/share.png
+- `figures/ev-sites-chart.svg` | HTTP 200 | 21659 bytes | SHA-256 `5444afd5f7825fcc6d0e7f4473cb5fc89118c42ac4f3d94bf096752cdee7ed78` | https://conjectures.claude.com/data/c/118/v2/files/5444afd5f7825fcc6d0e7f4473cb5fc89118c42ac4f3d94bf096752cdee7ed78-21659/figures/ev-sites-chart.svg
+- `figure.svg` | HTTP 200 | 55417 bytes | SHA-256 `9460d46eece3c0b22cecb3bb67174e6aba9f6be1ad20caa87c8586942a6f62cd` | https://conjectures.claude.com/data/c/118/v2/files/9460d46eece3c0b22cecb3bb67174e6aba9f6be1ad20caa87c8586942a6f62cd-55417/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The genetic code is read in triplets, and a premature stop codon or an extra nucleotide normally disrupts a gene. If the conjecture is correct, tRNAs from one family of mostly soil viruses would read the stop codon UAG together with the next nucleotide, overcoming both disruptions in the capsid gene. The same four nucleotides would also specify different amino acids in related viruses. A natural tRNA could thus change both what a codon means and where the next one begins.
 
+### Block `sum`
+
 Engineered tRNAs can read four-nucleotide codons [1][2], and natural tRNAs have been proposed to do so in yeast mitochondria [3] and the ciliate *Euplotes* [4]. Amber stop codon reassignment is extensive among phages in environmental metagenomes [5], and some viral tRNAs have been shown or inferred to read UAG, but as a triplet that specifies glutamine, alanine, or tyrosine [6][7]. Metagenomic contigs from one family of uncultured, mostly soil viruses now show that some capsid genes are interrupted by UAG, usually with one extra nucleotide, yet remain under purifying selection (Fig. 1a). In the main dataset, a tRNA that could pair with UAG is encoded upstream in 47 of 53 contigs with such interruptions, compared with 0 of 275 without them (Fig. 1b). Moreover, the interruptions lie mainly where relatives conserve alanine, tyrosine, or histidine, and when an amino acid can be predicted from the tRNA’s acceptor end, it generally matches this conserved residue (Fig. 1c). These tRNAs may therefore read UAG plus one nucleotide in capsid genes as alanine, tyrosine, or histidine (Fig. 1a).
+
+### Block `fig`
 
 ![In the standard code a premature UAG stops translation and truncates the protein, whereas in some soil viruses a tRNA encoded upstream may read UAGA as alanine, tyrosine or histidine to complete the capsid protein, and bars show that this tRNA accompanies interrupted capsid genes and that its predicted amino acid mostly matches the residue conserved in relatives.](figure.svg)
 
 Some soil virus tRNAs may read UAG plus one nucleotide (+1) as alanine, tyrosine, or histidine, depending on lineage. (a) UAG normally ends translation (octagon), but a predicted viral tRNA decoding UAGA, the most common capsid gene interruption, would yield full-length protein. Solid elements are observed, dashed elements are proposed, and fourth-nucleotide pairing (?) is unresolved. (b) A UAG-pairing tRNA is encoded in 47 of 53 viral contigs with UAG sites (capsid gene interruptions), compared with 0 of 275 intact controls, which lack sites. (c) At classified UAG sites, the viral tRNA’s acceptor end predicts an amino acid. Under a looser alanine definition (post hoc test), this prediction matches the residue conserved in relatives at 82 of 82 such sites in expanded-dataset lineages with only four-nucleotide sites, compared with 32 expected by chance (estimated by permutation), and at 13 of 21 in a blind reanalysis. In held-out lineages classified more strictly (not plotted), 18 of 28 sites match, below the expected 80%, and 10 are unclassified.
 
-### Sequence alignments from one virus family show that UAG, usually with one extra nucleotide, interrupts some capsid genes, mainly where relatives conserve alanine, tyrosine, or histidine.
+### Block `ev-sites`: Sequence alignments from one virus family show that UAG, usually with one extra nucleotide, interrupts some capsid genes, mainly where relatives conserve alanine, tyrosine, or histidine.
 
 Capsid genes from 388 metagenomic contigs (the main dataset) were aligned to locate interruptions of the reading frame. Although the alignment method did not favor any particular stop codon or frameshift, 86 of the 88 interruptions in the 37 lineages with at least one UAG interruption (one contig per lineage) began with UAG (Fig. 2a). The same was true of 170 of 172 interruptions in a blind reanalysis of 264 discovery contigs. These UAG sites usually included one extra nucleotide, so that four nucleotides took the place of a single codon. The amino acid that a site would encode was inferred from the corresponding position in relatives without sites, where one residue was usually conserved. Within each of the 17 viral lineages that had sites at multiple conserved positions, this residue was the same from site to site. Between lineages, however, it differed, even for the most common site, UAGA. In an expanded dataset containing 108 lineages with sites, UAGA lay at alanine positions in 26 lineages, at tyrosine positions in 31, and at histidine positions in only 10 (Fig. 2b). If a tRNA inserts these amino acids, it should also read through ordinary UAG stops, so viruses with sites were expected to avoid such stops. Indeed, UAG ended only 2.0% of their other genes, compared with 6.6% of those in relatives (*P* = 0.0005), a scarcity that fits the presence of an active tRNA.
 
@@ -29,7 +43,7 @@ UAG, usually with one extra nucleotide, interrupts some capsid genes in one viru
 - **Method** A custom program, tested on 450 simulated sites, aligned the capsid genes with equal penalties for frameshifts and in-frame stop codons. A residue counted as conserved if at least 70% of eight or more relatives shared it. Sequences were clustered into lineages at 95% DNA identity, and held-out lineages had under 97% blastn identity to every discovery contig that aligned with at least 60% coverage. Other genes were called with Prodigal. The stop-codon test (UAG less than half as frequent as in relatives) and the minimum of two held-out lineages with five-nucleotide sites were specified in advance. The size of the frameshift and stop-codon penalties and the alignment of sites longer than five nucleotides were exploratory.
 - **Outputs** The position, sequence, and length of each site in each lineage, the residues of relatives at each position, and counts of each stop codon in other genes.
 
-### Raw sequencing reads contain the extra nucleotide, yet substitution rates indicate that the interrupted capsid genes remain under purifying selection.
+### Block `ev-frame`: Raw sequencing reads contain the extra nucleotide, yet substitution rates indicate that the interrupted capsid genes remain under purifying selection.
 
 Raw reads from 14 metagenome runs were examined to test whether the UAG sites in the capsid gene are sequencing or assembly errors. All 505 reads that spanned a site confirmed its assembled length (Fig. 3a), which argues against such errors. The extra nucleotide also appears to persist in transcripts, as it was present in all 25 soil RNA-seq fragments that crossed a site (Fig. 3a). Even so, an interrupted gene could be a pseudogene, or its translation could restart downstream of the sites. In either case, the N-terminal region that contains the sites would be free to accumulate amino acid changes. Instead, this region had a low ratio of nonsynonymous to synonymous substitution rates (dN/dS). Across 71 pairs of interrupted genes, dN/dS was 0.048–0.067 before, between, and after the sites, compared with 0.10 in relatives without sites (Fig. 3b). The ratio was low only in the reading frame that counts each site as one codon, whereas it reached 2.2–6.7 in the other two frames. Purifying selection therefore constrains the protein on both sides of the sites, which supports translation through them.
 
@@ -44,7 +58,7 @@ Viral capsid genes interrupted by varying numbers of UAG sites (usually UAG plus
 - **Method** A read was taken to span a site if it matched an 18-mer exactly on each flank, and the spacing of the two matches was compared with that in the assembly. Site lengths were also examined in the RNA-seq reads, and arginine was counted in relatives. A pooled dN/dS was estimated for each segment of the N-terminal region (Nei–Gojobori method with Jukes–Cantor correction). The criterion for translation was specified in advance as dN/dS below 0.4 in the frame that counts each site as one codon, but not in the other two frames.
 - **Outputs** The numbers of spanning reads with and without the assembled length of each site, and pooled dN/dS for each segment and reading frame.
 
-### Viral contigs with UAG sites usually also encode a UAG-pairing tRNA whose amino acid, where predictable from the acceptor end, generally matches the residue conserved in relatives.
+### Block `ev-trna`: Viral contigs with UAG sites usually also encode a UAG-pairing tRNA whose amino acid, where predictable from the acceptor end, generally matches the residue conserved in relatives.
 
 The DNA upstream of the capsid gene was searched for tRNA genes with CUA, the complement of UAG, in the anticodon loop. In the main dataset, such a gene was found in 47 of 53 contigs with UAG sites, compared with 0 of 275 without them (Fig. 1b), and this association recurred in the expanded dataset, which overlaps the main one. In the expanded dataset, two search methods together found the gene in 54 of 54 lineages with only four-nucleotide sites and enough upstream sequence (51 by the first method alone), compared with 6 of 202 lineages without sites (one clear detection; Fig. 4a). If these tRNAs decode the sites, each should carry the amino acid that relatives conserve there. The tRNAs were therefore classified as alanine, tyrosine, or histidine types by their acceptor-end identity elements, which predict the amino acid that is attached, as with alanine’s G3·U70 in phage CUA-anticodon tRNAs of genomes inferred to read UAG as alanine [7]. In held-out lineages, which were not used to form the conjecture, the tRNA could be classified for 18 of 28 testable sites, and its type matched the conserved residue at all 18 (Fig. 4b). A larger test used the expanded dataset, which was not limited to held-out lineages, and a looser definition of the alanine type. In this test, all 82 classified sites from lineages with exclusively four-nucleotide sites matched, compared with 32 expected by chance (Fig. 4b). Even within one group of similar tRNAs, the alanine type accompanied alanine sites and the histidine type accompanied histidine sites, which argues against shared descent as the sole cause of the matches.
 
@@ -59,7 +73,7 @@ Viruses with UAG sites (capsid gene interruptions) usually encode a UAG-pairing 
 - **Method** Contigs with at least 750 nucleotides upstream of the capsid gene were scanned by a custom program that was blind to the sites. The program sought cloverleaves with CUA in a loop of 7–11 nucleotides, on the sense strand and up to 1.3 kb upstream. The expanded dataset was also searched by a second method, and the blind reanalysis used separate software. The alanine type required G3:U70 and A73 (G3:U70 alone in the looser definition), the histidine type required G−1:C73, and the tyrosine type required A73 and a long variable arm but no G3:U70. A site was testable if it had a conserved residue and enough upstream sequence, and chance matches were estimated by permutation. Models of whole bacterial tRNAs were also used to choose among the three amino acids. This test, the type definitions, and the percentage thresholds were specified in advance, whereas the search settings, the second search method, and the unblinded search were post hoc. The looser definition was used in the blind reanalysis and was adopted elsewhere after the held-out sites were scored.
 - **Outputs** The type, loop size, variable-arm length, score, and upstream position of the tRNA in each lineage, and whether each site matched, mismatched or was unclassified.
 
-### Predicted anticodon loops are complementary to most UAG sites in held-out lineages but leave open whether the tRNAs pair with the fourth nucleotide.
+### Block `ev-loops`: Predicted anticodon loops are complementary to most UAG sites in held-out lineages but leave open whether the tRNAs pair with the fourth nucleotide.
 
 Each UAG site in a capsid gene was compared with the predicted anticodon loop of the accompanying tRNA. In the 13 held-out lineages with a detected tRNA, 33 of 37 sites were complementary to the loop along their whole length. A tRNA with such a loop could read a site by pairing with all four nucleotides, or it could pair with the UAG triplet and then slip forward by one nucleotide. Because both mechanisms would yield the same protein, DNA sequences can distinguish them only if the fourth nucleotide covaries with the loop. However, this nucleotide rarely changed among closely related viral variants, differing at only 1 of 107 sites, compared with 168 of 660 fourfold-degenerate codon positions. Such conservation indicates that the nucleotide is under selection, whichever mechanism applies. Across the expanded dataset, the fourth nucleotide could pair with the loop in 46 of 51 lineages, but the pair was usually the same, an A in the site facing a U in the loop. In an exploratory comparison, the fourth nucleotide differed at 4 of 5 shared sites between lineages whose facing loop base differed, compared with 0 of 29 where that loop base was the same. This result, however, rests on three pairs of tyrosine-type lineages, and only 3 of the 5 sites were complementary to the loop in both lineages. With so few combinations other than the usual A–U pair, the sequences provide only a weak test of four-nucleotide pairing.
 
@@ -70,12 +84,14 @@ Each UAG site in a capsid gene was compared with the predicted anticodon loop of
 - **Method** Each site was compared with the reverse complement of the central nucleotides of the anticodon loop, and a terminal G·U pair was accepted. A site was expected to span three, four or five nucleotides if the best predicted fold had a loop of seven, eight or nine nucleotides, respectively. Thresholds of 90% for loop matches and 80% for loop-size predictions, the test of strict pairing, and the comparison between lineages were specified in advance, whereas the loop-size count and the comparison among closely related variants were post hoc.
 - **Outputs** Whether each site was complementary to its loop, mismatched at the fourth nucleotide or mismatched in length, and the size of each distinct loop with the lengths of its sites.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some soil virus tRNAs read UAG plus one nucleotide as alanine, tyrosine, or histidine…*
 
 1. **Do related viruses that read UAGA differently spoil each other’s capsids when they share a cell?** Two viruses infecting one cell may bring conflicting genetic codes to the same ribosomes. At UAGA, one virus’s tRNA could insert tyrosine where a related virus needs alanine, much as *Escherichia coli* engineered to reassign two codons resists viruses by mistranslating their proteins [9]. Mismatched proteins can be costly, as when poliovirus capsid mutants inhibit normal virus [10] or spindle components from two diverging jumbo phages together impair reproduction [11]. An answer could show whether one codon can form a reproductive barrier between viruses.
 2. **Do these viruses inhibit the host release factor that competes with their tRNA for UAG?** Engineered four-nucleotide codons are often read poorly, a problem that viruses needing abundant capsid protein may have solved. In recoded *Escherichia coli*, deleting the release factor for UAG helped an engineered tRNA read UAG plus one nucleotide [12]. A mouse retrovirus promotes stop codon readthrough by binding a release factor [13], and the soil viruses, whose genes rarely end in UAG, could afford to block that stop signal. Such inhibition might show how a virus disables a codon’s old meaning while supplying another.
+
+### Block `refs`
 
 1. DeBenedictis et al. 2021, Nature Communications. “Multiplex suppression of four quadruplet codons via tRNA directed evolution.” Engineered UAGA-decoding tRNAs on 21 *Escherichia coli* scaffolds, including His, Tyr, and Ala, were tested, and about half (10 of 21) showed modest activity; continuous evolution raised Tyr, Arg, Ser, Gln, and Trp variants to 10–40% efficiency. [Link](https://doi.org/10.1038/s41467-021-25948-y)
 2. Magliery et al. 2001, Journal of Molecular Biology. “Expanding the genetic code: selection of efficient suppressors of four-base codons and identification of “shifty” four-base codons with a library approach in Escherichia coli.” Used a library approach in *Escherichia coli* to select efficient suppressors of four-base codons and to identify 'shifty’ four-base codons. [Link](https://doi.org/10.1006/jmbi.2001.4518)
@@ -91,7 +107,7 @@ Each UAG site in a capsid gene was compared with the predicted anticodon loop of
 12. Chatterjee et al. 2014, ChemBioChem. “A Bacterial Strain with a Unique Quadruplet Codon Specifying Non‐native Amino Acids.” An engineered tRNA–synthetase pair read UAG plus one nucleotide more efficiently in recoded *Escherichia coli* that lacked release factor 1 and all native UAG stops. [Link](https://doi.org/10.1002/cbic.201402104)
 13. Tang et al. 2016, Nature Communications. “Structural basis of suppression of host translation termination by Moloney Murine Leukemia Virus.” The reverse transcriptase of Moloney murine leukemia virus bound the host release factor eRF1, an interaction needed for maximal stop codon readthrough. [Link](https://doi.org/10.1038/ncomms12070)
 
-### SRA metagenome runs
+### Block `dat1`: SRA metagenome runs
 
 Raw reads and contigs of public metagenome runs, mostly soil, carrying the virus family
 
@@ -110,7 +126,7 @@ Raw reads and contigs of public metagenome runs, mostly soil, carrying the virus
 - [ERR15350413](https://www.ebi.ac.uk/ena/browser/view/ERR15350413)
 - [SRR29078265](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29078265)
 
-### NCBI metagenome assemblies
+### Block `dat2`: NCBI metagenome assemblies
 
 Public metagenome assemblies containing capsid genes with UAG-led sites and tRNA genes
 
@@ -118,7 +134,7 @@ Public metagenome assemblies containing capsid genes with UAG-led sites and tRNA
 - [GCA_040384245.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040384245.1/)
 - [GCA_040384425.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040384425.1/)
 
-### ENA metagenome analyses
+### Block `dat3`: ENA metagenome analyses
 
 Farmland and other metagenome assemblies, and one soil RNA assembly (ERZ23872177), with contigs with UAG-led sites
 
@@ -127,7 +143,7 @@ Farmland and other metagenome assemblies, and one soil RNA assembly (ERZ23872177
 - [ERZ23872177](https://www.ebi.ac.uk/ena/browser/view/ERZ23872177)
 - [ERZ1761204](https://www.ebi.ac.uk/ena/browser/view/ERZ1761204)
 
-### JGI IMG/M metagenomes
+### Block `dat4`: JGI IMG/M metagenomes
 
 Metagenome assemblies with contigs with and without UAG-led sites
 
@@ -136,18 +152,18 @@ Metagenome assemblies with contigs with and without UAG-led sites
 - [3300078620](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300078620)
 - [3300066187](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300066187)
 
-### IMG/VR v4.1
+### Block `dat5`: IMG/VR v4.1
 
 Viral genome database searched with C-terminal capsid sequences of family members
 
-### GTDB R232
+### Block `dat6`: GTDB R232
 
 Bacterial and archaeal genome release searched for capsid relatives
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Disclosure
+### Block `disclosure`: Disclosure
 
 A patent application related to this conjecture has been filed.

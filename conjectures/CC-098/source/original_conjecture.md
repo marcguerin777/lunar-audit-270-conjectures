@@ -1,20 +1,34 @@
-# CC-098: Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA
+# Original Conjecture CC-098 — Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA
 
-- Official URL: https://conjectures.claude.com/genome-gazing/98
-- Catalog version: 3 (2026-12-17T16:19:53Z)
-- Official content_sha256: f4f3667bcd2df096ccd04211fa93ae72cacfe692887c48bdc25ae419e3fc4785
+- **Official URL**: https://conjectures.claude.com/c/98
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:53Z
+- **Content SHA-256**: `f4f3667bcd2df096ccd04211fa93ae72cacfe692887c48bdc25ae419e3fc4785`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 37508 bytes | SHA-256 `006c1d318c227853e046349e03d6c78f7be2d99a926f14e651e45b86536e39f7` | https://conjectures.claude.com/data/c/98/v3/files/006c1d318c227853e046349e03d6c78f7be2d99a926f14e651e45b86536e39f7-37508/share.png
+- `figures/ev-culture-chart.svg` | HTTP 200 | 31313 bytes | SHA-256 `33f9910511a14c66c9c34c643c7f091d431f702b9635e2430d43d263bffa5474` | https://conjectures.claude.com/data/c/98/v3/files/33f9910511a14c66c9c34c643c7f091d431f702b9635e2430d43d263bffa5474-31313/figures/ev-culture-chart.svg
+- `figures/ev-kit-chart.svg` | HTTP 200 | 38550 bytes | SHA-256 `9b15229ddea4bb57bc8a115f07f68b378d10dc0069a3b9532239d16d3dc9e4c8` | https://conjectures.claude.com/data/c/98/v3/files/9b15229ddea4bb57bc8a115f07f68b378d10dc0069a3b9532239d16d3dc9e4c8-38550/figures/ev-kit-chart.svg
+- `figures/ev-swap-chart.svg` | HTTP 200 | 23206 bytes | SHA-256 `b310413d8805f4b1251cb274fda0cc11ff6036c682e5d3ada7e6e0616460d533` | https://conjectures.claude.com/data/c/98/v3/files/b310413d8805f4b1251cb274fda0cc11ff6036c682e5d3ada7e6e0616460d533-23206/figures/ev-swap-chart.svg
+- `figure.svg` | HTTP 200 | 48986 bytes | SHA-256 `d56c3894ec0cc3cc3886ea19ebaa1d503a7eb9c4fa156014da1d137d1c95ed3d` | https://conjectures.claude.com/data/c/98/v3/files/d56c3894ec0cc3cc3886ea19ebaa1d503a7eb9c4fa156014da1d137d1c95ed3d-48986/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In bacterial CRISPR immunity, guide RNAs direct Cas9 or the Cascade complex to matching sequences in phages and other invaders, whose DNA is then cut. No natural CRISPR system is known to mark this DNA chemically. If the conjecture is correct, enzymes encoded by some invaders would use the host’s Cas9 or Cascade to place such a mark, leaving the DNA uncut. RNA would thus direct DNA modification in bacteria, as it does in plants and animals.
 
+### Block `sum`
+
 A role in DNA modification has been proposed for type IV-B CRISPR systems [1] and for invader loci that encode the candidate enzyme IbrAB with an SNF2-family motor [2]. DNA modification can cause errors, or misreads, in single-molecule sequencing (Fig. 1a). Public nanopore and PacBio data now show that the DNA of several IbrAB-encoding invaders is misread at guided PAMs, the protospacer adjacent motifs beside sequences that match host guides. In one nanopore run of the bacterium *Anaerocolumna aminovalerica*, only 7% of reads pooled over five Cascade-guided PAMs were correct, compared with 87% at unguided controls, and Illumina reads argued against sequence variants as the cause. At eight sites in a pig-gut phage, misreads were frequent only when a matching Cas9 guide was present (Fig. 1b). In another phage, misreads occurred in native DNA but rarely in PCR-amplified DNA, which lacks modifications. Invader enzymes may thus use host Cas9 or Cascade to chemically mark guide-matched DNA that would otherwise be cut (Fig. 1a).
+
+### Block `fig`
 
 ![Host Cas9 or Cascade leads to cut DNA in a typical invader but, joined by the enzymes of an IbrAB-encoding invader, may instead leave a chemical mark at the PAM, and bars show frequent misreads at guided PAMs, few at unguided controls and none in 27 PCR-amplified reads.](figure.svg)
 
 Some phages and mobile elements may redirect host CRISPR systems from cutting to chemically marking DNA. (a) Cas9 or Cascade normally triggers cleavage of guide-matched DNA beside a protospacer adjacent motif (PAM, yellow). In the proposed pathway (dashed), untested invader enzymes, including SNF2 and IbrAB, instead act with the same host complex to mark this guided PAM (star), leaving DNA uncut. Sequencing errors (misreads, crosses) could reflect either this mark or damage. (b) In the bacterium *Anaerocolumna*, 93% of nanopore reads were misread at guided PAMs, against 13% at control sites that no guide matches. In a pig-gut phage, 90–92% (lower value plotted) were misread at guided PAMs, compared with 10% at identical sites in a gut lacking the matching guide. (c) At two Cas9-guided PAMs in another phage, misreads occurred in 48 of 172 PacBio reads (28%) of native DNA but in none of 27 reads of the PCR-amplified control, which lacks modifications and was sampled in a different month.
 
-### Pooled nanopore reads of an *Anaerocolumna* isolate are rarely correct at Cascade-guided PAMs, although Illumina reads show a single sequence at each site.
+### Block `ev-culture`: Pooled nanopore reads of an *Anaerocolumna* isolate are rarely correct at Cascade-guided PAMs, although Illumina reads show a single sequence at each site.
 
 The type I-C (Cascade) guides of one *Anaerocolumna aminovalerica* isolate match five guided sites, three imperfectly, in or just beyond an integrated mobile element. This element carries candidate DNA-modification genes encoding a putative adaptor protein, an SNF2-family motor, and two possible modifying enzymes, IbrAB and a methylase. At the PAMs beside the five matches (guided PAMs), only 7% of pooled nanopore reads were correct (Fig. 2a), compared with 87% at unguided controls. Such misreads could reflect either chemically altered DNA or sequence variants, but variants would agree between strands and appear in Illumina reads. Instead, the misreads differed between strands, and Illumina reads showed one sequence at each site (Fig. 2b). At three sites, this sequence unexpectedly differed from the nanopore assembly, but correcting these presumed assembly errors did not remove the misreads. These results indicate that variants, mixed strains, and misassembly do not explain this isolate’s misreads. The enrichment of misreads at guided PAMs instead suggests guide-directed damage or an unidentified mark, which is assumed to be a modified base. A calf-gut *Sodaliphilus* prophage with similar candidate genes showed a different anomaly, an excess of Illumina read ends at all 12 TTC PAMs guided by one type I-C array (1,212 read ends, compared with 382 expected). This excess could likewise reflect damage or a mark that makes the DNA fragile.
 
@@ -29,7 +43,7 @@ Pooled nanopore reads of one *Anaerocolumna* isolate are rarely correct at guide
 - **Method** The five guided PAMs (TTC) lie beside two exact guide matches and three with two to six mismatches. A custom program scored nanopore reads by strand across ten nucleotides (−8 to +2) at these PAMs and at 105 unguided controls, 93 of which share six to eight nucleotides with a guided site. Illumina bases were counted from −12 to +6 at the guided PAMs and at 500 random sites. This base count was specified in advance, whereas the ten-nucleotide score and 73 of the controls were exploratory. The assembly was corrected from Illumina reads at eight positions, under a rule defined after nanopore counting. In *Sodaliphilus*, read 5′ ends at PAMs were compared with expected counts. In the PacBio control, lengthened C runs at CC PAMs were counted in raw passes at guided and unguided sites.
 - **Outputs** Fraction of correct nanopore reads per site and strand. Illumina minor-base frequency, assembly corrections and read ends per site.
 
-### Nanopore reads of a *Flavobacterium columnare* prophage extend the pattern to Cas9, with frequent misreads on both strands at all six guided PAMs.
+### Block `ev-strain`: Nanopore reads of a *Flavobacterium columnare* prophage extend the pattern to Cas9, with frequent misreads on both strands at all six guided PAMs.
 
 *F. columnare* ATCC 49512 carries a prophage whose candidate DNA-modification genes encode SNF2, IbrAB [2][4], and a putative Cas9 adaptor. The strain’s Cas9 guides target this prophage [5] at nine sites, six of which are close matches beside a PAM. In nanopore data from a mock microbial community, reads assigned to this strain were correct at these six guided PAMs only 0.11–0.42 times as often as in flanking DNA, depending on site and strand. By contrast, this ratio was 0.84–1.19 at the other three targets, and its median was near 1 at 181 unguided controls. The two strands mostly gave different errors at the guided PAMs, which argues against sequence variants as the cause. A similar pattern appeared on both strands in another bacterium, group B *Streptococcus*, where strains with the candidate genes and intact *cas9* showed misreads in all seven strain–target combinations with a matching guide. The same sequences were not misread in any of 21 combinations without the guide, and one strain without the candidate genes did not show misreads. In both species, misreads at these targets thus coincided with a close guide match beside a PAM.
 
@@ -40,7 +54,7 @@ Pooled nanopore reads of one *Anaerocolumna* isolate are rarely correct at guide
 - **Method** The unnamed mock-community strain was identified by its guides and sequence, and misreads at the methylation motif GGCC were used to confirm that its DNA was native. Custom programs matched the 42 type II-C guides to the prophage (about 40 kb). A target was counted as guided if it had at most one mismatch and lay beside the PAM NNNNNTAAA [8]. Unguided controls shared seven nucleotides with a guided site. For each site and strand, the number of reads with the exact 17-mer over the PAM was divided by the corresponding number in flanking DNA. The frameshift run was scored by excess read ends at guided sites.
 - **Outputs** Ratio of correct reads at the PAM to correct reads in flanking DNA, per site and strand.
 
-### Nanopore reads of one phage in two pig guts show misreads that follow the guides of a Cas9 array rather than the local DNA sequence.
+### Block `ev-swap`: Nanopore reads of one phage in two pig guts show misreads that follow the guides of a Cas9 array rather than the local DNA sequence.
 
 To separate the effect of a guide from that of local sequence, two strains of one phage were compared between nanopore metagenomes (gut 1 and gut 2) that contain different CRISPR arrays. The strains are about 97.5% identical, and both carry candidate DNA-modification genes, which encode SNF2, IbrAB, and a putative Cas9 adaptor. Targets of array 1, a type II-C array from gut 1, were misread at 16 of 17 sites in that sample but at only 1 of 15 sites in gut 2 (Fig. 3). Conversely, targets of array 2B, which was chosen from gut 2, were misread at all 18 sites in that sample but at only 3 of 15 sites in gut 1 (Fig. 3). The contrast persisted at eight sites that are identical in the two strains, where 8–10% of reads were correct in the sample with the guide, compared with 90% in the sample without it (Fig. 1b). Moreover, the misreads centered on the PAM, eight nucleotides from the Cas9 cut site, and read ends did not accumulate at the cut site itself. Together, these results tie the misreads at these targets to the guides of one array per sample and argue against cleavage as their cause.
 
@@ -55,7 +69,7 @@ Nanopore misreads at these phage targets follow the Cas9 guides in two pig-gut m
 - **Method** Arrays were reconstructed from individual reads, and array 2B was chosen from three. A custom program matched each run’s guides to its copy of the 36-kb phage, allowing up to two mismatches, and scored reads by strand in ten-nucleotide windows between exact flanking matches. A site was counted as identical if the two strains matched across 46 nucleotides; the eight sites, four per array, were rescored in a 22-nucleotide window with strands pooled, using 12% of the gut 2 reads. The phage was also scanned for misreads without regard to guides, and it was linked to its host by methylation motifs shared with the array’s contig. PAM or seed changes and the ends of Tn5-made fragments were counted in the Illumina reads. The choice of array 2B was exploratory.
 - **Outputs** Fraction of correct reads per site, strand, and position. Number of misread sites per array and sample.
 
-### PacBio data from an anaerobic digester show misreads in native DNA but rarely in amplified DNA, and a wider survey associates misreads with candidate DNA-modification genes.
+### Block `ev-kit`: PacBio data from an anaerobic digester show misreads in native DNA but rarely in amplified DNA, and a wider survey associates misreads with candidate DNA-modification genes.
 
 In an anaerobic digester, two phages share an identical pair of type II-A Cas9 targets. Phage A carries candidate DNA-modification genes encoding SNF2, IbrAB, and a putative Cas9 adaptor, whereas phage B lacks them, apart from a distant SNF2 homolog. In native DNA sampled in January, the targets were misread in 48 of 172 phage A reads but in none of 166 phage B reads, a contrast that recurred in October (Fig. 4a). Because sequence context alone can mimic modification in PacBio kinetics [9], native DNA was compared with PCR-amplified DNA, which retains the sequence but loses modifications. In amplified DNA from another month, none of 27 phage A reads was misread at the two targets (Figs. 1c, 4a), and misreads were rare across a wider set of guided PAMs. The misreads thus appear to reflect a property of native DNA. Their relation to invader genes was examined in an exploratory survey of 265 PacBio runs, mostly metagenomes and including this digester, in which either *ibrAB* or type IV CRISPR genes were counted as candidate genes. Guide-matched sites were misread, within the match or up to 14 nucleotides beyond it on the PAM side, in 11 of 45 sequence groups with these genes, compared with 38 of 4,003 groups in which the genes were not detected (Fig. 4b). About half of the latter (2,031) gave no hit to any searched gene family or were not searched, and at least three of the 38 map in part to contigs that carry the genes. In this survey, the genes are therefore associated with misreads, although most carriers were not misread.
 
@@ -70,12 +84,14 @@ PacBio misreads at protospacer adjacent motifs (PAMs) are associated with native
 - **Method** Custom programs recruited reads by the sequence flanking each target and counted extra nucleotides at PAM positions 2–9 as misreads. The amplified run was identified by the low-input primer at read starts, and its wider set of guided PAMs was scored with different flanks and a wider window. In the survey, genes were detected by HMM search, and groups were scored separately from the two-phage comparison and compared by Fisher’s exact test. The survey’s scoring rule was not fixed before gene content was known, and hosts and sites were selected across many runs. The two further scans were a reference-free scan and a scan of 913 nanopore isolate runs, from which four known hosts were set aside.
 - **Outputs** Misread PacBio reads per phage and month, in native and amplified DNA. Number of misread survey groups with and without candidate genes.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some phages and mobile elements redirect bacterial CRISPR from cutting to chemically marking DNA…*
 
 1. **Do marks made in one host protect a phage against the same guides in the next?** CRISPR lets bacteria remember their phages, and marks could let phages remember their hosts. In *Pseudomonas aeruginosa*, phages that rely on anti-CRISPR proteins can fail unless several infect one cell [10], whereas marked DNA might arrive already protected. In one pig-gut phage, sequencing errors consistent with marks center on the PAM, the motif beside each target, where a single methyl group can block cutting [11] by *Acidothermus cellulolyticus* Cas9. An answer could show whether CRISPR-guided marks let phages adapt without mutating, spreading fastest among bacteria with the previous host’s guides.
 2. **Can a mobile element addict its host by marking chromosomal sites that CRISPR would otherwise cut?** A parasite could make itself indispensable by turning its host’s immune memory into a liability. *Streptococcus thermophilus* can collect many guides against its own genome [12] when targets are not destroyed, so any marking of host DNA could let such guides accumulate. Losing the element would then expose the chromosome to cutting, much as *Escherichia coli* lineages that lose certain restriction–modification genes appear to be killed by leftover nuclease [13]. Such dependence might reveal an RNA-guided restriction–modification system split between host and invader.
+
+### Block `refs`
 
 1. Taylor et al. 2021, Frontiers in Microbiology. “Positioning Diverse Type IV Structures and Functions Within Class 1 CRISPR-Cas Systems.” Sequence and phylogenetic analysis showed type IV-B CasCysH lacks the catalytic cysteine, leading to a hypothesis that the RNP recruits it to modify targets via ATP α-hydrolysis. [Link](https://doi.org/10.3389/fmicb.2021.671522)
 2. Iyer et al. 2013, Nucleic Acids Research. “Computational identification of novel biochemical systems involved in oxidation, glycosylation and other complex modifications of bases in DNA.” Sequence, structure, and comparative-genomic analyses predicted over 12 novel enzymatic systems modifying DNA bases in bacteriophages, large DNA viruses, prokaryotes, and some eukaryotes. [Link](https://doi.org/10.1093/nar/gkt573)
@@ -91,7 +107,7 @@ PacBio misreads at protospacer adjacent motifs (PAMs) are associated with native
 12. Wei et al. 2015, Genes & Development. “Cas9 function and host genome sampling in Type II-A CRISPR–Cas adaptation.” A type II-A CRISPR system of *Streptococcus thermophilus* acquired sequences from the bacterium’s own genome extensively, an activity that was masked when targets were destroyed. [Link](https://doi.org/10.1101/gad.257550.114)
 13. Naito et al. 1995, Science. “Selfish Behavior of Restriction-Modification Systems.” Type II restriction–modification genes stabilized plasmids in *Escherichia coli*, apparently because descendants of cells that lost the genes could not protect their chromosomes from the remaining restriction enzyme. [Link](https://doi.org/10.1126/science.7846533)
 
-### *Anaerocolumna* culture reads
+### Block `dat1`: *Anaerocolumna* culture reads
 
 Nanopore and Illumina MiSeq reads of one *Anaerocolumna aminovalerica* BioSample
 
@@ -100,7 +116,7 @@ Nanopore and Illumina MiSeq reads of one *Anaerocolumna aminovalerica* BioSample
 - [SAMN50590773](https://www.ncbi.nlm.nih.gov/biosample/SAMN50590773)
 - [PRJNA1305322](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1305322)
 
-### Pig-gut metagenomes
+### Block `dat2`: Pig-gut metagenomes
 
 Nanopore and Illumina metagenomes of pig guts containing the Cas9-targeted phage and host arrays
 
@@ -114,7 +130,7 @@ Nanopore and Illumina metagenomes of pig guts containing the Cas9-targeted phage
 - [PRJEB86838](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB86838)
 - [PRJNA1421978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1421978)
 
-### *F. columnare* genome, reads
+### Block `dat3`: *F. columnare* genome, reads
 
 Complete *Flavobacterium columnare* ATCC 49512 genome and nanopore mock-community runs containing it
 
@@ -124,7 +140,7 @@ Complete *Flavobacterium columnare* ATCC 49512 genome and nanopore mock-communit
 - [SRR37171797](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37171797)
 - [PRJNA868201](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA868201)
 
-### Digester PacBio metagenomes
+### Block `dat4`: Digester PacBio metagenomes
 
 PacBio HiFi reads of an anaerobic digester, native and one PCR-amplified sample
 
@@ -136,15 +152,15 @@ PacBio HiFi reads of an anaerobic digester, native and one PCR-amplified sample
 - [SRR35984694](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35984694)
 - [SRR35984695](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35984695)
 
-### Acknowledgment
+### Block `dat5`: Acknowledgment
 
 For run ERR3468095 (study PRJEB11000) and the *Streptococcus uberis* runs of study PRJEB2655: these data were provided by the Wellcome Sanger Institute and can be obtained from the European Nucleotide Archive under these accessions.
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Sequencing data behind the counts (including all 13 misread invaders)
+### Block `dat7`: Sequencing data behind the counts (including all 13 misread invaders)
 
 | Data | Accessions |
 |---|---|

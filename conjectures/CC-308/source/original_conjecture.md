@@ -1,20 +1,34 @@
-# CC-308: Some microbial RNAs from marine sediment may be densely deaminated at both cytidines and adenosines
+# Original Conjecture CC-308 — Some microbial RNAs from marine sediment may be densely deaminated at both cytidines and adenosines
 
-- Official URL: https://conjectures.claude.com/genome-gazing/308
-- Catalog version: 1 (2026-12-17T16:22:05Z)
-- Official content_sha256: c3f4f3e23b084e4473b725960159b0b4390ef300bf9a1fd75ff55cf0cab3192c
+- **Official URL**: https://conjectures.claude.com/c/308
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:05Z
+- **Content SHA-256**: `c3f4f3e23b084e4473b725960159b0b4390ef300bf9a1fd75ff55cf0cab3192c`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-baltic-chart.svg` | HTTP 200 | 19512 bytes | SHA-256 `1147301c76ad0f747c1ffa2bb7ead75a1cea8e574cc36a7878cc1c8d523b779d` | https://conjectures.claude.com/data/c/308/v1/files/1147301c76ad0f747c1ffa2bb7ead75a1cea8e574cc36a7878cc1c8d523b779d-19512/figures/ev-baltic-chart.svg
+- `figure.svg` | HTTP 200 | 47721 bytes | SHA-256 `19069c5340e69bd23905fb3596188f46709f5df7a92abf58429db7df46535005` | https://conjectures.claude.com/data/c/308/v1/files/19069c5340e69bd23905fb3596188f46709f5df7a92abf58429db7df46535005-47721/figure.svg
+- `figures/ev-barbados-chart.svg` | HTTP 200 | 15872 bytes | SHA-256 `5486baf9ed992b0a11181b1121dd6a89737fa4752ed3b0b6a35a052572df27e5` | https://conjectures.claude.com/data/c/308/v1/files/5486baf9ed992b0a11181b1121dd6a89737fa4752ed3b0b6a35a052572df27e5-15872/figures/ev-barbados-chart.svg
+- `share.png` | HTTP 200 | 49861 bytes | SHA-256 `552a073eb0405811b71feb85507e05272f18d64c1b7e6d07a92d59442ab8471a` | https://conjectures.claude.com/data/c/308/v1/files/552a073eb0405811b71feb85507e05272f18d64c1b7e6d07a92d59442ab8471a-49861/share.png
+- `figures/ev-recount-chart.svg` | HTTP 200 | 17641 bytes | SHA-256 `7405dcab117fc814bfde7b6d2bdfc107fc77e592a0c8149d197dd9f8ced9497c` | https://conjectures.claude.com/data/c/308/v1/files/7405dcab117fc814bfde7b6d2bdfc107fc77e592a0c8149d197dd9f8ced9497c-17641/figures/ev-recount-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Cells edit their own RNA by deamination, which converts cytidine to uridine or adenosine to inosine, usually at selected sites. If the conjecture is correct, rare RNA fragments in marine sediment would undergo both conversions, at so many sites that the affected part of an mRNA would lose much of its coding information. The same process would act on RNA from bacteria, archaea, and eukaryotes. If this process is enzymatic, RNA editing could cross species boundaries.
 
+### Block `sum`
+
 Among known deaminases, APOBEC3A edits cytidines and TadA edits adenosines, each mainly within specific RNA stem-loops [1][2]. Denser editing occurs at adenosines in animals [3] and at both bases in some protist mitochondria [4][5][6]. Sequencing detects such editing because deaminated cytidines read as U and deaminated adenosines read as G. Reanalysis of marine sediment metatranscriptomes from three laboratories now reveals rare rRNA fragments in which most cytidines read as U. In some of these fragments, 29–46% of adenosines also read as G, compared with a background of 0.4–1.1% in unaffected rRNA (Fig. 1a, b). The two changes are strongly coupled in the five most affected sequencing runs from one Baltic station, where they occur in bacterial, archaeal, and eukaryotic rRNA. Both changes also appear in mRNA from one deep-sea seep and from that Baltic station, and in rRNA from other sediments, sewage, and sludge. One or two unidentified agents may thus deaminate rare RNA fragments from many microbial species in marine sediment, converting most cytidines and sometimes many adenosines (Fig. 1a).
+
+### Block `fig`
 
 ![APOBEC3A and TadA each change one selected base, whereas unidentified agents may turn RNA of marine sediment microbes into a rare fragment in which most C read as U and many A read as G, with bar charts below that show the density and coupling of the changes.](figure.svg)
 
 Rare RNA fragments from marine sediment microbes may be densely deaminated at cytidine and adenosine. (a) Whereas APOBEC3A and TadA deaminate selected sites, mainly in stem-loops, one or two unidentified enzymes or chemicals may deaminate many sites per fragment. Most C read as U, and sometimes many A read as G. Solid lines mark observations, dashed lines mark proposals, and sequences are illustrative. Inosine reads as G but was not assayed. (b) In rRNA reads selected by a short stretch carrying both changes, 81–91% of cytidines outside that stretch read as U and 29–46% of adenosines read as G. In unaffected rRNA (control reads with an unchanged stretch), 0.4–1.1% of adenosines read as G. Lighter bar ends span ranges across four sediment projects. (c) In the five most affected sequencing runs from one Baltic station, multiple A-to-G changes occur in 23% of conserved 16S rRNA stretches in which all six cytidines read as U, compared with 0.01% of control stretches, which retain all six.
 
-### An assembled metatranscriptome of Barbados seep sediment contains microbial RNA fragments that carry both C-to-U and A-to-G changes.
+### Block `ev-barbados`: An assembled metatranscriptome of Barbados seep sediment contains microbial RNA fragments that carry both C-to-U and A-to-G changes.
 
 Some RNA fragments assembled from this deep-sea sediment contained almost no cytidine. The sediment yielded 742 of these C-less fragments after incubation with oxygen but far fewer after anoxic incubation (31) or before incubation (23). Of the 742 fragments, 259 matched bacterial or archaeal RNAs from the same sample but had U in place of C. Most of the matched fragments (212), including pieces of mRNA, also carried frequent A-to-G changes. In this selected subset, 51% of adenosines read as G, close to the 47% found in a separate comparison with reference genomes. By contrast, G and U were almost unchanged (G-to-A and U-to-C rates were about 0.2%), which argues against a mapping artifact. Adenosines in the subset were changed about twice as often after another A as after other bases, and the same neighbor bias appeared in rRNA from other laboratories. The frequent changes at A distinguish these fragments from bisulfite-treated bacterial rRNA, in which C is converted to U but only about 0.2–2% of adenosines read as G (Fig. 2). Bisulfite-like chemistry alone would therefore not explain RNA so densely changed at both bases.
 
@@ -29,7 +43,7 @@ Some microbial RNA fragments from Barbados seep sediment carry both C-to-U and A
 - **Method** Custom programs recoded sequences as purines and pyrimidines and matched C-less contigs to source contigs in the same library. A source needed at least 10-fold coverage and at least 12% each of C and G. A match had to span at least 70 nucleotides and place at least 90% of the fragment’s adenosines on source adenosines, with at most 7% mismatches. Fragments were selected if they covered at least ten adenosines and 25% or more of these read as G. Separately, 335 fragments were compared with the reference genomes. The threshold for neighbor bias, specified in advance, was a 1.5-fold difference between the most and least favored preceding nucleotides in each of three laboratories. Statistical tests were not applied.
 - **Outputs** The analysis gave counts of C-less fragments per sample, substitutions at each contig position, and A-to-G rates by preceding nucleotide.
 
-### Raw RNA reads from one Baltic sediment station show that the two changes are coupled and affect bacterial, archaeal, and eukaryotic rRNA.
+### Block `ev-baltic`: Raw RNA reads from one Baltic sediment station show that the two changes are coupled and affect bacterial, archaeal, and eukaryotic rRNA.
 
 A second laboratory’s reads from Baltic shore sediment were scored for C-to-U and A-to-G changes in two short, conserved 16S rRNA sequences, each with six cytidines. A stretch that matched either sequence was counted as C-less if all six cytidines read as U, and as doubly changed if two or more adenosines also read as G. Doubly changed stretches were rare but appeared in 24 of 51 sequencing runs. They reached 9–29 per 100,000 stretches in deep sediment (30–42 cm) at one station but were nearly absent (about 0.2 per 100,000) in seven runs of deep sediment from the neighboring station. If the two changes are coupled, A-to-G changes should be concentrated in C-less stretches. In the five most affected runs, all from the first station, 23% of C-less stretches carried multiple A-to-G changes, compared with only 0.01% of stretches that kept all six cytidines (Figs. 1c, 3a). This enrichment of about 2,400-fold far exceeded the expected minimum of 20-fold. In the same runs, archaeal 16S and eukaryotic 18S rRNA also carried both changes and were affected about as often as bacterial rRNA (at 0.46–1.6 times its rate; Fig. 3b). The cause at this station is therefore unlikely to be an enzyme confined to the cells of one lineage.
 
@@ -44,7 +58,7 @@ C-to-U and A-to-G changes are coupled and affect all three domains of life in th
 - **Method** A custom program searched raw reads for the two sequences, allowing C to read as U and A to read as G but requiring exact matches at G and U. A doubly changed stretch also had to retain at least one A, and a nearly C-less stretch could retain at most one C. Coupling was measured separately, in a larger sample of reads from the five runs. Bacterial, archaeal, and eukaryotic rRNA were compared over two sequences and both read mates, for C-to-U changes alone and for both changes. The 20-fold and 70% thresholds were specified in advance, whereas the five runs were chosen post hoc. Statistical tests were not applied.
 - **Outputs** The analysis gave the retained cytidines, A-to-G changes, and strand of each stretch, and the number of doubly changed stretches per 100,000 in each run.
 
-### Sediment metatranscriptomes from three laboratories show that both changes are dense, affecting most cytidines and many adenosines in rare rRNA reads.
+### Block `ev-recount`: Sediment metatranscriptomes from three laboratories show that both changes are dense, affecting most cytidines and many adenosines in rare rRNA reads.
 
 To limit selection bias, rRNA reads from Barbados, the Baltic, and a third laboratory’s sediment were identified by one short stretch that carried both changes (a doubly changed stretch) and were then scored only outside it. At these unselected positions, 82–93% of cytidines read as U and 33–41% of adenosines read as G (Fig. 4a, b), with both changes on the rRNA strand rather than its complement. Similarly, in an independent analysis of four sediment projects, 81–91% of cytidines read as U and 29–46% of adenosines read as G beside doubly changed stretches, compared with 0.4–1.1% of adenosines beside unchanged stretches. The A-to-G rate was lower (7–17%) when all reads with C-to-U changes were included (Fig. 4b), and in Baltic 16S rRNA the C-to-U changes usually occurred alone. One possible cause of these changes is nitrous acid, which deaminates 5-methylcytosine faster than cytosine in DNA [9] and so should not spare the methylated base. However, the changes spared C967 of 16S rRNA, a cytidine that is 5-methylated in *Escherichia coli* although not in every microbe [10]. Where C967 is 5-methylated, its protection therefore argues against nitrous acid as the cause of the C-to-U changes.
 
@@ -59,7 +73,7 @@ C-to-U and A-to-G changes are dense in rare sediment rRNA reads, which were sele
 - **Method** A custom program searched raw reads for ten 16S and five 23S rRNA sequences, with positions numbered as in *E. coli*. It scored positions up to 300 nucleotides from a doubly changed stretch, counting overlapping mates twice. Reads with an unchanged stretch or with C-to-U changes alone served as comparisons. A distant stretch was counted as nearly C-less if it retained at most one C. The independent analysis used separate code and scored positions within 31 nucleotides of the selected stretch. Spiked RNA was compared with sediment RNA in four runs. The sequences and the 80% threshold were specified in advance. Statistical tests were not applied.
 - **Outputs** The analysis gave substitution rates by rRNA position and laboratory, together with the strand of each read and the state of any second stretch on it.
 
-### Raw rRNA reads reveal both changes in six further sediment, sewage, and sludge projects, although assembled RNA libraries do not show wide recurrence.
+### Block `ev-sweep`: Raw rRNA reads reveal both changes in six further sediment, sewage, and sludge projects, although assembled RNA libraries do not show wide recurrence.
 
 To test whether the C-to-U and A-to-G changes recur together elsewhere, assemblies of 4,410 public RNA libraries were searched for fragments that carry both (doubly changed fragments). The pattern seen in sediment was expected in at least five samples from three laboratories, but the assemblies did not show it that widely. For example, an anaerobic ammonium oxidation (anammox) reactor contained many C-less fragments, but only 25 of the 4,364 scored also carried A-to-G changes. By contrast, a search of raw rRNA reads found both changes in three further sediment projects, two sludge projects, and one sewage project. Each project yielded 138–752 doubly changed reads but only 0–5 control reads, which carry the complementary changes (G-to-A and U-to-C). The affected rRNA positions also tended to match those in Barbados and Baltic sediment (Spearman correlation 0.50–0.81). Doubly changed fragments likewise far outnumbered control fragments (1,989 versus 33 in total) in reads from 12 recently released studies of marine and freshwater sediment, reactors, and soil.
 
@@ -70,12 +84,14 @@ To test whether the C-to-U and A-to-G changes recur together elsewhere, assembli
 - **Method** In the assemblies, custom programs matched C-less contigs to source contigs containing all four nucleotides. A library was counted as positive if it had at least eight matched contigs and at most one reverse match, with at least 20% A-to-G and less than 2% G-to-A on the mRNA strand. The six projects were identified by searching an index of public runs for doubly changed rRNA sequences. Their doubly changed and control reads were then summed over stretches, so a read pair covering two stretches counted twice. In SRR19414378, molecules antisense to bacterial genes were presumed to be DNA. Thresholds for recurrence and for the read counts were specified in advance, whereas filters on source contigs were chosen post hoc.
 - **Outputs** The analysis gave counts of C-less and doubly changed fragments, A-to-G and G-to-A rates, and strand for each library.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If rare RNA fragments in marine sediment are densely deaminated at both cytidine and adenosine…*
 
 1. **Do sediment microbes deaminate the RNA of dead cells to unfold it for digestion?** Deamination is known for changing what RNA encodes, but it may also help turn RNA into food. Deaminating adenosine weakens A:U pairs [11] in mammalian RNA, and deaminating cytidine would weaken G:C pairs, so together they could open tightly folded RNA to nucleases. Some marine sediment bacteria feed on extracellular DNA [12], and a similar scavenger secreting deaminases could explain why bacterial, archaeal, and eukaryotic RNAs are all affected. An answer might reveal the rare fragments as short-lived intermediates in seafloor nutrient recycling.
 2. **Does the process that deaminates RNA also make sediment DNA look older than it is?** Ancient DNA is recognized partly by deaminated cytosines, so another source of them could distort records of past life. In DNA from Pleistocene mammals, cytosine changes cluster at fragment ends, and other substitutions are rare [13]. Whatever deaminates sediment RNA may also attack single-stranded DNA ends during long burial, much as an amphioxus tRNA-editing enzyme can deaminate cytosine and adenine in DNA [14]. Excess adenine changes at those ends could show that some damage reflects this process rather than age alone.
+
+### Block `refs`
 
 1. Sharma et al. 2015, Nature Communications 6:6881. “APOBEC3A cytidine deaminase induces RNA editing in monocytes and macrophages.” APOBEC3A induced C>U editing at hundreds of transcript sites in hypoxic or interferon-treated monocytes and M1 macrophages, yet RNA targeting remained highly selective for stem-loop CAUC-type motifs. [Link](https://doi.org/10.1038/ncomms7881)
 2. Elias et al. 2025, Nucleic Acids Research. “A-to-I mRNA editing recodes hundreds of genes in dozens of species and produces endogenous protein isoforms in bacteria.” Bacterial A-to-I mRNA editing across 64 gammaproteobacteria was TadA-dependent and concentrated at a conserved YTACGAA motif within stem-loops, though overexpression broadened targets. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255301/)
@@ -92,7 +108,7 @@ To test whether the C-to-U and A-to-G changes recur together elsewhere, assembli
 13. Briggs et al. 2007, Proceedings of the National Academy of Sciences. “Patterns of damage in genomic DNA sequences from a Neandertal.” In Neandertal, mammoth, and cave bear DNA, substitutions from miscoding cytosines were vastly overrepresented and clustered at the ends of molecules, whereas other substitutions were rare. [Link](https://doi.org/10.1073/pnas.0704665104)
 14. Gao et al. 2023, Communications Biology. “Amphioxus adenosine-to-inosine tRNA-editing enzyme that can perform C-to-U and A-to-I deamination of DNA.” In biochemical analyses, the amphioxus tRNA-editing enzyme ADAT2, with its partner ADAT3, also deaminated cytidines and adenosines in DNA, and ADAT2 preferred those in hairpin loops. [Link](https://doi.org/10.1038/s42003-023-05134-0)
 
-### Barbados seep metatranscriptomes
+### Block `dat1`: Barbados seep metatranscriptomes
 
 RNA reads of deep-sea seep sediment off Barbados and of Santa Barbara Basin sediment, incubated with and without oxygen
 
@@ -107,7 +123,7 @@ RNA reads of deep-sea seep sediment off Barbados and of Santa Barbara Basin sedi
 - [SRR1822316](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1822316)
 - [SRR1822317](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1822317)
 
-### Baltic sediment metatranscriptomes
+### Block `dat2`: Baltic sediment metatranscriptomes
 
 RNA reads of Baltic shore sediment, including cores from two stations, 0–42 cm
 
@@ -123,18 +139,18 @@ RNA reads of Baltic shore sediment, including cores from two stations, 0–42 cm
 - [SRR25689489](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25689489)
 - [SRR25689490](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25689490)
 
-### Third laboratory sediment
+### Block `dat3`: Third laboratory sediment
 
 RNA reads of sediment microcosms from a third laboratory
 
 - [PRJNA293548](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA293548)
 
-### Anammox reactor metatranscriptome
+### Block `dat4`: Anammox reactor metatranscriptome
 
 RNA reads of a nitrite-rich anammox reactor
 
 - [PRJNA1002968](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1002968)
 
-### GTDB
+### Block `dat5`: GTDB
 
 Bacterial and archaeal reference genomes, 12,701 used as outside reference

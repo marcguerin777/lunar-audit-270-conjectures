@@ -1,20 +1,35 @@
-# CC-242: *Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase
+# Original Conjecture CC-242 — *Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase
 
-- Official URL: https://conjectures.claude.com/genome-gazing/242
-- Catalog version: 1 (2026-12-17T16:21:23Z)
-- Official content_sha256: 004e9dd0f44a365a20dc5cf3573741b92fbdb81f012884ed0d67de8505763831
+- **Official URL**: https://conjectures.claude.com/c/242
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:23Z
+- **Content SHA-256**: `004e9dd0f44a365a20dc5cf3573741b92fbdb81f012884ed0d67de8505763831`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-trna-chart.svg` | HTTP 200 | 29370 bytes | SHA-256 `1538f76961d157f55a0bb63d16a98b290a16dfbc4e743f1df99f1c545847abe9` | https://conjectures.claude.com/data/c/242/v1/files/1538f76961d157f55a0bb63d16a98b290a16dfbc4e743f1df99f1c545847abe9-29370/figures/ev-trna-chart.svg
+- `figures/ev-enzyme-chart.svg` | HTTP 200 | 26560 bytes | SHA-256 `2894799107a54d3385cf0a5225c052eeda366e2503172113fbc869030ab46d91` | https://conjectures.claude.com/data/c/242/v1/files/2894799107a54d3385cf0a5225c052eeda366e2503172113fbc869030ab46d91-26560/figures/ev-enzyme-chart.svg
+- `figures/ev-turnover-chart.svg` | HTTP 200 | 29141 bytes | SHA-256 `2a882cb8b708dbdb18d607acfa4033900018bd8d73e2ee119b20b83d9a90e86e` | https://conjectures.claude.com/data/c/242/v1/files/2a882cb8b708dbdb18d607acfa4033900018bd8d73e2ee119b20b83d9a90e86e-29141/figures/ev-turnover-chart.svg
+- `figures/ev-arrays-chart.svg` | HTTP 200 | 32537 bytes | SHA-256 `2d16889767253384281253e81921424d07ea1fa8020f39cd9ec3f922b967c68b` | https://conjectures.claude.com/data/c/242/v1/files/2d16889767253384281253e81921424d07ea1fa8020f39cd9ec3f922b967c68b-32537/figures/ev-arrays-chart.svg
+- `figure.svg` | HTTP 200 | 41351 bytes | SHA-256 `706f7860e6ae288c6ec03a4f721034e617e1bd6b1aae23a7da13047680eb41a3` | https://conjectures.claude.com/data/c/242/v1/files/706f7860e6ae288c6ec03a4f721034e617e1bd6b1aae23a7da13047680eb41a3-41351/figure.svg
+- `share.png` | HTTP 200 | 35694 bytes | SHA-256 `725ebbca30faf8e93c69aff23a82ff0f3157def2b76c8d9fa10deba01ac2f7ad` | https://conjectures.claude.com/data/c/242/v1/files/725ebbca30faf8e93c69aff23a82ff0f3157def2b76c8d9fa10deba01ac2f7ad-35694/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria acquire genes on genomic islands, blocks of DNA that a recombinase inserts into the chromosome, often at tRNA genes. Islands typically encode this enzyme, and many genome surveys use its gene to find them. If the conjecture is correct, small elements in the phylum *Patescibacteriota* would accumulate in tandem without encoding a recombinase, although an enzyme encoded elsewhere could move single elements. Some bacteria would thus carry genetic elements that such surveys overlook.
 
+### Block `sum`
+
 Genomic islands can accumulate in tandem at one site, as in *Dehalococcoides* [1], where many lack an integrase gene [2]. However, a published map of islands in prokaryotes excludes elements that lack this gene or are shorter than 2 kb [3]. A search of *Patescibacteriota* genomes now reveals about 7,000 DNA segments, termed units, that end in a shared 23-nucleotide motif. A typical unit carries one or two genes, is only about 1 kb long, and does not encode a recombinase, so the island map would miss it (Fig. 1a). About 40% of the units lie end to end in arrays, which often begin a short distance downstream of a tRNA gene. Within a species, the arrays show little turnover, but units directly following a tRNA gene are occasionally gained or lost at precise boundaries. The recombinase-free units may therefore represent overlooked genetic elements that stack in tandem, often near tRNA genes.
+
+### Block `fig`
 
 ![Two chromosome maps contrast a typical genomic island, which encodes its own recombinase, with small recombinase-free Patescibacteriota units that stack after a tRNA gene and that island surveys would miss, above bars showing that tandem arrays far exceed chance and that about half of the arrays follow a tRNA gene.](figure.svg)
 
 *Patescibacteriota* may harbor small recombinase-free elements that stack in tandem, often near tRNA genes. (a) A typical genomic island is inserted by its own recombinase, whose gene many surveys use to find islands. Units, DNA segments of about 1 kb ending in a shared 23-nucleotide motif, typically lack this gene and would be missed. An enzyme encoded elsewhere might move single units, although tandem arrays of units rarely change within species. Dashed lines mark proposed or expected features. (b) The 519 *Patescibacteriota* genomes held back from training the motif search profile contain 107 arrays (63 with only two motifs), compared with about 12 expected from as many motifs placed at random (control). (c) In a wider search, 314 of 629 arrays with at least three motifs (50%) have their first motif within 3.5 kb downstream of a same-strand tRNA gene, compared with 11.6% of random positions on the same contigs (control).
 
-### Genomes of 10,944 *Patescibacteriota* species together contain thousands of recombinase-free units that end in a shared motif and often lie in tandem arrays.
+### Block `ev-arrays`: Genomes of 10,944 *Patescibacteriota* species together contain thousands of recombinase-free units that end in a shared motif and often lie in tandem arrays.
 
 One genome per species was searched with sequence profiles of the shared 23-nt motif, termed the arm. A DNA segment was counted as a unit if it ran from a tRNA gene or an arm to the end of the next arm. Depending on the profile, the search found about 7,000–7,900 units, compared with 178–432 chance matches with decoy profiles (these find far fewer arms; with as many arms placed at random, about 1,200 units are expected). Units in the largest set were typically about 1 kb long and carried one or two genes. Serine recombinase genes, however, occurred in only 95 of 7,134 units of up to 5 kb in the main search (a tyrosine integrase domain occurred in 13 more; Fig. 2a), although this size cap excludes most recombinase-bearing segments, which are longer, and random DNA segments of similar length contain such genes even less often. The arms often recurred at short intervals, so that about 40% of the units lay end to end in arrays. In all, 1,095 arrays were found, whereas decoy profiles or reversed DNA gave at most 6 (Fig. 2b). Arrays occurred in 13–17 classes of the phylum and, in smaller numbers, in other phyla (98 arrays in 15,402 genomes, compared with 6 in reversed DNA). An independently built profile was then applied to 519 of the *Patescibacteriota* genomes, which had been held back from its training. This profile detected 107 arrays (Fig. 1b) but did not detect any when reversed (the reversed profile found 35 arms, compared with 766; as many arms as the true profile found, placed at random, give about 12 arrays). Newer genomes also yielded arrays, so the tandem arrangement is reproducible.
 
@@ -29,7 +44,7 @@ One genome per species was searched with sequence profiles of the shared 23-nt m
 - **Method** A custom program scored arms against a position matrix, with cutoffs of 19 bits for units (17 bits in the main search, except for a lone arm after a tRNA gene), 21 bits for arm counts, and 17 bits for arrays (21 bits for the set of 1,095; 20 bits with the independent profile in the held-back genomes). Recombinase genes were identified with hidden Markov models (HMMs), and tRNA genes were identified with ARAGORN. Each of the 1,095 arrays had at least two same-strand arms up to 5 kb apart, whereas the share of units in arrays was based on at least three arms up to 3.5 kb apart. The held-back genomes were searched blind for at least two arms 0.3–6 kb apart. In the newer genomes, an array required three or more same-strand copies of GTTC[CT]AA[ACT].TCG at intervals of 150–3,500 nt, and the reversed pattern served as a decoy. The IntI search used one custom HMM (score threshold 350).
 - **Outputs** Each genome yielded counts of arms, units, and arrays, with matching counts for the decoy and reversed controls.
 
-### Genome coordinates show that the arrays often begin a short distance downstream of a tRNA gene.
+### Block `ev-trna`: Genome coordinates show that the arrays often begin a short distance downstream of a tRNA gene.
 
 The DNA upstream of each array was searched for a tRNA gene on the same strand. About half of the arrays with enough upstream sequence to assess (423 of 808) had such a gene within 3.5 kb of their first arm, compared with 5.9% of random positions in the same genomes (Fig. 3). These arrays had been found with a profile trained using tRNA ends, but the pattern persisted with a profile trained on sequences away from tRNA genes. With this second profile, about half of the arrays (314 of 629) again followed a tRNA gene, compared with 8.2% of random positions in the same genomes and 11.6% of random positions on the same contigs (Figs. 1c, 3). In the genomes held back for testing, 54% of the assessed arrays followed a tRNA gene within 3.5 kb, an estimated 3.7-fold enrichment over randomly placed tRNA ends. The link to tRNA genes extends to sequence, as the arms share the T-loop motif GTTC and a short core (tRNA positions 71–73) with tRNA 3′ ends.
 
@@ -44,7 +59,7 @@ About half of assessed *Patescibacteriota* arrays follow a tRNA gene. The map sh
 - **Method** tRNA genes were identified with ARAGORN for the 808 arrays and, for the 629 arrays and the held-back genomes, with custom programs that detect features of the tRNA cloverleaf. An array was counted as following a tRNA gene if its first arm lay within 3.5 kb or 6 kb downstream of a same-strand tRNA 3′ end. In the held-back genomes, the chance count for 6 kb came from 20 random placements of the same-strand tRNA ends on each array’s contig. For 3.5 kb, each array’s chance probability p was rescaled as 1 − (1 − p)^(3.5/6), and the values were summed. The 6 kb test and its threefold threshold were specified in advance, and the 3.5 kb analysis was exploratory. In arms scoring at least 15 bits, the seven nucleotides before the unit junction were matched against the local tRNA end and a random one.
 - **Outputs** The analysis gave the observed and chance shares of arrays following a tRNA gene for each profile and window, and the matches to local and random tRNA ends for each arm.
 
-### Comparisons of related genomes show occasional precise gain or loss of units that directly follow a tRNA gene, but little turnover within arrays.
+### Block `ev-turnover`: Comparisons of related genomes show occasional precise gain or loss of units that directly follow a tRNA gene, but little turnover within arrays.
 
 To detect gain or loss, pairs of genomes from the same species were searched for loci at which one genome carried a unit and the other lacked exactly that segment. Such a difference was found in 36 of 5,313 pairwise comparisons of recombinase-free units that directly follow a tRNA gene, but was not found in any of 37,101 comparisons of 10,060 random segments (Fig. 4). None of these 36 cases, however, lay in an array of three or more arms. Two further analyses gave mixed evidence on whether the units are former genomic islands that lost their recombinase and are decaying in place. As expected of such remnants, units following tRNA genes were gained or lost less often than islands that encode a recombinase (11 of 581 loci compared with 25 of 179 loci; one-sided *P* = 3 × 10⁻⁹). Yet in a separate count within genera, this gap was absent among more diverged genomes (48 of 75 units and 20 of 52 longer segments were precisely absent below 95% flank identity). Across species, however, copies of a unit usually had different neighbors on both sides (161 of 184 pairs of copies), whereas control gene segments of similar size seldom did (139 of 881 comparisons). Because a change of neighbors can indicate relocation, this contrast argues against decay in place.
 
@@ -59,7 +74,7 @@ To detect gain or loss, pairs of genomes from the same species were searched for
 - **Method** Pairs of genomes from the same species were searched for filled and empty sites with exact junctions, and random segments of equal length served as controls. A one-sided test compared the frequency of gain or loss between islands and units. Across species, the neighbors on both sides of each unit copy were compared. In the sequencing runs, flanking DNA was counted as changed if it was unlike the reference. Array growth was tested by counting the variable arrays that differed more on the tRNA side or on the other side (144 against 91), and the count was corrected post hoc for two matching artifacts. The growth test, its thresholds (at least 75% expected, under 60% counted as failure) and the fivefold threshold for the sequencing runs were specified in advance.
 - **Outputs** Each locus was scored for gain or loss, and each pair of unit copies was scored for changed neighbors and for the type of upstream site (tRNA gene or arm).
 
-### Genome coordinates also show that *Patescibacteriota* genes for large serine recombinases, candidate enzymes for moving the units, often face a tRNA end.
+### Block `ev-enzyme`: Genome coordinates also show that *Patescibacteriota* genes for large serine recombinases, candidate enzymes for moving the units, often face a tRNA end.
 
 To move site-specifically, a recombinase-free unit would need an enzyme encoded elsewhere. The candidates examined were large serine recombinases, which integrate a mobile element by recombining its *attP* site with an *attB* site in the chromosome [6]. About half of the genes with a large serine recombinase domain (6,492 of 12,761) were oriented to face a tRNA end, compared with only 3.3% of tyrosine integrase genes (most of which resemble housekeeping Xer recombinases in size; Fig. 5). Recombination by the serine recombinases is proposed to occur at the tRNA 3′ end, with the crossover at tRNA nucleotides 71–72 (the data allow 71–74). The GTTC motif, which tRNA genes share with arms, lies closer to this crossover in the tRNA gene (19 nt away) than in the arm (24 nt away). A similar offset is known for a *Listeria* prophage serine integrase, whose recognition motif lies 5 bp closer to the crossover in *attB* than in *attP* [7]. By this analogy, the tRNA end could act as *attB*, and the arm could act as *attP* (Fig. 5).
 
@@ -74,12 +89,14 @@ In *Patescibacteriota*, large serine recombinase genes often face a tRNA end. Th
 - **Method** Orientation toward tRNA ends was scored for the serine recombinase-domain genes and, for comparison, for tyrosine integrase genes. The crossover was placed where sequence identity between copies begins. Similarity was scored between the arms of recombinase-free units and recombinase sites from the same genome or from other genomes.
 - **Outputs** The analysis gave the orientation of each recombinase gene relative to a tRNA end and a similarity score for each comparison group.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If Patescibacteriota harbor small recombinase-free genetic elements that stack in tandem, often near tRNA genes…*
 
 1. **Does stacking let *Patescibacteriota* build up defenses against phages, one or two genes at a time?** Bacteria with little DNA to spare may resist viruses in unusually economical ways. Groundwater *Patescibacteriota* carry a relatively high density of defense systems [8] in small genomes [9], and an element could encode a whole defense in about 1 kb. Other bacteria stack similarly short gene cassettes in arrays called integrons, and in one *Vibrio cholerae* strain, nearly 10% of cassettes encode previously unknown antiphage functions [10]. The elements might reveal new kinds of immunity and show that unrelated arrays converged on the same role.
 2. **Do the elements borrow an upstream tRNA gene’s promoter, so that their order sets their expression?** Transfer RNA genes are familiar landing sites for mobile DNA but may also switch on what arrives. Stacked elements often follow a tRNA gene on the same strand, and if insertion displaces that gene’s terminator, transcription could continue into any genes facing the same way. Animal R2 retrotransposons likewise rely on cotranscription with their target rRNA gene [11], and in one *Pseudomonas aeruginosa* integron, the cassette nearer the promoter is transcribed more [12]. An answer could show whether a housekeeping gene turns separately acquired elements into an operon.
+
+### Block `refs`
 
 1. McMurdie et al. 2009, PLoS Genetics. “Localized Plasticity in the Streamlined Genomes of Vinyl Chloride Respiring *Dehalococcoides*.” *Dehalococcoides* genomes carried repeated *ssrA* direct repeats downstream of *ssrA* (11 in strain VS), flanking tandem genomic islands carrying *vcrAB* and most strain-specific *rdhA*. [Link](https://doi.org/10.1371/journal.pgen.1000714)
 2. McMurdie et al. 2011, BMC Genomics. “Site-Specific Mobilization of Vinyl Chloride Respiration Islands by a Mechanism Common in *Dehalococcoides*.” Across *Dehalococcoides*, 31 tandem *ssrA*-specific islands occurred; 16 carried a CcrB-like serine recombinase module, whereas 15 lacked integrases and were proposed to mobilize by accretion. [Link](https://doi.org/10.1186/1471-2164-12-287)
@@ -94,14 +111,14 @@ In *Patescibacteriota*, large serine recombinase genes often face a tRNA end. Th
 11. Eickbush and Eickbush 2015, Microbiology Spectrum. “Integration, Regulation, and Long-Term Stability of R2 Retrotransposons.” R2 retrotransposons inserted exclusively in the 28S rRNA genes of animals and were expressed through cotranscription with those genes and self-cleavage by a ribozyme. [Link](https://doi.org/10.1128/microbiolspec.mdna3-0011-2014)
 12. Fonseca and Vicente 2015, F1000Research. “Polycistronic transcription of fused cassettes and identification of translation initiation signals in an unusual gene cassette array from Pseudomonas aeruginosa.” In an integron cassette array from *Pseudomonas aeruginosa*, the cassette closer to the promoter had a higher transcription level, indicating that position affected transcript amounts. [Link](https://doi.org/10.12688/f1000research.2-99.v3)
 
-### GTDB R232 genomes
+### Block `dat1`: GTDB R232 genomes
 
 10,944 *Patescibacteriota* species representatives and 5,055 further genomes of their species, to 2025-09-03
 
-### NCBI Patescibacteriota genomes
+### Block `dat2`: NCBI Patescibacteriota genomes
 
 6,187 *Patescibacteriota* genomes by NCBI taxonomy names, searched with an arm seed
 
-### TIGER/Islander island map
+### Block `dat3`: TIGER/Islander island map
 
 Genomic islands mapped in 458,681 genomes; omits islands under 2 kb or without an integrase

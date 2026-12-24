@@ -1,20 +1,34 @@
-# CC-231: A Y1 transposase may diversify cyanobacterial GUN4 sensor genes by triggering replacement of their 3′ ends
+# Original Conjecture CC-231 — A Y1 transposase may diversify cyanobacterial GUN4 sensor genes by triggering replacement of their 3′ ends
 
-- Official URL: https://conjectures.claude.com/genome-gazing/231
-- Catalog version: 1 (2026-12-17T16:21:15Z)
-- Official content_sha256: b4dd621b701e2a13ca795e00b80af931c991ebfddbeecb2b076792ed7d912740
+- **Official URL**: https://conjectures.claude.com/c/231
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:15Z
+- **Content SHA-256**: `b4dd621b701e2a13ca795e00b80af931c991ebfddbeecb2b076792ed7d912740`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 32218 bytes | SHA-256 `2a2034c1ab0a936a8c46b0aebe7991cdfe8d160a31e85832992a898f874681b3` | https://conjectures.claude.com/data/c/231/v1/files/2a2034c1ab0a936a8c46b0aebe7991cdfe8d160a31e85832992a898f874681b3-32218/figure.svg
+- `figures/ev-molecules-chart.svg` | HTTP 200 | 32405 bytes | SHA-256 `3db1113b0f79641a6d5525a3599dd0faa730c75903ece165f5b45d3f7152d27d` | https://conjectures.claude.com/data/c/231/v1/files/3db1113b0f79641a6d5525a3599dd0faa730c75903ece165f5b45d3f7152d27d-32405/figures/ev-molecules-chart.svg
+- `figures/ev-genomes-chart.svg` | HTTP 200 | 32190 bytes | SHA-256 `71c19e31defb6eb495eb878a0388d82a82988f9072ef48771c43a9d4780b9eeb` | https://conjectures.claude.com/data/c/231/v1/files/71c19e31defb6eb495eb878a0388d82a82988f9072ef48771c43a9d4780b9eeb-32190/figures/ev-genomes-chart.svg
+- `share.png` | HTTP 200 | 33897 bytes | SHA-256 `ebb0f8c59ce52246d2b53ba8e7ad07f740a51e5a0828b92dd9b8e66a0e2fbe63` | https://conjectures.claude.com/data/c/231/v1/files/ebb0f8c59ce52246d2b53ba8e7ad07f740a51e5a0828b92dd9b8e66a0e2fbe63-33897/share.png
+- `figures/ev-scar-chart.svg` | HTTP 200 | 19207 bytes | SHA-256 `ef4c858afac2d33961296278974dd4c094188e856cfaa300d7ea4f3ecf272239` | https://conjectures.claude.com/data/c/231/v1/files/ef4c858afac2d33961296278974dd4c094188e856cfaa300d7ea4f3ecf272239-19207/figures/ev-scar-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Bacteria can diversify the ends of sensor genes using retroelements, which copy a template by error-prone reverse transcription. If the conjecture is correct, some GUN4-domain sensor genes in cyanobacteria would instead be diversified by a Y1 transposase encoded next to them. The transposase would cut one DNA strand at the end of the sensor gene and so trigger replacement of that end with unrelated sequence. Enzymes known for moving DNA could thus also direct variation to specific genes.
 
+### Block `sum`
+
 Y1 transposases nick DNA [1], and some have been proposed to mobilize or diversify palindromic repeats [2][3]. In certain marine cyanobacteria, these enzymes are also encoded near hypervariable peptide genes [4][5] and were proposed to diversify only the variable segments of the genes they face, but whether they cause the variation is unresolved [4]. A comparison of 6,343 cyanobacterial genome assemblies now links Y1 transposases to replacement of the 3′ segment of GUN4 sensor genes. Where an intact Y1 gene lay just downstream on the opposite strand, pairs of genomes carried unrelated segments between near-identical 600-nt flanks in 8 of 48 species. Where that position had neither Y1 nor a remnant of it, such replacements occurred in only 1 of 560 species (Fig. 1a, b). In metagenome reads, moreover, smaller changes within the segments tended to begin two nucleotides after a pyrimidine, as expected if a nuclease with a base preference had cut the DNA (Fig. 1c). Given these patterns, the Y1 transposase may nick the GUN4 segment repeatedly and thereby trigger its replacement.
+
+### Block `fig`
 
 ![GUN4 3′ ends with near-identical flanks usually match between cyanobacterial genomes but are sometimes unrelated beside a Y1 gene, whose transposase may nick the end and trigger its replacement, with bars showing that unrelated ends are more common beside intact Y1 and that small changes tend to begin two nucleotides after a pyrimidine.](figure.svg)
 
 A Y1 transposase may trigger replacement of the 3′ ends of cyanobacterial GUN4 sensor genes. (a) Beside a Y1 gene, pairs of genomes sometimes carry unrelated GUN4 ends between near-identical 600-nt flanks, termed replacements. Without a Y1 gene, ends usually match. In the proposed mechanism (dashed), the transposase triggers replacement by repeatedly nicking one DNA strand at the gene’s 3′ end. (b) Replacements occurred in 8 of 48 species with an adjacent intact Y1 gene, 0 of 130 with a Y1 remnant, and 1 of 560 with neither (control). However, an inconclusive test that added newer assemblies found some replacements beside remnants. (c) In metagenome reads, small changes (short stretches that differ between related alleles) tend to begin two nucleotides after a pyrimidine on the Y1-coding strand (N, any base), consistent with nicking. This pattern holds for 71% of 2,407 small changes in GUN4 and cyanobactin peptide genes, compared with a background of 53%, and for 31 of 32 tandem duplications, compared with 45% expected by chance.
 
-### Comparisons of closely related cyanobacterial genomes show that replacements of the GUN4 3′ segment are more common beside an intact Y1 transposase gene.
+### Block `ev-genomes`: Comparisons of closely related cyanobacterial genomes show that replacements of the GUN4 3′ segment are more common beside an intact Y1 transposase gene.
 
 GUN4 genes in 6,343 genome assemblies were searched for replacements, defined as unrelated 3′ segments between near-identical flanks (Fig. 2a). Such replacements occurred in 8 of the 48 species in which an intact Y1 gene faced the segment from the opposite strand (Fig. 2b). By contrast, they occurred in only 1 of the 560 species with neither Y1 nor a remnant of it at that position (*P* = 7.2 × 10⁻⁹), although these species supplied far more sequence pairs to compare. The contrast persisted when two control cases excluded on inspection were counted (3 of 560 species, *P* = 1.2 × 10⁻⁷) or when the control was narrowed to more comparable loci (0 of 114 species, *P* = 3.8 × 10⁻⁵). Some loci without Y1 still carried a 16-nt motif that lies at the end of many Y1 genes and follows variable segments in four gene families. In these assemblies, however, replacements were not found beside a complete copy of this motif alone (46 species) or beside a Y1 remnant (130 species; Fig. 2b). Conversely, replacements occurred beside intact Y1 even without a complete motif. The data also argue against a role for diversity-generating retroelements, which mutate adenines by reverse transcription [6] and target some genes that encode GUN4-like domains, with IS200/IS605 (Y1-family) transposases noted beside some targets and proposed to disperse them [7]. Loci with the motif rarely lay near a reverse transcriptase gene (29 of 4,778 motif copies), and the changes at one *Limnospira* locus were not biased toward adenine. Together, these results point to an association with the Y1 gene itself rather than with its motif or with retroelements.
 
@@ -29,7 +43,7 @@ Replacements of the GUN4 3′ segment are more common beside intact Y1 transposa
 - **Method** Custom programs located the motif TTCCG[A/T]TACCTGGCAC, allowing two mismatches, and selected GUN4 ends by a protein signature (W-x3-[ST]-x3-[FY]-[GS]-[FYLIVW]-[STRKNG]-x-Q) that was informed by loci with the motif. A replacement was defined post hoc as at least 12 unrelated nucleotides between 600-nt flanks that each had at most two differences. Species counts, drawn from 117 pairs of haplotype sequences beside Y1 and 8,061 without it, were split post hoc by Y1 state and compared by Fisher’s exact test. The narrowed control comprised ends that had neither Y1 nor the motif but retained the conserved sequence that follows variable segments. For replacements of at least 20 nt beside the motif, donors were sought in the assemblies. For the 414 segments, they were sought as exact 24- and 28-nt matches in cyanobacterial and viral DNA, with shuffled segments and CRISPR spacers as controls. In the larger scan, a separate program kept ends with the protein signature and the conserved sequence that follows variable segments, and read the state of Y1 on the same contig. It compared no two sequences from one sample, and counted a sequence as new if its segment with 600-nt flanks occurred in no GTDB R232 assembly. The scan’s criteria were specified in advance, with the Sequence Read Archive runs added after they were set. Of these criteria, the contrasts with all ends lacking intact Y1 were met, whereas the contrast with remnants alone was missed as specified (permutation of mean shares over all divergence bins, *P* = 0.09). By the count given above, however, 0 of 51 species or loci beside a remnant had a replacement, against 8 of 41 beside intact Y1 (Fisher *P* = 0.001). The held-out test, the same-locus comparison and the matched test were specified in advance. The matched test used a separate program on 5,312 of the assemblies, selected GUN4 genes by their Pfam domain (PF05419) alone, and compared species within strata by permutation. Where no intact Y1 gene was present, it classed as a trace of Y1 any sequence that matched the Y1 protein domain or at least 50 nt of an intact Y1 gene, so its classes differ from those of the main count.
 - **Outputs** Number of species with a replacement for each state of Y1 and of the motif, and the rate of donor matches for each set of sequences.
 
-### Lake metagenome reads support the association in wild *Sphaerospermopsis*, whose segments are more diverse beside Y1, but show the reverse in *Pseudanabaena*.
+### Block `ev-molecules`: Lake metagenome reads support the association in wild *Sphaerospermopsis*, whose segments are more diverse beside Y1, but show the reverse in *Pseudanabaena*.
 
 Segment diversity was measured from individual DNA molecules (read pairs), because an assembly of a mixed population can attach a segment to the wrong flank. In one sample, a *Sphaerospermopsis* population was nearly uniform at six of seven loci used as controls for background variation. Its segments also barely varied at two loci without Y1, where the most common sequence made up 98% and 99% of reads. By contrast, a single-copy locus beside intact Y1 carried 25 distinct segments. A second locus beside Y1, probably in the same population, carried 84, of which 41 were seen at least twice (Fig. 3a). This pattern was reversed at a *Pseudanabaena* locus that occurs both with and without Y1: at equal sampling, the molecules without Y1 together carried 15 distinct segments, whereas those with Y1 carried 7 (Fig. 3b). The diversity without Y1 could come from a transposase acting in trans, because read depth indicated that most *Pseudanabaena* genomes in five lake metagenomes carried another intact Y1 gene elsewhere. However, apart from 3 of 621 molecules, each segment occurred only with Y1 or only without it, and many segments appeared in samples collected in both 2017 and 2022. This stability favors an old pool of segments that predates loss of the adjacent gene.
 
@@ -44,7 +58,7 @@ In lake metagenome reads, GUN4 3′ segments are more diverse beside a Y1 transp
 - **Method** A segment was counted only if it lay entirely on one read. In the hot-spring long reads, segments within 10% edit distance were merged, and the state of Y1 was scored only on reads that spanned the gene. Custom programs classified each *Pseudanabaena* molecule as having or lacking Y1 from 19-mers unique to each state. The two states were compared by rarefaction to equal numbers of molecules, in a test specified in advance.
 - **Outputs** Number of distinct segments for each locus and Y1 state, and the percentage of reads that carry the most common segment.
 
-### Sequences at the edges of smaller changes within the segments show a pyrimidine bias that fits diversification by repeated nicking and copying.
+### Block `ev-scar`: Sequences at the edges of smaller changes within the segments show a pyrimidine bias that fits diversification by repeated nicking and copying.
 
 Alignments of related alleles showed that segments can also differ by short stretches, including tandem duplications. The edges of these stretches (junctions) could retain signs of cutting, because a nuclease with a base preference would leave a preferred base at a fixed distance from each cut. Indeed, 31 of the 32 duplication junctions that were mapped exactly in metagenome reads had a pyrimidine two nucleotides upstream on the Y1-coding strand, compared with 45% expected by chance (Fig. 4). Genome assemblies showed the same bias for duplications within segments or in the 150 nt of the gene just upstream of them (28 of 33: 18 of 22 in or overlapping a segment, 10 of 11 wholly upstream), but not for duplications farther away at the same loci (9 of 24; Fig. 4). The bias also extended beyond duplications: in reads of GUN4 genes and of cyanobactin peptide genes, which are likewise hypervariable [8], 71% of 2,407 changed stretches had a pyrimidine at this position, compared with a background of 53% (Fig. 1c). The bias peaked at this position. At the position next to the junction, by comparison, the excess of pyrimidines over background among the same 2,407 stretches was 5–9 percentage points, depending on the placement of junctions that the alignment left ambiguous. That excess was 9 points among the 1,742 stretches with a single possible placement. At the two positions farther upstream, the frequency of pyrimidines lay within 3 points of background under either placement, whereas the base flanking the other end of each stretch showed a pyrimidine deficit of 7 points, and simulated stretches remained near chance. These comparisons suggest that the pyrimidine two nucleotides upstream is a scar of strand cutting. The pyrimidine was also enriched at the ends of 246 stretches that appeared to have been copied from elsewhere in a parent allele (70%, compared with 49% expected; Fig. 4). A weaker enrichment at the sources of these copies (61%, compared with 52% expected) suggests that the template had been cut too. Together, these patterns fit several nicks followed by templated copying.
 
@@ -59,7 +73,7 @@ A pyrimidine bias at the edges (junctions) of small changes within variable cyan
 - **Method** Custom programs mapped junctions by aligning each allele with its nearest relative, taking exact junctions from tandem duplications without microhomology. A stretch was counted as copied if at least 7 nt matched another position in the parent allele, and the stricter count omitted sources that end at the edge of a changed stretch. A separate analysis sought 6-nt source matches for 535 new stretches of at least 6 nt. The controls included codon phase, neighboring and mirror positions, simulated stretches, and sources that were reversed or taken from other lineages. The bias was found post hoc in GUN4 data. The 20 predictions about segment change were specified in advance, and the blind test of sources used 39 copied stretches.
 - **Outputs** Frequency of a pyrimidine two nucleotides before junctions in each dataset and control, and the number of new stretches with a source in the parent allele.
 
-### Reads from clonal cultures do not reveal ongoing replacement beside intact Y1, whose expression in culture is mostly low.
+### Block `ev-cultures`: Reads from clonal cultures do not reveal ongoing replacement beside intact Y1, whose expression in culture is mostly low.
 
 Reads from 161 sequencing runs of clonal cultures were compared with each strain’s reference segment at loci beside intact Y1. Unlike differences among genomes or within a lake, a new segment in such a culture would indicate a recent replacement. Yet among the 13,200 DNA reads and 16,100 RNA reads that spanned the boundary between segment and flank, no new segment was detected in more than one read. Laboratory lines of strain PCC 7120 likewise retained the reference segment in all 12 DNA runs. Across the cultures, some reads did diverge at the boundary, but at similar rates beside intact Y1 (0.63% of reads) and at loci without it (0.51%). The cultures are a weak test, however, because in six of nine strains the median level of Y1 mRNA was only 0.005–0.15 times that of housekeeping mRNA. Moreover, the stresses examined, including nitrogen step-down and salt, did not raise this level threefold or more, except for rehydration of dried *Nostoc flagelliforme* (up to about fourfold in each of two studies, to at most 0.15 times the housekeeping level). A direct test of the enzyme would thus require its expression to be induced.
 
@@ -70,12 +84,14 @@ Reads from 161 sequencing runs of clonal cultures were compared with each strain
 - **Method** In each read that spanned the boundary, a custom program compared the last 22 nt of the segment with the strain’s reference, merging forms that lay within six differences of a more common one. Loci without Y1 gave the baseline rate of divergence at the boundary. Y1 mRNA was normalized to housekeeping genes and compared between treatments. The culture tests were specified in advance.
 - **Outputs** Numbers of boundary-spanning reads and new segments, and the ratio of Y1 mRNA to housekeeping mRNA in each dataset.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a Y1 transposase diversifies cyanobacterial GUN4 sensor genes by triggering replacement of their ends…*
 
 1. **Do new ends turn the GUN4 domain into a variable sensor of phage infection?** Bacteria that keep generating new sensors could be prepared for viruses they have never encountered. *Synechocystis* GUN4 binds a chlorophyll precursor [9], but in one *Sphaerospermopsis* population a related sensor gene had 25 different ends, perhaps for other ligands. Phages might supply these ligands, since the bacterium *Thiohalocapsa* uses retroelements to diversify putative sensors associated with antiphage defenses [10]. Ends that recognize different phages could reveal Y1 as a bacterial counterpart of the transposon-derived enzyme [11] that assembles antibody genes in jawed vertebrates.
 2. **Does read-through transcription from the Y1 gene determine where the transposase generates diversity?** An enzyme that rewrites one gene while sparing others needs something to confine it to the right gene. Y1 transposases of *Helicobacter* and *Deinococcus* depend on single-stranded DNA [12], and pilin gene variation in *Neisseria gonorrhoeae* requires correctly oriented transcription nearby [13]. Transcription separates DNA strands, and read-through from Y1 into the facing GUN4 end would expose the strand carrying the suspected cut sites. The answer might show whether genes become hypervariable by acquiring a neighbor that both supplies and aims the enzyme.
+
+### Block `refs`
 
 1. Ronning et al. 2005, Molecular Cell. “Active Site Sharing and Subterminal Hairpin Recognition in a New Class of DNA Transposases.” Characterized ISHp608 TnpA, a dimer with shared active sites, showing Mg2+ and conserved Tyr127 were essential for DNA nicking and forming a covalent TnpA–DNA intermediate. [Link](https://doi.org/10.1016/j.molcel.2005.07.026)
 2. Bertels & Rainey 2011, PLoS Genetics. “Within-Genome Evolution of REPINs: a New Family of Miniature Mobile DNA in Bacteria.” Genome analyses of *Pseudomonas fluorescens* SBW25 and other bacteria linked REP doublets (REPINs) to adjacent RAYT transposases, proposing RAYTs mobilize REPINs rather than single REPs. [Link](https://doi.org/10.1371/journal.pgen.1002132)
@@ -91,11 +107,11 @@ Reads from 161 sequencing runs of clonal cultures were compared with each strain
 12. He et al. 2015, Microbiology Spectrum. “The IS200/IS605 Family and ‘Peel and Paste’ Single-strand Transposition Mechanism.” A review described how IS200/IS605 elements, including IS608 of *Helicobacter pylori* and ISDra2 of *Deinococcus radiodurans*, transposed through obligatory single-stranded DNA intermediates. [Link](https://doi.org/10.1128/microbiolspec.mdna3-0039-2014)
 13. Cahoon and Seifert 2013, PLoS Pathogens. “Transcription of a cis-acting, Noncoding, Small RNA Is Required for Pilin Antigenic Variation in Neisseria gonorrhoeae.” In *Neisseria gonorrhoeae*, pilin variation required transcription of a nearby small RNA, was disrupted by reorienting it, and was not rescued by expression of the small RNA from a distant site. [Link](https://doi.org/10.1371/journal.ppat.1003074)
 
-### GTDB cyanobacterial genomes
+### Block `dat1`: GTDB cyanobacterial genomes
 
 6,343 cyanobacterial genome assemblies, release r232, searched for the end motif and GUN4 gene ends
 
-### Near-identical genome pairs
+### Block `dat2`: Near-identical genome pairs
 
 Near-identical assemblies whose GUN4 3′ segment differs, for six of the eight species, in *Nodularia*, *Limnospira*, *Sphaerospermopsis*, *Pseudanabaena*, *Thermoleptolyngbya*, *Leptolyngbya_A*. GCA_028330165.1 is filed at NCBI as *Microcystis aeruginosa* and assigned to *Nodularia spumigena* by GTDB
 
@@ -116,13 +132,13 @@ Near-identical assemblies whose GUN4 3′ segment differs, for six of the eight 
 - [GCF_014695615.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014695615.1/)
 - [GCF_039962215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_039962215.1/)
 
-### *Pseudanabaena* lake series
+### Block `dat3`: *Pseudanabaena* lake series
 
 Lake metagenome assemblies of *Pseudanabaena* lacking the facing transposase gene
 
 - [PRJNA662092](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA662092)
 
-### Spirulina lake reads
+### Block `dat4`: Spirulina lake reads
 
 Lake Dziani Dzaha *Limnospira* metagenome DNA and RNA reads, with reference strain genomes
 
@@ -131,10 +147,10 @@ Lake Dziani Dzaha *Limnospira* metagenome DNA and RNA reads, with reference stra
 - [CP019998.1](https://www.ncbi.nlm.nih.gov/nuccore/CP019998.1)
 - [GCA_038086985.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038086985.1/)
 
-### IMG/VR viral sequences
+### Block `dat5`: IMG/VR viral sequences
 
 143 billion nucleotides of viral DNA searched for donors of variable segments
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

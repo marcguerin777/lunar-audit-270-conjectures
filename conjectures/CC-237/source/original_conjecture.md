@@ -1,20 +1,34 @@
-# CC-237: Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*
+# Original Conjecture CC-237 — Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*
 
-- Official URL: https://conjectures.claude.com/genome-gazing/237
-- Catalog version: 1 (2026-12-17T16:21:20Z)
-- Official content_sha256: 799bf5715b5204614ac8839836af667b96d203945ad13a64286b82f5c65754d5
+- **Official URL**: https://conjectures.claude.com/c/237
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:20Z
+- **Content SHA-256**: `799bf5715b5204614ac8839836af667b96d203945ad13a64286b82f5c65754d5`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-polarised-chart.svg` | HTTP 200 | 23312 bytes | SHA-256 `4e7c9b058cc4ef7c9cff03715217c936f5c985900dda25f7dd542428bbaae4d6` | https://conjectures.claude.com/data/c/237/v1/files/4e7c9b058cc4ef7c9cff03715217c936f5c985900dda25f7dd542428bbaae4d6-23312/figures/ev-polarised-chart.svg
+- `figure.svg` | HTTP 200 | 59678 bytes | SHA-256 `56e5f02069d7972aeb3f352bd54a32adb0066bbfc2b8b4396b65fa513d920972` | https://conjectures.claude.com/data/c/237/v1/files/56e5f02069d7972aeb3f352bd54a32adb0066bbfc2b8b4396b65fa513d920972-59678/figure.svg
+- `figures/ev-signal-chart.svg` | HTTP 200 | 54983 bytes | SHA-256 `7fa72edf57b5ec7f86f43527d68eb0f7f5fcd8d81e7b830e1ce72813481bdf6f` | https://conjectures.claude.com/data/c/237/v1/files/7fa72edf57b5ec7f86f43527d68eb0f7f5fcd8d81e7b830e1ce72813481bdf6f-54983/figures/ev-signal-chart.svg
+- `figures/ev-alleles-chart.svg` | HTTP 200 | 36462 bytes | SHA-256 `bcc202afbb317bf16af213e777ef7d9abea87f235c5f0bc4a5541b0ee1726c79` | https://conjectures.claude.com/data/c/237/v1/files/bcc202afbb317bf16af213e777ef7d9abea87f235c5f0bc4a5541b0ee1726c79-36462/figures/ev-alleles-chart.svg
+- `share.png` | HTTP 200 | 61956 bytes | SHA-256 `f9195d234ffa134245f93e3bd5aeeaf46ddd6e989dac9dc1c6fcd5b92b193fa3` | https://conjectures.claude.com/data/c/237/v1/files/f9195d234ffa134245f93e3bd5aeeaf46ddd6e989dac9dc1c6fcd5b92b193fa3-61956/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 In a typical bacterial genome, particular bases tend to recur about once per turn of the DNA helix. In some members of the order *Bacteroidales*, however, the pattern repeats about every two turns. If the conjecture is correct, weak selection or gene conversion would maintain this longer periodicity by favoring the bases that fit it, both within and between genes. Through such a pattern, a genome could encode the spacing of proteins bound along its DNA.
 
+### Block `sum`
+
 Earlier studies linked the one-turn periodicity of about 11 bp [1][2] to selection [3][4], but scans tuned to this period [5][6] would miss a two-turn pattern. An exploratory scan of 9,112 genomes from *Bacteroidales* and one order of *Verrucomicrobiota* now reveals 358 with a 21–22-bp periodicity that stays in phase over about a kilobase. Because this pattern predicts a preferred base at each position, alleles can be scored for their fit (Fig. 1a). In polymorphism data pooled from 73 *Bacteroidales* species with periodic genomes, alleles that fit the pattern, or the one-turn component within it, were slightly more common than those that did not. This excess appeared at both silent and intergenic sites and nearly vanished when the prediction was shifted out of phase (Fig. 1b). Weak selection on the DNA itself, or gene conversion biased toward the preferred base, may produce the excess and so maintain the periodicity (Fig. 1a).
+
+### Block `fig`
 
 ![DNA helices carry a preferred base every turn in a typical bacterium and every two turns in some Bacteroidales, where mutation gives an allele that does not fit and a dashed arrow for weak selection or gene conversion leads back to the allele that fits, above bars showing that the slight excess of alleles that fit nearly vanishes out of phase and that new alleles that improve fit reach the higher frequency in 8 of 8 species.](figure.svg)
 
 Weak selection or gene conversion may maintain a 21–22-bp sequence periodicity in some *Bacteroidales*. (a) Preferred bases (dots) recur about every helical turn in typical bacteria but every two turns in 358 genomes, mostly *Bacteroidales*. Alleles fit when they match these bases, and dashed lines mark proposed steps. (b) In a different set of *Bacteroidales* genomes, pooled slopes relate an allele’s chance of being more common to its fit to the periodicity, including the dominant one-turn component. Unchanging mutation bias alone predicts 0, whereas selection or a decaying periodicity predicts 1. Slopes are 0.61 at silent sites and 0.60 at intergenic sites, compared with 0.03 and 0.04 in the out-of-phase control, which shifts the predicted positions (arrows) of preferred bases. (c) In all eight *Bacteroidales* species, among silent mutations that change fit most, those that improve it reach slightly higher mean frequencies than those that worsen it, arguing against decay alone in these species.
 
-### Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity that stays in phase over about a kilobase.
+### Block `ev-signal`: Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity that stays in phase over about a kilobase.
 
 Public genome assemblies were scanned for a pattern in base composition that repeats about every two helical turns. Such a pattern combines a one-turn component, as seen in other bacteria [2][7], with a two-turn component that makes each turn differ from the next. The scan found the pattern in 349 *Bacteroidales* genomes and nine from the *Verrucomicrobiota* order RFP12, together 4% of the genomes in these orders (Fig. 2a). The pattern’s phase drifted only slowly along the DNA, with coherence halving every 1.0–1.2 kb in one *Prevotella* genome. In the 238 genomes with the strongest signal, the pattern also resembled a palindrome, with a symmetry score of 0.92 (Fig. 2b). For comparison, simulated palindromes scored 0.927, and nonpalindromic simulations scored 0.68. Such symmetry could reflect a protein dimer that binds every two turns. A partial precedent is the protein DifH, which binds 22-bp repeats at a limited set of loci in *Phocaeicola vulgatus* (*Bacteroidales*) [8]. Other bacterial proteins have been proposed to polymerize on constant-size tandem repeats, tentatively including 20–23-nt units [9] (about two turns), or, in a disputed in vitro study, to sheathe DNA [10]. Likewise, a sequence-specific protein may line the chromosome at sites marked by the periodicity.
 
@@ -29,7 +43,7 @@ An exploratory scan of 9,112 genomes found 358 with a 21–22-bp periodicity in 
 - **Method** A custom program measured periodicity in base composition, odd harmonics and phase coherence by distance. The criteria for the 21–22-bp periodicity included a z score above 8 at long distances and above 4 for odd harmonics. Autocorrelation at 300–1,100 bp also had to exceed 0.25 of that at 60–250 bp. These cutoffs were chosen after the data were inspected. Another 275 genomes with long-range phase were excluded because they lacked firm odd harmonics or had a 10.50-bp period. Palindromic (dyad) symmetry was measured with a strand-independent test.
 - **Outputs** The odd-harmonic statistic of each genome, symmetry scores, phase coherence by distance, and the set of genomes that met the cutoffs.
 
-### Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit the periodicity or its one-turn component.
+### Block `ev-alleles`: Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit the periodicity or its one-turn component.
 
 In 17 species with periodic genomes, the two alleles at each SNP were scored for their fit to the periodicity of the flanking DNA. The better-fitting allele was the more common one at just over half of silent SNPs (median 52.3%; Fig. 3a). To test whether selection could explain this slight excess, an allele’s chance of being more common was regressed on its fit. Selection alone should give a slope of 1, as would a decaying periodicity, whereas a stationary (unchanging) mutational bias should give 0. At silent sites, the pooled slope was 0.61 (95% CI 0.56–0.66) but fell to 0.03 when the periodicity was shifted out of phase (the phase control; Fig. 3b). At least 16 of the 17 species had clearly positive slopes, which argues against a stationary bias alone. Pooled and two-turn slopes (0.61, 0.63) exceeded the 0.27–0.49 of a mutation-only simulation at a diversity (θ = 0.15) above any measured. At A/T and G/C SNPs, which are not subject to GC-biased gene conversion, the slope remained above those of the simulation and the phase control. Another 56 species also showed a slight excess at silent sites (median 50.7%; Fig. 3a), with a similar slope even when only the two-turn component was scored. The excess extended to their intergenic sites, with a pooled slope of 0.60 (0.04 in the phase control; Fig. 1b) and clearly positive slopes in 21 of the 56 species. Codon usage alone therefore does not explain the excess, which may reflect weak selection on the DNA itself or gene conversion biased toward the better-fitting allele.
 
@@ -44,7 +58,7 @@ Alleles that fit the flanking DNA’s periodicity (regularly spaced preferred ba
 - **Method** The 20 species needed a two-turn spectral peak of at least 1.15 times background or a one-turn peak of at least twice background, and 12 qualified on the one-turn peak alone. Genomes were aligned with minimap2, and genes were predicted with pyrodigal. A custom program scored fit from monomorphic flanking DNA, omitting the nearest 6 bp on each side. Major-allele status was related to fit by logistic regression at nonsingleton biallelic SNPs. Slopes were bootstrapped in 50-kb blocks and pooled by random effects. The 17 species were those of the 20 with a standard error below 0.3, whereas all 56 further species with an estimate were pooled (39 met this limit at silent sites and 16 at intergenic sites). This test and its threshold (a slope of at least 0.45 after adjustment for neighboring bases and gene composition) were specified in advance.
 - **Outputs** The folded slope and its standard error for each species, with two-turn, one-turn, and phase-control estimates, and pooled slopes by site class (silent or intergenic) and SNP type.
 
-### Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly higher frequencies when they improve the fit to the periodicity.
+### Block `ev-polarised`: Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly higher frequencies when they improve the fit to the periodicity.
 
 To test whether the excess of better-fitting alleles is merely the remnant of a decaying ancestral periodicity, outgroup genomes were used to identify the newly arisen (derived) allele at each silent SNP. Under selection, but not under decay alone, derived alleles that improve the fit should reach higher frequencies than those that worsen it, as reported for the periodicity of nucleosomal DNA in *Drosophila* [11]. Indeed, all eight species, six of them *Prevotella*, showed this difference in mean frequency at the SNPs with the largest effect on fit (Figs. 1c, 4a). The selection coefficient, estimated from allele frequencies on the assumption of a constant population size, also rose with fit to the periodicity (pooled slope 1.31, 95% CI 1.14–1.49; Fig. 4b). By contrast, rotating the phase of the periodicity (the phase control) in four of the species gave slopes of only −0.46 to 0.21 (Fig. 4b). In addition, changes that improve the fit were enriched among fixed differences between species relative to polymorphisms within them (pooled McDonald–Kreitman ratio 1.37, 95% CI 1.22–1.54). Together, these results argue against decay as the sole explanation in the eight species.
 
@@ -59,12 +73,14 @@ New silent alleles reach slightly higher frequencies when they improve fit (matc
 - **Method** Orthologs were identified as MMseqs2 reciprocal best hits (at least 50% identity and 70% coverage) and aligned by codon. A custom program modeled the frequency spectra of derived alleles while allowing for polarization error [12], which was estimated at monomorphic sites. Spectra were projected to ten genomes, divided into five bins of fit and bootstrapped 20 times. Mean frequencies were compared in the half of SNPs that change fit most. The McDonald-Kreitman ratio is the ratio of improving to worsening changes among fixed differences divided by that among polymorphisms. Fixed and polymorphic indels were compared for how often they span whole periods rather than half periods. The thresholds for the pooled slope (a lower confidence limit above 0.2) and for individual species (a frequency difference above 0.05 or a McDonald-Kreitman ratio above 1.5) were specified in advance. The separate frequency test required a lower confidence limit above 0.5. The limit on outgroup distance (Mash distance 0.13) was chosen post hoc and excluded two species with positive slopes (*P. salivae* and *P. oris*).
 - **Outputs** For each species, the polarized slope, mean frequencies of derived alleles that improve or worsen the fit, counts of fixed and polymorphic changes, and the McDonald-Kreitman ratio with its *P* value. For each species group, the slope comparing fixed with polymorphic indels.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If weak selection or gene conversion maintains a two-turn (21–22-bp) DNA periodicity in some Bacteroidales…*
 
 1. **Does the periodicity arise and fade as lineages gain and lose one DNA-packaging protein?** Gaining a single DNA-binding protein could change which bases are favored throughout a genome. In the archaeon *Thermococcus kodakarensis*, periodic motifs help position histones [13], whereas such periodicity is undetectable genome-wide [14] in two halophilic archaea whose histones bind sparsely. The two-turn pattern is patchy even within the genus *Prevotella* yet recurs in another phylum, as if following a transferable gene. An answer might show whether a chromosomal protein arrives first and its positioning code evolves afterward.
 2. **Does the periodicity act as a one-way filter on gene transfer between close relatives?** Weak selection, summed over thousands of bases, could influence which foreign genes a bacterium keeps. *Pseudomonas aeruginosa* seems to selectively retain acquired genes with codon usage like its own [15], and bacterial chromosomes appear to disfavor incoming genes with misoriented architectural motifs [16]. Selection would penalize DNA lacking the pattern only in periodic species, so these might donate marginally useful genes more readily than they accept them. Such asymmetry could show that base spacing steers gene flow, even among *Prevotella* species.
+
+### Block `refs`
 
 1. Larsabal & Danchin 2005, BMC Bioinformatics. “Genomes are covered with ubiquitous 11 bp periodic patterns, the "class A flexible patterns".” Ubiquitous about 11-bp periodic T-skeleton patterns covered up to half of prokaryotic genomes, generated the 11-bp bias, and were hypothesized to shape the nucleoid. [Link](https://doi.org/10.1186/1471-2105-6-206)
 2. Worning et al. 2000, Nucleic Acids Research. “Structural analysis of DNA sequence: evidence for lateral gene transfer in *Thermotoga maritima*.” Structural periodicity analysis of 24 complete genomes found a typical 11-bp period in Bacteria, 10 bp in Archaea, and 10.2 bp in *Saccharomyces cerevisiae*. [Link](https://pubmed.ncbi.nlm.nih.gov/10637321/)
@@ -83,11 +99,11 @@ New silent alleles reach slightly higher frequencies when they improve fit (matc
 15. Callens et al. 2021, Microbial Genomics. “Evolutionary responses to codon usage of horizontally transferred genes in Pseudomonas aeruginosa: gene retention, amelioration and compensatory evolution.” In *Pseudomonas aeruginosa*, codon usage of transferred genes converged toward that of the core genome, apparently mainly through selective retention of genes whose usage was already similar. [Link](https://doi.org/10.1099/mgen.0.000587)
 16. Hendrickson et al. 2018, PLoS Genetics. “Chromosome architecture constrains horizontal gene transfer in bacteria.” In bacterial genomes, eight-base architectural motifs in recently acquired genes were more strand-biased nearer the replication terminus, suggesting selection against acquiring genes with wrongly oriented motifs. [Link](https://doi.org/10.1371/journal.pgen.1007421)
 
-### GTDB release 232
+### Block `dat1`: GTDB release 232
 
 Species clusters, representatives, and genome-quality metadata used to choose conspecific *Bacteroidales* genomes and outgroups
 
-### Species reference genomes
+### Block `dat2`: Species reference genomes
 
 One reference assembly each for 17 of the 73 *Bacteroidales* species in the allele-frequency tests
 
@@ -109,7 +125,7 @@ One reference assembly each for 17 of the 73 *Bacteroidales* species in the alle
 - [GCF_000700805.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000700805.1/)
 - [GCA_945871865.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_945871865.1/)
 
-### Outgroup genomes
+### Block `dat3`: Outgroup genomes
 
 Two congeneric assemblies per polarized species, used to orient derived alleles
 
@@ -128,7 +144,7 @@ Two congeneric assemblies per polarized species, used to orient derived alleles
 - [GCA_963626585.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963626585.1/)
 - [GCA_963644855.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963644855.1/)
 
-### Control genomes
+### Block `dat4`: Control genomes
 
 References of Prevotella copri_B, P. copri_K, *Bacteroides fragilis*, and *B. caccae*, lacking the periodicity
 
@@ -137,6 +153,6 @@ References of Prevotella copri_B, P. copri_K, *Bacteroides fragilis*, and *B. ca
 - [GCF_018292185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018292185.1/)
 - [GCF_016889745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016889745.1/)
 
-### NCBI GenBank/RefSeq assemblies
+### Block `dat5`: NCBI GenBank/RefSeq assemblies
 
 Conspecific public genome assemblies, isolates and metagenome-assembled, 7–55 per species in the 17-species set

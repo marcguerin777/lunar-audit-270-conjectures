@@ -1,20 +1,33 @@
-# CC-005: Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand
+# Original Conjecture CC-005 — Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand
 
-- Official URL: https://conjectures.claude.com/genome-gazing/5
-- Catalog version: 7 (2026-12-17T16:18:41Z)
-- Official content_sha256: 3927e9871e16bcef793e8959eda203bb76210f63597a46f707993a4bc1d85da1
+- **Official URL**: https://conjectures.claude.com/c/5
+- **Catalog Version**: v7 | **Released**: 2026-12-17T16:18:41Z
+- **Content SHA-256**: `3927e9871e16bcef793e8959eda203bb76210f63597a46f707993a4bc1d85da1`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 41171 bytes | SHA-256 `358cb62b4170e3697fc92fb4d8f6c92537dc0e111c93b2305353cbbb177f3af9` | https://conjectures.claude.com/data/c/5/v7/files/358cb62b4170e3697fc92fb4d8f6c92537dc0e111c93b2305353cbbb177f3af9-41171/share.png
+- `figure.svg` | HTTP 200 | 49373 bytes | SHA-256 `8f2678d84f6b57e21ac52f7f756b7d998809b4a72a82f735919daa44779ca403` | https://conjectures.claude.com/data/c/5/v7/files/8f2678d84f6b57e21ac52f7f756b7d998809b4a72a82f735919daa44779ca403-49373/figure.svg
+- `figures/ev-nanopore-chart.svg` | HTTP 200 | 29716 bytes | SHA-256 `9289711d50d4d6028792711221407d8862d59bb9c5211ad94a3d0477935dff2a` | https://conjectures.claude.com/data/c/5/v7/files/9289711d50d4d6028792711221407d8862d59bb9c5211ad94a3d0477935dff2a-29716/figures/ev-nanopore-chart.svg
+- `figures/ev-pacbio-chart.svg` | HTTP 200 | 32981 bytes | SHA-256 `c6c8222faba316e90271e138ab04e483b27b24eefbd63f00fe7ed50385141154` | https://conjectures.claude.com/data/c/5/v7/files/c6c8222faba316e90271e138ab04e483b27b24eefbd63f00fe7ed50385141154-32981/figures/ev-pacbio-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The two DNA strands of a gene have different roles: the template strand is transcribed, whereas the sense strand is not. Yet most known chemical marks on DNA, such as CG methylation, lie on both strands. If the conjecture is correct, the proposed mark, a modified base other than ordinary methylcytosine, would instead lie mainly on the sense strand in the haptophyte alga *Emiliania huxleyi*. In one sample, sequencing errors attributed to the mark were about 24 times as frequent on the sense (coding) strand as on the template strand. A gene’s coding strand could thus differ from its template strand in chemistry as well as in function.
 
+### Block `sum`
+
 One known mark, hydroxymethylcytosine, slightly favors the sense strand in mammalian brain [1], and strand-biased marks have been suggested in *Trypanosoma* [2] and debated in *Plasmodium* [3][4]. Public PacBio reads of native (unamplified) DNA of *Emiliania huxleyi* (now *Gephyrocapsa huxleyi*) reveal a much stronger strand bias in long A-rich insertion errors (Fig. 1a). In one sample, exonic C-T dinucleotides had about 24 times as many such insertions on the sense (coding) strand as on the template strand (157 versus 6.6 per 100,000 positions; Fig. 1b). The insertions were interpreted as stalls of the sequencing polymerase, which is sensitive to modified bases [5]. Amplified cDNA, which would lack such bases, retained under 1% of the sense-strand excess. Bisulfite resistance, a sign of modified cytosine, also favored the sense strand at CTT and CTC, and stalls were frequent at resistant CTT but rare at ordinary methylated CG. *Emiliania* genes may thus be marked at sense-strand C-T sites by an unidentified modified base that stalls the sequencing polymerase (Fig. 1a).
+
+### Block `fig`
 
 ![Drawings of DNA contrast CG methylation on both strands with a proposed unidentified mark at sense-strand C-T sites of an Emiliania gene, which would stall the sequencing polymerase and leave an A-rich insertion in the read, above bar charts showing far more insertions on the sense than on the template strand and far more stalls at bisulfite-resistant CTT than at methylated CG.](figure.svg)
 
 Genes of the alga *Emiliania huxleyi* may carry an unidentified modified base at sense-strand C-T dinucleotides. (a) Whereas CG methylation (Me) marks both strands, the proposed base would lie mainly on the sense (upper) strand and stall the sequencing polymerase, producing A-rich insertions in PacBio reads. The polymerase otherwise passes (white ovals). Dashed outlines indicate proposed features. (b) In one sample of unamplified DNA, the sense strand had 157 A-rich insertions (at least 20 nucleotides) per 100,000 exonic C-T sites, compared with 6.6 on the control template strand; n, number of insertions. (c) Stalls, inferred from insertions, accompany bisulfite resistance, a sign of modified cytosine, at CTT but not at CG. Bisulfite-resistant CTT sites (putative mark; unconverted in 20–50% of reads) gave 293 stalls per 1,000 polymerase passes, whereas rarely resistant CTT sites (0–2%) gave 8. Methylated CG sites, which also resist bisulfite and serve as a control for ordinary methylcytosine, gave 2.
 
-### PacBio reads of native *Emiliania* DNA show excess A-rich insertions at sense-strand C-T sites in genes, and this excess nearly vanishes in cDNA copies.
+### Block `ev-pacbio`: PacBio reads of native *Emiliania* DNA show excess A-rich insertions at sense-strand C-T sites in genes, and this excess nearly vanishes in cDNA copies.
 
 Some PacBio reads contained A-rich insertions of 20 or more nucleotides, interpreted as stalls of the sequencing polymerase on the strand being copied. In one sample of native DNA, exonic C-T sites gave 303 such insertions on the sense strand but only 10 on the template (transcribed) strand (Fig. 2a). This bias persisted when the strands were compared at identical seven-nucleotide contexts (7-mers), which argues against an artifact of local sequence. The bias also remained when long insertions of any composition were counted (24-fold in genome alignments but 2.5-fold in transcript alignments, where introns mimic insertions), and it recurred in a second isolate. If a modified base causes the insertions, they should be missing from amplified copies, which preserve only the sequence. Native reads were therefore compared with reads of amplified cDNA from the same strain. Across 162 transcripts covered by both, native sense strands had 62 A-rich insertions, compared with 1.2 expected at the cDNA rate (Fig. 2b). In a separate comparison, with both libraries sequenced on the same instrument, cDNA retained only 0.7% of the sense-strand excess (95% interval −0.1% to 1.5%). These results point to a property of native DNA that the copies lack.
 
@@ -29,7 +42,7 @@ PacBio reads of native (unamplified) *Emiliania* DNA show a sense-strand excess 
 - **Method** Reads were aligned with minimap2, and those with antisense sequence were taken as copies of the sense strand. A custom program counted insertions of 20–200 nucleotides just before the G opposite the C, outside repeats and alignment ends. An independent count from separate alignments gave the exon rates and the 162-transcript comparison. Rates in cDNA were weighted by native 7-mer frequencies, and Poisson and bootstrap intervals were calculated. Preset thresholds were a threefold native bias, at most 15% retention in cDNA, and a template-strand rate of at most 1.5 times the cDNA rate. The A-rich filter (at least 50% A) was post hoc.
 - **Outputs** Insertions per 100,000 positions on each strand, sense-to-template ratios and the percentage of the excess retained in cDNA, with 95% intervals.
 
-### In bisulfite reads of *Emiliania*, cytosines in CTT and CTC resist conversion more often on the sense strand, and resistant CTT sites have more PacBio insertions.
+### Block `ev-bisulfite`: In bisulfite reads of *Emiliania*, cytosines in CTT and CTC resist conversion more often on the sense strand, and resistant CTT sites have more PacBio insertions.
 
 An earlier bisulfite study of *Emiliania* (under its current name, *Gephyrocapsa huxleyi*) found only 0.4–0.6% methylation at CHH sites (H is A, C, or T) and considered it negligible [7]. However, when resistant cytosines were counted on each strand separately, in three sequencing runs from two subclones, a bias emerged beyond the first 900 nucleotides of genes. At CTT, 7.8–15.6 of every 1,000 cytosines resisted conversion on the sense strand, compared with 2.5–4.1 on the template strand. CTC showed a similar bias, whereas other CHH contexts differed little between strands. The resistant cytosines tended to lie at the same sites in both subclones and, unexpectedly, were concentrated within inferred nucleosomes (about 35 nucleotides past the center) rather than in linkers, where CG methylation clusters in diverse eukaryotes [8]. Polymerase stalls, inferred from a separate count of PacBio insertions, were more frequent at sites with greater resistance. CTT sites that resisted conversion in 20–50% of reads gave 293 stalls per 1,000 polymerase passes, whereas those that resisted in 0–2% gave only 8 (Fig. 1c). Methylated CG sites, although also resistant, gave just 2 stalls per 1,000 passes (Fig. 1c). Stalls thus accompany resistance at CTT but not at CG, which argues against ordinary methylcytosine as their cause.
 
@@ -40,7 +53,7 @@ An earlier bisulfite study of *Emiliania* (under its current name, *Gephyrocapsa
 - **Method** Cytosines that resisted conversion were counted by strand and context (CTT, CTC, or other CHH) beyond the first 900 nucleotides of genes. Resistant sites were compared between subclones and mapped relative to nucleosome centers. Sites were then grouped by their resistant fraction, and PacBio stall rates were compared among groups, with methylated CG sites as a control.
 - **Outputs** Frequency of resistance by strand, context and distance from the nucleosome center, and the stall rate of each group of sites.
 
-### In nanopore reads, excess errors at bisulfite-resistant sites also favor the sense strand in one of three analyses, and more weakly in another.
+### Block `ev-nanopore`: In nanopore reads, excess errors at bisulfite-resistant sites also favor the sense strand in one of three analyses, and more weakly in another.
 
 Because a modified base can cause basecalling errors in nanopore sequencing, such errors were counted at bisulfite-resistant cytosines, the putative sites of the mark, in two *Emiliania* strains (an isolate and its mutant derivative). Nonresistant cytosines with the same seven-nucleotide context (7-mer) served as controls for local sequence. In one analysis, resistant sites on the sense strand had 138 errors per 1,000 cytosines read, compared with 52 at the controls (Fig. 3a). On the template strand, the gap was narrower (109 compared with 82 errors per 1,000). The excess at resistant sites was thus larger on the sense strand, by 59 errors per 1,000 (interval 25–88; Fig. 3b). In this analysis, nanopore errors favored the same strand as PacBio insertions and bisulfite resistance.
 
@@ -55,7 +68,7 @@ Excess nanopore errors at bisulfite-resistant (putatively modified) cytosines in
 - **Method** On each strand, the error rate at the C of matched nonresistant sites was subtracted from that of resistant sites. The difference in this excess between the two strands was then estimated with an interval.
 - **Outputs** Error rates by strand and class of site, and the strand difference with its interval.
 
-### PacBio and bisulfite reads reveal weaker or possibly different sense-strand signals in some dinoflagellates, whereas four haptophyte relatives of *Emiliania* do not show a clear signal.
+### Block `ev-relatives`: PacBio and bisulfite reads reveal weaker or possibly different sense-strand signals in some dinoflagellates, whereas four haptophyte relatives of *Emiliania* do not show a clear signal.
 
 Three haptophyte relatives of *Emiliania* did not show its sense-strand C-T signal in one analysis of single-pass reads. A fourth, *Gephyrocapsa oceanica*, showed little or none in an indirect test based on where Illumina fragments start, although this test was not always positive even in *Emiliania*. In some distant algae, however, polymerase stalls inferred from PacBio insertions did favor the sense strand. *Euglena* showed a 16-fold bias at CTT in genome alignments, and two other analyses agreed in direction. The dinoflagellate *Prorocentrum* showed a 1.9- to 11-fold bias and, like *Emiliania*, had the fewest stalls where a T preceded the C. By contrast, this context (TCT) gave the strongest PacBio or bisulfite signal in four other dinoflagellates. In one of them, *Durusdinium*, bisulfite resistance at TCT favored the sense strand in all 18 sequencing runs of symbionts living inside three coral genotypes and their larvae. Some coral-symbiont lines have a naturally disrupted gene for a glycosyltransferase that is a candidate for making the mark. Two such lines, including one of *Durusdinium*, lacked the bias, and a third line was inconclusive. Overall, some distant algae also show sense-strand signals, but those at TCT could reflect a different mark.
 
@@ -66,12 +79,14 @@ Three haptophyte relatives of *Emiliania* did not show its sense-strand C-T sign
 - **Method** The indirect test looked for a sense-strand deficit of Illumina fragment starts at the *Emiliania* motif, late in genes. In *Euglena* and *Prorocentrum*, insertions on each strand were counted in genome alignments and, with 7-mer-matched cDNA controls, in transcript alignments. The four dinoflagellates with the TCT motif were *Polarella* and the coral symbionts *Cladocopium*, *Breviolum*, and *Durusdinium*. Bisulfite resistance on each strand was compared between symbiont lines with intact and disrupted glycosyltransferase genes.
 - **Outputs** Strand ratios and preferred motifs by species, bisulfite resistance by strand and genotype, and the deficit of fragment starts.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an unidentified modified base marks sense-strand C-T sites in genes of the alga Emiliania…*
 
 1. **Does the mark act as a one-way barrier, blocking antisense transcription while sparing mRNA synthesis?** Cells must limit transcription in the wrong direction, and a mark on one strand could build that control into DNA itself. Only antisense RNA is transcribed from the sense strand, where the mark apparently stalls a sequencing polymerase. An obstacle there could selectively stop antisense transcription: in vitro, an ultraviolet lesion blocked RNA polymerase II only when on the strand being read [12]. An answer might reveal a directional counterpart of base J, the modified thymine that helps terminate transcription [13] in *Leishmania*.
 2. **Does transcription guide a marking enzyme to the sense strand, or erase marks from the template?** A mark shaped by transcription would give each gene a chemical record of its use. The enzyme might act while transcription leaves the sense strand unpaired, much as the cytidine deaminase AID mutates that exposed strand [14] in engineered *Escherichia coli*. Alternatively, both strands might be marked and the template then cleared by transcription-coupled repair, which removes certain transcription-blocking lesions [15] in human cells. Telling these alternatives apart could show whether the mark labels only active genes or accumulates wherever DNA goes unread.
+
+### Block `refs`
 
 1. Wen et al. 2014, Genome Biology. “Whole-genome analysis of 5-hydroxymethylcytosine and 5-methylcytosine at base resolution in the human brain.” In human and mouse brain, gene-body hmC was slightly but significantly enriched on the sense strand and mC on the antisense strand, scaling with transcription. [Link](https://doi.org/10.1186/gb-2014-15-3-r49)
 2. Krasilnikova 2025, thesis, University of Glasgow. “Genomic insights into Trypanosoma brucei and Leishmania major: compartmentalised DNA replication, modified base detection by Nanopore sequencing and nucleotide composition analysis.” Nanopore signs of modified bases were higher around than within *Trypanosoma brucei* genes, on the sense strand only, except at surface-antigen (VSG) genes. [Link](https://theses.gla.ac.uk/85047/3/2025KrasilnikovaPhD.pdf)
@@ -89,14 +104,14 @@ Three haptophyte relatives of *Emiliania* did not show its sense-strand C-T sign
 14. Ramiro et al. 2003, Nature Immunology. “Transcription enhances AID-mediated cytidine deamination by exposing single-stranded DNA on the nontemplate strand.” In *Escherichia coli*, transcription enhanced mutation by the antibody-diversifying deaminase AID on the nontemplate (sense) strand, which was exposed as single-stranded DNA, but not on the template strand. [Link](https://doi.org/10.1038/ni920)
 15. Sarmini et al. 2025, Journal of Biological Chemistry. “Transcription blocking properties and transcription-coupled repair of N2-alkylguanine adducts as a model for aldehyde-induced DNA damage.” In human cell models, three of four synthetic guanine adducts blocked transcription strand-specifically, and their removal required the transcription-coupled repair proteins CSA and CSB. [Link](https://doi.org/10.1016/j.jbc.2025.108459)
 
-### *Emiliania* native PacBio reads
+### Block `dat1`: *Emiliania* native PacBio reads
 
 Native single-pass PacBio subreads of *Emiliania huxleyi* genomic DNA
 
 - [SRR19374714](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19374714)
 - [SRR19374713](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19374713)
 
-### *Emiliania* cDNA reads
+### Block `dat2`: *Emiliania* cDNA reads
 
 Iso-Seq cDNA subreads of the same *Emiliania* strain and study
 
@@ -107,13 +122,13 @@ Iso-Seq cDNA subreads of the same *Emiliania* strain and study
 - [SRR17239045](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17239045)
 - [SRR17239054](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17239054)
 
-### *Emiliania* transcript reference
+### Block `dat3`: *Emiliania* transcript reference
 
 Full-length *Emiliania* cDNA reads used as sense-oriented transcript reference
 
 - [SRR13590470](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13590470)
 
-### Dinoflagellate PacBio reads
+### Block `dat4`: Dinoflagellate PacBio reads
 
 Native reads of *Prorocentrum cordatum*, *Polarella*, *Cladocopium*, and *Symbiodinium*, and cDNA reads of *Karlodinium* and *Polarella*
 
@@ -124,7 +139,7 @@ Native reads of *Prorocentrum cordatum*, *Polarella*, *Cladocopium*, and *Symbio
 - [ERR10032843](https://www.ebi.ac.uk/ena/browser/view/ERR10032843)
 - [SRR12273196](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12273196)
 
-### *Euglena* PacBio reads
+### Block `dat5`: *Euglena* PacBio reads
 
 Native *Euglena gracilis* genomic reads, a run labeled as amplified, Iso-Seq cDNA copies, and transcript reference
 
@@ -133,7 +148,7 @@ Native *Euglena gracilis* genomic reads, a run labeled as amplified, Iso-Seq cDN
 - [SRR30560968](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30560968)
 - [ERR2661860](https://www.ebi.ac.uk/ena/browser/view/ERR2661860)
 
-### Bisulfite sequencing reads
+### Block `dat6`: Bisulfite sequencing reads
 
 Bisulfite reads of two *Emiliania* subclones, of a second isolate, and of dinoflagellates in culture or in corals
 
@@ -147,14 +162,14 @@ Bisulfite reads of two *Emiliania* subclones, of a second isolate, and of dinofl
 - [SRP376827](https://www.ncbi.nlm.nih.gov/sra/?term=SRP376827)
 - [SRR6123443](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6123443)
 
-### Nanopore sequencing reads
+### Block `dat7`: Nanopore sequencing reads
 
 Nanopore reads of two further *Emiliania* strains
 
 - [ERR17172024](https://www.ebi.ac.uk/ena/browser/view/ERR17172024)
 - [ERR17172025](https://www.ebi.ac.uk/ena/browser/view/ERR17172025)
 
-### Logan RNA contigs
+### Block `dat8`: Logan RNA contigs
 
 Assembled RNA contigs used as transcript references
 

@@ -1,20 +1,35 @@
-# CC-126: Some tailed phages may modify specific DNA motifs using a radical SAM enzyme
+# Original Conjecture CC-126 — Some tailed phages may modify specific DNA motifs using a radical SAM enzyme
 
-- Official URL: https://conjectures.claude.com/genome-gazing/126
-- Catalog version: 2 (2026-12-17T16:20:11Z)
-- Official content_sha256: 9ff305b012f094fefcb12719abc37fa18995bcb03a5d2f2ba2b0bd4e61a1f235
+- **Official URL**: https://conjectures.claude.com/c/126
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:20:11Z
+- **Content SHA-256**: `9ff305b012f094fefcb12719abc37fa18995bcb03a5d2f2ba2b0bd4e61a1f235`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 46625 bytes | SHA-256 `084fe1ed4a5b6eb821f1650e327886f4e87f31811dd39da778390cd3ffacf13f` | https://conjectures.claude.com/data/c/126/v2/files/084fe1ed4a5b6eb821f1650e327886f4e87f31811dd39da778390cd3ffacf13f-46625/share.png
+- `figures/ev-b12-chart.svg` | HTTP 200 | 321592 bytes | SHA-256 `264b8234ee61f6b3facb30137924d97185bd17fa3bb179bf46adc4ac82a3758a` | https://conjectures.claude.com/data/c/126/v2/files/264b8234ee61f6b3facb30137924d97185bd17fa3bb179bf46adc4ac82a3758a-321592/figures/ev-b12-chart.svg
+- `figures/ev-swap-chart.svg` | HTTP 200 | 24374 bytes | SHA-256 `2bd026c6f6fbba23a687719c3a47f6a858f850f660f8530287bba657150679ce` | https://conjectures.claude.com/data/c/126/v2/files/2bd026c6f6fbba23a687719c3a47f6a858f850f660f8530287bba657150679ce-24374/figures/ev-swap-chart.svg
+- `figure.svg` | HTTP 200 | 51527 bytes | SHA-256 `7ef8c596692408c5c64769addba44d74f5dcae5c4c7bce782dfaa657d3bab91e` | https://conjectures.claude.com/data/c/126/v2/files/7ef8c596692408c5c64769addba44d74f5dcae5c4c7bce782dfaa657d3bab91e-51527/figure.svg
+- `figures/ev-broken-chart.svg` | HTTP 200 | 18420 bytes | SHA-256 `93351dc0f59f58f3e663e7d68da45c6f467a3494e3cfa156cb8202d90ec6eb46` | https://conjectures.claude.com/data/c/126/v2/files/93351dc0f59f58f3e663e7d68da45c6f467a3494e3cfa156cb8202d90ec6eb46-18420/figures/ev-broken-chart.svg
+- `figures/ev-starts-chart.svg` | HTTP 200 | 19519 bytes | SHA-256 `9782fb6b54507182206eabd70ac43637356921c532384b43edb19598f0698315` | https://conjectures.claude.com/data/c/126/v2/files/9782fb6b54507182206eabd70ac43637356921c532384b43edb19598f0698315-19519/figures/ev-starts-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Many phages protect their DNA from restriction enzymes by using conventional methylases, which methylate short motifs without radical chemistry. In some tailed phages, a predicted radical *S*-adenosylmethionine (SAM) enzyme is now linked to an apparent DNA modification whose motif differs between enzyme variants, and the enzyme has a predicted binding pocket for vitamin B12. If the conjecture is correct, these phages would use this enzyme to modify their DNA at a specific short motif. Two very different kinds of enzyme would thus perform the same task of modifying specific DNA sequences, although the mark itself is unidentified and could be a methyl group.
 
+### Block `sum`
+
 Many phages encode conventional DNA methylases [1][2][3], which can protect them from restriction [4]. Some radical SAM enzymes also have established [5] or proposed [6] roles in modifying phage DNA. The region between the phage ParB and terminase genes, where the enzyme described here is encoded, was predicted to include genes for DNA-modifying enzymes, among them a different radical SAM enzyme [7]. However, these previously reported radical SAM enzymes are not known to determine which DNA motif is modified. Metagenomic nanopore reads now link a predicted radical SAM enzyme to an apparent modification of phage DNA (Fig. 1a). This modification, or mark, is inferred from low base-call confidence at a specific motif. Across 12 phage species with a detected mark, 63 of 76 reads with the enzyme’s gene were marked, compared with 2 of 51 reads from related phages without the gene (Fig. 1b). Short reads indicated marks in further phages with the gene, including two without a recognized DNA methylase, whereas five phages with a disrupted radical SAM gene were unmarked. Moreover, the marked motif differed between variants of the enzyme (Fig. 1c). Structural models also predict a binding pocket for vitamin B12 in all 38 enzymes examined. This enzyme may thus modify phage DNA and determine which motif (such as CTT, GAA, or GTC) is marked.
+
+### Block `fig`
 
 ![Many phages methylate a DNA motif with a conventional methylase, whereas some wastewater and gut phages may mark a motif with a predicted radical SAM enzyme, and bars show that the mark is common with this enzyme's gene and rare without it, and that the marked motif (CTT, GAA or GTC) differs between gene variants.](figure.svg)
 
 Some wastewater and gut phages may modify their DNA using a predicted radical *S*-adenosylmethionine (SAM) enzyme. (a) Conventional methylases methylate DNA motifs without radicals, whereas this enzyme may use radicals to make a mark, an apparent modification inferred from low nanopore base-call confidence at a motif. The mark could be ordinary methylation. Solid lines indicate observed features, and dashed lines indicate proposed ones. (b) Across 12 phage species with a detected mark, 63 of 76 nanopore reads with the radical SAM gene were marked, compared with 2 of 51 control reads from related phages without the gene. (c) In one wastewater phage genus, reads with gene variant 1 were marked at CTT (14 of 15), those with variant 2 at GAA (7 of 7), and those with variant 3 at GTC (4 of 4). None of five control reads, which instead carry a methylase gene at the same locus, was marked at these motifs.
 
-### Nanopore reads of related phages link the radical SAM gene to a DNA mark whose motif tracks the gene variant.
+### Block `ev-swap`: Nanopore reads of related phages link the radical SAM gene to a DNA mark whose motif tracks the gene variant.
 
 The gene encodes an enzyme assigned to the radical SAM superfamily by its CxxxCxxC motif, which is present in all 38 distinct enzymes from phages with a detected motif, and sequence searches found its family in at least 407 phage species. Individual nanopore reads from nine metagenome runs were scored for the radical SAM gene and for a mark, an apparent modification that lowers base-call confidence at one motif. Across 12 phage species with a detected mark, 63 of 76 reads with the gene were marked at their species’ motif (the motif was GAA for 50 of the 76 reads, TTC for 15, CTT for 6, other motifs for 5, and GTC for none). By contrast, reads from related phages without the gene were rarely marked (2 of 51), which argues against a base-calling artifact (Fig. 1b). Under a stricter counting rule, 40 of 47 reads covering the whole gene were marked, compared with 0 of 19 reads that lacked it and covered both flanks of the locus (Fig. 2a). Moreover, within one phage genus from a single wastewater sample, the motif differed between gene variants. Nearly all reads with variant 1 were marked at CTT (14 of 15), whereas all four with variant 3 were marked at GTC (Fig. 2b). All seven reads with variant 2 were marked at GAA. So were three reads with the dissimilar variant 4, but these were found by examining GAA-marked reads, so they do not test the association. None of the three marks appeared on the five reads that instead had a methylase gene at the same locus (Fig. 2b). The association recurred in a separate dataset from pig manure, where 69 of 85 sequenced molecules with the radical SAM gene were marked at the motif predicted from that gene. A further 11 reads with distant variants had no predicted motif and were not counted; four of them were marked at GAA. Related reads without the gene were again rarely marked (16 of 531). In these samples, the gene is therefore associated with both the mark and its motif.
 
@@ -29,7 +44,7 @@ The radical SAM gene is associated with a DNA mark, an apparent modification low
 - **Method** Reads were chosen for their shared sequence, whether or not they were marked, and were aligned with minimap2. A read counted as marked if low-confidence calls were at least 15 percentage points more frequent at the motif than at positions more than six bases away, and as unclear at 8–15 points. These thresholds were set before reads were classed by gene. The wastewater reads used to compare variants (at least 2,500 bases, with at least eight motif sites) were instead scored without alignment, against the mean of the whole read outside simple repeats, with the 15-point threshold alone. In the pig-manure samples and the ten further runs, reads were also scored without alignment and counted as marked if the motif ranked among the top 3 of 64 trinucleotides and its excess passed the 99th percentile of random reads from the run. Marks were taken to indicate modified nucleotides, which nanopore sequencing can locate [8]. In the nine runs, motifs were derived from pooled reads of the same phage contigs that were scored; the contigs were assembled from the runs’ public reads with a custom program. Under the looser rule, a read contained the gene if at least 200 bases aligned within it at under 12% mismatch. The 70% expectation was set in advance, whereas the manure comparison was planned after some of the samples had been examined. The choice of GAA over GA in the sludge run was exploratory.
 - **Outputs** The status of each read (marked, unclear, or unmarked), tallied by motif, run, and gene at the locus.
 
-### Short reads show signs of the mark in further phages with the radical SAM gene, including two that lack a recognized DNA methylase.
+### Block `ev-starts`: Short reads show signs of the mark in further phages with the radical SAM gene, including two that lack a recognized DNA methylase.
 
 DNA marks were sought in a second way, by counting the short reads that start at each motif. In libraries made with Tn5 transposase, reads start at insertion sites, so a mark that hinders insertion would deplete read starts at its motif. Such depletion appeared, in Tn5 and other libraries, in 20 of 25 further phages with the radical SAM gene, at the motif predicted from each enzyme’s sequence (Fig. 3a). By contrast, none of 186 control contigs from these phages’ runs and six other runs showed this depletion, which argues against Tn5 insertion bias. The marks could, however, come from a conventional methylase encoded elsewhere in the phage genome. This explanation was tested in two phages whose complete genomes contain the radical SAM gene but do not encode a recognized DNA methylase. Both nevertheless showed depletion at GAA, whereas control contigs again did not. One phage, from sediment, had only 42 read starts at this motif, compared with 165 expected without a mark. The other, from chicken gut, had 174 starts at GAA, its predicted motif, compared with 480 expected (Fig. 3b). Even a search by predicted protein fold did not find a methylase in this phage, so its mark does not appear to require a recognized phage methylase.
 
@@ -44,7 +59,7 @@ Short reads suggest a DNA modification (mark) in phages with the radical SAM gen
 - **Method** Read starts were counted at each position relative to the motif with a custom program and were normalized to local coverage and to control contigs from the same run. Each motif was predicted in advance from the most similar enzyme with a known motif, and the relaxed threshold was chosen before counting. Genome closure was checked with read pairs. Methylases were sought in the 32.0-kb chicken-gut genome by sequence (267 Pfam models, all six frames) and by fold (Foldseek on ESMFold2 models of 34 of its 48 predicted proteins and of 11 antisense frames, with Dam as the positive control; the terminase, portal, protease, capsid, two proteins of over 750 residues, and eight of under 100 were not modeled). They were sought separately in the IMG/VR loci and in six other genomes whose enzymes, like that of the chicken-gut phage, belong to the main GAA-associated lineage.
 - **Outputs** Observed-to-expected ratios of read starts, by motif, for the phages and control contigs, and any methylase genes found in each genome.
 
-### Short reads also show that five phages with a naturally disrupted radical SAM gene lack the mark, unlike most phages scored with an intact gene.
+### Block `ev-broken`: Short reads also show that five phages with a naturally disrupted radical SAM gene lack the mark, unlike most phages scored with an intact gene.
 
 Of about ten phages found with a truncated or partly deleted radical SAM gene, five were scored for the depletion of read starts that indicates a mark. If the enzyme makes the mark, these five phages should lack depletion at GAA, the motif of their closest relatives with an intact gene. Indeed, all five had about as many read starts at GAA as expected without a mark (observed-to-expected ratios of 0.87–1.09; Fig. 4). By contrast, control phages with an intact gene had ratios of only 0.28–0.73 at their motifs. In a larger set of 30 phages with an intact gene, 21 or 22 were likewise marked (29 if exploratory measures are included). Among marked phages, moreover, the radical SAM gene predicted the motif better than the neighboring ParB and terminase genes did. For example, 32 of 35 phages shared their motif with the phage that had the most similar radical SAM enzyme, whereas only 15 shared it with the phage that had the most similar terminase. In the phages examined, the mark therefore appears to depend on the enzyme, and the motif tracks the enzyme variant.
 
@@ -59,7 +74,7 @@ Five phages with a naturally disrupted radical SAM gene, of about ten found, lac
 - **Method** For each phage contig, the expected number of read starts was derived from the other reads in the run. The primary measure, set in advance, counted reads that had the marked base at positions 2–4. A phage was called marked at a ratio of 0.70 or less and unmarked at 0.85 or more. The exploratory measures used read position 2 alone or strand ends at the motif. Of 39 marked phages, 35 could be used to compare the enzyme with terminase as a predictor of the motif, and separate counts compared the enzyme with ParB.
 - **Outputs** Observed-to-expected ratios of read starts, by phage and motif, and how often a phage shared its motif with the phage closest to it in enzyme, ParB, or terminase sequence.
 
-### Structural models suggest that the phage radical SAM enzymes have a B12-binding pocket.
+### Block `ev-fold`: Structural models suggest that the phage radical SAM enzymes have a B12-binding pocket.
 
 In ESMFold2 models, these enzymes have an extra N-terminal domain (Fig. 5a). This domain alone has a common fold, and database searches with it returned only weak matches. In searches of the PDB with whole predicted structures, the closest matches were B12-dependent radical SAM enzymes (MgmA, then OxsB), a class whose substrates include ribosomal RNA [9] and, in vitro, a free nucleotide [10]. Other radical SAM enzymes, such as Elp3, scored far lower. MiaB-type enzymes, which carry a similar domain that binds a second iron–sulfur cluster instead, were tested as the alternative, because sequence profiles and a tree did not separate the two types. Complexes with cofactors were therefore predicted for 38 distinct enzymes from phages with a detected motif. B12 occupied the same site in all 38 and in four known B12 binders, but in none of four nonbinders (Fig. 5b). By contrast, a second iron–sulfur cluster was never held by three cysteines in the phage enzymes, whereas it was in all six models of the nonbinders MiaB and RimO. In the known B12 binders, an acidic residue binds the nucleotide tail of B12, and 24 of the 38 phage enzymes have an acidic residue at that position. The phage enzymes thus have a predicted B12-binding pocket, which supports B12 over a second cluster.
 
@@ -74,12 +89,14 @@ Structure predictions place B12 in the same site in all 38 motif-linked phage ra
 - **Method** Whole models and their N-terminal domains were searched against the PDB with Foldseek. Sequences were checked for an acidic residue at position 111, as in known B12 binders, or at position 109. Complexes were predicted with ESMFold2 without an alignment, and an enzyme counted if B12 occupied the site in at least two of three seeds. A stricter rule passed 33 of 39 entries (one a duplicate). Heme and F430, tested in nine enzymes, did not settle in the site (low confidence). To test the model’s sensitivity, the residues corresponding to Ser61 and Glu111 were replaced by alanine in one phage enzyme and TokK. For 13 enzymes, DNA with or without the motif was added (median interface confidence, ipTM, 0.27 versus 0.30).
 - **Outputs** Predicted complexes, their confidence scores, and counts of enzymes with B12 in the site, a second cluster held by three cysteines, or an acidic residue at position 111 or 109.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some phages mark short DNA motifs using a radical SAM enzyme…*
 
 1. **Do the marks hide the short motifs (PAMs) that many CRISPR systems need in order to recognize phages?** Sequence-specific marks on phage DNA, usually seen as shields against restriction enzymes, could also thwart CRISPR immunity. At least two marked triplets match PAMs that type I systems use to select targets: CTT in *Escherichia coli* K12 [11] (AAG on the other strand) and GTC in *Synechocystis* [12]. Because methylating one PAM cytosine blocks *Acidothermus cellulolyticus* Cas9 [13], marking a single triplet might protect many targets at once. An answer could show whether related phages mark different motifs to match their hosts’ PAMs.
 2. **Does the enzyme methylate DNA’s backbone sugar, protecting phages without triggering defenses that recognize modified bases?** Modified bases shield phage DNA from some nucleases but attract others, a trade-off that marking the sugar might avoid. Deoxyribose is a plausible target: radical SAM enzymes can methylate unreactive carbons [14]. Sugars methylated at the 5′ carbon can help oligonucleotides resist a snake venom exonuclease [15] and might elude restriction enzymes that, like *Escherichia coli* Mrr, recognize methylated bases [16]. The answer could explain why these phages use a radical SAM enzyme when simpler methylases exist.
+
+### Block `refs`
 
 1. Tisza et al. 2023, Nature Communications. “Roving methyltransferases generate a mosaic epigenetic landscape and influence evolution in *Bacteroides fragilis* group.” Network analysis of 1255 *Bacteroides fragilis* group prophages revealed extensive methyltransferase gene flow, with apparent modular swaps of methyltransferases of different classes between disparate phage genomes. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333322/)
 2. Sun et al. 2023, Advanced Science. “Long‐Read Sequencing Reveals Extensive DNA Methylations in Human Gut Phagenome Contributed by Prevalently Phage‐Encoded Methyltransferases.” Long-read sequencing of 8848 gut phages found 97.6% methylated, with one-third encoding bacterial-like methyltransferases whose copy number tracked methylation density, implying substantial but partial phage-encoded contribution. [Link](https://doi.org/10.1002/advs.202302159)
@@ -98,13 +115,13 @@ Structure predictions place B12 in the same site in all 38 motif-linked phage ra
 15. Kel′in et al. 2016, The Journal of Organic Chemistry. “Structural Basis of Duplex Thermodynamic Stability and Enhanced Nuclease Resistance of 5′-C-Methyl Pyrimidine-Modified Oligonucleotides.” Placing 5′-*C*-methyl nucleotides at the 3′ end of synthetic oligonucleotides increased their stability against snake venom phosphodiesterase. [Link](https://doi.org/10.1021/acs.joc.5b02375)
 16. Loenen and Raleigh 2013, Nucleic Acids Research. “The other face of restriction: modification-dependent enzymes.” A review described restriction enzymes that target modified DNA, including *Escherichia coli* Mrr, which recognized both methylcytosine and methyladenine. [Link](https://doi.org/10.1093/nar/gkt747)
 
-### Wastewater nanopore reads
+### Block `dat1`: Wastewater nanopore reads
 
 Nanopore reads of one livestock wastewater sample with phages swapping genes at one locus
 
 - [SRR37829895](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37829895)
 
-### Further nanopore reads
+### Block `dat2`: Further nanopore reads
 
 Further nanopore reads of gene carriers from pig manure and six other metagenomes
 
@@ -116,7 +133,7 @@ Further nanopore reads of gene carriers from pig manure and six other metagenome
 - [DRR596271](https://www.ncbi.nlm.nih.gov/sra/?term=DRR596271)
 - [SRR40218710](https://www.ncbi.nlm.nih.gov/sra/?term=SRR40218710)
 
-### Nanopore metagenome runs
+### Block `dat3`: Nanopore metagenome runs
 
 Native nanopore reads of phages with and without the gene from wastewater, digesters, sludge, pig farms, and bovine gut
 
@@ -129,14 +146,14 @@ Native nanopore reads of phages with and without the gene from wastewater, diges
 - [SRR41178442](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41178442)
 - [SRR38976579](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38976579)
 
-### Closed phage genomes
+### Block `dat4`: Closed phage genomes
 
 Illumina runs containing a complete chicken-gut phage and a complete mine-water phage
 
 - [SRR30977708](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30977708)
 - [SRR35866690](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35866690)
 
-### Illumina carrier runs
+### Block `dat5`: Illumina carrier runs
 
 Short-read runs of further gene carriers, including carriers without read-start depletion
 
@@ -152,7 +169,7 @@ Short-read runs of further gene carriers, including carriers without read-start 
 - [SRR23370819](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23370819)
 - [SRR29871630](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29871630)
 
-### Disrupted-gene runs
+### Block `dat6`: Disrupted-gene runs
 
 Short-read runs of phages with disrupted genes, an intact allele, and related phages with other genes at the locus
 
@@ -164,7 +181,7 @@ Short-read runs of phages with disrupted genes, an intact allele, and related ph
 - [SRR41605818](https://www.ncbi.nlm.nih.gov/sra/?term=SRR41605818)
 - [PRJNA1496759](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1496759)
 
-### Protein structures
+### Block `dat7`: Protein structures
 
 Crystal structures of cobalamin-binding radical SAM enzymes and related nonbinders
 
@@ -176,16 +193,16 @@ Crystal structures of cobalamin-binding radical SAM enzymes and related nonbinde
 - [6FD2](https://www.rcsb.org/structure/6FD2)
 - [9CCB](https://www.rcsb.org/structure/9CCB)
 
-### Structures shown
+### Block `dat8`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [7KDY](https://www.rcsb.org/structure/7KDY)
 
-### Phage genome catalog
+### Block `dat9`: Phage genome catalog
 
 IMG/VR phage sequences used to count methylases at ParB–terminase loci (vOTU_01378833)
 
-### Acknowledgment
+### Block `dat10`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

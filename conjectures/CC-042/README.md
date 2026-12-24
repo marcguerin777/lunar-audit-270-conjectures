@@ -1,19 +1,25 @@
 # CC-042 — Some large phages may read the quadruplet CGGN as a single codon for leucine or glutamate
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Overall Status**: PRIOR_ART_FOUND | **Experimental Maturity**: E0
-- **LUNAR TRACE_ID**: LUNAR-25.1-C270-042-839966474286597992
-- **QC Status**: QC-1..QC-4 PASS
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-042-839966474286597992`
+- **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
+- **Prior Art Check**: PRIOR_DESCRIBED (patent_disclosure; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
-## Atomic Claim Verdicts (7 claims)
+## Three-Object Separation
 
-| Claim ID | Family | Specific Assertion | Verdict | Evidence |
-|:---|:---|:---|:---|:---|
-| CC-042-C1 | A: Identity & Existence | Public source datasets cited for CC-042 (Some large phages may read the quadruplet CGGN as a single codon for leucine or | **CONFIRMED_BY_PUBLIC_DATA** | All cited public identifiers (39 SRA/ENA runs; 1 PRIDE PXD (PXD019912)) resolve with verified content metadata (organism, length/resolution/title) in official p |
-| CC-042-C2 | B: Molecular Coherence | In protein alignments, CGG plus an extra nucleotide (CGGN) corresponds to leucine in a river phage and to glutamate in a | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-042; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-042-C3 | C: Biological Context | Raw DNA reads carry the extra nucleotide, which persists in RNA reads from the glutamate lineage. | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-042; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-042-C4 | B: Molecular Coherence | In genome sequences, CGGN sites are spread across dozens of gene families, and their flanks are not detectably enriched  | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-042; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-042-C5 | B: Molecular Coherence | The phage genomes also encode predicted tRNAs that could read CGGN, including, in the river phage, a leucine-type tRNA w | **INSUFFICIENT_EVIDENCE** | Specific claim extracted verbatim from CC-042; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not e |
-| CC-042-C6 | E: Novelty & Prior Art | Prior-art status before 2026-12-17 for the phenomenon claimed in CC-042: Some large phages may read the quadruplet CGGN  | **PRIOR_ART_FOUND** | Prior description identified before 2026-12-17: patent_disclosure (best DOI: 10.1111/1462-2920.70496, title: Humic Fractions Are Linked to Distinct Arsenic-Mobi |
-| CC-042-C7 | C: Biological & Experimental | Wet-lab experimental demonstration of the proposed biological mechanism in CC-042: Some large phages may read the quadru | **INSUFFICIENT_EVIDENCE** | No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-042; computational compatibility never substitutes for experiment. |
+1. **Original Conjecture**: Preserved verbatim in [source/original_conjecture.md](source/original_conjecture.md).
+2. **Claude's Interpretation**: Evidence blocks (`ev-*`) and self-reported **Limitations.** extracted without alteration.
+3. **LUNAR OS Independent Audit**: Bare-metal deterministic recalculation of proportions, contrasts, IUPAC masses, SVG geometry/labels, and claim-specific PDB 3D coordinates.
+
+## Atomic Claim Verdicts (4 claims)
+
+| Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
+|:---|:---|:---|:---|:---|:---|
+| `CC-042-C1` | `ev-homologs` | In protein alignments, CGG plus an extra nucleotide (CGGN) corresponds to leucine in a river phage a | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 566/1114 = 50.80% | SVG label check (figures/ev-homologs-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-042-0163-1469598103891324261` |
+| `CC-042-C2` | `ev-reads` | Raw DNA reads carry the extra nucleotide, which persists in RNA reads from the glutamate lineage. | **PARTIALLY_SUPPORTED** | Kernel proportion: 1427/1536 = 92.90% | SVG label check (figure.svg): 4 numerical values matched in published SVG | Written limitations in source block: SMALL_S | `LUNAR-25.1-CLM-042-0164-1469598103890833100` |
+| `CC-042-C3` | `ev-context` | In genome sequences, CGGN sites are spread across dozens of gene families, and their flanks are not  | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 8%, 7%, 10% | `LUNAR-25.1-CLM-042-0165-1469598103891155933` |
+| `CC-042-C4` | `ev-trna` | The phage genomes also encode predicted tRNAs that could read CGGN, including, in the river phage, a | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-042-0166-1469598103891160865` |

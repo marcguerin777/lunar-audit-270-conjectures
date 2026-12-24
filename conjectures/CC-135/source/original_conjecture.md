@@ -1,20 +1,35 @@
-# CC-135: Some insect Helitron transposases may recognize their transposon’s 5′ end through a modular code
+# Original Conjecture CC-135 — Some insect Helitron transposases may recognize their transposon’s 5′ end through a modular code
 
-- Official URL: https://conjectures.claude.com/genome-gazing/135
-- Catalog version: 2 (2026-12-17T16:20:17Z)
-- Official content_sha256: 9bfca3e5d8f76bd7e9775f4d219f36831129a93ce93dbd75be4f350d96c69c95
+- **Official URL**: https://conjectures.claude.com/c/135
+- **Catalog Version**: v2 | **Released**: 2026-12-17T16:20:17Z
+- **Content SHA-256**: `9bfca3e5d8f76bd7e9775f4d219f36831129a93ce93dbd75be4f350d96c69c95`
 
-## Verbatim Catalog Text
+## Official Published Figures (6 files, SHA-256 verified)
+
+- `figures/ev-reads-chart.svg` | HTTP 200 | 54835 bytes | SHA-256 `1ce97840a7d9ecca40692bb7d801147fc47779c7ca892aeb346bdab19b236a56` | https://conjectures.claude.com/data/c/135/v2/files/1ce97840a7d9ecca40692bb7d801147fc47779c7ca892aeb346bdab19b236a56-54835/figures/ev-reads-chart.svg
+- `figure.svg` | HTTP 200 | 39504 bytes | SHA-256 `4e0ae11501a2f2983bd736b833a0d017146f4f42ec45c0dfdc455be36e07334b` | https://conjectures.claude.com/data/c/135/v2/files/4e0ae11501a2f2983bd736b833a0d017146f4f42ec45c0dfdc455be36e07334b-39504/figure.svg
+- `figures/ev-copies-chart.svg` | HTTP 200 | 21768 bytes | SHA-256 `52d10805416f31410db32d34b935d573fd67b00249fd1e01fbf376e9f8d02812` | https://conjectures.claude.com/data/c/135/v2/files/52d10805416f31410db32d34b935d573fd67b00249fd1e01fbf376e9f8d02812-21768/figures/ev-copies-chart.svg
+- `share.png` | HTTP 200 | 34327 bytes | SHA-256 `cdf999fd2849ce648260b39d3f51524d1487a402243fbb9bcd377af959f85a06` | https://conjectures.claude.com/data/c/135/v2/files/cdf999fd2849ce648260b39d3f51524d1487a402243fbb9bcd377af959f85a06-34327/share.png
+- `figures/ev-kin-chart.svg` | HTTP 200 | 21006 bytes | SHA-256 `d2d4e51ca8fdcf50fdd7565d6f1e7fa7cfde83768ba394112e8172cf00749eb2` | https://conjectures.claude.com/data/c/135/v2/files/d2d4e51ca8fdcf50fdd7565d6f1e7fa7cfde83768ba394112e8172cf00749eb2-21006/figures/ev-kin-chart.svg
+- `figures/ev-blind-chart.svg` | HTTP 200 | 23035 bytes | SHA-256 `e9f2c0d4f04fe27743f03a962b29f732e36b935e3326cdb7e32ae6edd1392534` | https://conjectures.claude.com/data/c/135/v2/files/e9f2c0d4f04fe27743f03a962b29f732e36b935e3326cdb7e32ae6edd1392534-23035/figures/ev-blind-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Few proteins besides zinc fingers and TAL effectors are known to read DNA by a modular code. If the conjecture is correct, some insect Helitron transposases would use such a code, with successive protein units reading successive DNA repeats at one end of their transposon. Because both the units and the repeats vary among Helitron copies, the code could influence which copies move. An enzyme and its DNA target would then evolve together by a simple rule. In effect, these transposons would carry both a DNA signature and the means to read it.
 
+### Block `sum`
+
 A reconstructed bat Helitron needs its 5′ end to transpose [1], and insect Helitrons can carry four-base tandem repeats near this end [2][3]. Genome assemblies now show that an array of 15-residue units in the transposase often predicts the sequence of such repeats. Units with histidine at one position predict G as the third base of the corresponding repeat (CTGA), whereas units with asparagine predict C (CTCA; Fig. 1a). This rule was tested on 156 Helitron families not used to derive it, all with both unit types and similar numbers of units and repeats. Every prediction was correct in 90 of these families, compared with 21 when the units were shuffled. Moreover, when related Helitrons from separate species had different arrays, their repeats usually differed as the rule predicts (Fig. 1b, c). Some insect Helitron transposases may thus recognize their transposon’s 5′ end through this array, using about one unit per repeat to distinguish G from C.
+
+### Block `fig`
 
 ![Beside a bat Helitron whose transposase binds its 5′ end, an insect Helitron transposase lines up His and Asn units with the G and C of its own CTGA and CTCA repeats through dashed, proposed contacts, and bars show that every prediction is correct in 90 of 156 families against 21 when shuffled and that repeats change with the units in 88 of 107 related pairs and against them in 2.](figure.svg)
 
 Some insect Helitron transposases may recognize their transposon’s 5′ end through 15-residue units. (a) In a bat transposase structure, other regions contact the bases of the transposon’s 5′ end, which is needed for transposition (the transposase’s units are not resolved). In insects, histidine (His) units predict G, and asparagine (Asn) units predict C, at the third base of successive four-base DNA repeats. One butterfly’s pattern illustrates this rule, with units ordered last to first beneath their consensus sequence. The gene encodes the transposase (arrow). Dashed lines mark proposed binding. (b) The rule was tested on 156 Helitron families not used to derive it, all with both unit types and similar numbers of units and repeats. Every prediction was correct in 90 families, compared with 21 when the same units were shuffled as a control. (c) Among 107 cross-species pairs of related Helitrons with different unit arrays, repeats changed mostly as predicted in 88 and mostly in the opposite direction in 2.
 
-### Held-out genome assemblies show that the order of units in the transposase predicts the 5′ DNA repeats in more than half of testable Helitron families.
+### Block `ev-blind`: Held-out genome assemblies show that the order of units in the transposase predicts the 5′ DNA repeats in more than half of testable Helitron families.
 
 The transposase of some arthropod Helitrons contains an array of 15-residue units N-terminal to its nuclease domain. These units come in two main types, with His or Asn as the fourth residue, and the four-base repeats at the transposon’s 5′ end likewise come in two main types, with G or C as the third base. A rule derived from a training set of assemblies links units to repeats: with the last unit aligned to the first repeat, His predicts G and Asn predicts C (Fig. 2a). Of 548 Helitron families held out from this training set, 156 were testable because they had both unit types and were length-matched, with similar numbers of units and repeats. In 90 of these families, the array matched its own 5′ end, meaning that every prediction was correct. By contrast, only 21 families matched when the units were shuffled, and 17 when they were reversed (Fig. 2b). This result was replicated in assemblies released in 2026, in which 52 of 79 further testable families matched (10 after shuffling). The rule’s spacing, about one unit per four bases, resembles that of STPR [4], a DNA-binding domain annotated in Helitron-like elements [5]. However, silkworm STPR units mainly read DNA shape [4], whereas each His or Asn unit predicts one base, as in the TAL effector code [6][7].
 
@@ -29,7 +44,7 @@ Transposase unit order predicts 5′ DNA repeats in over half of testable Helitr
 - **Method** A custom program searched six-frame translations for units (consensus PEV[H/N]RAAVKKYQQKH) and identified the repeats from the DNA alone. Elements were grouped into families by the domain that follows the array (50% of amino acid 4-mers shared), and each family was counted once. Of the 359 held-out families with 5′ repeats, 237 were length-matched, meaning that the number of repeats equaled the number of units or exceeded it by one. Units were aligned to repeats without sliding, starting from a loosely identified first repeat (NNSA), and an Asn with Thr three residues later was taken to predict G. In a separate count, 34 of 51 families were predicted with this alignment, but 14 of 33 when the count began at the first CTSA repeat, against about 5 and about 4 by chance. The rule, programs, and cutoffs were specified in advance, and the rule was applied unchanged to the 2026 set. Structures were modeled with ESMFold2, without alignments, and the controls included reversed and G/C-exchanged ends.
 - **Outputs** For each family, the variable residue of each unit, the third base of each repeat, and the share of bases predicted.
 
-### Arthropod genome assemblies show that the units predict length-matched 5′ ends better than the nearest relative’s end does, and suggest that units and repeats change together between species.
+### Block `ev-kin`: Arthropod genome assemblies show that the units predict length-matched 5′ ends better than the nearest relative’s end does, and suggest that units and repeats change together between species.
 
 To test whether matches between units and repeats merely reflect shared descent, each Helitron’s repeats were predicted both from its own array of units and from a relative’s 5′ end. The array predicted every scored repeat in 70 of 109 held-out, length-matched families, some related to one another. By contrast, the nearest relative’s end succeeded in at most 19 families, and even the best end from three related families, selected for its fit to the observed repeats, succeeded in at most 53 (Fig. 3a). The array kept both advantages in length-matched families from assemblies released in 2026. The matches thus exceed what descent alone predicts, provided that ends are length-matched and families are narrowly defined. Moreover, predictive power was concentrated in one residue: the His/Asn position predicted 88% of the repeats’ third bases, whereas other positions reached at most 55%. A further test, which asked whether the repeats change when the array does, used 107 cross-species pairs of Helitrons that were neighbors on a transposase tree but had different arrays. The repeats had changed as the rule predicts (G with His, C with Asn) in 88 pairs and against the rule in only 2 (Fig. 3b). This result suggests that units and repeats change together, much as plant VANC proteins [8] and geminivirus Rep proteins [9] are proposed to coevolve with their DNA targets.
 
@@ -44,7 +59,7 @@ Helitron transposase units (15-residue segments) predict 5′ DNA repeats and ma
 - **Method** In a separate analysis of the training and test assemblies, custom programs ranked relatives by the domain following the array and counted each family once. Other unit positions and each coding nucleotide were also tested as predictors of the third base. On an average-linkage tree of amino acid 3-mers, pairs with different arrays of equal length, and without shared branches, were chosen blind to the repeats. A pair was counted as following the rule if more of its changes followed the rule than opposed it. The main tests and cutoffs were specified in advance, whereas the analyses of pairs, shuffled repeats, other-species relatives and other amino acids were exploratory.
 - **Outputs** The number of families predicted in full by the array and by each relative’s end. The number of pairs whose repeats changed with or against the rule.
 
-### Within genome assemblies, units and repeats match in about half of intact Helitron copies, and matches are enriched among copies that have multiplied.
+### Block `ev-copies`: Within genome assemblies, units and repeats match in about half of intact Helitron copies, and matches are enriched among copies that have multiplied.
 
 Of 1,075 Helitron copies with an intact transposase gene, 55% encoded an array of units that matched their own 5′ end by predicting every scored repeat, compared with 9% when ends were swapped between families (Fig. 4a). To test whether matching is associated with multiplication, young intact copies in each genome were grouped by their combination of array and end. Matches made up 60% of the combinations that had multiplied to two or more loci but only 35% of those found at a single locus (Fig. 4b). However, matched combinations had no detectable advantage over those whose end instead matched the array of a related copy in the same genome. Related copies might therefore use one another’s transposases, although this is untested. The 5′ end also appears to matter in nonautonomous copies, which lack a transposase of their own. Among 507,000 such copies, mutations that break a repeat had spread to other loci less often than mutations downstream of the repeats (odds ratio 0.30). This deficit was small or absent among copies duplicated by the host rather than by transposition (odds ratios 0.84–1.05). Together, these results suggest that matches become enriched as copies multiply, and that intact repeats, or the 5′ end in general, are needed for transposition.
 
@@ -59,7 +74,7 @@ Transposase units match 5′ repeats in about half of intact Helitron copies, an
 - **Method** A transposase gene was counted as intact if it had at least 300 uninterrupted codons. The 1,075 copies were not filtered by length, although a match required similar numbers of units and repeats, and swapped ends had equal length and G count. Copies of one family were compared within each genome, and loci were distinguished by their flanking DNA. The most closely related copies were identified from transposase DNA, and their matches were scored where their arrays differed. The advantage of a match was assessed with Mantel–Haenszel estimates that excluded each family’s commonest combination. A mutation was taken to have spread if related copies at different loci shared it. The anticipated match rates and the criterion against unit-by-unit recognition were specified in advance.
 - **Outputs** The share of intact copies that matched their own end and, for each family, the share of matched combinations by number of loci.
 
-### Long reads directly show matching units and repeats in one moth, and link signs of recent Helitron activity to one of several predicted repeat patterns in one butterfly.
+### Block `ev-reads`: Long reads directly show matching units and repeats in one moth, and link signs of recent Helitron activity to one of several predicted repeat patterns in one butterfly.
 
 A single PacBio HiFi read can span both a Helitron’s 5′ end and the DNA encoding its array of units, so matches can be tested without assembly. In one pine moth (*Bupalus piniaria*), 14 of 17 distinct array–end combinations matched, compared with 2 of 262 when ends were swapped between copies (Fig. 5a). The matched ends were diverse, with 13 patterns of G and C at the third bases of their repeats. Long reads also capture new insertions and deletions of Helitron DNA, which appear in only one read and were taken as signs of recent activity. In one Helitron family of one butterfly (*Erebia disa*), these events mostly involved copies with the pattern GGCGG, which three of the animal’s transposase genes predict. Within this family, the pattern occurred in only 13% of reads covering a 5′ end (18,975 of 145,836) but in all 12 single-read insertions accepted in the main analysis (Fig. 5b). Likewise, new deletions occurred in 102 of 5,346 reads with this pattern but in only 24 of 33,472 other reads. In GGCGG copies, deletion endpoints clustered at the presumed cut site, the CTAG at the transposon’s 3′ end. Of the 33 endpoints within 150 nucleotides of this site, 24 lay within 7 nucleotides of it. Chance would place only 5% of them so close, and this clustering suggests that the transposase cut these copies.
 
@@ -74,12 +89,14 @@ Long reads show Helitron transposase units matching 5′ repeats and link signs 
 - **Method** Reads were selected with markers from known elements, and each distinct array–end combination required two reads. A custom program accepted a single-read insertion if its flanks adjoined in an assembly and its insert matched a donor copy (at most 2 substitutions per kb). Confirmation was sought in Hi-C reads and in an independent analysis of the same HiFi run. Deletion rates were compared among internally similar *E. disa* copies and again in a blind reanalysis, with looser definitions of similarity chosen post hoc. A pattern was counted as deletion-prone if it had at least five deletions at five times the rate of other patterns. Across species, rates were compared within each of 207 family samples (Mantel–Haenszel estimates). The HiFi analyses were exploratory, although the predicted patterns for these samples were specified in advance.
 - **Outputs** The predicted and observed bases of each array–end combination. The pattern, length, site, flanks, and donor of each insertion. The numbers of reads and new deletions for each pattern, and the ratio of deletion rates at predicted and other patterns.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If some insect Helitron transposases recognize their transposon’s 5′ end through a modular code…*
 
 1. **Do Helitrons switch DNA specificity to escape the nonautonomous copies that borrow their transposase?** Transposons have their own parasites, which may explain why a working enzyme and its target keep changing. Nonautonomous copies drove a *mariner* transposon family extinct [10] in laboratory *Drosophila*, but divergence may offer protection, since even closely related *mariner* elements mobilized one another poorly [11] in vitro. A modular code could ease such divergence, letting a Helitron change one amino acid and one base at a time. Faster change in heavily exploited families could show that this conflict splits transposons into independent lineages.
 2. **Does the transposase’s code also steer new Helitron copies toward matching repeats in host DNA?** Where a transposon lands determines which genes it affects, and a code could make that predictable. Adeno-associated virus offers a precedent: its Rep protein binds similar four-base repeats in viral and human DNA [12] and favors integration near its binding sites [13]. Helitron transposases that read four-base repeats might likewise dock at matching microsatellites or older copies and insert nearby. An answer could show whether a few amino acids set both which copies move and where they accumulate.
+
+### Block `refs`
 
 1. Grabundzija et al. 2016, Nature Communications. “A *Helitron* transposon reconstructed from bats reveals a novel mechanism of genome shuffling in eukaryotes.” A reconstructed bat Helitron, *Helraiser*, transposed in human cells, required its left end and N-terminal DNA-binding domain, formed circular intermediates, and mobilized nonautonomous *HelibatN1* and *HelibatN3*. [Link](https://doi.org/10.1038/ncomms10716)
 2. Yang & Barbash 2008, Genome Biology. “Abundant and species-specific DINE-1 transposable elements in 12 *Drosophila* genomes.” Surveying *DINE-1* across 12 *Drosophila* genomes, the study described a conserved 5′ block A containing a variable-length GTCY-rich (CCGT)n(CTGT)n microsatellite beside subterminal inverted repeats. [Link](https://doi.org/10.1186/gb-2008-9-2-r39)
@@ -95,7 +112,7 @@ Long reads show Helitron transposase units matching 5′ repeats and link signs 
 12. Weitzman et al. 1994, Proceedings of the National Academy of Sciences. “Adeno-associated virus (AAV) Rep proteins mediate complex formation between AAV DNA and its integration site in human DNA.” Adeno-associated virus Rep proteins bound a GCTC repeat at the human integration locus and very similar sequences in the viral ends, holding both DNAs in one complex. [Link](https://doi.org/10.1073/pnas.91.13.5808)
 13. Hüser et al. 2010, PLoS Pathogens. “Integration Preferences of Wildtype AAV-2 for Consensus Rep-Binding Sites at Numerous Loci in the Human Genome.” Adeno-associated virus type 2 insertions were enriched near consensus Rep-binding sites at numerous human loci, whereas vectors lacking Rep integrated randomly. [Link](https://doi.org/10.1371/journal.ppat.1000985)
 
-### NCBI genome assemblies
+### Block `dat1`: NCBI genome assemblies
 
 GenBank and RefSeq eukaryote assemblies; 3,899 to fix the rule, 2,773 for the test
 
@@ -110,7 +127,7 @@ GenBank and RefSeq eukaryote assemblies; 3,899 to fix the rule, 2,773 for the te
 - [GCA_947579855.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947579855.1/)
 - [GCA_037576405.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037576405.1/)
 
-### HiFi reads, 13 species
+### Block `dat2`: HiFi reads, 13 species
 
 One PacBio HiFi run each for 12 insects and one snail, incl. *Bupalus piniaria*
 
@@ -128,7 +145,7 @@ One PacBio HiFi run each for 12 insects and one snail, incl. *Bupalus piniaria*
 - [ERR13800515](https://www.ebi.ac.uk/ena/browser/view/ERR13800515)
 - [SRR31450961](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31450961)
 
-### Erebia disa data
+### Block `dat3`: Erebia disa data
 
 PacBio HiFi, Hi-C, and RNA runs of one male *Erebia disa*, with two haplotype assemblies
 
@@ -138,7 +155,7 @@ PacBio HiFi, Hi-C, and RNA runs of one male *Erebia disa*, with two haplotype as
 - [GCA_964271725.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964271725.1/)
 - [GCA_964271665.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964271665.1/)
 
-### Further species with HiFi runs
+### Block `dat4`: Further species with HiFi runs
 
 HiFi runs of *Erebia bubastis*, *Horisme tersata*, *Sideridis reticulatus*, *Coleophora mayrella*, and *Helicoverpa assulta*, with assemblies of the first three
 

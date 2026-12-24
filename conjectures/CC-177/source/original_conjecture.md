@@ -1,20 +1,34 @@
-# CC-177: Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium
+# Original Conjecture CC-177 — Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium
 
-- Official URL: https://conjectures.claude.com/genome-gazing/177
-- Catalog version: 1 (2026-12-17T16:20:45Z)
-- Official content_sha256: 64e1819388532f345d66aa0aa1c6b5221c60e86e7e2ad71bbad32271321b065b
+- **Official URL**: https://conjectures.claude.com/c/177
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:45Z
+- **Content SHA-256**: `64e1819388532f345d66aa0aa1c6b5221c60e86e7e2ad71bbad32271321b065b`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-step-chart.svg` | HTTP 200 | 40168 bytes | SHA-256 `844e7c62fc8b2012d25c02b1bf882b2a0cabb9078790569c94f221ae71abb988` | https://conjectures.claude.com/data/c/177/v1/files/844e7c62fc8b2012d25c02b1bf882b2a0cabb9078790569c94f221ae71abb988-40168/figures/ev-step-chart.svg
+- `figures/ev-congeners-chart.svg` | HTTP 200 | 34686 bytes | SHA-256 `c616269a2dfa3c7f256e09f3022d20029f045880621a6bfd622ac4362b2c0c9c` | https://conjectures.claude.com/data/c/177/v1/files/c616269a2dfa3c7f256e09f3022d20029f045880621a6bfd622ac4362b2c0c9c-34686/figures/ev-congeners-chart.svg
+- `share.png` | HTTP 200 | 31809 bytes | SHA-256 `deb2164b13ab1f18407d67ab695561c25a9e3ed00f438b270567230f85c8c61c` | https://conjectures.claude.com/data/c/177/v1/files/deb2164b13ab1f18407d67ab695561c25a9e3ed00f438b270567230f85c8c61c-31809/share.png
+- `figures/ev-jumps-chart.svg` | HTTP 200 | 37925 bytes | SHA-256 `e4a459b10a32dc0094e9324dc765d9f09f2cc14fcef6653433922cd9d3a1f8d2` | https://conjectures.claude.com/data/c/177/v1/files/e4a459b10a32dc0094e9324dc765d9f09f2cc14fcef6653433922cd9d3a1f8d2-37925/figures/ev-jumps-chart.svg
+- `figure.svg` | HTTP 200 | 45582 bytes | SHA-256 `f3475478b5e517f603c3c786f4fe2bf4fc48d1d3ba825f81ff685b7a4e4ca090` | https://conjectures.claude.com/data/c/177/v1/files/f3475478b5e517f603c3c786f4fe2bf4fc48d1d3ba825f81ff685b7a4e4ca090-45582/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 GC skew, the excess of guanine over cytosine on one DNA strand, records the direction of replication. In most bacteria, it steps up at the replication origin and down at the terminus. If the conjecture is correct, skew in one gut bacterium would also step up at many local boundaries, including repeat arrays and breaks in gene order. Beyond its known distortions at rearrangements such as inversions, skew would thus also mark local boundaries in how a chromosome is arranged.
 
+### Block `sum`
+
 Human chromosomes contain many abrupt rises in nucleotide skew (TA plus GC), or upward steps, which are thought to mark replication origins [1][2][3]. In bacteria, however, extra steps need not indicate extra origins [4][5], and some have instead been attributed to assembly errors, foreign DNA or inversions [6][7]. Short-read assemblies of the gut bacterium *Spyradenecus* sp045613865 reveal many extra steps, and across four strains, skew steps up at about half of the tandem arrays of a 22-bp repeat. Yet even without an array, skew also steps up at many gene-order breaks, where the genes of related genomes are arranged differently (Fig. 1a). Among long, array-free intergenic regions, 42% of those at a break between strains show an upward step, compared with 23% of those without a break (Fig. 1b). In this species, repeat arrays may therefore be only one kind of boundary, alongside gene-order breaks, at which GC skew steps up.
+
+### Block `fig`
 
 ![GC skew steps up once, at the replication origin, in most bacteria but at many repeat arrays and gene-order breaks in a Spyradenecus bacterium, and bars show that steps are more common at arrays and at breaks than at control regions and that the excess at arrays is seen in three of four strains.](figure.svg)
 
 Repeat arrays and gene-order breaks may mark upward steps in GC skew, (G−C)/(G+C), in *Spyradenecus* sp045613865. (a) In most bacteria, skew steps up once, at the replication origin. In this species, it also steps up at many tandem arrays of a 22-bp repeat and at many breaks, where related strains differ in gene order (genes A, B, and X). Profiles are idealized, and dashed lines mark proposed local chromosome boundaries. (b) Across four strains, skew steps up in 48% of long intergenic regions (at least 300 bp) with only an array, 42% with only a break, and 23% with neither (control). (c) Steps above 0.3 occur at 51%, 47%, 52%, and 40% of arrays in strains 1–4, respectively, compared with 25–33% (upper value shown), 21%, 21%, and 39% of control regions (similar intergenic regions without an array).
 
-### A draft genome of *Spyradenecus* sp045613865 shows that GC skew steps up at about half of the 22-bp repeat arrays, mostly the longer ones.
+### Block `ev-step`: A draft genome of *Spyradenecus* sp045613865 shows that GC skew steps up at about half of the 22-bp repeat arrays, mostly the longer ones.
 
 GC skew was measured at fourfold-degenerate codon positions in the 8 kb before and after each array, and the change was taken as the step. Because a step could simply reflect the base composition of the repeat or the orientation of nearby genes, the arrays were masked and skew was corrected for the strand of each gene. Even so, skew stepped up by more than 0.3 at 51% of 45 array sites (Fig. 2a). In control regions (similar intergenic regions without an array), such steps were less common (25–33%), and the mean step was up to about half that at arrays. A second analysis, which used only genes that match a known protein family rather than all predicted genes, gave a mean step of +0.345 at 41 array sites (circular-shift test, *P* = 0.0005), whereas its control regions showed little step. Longer arrays (four or more repeat units) had a larger mean step (+0.47) than shorter ones (about +0.17; Fig. 2b). The step did not depend on the strand correction, as uncorrected data showed the step in both plus-strand and minus-strand genes. Even outside predicted genes, a smaller step was present. These results argue against both repeat composition and gene orientation as causes of the step.
 
@@ -29,7 +43,7 @@ GC skew, (G−C)/(G+C), steps up at about half of the 22-bp repeat arrays in *Sp
 - **Method** Custom programs identified arrays as two or more TCAAA-N9-TTTGA units starting 21–23 bp apart, with one mismatch allowed. Units within 1.5 kb were merged into one site, and arrays were masked together with 1 kb on each side. Skew was calculated on the top strand as (G−C)/(G+C). The 41-site test, which used 2,000 circular shifts, was specified in advance, but after this genome’s steps and arrays were known. The 45-site analysis (all predicted genes), the matching for length and GC content, and the splits by gene strand and array length were exploratory.
 - **Outputs** The step at each site, the share of steps above 0.3, and the mean step for each class of site.
 
-### Metagenomic reads support the assembly across most tested arrays, and their depth is consistent with one main replication origin.
+### Block `ev-reads`: Metagenomic reads support the assembly across most tested arrays, and their depth is consistent with one main replication origin.
 
 Because misassembled repeats can distort skew [8], the arrays in the *Spyradenecus* sp045613865 draft genome were checked against short reads from eight public gut metagenome runs. Single sequenced fragments spanned 39 of 43 arrays of up to 114 bp, indicating that the two flanks of these arrays are adjacent in the sampled DNA. The mean GC skew step was still +0.27 ± 0.11 (*P* = 0.02) when only the 17 most cleanly supported sites were used. It was also of similar size at sites spanned by other assemblies or by long reads from another strain, in a run filed under another species (SRR28537247). These results argue against misassembly as the source of the step. Another possible source, extra replication origins, was assessed from read depth, because DNA near an origin is overrepresented in growing cells. The same contigs tended to have high depth in independent gut samples (rank correlation 0.76), and the top four included the contig carrying *dnaA*, a gene that typically lies near the origin. This pattern is consistent with one main origin.
 
@@ -40,7 +54,7 @@ Because misassembled repeats can distort skew [8], the arrays in the *Spyradenec
 - **Method** A custom program searched each sequenced fragment for short flanking sequences and recorded whether it joined the two flanks of one site or the flanks of different sites. The mean step was then recalculated at the supported sites. Contig depths were compared between samples by rank correlation.
 - **Outputs** Counts of assembled and alternative junctions at each site, mean steps at supported sites, and the depth rank of the *dnaA* contig.
 
-### Draft genomes show an excess of steps at arrays in two of three other strains, but not in two related species whose arrays differ.
+### Block `ev-congeners`: Draft genomes show an excess of steps at arrays in two of three other strains, but not in two related species whose arrays differ.
 
 To test whether the GC skew step recurs, it was measured in three more strains of *Spyradenecus* sp045613865. In two of them, the step exceeded 0.3 at about half of the array sites (47% and 52%), compared with 21% of control regions (similar intergenic regions without an array). In the third strain, which has the most complete of the three assemblies, such steps were about as common in control regions (39%) as at arrays (40%; Figs. 1c, 3a). In two other species of the genus, the mean step at arrays was expected to exceed that in control regions by at least 0.25, but the means were nearly the same (Fig. 3b). However, the arrays of these species have a different sequence at the center of the repeat, and most are short, with only two or three units. Whether array length explains the missing step is unclear, because short arrays showed little step in the original sp045613865 genome but a mean step of +0.27 to +0.32 overall in the three other strains. In a further species, the step did not clearly exceed control values even at the few longer arrays. The step at arrays has thus not been clearly shown outside sp045613865.
 
@@ -55,7 +69,7 @@ GC skew steps (abrupt rises) are compared between repeat arrays and controls (ar
 - **Method** The two related species with at least ten measurable array sites (GCA_045634445.1 and GCA_030535915.1) were analyzed like the original genome. Their repeats were searched for the commonest central sequence of sp045613865 (CCCTATTGA) and its variants. In shared DNA, defined as sites whose flanks align to another strain, a rank test compared longer arrays with control regions of at least 300 bp. The test of the three strains (with failure defined as a difference below 0.10 in the primary strain) and the comparisons of steps and gene order between species were specified in advance. The sequence comparison and the analysis of genomes without arrays were exploratory. The comparison within shared DNA was exploratory.
 - **Outputs** The mean step and the share of upward steps at arrays and in control regions, and the number of array sites with conserved gene order.
 
-### Genome-wide skew profiles show that upward steps are enriched near arrays but are also common at gene-order breaks without an array.
+### Block `ev-jumps`: Genome-wide skew profiles show that upward steps are enriched near arrays but are also common at gene-order breaks without an array.
 
 The original *Spyradenecus* sp045613865 genome contained 42 large upward steps in GC skew (0.5 or more). Of these, 19 lay within 3 kb of an array, three times the number expected by chance, whereas large downward steps were scarce near arrays (Fig. 4a). Although inversions are common in bacteria [9][10], this scarcity of downward steps argues against inversions between arrays, which would leave steps in both directions: simulated inversions placed 21 large downward steps near arrays, whereas only 3 of the 53 observed lay there. Upward steps were not confined to arrays, however, as further analyses also found them near other dispersed repeats, beside DNA that varies between strains (in three of four strains) and at breaks in gene order between related genomes. In a separate analysis, these breaks were compared with arrays across long intergenic regions (at least 300 bp) in all four strains. At breaks between strains, skew stepped up nearly as often without an array (42% of 36 regions) as with one (48% of 50; Fig. 4b). Away from breaks, steps were less common without an array (23% of 39) but not with one (48% of 29). Counts that also include breaks against a sister species are given in the Method. Array-free breaks also resembled longer arrays (four or more repeat units) in that skew around both appeared to fade within about 10 kb. Arrays may therefore be only one kind of boundary at which skew steps up.
 
@@ -70,12 +84,14 @@ In *Spyradenecus* sp045613865, abrupt rises in GC skew (upward steps) are enrich
 - **Method** Local extremes of the step, at least 5 kb apart, were identified without blinding in 8-kb and 5-kb windows. Their proximity to arrays was compared with that in circular shifts and simulated profiles. DNA alignments were compared between strains (a break is an aligned block that ends near the site while the other contig runs on, which includes replaced DNA), and sites in different strains were treated as one where both flanks aligned. Comparison with a sister species (SRR14039999, filed as RNA-Seq) as well gave steps at 53% of 59 arrays and 43% of 46 array-free regions at breaks (35% of 20 and 17% of 30 elsewhere). Of these 46, 20 have a 22-bp unit within 1 kb, and the 17 without a unit or tandem repeat stepped up at 59%. Between arrays, slopes were fitted for each gene strand, and a linear decline was compared with a single drop. The tests of enrichment, slope and shape were specified in advance, whereas the fade profiles and the comparison with dispersed repeats were exploratory.
 - **Outputs** The enrichment of steps at each cutoff, the share of regions with an upward step at and away from breaks, mean skew by distance from arrays, and slopes between arrays.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If GC skew steps up at repeat arrays and gene-order breaks in a Spyradenecus bacterium…*
 
 1. **Does error-prone DNA repair build the skew steps by repeatedly copying outward from the same sites?** Base composition may record where a chromosome is repaired, as well as where replication begins. Skew normally steps up where copying runs outward from an origin, and *Escherichia coli* experiments link skew to strand-biased cytosine deamination [11]. Repair also copies DNA, and in mutagen-treated yeast, replication from broken ends can leave strand-biased mutation clusters, often with rearrangements [12]. Finding short, outward repair tracts in *Spyradenecus* could explain why skew often rises at gene-order breaks yet appears to fade within about 10 kb.
 2. **Do the skew steps divide the chromosome into long-lived modules that are repeatedly flipped and reshuffled?** A single genome sequence might forecast where a chromosome will rearrange. *Yersinia* inversion endpoints are enriched near the replication origin [13], where skew normally steps up, and the many *Spyradenecus* steps may be similar hotspots. Where each strand runs from G-rich to C-rich between existing upward steps, flipping whole segments could preserve skew, like the origin-centered inversions common in many bacteria [9]. Finding such flips might show that inversions between arrays, though unlikely to have created the steps, reuse them as breakpoints.
+
+### Block `refs`
 
 1. Petryk et al. 2016, Nature Communications. “Replication landscape of the human genome.” Okazaki-fragment sequencing in two human cell lines confirmed N-shaped fork-directionality gradients matching earlier skew N-domains; upward skew jumps had been detected at 1,546 sites. [Link](https://doi.org/10.1038/ncomms10208)
 2. Baker et al. 2012, PLoS Computational Biology. “Replication Fork Polarity Gradients Revealed by Megabase-Sized U-Shaped Replication Timing Domains in Human Cell Lines.” Described 663 human skew N-domains (mean 1.19 Mb) with abrupt upward skew jumps bordering linear skew declines, interpreted as gradients of replication fork polarity. [Link](https://doi.org/10.1371/journal.pcbi.1002443)
@@ -91,14 +107,14 @@ In *Spyradenecus* sp045613865, abrupt rises in GC skew (upward steps) are enrich
 12. Sakofsky et al. 2014, Cell Reports. “Break-Induced Replication Is a Source of Mutation Clusters Underlying Kataegis.” In yeast exposed to alkylating damage, break-induced replication formed strand-biased mutation clusters, mainly along the track of DNA synthesis and frequently associated with further breakage and rearrangements. [Link](https://doi.org/10.1016/j.celrep.2014.04.053)
 13. Darling et al. 2008, PLoS Genetics. “Dynamics of Genome Rearrangement in Bacterial Populations.” Among eight *Yersinia* genomes, analysis of breakpoint reuse found that inversions with endpoints near the replication origin were nearly three times more frequent. [Link](https://doi.org/10.1371/journal.pgen.1000128)
 
-### Focal draft genome
+### Block `dat1`: Focal draft genome
 
 Short-read metagenome-assembled genome of *Spyradenecus* sp045613865, 1.91 Mb in 34 contigs
 
 - [GCA_045613865.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_045613865.1/)
 - [PRJNA1030165](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1030165)
 
-### Genus genomes
+### Block `dat2`: Genus genomes
 
 Other draft genomes of the genus from GTDB release 232, for arrays, steps, and gene order
 
@@ -114,7 +130,7 @@ Other draft genomes of the genus from GTDB release 232, for arrays, steps, and g
 - [GCA_944389585.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944389585.1/)
 - [GCA_949282555.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949282555.1/)
 
-### Gut metagenome runs
+### Block `dat3`: Gut metagenome runs
 
 Public gut metagenome reads for flanks, depth, and assemblies
 
@@ -128,10 +144,10 @@ Public gut metagenome reads for flanks, depth, and assemblies
 - [SRR39703890](https://www.ncbi.nlm.nih.gov/sra/?term=SRR39703890)
 - [SRR32475834](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32475834)
 
-### Pfam-A
+### Block `dat4`: Pfam-A
 
 Protein family profiles used to call genes
 
-### GTDB metadata
+### Block `dat5`: GTDB metadata
 
 Genome Taxonomy Database release 232 names, sizes, and GC content

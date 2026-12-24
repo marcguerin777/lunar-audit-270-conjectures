@@ -1,20 +1,34 @@
-# CC-029: Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon
+# Original Conjecture CC-029 — Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon
 
-- Official URL: https://conjectures.claude.com/genome-gazing/29
-- Catalog version: 3 (2026-12-17T16:42:01Z)
-- Official content_sha256: b062c363eef9c1f030b16f9542a8c59dc77d5d5872062a28650e0ae1c49d9b18
+- **Official URL**: https://conjectures.claude.com/c/29
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:42:01Z
+- **Content SHA-256**: `b062c363eef9c1f030b16f9542a8c59dc77d5d5872062a28650e0ae1c49d9b18`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 44888 bytes | SHA-256 `acbc956bc3e9dd5fd0cdc60cd452de150d7dc335e1075e61a3ae1d00be90574d` | https://conjectures.claude.com/data/c/29/v3/files/acbc956bc3e9dd5fd0cdc60cd452de150d7dc335e1075e61a3ae1d00be90574d-44888/share.png
+- `figures/ev-reads-chart.svg` | HTTP 200 | 34035 bytes | SHA-256 `b0fd870ec3b3f3c09c75afd84c8d7593a43bc88564977e9917f4eb4aaf526682` | https://conjectures.claude.com/data/c/29/v3/files/b0fd870ec3b3f3c09c75afd84c8d7593a43bc88564977e9917f4eb4aaf526682-34035/figures/ev-reads-chart.svg
+- `figures/ev-loops-chart.svg` | HTTP 200 | 39565 bytes | SHA-256 `bcbf3a2a3383a89245774e81a4ca1a3aabea6525129c384ca3051ec88c8fe04d` | https://conjectures.claude.com/data/c/29/v3/files/bcbf3a2a3383a89245774e81a4ca1a3aabea6525129c384ca3051ec88c8fe04d-39565/figures/ev-loops-chart.svg
+- `figure.svg` | HTTP 200 | 81542 bytes | SHA-256 `ef90ea23845dfa78545ee222ce5bf5d5b01cc111ab1b31a073fc16f8e345a264` | https://conjectures.claude.com/data/c/29/v3/files/ef90ea23845dfa78545ee222ce5bf5d5b01cc111ab1b31a073fc16f8e345a264-81542/figure.svg
+- `figures/ev-sites-chart.svg` | HTTP 200 | 23058 bytes | SHA-256 `fe9a88c037183147b547224019fca4e94e38202bd88c5d50c4e05f38cf17ab80` | https://conjectures.claude.com/data/c/29/v3/files/fe9a88c037183147b547224019fca4e94e38202bd88c5d50c4e05f38cf17ab80-23058/figures/ev-sites-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ribosomes normally read mRNA three nucleotides at a time, matching each codon to the single anticodon loop of a tRNA. If the conjecture is correct, some viruses that probably infect archaea would break this pattern by also using much longer stretches of mRNA to encode individual amino acids. A viral tRNA would recognize the start of such a stretch with one loop and its end with a second. A codon could thus be defined by its boundaries rather than by a fixed length.
 
+### Block `sum`
+
 Ribosomes can depart from triplet reading by frameshifting [1][2][3] or bypassing stretches of mRNA [4][5][6]. Longer codons have also been proposed in mitochondria [7][8][9], and engineered tRNAs can read codons of up to five nucleotides (nt) [10]. Metagenomes from springs, aquifers, and lakes now reveal probable archaeal viruses whose structural genes contain inserts of up to 16 nt where relatives have a single codon. Many inserts begin with a stop codon, and some of these share a contig with a predicted tRNA gene (Fig. 1a). The encoded tRNAs have one anticodon loop in all 15 viral lineages with only short (5-nt) inserts. By contrast, in all five lineages with long (9- or 15-nt) inserts, the tRNAs have two anticodon-like loops, one complementary to each end of the insert (Fig. 1b). By pairing with both ends, such tRNAs may read these and other inserts of 8–16 nt as single amino acids.
+
+### Block `fig`
 
 ![An ordinary tRNA pairs one loop with a three-nucleotide codon, while a dashed, predicted viral tRNA pairs two loops with the two ends of a 15-nucleotide insert and may add one amino acid, above bar charts showing two-looped tRNAs in lineages with long but not short inserts and the insert in all 483 DNA reads of this virus but none of 1,012 homologs.](figure.svg)
 
 Probable archaeal viruses may read long inserts, sequences that replace single codons, as one amino acid each. (a) Where related viruses have an arginine codon (left), one capsid gene has a 15-nucleotide (nt) insert beginning with a stop codon (right). A predicted viral tRNA with two anticodon-like loops (two-looped) is complementary to both ends of the insert, leaving the middle unpaired, and may add one unidentified amino acid. Solid outlines mark observed features and dashed outlines proposed ones. (b) Predicted tRNAs are two-looped in all five viral lineages with 9- or 15-nt inserts and all four with 8-nt inserts, but in none of 15 with only 5-nt inserts (control; all their predicted tRNAs have one anticodon loop). However, only one of six other expected insert–tRNA pairs was found. (c) The 15-nt insert appears in all 483 DNA reads crossing its site, but in none of 1,012 capsid homologs with the same flanking motif from related viruses (control), which have one codon instead.
 
-### Alignments of two viral structural genes reveal recurrent inserts of 8 or 9 nt at positions where related viruses nearly always have a single codon.
+### Block `ev-sites`: Alignments of two viral structural genes reveal recurrent inserts of 8 or 9 nt at positions where related viruses nearly always have a single codon.
 
 To infer what each insert replaces, capsid and decoration protein genes from metagenome assemblies were compared with those of the nearest relatives. The 8-nt inserts, which begin with an arginine codon, replaced arginine at 13 of 14 sites. The 9-nt inserts, which begin with a stop codon, replaced alanine at 37 of 45 sites (Fig. 2). In principle, a ribosome could pass this stop codon by ordinary readthrough or by hopping between matching codons, which in laboratory constructs yields one amino acid from 9 nt [1]. Readthrough would add two extra residues, but at most 3.4% of related viruses had extra residues at any one of the 15 protein positions that these inserts occupy (Fig. 2). A simple hop would require the codon before the insert to recur within it. However, 38 of the 45 inserts did not repeat even the first two nucleotides of that codon at the start of an in-frame triplet after the stop codon, which argues against such hops at these sites. If an insert is instead decoded as one amino acid, decoding could compete with termination, which in yeast tends to be more efficient when U precedes the stop codon [11]. Such a U was avoided before shorter inserts of 5 nt (preceding 38 of 217 inserts, compared with 81 expected from relatives with an ordinary codon at the same position), suggesting that their decoding would be slow or face this competition. By contrast, U was not avoided before 9-nt inserts (preceding 26 of the 59 inserts in this comparison, compared with 22 expected), which seem largely to escape this sequence constraint.
 
@@ -29,7 +43,7 @@ Inserts of 8 or 9 nucleotides (nt) recur in viral capsid and decoration protein 
 - **Method** A custom program aligned the genes without fixing a reading frame and counted inserts of 4–16 nt, regardless of tRNA genes (in-frame inserts had to contain a stop codon). A site was accepted if at least six residues aligned on each side and the flanks were at least 75% identical to the nearest uninterrupted relative. In-frame stop codons were counted in 13–17 kb of coding sequence from viruses whose 9- or 15-nt inserts begin with a stop codon, with sister viruses counted separately.
 - **Outputs** Sites and protein positions for each insert length, the frequency of extra residues at each position, and the nearest relatives’ residue and preceding nucleotide at each site.
 
-### On one metagenomic contig, the two ends of a 15-nt insert are complementary to two anticodon-like loops of a predicted tRNA encoded nearby.
+### Block `ev-fifteen`: On one metagenomic contig, the two ends of a 15-nt insert are complementary to two anticodon-like loops of a predicted tRNA encoded nearby.
 
 In a virus from riverbank-filtration wells, all 483 raw reads crossing one site in the capsid gene contained a 15-nt insert that begins with the stop codon UAG. The nearest relatives have arginine at this site, and none of 1,012 homologs with the same flanking motif has an extra residue there (Fig. 1c). If the insert’s extra nucleotides belonged to an intron, splicing should restore the relatives’ Thr-Arg-Ala sequence. However, simulated removal of any single intron of 1–39 nt did not yield this sequence, which argues against splicing at this site. The insert could instead pair with a predicted tRNA encoded 1.2 kb upstream. This tRNA has a second anticodon-like loop, a feature previously proposed, but not established, in mitochondria [12][13][14] and chloroplasts [15][16]. Its first loop is complementary to the insert’s first five nucleotides and its second loop to the last five, so the middle five would remain unpaired (Fig. 1a). Similarly, a single nanopore read from Denmark carries another 15-nt insert in a capsid gene, along with a predicted tRNA gene whose second loop matches six of that insert’s last seven nucleotides. In both viruses, the second loop could thus pair with the insert’s 3′ end.
 
@@ -40,7 +54,7 @@ In a virus from riverbank-filtration wells, all 483 raw reads crossing one site 
 - **Method** The tRNA loops were compared base by base with the ends of each insert. Splicing was simulated for candidate introns of 1–39 nt, and each product was translated and compared with the relatives’ sequence. The six predictions of an insert or its tRNA gene were specified in advance.
 - **Outputs** Complementary nucleotides at each end of the insert, the insert length in each read, and the residues encoded after removal of each candidate intron.
 
-### Metagenomic contigs from several lineages link long inserts to predicted tRNAs with a second anticodon-like loop, which usually matches the insert’s 3′ end.
+### Block `ev-loops`: Metagenomic contigs from several lineages link long inserts to predicted tRNAs with a second anticodon-like loop, which usually matches the insert’s 3′ end.
 
 On contigs that link an insert to a predicted tRNA gene, the tRNA had one anticodon loop in all 15 viral lineages with only 5-nt inserts. By contrast, it had two anticodon-like loops in the lineages with 8-nt inserts and in all five whose 9- or 15-nt inserts begin with a stop codon (Fig. 3a). This difference in loop number held even among tRNAs with nearly the same first loop (*P* = 0.001, assuming independent lineages). In each of the five lineages with 9- or 15-nt inserts, the second loop was complementary to the insert’s whole 3′ end (*P* = 0.03, or 0.20 if the insert’s variable last nucleotide is ignored; Fig. 3b). However, when tRNA genes not linked to an insert were also counted, second loops matched five of the seven distinct 3′ ends among 9-nt inserts (last nucleotide ignored), which only weakly exceeded chance (*P* about 0.05; Fig. 3b). Finally, when a mismatch was allowed at the last nucleotide of 9-nt inserts, the loops that match an insert’s two ends occurred on the same tRNA more often than expected by chance. In this test, genes identified without reference to their second loop matched 7–8 of nine insert types (start–end combinations), compared with 4.5 expected when starts and ends were recombined at random (*P* = 0.009 for the upper count of 8). Together, these patterns suggest that the second loop helps to mark the end of an insert.
 
@@ -55,7 +69,7 @@ Viral contigs link long inserts, which replace single codons, to predicted tRNAs
 - **Method** A custom program, tuned on 24 candidate tRNA genes, first predicted such genes from a T arm and hairpin loops of 7–9 nt. Lineages were counted with a second program (second loops of 7–12 nt), keeping only genes whose first loop was of the stop-reading type or, if two-looped, the arginine type. The genes were also sought with tRNAscan-SE. On 8 of 47 contigs, including those of three lineages with inserts of 8 nt or more, the gene or its link to the insert was identified manually. In one lineage, the link rested on a 230-nt sequence overlap. Genes with GGCUA in the first loop were compared between three lineages with long inserts and 15 with only 5-nt inserts. Chance matches were estimated by permuting 3′ ends among the five lineages or, with unlinked genes included, by shuffling loop nucleotides within positions. The allowance for a final mismatch was exploratory. The tRNAs were fitted as rigid bodies to nine solved ribosome states, and gains and losses of inserts were counted on a capsid tree.
 - **Outputs** Loop number and insert length for each lineage, the 3′ ends matched by each type of loop, and observed and expected numbers of insert types matched at both ends by one gene.
 
-### Raw DNA reads confirm the lengths of the inserts examined on assembled contigs and link the tRNA gene to the insert in one pair of sister viruses.
+### Block `ev-reads`: Raw DNA reads confirm the lengths of the inserts examined on assembled contigs and link the tRNA gene to the insert in one pair of sister viruses.
 
 Insert lengths were measured directly in raw reads at 99 sites with inserts of 8–11 nt. Fifty-seven of these sites lie on assembled contigs and so test for assembly errors; the other 42 were found in the reads themselves. The whole insert appeared in 428 read pairs (329 of them from the 57 sites on contigs), and a variant of the same length in 14 more (Fig. 4a). The only other length, found in 12 read pairs from sister viruses, was that of an ordinary codon. At the 57 sites on contigs, the inserts are therefore unlikely to result from misassembly. Raw reads also linked some inserts to genes for predicted tRNAs with two anticodon-like loops (two-looped tRNAs). In one genetically mixed virus population from Jiangxi, China, read pairs pooled from nine samples connected a 16-nt insert to a matching tRNA gene. Two sister viruses offered a further test, because one has a 9-nt insert where the other has an ordinary codon. The tRNA gene region was linked to 9 of 55 distinct reads with the insert but to none of 35 reads without it (*P* = 0.01; Fig. 4b). The sister that lacks the insert thus appears to lack this region too.
 
@@ -70,12 +84,14 @@ Raw DNA reads confirm the lengths of viral inserts examined on contigs and link 
 - **Method** Reads spanning each site were collected by exact matches to short sequences and classified by insert length. The sister viruses were compared for the tRNA gene region, marked by a 24-nt sequence around the second loop and counted both in reads with distinct start positions and in sequenced fragments. The sister-virus comparison was exploratory.
 - **Outputs** Reads at each site with the insert’s length, another length or an ordinary codon, and fragments containing the second loop, with and without the insert.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If probable archaeal viruses read codons of 8–16 nucleotides using tRNAs with two anticodon-like loops…*
 
 1. **Does the second loop mimic another tRNA, making the ribosome step twice for one amino acid?** Ribosomes normally take one step per amino acid, a rule that a single tRNA might override. RNA structures that mimic a tRNA can prompt an extra step, helping bacterial ribosomes skip a noncoding gap [17] or letting cricket paralysis virus start translation [18]. The second loop could likewise follow the first through the decoding site, where wobble pairing may explain why the codon’s last base can vary. A long codon might prove to be two short ones, not always adjacent, sharing one amino acid.
 2. **Do long codons and their tRNA genes spread together between viruses, like mobile introns?** A change in the genetic code could spread selfishly, without benefiting its carriers. Homing endonucleases, including archaeal ones, propagate introns by cutting gene copies that lack them [19], and one in phage T4 helps spread an insert that ribosomes skip [20]. The proposed long codons likewise interrupt genes, and one virus carries a 9-nucleotide insert and a predicted tRNA gene that its sister apparently lacks. Finding a nuclease that cuts only uninterrupted copies could reveal a mobile element carrying its own decoding rule.
+
+### Block `refs`
 
 1. Atkins et al. 2016, Nucleic Acids Research. “Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.” Reviewed ribosomal frameshifting and transcriptional slippage as recoding mechanisms used for extra products, regulation, and correction, enhanced by nascent peptide and mRNA structural signals. [Link](https://doi.org/10.1093/nar/gkw530)
 2. Gornik et al. 2022, Molecular Biology and Evolution. “Mitochondrial Genomes in *Perkinsus* Decode Conserved Frameshifts in All Genes.” Sequenced mitochondrial genomes of four *Perkinsus* species revealed 75 conserved +1/+2 frameshifts in *cob*, *cox1*, and *cox3*, interpreted as programmed ribosomal frameshifting at unused codons. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC9550989/)
@@ -98,7 +114,7 @@ Raw DNA reads confirm the lengths of viral inserts examined on contigs and link 
 19. Stoddard 2005, Quarterly Reviews of Biophysics. “Homing endonuclease structure and function.” A review described how homing endonucleases encoded in introns, including archaeal introns, initiate transfer of those elements by cutting alleles that lack them. [Link](https://doi.org/10.1017/s0033583505004063)
 20. Bonocora et al. 2011, Proceedings of the National Academy of Sciences. “A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette.” In phage T4, a 50-nucleotide insert that ribosomes bypass protected against self-cleavage by the homing endonuclease MobA, which promoted the spread of both to related phages. [Link](https://doi.org/10.1073/pnas.1107633108)
 
-### Manatee Springs metagenomes
+### Block `dat1`: Manatee Springs metagenomes
 
 Florida spring metagenome runs holding 38 of 45 nine-nucleotide sites and the ten-nucleotide insert
 
@@ -112,7 +128,7 @@ Florida spring metagenome runs holding 38 of 45 nine-nucleotide sites and the te
 - [SRR12852574](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12852574)
 - [SRR12852575](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12852575)
 
-### Gene-and-insert metagenome runs
+### Block `dat2`: Gene-and-insert metagenome runs
 
 Runs whose assemblies or read pairs hold a tRNA gene and its insert together. SRR39021949 and SRR29948366 are filed as RNA-Seq but described as viral genomic DNA. ERR17500359 is deposited as a whole-genome-amplified *Desulfamplus* sp. library, not a metagenome.
 
@@ -126,13 +142,13 @@ Runs whose assemblies or read pairs hold a tRNA gene and its insert together. SR
 - [ERR17500359](https://www.ebi.ac.uk/ena/browser/view/ERR17500359)
 - [ERR17627338](https://www.ebi.ac.uk/ena/browser/view/ERR17627338)
 
-### Lake Matano JGI metagenome
+### Block `dat3`: Lake Matano JGI metagenome
 
 Assembly holding an eight-nucleotide arginine insert and its two-looped tRNA gene
 
 - [3300045117](https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300045117)
 
-### Eight-nucleotide insert runs
+### Block `dat4`: Eight-nucleotide insert runs
 
 Metagenome runs whose assemblies hold the eight-nucleotide capsid inserts counted at 14–15 sites
 
@@ -157,14 +173,14 @@ Metagenome runs whose assemblies hold the eight-nucleotide capsid inserts counte
 - [SRR7617220](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7617220)
 - [SRR8535442](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8535442)
 
-### GTDB release 232
+### Block `dat5`: GTDB release 232
 
 199,923 representative bacterial and archaeal genomes searched for the inserts
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
 
-### Disclosure
+### Block `disclosure`: Disclosure
 
 A patent application related to this conjecture has been filed.

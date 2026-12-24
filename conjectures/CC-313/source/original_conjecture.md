@@ -1,20 +1,33 @@
-# CC-313: Thousands of protein families in some large T4-like phages may carry N-terminal head-targeting signals
+# Original Conjecture CC-313 — Thousands of protein families in some large T4-like phages may carry N-terminal head-targeting signals
 
-- Official URL: https://conjectures.claude.com/genome-gazing/313
-- Catalog version: 1 (2026-12-17T16:22:08Z)
-- Official content_sha256: 16f61637d333a6cdadcb7aad24e11563c7c47b76a26e3c8bfe92721334835d43
+- **Official URL**: https://conjectures.claude.com/c/313
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:08Z
+- **Content SHA-256**: `16f61637d333a6cdadcb7aad24e11563c7c47b76a26e3c8bfe92721334835d43`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 46377 bytes | SHA-256 `7cbf04b3572581dd5ed2b29c8389c65350cbd3fbb7829156806c1c67a569f4ad` | https://conjectures.claude.com/data/c/313/v1/files/7cbf04b3572581dd5ed2b29c8389c65350cbd3fbb7829156806c1c67a569f4ad-46377/figure.svg
+- `share.png` | HTTP 200 | 49473 bytes | SHA-256 `841715ef68a032c2c84cfa4c5e0d65263e24067f78c35000c363292b22153e7c` | https://conjectures.claude.com/data/c/313/v1/files/841715ef68a032c2c84cfa4c5e0d65263e24067f78c35000c363292b22153e7c-49473/share.png
+- `figures/ev-clade-chart.svg` | HTTP 200 | 22280 bytes | SHA-256 `9c5a4c5dc3b69f259afea24969f2124ea40b252d51433bff170d0fb2390c7ba4` | https://conjectures.claude.com/data/c/313/v1/files/9c5a4c5dc3b69f259afea24969f2124ea40b252d51433bff170d0fb2390c7ba4-22280/figures/ev-clade-chart.svg
+- `figures/ev-motif-chart.svg` | HTTP 200 | 20627 bytes | SHA-256 `e4215506bebe154459f82c02913555d02a798e76331e43284d99f6c0e88a218b` | https://conjectures.claude.com/data/c/313/v1/files/e4215506bebe154459f82c02913555d02a798e76331e43284d99f6c0e88a218b-20627/figures/ev-motif-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 A bacteriophage can carry proteins in its head and inject them into the host along with its DNA. In phage T4, a few such proteins are directed into the head by a short N-terminal sequence, called a leader. If the conjecture is correct, some large relatives of T4 would use leaders on a far greater scale, as sorting signals for many unrelated proteins. A virus could thus begin an infection with a broad set of ready-made proteins.
 
+### Block `sum`
+
 Short N-terminal sequences, or leaders, can direct even foreign proteins to the heads of phages T4 [1] and P1 [2]. In T4, the leader is then removed by the head protease, which also cleaves the capsid protein. Similar leaders occur in related phages [3][4] and have been proposed to load varied cargo [5]. Metagenomic contigs from large T4-like phages now reveal multiple types of candidate leader, shared among about 2,000–2,700 otherwise unrelated protein families, depending on the search method (Fig. 1a). The best-defined types end in the cleavage motif of the capsid protein, hydrophobic-x-Glu (x, any residue). At the last position of one such type, Glu occurs 546 times and the chemically similar Asp only twice, whereas the two residues are about equally common just downstream (Fig. 1b). Across several clades of large T4-like phages, short leaders may thus collectively mark thousands of unrelated protein families for loading into the head (Fig. 1a).
+
+### Block `fig`
 
 ![Phage T4 loads a few leader-bearing proteins into its head, whereas some large T4-like phages carry candidate leaders on about 2,000–2,700 unrelated protein families that may be loaded likewise, above bar charts showing that one leader type ends in Glu rather than Asp and that Glu-ending leaders occur with T4-like heads.](figure.svg)
 
 Short N-terminal sequences, or leaders, may collectively direct thousands of protein families into the heads of some large T4-like phages. (a) In T4, the head protease (notched circle) removes leaders after loading (arrow). In large relatives, unrelated families (shapes; about 2,000–2,700 in total across several clades, up to 29 on one contig) share candidate leaders, whose role in loading and whose cleavage by the protease are proposed but untested (dashed). (b) One leader type ends in hydrophobic-x-Glu (x, any residue), the cleavage motif of the T4 capsid protein. Across 604 families, the last position of this leader type contains Glu 546 times and the chemically similar Asp twice, whereas pooled control positions just downstream contain 724 Glu and 741 Asp. Other residues are omitted. (c) Two or more Glu-ending leaders occur on 530 of 10,227 metagenomic contigs with T4-like head genes (5.2%), but on none of 25,871 control contigs encoding either of two other head types.
 
-### Metagenomic contigs reveal short N-terminal leaders shared by thousands of unrelated protein families across several clades of large T4-like phages.
+### Block `ev-tags`: Metagenomic contigs reveal short N-terminal leaders shared by thousands of unrelated protein families across several clades of large T4-like phages.
 
 Candidate leaders, defined as N termini shared by otherwise unrelated proteins, were sought in two ways. A search based on sequence patterns revealed ten leader types (A–J), anchored at the start codon. Across 5,878 contigs chosen for having at least two leaders, types A–I occurred in 2,068 protein families, some of which appear to have exchanged one type for another. Type J, added later, occurred in 25 families on 117 separate contigs. A separate, pattern-free search, with hits selected by eye, found 2,718 families whose leaders were judged to end in Glu, as the T4 leader does. These leaders formed 36 sequence groups, and an automated check confirmed the Glu ending for 21 of the 34 groups that could be tested. Leaders were sometimes abundant, occurring in up to 29 families on one contig, but they were distributed selectively among both phages and genes. Among phages, two or more Glu-ending leaders occurred on 530 of 10,227 contigs with T4-like head genes, but on none of 25,871 contigs encoding either of two other kinds of head (Fig. 1c). A pattern-free count on a separate set of 2,036 phage genomes and long contigs gave the same contrast. In this set, N termini shared by five or more unrelated proteins ended in hydrophobic-x-Glu in 52 of 122 cases in genomes with a T4-like capsid gene, compared with 5 of 77 in genomes with neither that gene nor the T4-like protease gene. Among genes, those for the tail, portal, replication, and several other core functions rarely encoded a leader (4 of 2,291 genes). Because a leader can be sufficient for loading in T4 [1], these findings identify the leader-bearing proteins as candidate head cargo.
 
@@ -25,7 +38,7 @@ Candidate leaders, defined as N termini shared by otherwise unrelated proteins, 
 - **Method** In the pattern-based search, custom programs matched leader patterns to gene starts, with internal positions as the control for nine types. The matching proteins were clustered into families at 30% identity downstream of the leader. Gene-start DNA was counted as copied if two genes on one contig were 80% identical from nucleotide −20 to +45 but unrelated downstream. The pattern-free search, which did not use any known phage gene, protease or cleavage site, detected 126 groups of shared N termini. Of these, 42 were selected as leaders and classed by their last conserved residue (36 Glu, 3 Ala, and 3 Lys). The automated check located the end of conservation without regard to amino acid identity.
 - **Outputs** The searches gave a leader type and a family for each protein, and leader counts for each contig and each functional class of gene.
 
-### Sequence comparisons indicate that the best-defined leaders end in the cleavage motif of T4-like capsid proteins.
+### Block `ev-motif`: Sequence comparisons indicate that the best-defined leaders end in the cleavage motif of T4-like capsid proteins.
 
 For the three best-defined leader types (C, H, and J), the last residue could be determined independently of the search pattern. All three types ended in hydrophobic-x-Glu, the motif at which the head protease of T4 cleaves both the capsid protein and the leader. Across 604 protein families, the last position of type C was occupied 546 times by Glu and only twice by Asp, which in T4 allows loading but inhibits cleavage [5]. Just downstream, where conservation stopped, these chemically similar residues were about equally common (Figs. 1b, 2). The preference for Glu extended to type H (71 Glu and no Asp) and to all 81 type J proteins. In the pattern-free search, shared N termini likewise tended to end in Glu in sequence groups with a T4-like gene on at least one contig (16 of 28), but seldom did so in the other groups (7 of 81), which include pilins and signal peptides. Moreover, the final Glu of type C had changed less than other Glu residues in the same proteins (nonsynonymous divergence, 0.018 compared with 0.061). At synonymous sites, by contrast, the leader had diverged about as much as the rest of the gene, which argues against a conserved DNA element. Together, these results suggest that the final Glu marks a cleavage site, which would link these leaders to the head.
 
@@ -40,7 +53,7 @@ Three types of leader (a short N-terminal sequence) end in hydrophobic-x-Glu (x,
 - **Method** A custom program counted the residues at and just downstream of the last leader position and measured conservation as the entropy of each position. In the pattern-free search, a rule that was blind to amino acid identity located the end of conservation. Nonsynonymous and synonymous divergence in leader codons were compared with those in the rest of the same genes.
 - **Outputs** The analysis gave residue counts and entropy for each position, divergence for each class of codon and the last conserved residue of each group of shared N termini.
 
-### Metagenomic sequences from one gut-phage clade suggest that its leader ending may have changed together with its head protease and capsid cleavage site.
+### Block `ev-clade`: Metagenomic sequences from one gut-phage clade suggest that its leader ending may have changed together with its head protease and capsid cleavage site.
 
 One clade of gut phages encoded an altered head protease, with hydrophobic residues in place of Arg55 and Tyr57 of the T4 enzyme (22 sequences). The predicted cleavage site of the capsid protein differed too, as a small residue (Ala or Gly) replaced the Glu of hydrophobic-x-Glu in all 23 capsid propeptides. The two changes occurred together in each of the 19 genomic regions that contained both genes. If the altered protease also cleaves the leaders, as proposed, they should likewise end in a small residue (Fig. 3a). A targeted search for such a leader, ending in Ala, Ser, or Cys, matched 181 protein families. Of these families, 124 were in the 111 of 143 regions that were assigned to the clade by sequence similarity (head genes were visible in 5 regions, all of the clade’s type). In sequences set aside for testing, this leader occurred on 9.2% of genes in the clade but on only 0.04% in Glu-type phages, which retain both Arg55 and a capsid site ending in Glu (Fig. 3b). A smaller enrichment was also seen in 13 whole genomes of the clade (2.9% of genes, compared with 0.20% in Glu-type phages). The leaders of this clade may thus have switched from Glu to a small residue along with its capsid site.
 
@@ -55,7 +68,7 @@ In one gut-phage clade, the leader (a short N-terminal sequence) may have change
 - **Method** Proteases were classified by the residues corresponding to Arg55 and Tyr57 of the T4 head (prohead) protease, gp21. Gene starts in the gut-phage clade and in Glu-type phages were scored with the same leader pattern, which ends in Ala, Ser, or Cys, and thresholds for the tests on this clade’s set-aside sequences were specified in advance. For the second clade, an exploratory pattern located the first hydrophobic-x-Asp/Glu in 72 unrelated families beginning M-N-[LIFY]-K.
 - **Outputs** The analysis gave the protease type and capsid propeptide ending for each genomic region, and the percentage of genes with the leader ending in Ala, Ser, or Cys in each group of phages.
 
-### Virion proteomes of two cultured relatives contain some leader-bearing proteins, which is at best weak evidence for loading into the head.
+### Block `ev-particles`: Virion proteomes of two cultured relatives contain some leader-bearing proteins, which is at best weak evidence for loading into the head.
 
 Candidate cargo was sought in published mass spectrometry data on mature virions, which should contain the proteins that are loaded into the head. Because most leader types come from uncultured phages, the virions of two cultured relatives (both Vi01-like phages) were examined instead. In the first phage, four of the five proteins whose N termini best matched a leader were detected in virions. In the second phage, counterparts of these four proteins were identified by sequence, and three of them were detected in virions.
 
@@ -66,12 +79,14 @@ Candidate cargo was sought in published mass spectrometry data on mature virions
 - **Method** For each phage, the candidates were sought among the proteins that mass spectrometry had identified in virions. The detection threshold for the second phage was specified in advance, whereas the sequence matching of counterparts and the leader criteria for the other phages (a tailored rule for Atu_ph07 and a cutoff for the rest) were exploratory. In the five further proteomes, control proteins were matched for size and a predicted late promoter.
 - **Outputs** Each candidate protein was scored as detected or undetected in the virions of each phage.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If N-terminal leaders direct thousands of protein families into the heads of some large T4-like phages…*
 
 1. **Do bacteria mimic these leader sequences to smuggle antiviral enzymes into assembling phage heads?** Relying on short tags to load many proteins could expose a virus to sabotage by its host. A leader-bearing host nuclease might enter new heads, be activated by the head protease, and then destroy the packaged DNA. Loading and activation have parallels: mammalian antiviral APOBEC enzymes can be packaged into HIV-1 particles [6], and a bacterial defense nuclease cuts DNA only after its partner protease activates it [7]. Finding leader mimics could reveal immunity that acts inside virions to protect neighboring bacteria.
 2. **Do these phages inject anti-CRISPR proteins, letting a single particle overcome an immune bacterium?** The proteins a virus carries could decide an infection before any viral gene is expressed. In CRISPR-immune *Pseudomonas aeruginosa*, phages that make anti-CRISPR proteins after entry can fail unless several cooperate in one cell [8]. Adding glucose to DNA, as T4 does, hinders only some CRISPR systems [9], so leader-bearing cargo might include ready-made anti-CRISPR proteins, much as T4 injects inhibitors of certain restriction enzymes [10] into *Escherichia coli*. An answer could show whether these phages spread among immune bacteria while too rare to find partners.
+
+### Block `refs`
 
 1. Mullaney & Black 1996, Journal of Molecular Biology. “Capsid Targeting Sequence Targets Foreign Proteins into Bacteriophage T4 and Permits Proteolytic Processing.” Showed that a capsid targeting sequence directed foreign proteins into bacteriophage T4 heads and allowed their proteolytic processing there. [Link](https://doi.org/10.1006/jmbi.1996.0470)
 2. Gonzales et al. 2022, Viruses. “New Insights into the Structure and Assembly of Bacteriophage P1.” The N-terminal 30 residues of P1 DarB directed a reporter protein to the capsid. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC9024508/)
@@ -84,22 +99,22 @@ Candidate cargo was sought in published mass spectrometry data on mature virions
 9. Vlot et al. 2017, Nucleic Acids Research. “Bacteriophage DNA glucosylation impairs target DNA binding by type I and II but not by type V CRISPR–Cas effector complexes.” Glucosylation of phage T4 DNA interfered with type I-E and type II-A CRISPR systems, whereas the type V-A nuclease Cas12a still bound and cleaved glucosylated DNA. [Link](https://doi.org/10.1093/nar/gkx1264)
 10. Silas et al. 2025, Nature Communications. “Anti-restriction functions of injected phage proteins revealed by peeling back layers of bacterial immunity.” The injected T4 proteins Ip2 and Ip3 inhibited distinct subtypes of type IV restriction endonucleases found in wild *Escherichia coli* strains. [Link](https://doi.org/10.1038/s41467-025-63056-3)
 
-### Metagenomic phage contigs
+### Block `dat1`: Metagenomic phage contigs
 
 Contigs of large and huge T4-like phages assembled from metagenomes, including gut phages
 
-### Other phage contigs
+### Block `dat2`: Other phage contigs
 
 8,689 contigs of other phage groups used as a comparison set
 
-### Control genomes
+### Block `dat3`: Control genomes
 
 46 control genomes used as a comparison set
 
-### Cultured phage virion proteomes
+### Block `dat4`: Cultured phage virion proteomes
 
 Published virion protein lists of phages Sajous1 (PMC10892097) and LIMEstone1 (PMC3296691)
 
-### Acknowledgment
+### Block `dat5`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

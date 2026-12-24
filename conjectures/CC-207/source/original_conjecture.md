@@ -1,20 +1,33 @@
-# CC-207: An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain
+# Original Conjecture CC-207 — An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain
 
-- Official URL: https://conjectures.claude.com/genome-gazing/207
-- Catalog version: 3 (2026-12-17T16:21:01Z)
-- Official content_sha256: e58abfd744f861abc9916495906a86f437d6c5fa0641132851a02ad315b986f9
+- **Official URL**: https://conjectures.claude.com/c/207
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:21:01Z
+- **Content SHA-256**: `e58abfd744f861abc9916495906a86f437d6c5fa0641132851a02ad315b986f9`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-locus-chart.svg` | HTTP 200 | 23970 bytes | SHA-256 `4b8a1301c3a11542169f86a1414718890592552f000ff62eaae2b536d30c0b80` | https://conjectures.claude.com/data/c/207/v3/files/4b8a1301c3a11542169f86a1414718890592552f000ff62eaae2b536d30c0b80-23970/figures/ev-locus-chart.svg
+- `figures/ev-nuclei-chart.svg` | HTTP 200 | 30465 bytes | SHA-256 `6905737aacf93c7708559d54e2b6f6c258b2eb1c3b51224d4de35978bb131e85` | https://conjectures.claude.com/data/c/207/v3/files/6905737aacf93c7708559d54e2b6f6c258b2eb1c3b51224d4de35978bb131e85-30465/figures/ev-nuclei-chart.svg
+- `share.png` | HTTP 200 | 40399 bytes | SHA-256 `a3a6f25e828818a984f97ec49021f86d78623f567879196c9c2193e7f7e87367` | https://conjectures.claude.com/data/c/207/v3/files/a3a6f25e828818a984f97ec49021f86d78623f567879196c9c2193e7f7e87367-40399/share.png
+- `figure.svg` | HTTP 200 | 33909 bytes | SHA-256 `e5b064ec838367397d3c0c57c746a09b736cc7d8498f1be5d2fd3c32c8d6a977` | https://conjectures.claude.com/data/c/207/v3/files/e5b064ec838367397d3c0c57c746a09b736cc7d8498f1be5d2fd3c32c8d6a977-33909/figure.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 T cells recognize antigens through receptors whose genes are assembled by rearranging variable (V), diversity (D), and joining (J) segments. Most jawed vertebrates, including sharks, are thought to build these receptors from just four types of chain: alpha, beta, gamma, and delta. If the conjecture is correct, an extra V-D-J locus in some sharks, one that other sharks have lost, would encode a fifth type. Sharks of five orders, including white, sevengill, and Greenland sharks, carry the locus, so it may date back to their common ancestor.
 
+### Block `sum`
+
 T-cell receptor (TCR) chains other than the conventional four have been reported in marsupials, monotremes, and squamate reptiles [1][2][3]. Sharks also make unusual chains, which have antibody-like V domains but still use conventional constant genes [4][5][6]. Genome assemblies of 11 shark species now reveal an extra V-D-J locus whose distinct constant gene encodes an antibody-like domain on a TCR alpha-like membrane anchor. This architecture resembles that of pre-T alpha, a chain of immature T cells. The extra locus was rearranged in 14 of 447 DNA molecules sequenced across its J segment, and it yielded rearranged transcripts in at least seven species. In single-nucleus RNA-seq of spiny dogfish skin, RNA from the locus accompanied T-cell rather than B-cell markers. Lymphocytes of some sharks may therefore rearrange this locus somatically to encode either a fifth TCR-like chain or a relative of pre-T alpha that has a V domain (Fig. 1a).
+
+### Block `fig`
 
 ![Four usual T-cell receptor chains stand on a membrane beside a dashed fifth chain that an extra V-D-J locus found in 11 shark species may encode, above bars showing that the locus rearranges rarely and that its RNA accompanies T-cell rather than B-cell markers in dogfish skin.](figure.svg)
 
 An extra shark locus may encode a fifth T-cell receptor (TCR)-like chain. (a) Its variable (V), diversity (D), joining (J), and constant (C) segments yield rearranged RNA (locus in 11 species; RNA in at least 7). The proposed protein (dashed), shown beside the four conventional chains (also present in sharks), could instead be related to pre-T alpha, a chain of immature T cells. (b) In sevengill shark DNA, 7 of 59 molecules were rearranged at the extra locus, compared with 27 of 56 at a known TCR locus (control). Extra-locus rearrangements, mostly partial, occurred in 14 of 447 molecules from eight species (rearranged molecules in six of them), including sevengill, but in none of 243 further reads (155 from runs without detectable rearrangement of known TCRs). (c) In single-nucleus RNA-seq of spiny dogfish skin (4 animals, pooled), droplets with extra-locus RNA contained 205 T-cell marker transcripts and 1 B-cell marker transcript, compared with 30.1 and 7.9 expected by chance for their sequencing depth. These data do not separate T cells from other leukocytes.
 
-### Genome assemblies of 11 shark species contain an extra V-D-J locus whose constant gene encodes an immunoglobulin domain on a TCR alpha-like membrane anchor.
+### Block `ev-locus`: Genome assemblies of 11 shark species contain an extra V-D-J locus whose constant gene encodes an immunoglobulin domain on a TCR alpha-like membrane anchor.
 
 Searches of cartilaginous fish genomes recovered the complete locus from sharks of five orders. It comprises one to seven TCR-type V genes, one or two D segments, a J segment, and a constant gene (Fig. 2a). The membrane anchor encoded by this gene is TCR alpha-like in two respects. Its connecting peptide is closer in length to that of shark TCR alpha than to that of shark TCR delta, and its transmembrane segment has the arginine and lysine through which human TCRs bind the CD3 and zeta signaling chains (Fig. 2a). By contrast, the extracellular constant domain retains a core tryptophan that alpha and delta almost always lack (Fig. 2b), and in most phylogenetic trees it grouped with the CH1 domain of antibody heavy chains. In 1,260 bony vertebrate genomes, this combination of domain and anchor was found only in genes automatically assigned to the family of pre-T alpha, a chain of immature T cells. Such genes were common even in ray-finned fishes, where an earlier search of five species had not found pre-T alpha [7]. Whatever its ancestry, the shark constant gene shows evidence of purifying selection across seven species of four orders (dN/dS 0.48, 95% interval 0.36–0.64).
 
@@ -29,7 +42,7 @@ An extra shark locus encodes an immunoglobulin domain on a T-cell receptor (TCR)
 - **Method** Assemblies were searched, independently of annotation, for constant-gene exons of every receptor type or, in the six newer assemblies, for known sequences of the locus. A custom program scored a locus as complete if intact V and constant genes lay in order with D and J on one strand. Bony vertebrates were searched for a constant domain of the classic immunoglobulin fold that had an alpha/delta-type transmembrane exon within 12.5 kb downstream. Trees were inferred by maximum likelihood. The five tests and the completeness criteria for the newer assemblies were specified in advance, whereas one search step was exploratory.
 - **Outputs** Completeness and segment counts of the locus in each species, tryptophan presence and tree placement of each domain, architecture matches in each genome, dN/dS with 95% intervals, and the automatic gene models (including XP_078413805.1) found in a search for earlier reports.
 
-### Long DNA reads reveal rare rearrangements of the locus in six of eight shark species, in a pattern that suggests a somatic origin.
+### Block `ev-joints`: Long DNA reads reveal rare rearrangements of the locus in six of eight shark species, in a pattern that suggests a somatic origin.
 
 Of 447 DNA molecules that spanned the J segment of the locus, 14 contained a complete (V to J) or partial junction between gene segments (Fig. 1b). These rearranged molecules came from the Atlantic spiny dogfish and from tope, sand tiger, Greenland, white, and sevengill sharks. Across five sevengill sequencing runs, the locus was rearranged less often (7 of 59 reads) than a known cluster of TCR J segments (27 of 56 reads; Fig. 1b). With a sixth run, in which that cluster showed only one junction, the locus count was 7 of 78 reads. Two observations suggest that the junctions were somatic rather than inherited. First, the junctions lay among many unrearranged molecules, whereas an inherited junction would be present in all reads of its haplotype. Second, a single sevengill shark had seven different junctions, too many for two alleles to explain. The junctions were not copies of spliced RNA either, because every rearranged read continued into the intron after J. Instead, they resembled those made by the RAG recombinase at known receptor loci, in that each had lost both recombination signal sequences and the DNA between them.
 
@@ -40,7 +53,7 @@ Of 447 DNA molecules that spanned the J segment of the locus, 14 contained a com
 - **Method** Reads that spanned J and the following intron were aligned to the locus of the same animal or, for the Greenland shark, of another individual. Junctions were called by partly exploratory criteria, some chosen post hoc, and noisy Atlantic spiny dogfish and white shark reads (about 10% error) were scored separately. Rearrangements at the known sevengill J cluster were identified by sequence patterns. In three species, a separate program counted breaks at least 50 nucleotides long, both upstream of J and in a control region 150–1,250 nucleotides downstream. The comparison of rates per chromosome in the further reads was specified in advance for the white shark and exploratory for the Greenland shark.
 - **Outputs** Numbers of rearranged and unrearranged molecules in each species, the segments joined at each junction, and its reading frame where readable.
 
-### Bulk RNA-seq shows that at least seven shark species transcribe the rearranged locus and that in-frame junctions are overrepresented in some samples.
+### Block `ev-junctions`: Bulk RNA-seq shows that at least seven shark species transcribe the rearranged locus and that in-frame junctions are overrepresented in some samples.
 
 Rearranged transcripts of the locus were found in the Pacific spiny dogfish and in mako, white, Greenland, sevengill, sand tiger, and frilled sharks (Fig. 1a). By chance, about one-third of their V(D)J junctions would preserve the reading frame. However, in a reanalysis of reads from the frilled shark [9], whose locus is known from RNA alone, two-thirds of the distinct junctions (22 of 33) were in frame without a stop codon. In-frame junctions also predominated in the white shark (4 of 4), in the sevengill shark (15 of 18), and, less clearly, in Greenland sharks, where one animal supplied most of the junctions. Such an excess of in-frame junctions would be expected if cells that use the protein were selected.
 
@@ -51,7 +64,7 @@ Rearranged transcripts of the locus were found in the Pacific spiny dogfish and 
 - **Method** Distinct junctions were counted in each species and scored for reading frame. Frilled shark junctions had to include the J segment of the locus, and sevengill junctions had to include any 10 nucleotides of J. These two criteria and the reported mako counts were exploratory. In spiny dogfish, counts for the locus were fitted to those for TCR and B-cell genes with a Poisson model, as specified in advance.
 - **Outputs** Distinct junctions and their in-frame fraction in each species, the splicing state of each mako transcript, and the share of bulk RNA from the locus attributed to T-cell genes.
 
-### Single-nucleus RNA-seq of dogfish skin links transcription of the locus to T-cell rather than B-cell markers.
+### Block `ev-nuclei`: Single-nucleus RNA-seq of dogfish skin links transcription of the locus to T-cell rather than B-cell markers.
 
 Droplet-based data pooled from four Atlantic spiny dogfish [10] were reanalyzed to determine which cells of this shark transcribe the locus. Droplets with RNA from the locus contained a total of 205 T-cell marker transcripts (counted as unique molecular identifiers), compared with 30.1 expected for their sequencing depth (Fig. 1c). By contrast, they contained only 1 B-cell marker transcript, compared with 7.9 expected (*P* = 0.02–0.03 in depth-matched draws), a deficit that droplets with epithelial or fibroblast transcripts often also showed. All 159,419 droplets, most of them nonimmune, were also classified by their markers. The class defined by T-cell markers comprised only 1,183 nuclei, yet it contained 40 of the 178 transcripts from the locus. Compared with droplets that had the leukocyte marker *PTPRC* but no T-cell or B-cell markers, this class was enriched 4.5- to 9.2-fold for RNA from the known TCR constant genes and 3.3-fold for RNA from the locus (*P* = 0.0003; Fig. 3).
 
@@ -66,12 +79,14 @@ In single-nucleus RNA-seq of spiny dogfish skin, RNA from the extra V-D-J locus 
 - **Method** Reads were identified by unique 22-mers and checked with blastn, and the locus was counted on both strands from J through the transmembrane exon. The T-cell panel was *CD3E*, *CD247*, *ZAP70*, *ITK*, *UBASH3A*, *SKAP1*, *CD2*, *CD96*, *LCK*, and *DOCK10*, and the B-cell panel was *CD79B*, *PAX5*, *BLNK*, and *BANK1*. Marker counts in droplets with RNA from the locus were compared with 10,000 depth-matched draws. A nucleus was classed if it had two markers of one panel and a fourfold UMI excess over the other, and classes were compared by one-sided exact conditional binomial tests. Classes, thresholds, and control criteria were fixed with knowledge of the marker counts and pooled locus counts, but before locus UMIs were counted per nucleus. The depth-matched test of B-cell marker depletion was exploratory, as was the count of five further leukocyte genes (*ITGB2*, *SYK*, *LYN*, *PIK3AP1*, and *CIITA*: 37 UMIs against 23.1 expected; *ITGB2* gave 23 of the 37; *SYK*, *LYN*, and *PIK3AP1*, richest in nuclei with B-cell markers, gave 12 against 8.8 expected).
 - **Outputs** UMIs of the locus and control genes in each nucleus, their rates per 10,000 UMIs by class, and coexpression of the locus with known TCR constant genes.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an extra locus in some sharks encodes a fifth T-cell receptor-like chain…*
 
 1. **Does the fifth chain pair with TCR beta?** Some sharks may break an ancient pairing rule that shapes what T cells recognize. V-D-J chains normally take partners without D segments: marsupial TCR mu pairs with gamma [11], and a putative lizard chain is predicted to pair with alpha [3]. Yet the shark chain’s constant domain and alpha-like anchor together resemble pre-T alpha, which in humans and mice binds beta [7], itself a V-D-J chain. Pairing with beta rather than gamma could define a T-cell lineage whose D segments diversify both halves of the antigen-binding site.
 2. **Did sharks that lost the fifth chain also lose a molecule that it recognizes?** Immunity may evolve in modules, discarding a receptor and its target together. Mammals without the V gene *TRAV1* also lack its MHC-like target, MR1 [12], and laboratory rodents lost one gamma-delta receptor along with butyrophilin-3 [13], which helps activate that receptor in humans. Sharks have lost the extra locus at least four times, and its few V genes may likewise favor one target despite varied junctions. An MHC-like or butyrophilin gene missing from the same sharks could point to what the fifth chain detects.
+
+### Block `refs`
 
 1. Parra et al. 2007, Proceedings of the National Academy of Sciences. “A unique T cell receptor discovered in marsupials.” Identified an additional marsupial T cell receptor chain, TCRmu, using somatically recombined or germline-prejoined V, D, and J segments, lacking eutherian homologs but resembling a shark TCRdelta isoform. [Link](https://doi.org/10.1073/pnas.0609106104)
 2. Morrissey et al. 2023, Immunogenetics. “Comparative genomics of the T cell receptor μ locus in marsupials and monotremes.” Compared the TCRμ locus across opossum, Tasmanian devil, and platypus genomes, finding lineage-specific duplications and results consistent with an ancestral cluster organization in γμ T cells unique to non-eutherian mammals. [Link](https://doi.org/10.1007/s00251-023-01320-w)
@@ -87,7 +102,7 @@ In single-nucleus RNA-seq of spiny dogfish skin, RNA from the extra V-D-J locus 
 12. Boudinot et al. 2016, Proceedings of the National Academy of Sciences. “Restricting nonclassical MHC genes coevolve with TRAV genes used by innate-like T cells in mammals.” Among mammals, *TRAV1*, a V gene of mucosal-associated invariant T cells, was absent only from species lacking MR1, which presents microbial metabolites to those cells. [Link](https://doi.org/10.1073/pnas.1600674113)
 13. Karunakaran and Herrmann 2014, Frontiers in Immunology. “The Vγ9Vδ2 T Cell Antigen Receptor and Butyrophilin-3 A1: Models of Interaction, the Possibility of Co-Evolution, and the Case of Dendritic Epidermal T Cells.” The Vγ9, Vδ2, and butyrophilin-3 genes were all lost in laboratory rodents and lagomorphs but tended to be conserved together in other species, suggesting coevolution. [Link](https://doi.org/10.3389/fimmu.2014.00648)
 
-### Shark genome assemblies
+### Block `dat1`: Shark genome assemblies
 
 Assemblies of the eleven carrier species, including *Squalus acanthias* and *Carcharias taurus*
 
@@ -104,7 +119,7 @@ Assemblies of the eleven carrier species, including *Squalus acanthias* and *Car
 - [GCA_051313645.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051313645.2/)
 - [GCA_055471145.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055471145.1/)
 
-### Long DNA reads
+### Block `dat2`: Long DNA reads
 
 Long DNA reads of sevengill, tope, Greenland, sand tiger, prickly, and white sharks and *Squalus acanthias*
 
@@ -140,7 +155,7 @@ Long DNA reads of sevengill, tope, Greenland, sand tiger, prickly, and white sha
 - [SRR24822414](https://www.ncbi.nlm.nih.gov/sra/?term=SRR24822414)
 - [SRR25746021](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25746021)
 
-### Shark RNA reads
+### Block `dat3`: Shark RNA reads
 
 RNA of mako, white, Greenland, and sevengill sharks and the frilled shark *Chlamydoselachus anguineus*
 
@@ -168,14 +183,14 @@ RNA of mako, white, Greenland, and sevengill sharks and the frilled shark *Chlam
 - [DRR400778](https://www.ncbi.nlm.nih.gov/sra/?term=DRR400778)
 - [DRR400779](https://www.ncbi.nlm.nih.gov/sra/?term=DRR400779)
 
-### Dogfish skin nuclei
+### Block `dat4`: Dogfish skin nuclei
 
 Single-nucleus RNA of *Squalus acanthias* skin, four animals
 
 - [GSE313154](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313154)
 - [PRJNA1378720](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1378720)
 
-### Dogfish bulk RNA
+### Block `dat5`: Dogfish bulk RNA
 
 Bulk RNA of *Squalus acanthias* organs and *Squalus suckleyi* kidneys
 

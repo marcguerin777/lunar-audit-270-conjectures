@@ -1,20 +1,33 @@
-# CC-270: A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein
+# Original Conjecture CC-270 — A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein
 
-- Official URL: https://conjectures.claude.com/genome-gazing/270
-- Catalog version: 1 (2026-12-17T16:21:40Z)
-- Official content_sha256: d18951086a9534d358b17b915ca0f70fcd14eddf8db51175dedfdd4c8c8a7449
+- **Official URL**: https://conjectures.claude.com/c/270
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:21:40Z
+- **Content SHA-256**: `d18951086a9534d358b17b915ca0f70fcd14eddf8db51175dedfdd4c8c8a7449`
 
-## Verbatim Catalog Text
+## Official Published Figures (4 files, SHA-256 verified)
+
+- `figures/ev-core-chart.svg` | HTTP 200 | 37073 bytes | SHA-256 `9abc15c7c9f53872e633a60d020f077e23679f424e93266285ef509bde54955e` | https://conjectures.claude.com/data/c/270/v1/files/9abc15c7c9f53872e633a60d020f077e23679f424e93266285ef509bde54955e-37073/figures/ev-core-chart.svg
+- `figure.svg` | HTTP 200 | 51739 bytes | SHA-256 `9b630a23ec6a96c61a941e93242a952f2e752a03110944b981a3680d00d4516b` | https://conjectures.claude.com/data/c/270/v1/files/9b630a23ec6a96c61a941e93242a952f2e752a03110944b981a3680d00d4516b-51739/figure.svg
+- `figures/ev-fold-structure.svg` | HTTP 200 | 108001 bytes | SHA-256 `c6dfb47e7b7393a16a5bd98691aa2d72786cf952a4f240cd2f9d070be6182b18` | https://conjectures.claude.com/data/c/270/v1/files/c6dfb47e7b7393a16a5bd98691aa2d72786cf952a4f240cd2f9d070be6182b18-108001/figures/ev-fold-structure.svg
+- `share.png` | HTTP 200 | 46795 bytes | SHA-256 `dd84a4aeb87d938b299bbca5968dbea76aaff5afc046d9ebff496a5fbecab5df` | https://conjectures.claude.com/data/c/270/v1/files/dd84a4aeb87d938b299bbca5968dbea76aaff5afc046d9ebff496a5fbecab5df-46795/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Some bacterial pathogens manipulate host chromatin by delivering proteins that chemically modify histones. Bacteria can also fire cargo proteins into other cells through phage-tail-like syringes called contractile injection systems. If the conjecture is correct, such a system in one bacterium from deep-sea sediment would carry a protein that itself contains the core of histone H2A. Bacteria could thus interfere with another cell’s chromatin by supplying a histone instead of modifying one.
 
+### Block `sum`
+
 Bacterial effectors can modify host histones [1], and some viruses encode eukaryote-like histones that are thought to enter host chromatin [2]. One contig from a deep-sea sediment metagenome now reveals a eukaryote-like histone encoded in a bacterial gene cluster for a largely complete contractile injection system. At the end of this cluster, where cargo genes usually lie [3], are three genes whose products share an N-terminal region. One of these predicted cargo proteins ends in the folded core of histone H2A, matching *Xenopus* H2A at 48 of 85 aligned residues. Close copies of this H2A fusion gene occur in independent DNA samples from clam shells, again near genes of the same cluster. Related fusion proteins span three bacterial phyla and largely retain the surface through which H2A pairs with histone H2B. Together, gene position and the shared N-terminal region suggest that the sediment bacterium’s injection system may carry the H2A fusion protein as cargo (Fig. 1a).
+
+### Block `fig`
 
 ![Whereas some pathogens deliver effectors that modify a histone, a deep-sea bacterium encodes an injection system that may carry a histone H2A fusion protein into another cell, shown above a map comparing the protein with two predicted cargoes and Xenopus H2A and bars showing that bacterial H2As largely retain the surface that contacts H2B.](figure.svg)
 
 A deep-sea bacterium may load its contractile injection system, a phage-tail-like syringe, with a histone H2A fusion protein. (a) Some bacterial pathogens deliver effectors that modify host histones, whereas this bacterium could supply a histone to target-cell chromatin. The bacterium’s genes are seen in a sediment metagenome (solid outlines), but loading, firing, and a eukaryotic target are proposed (dashed). (b) The fusion protein shares its N-terminus with two predicted cargo proteins encoded beside it, suggesting that it too is cargo. Its C-terminus resembles the folded core of *Xenopus* H2A (48 of 85 residues identical). (c) Bars show mean amino acid identity to *Xenopus* H2A at the surface that contacts histone H2B. Identity is 69% in seven bacterial H2A cores from this protein family and 60% in the controls, 18 eukaryotic nucleosomal H2As that are equally divergent overall. This margin depends on the controls chosen, and pairing with H2B is untested.
 
-### A deep-sea sediment metagenome encodes a largely complete injection system whose predicted cargo includes a protein with a histone H2A core.
+### Block `ev-contig`: A deep-sea sediment metagenome encodes a largely complete injection system whose predicted cargo includes a protein with a histone H2A core.
 
 One 52.5-kb contig from a flavobacterium-like organism carries a gene cluster for the sheath, tube, spike, baseplate, tape measure, and ATPase of an injection system. Three genes at the end of this cluster, the usual position for cargo [3], each encode the cargo-associated domain DUF4157. In the related system AlgoCIS, cargo loading requires an N-terminal sequence [4]. The three sediment proteins share an N-terminal region (57–65% identity) but differ beyond it, a pattern that supports a common role as cargo. In the middle protein, the shared region is fused to an uncharacterized domain of about 360 residues and then to an H2A core (Fig. 1b). This core matches *Xenopus* H2A at 48 of 85 aligned residues. Despite this resemblance, the core does not appear to derive from contaminating eukaryotic DNA, because GC content at third codon positions is uniform across the gene’s three parts (0.31–0.32). Misassembly is also unlikely, as read pairs bridge every junction from the ATPase gene through the core. Moreover, close copies of almost the whole gene (86–89% nucleotide identity) occur in DNA from clam shells sampled by two other projects, again near genes of the same cluster. The H2A core thus appears to be a genuine part of this bacterial protein.
 
@@ -25,7 +38,7 @@ One 52.5-kb contig from a flavobacterium-like organism carries a gene cluster fo
 - **Method** Public ENA, JGI IMG, and Logan assemblies were searched by sequence to retrieve the contigs. The encoded proteins were annotated with Pfam domains, including DUF4157 (PF13699) and Histone (PF00125), at the gathering thresholds. As a control for contamination, GC content at third codon positions (GC3) was calculated for each gene and gene part. As a control for misassembly, read pairs and exact 70-base sequences that span junctions were counted in the raw reads. The search for a tail fiber gene used Pfam DUF6519 and three profiles of genes at the fiber position in other clusters (E ≤ 1e−5). AlgoCIS was chosen for comparison because its cluster also encodes the ATPase, unlike that of a similarly close system anchored inside *Anabaena* cells.
 - **Outputs** A map of the contig’s 35 genes, the domains of each protein, GC3 values and the sequence identity between copies of the fusion gene.
 
-### Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that spans three bacterial phyla.
+### Block `ev-family`: Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that spans three bacterial phyla.
 
 Public genomes and metagenomes were searched for relatives of the sediment protein, using the 360-residue domain that precedes its H2A core. Of the 94 proteins recovered, nine (including the sediment protein) end in an H2A core. Three of the nine are encoded on contigs that could be classified, and each comes from a different phylum (Bacteroidota, Acidobacteriota, or Pseudomonadota). This distribution argues against contamination, because stray eukaryotic DNA would not attach H2A to the same domain in such distantly related bacteria. Moreover, GC content at third codon positions varies widely among the seven complete cores (0.32–0.95), yet in each case it matches that of the rest of the gene. Thus, although eukaryote-like histones in prokaryotes have been treated as likely contaminants [6], these H2A cores appear to have long resided in bacteria.
 
@@ -36,7 +49,7 @@ Public genomes and metagenomes were searched for relatives of the sediment prote
 - **Method** The 360-residue domain served as the query for sequence searches (E ≤ 1e−5, top 150 hits) and for a profile search (E ≤ 1e−3). Pfam domains were assigned (JGI already labels one member “histone H3/H4”), and DIAMOND classified contigs. Reads of the PRJNA994118 and PRJNA1512185 runs were assembled with a custom program. Genes were called with Pyrodigal, aligned to the sediment proteins, and assigned domains with Pfam 39.0. The algal contigs were found with residues 191–686 of the sediment protein as query. Four distinct read pairs link the 19.6-kb algal contig (fusion gene; about sixfold depth) to the 2.8-kb contig (cap gene) across a gap of about 85 bases. The search for a histone-fold partner, which included ten positive controls, covered 151 proteins on six contigs (five with a fusion gene). A genome-wide search covered all predicted proteins and all six-frame open reading frames of at least 40 residues in the *Duganella* genome and in the *Flavivirga* metagenome-assembled genome GCA_983167995.1 (430 scaffolds; PRJEB73266), whose sequence CFAFJS010000015.1 is the sediment contig. It used 15 Pfam 39.0 histone-fold profiles and a profile built from 165 non-vertebrate H2B sequences (HMMER, E ≤ 1e−3). Together, these 16 profiles recovered all 150 test sequences made from *Xenopus* H2B by BLOSUM62-weighted substitution (50 each at 45%, 35%, and 25% identity; Pfam profiles alone, 66–88% at 45%). With unweighted substitution, they recovered 96–100%, 34–46%, and 0–2%. For the phylogenetic analysis, sequences were aligned with MAFFT L-INS-i, and trees were inferred from 86 columns with IQ-TREE (LG+G4).
 - **Outputs** The domain architecture of each protein, the GC content at third codon positions for each domain, the phylum of each classifiable contig and five gene neighborhoods.
 
-### Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.
+### Block `ev-folds`: Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.
 
 To find other predicted cargo that ends in a histone, about 66.7 million representative protein models were screened for the cargo-associated domain DUF4157. This screen yielded 4,528 proteins with a C-terminal region suitable for structural comparison, and in only one did this region match a histone. That protein, from the cultured bacterium *Duganella* sp. CF458, is one of the nine H2A fusion proteins found in the sediment protein’s family (Fig. 2). The 360-residue domain that precedes its H2A core was examined for clues to function, but neither profile nor structure searches identified a characterized relative. The screen thus found a C-terminal histone only in this family, where it adjoins a domain of unknown function.
 
@@ -51,7 +64,7 @@ A *Duganella* fusion protein’s predicted C-terminal region resembles histone H
 - **Method** Chains with DUF4157 (Pfam eCIS_core) were identified at the gathering threshold. A C-terminal region was considered suitable if it had at least 50 residues, with at least 45 packed in the model. Foldseek was used to compare the C-alpha trace of each such region with the predicted structures. For the 360-residue domain, HHsearch was run against 30,134 Pfam profiles, and the model was compared with both the predicted and the PDB structures.
 - **Outputs** For each C-terminal region, whether it matched a histone fold; for the 360-residue domain, the results of the profile and structure searches.
 
-### In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that contacts H2B but lack most contacts with H3 and H4.
+### Block `ev-core`: In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that contacts H2B but lack most contacts with H3 and H4.
 
 The seven complete bacterial cores were compared with *Xenopus* H2A, surface by surface, to infer which partners they could still bind. The best-conserved surface is the acidic patch, a binding site for many chromatin proteins. Although the cores have diverged widely from one another (mean identity 49%), five of the patch’s six residues are invariant among them. The patch averages 90% identity to *Xenopus* H2A, compared with 22% in three short H2A variants whose patch is not functional (Fig. 3a). The face that contacts H2B is also largely retained, with 69% identity, compared with 60% in a control set of equally divergent nucleosomal H2As (Figs. 1c, 3a). By contrast, the cores end early or diverge at the C-terminus and align at only 1–7 of the 20 positions at which H2A contacts H3 and H4, whereas the nucleosomal H2As cover at least half (Fig. 3b). This loss need not keep the cores out of chromatin, because H2A without its C-terminal docking domain still forms nucleosomes, with partly unwrapped DNA [8]. Overall, the pattern of conservation fits pairing with a eukaryotic H2B. A core paired in this way could serve as a decoy in nucleosomes, sequester proteins that bind the patch, or guide the adjoining 360-residue domain into the nucleus.
 
@@ -66,12 +79,14 @@ Aligned bacterial H2A cores largely retain two binding surfaces but do not align
 - **Method** After alignment to *Xenopus* H2A, the seven cores were compared pairwise over residues 18–96. H2A residues were assigned to regions using 1KX5, and mean identity to *Xenopus* H2A was then calculated by region for the cores and, to control for overall divergence, for the nucleosomal H2As. The type of each nucleosomal H2A was taken from its best-scoring match among named H2A.Z and canonical sequences. Pairing with H2B was modeled with ESMFold2, using an archaeal histone as a control.
 - **Outputs** Each group’s mean identity to *Xenopus* H2A by region, the invariant positions of the alignment and the number of H3-H4 contact positions in each sequence.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a deep-sea bacterium loads its injection system with a protein containing histone H2A…*
 
 1. **Does pairing with the target cell’s histone H2B switch on the injected protein?** A histone, best known for packaging DNA, could instead signal to a bacterial protein that it has reached a eukaryote. *Pseudomonas aeruginosa* uses other host proteins as cues, injecting enzymes activated by actin filaments [10] or by ubiquitin [11]. The bacterial H2A cores largely retain the surface that binds H2B, so pairing might likewise activate the uncharacterized domain fused to them. Such a switch could explain how bacteria tolerate making potentially toxic proteins, including a predicted nuclease that also ends in H2A.
 2. **Does the injected histone defend bacterial populations against the protists that graze on them?** Bacterial manipulation of chromatin is known mainly from pathogens, but it may also be a defense against being eaten. Injection systems like this one are enriched in environmental microbes [3], and a *Vibrio cholerae* strain attacks amoebae [12] with a related system. Each syringe probably holds few H2A molecules, but a protist swallowing whole bacteria could receive many syringes and supply the partner histone, H2B. Protection against unrelated grazers could show that exploiting conserved histones lets one protein counter many predators.
+
+### Block `refs`
 
 1. Hanford et al. 2021, PLoS Pathogens. “Bacterial nucleomodulins: A coevolutionary adaptation to the eukaryotic command center.” This review surveyed bacterial nucleomodulins, including effectors that methylate (*Legionella* RomA, *Chlamydia* NUE, and *Mycobacterium* Rv1988), acetylate, or cleave host histones and alter chromatin. [Link](https://doi.org/10.1371/journal.ppat.1009184)
 2. Talbert et al. 2022, Epigenetics & Chromatin. “Viral histones: pickpocket’s prize or primordial progenitor?” This review surveyed viral histones, proposing that host-like singlets such as bracovirus H4 enter host chromatin as weapons suppressing immunity, while divergent doublets package viral genomes. [Link](https://doi.org/10.1186/s13072-022-00454-7)
@@ -86,7 +101,7 @@ Aligned bacterial H2A cores largely retain two binding surfaces but do not align
 11. Anderson et al. 2011, Molecular Microbiology. “Ubiquitin and ubiquitin‐modified proteins activate the Pseudomonas aeruginosa T3SS cytotoxin, ExoU.” Ubiquitin and ubiquitylated proteins activated the *Pseudomonas aeruginosa* effector ExoU, whose phospholipase activity was detectable in vitro only with a eukaryotic cofactor. [Link](https://doi.org/10.1111/j.1365-2958.2011.07904.x)
 12. Pukatzki et al. 2006, Proceedings of the National Academy of Sciences. “Identification of a conserved bacterial protein secretion system in Vibrio cholerae using the Dictyostelium host model system.” A *Vibrio cholerae* strain required its type VI secretion genes for contact-dependent toxicity toward *Dictyostelium discoideum* amoebae. [Link](https://doi.org/10.1073/pnas.0510322103)
 
-### Sediment metagenome contig
+### Block `dat1`: Sediment metagenome contig
 
 52.5-kb assembled contig with the injection-system genes and the H2A-ended cargo gene
 
@@ -94,14 +109,14 @@ Aligned bacterial H2A cores largely retain two binding surfaces but do not align
 - [SAMN12826204](https://www.ncbi.nlm.nih.gov/biosample/SAMN12826204)
 - [PRJEB73266](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB73266)
 
-### Second assembly reads
+### Block `dat2`: Second assembly reads
 
 Second assembly, probably of the same sediment reads, recovering most of the cargo gene
 
 - [SRR10168431](https://www.ncbi.nlm.nih.gov/sra/?term=SRR10168431)
 - [PRJNA573810](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA573810)
 
-### Related gene records
+### Block `dat3`: Related gene records
 
 Metagenome contigs and a cultured *Duganella* genome carrying H2A-ended relatives
 
@@ -113,7 +128,7 @@ Metagenome contigs and a cultured *Duganella* genome carrying H2A-ended relative
 - [WP_090445769.1](https://www.ncbi.nlm.nih.gov/protein/WP_090445769.1)
 - [GCF_900113115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900113115.1/)
 
-### Coral and annelid contigs
+### Block `dat4`: Coral and annelid contigs
 
 Coral contig with a second H2A core on a nuclease gene; annelid contigs with part of the same cluster
 
@@ -124,7 +139,7 @@ Coral contig with a second H2A core on a nuclease gene; annelid contigs with par
 - [SAMEA115049294](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115049294)
 - [PRJEB72614](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB72614)
 
-### Shell DNA contigs
+### Block `dat5`: Shell DNA contigs
 
 Short contigs from clam and quahog shell DNA carrying close copies of the H2A-ended gene
 
@@ -133,18 +148,18 @@ Short contigs from clam and quahog shell DNA carrying close copies of the H2A-en
 - [ERR3712277](https://www.ebi.ac.uk/ena/browser/view/ERR3712277)
 - [PRJEB35671](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB35671)
 
-### Nucleosome structure
+### Block `dat6`: Nucleosome structure
 
 Nucleosome core particle used to assign H2A contact residues
 
 - [1KX5](https://www.rcsb.org/structure/1KX5)
 
-### Structures shown
+### Block `dat7`: Structures shown
 
 Experimental structures and predicted models drawn in the figures
 
 - [AF-A0A1I2WKQ9](https://alphafold.ebi.ac.uk/entry/A0A1I2WKQ9)
 
-### Acknowledgment
+### Block `dat8`: Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

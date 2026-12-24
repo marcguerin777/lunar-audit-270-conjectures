@@ -1,20 +1,37 @@
-# CC-024: A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes
+# Original Conjecture CC-024 — A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/24
-- Catalog version: 5 (2026-12-17T16:18:57Z)
-- Official content_sha256: b6980bfc8013c397e560341b677bd8790f721014bcc2fffe294d3cffa12c0b00
+- **Official URL**: https://conjectures.claude.com/c/24
+- **Catalog Version**: v5 | **Released**: 2026-12-17T16:18:57Z
+- **Content SHA-256**: `b6980bfc8013c397e560341b677bd8790f721014bcc2fffe294d3cffa12c0b00`
 
-## Verbatim Catalog Text
+## Official Published Figures (8 files, SHA-256 verified)
+
+- `figures/ev-guides-chart.svg` | HTTP 200 | 34457 bytes | SHA-256 `042f5319264974c6dc97e959c8ee006e212db88a1f9cd3a1f0d26af18931d30c` | https://conjectures.claude.com/data/c/24/v5/files/042f5319264974c6dc97e959c8ee006e212db88a1f9cd3a1f0d26af18931d30c-34457/figures/ev-guides-chart.svg
+- `figures/ev-transcripts-chart.svg` | HTTP 200 | 21522 bytes | SHA-256 `1ed625b317cd1904c795dd89151fd2b3df488d25488a1fdfdde54cf45a774b39` | https://conjectures.claude.com/data/c/24/v5/files/1ed625b317cd1904c795dd89151fd2b3df488d25488a1fdfdde54cf45a774b39-21522/figures/ev-transcripts-chart.svg
+- `figures/ev-joints-chart.svg` | HTTP 200 | 18941 bytes | SHA-256 `29f9a77297c2c66ec5b8810a36b4fa8687b6b8a5a183e006fc17ce559294f7a4` | https://conjectures.claude.com/data/c/24/v5/files/29f9a77297c2c66ec5b8810a36b4fa8687b6b8a5a183e006fc17ce559294f7a4-18941/figures/ev-joints-chart.svg
+- `figures/ev-absence-chart.svg` | HTTP 200 | 18601 bytes | SHA-256 `73ffc2f1afdebd8c27f02a2ae6f7bb12ce98d9b6ea6450d491862ee79b82ec61` | https://conjectures.claude.com/data/c/24/v5/files/73ffc2f1afdebd8c27f02a2ae6f7bb12ce98d9b6ea6450d491862ee79b82ec61-18601/figures/ev-absence-chart.svg
+- `figures/ev-soilcoral-chart.svg` | HTTP 200 | 19004 bytes | SHA-256 `9822a64c2b60a035e2b3d50e941fb2ba327cdf1b99e76b7551edadcc64773b9f` | https://conjectures.claude.com/data/c/24/v5/files/9822a64c2b60a035e2b3d50e941fb2ba327cdf1b99e76b7551edadcc64773b9f-19004/figures/ev-soilcoral-chart.svg
+- `figure.svg` | HTTP 200 | 39682 bytes | SHA-256 `a1eb0e9269121fdcea6971c3865748c6f53497f586e78ff2e514b93401094729` | https://conjectures.claude.com/data/c/24/v5/files/a1eb0e9269121fdcea6971c3865748c6f53497f586e78ff2e514b93401094729-39682/figure.svg
+- `figures/ev-marine-chart.svg` | HTTP 200 | 32251 bytes | SHA-256 `b16bd48341534cb59dc5801aa2d08c734710054a15f5715cc545b417780f79dc` | https://conjectures.claude.com/data/c/24/v5/files/b16bd48341534cb59dc5801aa2d08c734710054a15f5715cc545b417780f79dc-32251/figures/ev-marine-chart.svg
+- `share.png` | HTTP 200 | 57488 bytes | SHA-256 `fd96e5f47df088c169f33acb18c9ccceda88b91f40f28e70b9ff2365c1fee64d` | https://conjectures.claude.com/data/c/24/v5/files/fd96e5f47df088c169f33acb18c9ccceda88b91f40f28e70b9ff2365c1fee64d-57488/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Messenger RNAs are normally copied from genes. Even in trypanosome mitochondria, where guide RNAs edit transcripts by directing the insertion and deletion of uridine (U), a gene supplies every A, C, and G. If the conjecture is correct, overlapping guide RNAs in a marine relative of trypanosomes would act as templates for all four nucleotides, providing most of the coding sequence of several mRNAs. A cell could thus inherit the sequence of a protein without inheriting a gene for it.
 
+### Block `sum`
+
 Trypanosomes and other kinetoplastid protists normally encode their mitochondrial mRNAs in ordinary genes or in cryptogenes, which lack the uridines (U) that editing later inserts [1][2][3]. However, seawater DNA from the wild lineage of one cultured kinetoplastid, strain 10D, did not yield ordinary genes or U-less cryptogenes for six of these mRNAs, including *cox1* (Fig. 1b). Instead, this DNA encodes overlapping guide RNAs that match all six and cover 522 codons of *cox1*. In RNA-seq data, both 10D and a sister species express such guides, yet neither shows the partly edited, U-poor transcripts that cryptogenes should produce. The sister species does show unfinished mRNAs, whose partial coding sequences mostly terminate where a guide’s match ends, as expected if assembly proceeds one guide at a time. Similar signs appear in kinetoplastids from corals, soil, and other seas, and in two of them some unfinished mRNAs carry extra A, C, or G bases that match a guide. Thus, rather than using ordinary genes or cryptogenes, strain 10D may build at least six mitochondrial mRNAs largely from overlapping guide templates that specify all four nucleotides (Fig. 1a).
+
+### Block `fig`
 
 ![Trypanosome guide RNAs add only U, whereas in marine kinetoplastid 10D no gene was found and guides may add all four nucleotides. In four proposed steps, a guide pairs behind the mRNA’s leader, a cut opens a gap, the gap is filled and sealed, and new bases dock the next guide, with bar charts showing no gene fragments found against 150 to 350 expected, controls included, and unfinished mRNAs stopping at guide template ends more often than by chance.](figure.svg)
 
 Kinetoplastid strain 10D may build six mitochondrial mRNAs (*cox1* and five others) largely from guide RNA templates. Dashes mark what is proposed, expected, or not found. (a) Trypanosome guides direct only uridine (U) editing, whereas 10D guides would specify all four nucleotides. A guide pairs behind the leader (1), cutting opens a gap (2), templated filling and sealing close it (3), and new bases dock the next guide (4, second guide not shown). Cutting, gap, filling, sealing and their order are proposed, the enzymes unknown. Sequences are from 10D *cox1*, its leader’s last 12 bases and guide genes of 10D’s species. These intermediates and their pairing are illustrative. In 10D’s lineage, 210 overlapping guides cover 522 *cox1* codons. (b) Seawater DNA yielded no fragments of ordinary genes or cryptogenes (genes lacking the uridines that editing inserts) for these mRNAs in 10D’s lineage, compared with about 350 and 175 expected at rRNA gene abundance. Control genes, which encode a sister species’ guideless mRNAs, also yielded none, compared with about 150 expected, so the search could miss genes. (c) In unfinished mRNAs of the sister species, a shared 5′ leader (stub) joins a partial coding sequence. Of 164 such junctions, 112 fall at the 3′ end of a guide’s template (the region pairing exactly with the mRNA), compared with 41–55 (range, open box) expected by chance, consistent with assembly one guide at a time.
 
-### Seawater DNA encodes overlapping guide RNAs that match six mitochondrial mRNAs of strain 10D in all four nucleotides.
+### Block `ev-guides`: Seawater DNA encodes overlapping guide RNAs that match six mitochondrial mRNAs of strain 10D in all four nucleotides.
 
 The mRNAs of cultured 10D, a free-living kinetoplastid of the neobodonid group [4], were compared with guide genes from its wild lineage. Each guide gene carries a variable insert between constant flanks, and these inserts matched short stretches of the *cox1*, *cob*, *nad1*, *nad4*, *nad5*, and *nad7* mRNAs. In a Black Sea metagenome, 2,112 of 4,809 distinct inserts matched an mRNA, whereas only 7 matched reversed controls (Fig. 2a). Because neighboring inserts overlap, 210 inserts from three studies could be joined into a chain that tiles 522 *cox1* codons. This chain is 97.8% identical to the culture’s mRNA in the region compared. It also runs for 1,603 nucleotides without a stop codon, whereas chains of scrambled inserts reached at most 290 nucleotides (Fig. 2b). The pattern of base pairing suggests how the guides could act. Over the first 20 insert positions, a guide pairs almost exactly with the mRNA. Over the next nine, the guide often forms G:U wobble pairs (40% of possible sites) but rarely forms the corresponding A:C mismatches (2.9%). Wobble pairs can hold a guide in place but are too ambiguous to specify a nucleotide. A guide could therefore anchor on the finished part of an mRNA by wobble pairing and specify the next nucleotides by exact pairing, the reverse of how conventional guides work.
 
@@ -29,7 +46,7 @@ Guide RNA genes from seawater match six mitochondrial mRNAs of kinetoplastid str
 - **Method** Custom programs used the constant flanks to extract inserts from raw reads. An insert counted as matching if its positions 3–18 were identical to an mRNA. Pooled inserts were chained by overlap (for *cox1*, from a first guide chosen using the RNA), and each step was checked at positions 21–29. A preset test required overlap alone to recover at least 150 nucleotides at 97% identity for three mRNAs. G:U pairs were counted where the mRNA has U or G, and A:C mismatches were counted where it has A or C.
 - **Outputs** Counts of sense, antisense, and control matches, a 522-codon *cox1* chain, regions of five other mRNAs, and the pairing type at each insert position.
 
-### The main seawater DNA datasets contain the guide genes but yield neither ordinary genes nor U-less cryptogenes for the six mRNAs.
+### Block `ev-absence`: The main seawater DNA datasets contain the guide genes but yield neither ordinary genes nor U-less cryptogenes for the six mRNAs.
 
 If the guides only edited transcripts, the six mRNAs would still need genes, which were therefore sought in metagenomes that contain 10D’s lineage. Had these genes been as abundant as those for mitochondrial rRNA, the search should have found about 350 sequenced fragments of ordinary genes or about 175 of fully U-less cryptogenes. It found neither form, although it recovered many cryptogenes from a U-editing species searched at about three times that depth (Fig. 3). DNA from four relatives of 10D, including a sister species in Saanich Inlet, likewise yielded guide genes but not ordinary genes. This sister species and 10D’s lineage were sequenced so deeply that a full set of ordinary genes should have given fragments even if each gene were as rare as a single-copy nuclear gene. The genes could also take a third form, split into modules as in related protists [5][6]. DNA outside the guide genes should then contain more short exact matches to the mRNAs than to reversed controls. However, neither 10D’s lineage nor the sister species showed such an excess, except in conserved motifs attributed to other organisms. The searches thus argue against all three gene forms, but only in the DNA that the libraries capture.
 
@@ -44,7 +61,7 @@ Seawater DNA yields guide RNA genes but neither ordinary genes nor cryptogenes f
 - **Method** Custom programs searched the 10D-lineage runs (about 940 million reads) with 24-mers for ordinary genes and U-less 16-mers for cryptogenes. Ordinary gene fragments had to exceed 30–40 nucleotides. The Saanich runs were searched separately, with U ignored for cryptogenes. Modules were sought as exact matches of at least 22 nucleotides. Expected counts were simulated from rRNA gene abundance, mostly assuming 2.5% divergence. Criteria for contrary evidence were preset, whereas masking three motifs, using two Saanich guide flanks, and attributing five reads to RNA were exploratory.
 - **Outputs** Fragments found and expected for each gene form, lineage, and assumed gene abundance, with lists of masked motifs and unexplained loci.
 
-### RNA-seq of cultured 10D and a sister species detects guide RNAs but not the U-poor intermediates of conventional editing.
+### Block `ev-transcripts`: RNA-seq of cultured 10D and a sister species detects guide RNAs but not the U-poor intermediates of conventional editing.
 
 Because the guide genes in seawater could come from another organism, their transcripts were sought in stranded RNA-seq of the 10D culture. The culture indeed expressed at least 225 guides, 128 of which were read nearly in full. Of these nearly complete guides, 113 matched the culture’s mRNAs exactly over 15–28 nucleotides, whereas only 1–4 did so in scrambled controls (Fig. 4a). Seawater RNA of the sister species also contained guides, almost entirely from the strand that can pair with the mRNAs. If the guides directed conventional editing, some mRNAs should have been caught partly edited, with finished sequence running into U-poor, pre-edited sequence. Such intermediates made up 3–6% of sequenced mRNA fragments in a known U-editing species, yet none was found among about 3,500 fragments from the sister species (Fig. 4b). Nor were any found among 463 fragments from the 10D culture or 1,339 from its wild lineage. This lack of intermediates argues, mainly in the sister species, against conventional editing of a U-poor precursor.
 
@@ -59,7 +76,7 @@ RNA-seq of kinetoplastid strain 10D and a sister species detects guide RNAs but 
 - **Method** Custom programs identified guide reads by their constant flanks, counted them by strand, and aligned nearly complete guides with the culture’s mRNAs. An mRNA fragment was counted as an intermediate if it extended into pre-edited, U-poor sequence. The control threshold for the 10D search and the criterion for contrary evidence were preset, whereas attributing 33 fragments to sporadic U deletions was exploratory.
 - **Outputs** Guide fragments per strand, guide lengths and ends, and the number of editing intermediates found and expected in each dataset.
 
-### RNA-seq of the sister species instead reveals unfinished mRNAs whose partial coding sequences mostly terminate where a guide’s proposed template ends, as stepwise assembly predicts.
+### Block `ev-joints`: RNA-seq of the sister species instead reveals unfinished mRNAs whose partial coding sequences mostly terminate where a guide’s proposed template ends, as stepwise assembly predicts.
 
 The ends of the mitochondrial mRNAs suggest how assembly could begin: in 10D and its close relatives, nearly all ends sequenced so far carry a shared 5′ leader or 3′ tail sequence. A short locus beside the rRNA genes matches parts of this leader and tail but lacks coding sequence between them. In the proposed but untested route, the locus would be transcribed, and guides would fill in most of the missing coding sequence, working from the tail toward the leader. RNA-templated synthesis of a mitochondrial mRNA has been proposed before, from negative-strand *cox3* RNA in *Trypanosoma brucei* [8]. An mRNA caught partway would then have its leader joined to a partial coding sequence. This junction should fall where the last guide left off, at the 3′ end of its template (the guide region that pairs exactly with the mRNA; Fig. 5a). Indeed, stranded RNA-seq of the sister species placed 112 of 164 junctions at this position, compared with 41–55 expected by chance (Figs. 1c, 5b). RNA pooled from the 10D culture and wild samples of its species showed the same preference (13 of 15 junction sites, compared with 5.6 by chance; Fig. 5b). At least in the sister species, the junction positions thus fit a route in which the coding sequence grows one guide at a time.
 
@@ -74,7 +91,7 @@ In the sister species of strain 10D, partial coding sequences mostly stop where 
 - **Method** Custom programs searched RNA reads for leaders joined to internal mRNA positions and for sequence adjoining the mRNA ends. The lower chance expectation for the sister species came from the density of template 3′ ends, and the expectation for pooled RNA came from sites with the same three bases. Preset criteria required 20 junction sites in the culture and 30 in pooled RNA, and defined which mRNA ends would count as contrary evidence. Setting aside the ten contrary ends was exploratory, as were merging overlapping sequences and including 89 of the wild runs.
 - **Outputs** The position of each junction relative to template 3′ ends, and the counts expected by chance in each dataset.
 
-### DNA and RNA reads of coral and soil kinetoplastids add independent support for guide-directed mRNA assembly, including truncated mRNAs whose extra A, C, or G bases match predicted guides.
+### Block `ev-x4`: DNA and RNA reads of coral and soil kinetoplastids add independent support for guide-directed mRNA assembly, including truncated mRNAs whose extra A, C, or G bases match predicted guides.
 
 Signs of the assembly proposed for 10D also appear in two uncultured kinetoplastids, one from corals and one from grassland soil [9]. DNA reads from corals contained the coral lineage’s guide genes but yielded no full-length genes for the six mitochondrial mRNAs examined. Instead, a candidate DNA template for *cox1* contains only 34 of about 1,600 coding nucleotides, whereas the guide genes together match most of each mRNA. Bulk RNA-seq of both lineages revealed truncated mRNAs that begin with a run of adenosines. The sequence after this run preferentially started where a predicted guide stops pairing, as expected of stepwise assembly (13 of 21 sites in the coral lineage, compared with 0.9 expected by chance, and 12 of 68 in the soil lineage, compared with 2.2). In a few truncated mRNAs, the adenosines were followed by extra bases that the finished mRNA lacks (Fig. 6a). Across both lineages, these bases matched the predicted guide at 12 of the 13 sites with at least two extra bases, compared with 0.7 expected by chance (Fig. 6b). The matching bases included A, C, and G, which conventional, U-specific editing [10] cannot insert. These two lineages thus independently suggest that guides may specify all four nucleotides, as proposed for 10D.
 
@@ -89,7 +106,7 @@ In a few 5′-truncated mitochondrial mRNAs, extra bases, which mature mRNAs lac
 - **Method** Custom programs searched coral DNA for exact 40-nucleotide mRNA matches and reconstructed the candidate *cox1* template from overlapping fragments. Chance counts came from random draws of ordinary read starts (for start sites) and from other guides (for extra bases). The soil start-site analysis and the two-base minimum were exploratory. Coral start-site cutoffs were set before sites were counted but after fragment ends had been seen. The coral threshold for extra bases, a match at two-thirds of sites, was specified in advance.
 - **Outputs** The outputs were the numbers of gene fragments found and expected, the candidate *cox1* template, and each lineage’s observed and chance counts of start sites where guides stop pairing and of sites whose extra bases match guides.
 
-### Seawater DNA and RNA from other kinetoplastids add independent support, revealing mitochondrial mRNAs that also lack detectable genes but match guide RNAs or short DNA segments.
+### Block `ev-x5`: Seawater DNA and RNA from other kinetoplastids add independent support, revealing mitochondrial mRNAs that also lack detectable genes but match guide RNAs or short DNA segments.
 
 A separate group of uncultured marine kinetoplastids expresses six mitochondrial mRNAs, yet Nanopore reads show that the DNA circle carrying the group’s mitochondrial rRNA genes lacks detectable protein-coding genes. Two seawater metagenomes likewise yielded no gene fragments for these mRNAs, although unedited genes as abundant as the circle should have given 580–1,030 fragments. A wider search for *cox2* and *atp6* found only one *cox2* fragment. Instead, seawater DNA contains two kinds of possible template: guide RNA genes and short DNA segments. Of 592 distinct guides, 234 exactly matched *cox1*, *cob*, or *rps12* mRNA, whereas only 1 matched reversed controls (Fig. 7a). The other three mRNAs (*cox2*, *cox3*, and *atp6*) lacked matching guides, but exactly matching segments covered about four-fifths of their length (Fig. 7b). In seawater metatranscriptomes, these three mRNAs also occurred in partial forms that begin at sites within the coding sequence. Of 162 segments, 62 started exactly at such a site, compared with 8 expected by chance, a pattern that fits stepwise assembly. These kinetoplastids may thus also build mitochondrial mRNAs from short templates rather than from genes, as proposed for 10D.
 
@@ -104,12 +121,14 @@ Two kinds of short sequence in seawater DNA match a kinetoplastid family’s mit
 - **Method** Custom programs searched the rRNA circle for genes by translation and alignment to the mRNAs, and scanned metagenomes for mRNA 24-mers. Expected counts were calculated from circle depth, mRNA length, and recovery of test fragments. Guide RNA genes were located by their conserved flanks, and their exact mRNA matches had to span at least 20 nucleotides. Segments were exact mRNA matches of at least 16 nucleotides in reads with TTA repeats. Reversed sequences and randomly placed sites served as controls. The search for segments in reef DNA and the comparison of segment starts were exploratory.
 - **Outputs** Alignment scores for the rRNA circle, gene fragments found and expected, guide matches against controls, mRNA length covered by segments, and segment starts at partial mRNA ends compared with chance.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If a marine kinetoplastid builds mitochondrial mRNAs largely from overlapping guide RNA templates…*
 
 1. **Has the uridine-editing machinery gained a polymerase that copies guide RNAs into mRNA?** Copying RNA into mRNA is known mainly from viruses, and these mitochondria could reveal how it evolves. Their mRNAs may grow by insertion between leader and tail, as when trypanosomatid editing cuts an mRNA, adds uridines, and reseals it [11]. A polymerase could extend the cut end along each guide, much as the centipede *Lithobius* appears to rebuild mitochondrial tRNA ends on an RNA template [12]. An answer might show whether strain 10D repurposed or replaced the enzyme RET2, which inserts uridines [13] in *Trypanosoma brucei*.
 2. **Can chains of guides branch, building new proteins from parts of old ones?** Mitochondria tend to lose genes, but assembly from guides might let mitochondria encode new proteins. With no gene to constrain the process, a guide binding the wrong mRNA could start a branch, giving one protein another’s N terminus. In *Trypanosoma brucei*, alternative editing reportedly gives part of Cox3 a new N terminus [14], and in the ciliate *Oxytricha*, reusing DNA segments helps new genes evolve [15]. Branches conserved across species could point to working proteins that evolved without genes of their own.
+
+### Block `refs`
 
 1. Aphasizheva et al. 2020, Trends in Parasitology. “Lexis and Grammar of Mitochondrial RNA Processing in Trypanosomes.” Reviewed *Trypanosoma brucei* mitochondrial RNA processing, in which maxicircle pre-mRNAs undergo uridine insertion/deletion editing directed by minicircle-encoded guide RNAs, flanked by adenylation and A/U-tailing. [Link](https://doi.org/10.1016/j.pt.2020.01.006)
 2. David et al. 2015, mBio. “Gene Loss and Error-Prone RNA Editing in the Mitochondrion of *Perkinsela*, an Endosymbiotic Kinetoplastid.” Sequencing *Perkinsela* mitochondrial DNA revealed six protein genes retained as cryptogenes undergoing U-insertion/deletion editing, plus 65 tentative guide RNA gene candidates matching all transcripts except *rps12*. [Link](https://doi.org/10.1128/mbio.01498-15)
@@ -127,7 +146,7 @@ Two kinds of short sequence in seawater DNA match a kinetoplastid family’s mit
 14. Ochsenreiter et al. 2008, PLoS ONE. “Alternative mRNA Editing in Trypanosomes Is Extensive and May Contribute to Mitochondrial Protein Diversity.” Alternative editing of five *Trypanosoma brucei* mitochondrial mRNAs could produce novel reading frames, a result that extended an earlier report of a unique N-terminal sequence joined to part of Cox3. [Link](https://doi.org/10.1371/journal.pone.0001566)
 15. Chen et al. 2015, Genome Biology and Evolution. “Combinatorial DNA rearrangement facilitates the origin of new genes in ciliates.” In *Oxytricha trifallax*, some germline DNA segments contributed to several distinct somatic genes, and the emergence of this alternative assembly was associated with the origin of new genes. [Link](https://doi.org/10.1093/gbe/evv172)
 
-### Baltic seawater DNA
+### Block `dat1`: Baltic seawater DNA
 
 Raw seawater DNA reads containing 10D’s lineage, searched for the six mRNAs
 
@@ -135,34 +154,34 @@ Raw seawater DNA reads containing 10D’s lineage, searched for the six mRNAs
 - [SRR36361188](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36361188)
 - [SRR36361191](https://www.ncbi.nlm.nih.gov/sra/?term=SRR36361191)
 
-### Namibian seawater DNA
+### Block `dat2`: Namibian seawater DNA
 
 Raw seawater DNA reads off Namibia containing 10D’s lineage and its guide genes
 
 - [ERR11547895](https://www.ebi.ac.uk/ena/browser/view/ERR11547895)
 - [PRJEB63098](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB63098)
 
-### Black Sea DNA
+### Block `dat3`: Black Sea DNA
 
 Seawater DNA project with a deep run containing 10D’s lineage, guide genes, and 12S rRNA gene
 
 - [ERR13319468](https://www.ebi.ac.uk/ena/browser/view/ERR13319468)
 - [PRJEB76940](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB76940)
 
-### Saanich Inlet DNA, RNA
+### Block `dat4`: Saanich Inlet DNA, RNA
 
 Fjord DNA and stranded RNA runs of the same waters, containing the sister species
 
 - [PRJNA247822](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA247822)
 
-### Strain 10D culture RNA
+### Block `dat5`: Strain 10D culture RNA
 
 Stranded RNA of the cultured neobodonid strain 10D
 
 - [SRR35609890](https://www.ncbi.nlm.nih.gov/sra/?term=SRR35609890)
 - [PRJNA1332963](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1332963)
 
-### Control DNA runs
+### Block `dat6`: Control DNA runs
 
 *Pylaiella* culture with a U-editing kinetoplastid, and a marine mud run
 
@@ -170,7 +189,7 @@ Stranded RNA of the cultured neobodonid strain 10D
 - [SRR31055103](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31055103)
 - [PRJNA1175466](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1175466)
 
-### Coral and soil kinetoplastid data
+### Block `dat7`: Coral and soil kinetoplastid data
 
 Coral DNA and RNA, and RNA and DNA of one grassland soil
 
@@ -186,7 +205,7 @@ Coral DNA and RNA, and RNA and DNA of one grassland soil
 - [SRR38668091](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38668091)
 - [SRR38667699](https://www.ncbi.nlm.nih.gov/sra/?term=SRR38667699)
 
-### Further marine kinetoplastid data
+### Block `dat8`: Further marine kinetoplastid data
 
 Seawater DNA and RNA of a second group of marine kinetoplastids
 

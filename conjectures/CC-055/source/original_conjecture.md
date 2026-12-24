@@ -1,20 +1,32 @@
-# CC-055: Gar cells may switch expression between two CD2-family genes by somatic DNA inversion
+# Original Conjecture CC-055 — Gar cells may switch expression between two CD2-family genes by somatic DNA inversion
 
-- Official URL: https://conjectures.claude.com/genome-gazing/55
-- Catalog version: 3 (2026-12-17T16:19:24Z)
-- Official content_sha256: c98b328a764ac13b3ad980ae4abe797b33fd7566e64a3f610db32a8dd740e124
+- **Official URL**: https://conjectures.claude.com/c/55
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:19:24Z
+- **Content SHA-256**: `c98b328a764ac13b3ad980ae4abe797b33fd7566e64a3f610db32a8dd740e124`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `figure.svg` | HTTP 200 | 51259 bytes | SHA-256 `4d7062af59b859ec0ec047786cbf341feacc506fc0e9f8f54c6a6d472dfafa45` | https://conjectures.claude.com/data/c/55/v3/files/4d7062af59b859ec0ec047786cbf341feacc506fc0e9f8f54c6a6d472dfafa45-51259/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 24960 bytes | SHA-256 `5bfbc52834d5f8a961d7e8b07587b4d4f4d3690f7a755835e33199ca5aff5ebf` | https://conjectures.claude.com/data/c/55/v3/files/5bfbc52834d5f8a961d7e8b07587b4d4f4d3690f7a755835e33199ca5aff5ebf-24960/figures/ev-reads-chart.svg
+- `share.png` | HTTP 200 | 37581 bytes | SHA-256 `c735c67e7823e627ea3c7a8637da38a58f1199e6af5b502abf80fe0f0ffd313f` | https://conjectures.claude.com/data/c/55/v3/files/c735c67e7823e627ea3c7a8637da38a58f1199e6af5b502abf80fe0f0ffd313f-37581/share.png
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Vertebrates are thought to invert DNA at fixed breakpoints only when the RAG recombinase assembles antibody and T-cell receptor genes. If the conjecture is correct, gar fishes would be an exception, with somatic cells that routinely invert a DNA segment at another locus, apparently without RAG. Depending on its orientation, this segment would supply the first exon to either of two genes encoding CD2-family surface proteins. Cells of one animal could thus choose between surface proteins by rearranging their DNA.
 
+### Block `sum`
+
 V(D)J recombination [1] is not the only somatic DNA rearrangement: in human blood, inversions arise between repeats [2], and in mouse brain, recurrent rearrangements require a domesticated transposase [3]. In gars, bulk RNA-seq now reveals that two divergently oriented CD2-family genes share a first exon, although it faces only one of them in unrearranged DNA. Long DNA reads show that the 4-kb segment carrying this signal-peptide exon is often rearranged in blood from three gars (75 of 104 reads) but much less often in muscle from three others (4 of 81; Fig. 1b). In about half of the rearranged blood reads, the exon faces the other gene. In two gars, moreover, each haplotype has several arrangements, whereas an inherited variant would give only one. The breakpoints examined lack V(D)J recombination signals, and the junctions resemble those left by hAT-superfamily transposases. Somatic cells of gars may thus invert the segment at fixed breakpoints, turning the shared exon toward either gene (Fig. 1a).
+
+### Block `fig`
 
 ![A 4-kb DNA segment between two gar CD2-family genes points a shared first exon at gene 1 when unrearranged and at gene 2 when inverted, possibly giving cells different surface proteins, and bars show that the segment is rearranged far more often in blood than in muscle of other gars and that each haplotype in two gars has two to six arrangements against one expected if inherited.](figure.svg)
 
 Gars may switch a shared first exon between two CD2-family genes by somatic DNA inversion. (a) Inversion of a 4-kb segment at a fixed breakpoint, perhaps by a transposase, turns the exon (orange) from gene 1 (blue) toward gene 2 (gold), so cells of one gar could express different surface proteins. Solid curved arrows show splicing. Solid lines mark observations and dashed lines mark proposals. Maps omit other rearrangements and the spacer, the DNA adjoining the segment. (b) Bars show the percentage of long DNA reads rearranged per gar in blood from three gars (27 of 29, 36 of 54, and 12 of 21) and in control muscle from three others (2 of 16, 2 of 28, and 0 of 37). The exon faces gene 2 in 38 of the 75 rearranged blood reads. Including reads with missing or duplicated spacers would raise the muscle count to 28 of 81. (c) In blood from two gars, each haplotype has 2–6 observed DNA arrangements, whereas an inherited variant would give one.
 
-### Long DNA reads from gar blood indicate that a 4-kb segment carrying the shared first exon of two CD2-family genes is rearranged somatically at fixed breakpoints.
+### Block `ev-reads`: Long DNA reads from gar blood indicate that a 4-kb segment carrying the shared first exon of two CD2-family genes is rearranged somatically at fixed breakpoints.
 
 The segment and an adjacent spacer lie between the two divergently oriented genes, gene 1 and gene 2, and are delimited by three breakpoints (Fig. 2b). This region was rearranged in 75 of 104 blood reads from three gars, but in only 4 of 81 muscle reads from three others (Fig. 2a). In blood, the rearrangements turned the shared exon from gene 1 toward gene 2 (38 reads, 29 of them without the spacer), moved the inverted spacer to the other side of the unturned segment (31 reads), or deleted the exon (6 reads; Fig. 2b). Inherited changes would give each haplotype a single arrangement, yet every haplotype in two gars had 2–6 arrangements (Fig. 1c), of which 2–4 were supported by at least three reads each. Extra copies of the locus could account for this variation, but normal read depth argues against them. Likewise, a sample pooled from several fish would contain a third haplotype, and chimeras formed during library preparation would give inverted reads in the flanking DNA, but neither was found. A second invertible segment, about 50 kb from the first, was also more often rearranged in blood than in muscle from other gars. A clue to the mechanism came from a scar at the junctions: at cut ends that had lost no nucleotides, the adjacent nucleotide was replaced by its complement. This scar appeared in 48 of 49 sequenced fragments that spanned such an end, compared with 9 of 93 T-cell receptor junctions made by RAG in other gars. The same scar is left by transposases of the hAT superfamily, which form DNA hairpins [4][5], suggesting that a hairpin-forming enzyme makes the cuts.
 
@@ -29,7 +41,7 @@ Long DNA reads from gar blood indicate somatic rearrangement of a segment carryi
 - **Method** Custom programs identified junctions by comparison with the germline arrangement, which was inferred from muscle. Reads were assigned to haplotypes by flanking variants, depth was compared with the mean of each run, and the fish was the statistical unit. T-cell receptor junctions from ten longnose gars were scored only if the nucleotide beside the cut end was retained or complemented, and the neighboring nucleotide was also scored in alpha-chain junctions from four longnose gar runs. The haplotype test and the stated expectations were specified in advance, with departures in the depth baseline and scar scoring. The separate count of segment-to-spacer junctions in muscle was exploratory. The alternative rule for scoring junctions at the fixed breakpoints was exploratory.
 - **Outputs** The analysis gave read counts by arrangement, segment, fish, tissue, and haplotype, and the scar nucleotide at each junction.
 
-### Bulk RNA-seq shows that the shared exon is spliced not only to gene 1, which it normally faces, but also to nearly all spliced transcripts of gene 2.
+### Block `ev-rna`: Bulk RNA-seq shows that the shared exon is spliced not only to gene 1, which it normally faces, but also to nearly all spliced transcripts of gene 2.
 
 In unrearranged DNA, the shared exon faces gene 1 and lies on the strand opposite gene 2, so its splicing to gene 2 was taken as a sign of transcription from inverted DNA. Such splicing accounted for 647 of the 652 spliced reads from gene 2 in six runs covering three gar species. In these samples, gene 2 thus appears to rely on the inversion for its first exon, which encodes the start of the signal peptide. Because the exon was also spliced to gene 1, its splice partner was used to measure how much mRNA each orientation contributes. Across 29 longnose gar libraries from one study, gene 2 was the partner in about 40–84% of the exon’s spliced reads. This fraction varied more widely (10–93%) among other runs that had at least 20 such reads. Gars therefore appear to transcribe the segment in both orientations, in proportions that differ among samples.
 
@@ -40,7 +52,7 @@ In unrearranged DNA, the shared exon faces gene 1 and lies on the strand opposit
 - **Method** For gene 2 and its counterpart at the second segment, spliced reads were scored for use of the shared exon. At the first segment, the exon’s spliced reads were also sorted by whether they continued into gene 1 or gene 2. The correlation used the 12 libraries with enough reads. The 90% threshold and the tests on longnose gar libraries were specified in advance.
 - **Outputs** The analysis gave shared-exon usage for gene 2 and its counterpart, and the fraction of the exon’s spliced reads that continued into gene 2 in each run.
 
-### Single-cell RNA-seq of gut leukocytes from two gars detects the mRNAs of both genes, but rarely in the same cell.
+### Block `ev-cells`: Single-cell RNA-seq of gut leukocytes from two gars detects the mRNAs of both genes, but rarely in the same cell.
 
 In both fish, a minority of lymphocytes and macrophages expressed gene 2 (24–37% of these cells in one fish and 8–11% in the other). Although the shared exon faces only one gene at a time, a cell expressing gene 2 could also express gene 1 if its two homologous chromosomes rearranged independently. Both mRNAs would then be expected in 9–22% of the droplets with at least two mRNA molecules from these genes. However, only 3.1% of such droplets (69 of 2,208) contained both. Likewise, gene 1 mRNA was detected only eight times among 497 cells with at least three mRNA molecules from gene 2, whereas 150 or more detections were expected. The measurements were reproducible, as two capture beads that sampled the same cell nearly always detected the same gene (415 of 423 bead pairs). Moreover, T cells belonging to one clone expressed the same gene, suggesting that the choice of gene persists through cell division. Within each of these gars, leukocytes therefore differ in which of the two genes they express.
 
@@ -51,7 +63,7 @@ In both fish, a minority of lymphocytes and macrophages expressed gene 2 (24–3
 - **Method** Molecules of gene 1 and gene 2 mRNA were counted in each droplet. Coexpression was compared with that in simulated cells whose homologous chromosomes acted independently, under a range of assumptions about transcriptional bursting and the silent fraction. Beads that sampled one cell were paired independently of this locus.
 - **Outputs** The analysis gave counts of each mRNA per droplet and per cell, observed and expected coexpression, and the percentage of cells expressing gene 2 in each fish.
 
-### Genome sequences show that the breakpoints examined lack V(D)J recombination signals and that the genes relying on inversion remain largely intact in all seven gar species.
+### Block `ev-genomes`: Genome sequences show that the breakpoints examined lack V(D)J recombination signals and that the genes relying on inversion remain largely intact in all seven gar species.
 
 Because V(D)J recombination signals direct the RAG recombinase to its cleavage sites, the absence of these signals argues against cutting by this enzyme. Together with the scars at the junctions, where one nucleotide is replaced by its complement, this absence instead suggests a hairpin-forming transposase, perhaps of the hAT superfamily. The hATw branch of this superfamily provides two candidates in gars: one is an active element, and the other is domesticated, like the hAT transposase that drives mating-type switching in a yeast [4]. The genomes were also used to test whether the genes that rely wholly or partly on inversion (gene 2 and its counterpart at a second invertible segment) are functionless relics. Without selection, these genes would be expected to carry about 6–10 inactivating mutations across the seven species. However, no such mutations were found in the coding regions analyzed. This conservation argues against relic genes and suggests that the inverted arrangements benefit the fish.
 
@@ -62,12 +74,14 @@ Because V(D)J recombination signals direct the RAG recombinase to its cleavage s
 - **Method** Breakpoints were searched for V(D)J recombination signals and compared with transposon termini, and six assemblies were searched for hATw transposase genes. RNA contigs were mapped to the assemblies to build gene models, and sequence similarity placed the genes in the CD2 family. Reading frames were scanned from their start (from the second exon for Cuban gar gene 2) through the transmembrane domain, and the number of mutations expected without selection was estimated with and without internal exons. The expected location and expression of the enzyme gene were specified in advance, whereas the comparison with active hAT elements was exploratory.
 - **Outputs** The searches gave a map of the locus, the reading-frame status of gene 2 and its counterpart in each species, and the candidate transposase genes in each assembly.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If gar cells invert DNA to switch a shared exon between two CD2-family genes…*
 
 1. **Do the two CD2-family proteins bind each other, creating complementary classes of leukocytes?** Lymphocytes rearrange DNA to recognize foreign molecules, and gar leukocytes might do so to recognize one another. The CD2 relatives 2B4 and CD48 bind each other [7] in mice and humans, but on human natural killer cells, same-cell pairing reduces 2B4’s binding to neighbors [8]. Individual gar leukocytes rarely express both switched genes, a pattern that would spare a receptor and its ligand this interference. An answer could reveal leukocyte classes that signal to each other, like the transposase-switched mating types [9] of the yeast *Kluyveromyces lactis*.
 2. **Does a partner protein keep the inverting enzyme from transposing DNA elsewhere in the genome?** Antibody diversity depends on one domesticated transposase, RAG1, and gars may have independently domesticated another. In jawed vertebrates, the partner protein RAG2 suppresses transposition by RAG1 [10], and in *Paramecium*, a domesticated transposase needs the repair factor Ku to cut DNA [11]. The gar junctions bear transposase-like scars, and the exon is often inverted with loss of an adjacent DNA spacer, whose fate is unknown. Finding such a partner might show that different transposases become safe recombinases by the same route.
+
+### Block `refs`
 
 1. Kotrova et al. 2021, Genes. “Immune Gene Rearrangements: Unique Signatures for Tracing Physiological Lymphocytes and Leukemic Cells.” This review described how imprecise V(D)J joining and N-nucleotide insertion create unique junctional sequences that serve as fingerprints for tracing lymphocyte and leukemic clones. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8329920/)
 2. Flores et al. 2007, Proceedings of the National Academy of Sciences. “Recurrent DNA inversion rearrangements in the human genome.” PCR assays of blood DNA at three inverted-repeat regions found recurrent somatic inversions at relatively high frequency, more abundant in adults than newborns. [Link](https://doi.org/10.1073/pnas.0701631104)
@@ -81,14 +95,14 @@ Because V(D)J recombination signals direct the RAG recombinase to its cleavage s
 10. Chen et al. 2025, Research Square (preprint). “How RAG1/2 evolved from ancestral transposases to initiate V(D)J recombination without transposition.” Structures of RAG1/2, the transposase-derived recombinase of jawed vertebrates, showed how two domains of RAG2 inhibited the binding of target DNA for transposition. [Link](https://doi.org/10.21203/rs.3.rs-5443361/v1)
 11. Marmignon et al. 2014, PLoS Genetics. “Ku-Mediated Coupling of DNA Cleavage and Repair during Programmed Genome Rearrangements in the Ciliate Paramecium tetraurelia.” In *Paramecium tetraurelia*, depleting the repair protein Ku80c abolished DNA cleavage that depended on the domesticated transposase PiggyMac, indicating that cutting was coupled to repair. [Link](https://doi.org/10.1371/journal.pgen.1004552)
 
-### Spotted gar blood HiFi
+### Block `dat1`: Spotted gar blood HiFi
 
 PacBio HiFi reads of *Lepisosteus oculatus* blood and gills
 
 - [SRR29871210](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29871210)
 - [SRP520642](https://www.ncbi.nlm.nih.gov/sra/?term=SRP520642)
 
-### Gar muscle long reads
+### Block `dat2`: Gar muscle long reads
 
 Long reads of *Lepisosteus osseus* and *Atractosteus spatula* muscle, HiFi and nanopore
 
@@ -98,17 +112,17 @@ Long reads of *Lepisosteus osseus* and *Atractosteus spatula* muscle, HiFi and n
 - [SRP554751](https://www.ncbi.nlm.nih.gov/sra/?term=SRP554751)
 - [SRP537046](https://www.ncbi.nlm.nih.gov/sra/?term=SRP537046)
 
-### Gar fin short reads
+### Block `dat3`: Gar fin short reads
 
 Illumina reads of fin libraries from three gar species (SRR34966792-802, SRR34982432-442, SRR34997075-085)
 
-### 2011 spotted gar reads
+### Block `dat4`: 2011 spotted gar reads
 
 Illumina whole-genome reads of *Lepisosteus oculatus*
 
 - [SRP000282](https://www.ncbi.nlm.nih.gov/sra/?term=SRP000282)
 
-### Gar RNA reads
+### Block `dat5`: Gar RNA reads
 
 RNA-seq of *Atractosteus spatula*, *Lepisosteus oculatus*, and *Lepisosteus osseus* tissues
 
@@ -120,7 +134,7 @@ RNA-seq of *Atractosteus spatula*, *Lepisosteus oculatus*, and *Lepisosteus osse
 - [SRR34999602](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34999602)
 - [SRP447125](https://www.ncbi.nlm.nih.gov/sra/?term=SRP447125)
 
-### Gar genome assemblies
+### Block `dat6`: Gar genome assemblies
 
 Reference assemblies of *Atractosteus spatula* and *Lepisosteus* gars
 
@@ -129,6 +143,6 @@ Reference assemblies of *Atractosteus spatula* and *Lepisosteus* gars
 - [GCF_040954835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040954835.1/)
 - [GCA_040954845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040954845.1/)
 
-### Acknowledgment
+### Block `dat7`: Acknowledgment
 
 We thank the Vertebrate Genomes Project for GCF_040954835.1, GCA_040954845.1 and the blood long reads.

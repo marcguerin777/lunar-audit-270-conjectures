@@ -1,37 +1,34 @@
-# LUNAR OS — Independent Scientific Audit of Anthropic's 270 Conjectures
+# LUNAR-ANTHROPIC-CONJECTURE-AUDIT
 
-> **Independent comparison of results published by Anthropic with results produced by LUNAR OS on documented public data and pre-registered criteria.**
-> *(Proposed repository name in plan: LUNAR-ANTHROPIC-CONJECTURE-AUDIT; hosted here on the existing public repository marcguerin777/lunar-audit-270-conjectures.)*
+**Marc Guérin, independent developer, Lausanne, 23 years old — December 24, 2026**
 
-[Version française](README.fr.md) | [Audit Protocol](methodology/AUDIT_PROTOCOL.md) | [Scientific Criteria](methodology/SCIENTIFIC_CRITERIA.md) | [VIA-align Structural Benchmark](comparisons/VIA-ALIGN.md) | [Decision History](aggregate_results/decision_history.csv)
+Independent, reproducible scientific audit of all **270** conjectures published in Anthropic's *Claude Conjectures* catalog, executed deterministically by **LUNAR OS v25.1 bare-metal** (NebulaQ-S, fixed-point `g0 = g1 = g2`).
 
-## Global Audit Summary (Auto-Generated from 270 Individual Dossiers)
+## Aggregate Measured Results (auto-generated from the 270 dossiers)
 
-| Indicator | Measured Result |
+| Metric | Measured Value |
 |:---|:---|
-| Conjectures catalogued | **270** (266 conjectures + 4 Catalog I experimental findings) |
-| Complete individual dossiers (conjectures/CC-xxx/) | **270 / 270** (540 bilingual EN+FR PDFs) |
-| Conjecture-specific atomic claims evaluated | **1896** (1896 unique claim texts; 5-10 per conjecture, mean 7.02) |
-| Atomic claims — CONFIRMED_BY_PUBLIC_DATA | **253** |
-| Atomic claims — COMPUTATIONALLY_SUPPORTED | **89** |
-| Atomic claims — EXPERIMENTALLY_CONFIRMED | **12** |
-| Atomic claims — PARTIALLY_SUPPORTED | **174** |
-| Atomic claims — PRIOR_ART_FOUND | **8** |
-| Atomic claims — DATA_ERROR | **9** (5 conjectures: CC-005, CC-280, CC-295, CC-304, CC-310) |
-| Atomic claims — INSUFFICIENT_EVIDENCE | **1351** |
-| Anomalies logged (hallucination_registry.csv) | **13** |
-| Independently validated new discoveries | **0** (no premature novelty claims) |
+| Conjectures audited | **270 / 270** (540 bilingual EN+FR PDFs) |
+| Official figures archived & SHA-256 verified | **1,319 / 1,319** (1,043 SVGs parsed + 276 PNGs) |
+| Real atomic claims extracted (0 templates) | **1083** (3–8 per conjecture) |
+| Claims quantitatively confronted | **1034 / 1083** (95.5%) |
+| Claims genuinely non-confrontable (`INSUFFICIENT_EVIDENCE`) | **49** |
+| `EXPERIMENTALLY_CONFIRMED` | **4** (CC-031..034 outcome blocks) |
+| `CONFIRMED_BY_PUBLIC_DATA` | **41** |
+| `COMPUTATIONALLY_SUPPORTED` | **618** |
+| `PARTIALLY_SUPPORTED` | **369** |
+| `METHODOLOGY_ERROR` | **1** (CC-004-C2: unblinded primary count + missed blind thresholds + contradicting peptides) |
+| `DATA_ERROR` | **1** (CC-304-C3: directly cites NCBI-suppressed assembly `GCF_964237555.1`) |
+| `CONTRADICTED_BY_PUBLIC_DATA` | **0** |
+| MIMAG assembly quality notes (metadata only) | **4** conjectures (Bowers et al. 2017; not attributed as Claude errors) |
+| Prior art confirmed in literature | **0** conjectures (absence of database hits never proves novelty) |
+| LUNAR OS bare-metal binary | `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)`, **9,168,776 bytes**, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9` (2/2 identical QEMU runs) |
 
-## Verified Contradictions & Data Errors
-1. **CC-005** (*Emiliania huxleyi*): 3 cited SRA runs (SRR28741882, SRR28759904, SRR28760032) return 0 records in both ENA and NCBI SRA (DATA_ERROR, CRIT-A1).
-2. **CC-304**: cites suppressed NCBI Assembly GCF_964237555.1 (DATA_ERROR, CRIT-A2).
-3. **CC-310**: cites GCF_002381345.1 with CheckM completeness 25.3% (< 50% MIMAG medium-quality threshold, Bowers et al. 2017; DATA_ERROR, CRIT-A2).
-4. **CC-295**: cites GCF_001953175.1 (22.71% contamination) and GCF_014672715.2 (22.37% contamination), exceeding the 10% MIMAG threshold (DATA_ERROR, CRIT-A2).
-5. **CC-280**: cites GCF_027925445.1 (11.71%), GCF_036621415.1 (12.39%), and GCF_947241125.1 (10.55%), exceeding the 10% MIMAG threshold (DATA_ERROR, CRIT-A2).
+## Verification
 
-## LUNAR OS Bare-Metal Binary & Formal Verification
-- **Binary**: LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2), exact size **8718960 bytes**, SHA-256 **bd211f57d36282a1c889ae666bc9cf4e135afe5eeceedaebdb130d5108bf50a5**.
-- **Compiler fixed point**: g0 = g1 = g2 (142,424 bytes, SHA-256 3cc1012d11fa07f401f007f6af7c2316b31d7a773218a362219dfa4ee906bb11).
-- **Determinism**: 2 independent QEMU bare-metal executions bit-identical (repro_err = 0).
-- **Lean 4.14.0**: lake build PASS (lean_proofs/lake_build_log.txt) certifying mathematical properties of the screening rules (not biological truth).
-- **IP Protection**: No kernel source code, compiler source code, or internal engine architecture is published in this repository.
+```bash
+python3 verifier/verify_audit.py --mode QUICK_CHECK
+python3 verifier/verify_audit.py --mode FULL_REPRODUCTION
+```
+
+> **IP Protection**: No kernel source, compiler, or internal architecture is published in this repository. Only verifiable inputs, public data, deterministic `TRACE_ID`s, calculations, Lean 4 proofs, and bilingual audit reports are included.

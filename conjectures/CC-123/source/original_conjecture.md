@@ -1,20 +1,34 @@
-# CC-123: Pigeon lice may excise giant Crypton transposons from somatic DNA but retain them in sperm
+# Original Conjecture CC-123 — Pigeon lice may excise giant Crypton transposons from somatic DNA but retain them in sperm
 
-- Official URL: https://conjectures.claude.com/genome-gazing/123
-- Catalog version: 1 (2026-12-17T16:20:09Z)
-- Official content_sha256: cca0d9e7d0b1ff18f4e4fbeee4d1efe14c6cee3a5c52588d7ae05980fba69664
+- **Official URL**: https://conjectures.claude.com/c/123
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:20:09Z
+- **Content SHA-256**: `cca0d9e7d0b1ff18f4e4fbeee4d1efe14c6cee3a5c52588d7ae05980fba69664`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 37617 bytes | SHA-256 `22673b5a480ebae021fdb28c9c1397a6bad601ed4b580ec30f1518843504b72c` | https://conjectures.claude.com/data/c/123/v1/files/22673b5a480ebae021fdb28c9c1397a6bad601ed4b580ec30f1518843504b72c-37617/share.png
+- `figure.svg` | HTTP 200 | 47001 bytes | SHA-256 `2c9e385bacefb0ab70d18c365e70a4029ce8960669b013abb0a999671acc2d03` | https://conjectures.claude.com/data/c/123/v1/files/2c9e385bacefb0ab70d18c365e70a4029ce8960669b013abb0a999671acc2d03-47001/figure.svg
+- `figures/ev-females-chart.svg` | HTTP 200 | 26608 bytes | SHA-256 `540b16c539d1a6259dfd9938bcf314d12d06071eb383e903b01961ed117c234e` | https://conjectures.claude.com/data/c/123/v1/files/540b16c539d1a6259dfd9938bcf314d12d06071eb383e903b01961ed117c234e-26608/figures/ev-females-chart.svg
+- `figures/ev-males-chart.svg` | HTTP 200 | 30638 bytes | SHA-256 `77b8eac168e4e2023112c0db7c036d475643b608f65d5294a42e5df206deabe8` | https://conjectures.claude.com/data/c/123/v1/files/77b8eac168e4e2023112c0db7c036d475643b608f65d5294a42e5df206deabe8-30638/figures/ev-males-chart.svg
+- `figures/ev-activin-chart.svg` | HTTP 200 | 40228 bytes | SHA-256 `b1aff7965b4319d8477ed5a224a7c94b80eeafeb3293241623a35e91590d6b99` | https://conjectures.claude.com/data/c/123/v1/files/b1aff7965b4319d8477ed5a224a7c94b80eeafeb3293241623a35e91590d6b99-40228/figures/ev-activin-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Ciliates and some copepods keep transposons in the germline but remove them from the somatic genome by programmed DNA elimination. If the conjecture is correct, this pattern would extend to an insect, the pigeon louse. Each generation of lice would inherit giant Cryptons, transposons that encode a Cre-like recombinase, and then excise two-ended copies in nearly all somatic cells while sparing the germline. Transposon excision could thus be one route by which programmed DNA elimination evolves.
 
+### Block `sum`
+
 Somatic genomes can lose transposons by programmed elimination [1][2][3][4] or by excision of individual copies, which in *Drosophila mauritiana* removes *mariner* from the *white* gene [5] and in worms can leave scars [6]. Whole-body DNA reads of captive pigeon lice now show that inherited giant Cryptons with both ends intact are almost completely lost from their insertion sites and rarely leave scars. A heterozygous insertion that stays in place should be present in half of the DNA from its site. In probable females, however, giant Cryptons were present in only 0.9% of this DNA, compared with 45% for a 7-kb relative (Fig. 1a, b). Probable males, recognized by extra DNA from one parental haplotype, retained giant Cryptons almost exclusively on that haplotype (Fig. 1c), in amounts that matched the extra DNA. Sperm would supply this DNA if the males transmit mainly one haplotype, as male human lice do [7]. Pigeon lice may thus retain two-ended giant Cryptons in sperm while excising them from somatic DNA.
+
+### Block `fig`
 
 ![Beside a pigeon louse, an inherited 7-kb transposon stays in most cells while a giant Crypton is lost from them but kept in a dashed, proposed sperm, above bars showing giant Crypton sites 0.9% filled in probable females against 45% for the relative, and 62% of copies detected on the haplotype with extra DNA in probable males against 0.7% on the other.](figure.svg)
 
 Pigeon lice lose two-ended giant Crypton transposons from most cells but may retain them in sperm. (a) Giant Cryptons (orange, with two dark ends) leave their insertion sites, apparently by excision, whereas a 7-kb relative, the control, stays in place. Dashed parts are proposed. (b) Bars show the percentage of whole-body DNA from heterozygous insertion sites that contains the transposon in probable females, which lack extra DNA from either parental haplotype. A retained transposon should reach 50% (dashed line), but giant Cryptons reach only 0.9% (pooled over 267 lice), compared with 45% (median) for the relative. (c) Bars show the percentage of inherited copies detected in probable males, which carry extra DNA from one haplotype, perhaps from sperm. Of the giant Crypton copies on that haplotype, 62% (190 of 306) were detected, compared with 0.7% (2 of 271) on the other, whereas 94% of the relative’s copies were detected on each.
 
-### Whole-body DNA reads of probable female pigeon lice show that inherited giant Cryptons are almost entirely missing from their insertion sites.
+### Block `ev-females`: Whole-body DNA reads of probable female pigeon lice show that inherited giant Cryptons are almost entirely missing from their insertion sites.
 
 Two kinds of giant Crypton, estimated to be 30–50 kb and about 100 kb long, were examined in a reanalysis of short reads from 587 pigeon lice [8]. Their insertion sites differ among lice, and carriers of each insertion were identified by the flanking haplotype, whether or not the element itself was detected. If an element stays in place, a heterozygous site should be half filled, meaning that half of its DNA contains the element. In probable females, however, the heterozygous sites of giant Cryptons were only 0.9% filled, compared with 45% for those of a 7-kb relative (Fig. 2). Even in the few homozygotes, which had inherited a copy from each parent, giant Crypton sites were just 1.4% filled, whereas those of the relative reached 82% (Fig. 2). Like the relative, about 100 remnants of giant Cryptons, each lacking one end, stayed in place. To look for scars, 11,417 junctions at empty sites were scored in carriers of both inferred sexes. Imprecise junctions were more numerous than expected from the rate in noncarriers (45 compared with 21), but they made up less than 0.5% of the total. This count cannot detect scars of up to four nucleotides or scars that recur among lice, such as those of worm *Tc1* [6]; a separate count found about 15 small insertions or deletions in 11,286 junctions. Two-ended giant Cryptons thus appear to be excised, almost without scars, from both maternal and paternal chromosomes.
 
@@ -29,7 +43,7 @@ Inherited giant Crypton transposons are almost entirely missing from their inser
 - **Method** Giant Crypton lengths were estimated from read depth. Lice without a genome-wide excess of one parental haplotype were classed as probable females, and laying was inferred from gene amplification at probable eggshell loci. Carriers were assigned by leave-one-out matching of flanking haplotypes, and custom programs counted filled and empty reads. A junction was scored as imprecise if it was unique to one louse and had more than four mismatches to the reference in one flank but at most two in the other. The heterozygous comparison and the modified analysis of pooled sequencing runs were post hoc, whereas the second analysis, of 300 of the lice, used criteria specified in advance.
 - **Outputs** Estimated element lengths, the filled share of each louse-site pair, and observed and expected numbers of imprecise junctions.
 
-### Whole-body DNA reads of probable males show that giant Cryptons persist almost exclusively on an overrepresented parental haplotype, whose extra DNA may come from sperm.
+### Block `ev-males`: Whole-body DNA reads of probable males show that giant Cryptons persist almost exclusively on an overrepresented parental haplotype, whose extra DNA may come from sperm.
 
 Of 587 pigeon lice, 245 contained extra DNA from one parental haplotype and were classed as probable males, because sperm would produce this skew if males transmit mainly one haplotype. Male human lice do so, consistent with paternal genome elimination [7][9], in which males pass on their maternal chromosomes alone, as controlled crosses have shown in a *Liposcelis* booklouse, among the closest free-living relatives of parasitic lice [10]. In pigeon lice, four inferred fathers apparently passed on their overrepresented haplotype without recombination. Of the giant Cryptons that the probable males had inherited on the overrepresented haplotype, 62% were detected, compared with only 0.7% of those inherited on the other (Fig. 3a). This difference was not seen for a 7-kb relative. Moreover, the scarcity of DNA from other lice argued against contamination as the cause, and normal flanking read depth argued against underreplication. The difference could arise if giant Cryptons were lost from the chromosomes of only one parent, but probable females appear to lose them from the chromosomes of both parents. If the elements instead survive only in the extra DNA, they should be as abundant as that DNA. Indeed, copies on the overrepresented haplotype were present in 7.1% of the DNA from their sites, close to the share of extra DNA (7.3%; Fig. 3b). This match suggests that giant Cryptons persist in probable sperm but are excised from cells that contain both parental haplotypes.
 
@@ -44,7 +58,7 @@ In probable male pigeon lice, giant Crypton transposons persist almost exclusive
 - **Method** Both element ends were mapped at 556 giant Crypton sites and at 436 sites of the 7-kb relative. Lice whose squared genome-wide skew exceeded 0.0004 were classed as probable males. Carriers shared over 150 kb of flanking haplotype and were assigned without using filled reads, and custom programs scored each louse-site pair. Transmission was inferred from four father-offspring pairs in a genome-based pedigree, and insertion sites were compared between early and late pooled samples. In *Columbicola* of recorded sex, the skew cutoff that excluded all 54 females was exploratory.
 - **Outputs** Filled and empty read counts for each louse-site pair and parental haplotype, and the filled share compared with the share of extra DNA.
 
-### DNA reads of 110 pigeon lice show that a Crypton fixed in the population is missing from part of every louse’s DNA, suggesting partial excision in each generation.
+### Block `ev-activin`: DNA reads of 110 pigeon lice show that a Crypton fixed in the population is missing from part of every louse’s DNA, suggesting partial excision in each generation.
 
 Pigeon lice also carry a 24.5-kb Crypton in an intron of *activin-β*. Unlike the giant Cryptons, this element is fixed: an inherited empty allele was not found among the 220 chromosomes of 110 lice. Nevertheless, 49% of the DNA from its site lacked the element (Fig. 4a). In 60 of the 77 lice whose parental chromosomes could be distinguished, each chromosome occurred both with the element (filled) and without it (empty), which argues against a hidden duplicate locus as the source of the empty copies. The site could instead be emptied by excision, which is known for an algal Crypton [11], a ciliate transposon [12], and the proviral DNA of some wasps [13]. If the Cre-like recombinase that Cryptons encode is responsible, it should exchange strands within a short core sequence and join the two ends of the element. Consistent with this mechanism, all 710 informative reads mapped the exchange to the same three nucleotides. Moreover, short reads contained joined ends in 97 of the 110 lice but did not contain any of the 9,183 mock junctions used as negative controls (Fig. 4b). Across the genus *Columbicola*, filled and empty forms coexisted in 53 of 58 taxa. Together, these observations fit excision by site-specific recombination.
 
@@ -59,7 +73,7 @@ A Crypton transposon fixed in pigeon lice is missing from part of every louse’
 - **Method** Custom programs counted reads that spanned the two filled-site junctions, the empty-site junction, the joined ends or the mock junctions. Each parental chromosome of a heterozygous louse was scored separately. Breakpoints of exact or near-exact inversions in unique DNA were compared with Crypton targets.
 - **Outputs** Empty share for each louse and taxon, detection of joined ends in each louse, and position of the exchange in each empty-site read.
 
-### DNA reads from another louse group, the *Brueelia* complex, show that most individuals carry a related Crypton in only a small minority of their *SSRP1* copies.
+### Block `ev-songbird`: DNA reads from another louse group, the *Brueelia* complex, show that most individuals carry a related Crypton in only a small minority of their *SSRP1* copies.
 
 The *SSRP1* gene was examined in short reads from 146 lice of the *Brueelia* complex, which mainly parasitize songbirds. A filled form of the gene, in which a Crypton truncates the coding sequence before the HMG box, was detected in 124 of these lice, compared with 0 of 19 lice outside the complex. Across the 146 lice, however, this form made up a median of only 3% of gene copies. The other copies could have lost the element by excision, much as a *Bacillus subtilis* gene loses a prophage during sporulation [14]. Consistent with excision, joined ends of the element were detected in 98 lice, and in the one louse sequenced with long reads, each haplotype occurred in both filled and empty forms. More closely related lice also carried more similar elements (rank correlation 0.89), which fits inheritance along the louse phylogeny. Together, these results suggest that each generation inherits this Crypton and then excises it from most gene copies, paralleling the loss of giant Cryptons in pigeon lice.
 
@@ -70,12 +84,14 @@ The *SSRP1* gene was examined in short reads from 146 lice of the *Brueelia* com
 - **Method** Lice of the complex were included if they had at least 20 empty reads at *SSRP1*. Custom programs counted filled, empty and joined-end reads, and flanking variants were used to phase the filled and empty reads. Across 149 lice with at least 300 nucleotides of sequence from the element’s ends or recombinase gene, whether or not a filled junction was read, sequence distances between elements were compared with distances between lice by rank correlation. The test for mobility, a search for the same element ends at other genomic sites, was specified in advance.
 - **Outputs** Share of filled gene copies and detection of joined ends in each louse, the phase of filled and empty reads, and the correlation between element and louse distances.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If pigeon lice excise giant Crypton transposons from somatic cells but retain them in sperm…*
 
 1. **Do the germline’s own transposon defenses preserve giant Cryptons by blocking their excision?** Silencing normally works against transposons, but one that deletes itself when active may be inherited only if silenced. In *Caenorhabditis elegans*, *Tc1* transposons jump in somatic cells but are silenced in the germline by RNA interference [15]. *Drosophila* makes silencing RNAs from loci rich in defective transposons [16], and the louse’s one-ended Crypton remnants might likewise supply germline RNAs against the Crypton recombinase. If weakening this defense erases Cryptons instead of multiplying them, ordinary silencing could be what turns self-excision into programmed elimination.
 2. **Does clean excision let giant Cryptons settle inside genes that only the soma needs?** An animal could inherit broken genes and stay healthy if development repairs them in time. In *Paramecium*, short sequences interrupt 47% of genes [17] until precisely excised from somatic DNA, and some cyanobacteria remove insertions from nitrogen-fixation genes [18] as nitrogen-fixing cells differentiate. Giant Cryptons rarely leave scars, so they might likewise be tolerated in muscle or neuronal exons that germ cells never use. Finding Cryptons there could show how transposons make their host dependent on programmed DNA elimination.
+
+### Block `refs`
 
 1. Nowacki et al. 2009, Science. “A Functional Role for Transposases in a Large Eukaryotic Genome.” In *Oxytricha trifallax*, germline-limited transposase genes were expressed during development, and silencing them by RNA interference caused abnormal genome-wide DNA rearrangement in offspring. [Link](https://doi.org/10.1126/science.1170023)
 2. Sun et al. 2014, BMC Genomics. “Billions of basepairs of recently expanded, repetitive sequences are eliminated from the somatic genome during copepod development.” Sequencing germline and somatic genomes of *Mesocyclops edax* showed chromatin diminution removed about 12 Gb, mostly transposable elements and likely-TE repeats, preferentially younger elements. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4029161/)
@@ -96,20 +112,20 @@ The *SSRP1* gene was examined in short reads from 146 lice of the *Brueelia* com
 17. Dubois et al. 2012, International Journal of Evolutionary Biology. “Transposon Invasion of the Paramecium Germline Genome Countered by a Domesticated PiggyBac Transposase and the NHEJ Pathway.” A review reported that short sequences interrupted 47% of genes in the *Paramecium* germline genome and were precisely excised during development of the somatic nucleus. [Link](https://doi.org/10.1155/2012/436196)
 18. Hilton et al. 2016, PLoS ONE. “Surveying DNA Elements within Functional Genes of Heterocyst-Forming Cyanobacteria.” Many cyanobacteria that form nitrogen-fixing cells, called heterocysts, carried DNA elements that interrupted key nitrogen-fixation genes and were excised as these cells differentiated. [Link](https://doi.org/10.1371/journal.pone.0156034)
 
-### Pigeon louse reads
+### Block `dat1`: Pigeon louse reads
 
 Whole-body short reads of 587 single *Columbicola columbae* lice from 16 aviary populations of one captive experiment [8]
 
 - [PRJNA1038774](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1038774)
 
-### Pigeon louse genome
+### Block `dat2`: Pigeon louse genome
 
 *Columbicola columbae* reference assembly; lacks the giant elements; *activin-β* site on one scaffold
 
 - [GCA_016920875.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016920875.1/)
 - [JADMLL010000004.1](https://www.ncbi.nlm.nih.gov/nuccore/JADMLL010000004.1)
 
-### Columbicola taxa reads
+### Block `dat3`: Columbicola taxa reads
 
 89 runs of 58 *Columbicola* taxa read at the *activin-β* site
 
@@ -117,7 +133,7 @@ Whole-body short reads of 587 single *Columbicola columbae* lice from 16 aviary 
 - [SRR3161936](https://www.ncbi.nlm.nih.gov/sra/?term=SRR3161936)
 - [SRR3161954](https://www.ncbi.nlm.nih.gov/sra/?term=SRR3161954)
 
-### Brueelia complex reads
+### Block `dat4`: Brueelia complex reads
 
 Short reads of lice of the *Brueelia* complex and one long-read louse, read at *SSRP1*
 

@@ -1,20 +1,34 @@
-# CC-312: Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known
+# Original Conjecture CC-312 — Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known
 
-- Official URL: https://conjectures.claude.com/genome-gazing/312
-- Catalog version: 1 (2026-12-17T16:22:08Z)
-- Official content_sha256: 2b76f478c1f97ebf752acb1211cdf7f4ba00b08d64d133c7a920ac7cdaf0f60e
+- **Official URL**: https://conjectures.claude.com/c/312
+- **Catalog Version**: v1 | **Released**: 2026-12-17T16:22:08Z
+- **Content SHA-256**: `2b76f478c1f97ebf752acb1211cdf7f4ba00b08d64d133c7a920ac7cdaf0f60e`
 
-## Verbatim Catalog Text
+## Official Published Figures (5 files, SHA-256 verified)
+
+- `figures/ev-absence-chart.svg` | HTTP 200 | 19631 bytes | SHA-256 `1f1fd8607bdf659061b7a1467fe2d3577bb795a5a42503c3f540fc518c6420a5` | https://conjectures.claude.com/data/c/312/v1/files/1f1fd8607bdf659061b7a1467fe2d3577bb795a5a42503c3f540fc518c6420a5-19631/figures/ev-absence-chart.svg
+- `figure.svg` | HTTP 200 | 44425 bytes | SHA-256 `7304cf249a039e542fee0bc5bf5e91ae0ce69ccd8ea395c25e49060ef0e3af89` | https://conjectures.claude.com/data/c/312/v1/files/7304cf249a039e542fee0bc5bf5e91ae0ce69ccd8ea395c25e49060ef0e3af89-44425/figure.svg
+- `share.png` | HTTP 200 | 58321 bytes | SHA-256 `cdf449df3e41fd58a4cd8249b1c19cbd27c1cd5570981b52408734b9347c9567` | https://conjectures.claude.com/data/c/312/v1/files/cdf449df3e41fd58a4cd8249b1c19cbd27c1cd5570981b52408734b9347c9567-58321/share.png
+- `figures/ev-strands-chart.svg` | HTTP 200 | 16181 bytes | SHA-256 `d6849d9ae97a6309c0c3c83e4980dd3ab4018c277ebcd0bd978365b36dd40211` | https://conjectures.claude.com/data/c/312/v1/files/d6849d9ae97a6309c0c3c83e4980dd3ab4018c277ebcd0bd978365b36dd40211-16181/figures/ev-strands-chart.svg
+- `figures/ev-segments-chart.svg` | HTTP 200 | 16984 bytes | SHA-256 `d8b61be3dd40dd8f6b83da3f1d20590d88afac2b70aca1a28de90986ea191d96` | https://conjectures.claude.com/data/c/312/v1/files/d8b61be3dd40dd8f6b83da3f1d20590d88afac2b70aca1a28de90986ea191d96-16984/figures/ev-segments-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Cells store their genes in DNA, whereas many viruses use RNA. Known RNA genomes are small, even when divided among several molecules, called segments. If the conjecture is correct, some marine plankton would host a far larger RNA genome built from hundreds of single-gene segments, an arrangement proposed for the first cells. Together, these segments could carry as many genes as the smallest bacteria do. A genome large enough for a cell would thus not have to be made of DNA.
 
+### Block `sum`
+
 The largest known RNA genome, that of a segmented nidovirus, is 64 kb long [1]. The segments of viral genomes can share terminal sequences [2], a feature that has been used to identify putative marine RNA viruses lacking recognizable viral genes [3]. Metatranscriptomes of dinoflagellate-rich plankton now reveal sets of single-gene RNAs, many of which likewise share their ends. The largest set, from one Arctic library, comprises about 400 RNAs totaling 627–647 kb, roughly ten times the length of the nidovirus genome (Fig. 1a). In a South Atlantic sample, a related set matches far fewer DNA reads than expected for RNAs transcribed from a host genome (Fig. 1b). Both sets yield a higher proportion of antisense reads than dinoflagellate mRNAs do, as replicating RNAs should, and both encode two halves of a candidate RNA-dependent RNA polymerase. Each lineage may thus carry its set as a single genome that has core and accessory segments and is replicated as RNA.
+
+### Block `fig`
 
 ![A small box holding the 64-kb nidovirus genome lies over a dashed box about ten times as long that holds about 400 single-gene RNAs, three of which are enlarged to show shared ends and proposed copying by a two-part polymerase, while bar charts show that such RNAs rarely match DNA, unlike dinoflagellate mRNAs, and that the RNAs yield a higher share of antisense reads than mRNAs do.](figure.svg)
 
 Hundreds of single-gene RNAs in dinoflagellate-rich plankton may form one segmented genome that replicates as RNA. (a) Box widths compare the combined length of about 400 Arctic RNAs with that of the largest known RNA genome. Many of the RNAs share terminal sequences flanking different genes, and two may encode halves of a polymerase (green) that would replicate the set through antisense copies without DNA. Dashes mark proposed features, and strands are not to scale. (b) DNA reads from the same South Atlantic filter (station 67) match 2 of 181 contigs of a related set, compared with 83 of 100 control mRNAs (dinoflagellate mRNAs of similar read depth). In a separate comparison, only 64 of 226 mRNAs had matching DNA. (c) Antisense reads make up 7.0% of RNA reads on South Atlantic single-gene RNAs and 19% on Arctic single-gene RNAs, compared with 0.07% and at most 3.4%, respectively, on control mRNAs from dinoflagellates. The Arctic single-gene RNAs counted here were selected for having reads on both strands.
 
-### Metatranscriptomes of dinoflagellate-rich plankton reveal sets of up to about 400 single-gene RNAs (segments), many of which share their ends.
+### Block `ev-segments`: Metatranscriptomes of dinoflagellate-rich plankton reveal sets of up to about 400 single-gene RNAs (segments), many of which share their ends.
 
 Plankton metatranscriptomes were searched for candidate genome segments, with shared ends as a guide. The candidates formed sets of varying size in South Atlantic, Baltic, Antarctic and Arctic waters. In the set from Tara Oceans station 81 (South Atlantic), for example, single-gene RNAs of 1.3–1.9 kb began with CUCAAG and ended with CUUGAG and a run of Gs. The largest set, from one Arctic library, comprised 390–404 segments (the lowest of four estimates). These segments totaled 627–647 kb, more than the 112-kb genome of *Nasuia*, one of the smallest in bacteria [4]. A shared 3′ end occurred on 188 of the Arctic segments (only 146 segments showed both ends) but on none of 392 dinoflagellate mRNAs (Fig. 2a, b). If a set resides in one kind of cell, its segments should also change in abundance together. Indeed, when a second South Atlantic set (station 67) shifted about 40-fold in abundance between two plankton size fractions, its segments shifted far more uniformly than random contigs did, and as uniformly as three of four groups of mRNAs, each chosen to approximate one species. Most segments of this set (154 of 187) were also detected over four blooms in Cape Cod Bay, where their abundance tracked that of one uncultured dinoflagellate species. Both patterns fit one kind of host cell.
 
@@ -29,7 +43,7 @@ Many single-gene RNAs (segments) from plankton metatranscriptomes share their en
 - **Method** Depending on the sample, segments were selected by their ends, by base composition or by reads from both strands (at least 5% from each for the Arctic strand counts). The Arctic total of 390–404 segments came from assembled contigs with at least one shared end, merged by shared sequence and without a strand criterion, and omits 36 further contigs (59 kb). Shifts between size fractions were calculated as median-centered log2 ratios. A segment was scored in another lineage, at 88% identity, only if at least eight reads were expected. Station 67 segments were counted in every Cape Cod Bay library, and 34 of these libraries were used to group 306,000 station 67 contigs by co-variation. The ends of four sets were sought in 3,811 culture or single-cell runs from dinoflagellates, perkinsids and Rhizaria.
 - **Outputs** Number of segments and total length (kb) of each set; shift in abundance of each contig; segments detected in each lineage; matches in each run searched.
 
-### Metagenomic reads from the same samples rarely match two South Atlantic sets, suggesting that the segments are not transcribed from DNA.
+### Block `ev-absence`: Metagenomic reads from the same samples rarely match two South Atlantic sets, suggesting that the segments are not transcribed from DNA.
 
 RNA and DNA from plankton collected on the same filter were compared at Tara Oceans stations 67 and 81 (one library pair each for the counts below; in a second pair from station 67, contigs with the set’s base composition matched at most 1 DNA read compared with about 17 expected, short of the 20 required, whereas 20 contigs selected by the end motif alone matched 19). If the segments were transcribed from a host genome, they should match DNA reads about as often as dinoflagellate mRNAs of similar read depth do. At station 67, however, 179 of 181 segment contigs lacked a matching DNA read, compared with 17 of 100 mRNAs (Fig. 3a). The ratio of DNA to RNA reads was 31-fold lower for the segments than for the pooled mRNAs, a stronger depletion than the predicted 20-fold. This ratio rests on few contigs, however, and the depletion was 12- to 22-fold in a separate count that excluded parts of two control mRNAs. Because RNA editing could conceal a DNA template, the search at this station was repeated with transition mismatches allowed. On a separately chosen set that lacks one DNA-matching contig judged to be an ordinary gene, this search found only 2 DNA reads where 68 were expected (about 30–40 without one dominant control mRNA; Fig. 3b), which excludes the possibility that the station 67 segments are transition-edited mRNAs. Matching DNA was also scarce at station 81, where one count found 4 DNA reads, compared with 111 expected (Fig. 3b). Finally, 341 segments of the Arctic set were compared with DNA from another site (station 201), where RNA of the same lineage occurs. Once again, far fewer DNA reads matched (13 at 90% identity and none at 97%) than the 145–360 expected from plankton mRNAs. However, separate counts expected anywhere from about 7 to 180 reads, depending on the control mRNAs and library, and the RNA and DNA in this comparison may not come from the same filter.
 
@@ -44,7 +58,7 @@ DNA reads rarely match two South Atlantic sets of single-gene RNAs (segments), s
 - **Method** A custom program matched whole sequencing runs to segment contigs and control mRNAs. Expected DNA counts came from mRNAs of similar RNA read depth or, for the Arctic set, from plankton mRNAs. The 20-fold threshold was specified in advance, whereas the classification of matched contigs as ordinary genes was exploratory. The 4 reads at station 81 came from a separate count, in which a second custom program accepted matches of at least 30 nucleotides outside low-complexity sequence. In a wider count of 427 Arctic contigs, two that accounted for 354 of the 365 DNA matches were set aside as DNA-encoded genes.
 - **Outputs** DNA reads matching each contig; observed and expected DNA reads for each set; DNA-to-RNA ratio of segments relative to dinoflagellate mRNAs at each station.
 
-### Stranded metatranscriptomes show an excess of antisense reads on segments relative to dinoflagellate mRNAs, suggesting that the segments are instead replicated as RNA.
+### Block `ev-strands`: Stranded metatranscriptomes show an excess of antisense reads on segments relative to dinoflagellate mRNAs, suggesting that the segments are instead replicated as RNA.
 
 Stranded libraries were searched for antisense copies of the segments, which should arise if the segments replicate without DNA, like a positive-sense RNA virus found in dinoflagellate transcriptomes [5] (Fig. 4a). In four libraries from the South Atlantic DeepDOM transect, 7.0% of reads on the set from Tara Oceans station 67 were antisense. By comparison, the antisense proportion was 0.07% on the spliced leader of dinoflagellate mRNAs, which measures strand leakage alone (Figs. 1c, 4b), and 0.07% on mRNA bodies in two of these libraries (6 of 8,772 reads). The excess recurred in four libraries from the North Atlantic EXPORTS campaign, where the antisense proportion was 17% for this set and 0.5% for mRNAs (Fig. 4b). Similarly, in the Arctic library, 19% of reads on the largest set were antisense, compared with at most 3.4% for mRNAs (Figs. 1c, 4b). This excess extended to the 5′ ends of the segments, where 14.5% of reads were antisense, compared with 1.2–3.4% at the 5′ ends of mRNAs. Moreover, 193 Arctic antisense reads started at or just inside the shared 3′ end, where a full-length antisense copy would begin. These reads did not start on a poly(U) run, which argues against their being copies of polyadenylated mRNAs.
 
@@ -59,7 +73,7 @@ Segments (single-gene RNAs) yield proportionally more antisense reads than dinof
 - **Method** Custom programs assigned a strand to each read that mapped to a segment or a dinoflagellate mRNA. The test at Arctic 5′ ends was specified in advance and required at most 4% antisense reads for the control and at least three times the control value for segments. Its control comprised 989 leader-bearing mRNA 5′ ends (CUCAAG plus the next 14 nucleotides), each seen at least three times. The reassignment of sense strands to reading frames and the count of leader nucleotides on antisense reads were exploratory.
 - **Outputs** Proportion of antisense reads on segments and controls in each group of libraries; start position of each Arctic antisense read.
 
-### Protein motifs and one structure prediction point to two segments that may each encode half of the polymerase that this replication would require.
+### Block `ev-polymerase`: Protein motifs and one structure prediction point to two segments that may each encode half of the polymerase that this replication would require.
 
 Translated contigs were searched for an RNA-dependent RNA polymerase (RdRP), which some relatives of narnaviruses encode as two halves on separate segments. Each of five samples examined contained a similar pair of segments, one with the narnavirus-type RdRP motifs F and A and the other with motifs B and C. The catalytic GDD sequence of motif C was intact in every pair, and all four motifs were intact in three pairs. The Arctic set also encoded two candidate halves, with 28% and 23% identity to those of other sets; the first of the Arctic halves lacks the second aspartate of motif A. Both halves were unusually widespread. Of 1,054 protein families across six sets, only these two and seven others occurred in at least three sets. To test whether the halves could fold into one enzyme, the conserved regions of one pair were joined and modeled with ESMFold2. The model had the right-hand fold of a polymerase (pLDDT confidence 62–70 across three predictions). Its closest structural match was the predicted RdRP of a narnavirus relative (Foldseek E = 6 × 10⁻⁶). In both its motifs and this predicted structure, the pair thus resembles a narnavirus-type RdRP.
 
@@ -70,12 +84,14 @@ Translated contigs were searched for an RNA-dependent RNA polymerase (RdRP), whi
 - **Method** A custom profile was used to search all six frames of contigs of at least 120 nucleotides (E ≤ 0.01). Proteins were matched to Pfam-A with hmmsearch (gathering thresholds) and sorted into families with four rounds of jackhmmer (E ≤ 10⁻⁵). ESMFold2 (three seeds) and a second predictor, OpenDDE, modeled the joined halves. Structures were compared with Foldseek, without a prefilter, and a match was named only at E ≤ 10⁻³ and a TM-score of at least 0.5. The blind motif scan was specified in advance.
 - **Outputs** Polymerase motifs and candidate halves in each sample; confidence and closest structures of each model; number of sets that contain each protein family.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If hundreds of single-gene RNAs in plankton form one segmented RNA genome…*
 
 1. **Does selection among host cells, rather than orderly segregation, keep hundreds of segments together?** Genes on separate RNAs risk being lost at every division, a problem this genome may share with the first cells. In protocell models, random sorting followed by selection among daughter cells can maintain unlinked genes [6], although chromosomes allow larger genomes [7]. Random sorting can also explain losses of nonessential DNA circles [8] from *Leishmania tarentolae* mitochondria, and host cells might likewise lose accessory segments but keep core ones. An answer could show how large an RNA genome can grow before it needs chromosomes.
 2. **Does this genome use the host’s spliced leader to prime synthesis of its own mRNAs?** How a cell makes its mRNAs may determine which RNA genomes can evolve inside it. Dinoflagellates, the suspected hosts, splice a common leader onto nuclear mRNAs [9], and many segments begin with at least the leader’s last six bases, CUCAAG. The leader could therefore pair with the segments’ antisense templates and start synthesis, much as influenza virus primes transcription with capped host RNA fragments [10]. Such priming could mean that other RNA genomes go unnoticed because their transcripts resemble host mRNAs.
+
+### Block `refs`
 
 1. Takada & Holmes 2025, Virus Evolution. “Genome sizes of animal RNA viruses reflect phylogenetic constraints.” Across 1467 animal RNA virus genomes, *Nidovirales* had the largest genomes, peaking at 64,336 nt in the segmented Crassostrea gigas nidovirus. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11792653/)
 2. Fujita et al. 2021, Frontiers in Microbiology. “Late Male-Killing Viruses in *Homona magnanima* Identified as Osugoroshi Viruses, Novel Members of Partitiviridae.” Sequencing dsRNA from male-killing *Homona magnanima* found 27 segments, including three partitivirus RdRp segments, most sharing consensus terminal sequences, though assignment to individual viruses remained unresolved. [Link](https://doi.org/10.3389/fmicb.2020.620623)
@@ -88,7 +104,7 @@ Translated contigs were searched for an RNA-dependent RNA polymerase (RdRP), whi
 9. Zhang et al. 2007, Proceedings of the National Academy of Sciences. “Spliced leader RNA trans-splicing in dinoflagellates.” Nuclear-encoded mRNAs of 15 dinoflagellate species, representing all major orders, were trans-spliced with a conserved 22-nucleotide leader ending in CUCAAG. [Link](https://doi.org/10.1073/pnas.0700258104)
 10. Koppstein et al. 2015, Nucleic Acids Research. “Sequencing the cap-snatching repertoire of H1N1 influenza provides insight into the mechanism of viral transcription initiation.” In one influenza A strain, sequenced mRNA ends indicated that capped fragments of host RNAs often primed transcription through a single base pair with the viral template. [Link](https://doi.org/10.1093/nar/gkv333)
 
-### Tara station 81
+### Block `dat1`: Tara station 81
 
 RNA, same-filter DNA, and surface RNA of dinoflagellate-rich plankton, South Atlantic
 
@@ -98,7 +114,7 @@ RNA, same-filter DNA, and surface RNA of dinoflagellate-rich plankton, South Atl
 - [ERR1739838](https://www.ebi.ac.uk/ena/browser/view/ERR1739838)
 - [ERR1739839](https://www.ebi.ac.uk/ena/browser/view/ERR1739839)
 
-### Tara station 67
+### Block `dat2`: Tara station 67
 
 RNA of two size fractions and same-filter DNA, South Atlantic, 5 m
 
@@ -109,7 +125,7 @@ RNA of two size fractions and same-filter DNA, South Atlantic, 5 m
 - [ERR599238](https://www.ebi.ac.uk/ena/browser/view/ERR599238)
 - [ERR1719253](https://www.ebi.ac.uk/ena/browser/view/ERR1719253)
 
-### Stranded RNA libraries
+### Block `dat3`: Stranded RNA libraries
 
 Stranded metatranscriptomes of a South Atlantic transect, two North Atlantic projects, and a Cape Cod Bay time series
 
@@ -125,7 +141,7 @@ Stranded metatranscriptomes of a South Atlantic transect, two North Atlantic pro
 - [SRR30847567](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30847567)
 - [SRR30847569](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30847569)
 
-### Arctic segment set
+### Block `dat4`: Arctic segment set
 
 Arctic RNA library with the largest set; station 201 and English Channel RNA and DNA
 
@@ -138,7 +154,7 @@ Arctic RNA library with the largest set; station 201 and English Channel RNA and
 - [SRR22270301](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22270301)
 - [SRR22270032](https://www.ncbi.nlm.nih.gov/sra/?term=SRR22270032)
 
-### Further segment sets
+### Block `dat5`: Further segment sets
 
 Arctic, station 132, Antarctic, and other samples holding related sets and polymerase segments
 
@@ -147,7 +163,7 @@ Arctic, station 132, Antarctic, and other samples holding related sets and polym
 - [ERR550514](https://www.ebi.ac.uk/ena/browser/view/ERR550514)
 - [SRR29179197](https://www.ncbi.nlm.nih.gov/sra/?term=SRR29179197)
 
-### *Biecheleria*-linked sets
+### Block `dat6`: *Biecheleria*-linked sets
 
 Baltic and Nordic RNA and DNA tracking *Biecheleria* dinoflagellates, with one run (SRR6228401) recorded as South Atlantic
 

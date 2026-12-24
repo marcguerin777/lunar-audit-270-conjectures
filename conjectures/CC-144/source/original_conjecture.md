@@ -1,20 +1,32 @@
-# CC-144: Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes
+# Original Conjecture CC-144 — Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes
 
-- Official URL: https://conjectures.claude.com/genome-gazing/144
-- Catalog version: 3 (2026-12-17T16:20:25Z)
-- Official content_sha256: c830d02127b42483ede9760929222f5adbb3123065d32a1b53bb44e1779c5d92
+- **Official URL**: https://conjectures.claude.com/c/144
+- **Catalog Version**: v3 | **Released**: 2026-12-17T16:20:25Z
+- **Content SHA-256**: `c830d02127b42483ede9760929222f5adbb3123065d32a1b53bb44e1779c5d92`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 32707 bytes | SHA-256 `58262ffb798a403026f4c59611e085dc5fba97177d9a986a6d45dbb98d24624f` | https://conjectures.claude.com/data/c/144/v3/files/58262ffb798a403026f4c59611e085dc5fba97177d9a986a6d45dbb98d24624f-32707/share.png
+- `figure.svg` | HTTP 200 | 27983 bytes | SHA-256 `711649fbd3bc4517b836c37ede3f1334dcb94326a75d3b7b814418d56ba2b143` | https://conjectures.claude.com/data/c/144/v3/files/711649fbd3bc4517b836c37ede3f1334dcb94326a75d3b7b814418d56ba2b143-27983/figure.svg
+- `figures/ev-reads-chart.svg` | HTTP 200 | 19450 bytes | SHA-256 `eca3da1b095753230d7a589d269cc4ce330172ae4722a9b6a6b177dc45fa603f` | https://conjectures.claude.com/data/c/144/v3/files/eca3da1b095753230d7a589d269cc4ce330172ae4722a9b6a6b177dc45fa603f-19450/figures/ev-reads-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 Splicing normally joins exons within one transcript, but it can also join separate RNAs. Such trans-splicing attaches short noncoding leaders to many mRNAs in trypanosomes and nematodes, whereas in humans it is considered rare. If the conjecture is correct, the single-exon mRNA of the human chaperone HSP70 would be an exception, donating most of its protein-coding sequence to transcripts of many other genes. Even a gene without introns could thus give rise to a wide variety of RNAs.
 
+### Block `sum`
+
 Few trans-spliced human genes are known [1], although engineered [2] and adenoviral [3] RNAs can be spliced to multiple cellular transcripts. Macrophages also make chimeric mRNAs from distant genes [4], and stress can promote unusual splicing [5][6]. Public RNA-seq data from some stressed human cell lines now reveal chimeras between HSP70 mRNA (*HSPA1A* or *HSPA1B*) and RNA from hundreds of distant genes. These chimeras join a splice donor motif at HSP70 codon 601 to apparent splice acceptors, marked by a genomic AG. In hemin-treated K562 cells, this AG precedes 99.7% of the junctions, compared with 13% at control sites elsewhere in HSP70 mRNA (Fig. 1a, b). Direct RNA sequencing, which avoids reverse-transcription artifacts, also detects such junctions in deadenylation-blocked cells. However, ribosome profiling gives almost no sign that the chimeras are translated. Human HSP70 mRNAs may thus be trans-spliced from one donor onto hundreds of acceptors (Fig. 1a), forming the chimeras largely as splicing by-products.
+
+### Block `fig`
 
 ![Usual splicing joins two exons of one transcript, whereas dashed arrows lead from one GU donor in intronless HSP70 mRNA to the AG of many separate RNAs and on to the observed chimeras, above bar charts in which codon 601 far exceeds control sites in junctions that follow an AG and in direct RNA reads joined to distant genes.](figure.svg)
 
 Intronless human HSP70 mRNA (*HSPA1A* or *HSPA1B*) may be trans-spliced onto transcripts of hundreds of distant genes. (a) Splicing normally joins a donor (GU) to an acceptor (AG) within one transcript. In the proposed trans-splicing (dashed arrows), a donor at HSP70 codon 601 instead joins acceptors in separate transcripts. The joined RNAs, or chimeras, are seen in some stressed cell lines but show almost no sign of translation. (b) In hemin-treated K562 cells, a genomic AG in the distant gene precedes 99.7% of 16,650 codon-601 junctions, compared with 13% of junctions at control sites elsewhere in HSP70 mRNA. (c) Direct RNA sequencing, which avoids reverse-transcription artifacts, also detects the chimeras in deadenylation-blocked cells. At codon 601, 437 of about 41,500 reads continue into a distant gene (chimeric reads), compared with 3 of about 575,000 reads at the 20 control sites.
 
-### Short-read RNA-seq of stressed human cell lines reveals chimeras that join HSP70 codon 601 to apparent splice acceptors in hundreds of distant genes.
+### Block `ev-reads`: Short-read RNA-seq of stressed human cell lines reveals chimeras that join HSP70 codon 601 to apparent splice acceptors in hundreds of distant genes.
 
 Public RNA-seq data contained reads that matched HSP70 mRNA up to codon 601 and then continued into a distant gene. Nearby partners within 1.5 Mb (30–89% of junctions, including the neighboring gene *SNHG32* and sites within HSP70 mRNA itself) were excluded, because read-through transcription [7] and splicing within one transcript can partly explain reads that continue into them. In most cell lines, chimeras with distant genes made up under 4% of HSP70 mRNA. In one laboratory’s HEK293T cells, however, osmotic stress with sorbitol raised this proportion, by one estimate, from under 0.3% to 23–30%, and chimeric junctions per million reads rose roughly 50-fold. The chimeras were also diverse, with 189 partner genes seen more than once in these cells and 2,255 in K562 cells stressed with hemin (Fig. 2a). Because reverse transcriptase can create artifactual chimeras [8], the junctions were examined for signs of splicing. On the HSP70 side, they lay at a splice donor motif (CAG|GU), even though mRNAs of the HSP70 genes *HSPA1A* and *HSPA1B* are usually unspliced (*HSPA1A* can be spliced internally [9]). On the partner side, nearly all HEK293T and K562 junctions followed a genomic AG, which marks an acceptor. In K562 cells, this AG preceded 99.7% of 16,650 junctions, compared with 13% of junctions at control sites elsewhere in HSP70 mRNA. A further test used mitochondrial RNA, which is accessible to reverse transcriptase but not to the spliceosome. Reverse-transcription artifacts would have produced about 380 junctions with this RNA, mainly in K562 cells, yet at most 4 were found (Fig. 2b). Read pairs also indicated whole chimeric molecules, as the mate of a junction read nearly always lay downstream in the partner gene (979 of 991 in HEK293T cells). The chimeras thus resemble products of splicing.
 
@@ -29,7 +41,7 @@ Chimeric RNA-seq reads join HSP70 codon 601 to apparent splice acceptors in dist
 - **Method** Reads were collected if they contained the 18 nucleotides before the codon-601 donor or before any of 20 control sites. In an exploratory step, junctions 3 or more nucleotides downstream of a site were excluded, for the donor and the control sites alike. A custom program mapped partners uniquely by exact 24-nucleotide matching, which gave the AG frequencies and the 23–30% estimate. This estimate used two HEK293T runs after 24 h of sorbitol, with a 2 h serum-free control (not time-matched). Separate mapping by ungapped blastn gave the partner genes and the junctions per million reads. The donor, which is annotated in an *HSPA1B*-*SNHG32* read-through transcript (ENST00000649802), was inferred from the junction position and motif, and any genomic AG qualified as an acceptor. Expected mitochondrial junctions were calculated from the RNA composition of each run. The criteria for AG frequency (at least 90%), mitochondrial junctions and replication were specified in advance, with exploratory results known.
 - **Outputs** Proportion of chimeras, junctions per million reads, partner genes, AG frequency, and observed and expected mitochondrial junctions, by cell line and treatment.
 
-### Direct RNA sequencing of deadenylation-blocked human cells detects the HSP70 chimeras even without reverse transcription.
+### Block `ev-direct`: Direct RNA sequencing of deadenylation-blocked human cells detects the HSP70 chimeras even without reverse transcription.
 
 By reading native molecules, nanopore direct RNA sequencing avoids artifacts of reverse transcription and PCR. HSP70 chimeras were therefore sought in public direct RNA data, mainly two runs from one study of cells in which poly(A) tail shortening (deadenylation) was blocked. In these runs, 437 of about 41,500 reads at codon 601 continued into a distant gene. By contrast, only 3 of about 575,000 reads did so at 20 control sites elsewhere in HSP70 mRNA (Fig. 1c). The codon-601 junctions also showed several signs of splicing. Nearly all followed an AG in the partner gene (384 of the 388 that could be mapped exactly), and the partner RNA was always in the sense orientation and never mitochondrial. Moreover, about half of the junctions lay within 3 nucleotides of an annotated splice acceptor (214 of 437, compared with 3.5 expected by chance). The chimeras were not confined to the two main runs: a wider survey of 40 runs found codon 601 joined both to annotated acceptors (in 11 sequencing projects) and to unannotated sites. Together, these results support splicing in the cell as the origin of the chimeras.
 
@@ -40,7 +52,7 @@ By reading native molecules, nanopore direct RNA sequencing avoids artifacts of 
 - **Method** In this exploratory analysis, reads were collected if they left HSP70 mRNA at codon 601 or at any of 20 control sites. Their partner sequences were mapped to hg38 by minimap2 in splice mode, which gave the 437 junctions, and by blastn as the second aligner. The number of junctions expected near an annotated acceptor by chance was estimated by shifting the mapped positions 60–300 nucleotides.
 - **Outputs** Junctions to distant genes per site, AG frequency, proximity to annotated acceptors, partner orientation, and mitochondrial partners.
 
-### Pooled RNA-seq of human blood suggests that the HSP70 chimeras are more frequent in thalassemia and sickle-cell disease than in health.
+### Block `ev-blood`: Pooled RNA-seq of human blood suggests that the HSP70 chimeras are more frequent in thalassemia and sickle-cell disease than in health.
 
 Public RNA-seq data from human solid organs and blood were searched for HSP70 reads that continue from codon 601 into a distant gene. Such chimeras were rare in most solid organs, making up under 0.05% of the reads at this codon. In the blood datasets, they were similarly rare among healthy controls (0.01% in one cohort and at most 0.15% in another). By contrast, the proportion reached 4.5–28% in red blood cells from patients with thalassemia and in blood from patients with sickle-cell disease. In these patients, 30–62% of the chimeras shared a single partner, the ubiquitin gene *UBB*. This pairing had been detected before in other samples, although with weak support [11][12]. Red blood cell progenitors cultured from sickle-cell patients also contained chimeras, with about 1–2% of HSP70 mRNA molecules continuing into a distant gene (not including junctions with neighboring *SNHG32*). As in the stressed cell lines, nearly all junctions to distant genes in these progenitors followed a genomic AG, and none involved mitochondrial RNA.
 
@@ -51,7 +63,7 @@ Public RNA-seq data from human solid organs and blood were searched for HSP70 re
 - **Method** Proportions in blood were calculated from chimeric and nonchimeric reads pooled across libraries. In a separate, exploratory analysis of the cultured progenitors, partners were mapped by blastn and by exact 24-nucleotide matching, and identical fragments were merged to count distinct molecules.
 - **Outputs** Proportion of chimeras in each sample set, the fraction of these chimeras with *UBB* as partner, and the number of genes joined to the *UBB* acceptor.
 
-### Ribosome profiling detects almost no footprints across the codon-601 junctions and so does not support translation of the HSP70 chimeras.
+### Block `ev-footprints`: Ribosome profiling detects almost no footprints across the codon-601 junctions and so does not support translation of the HSP70 chimeras.
 
 Some junctions preserve the HSP70 reading frame and could therefore yield a chimeric protein. The main junction with *UBB*, for example, places ubiquitin in frame with the first 601 codons of HSP70. If the chimeras are translated, ribosomes should leave footprints that cross from codon 601 into the distant gene. In public ribosome profiling of hemin-treated human cells, 1,400 footprints covered this codon, and 20–34 of them were expected to cross, given the proportion of chimeras in another laboratory’s RNA-seq. However, only 2 did so (3 of 820 in a second count). A similar shortfall occurred in mostly unstressed HEK293-derived lines, where 3–7 of 1,666 footprints were expected to cross but none did. Direct evidence that the chimeras are translated thus amounts to only two or three footprints from hemin-treated cells.
 
@@ -62,12 +74,14 @@ Some junctions preserve the HSP70 reading frame and could therefore yield a chim
 - **Method** RNA-seq junctions with coding exons were classified as in frame or out of frame. A custom program counted the footprints that crossed from codon 601 into a distant acceptor. For hemin-treated cells, the number expected to cross was calculated from the proportion of chimeras in RNA-seq (1.4–2.4%).
 - **Outputs** Frequencies of in-frame and out-of-frame junctions, and observed and expected numbers of crossing footprints for each condition.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If intronless human HSP70 mRNAs are trans-spliced onto transcripts of hundreds of distant genes…*
 
 1. **Does HSP70 mRNA find its partners among the slowly spliced transcripts in nuclear speckles?** Gathering RNAs and splicing factors in one place may speed splicing at the risk of joining the wrong molecules. Nuclear speckles are such places, and after heat shock a transgenic copy of the HSP70 gene *HSPA1B* yields more RNA when beside one [13]. Human transcripts that linger in speckles contain inefficiently removed introns [14], whose unused acceptors could explain how one HSP70 donor reaches hundreds of genes. Finding such partners could reveal the chimeras as a natural record of which RNAs meet in the nucleus.
 2. **Do idle spliceosomes turn to HSP70 mRNA when most other transcription shuts down?** The accuracy of splicing may depend on keeping the splicing machinery busy. In budding yeast, osmotic stress lowers transcription of ribosomal protein genes [15], and repressing these intron-containing genes frees spliceosomes to act at over 150 unannotated sites [16]. If osmotically stressed human cells likewise run short of ordinary introns, spare spliceosomes might engage the normally unused HSP70 donor. An answer could explain why chimera levels vary so widely and show that competition among RNAs helps keep trans-splicing rare.
+
+### Block `refs`
 
 1. Yokomori et al. 2024, NAR Genomics and Bioinformatics. “Characterization of trans-spliced chimeric RNAs: insights into the mechanism of trans-splicing.” Comparing *Ciona* and human trans-spliced genes, it identified 9850 in *Ciona* but only 52 in humans, noting that spliced-leader trans-splicing remains unobserved in vertebrates. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11155486/)
 2. Kikumori et al. 2001, Human Gene Therapy. “Promiscuity of Pre-mRNA Spliceosome-Mediated Trans Splicing: A Problem for Gene Therapy?” A RET-targeted pre-trans-splicing molecule carrying a 3′ splice site spliced onto many endogenous pre-mRNAs in TT cells, while specific RET trans splicing was rare. [Link](https://doi.org/10.1089/104303401750298580)
@@ -86,20 +100,20 @@ Some junctions preserve the HSP70 reading frame and could therefore yield a chim
 15. Garre et al. 2013, PLoS ONE. “Nonsense-Mediated mRNA Decay Controls the Changes in Yeast Ribosomal Protein Pre-mRNAs Levels upon Osmotic Stress.” In *Saccharomyces cerevisiae* under osmotic stress, ribosomal protein genes had lowered transcription rates, although these rates did not fully explain the drop in the genes’ pre-mRNA levels. [Link](https://doi.org/10.1371/journal.pone.0061240)
 16. Talkish et al. 2019, PLoS Genetics. “Rapidly evolving protointrons in Saccharomyces genomes revealed by a hungry spliceosome.” In budding yeast, repressing the highly transcribed, intron-containing ribosomal protein genes reduced competition for the spliceosome, and splicing then occurred at more than 150 previously unannotated locations. [Link](https://doi.org/10.1371/journal.pgen.1008249)
 
-### HEK293T and HCT116 sorbitol
+### Block `dat1`: HEK293T and HCT116 sorbitol
 
 One laboratory’s HEK293T sorbitol time course and HCT116 sorbitol RNA-seq
 
 - [SRP644984](https://www.ncbi.nlm.nih.gov/sra/?term=SRP644984)
 - [SRP708976](https://www.ncbi.nlm.nih.gov/sra/?term=SRP708976)
 
-### K562 hemin RNA-seq
+### Block `dat2`: K562 hemin RNA-seq
 
 K562 cells treated with hemin, short reads
 
 - [SRP594028](https://www.ncbi.nlm.nih.gov/sra/?term=SRP594028)
 
-### Direct RNA reads
+### Block `dat3`: Direct RNA reads
 
 Nanopore direct RNA of human cells with blocked deadenylation
 
@@ -108,13 +122,13 @@ Nanopore direct RNA of human cells with blocked deadenylation
 - [SRP585363](https://www.ncbi.nlm.nih.gov/sra/?term=SRP585363)
 - [PRJNA1263024](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1263024)
 
-### Sickle-cell erythroid progenitors
+### Block `dat4`: Sickle-cell erythroid progenitors
 
 Erythroid progenitors cultured from sickle-cell patients, 30 runs
 
 - [SRP600290](https://www.ncbi.nlm.nih.gov/sra/?term=SRP600290)
 
-### Other osmotic projects
+### Block `dat5`: Other osmotic projects
 
 Chondrocyte sorbitol and corneal-cell hyperosmotic RNA-seq from other laboratories
 
@@ -122,13 +136,13 @@ Chondrocyte sorbitol and corneal-cell hyperosmotic RNA-seq from other laboratori
 - [SRP681021](https://www.ncbi.nlm.nih.gov/sra/?term=SRP681021)
 - [SRP693023](https://www.ncbi.nlm.nih.gov/sra/?term=SRP693023)
 
-### Human reference annotation
+### Block `dat6`: Human reference annotation
 
 GRCh38 genome with GENCODE v44; *HSPA1B*-*SNHG32* read-through transcript
 
 - [ENST00000649802](https://www.ensembl.org/id/ENST00000649802)
 
-### Sequencing data behind the read counts
+### Block `dat7`: Sequencing data behind the read counts
 
 | Data | Accessions |
 |---|---|

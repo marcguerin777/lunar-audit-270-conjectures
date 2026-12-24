@@ -1,20 +1,32 @@
-# CC-025: The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates
+# Original Conjecture CC-025 — The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates
 
-- Official URL: https://conjectures.claude.com/genome-gazing/25
-- Catalog version: 4 (2026-12-17T16:42:01Z)
-- Official content_sha256: 86a421bf188f323b56ff5cf318a4271a15ccf9b202c91802599ef4e2976fc5e1
+- **Official URL**: https://conjectures.claude.com/c/25
+- **Catalog Version**: v4 | **Released**: 2026-12-17T16:42:01Z
+- **Content SHA-256**: `86a421bf188f323b56ff5cf318a4271a15ccf9b202c91802599ef4e2976fc5e1`
 
-## Verbatim Catalog Text
+## Official Published Figures (3 files, SHA-256 verified)
+
+- `share.png` | HTTP 200 | 37582 bytes | SHA-256 `26e3430a1c2b18aa4da2fcc53d1164646d11158269c76a1657049e41e6e842b2` | https://conjectures.claude.com/data/c/25/v4/files/26e3430a1c2b18aa4da2fcc53d1164646d11158269c76a1657049e41e6e842b2-37582/share.png
+- `figure.svg` | HTTP 200 | 59652 bytes | SHA-256 `472fdb4de47057a82b06ebaebb974fd3653db09244222c7ebb7a1e134e0df74f` | https://conjectures.claude.com/data/c/25/v4/files/472fdb4de47057a82b06ebaebb974fd3653db09244222c7ebb7a1e134e0df74f-59652/figure.svg
+- `figures/ev-ribosome-chart.svg` | HTTP 200 | 42674 bytes | SHA-256 `8a3831d36bd007d99c2fba26a924942fc16b1876070af658110e7eafb80f247a` | https://conjectures.claude.com/data/c/25/v4/files/8a3831d36bd007d99c2fba26a924942fc16b1876070af658110e7eafb80f247a-42674/figures/ev-ribosome-chart.svg
+
+## Verbatim Original Text
+
+### Block `sig`
 
 The human RNA *LINC03112* is annotated as noncoding, yet one of its exons contains a short, conserved open reading frame (ORF). In fishes and birds, the same ORF lies upstream of the gene *DHRSX* and might regulate that gene’s translation. If the conjecture is correct, the ORF would, beyond any such role, encode a peptide that has barely changed since humans and fishes diverged. Other RNAs annotated as noncoding could encode similarly ancient peptides.
 
+### Block `sum`
+
 An alternative first exon of human *LINC03112* [1] contains a 42-codon open reading frame (ORF) whose counterparts in fishes and birds are under purifying selection [2]. Genome comparisons now show that, unlike most short human ORFs predicted in an earlier survey [3], this ORF is conserved across jawed vertebrates. In a set of 706 nonprimate species with an intact ORF, 595 encoded exactly the predicted human peptide (Fig. 1a). This peptide has barely changed even at cod and eel loci that no longer have an adjacent *dhrsx* gene to regulate. RNA-seq of human brain also placed the ORF’s exon in a transcript separate from *DHRSX* mRNA. Consistent with translation, ribosome footprints matched the ORF’s reading frame in rats and mice, although they did so only partly in human cells and favored an overlapping ORF in monkeys. The *LINC03112* exon may thus encode a peptide that jawed vertebrates have conserved for a role beyond regulating *DHRSX*.
+
+### Block `fig`
 
 ![The same 42-codon ORF lies upstream of DHRSX in fishes and birds, alone at some cod and eel loci and inside the human RNA LINC03112, and leads to a dashed, proposed peptide, above bar charts showing far fewer amino acid changes than predicted in cods and eels and ribosome footprints mostly in frame in rats but not in primates.](figure.svg)
 
 An exon of the human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates. Dashes mark proposed or expected features. (a) The exon’s open reading frame (ORF; orange) typically lies upstream of adjacent *DHRSX* in fishes and birds, persists at loci lacking *dhrsx*, and is transcribed separately from *DHRSX* in human brain. Of 706 nonprimate species with an intact ORF, 595 encode exactly the predicted human peptide. (b) ORF copies without adjacent *dhrsx* show 0 amino acid changes in cods and 3 in eels and their relatives, compared with 43 and 46 expected from the divergence of nearby DNA. (c) Ribosome footprints suggest translation when they match a reading frame. In rat neurons, 87% of 217 footprints on the ORF are in frame, compared with 82% on known genes (the control). Only 7 of 32 footprints are in frame in one macaque and 47 of 124 in human cell lines, where 52 match an overlapping ORF.
 
-### Genome comparisons show that the predicted peptide is conserved across jawed vertebrates, even at cod and eel loci that have lost the adjacent *dhrsx* gene.
+### Block `ev-conservation`: Genome comparisons show that the predicted peptide is conserved across jawed vertebrates, even at cod and eel loci that have lost the adjacent *dhrsx* gene.
 
 The 42-codon ORF of human *LINC03112* specifies the same peptide as its counterparts in zebrafish and a frog. In a vertebrate alignment, most nonprimate species with an intact ORF also encoded exactly this peptide (595 of 706 counted; Fig. 1a). By contrast, the DNA has diverged: the human ORF and one of two zebrafish copies have 29 codon differences, all synonymous. In a reanalyzed primate alignment [4], nucleotide differences in monkeys fell almost entirely at third codon positions (492 of 500, summed over related species). Because changes there are mostly synonymous, this bias favors selection on the peptide rather than on an RNA or DNA element. To test whether the peptide is conserved only to regulate the adjacent gene, *dhrsx*, the ORF was examined in 464 ray-finned fish genera. In 73 of these genera, a copy without intact *dhrsx* downstream still encoded nearly the same peptide. Across six pairs of cod species, such copies did not show any amino acid changes, whereas the divergence of neighboring DNA predicted 43 (Fig. 1b). Likewise, six species pairs of eels and their relatives showed only 3 changes, compared with 46 predicted (Fig. 1b). The ORF’s own synonymous changes predict fewer amino acid changes (27 in cods, 21 in eels) than neighboring DNA does. The cod and eel pairs came from a separate set of 128 fish assemblies, in which a copy counted as lacking *dhrsx* if under 40% of the DHRSX protein aligned within 400 kb downstream. The few amino acid changes indicate purifying selection and argue that the ORF is conserved for its peptide, beyond any role upstream of *dhrsx*.
 
@@ -25,7 +37,7 @@ The 42-codon ORF of human *LINC03112* specifies the same peptide as its counterp
 - **Method** The closest copy in each aligned species was compared with the human peptide. In fishes, the five longer coding exons of *dhrsx* were sought up to 400 kb downstream of each copy. Copies followed by at most one intact exon were scored as lacking the intact gene, and those followed by none were used to calculate Ka/Ks in cods, eels and their relatives, bonytongues, and carps and their relatives. Amino acid changes after loss of the adjacent gene were counted in non-overlapping pairs of nearest species and compared with predictions from each pair’s neighboring DNA. Synonymous sites were also compared with neighboring DNA, with species pairs weighted equally.
 - **Outputs** Identity to the human peptide was recorded for each species, and nucleotide differences in monkeys were totaled by codon position. Ka/Ks and amino acid changes were recorded by fish group.
 
-### Bulk RNA-seq of human brain shows that the exon predicted to encode this peptide is spliced into a transcript separate from *DHRSX* mRNA.
+### Block `ev-rna`: Bulk RNA-seq of human brain shows that the exon predicted to encode this peptide is spliced into a transcript separate from *DHRSX* mRNA.
 
 Splice-junction reads showed that the human *LINC03112* exon containing the 42-codon ORF is expressed mostly in brain and retina. In the GTEx tissue atlas, these reads were most abundant per sample in hypothalamus and cortex, and in other studies their frequency in retina roughly matched or exceeded that in cortex. The whole ORF was present in spliced RNA from H9 stem-cell-derived neurons (7 of 8 assembled sequencing runs) and probably also in a cortex transcript from a published study that scored this transcript, along with 91.5% of the study’s transcripts, as coding [5]. For the ORF to regulate *DHRSX* translation in cis, its RNA would have to continue into *DHRSX*. However, both in GTEx brain and in a second dataset from brain and spinal cord, over 99% of junction reads joined the exon to the last exon of *LINC03112*, and none joined it directly to *DHRSX* (Fig. 1a). The spliced mouse RNA that carries this ORF likewise did not include any *Dhrsx* exon. Even in other species whose corresponding brain RNA does continue into *DHRSX*, the main isoform usually skipped that gene’s start codon (43 of 47 such species). Together, these splicing patterns argue against a role for the ORF solely in regulating *DHRSX*.
 
@@ -36,7 +48,7 @@ Splice-junction reads showed that the human *LINC03112* exon containing the 42-c
 - **Method** Reads were counted in each tissue at the exon’s splice junction (GRCh38 chrX:2,583,844–2,567,292, minus strand), 182 nucleotides past the ORF’s stop codon. Brain and spinal cord reads were then sorted by whether they continued into the last exon of *LINC03112* or into *DHRSX*. Assembled reads from the neurons were searched for spliced RNA that contains the whole ORF. Exon positions in the cortex transcript were inferred from its published length.
 - **Outputs** The analysis yielded junction read counts for each tissue and downstream exon. It also identified the runs that contain the whole ORF and the species whose main brain isoform skips the *DHRSX* start codon.
 
-### Ribosome footprints match the peptide’s reading frame in rats and mice, and partly in human cells, but favor an overlapping ORF in monkeys.
+### Block `ev-ribosome`: Ribosome footprints match the peptide’s reading frame in rats and mice, and partly in human cells, but favor an overlapping ORF in monkeys.
 
 Ribosome footprints were counted by reading frame to test whether the 42-codon ORF of *LINC03112* and its counterparts are translated. In a reanalysis of ribosome profiling data from rat neurons [6], 87% of 217 footprints on the ORF were in frame, close to the 82% on known genes (Figs. 1c, 2a). However, 193 of the 217 lay on codons 27–41, including 86 at one position in codon 35; without that position, 79% were in frame (Fig. 2a). Codons 7–19 could not be read, and no footprints lay on codons 20–26 or the start codon, although a separate count of one untreated batch placed 24 of 150 footprints on the first codon. In pooled mouse data, in-frame footprints extended from the start codon to the stop codon (Fig. 2a). However, humans and most monkeys have an additional, weak start codon upstream, which opens an overlapping ORF in another frame. In macaque brain data [7], this overlapping ORF had about twice as many footprints as the 42-codon ORF (Fig. 2b), although both are likely translated. Footprints also favored the overlapping ORF in green monkey cells, and the same trend appeared in chimpanzee data but not in the rhesus macaque data that accompanied them. In humans, the two ORFs had similar numbers of footprints across 71 cell-line studies (Fig. 2b), and results from neurons and adult brain were mixed. The footprints are thus consistent with translation in rats and mice but do not establish that primates make the peptide.
 
@@ -51,7 +63,7 @@ Ribosome footprints are consistent with translation of the 42-codon *LINC03112* 
 - **Method** A custom program matched reads exactly to short sequences around the ORF and known genes, without whole-genome mapping. Reading frames were scored on untreated cultures for rats, on codons 27–38 for the one macaque, and on codons 2–34 for the 71 human studies (124 well-phased footprints). Start-codon shares of known genes were counted separately, and the start codon of the overlapping ORF was assigned by elimination. Thresholds were specified in advance for rats, the one macaque, green monkey, the four named human lines, the 71 studies, and adult brain. The pooled count for three macaques was exploratory, as was the extent of the mouse footprints, which then met preset thresholds in further data.
 - **Outputs** Footprints in each reading frame and on the start codon were totaled by dataset and treatment.
 
-### Sequence analysis predicts that the peptide forms one hydrophobic helix, which may span a membrane.
+### Block `ev-membrane`: Sequence analysis predicts that the peptide forms one hydrophobic helix, which may span a membrane.
 
 A scan of the predicted *LINC03112* peptide found a single uncharged, hydrophobic stretch, and only 17 of 1,000 shuffled sequences had a comparable one. This stretch is expected to form a helix (residues 11–33) that could either span a membrane or act as a signal peptide for secretion. However, the cores of signal peptides are 7–15 residues long and diverge quickly, whereas this helix is 23 residues long and has diverged little. Indeed, residues 19–35, which cover most of the helix, were unchanged in 98% of copies from aligned species. In Swiss-Prot, helices of similar length and hydrophobicity were more common among protein families with one membrane helix (8 of 264) than among those with a signal peptide (4 of 2,111). The peptide also lacks the dibasic sites at which neuropeptide precursors are cleaved. Together, these features favor a membrane peptide over a secreted one.
 
@@ -62,12 +74,14 @@ A scan of the predicted *LINC03112* peptide found a single uncharged, hydrophobi
 - **Method** The peptide and 1,000 shuffled sequences were scanned for Kyte–Doolittle hydrophobicity in 19-residue windows. The helix was then compared with one animal protein from each family of both Swiss-Prot classes in length, hydrophobicity, and position. For residues 19–35, the threshold for conservation in aligned species was specified in advance. Spectra were searched for the peptide’s N-terminal and C-terminal fragments, and small membrane proteins with similar RNA levels served as detection controls. The set of nine tests in primates did not include the footprint counts from 71 cell-line studies, adult brain, and donor-derived cultures.
 - **Outputs** The sequence analysis yielded peak hydrophobicity, the conservation of residues 19–35 and the number of Swiss-Prot families with a similar helix. Each mass spectrometry dataset was scored for detection of the terminal fragments and control proteins.
 
-### Potential follow-ups
+### Block `questions`: Potential follow-ups
 
 *If an exon of the noncoding RNA LINC03112 encodes a peptide conserved across jawed vertebrates…*
 
 1. **Does the peptide regulate an ion pump such as SERCA2 in neurons?** Well-studied ion pumps may have regulators missing from gene catalogs. RNAs once considered noncoding encode the small membrane peptides DWORF, which activates the calcium pump SERCA [12] in mouse muscle, and pTUNAR, which interacts with SERCA2 [13] and affects mouse neural differentiation. The *LINC03112* peptide may fit this pattern: its predicted membrane helix has diverged little, and its exon is expressed mostly in human brain and retina. A similar partnership could reveal an ancient control over how neurons clear calcium after firing.
 2. **Have other upstream ORFs in fishes outlived the genes they preceded and become independent genes?** New genes may arise from short reading frames usually regarded as regulators of the gene downstream. This peptide has barely changed even at cod and eel loci that lost the downstream gene, *dhrsx*. Another lost gene’s upstream ORF survives in the mammalian noncoding RNA [14] *JPX*, and teleost fishes, which lost most duplicate genes [15] after a genome doubling, may contain many such survivors. Those that keep their amino acid sequence could reveal which human counterparts encode working peptides.
+
+### Block `refs`
 
 1. Varabyou et al. 2023, Genome Biology. “CHESS 3: an improved, comprehensive catalog of human genes and transcripts based on large-scale expression data, phylogenetic analysis, and protein structure.” Built a human gene catalog from GTEx RNA-seq containing 158,377 transcripts, including 34,708 lncRNA transcripts, requiring valid open reading frames for protein-coding transcripts. [Link](https://doi.org/10.1186/s13059-023-03088-4)
 2. Takahashi et al. 2020, Scientific Reports. “Exhaustive identification of conserved upstream open reading frames with potential translational regulatory functions from animal genomes.” Applying ESUCA to fruit fly, zebrafish, chicken, and human genomes identified 1517 conserved uORFs in 1430 homology groups, with Ka/Ks-based selection and taxonomic-range assignment. [Link](https://doi.org/10.1038/s41598-020-73307-6)
@@ -85,20 +99,20 @@ A scan of the predicted *LINC03112* peptide found a single uncharged, hydrophobi
 14. Hezroni et al. 2017, Genome Biology. “A subset of conserved mammalian long non-coding RNAs are fossils of ancestral protein-coding genes.” Some conserved mammalian noncoding RNAs appeared to derive from lost protein-coding genes, and *JPX* retained a short translated ORF descended from an upstream ORF. [Link](https://doi.org/10.1186/s13059-017-1293-0)
 15. serrana et al. 2014, Genome Biology and Evolution. “Systematic Variation in the Pattern of Gene Paralog Retention between the Teleost Superorders Ostariophysi and Acanthopterygii.” Teleost fishes underwent a whole-genome duplication and later lost 80–85% of the duplicated genes. [Link](https://doi.org/10.1093/gbe/evu074)
 
-### GTEx release 10
+### Block `dat1`: GTEx release 10
 
 Splice-junction reads of the exon across human tissues
 
 - [ENSG00000289007](https://www.ensembl.org/id/ENSG00000289007)
 
-### Rat footprint studies
+### Block `dat2`: Rat footprint studies
 
 Ribosome footprints from cultured rat hippocampal neurons, with and without harringtonine, and from rat hippocampal tissue
 
 - [SRP264878](https://www.ncbi.nlm.nih.gov/sra/?term=SRP264878)
 - [SRP211959](https://www.ncbi.nlm.nih.gov/sra/?term=SRP211959)
 
-### Brain and neuron footprints
+### Block `dat3`: Brain and neuron footprints
 
 Ribosome footprints of macaque brain and of human stem cells and stem-cell-derived neural cultures
 
@@ -110,7 +124,7 @@ Ribosome footprints of macaque brain and of human stem cells and stem-cell-deriv
 - [SRP109126](https://www.ncbi.nlm.nih.gov/sra/?term=SRP109126)
 - [SRP048825](https://www.ncbi.nlm.nih.gov/sra/?term=SRP048825)
 
-### Neuron and organ RNA
+### Block `dat4`: Neuron and organ RNA
 
 RNA reads of human H9-derived neurons and mouse organs
 
@@ -119,7 +133,7 @@ RNA reads of human H9-derived neurons and mouse organs
 - [SRP570292](https://www.ncbi.nlm.nih.gov/sra/?term=SRP570292)
 - [SRP472674](https://www.ncbi.nlm.nih.gov/sra/?term=SRP472674)
 
-### Genomes and sequence records
+### Block `dat5`: Genomes and sequence records
 
 Vertebrate assemblies, transcripts, and proteins used for the conservation comparison
 
@@ -150,6 +164,6 @@ Vertebrate assemblies, transcripts, and proteins used for the conservation compa
 - [EAW98694.1](https://www.ncbi.nlm.nih.gov/protein/EAW98694.1)
 - [URS000226DBC9](https://rnacentral.org/rna/URS000226DBC9)
 
-### Acknowledgment
+### Block `dat6`: Acknowledgment
 
 We thank the Vertebrate Genomes Project and the Darwin Tree of Life Project for genome assemblies. The data used for the analyses described in this manuscript were obtained from: the GTEx Portal on 08/11/26.
