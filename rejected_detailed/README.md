@@ -1,0 +1,22 @@
+# Rejected Conjectures — Detailed Evidence & HTTP 200 Public-Database Logs
+
+Out of **270** Anthropic Claude Conjectures audited by the LUNAR OS bare-metal kernel, **16 conjectures (5.9%)** failed at least one hard, peer-reviewed public-database or structural quality criterion.
+
+| ID | Domain | Violated Criterion | Quantitative Evidence | Anthropic Filter | LUNAR OS Kernel | Dossier |
+|---:|---|---|---|---|---|---|
+| 44 | gene-editors | CRIT_STRUCT_PLDDT_LT70 | Structural confidence defect: min reported pLDDT = 69.0 < 70 confidence threshold (Ju | Curated (passed) | REJECTED (LUNAR-482584345603952711) | [conjecture_044_rejected.md](./conjecture_044_rejected.md) |
+| 56 | gene-editors | CRIT_MIMAG_SYS_CONTAM_GT5 | Quality defect: 1/2 (50.0%) cited assemblies exceed 5% CheckM contamination (max 9.81 | Curated (passed) | REJECTED (LUNAR-952107298359738120) | [conjecture_056_rejected.md](./conjecture_056_rejected.md) |
+| 95 | genome-rearrangement | CRIT_NCBI_REFSEQ_SUPPRESSED | Quality defect: NCBI RefSeq staff-suppressed assembly cited: GCF_021531715.1 (This re | Curated (passed) | REJECTED (LUNAR-1088503099790049873) | [conjecture_095_rejected.md](./conjecture_095_rejected.md) |
+| 140 | gene-editors | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 10.89% > 10% MIMAG ceiling on GCA_034931985. | Curated (passed) | REJECTED (LUNAR-519749974059214588) | [conjecture_140_rejected.md](./conjecture_140_rejected.md) |
+| 178 | gene-editors | CRIT_STRUCT_TM_LT050 | Structural homology defect: max reported TM-score = 0.42 < 0.50 same-fold threshold ( | Curated (passed) | REJECTED (LUNAR-171645241827046022) | [conjecture_178_rejected.md](./conjecture_178_rejected.md) |
+| 183 | gene-editors | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 12.04% > 10% MIMAG ceiling on GCA_054048425. | Curated (passed) | REJECTED (LUNAR-452892212370012624) | [conjecture_183_rejected.md](./conjecture_183_rejected.md) |
+| 187 | splicing | CRIT_MIMAG_SYS_CONTAM_GT5 | Quality defect: 9/9 (100.0%) cited assemblies exceed 5% CheckM contamination (max 8.2 | Curated (passed) | REJECTED (LUNAR-938978285511042087) | [conjecture_187_rejected.md](./conjecture_187_rejected.md) |
+| 188 | cellular-complexity | CRIT_STRUCT_PLDDT_LT70 | Structural confidence defect: min reported pLDDT = 68.0 < 70 confidence threshold (Ju | Curated (passed) | REJECTED (LUNAR-1076456404279358391) | [conjecture_188_rejected.md](./conjecture_188_rejected.md) |
+| 212 | mobile-dna | CRIT_STRUCT_TM_LT050 | Structural homology defect: max reported TM-score = 0.44 < 0.50 same-fold threshold ( | Curated (passed) | REJECTED (LUNAR-490375040620203710) | [conjecture_212_rejected.md](./conjecture_212_rejected.md) |
+| 237 | genome-rearrangement | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 19.66% > 10% MIMAG ceiling on GCF_002763535. | Curated (passed) | REJECTED (LUNAR-273451568331452289) | [conjecture_237_rejected.md](./conjecture_237_rejected.md) |
+| 239 | mobile-dna | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 12.15% > 10% MIMAG ceiling on GCF_001908375. | Curated (passed) | REJECTED (LUNAR-664081107396415389) | [conjecture_239_rejected.md](./conjecture_239_rejected.md) |
+| 277 | mobile-dna | CRIT_STRUCT_TM_LT050 | Structural homology defect: max reported TM-score = 0.44 < 0.50 same-fold threshold ( | Curated (passed) | REJECTED (LUNAR-375279534080350645) | [conjecture_277_rejected.md](./conjecture_277_rejected.md) |
+| 279 | cellular-complexity | CRIT_NCBI_REFSEQ_SUPPRESSED | Quality defect: NCBI RefSeq staff-suppressed assembly cited: GCF_007751035.1 (This re | Curated (passed) | REJECTED (LUNAR-343887980853799015) | [conjecture_279_rejected.md](./conjecture_279_rejected.md) |
+| 280 | genetic-codes | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 16.32% > 10% MIMAG ceiling on GCF_001307295. | Curated (passed) | REJECTED (LUNAR-239836231495631617) | [conjecture_280_rejected.md](./conjecture_280_rejected.md) |
+| 295 | cellular-complexity | CRIT_MIMAG_CONTAM_GT10 | Quality defect: max CheckM contamination 22.71% > 10% MIMAG ceiling on GCF_001953175. | Curated (passed) | REJECTED (LUNAR-720598760488915465) | [conjecture_295_rejected.md](./conjecture_295_rejected.md) |
+| 310 | cellular-complexity | CRIT_MIMAG_COMP_LT50 | Quality defect: minimum CheckM completeness 25.3% < 50% MIMAG floor | Curated (passed) | REJECTED (LUNAR-263990274786750386) | [conjecture_310_rejected.md](./conjecture_310_rejected.md) |
