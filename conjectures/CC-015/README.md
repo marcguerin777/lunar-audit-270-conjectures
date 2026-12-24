@@ -3,7 +3,7 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,528,627 bytes, SHA-256 `bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815`)
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,529,462 bytes, SHA-256 `172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b`)
 - **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-015-1469598103932368388`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)

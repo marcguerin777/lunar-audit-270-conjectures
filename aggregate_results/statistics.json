@@ -12,36 +12,36 @@
   "claims_per_conjecture_min": 3,
   "claims_per_conjecture_max": 8,
   "claim_verdict_distribution": {
-    "PARTIALLY_SUPPORTED": 428,
+    "PARTIALLY_SUPPORTED": 429,
     "METHODOLOGY_ERROR": 1,
-    "COMPUTATIONALLY_SUPPORTED": 601,
+    "COMPUTATIONALLY_SUPPORTED": 600,
     "INSUFFICIENT_EVIDENCE": 49,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "conjecture_primary_bucket_distribution": {
-    "PARTIALLY_SUPPORTED": 217,
+    "PARTIALLY_SUPPORTED": 218,
     "FLAGGED_METHOD_OR_DATA": 1,
-    "INTERNAL_CONSISTENCY_ONLY": 40,
+    "INTERNAL_CONSISTENCY_ONLY": 39,
     "PRIOR_ART_FOUND": 8,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "prior_art_confirmed_conjectures": 8,
   "prior_art_related_literature_conjectures": 159,
   "prior_art_no_match_conjectures": 99,
-  "claims_independent_public_data": 25,
-  "claims_data_existence_check_only": 203,
+  "claims_independent_public_data": 27,
+  "claims_data_existence_check_only": 201,
   "claims_internal_consistency_only": 813,
   "claims_experimental_outcome_reported": 4,
   "mass_threshold_ppm": 10,
   "mass_threshold_source": "Cox & Mann 2008, Nature Biotechnology 26:1367-1372",
   "mimag_assembly_quality_flagged_conjectures": 4,
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9528627,
-  "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
+  "kernel_bytes": 9529462,
+  "kernel_sha256": "172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b",
   "determinism_verified": true,
-  "audit_version": "v15",
+  "audit_version": "v16",
   "claims_non_confrontable": 38,
-  "qemu_determinism_sha256": "514f18cec629ee190471f8e53c20cbb3e452ff7d9cdba2cff0fe3de47901e07d",
+  "qemu_determinism_sha256": "4311d54dee8971f978fdf62b4789d07d5483ccbf86e049f183d15a3823667d97",
   "table_provenance_registry": {
     "shirishpothi/orphan-codon-screen": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (used for CC-043-C1 only; CC-043-C3 removed because cgg_reader is Arg tRNA, not second Gly tRNA)",
     "Cryomics-Lab/reports-tta-stop-codon": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (R. Eric Collins, used for CC-302-C1 & CC-302-C3)",
@@ -54,5 +54,5 @@
     "canonical_source": "Petersen et al. 1999 (~2.05 A)",
     "cutoff_2200mA_status": "arbitrary tolerance margin"
   },
-  "audit_status": "IN_PROGRESS / UNFINISHED (25/1083 claims independently confronted on public data; 813 internal consistency, 203 existence-only)"
+  "audit_status": "IN_PROGRESS / UNFINISHED (27/1083 claims independently confronted on public data; 813 internal consistency, 201 existence-only)"
 }

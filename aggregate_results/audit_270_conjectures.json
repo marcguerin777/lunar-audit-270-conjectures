@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9528627,
-    "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
+    "kernel_bytes": 9529462,
+    "kernel_sha256": "172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -993,7 +993,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-065-1469598103878427950"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-065-1469598103878427989"
     },
     {
       "cc_id": "CC-066",
@@ -3908,8 +3908,8 @@
       "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3917,7 +3917,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-281-1469598103658221731"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-281-1469598103658220769"
     },
     {
       "cc_id": "CC-282",

@@ -3,14 +3,15 @@
   "cid": 281,
   "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9528627,
-  "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
+  "kernel_bytes": 9529462,
+  "kernel_sha256": "172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-281-1469598103658221731",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-281-1469598103658220769",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
   ],
-  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+  "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -25,13 +26,13 @@
       "cc_id": "CC-281",
       "block_id": "ev-frame",
       "claim_text": "Genome sequences show that the human reference allele of *SRL* is frameshifted in the long-form exon, and that a natural one-base deletion restores the reading frame.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_RefSeq:XP_028697439.1,XP_073884839.1,NC_041773.1,NC_088394.1)",
-      "data_used": "DataExistenceOnly(NCBI_RefSeq:XP_028697439.1,XP_073884839.1,NC_041773.1,NC_088394.1) [source: conj_281.json#ev-frame + figures/ev-frame-chart.svg sha256:c05820286a6a]",
-      "calculated_value": "Kernel proportion: 125/126 = 99.20% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG bar check (figures/ev-frame-chart.svg): bar=100.00% vs text=99.21% (delta=0.794 pp; 1 bars)",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "Ensembl_GRCh38:ENST00000572111.1(chr16:4206727-4208104);dbSNP:rs58255304",
+      "data_used": "Ensembl_GRCh38:ENST00000572111.1(chr16:4206727-4208104);dbSNP:rs58255304 [source: conj_281.json#ev-frame + figures/ev-frame-chart.svg sha256:c05820286a6a]",
+      "calculated_value": "Kernel proportion: 125/126 = 99.20% | Verified part (GRCh38 SRL frameshift and rs58255304 restoration): Direct external sequence translation of Ensembl GRCh38 transcript ENST00000572111.1 (7 exons, minus strand, biotype nonsense_mediated_decay; Exon 2 = chr16:4,206,727-4,208,104, 1,378 bp; minus-strand sequence around rs58255304 chr16:4,206,754 TC->T is CAGGGGGAGGGAGAGT) yields a premature stop after exactly 486 residues on the GRCh38 reference allele (ENSP00000461179; published: 486 residues, delta=0) and restores the full 932-residue long-form ORF upon deleting one guanine at rs58255304 (published: 932 residues, delta=0; external translation lengths checked by NebulaQ-S kernel). Unverified part: comparison with rabbit (P13666), mouse (Q7TQ48), macaques (NC_041773.1, NC_088394.1), 126 nonhuman primate species, and heart/skeletal muscle/embryonic nanopore RNA reads -> PARTIALLY_SUPPORTED | Internal SVG bar check (figures/ev-frame-chart.svg): bar=100.00% vs text=99.21% (delta=0.794 pp; 1 bars)",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 125,
       "n1": 126,
       "kernel_p1_bp": 9920,
@@ -45,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted frameshift does not establish protein loss, because cells could restore the frame. Only 36% of the reference allele\u2019s embryonic long-form mRNAs encoded a shortened version (\u226560% expected), but incomplete reads make this count uninformative.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-281-0920-1469598103653533488"
+      "kernel_trace_id": "LUNAR-25.1-CLM-281-0920-1469598103653528105"
     },
     {
       "claim_id": "CC-281-C2",
