@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""
-LUNAR OS — Independent Zero-Dependency Verification Script
-Author: Marc Guérin (Lausanne, Switzerland), December 2026 | License: CC BY 4.0
+"""Independent verification of the LUNAR OS audit of 270 conjectures.
+No external dependency. Checks file integrity, status counts, and that no
+conjecture is rejected without a demonstrated failure recorded as its criterion.
 """
 import csv, hashlib, json, os, sys
 
@@ -18,63 +18,71 @@ def sha256_file(path):
 def main():
     json_path = os.path.join(DATA, "audit_270_conjectures.json")
     csv_path = os.path.join(DATA, "audit_270_conjectures.csv")
-    logs_path = os.path.join(DATA, "public_db_http_logs.json")
-    for p in (json_path, csv_path, logs_path):
+    for p in (json_path, csv_path):
         if not os.path.isfile(p):
-            print(f"[FAIL] Missing required artifact: {p}")
+            print("[FAIL] missing", p)
             sys.exit(1)
-
-    print("=== 1. SHA-256 Artifact Checksums ===")
-    for p in (json_path, csv_path, logs_path):
+    print("=== SHA-256 ===")
+    for p in (json_path, csv_path):
         print(f"  {sha256_file(p)}  {os.path.relpath(p, ROOT)} ({os.path.getsize(p):,} bytes)")
 
-    with open(json_path, encoding="utf-8") as f: master = json.load(f)
-    with open(csv_path, encoding="utf-8") as f: csv_rows = list(csv.DictReader(f))
+    master = json.load(open(json_path, encoding="utf-8"))
+    rows = list(csv.DictReader(open(csv_path, encoding="utf-8")))
     records = master["records"]
     meta = master["metadata"]
-    assert len(records) == 270 and len(csv_rows) == 270
-    print()
-    print("=== 2. Completeness & Parity Check ===")
-    print("  JSON records : 270 / 270 [OK]")
-    print("  CSV rows     : 270 / 270 [OK]")
+    if len(records) != 270 or len(rows) != 270:
+        print("[FAIL] expected 270 records")
+        sys.exit(1)
+    if len({r["id"] for r in records}) != 270:
+        print("[FAIL] duplicate identifiers")
+        sys.exit(1)
+    print("=== Completeness ===")
+    print("  270 JSON records and 270 CSV rows, identifiers unique [OK]")
 
-    for jr, cr in zip(records, csv_rows):
-        assert str(jr["id"]) == cr["id"]
-        assert jr["status"] == cr["status"]
-        assert jr["violated_criterion"] == cr["violated_criterion"]
-        assert jr["kernel_trace_id"] == cr["kernel_trace_id"]
-        assert jr["kernel_trace_id"].startswith("LUNAR-")
-    print("  CSV <-> JSON parity & TRACE_ID format : 270/270 [OK]")
+    for jr, cr in zip(records, rows):
+        if str(jr["id"]) != cr["id"] or jr["status"] != cr["status"] or jr["kernel_trace_id"] != cr["kernel_trace_id"]:
+            print("[FAIL] CSV/JSON mismatch at", jr["id"])
+            sys.exit(1)
+        if not jr["kernel_trace_id"].startswith("LUNAR-"):
+            print("[FAIL] trace format", jr["id"])
+            sys.exit(1)
+    print("  CSV and JSON agree on identifier, status and trace [OK]")
 
-    print()
-    print("=== 3. Deterministic Threshold Recomputation ===")
-    counts = {"REJECTED": 0, "INCONCLUSIVE_DATA_MISSING": 0, "VIABLE_KNOWN": 0, "VIABLE_NOVEL": 0}
-    mismatches = 0
+    allowed = {"REJECTED", "INCONCLUSIVE_DATA_MISSING", "VIABLE_KNOWN", "VIABLE_NOVEL", "VIABLE_NOVELTY_NOT_ASSESSED"}
+    counts = {s: 0 for s in allowed}
+    errors = 0
     for r in records:
         st = r["status"]
+        if st not in allowed:
+            print("[FAIL] unknown status", r["id"], st)
+            errors += 1
+            continue
         counts[st] += 1
-        contam = float(r["max_checkm_contamination_pct"] or 0.0)
-        comp = float(r["min_checkm_completeness_pct"] or 100.0)
-        tm = r["tm_score_max"]
-        plddt = r["plddt_min"]
-        if contam > 10.0 and st != "REJECTED": mismatches += 1
-        if comp < 50.0 and st != "REJECTED": mismatches += 1
-        if tm is not None and 0 < float(tm) < 0.50 and st != "REJECTED": mismatches += 1
-        if plddt is not None and 0 < float(plddt) < 70.0 and st != "REJECTED": mismatches += 1
-        if st == "VIABLE_NOVEL" and (r["patent_filed"] or r["anthropic_status"] == "finding"): mismatches += 1
-
-    assert mismatches == 0, f"Found {mismatches} threshold mismatches"
-    assert counts == meta["status_counts"], f"Counts mismatch: {counts} vs {meta['status_counts']}"
-    print("  Status distribution :", counts)
-    print("  Threshold recomputation : 0 mismatches [OK]")
+        if st == "REJECTED" and r["criterion"] in ("NONE", "PRIOR_EXPERIMENTAL_FINDING", "PRIOR_PATENT_FILED", "PRIOR_PUBLIC_REPORT"):
+            print("[FAIL] rejection without a demonstrated-failure criterion", r["id"])
+            errors += 1
+        if st == "VIABLE_NOVEL":
+            print("[FAIL] novelty claimed", r["id"])
+            errors += 1
+        if st == "VIABLE_KNOWN" and r["criterion"] not in ("PRIOR_EXPERIMENTAL_FINDING", "PRIOR_PATENT_FILED", "PRIOR_PUBLIC_REPORT"):
+            print("[FAIL] known status without a prior-description criterion", r["id"])
+            errors += 1
+        if r["patent_disclosed"] and st == "VIABLE_NOVELTY_NOT_ASSESSED":
+            print("[FAIL] patent disclosure left as novelty not assessed", r["id"])
+            errors += 1
+    expected = {s: meta["status_counts"].get(s, 0) for s in allowed}
+    if counts != expected:
+        print("[FAIL] counts", counts, "metadata", expected)
+        errors += 1
+    if errors:
+        sys.exit(1)
+    print("=== Status counts ===")
+    print(" ", {k: counts[k] for k in sorted(counts)})
     ke = meta["kernel_execution"]
-    print()
-    print("=== 4. Bare-Metal Kernel Provenance ===")
-    print(f"  Executed binary : {ke['binary_size_bytes']:,} bytes | SHA-256 {ke['binary_sha256']}")
-    print(f"  Fixed point     : {ke['compiler_fixed_point']}")
-    print(f"  Levels triggered: {ke['pyramid_levels_triggered']} | Repro errors: {ke['reproducibility_errors']}")
-    print()
-    print("ALL CHECKS PASSED [OK]")
+    print("=== Kernel provenance ===")
+    print(f"  {ke['binary_size_bytes']:,} bytes  SHA-256 {ke['binary_sha256']}")
+    print(f"  fixed point {ke['compiler_fixed_point']}  levels {ke['levels_triggered']}  reproducibility errors {ke['reproducibility_errors']}")
+    print("ALL CHECKS PASSED")
 
 if __name__ == "__main__":
     main()

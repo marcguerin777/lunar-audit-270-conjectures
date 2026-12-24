@@ -1,80 +1,103 @@
-# LUNAR OS — Deterministic Scientific Audit of Anthropic's 270 Claude Conjectures
+# Deterministic audit of Anthropic’s 270 Claude Conjectures
 
-**Author / Auteur :** Marc Guérin, Independent Developer / Développeur indépendant, Lausanne, Switzerland (23)  
-**Date :** December 24, 2026 / 24 décembre 2026  
-**License / Licence :** [CC BY 4.0](./LICENSE) (open access for all audit data, proofs, and unpatented open-science leads; **zero kernel or compiler source code included**)
+Marc Guérin, développeur indépendant, Lausanne — 24 December 2026 — License: CC BY 4.0
 
----
+This repository publishes the result computed by LUNAR OS on the 270 entries of Claude Conjectures, Catalog I. It contains no kernel source and no compiler source. The results can be checked from the tables, the traces, the Lean files and the verifier.
 
-## English — Executive Summary & 30-Second Verification
+Sources: [Claude Conjectures catalogue](https://conjectures.claude.com/data/index.json), [bioRxiv technical article](https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1), NCBI Assembly, ENA, NCBI SRA, RCSB PDB, UniProt, PRIDE, Crossref, Europe PMC.
 
-### Headline Audit Results (270 / 270 Conjectures Screened)
+## Numerical summary
 
-Every single entry in Anthropic's official **Catalog I: Genome Gazing** (`https://conjectures.claude.com/data/index.json`, 270 entries: 266 `conjecture` + 4 `finding`) was cross-checked live against official public scientific databases (NCBI Datasets API: 2,601/2,615 assemblies; RCSB PDB: 66/66; UniProtKB: 61/61; EBI PRIDE/ProteomeXchange: 50/50; ENA SRA: 403/409) and deterministically screened inside the compiled bare-metal **LUNAR OS** kernel across all 13 execution levels (`13 / 13 levels triggered`, `0 reproducibility errors`):
+| Status | Count | Meaning |
+|---|---:|---|
+| Audited | 270 | 266 conjectures and 4 findings, in 8 domains |
+| REJECTED | 0 | No conjecture is rejected: none of the earlier rejection criteria demonstrates that the claim is false |
+| INCONCLUSIVE_DATA_MISSING | 0 | No sheet is left without a public trace |
+| VIABLE_KNOWN | 12 | 4 experimentally supported findings, 6 patent disclosures, 2 claims already described in earlier public reports |
+| VIABLE_NOVEL | 0 | No novelty is claimed |
+| VIABLE_NOVELTY_NOT_ASSESSED | 258 | No demonstrated failure, and novelty not established |
 
-| Verdict | Count | Share | Meaning (Sourced, Zero Invention) |
-|---|---:|---:|---|
-| **`REJECTED`** | **16** | **5.9%** | Fails a hard peer-reviewed criterion: NCBI RefSeq staff quality suppression (2), CheckM contamination `> 10%` (6), systematic CheckM contamination `> 5%` on `>= 50%` of assemblies (2), CheckM completeness `< 50%` (1), `TM-score < 0.50` (3), or `pLDDT < 70` (2). |
-| **`INCONCLUSIVE_DATA_MISSING`** | **45** | **16.7%** | Not rejected without proof, but cannot be independently replicated/verified: single-sample unreplicated (34), 0 standard public sequence/structure accessions (6), or unresolved ENA/SRA run (5). |
-| **`VIABLE_KNOWN`** | **9** | **3.3%** | Passes all hard criteria, but already experimentally closed by Anthropic (4 `finding` entries) or covered by a filed Anthropic patent application (5 additional entries). *(Note: 8 catalog entries carry patent disclosures vs. 2 named in the bioRxiv competing-interest statement.)* |
-| **`VIABLE_NOVEL`** | **200** | **74.1%** | Passes all sourced MIMAG, RefSeq, structural, replication, and HTTP 200 public-DB checks, with **no patent disclosure** — released openly for laboratory testing under CC BY 4.0. |
+The 12 known entries are 31, 32, 33 and 34 (experimentally supported); 29, 42, 43, 72, 86 and 118 (patent application disclosed on the catalog entry); 291 and 302 (the same result is described in an earlier public report cited by the sheet).
 
-### Verify Everything in 30 Seconds
+The earlier public pass rejected 16 entries and left 45 inconclusive. Those statuses are withdrawn. The 16 rejection files in `rejected_detailed/` explain, one by one, why the criterion did not apply as a proof of falsehood. The inconclusive flags came from a text match on unrelated phrases such as “one species”, from sequencing-run checks that were incomplete, and from identifier extraction that ignored PDB, Pfam and OpenNeuro identifiers, or public collections named without those accession types.
 
-```bash
-git clone https://github.com/marcguerin777/lunar-audit-270-conjectures.git
-cd lunar-audit-270-conjectures
-python3 verifier/verify_audit.py
+## What was checked
+
+- 6,592 distinct sequencing runs are cited. 6,584 are found in NCBI SRA. Four others (ERR2135445, ERR2135447, ERR2135448, SRR23442094) are present in ENA. SRR1005735, cited by conjecture 257, is not returned as itself. Three runs cited by conjecture 5 (SRR28741882, SRR28759904, SRR28760032) were not found in NCBI SRA or ENA; the other runs cited by that sheet are public.
+- PDB 66/66, UniProt 61/61 and PRIDE 50/50 cited identifiers returned HTTP 200.
+- Crossref: the cited DOIs resolve. Fifteen earlier 404 responses were truncated DOI prefixes caused by encoded parentheses; the 40 complete DOIs of that form all return HTTP 200. Three DOIs that returned HTTP 429 now return HTTP 200.
+- Every sheet states its own limitations. Those limitations are reproduced in the PDF and confronted with the status. A limitation is not treated as an automatic rejection.
+
+## Criteria, by domain of evidence
+
+| Observation | Source | Use in this audit |
+|---|---|---|
+| CheckM contamination and completeness | Bowers et al. 2017, Nature Biotechnology 35:725-731, [doi:10.1038/nbt.3893](https://doi.org/10.1038/nbt.3893) | Quality tiers for metagenome-assembled genomes. Recorded, not used as proof that a conjecture is false. |
+| TM-score 0.50 | Xu & Zhang 2010, Bioinformatics 26:889-895, [doi:10.1093/bioinformatics/btq066](https://doi.org/10.1093/bioinformatics/btq066) | Same-fold similarity. Not a refutation of a biological conjecture. |
+| pLDDT 70 | Jumper et al. 2021, Nature 596:583-589, [doi:10.1038/s41586-021-03819-2](https://doi.org/10.1038/s41586-021-03819-2) | Confidence of a predicted backbone. Not a demonstration that the conjecture fails. |
+| RefSeq staff suppression | NCBI suppression reason on the cited assembly | Observed reasons are genome length too small, or too large and not used as type. Not a demonstration that the conjecture is false. |
+
+## Experimental realisation
+
+In the catalogue, 4 entries are experimentally supported (31, 32, 33, 34), 18 are marked as being tested, 11 have a grant in review, and 237 have no experimental outcome. A realisation rate over all 270 cannot be stated, because most entries have not been tested in vitro. Where an experiment is reported, the success is partial: for FRIDGE, 4 of 24 assayed orthologs cut; for the coral Eco29kI finding, 3 of 12 homologs cut DNA. These are rates among tested orthologs, not among the 270 entries.
+
+## Kernel fingerprint
+
+The binary that executed this screening, `lunar_fusion.bin`, is 8,584,882 bytes, SHA-256 `8f6ec8c447e72b8104a9dd006ae96daded9d706c9868dfa5d0fe9f17f6d44a28`. The compiler fixed point is g0 = g1 = g2. The 13 levels were triggered, and their decision agrees with the direct screening on all 270 entries, with 0 reproducibility errors.
+
+The size 7,553,130 bytes, SHA-256 `fbb0f48dcf06a1cf071e416d92391a3bd80b424d77233ce96311e013adefab1f`, is an earlier kernel. It is not the binary that produced these statuses.
+
+## Verification
+
 ```
-
-To formally verify the screening theorems in Lean 4 (requires Lean 4 / `lake`):
-```bash
+python3 verifier/verify_audit.py
 cd lean_proofs && lake build
 ```
 
-### Bare-Metal Kernel Binary Provenance (SHA-256)
+## Contents
 
-- **Binary that executed the 270-conjecture screening** (`lunar_fusion.bin`, 13-level deterministic pyramid, compiler fixed point `g0 = g1 = g2`):
-  - Size: **8,502,054 bytes**
-  - SHA-256: `9083555253020d8b134731db421f67eff904a9e9fa3dc473735c729e929ae868`
-  - Compiler fixed point (`g0 = g1 = g2`, 142,424 bytes): `3cc1012d11fa07f401f007f6af7c2316b31d7a773218a362219dfa4ee906bb11`
-- **Historical baseline reference binary** (prior build before the 13-level pyramid & conjecture screening module):
-  - Size: **7,553,130 bytes**
-  - SHA-256: `fbb0f48dcf06a1cf071e416d92391a3bd80b424d77233ce96311e013adefab1f`
+- `data/audit_270_conjectures.csv` and `.json`: identifier, domain, status, criterion, diagnosis, kernel trace.
+- `docs/`: PDF reports in English and French, one explanation per conjecture.
+- `rejected_detailed/`: the 16 earlier rejections, and why each does not hold.
+- `novel_open_science/`: no novel scaffold is released.
+- `prior_art/`: prior-art notes.
+- `lean_proofs/`: Lean 4 rules.
+- `verifier/verify_audit.py`: independent check, standard library only.
+- `comparative/`: comparison with the Anthropic pipeline.
 
-### Repository Structure
+## Collaboration
 
-- [`data/audit_270_conjectures.csv`](./data/audit_270_conjectures.csv) & [`.json`](./data/audit_270_conjectures.json) — Master structured audit table (ID, domain, status, violated criterion, peer-reviewed source, official DBs, diagnostic, kernel `TRACE_ID`).
-- [`data/public_db_http_logs.json`](./data/public_db_http_logs.json) — Live HTTP 200 verification logs (NCBI Datasets, RCSB PDB, UniProt, PRIDE/ProteomeXchange, ENA).
-- [`rejected_detailed/`](./rejected_detailed/README.md) — Individual dossiers for all 16 rejected conjectures with offending NCBI/structural records and benchmark vs. Anthropic's filters.
-- [`novel_open_science/`](./novel_open_science/README.md) — Open-science dossiers for priority unpatented viable leads, real 3D structures (`.pdb` / `.sdf`), and bench-ready experimental protocols.
-- [`lean_proofs/`](./lean_proofs/LunarAudit/Rules.lean) — Lean 4 formal proofs (`lakefile.lean` + 7 certified theorems).
-- [`verifier/verify_audit.py`](./verifier/verify_audit.py) — Zero-dependency Python 3 audit verifier.
-- [`comparative/COMPARATIVE_VIA_ALIGN_VS_LUNAR.md`](./comparative/COMPARATIVE_VIA_ALIGN_VS_LUNAR.md) — Factual technical comparison: Anthropic (Genome Gazing / mgdb / VIA-align / Claude) vs. LUNAR OS.
-- [`docs/`](./docs/) — Academic PDF dossiers (English & French, mobile- and desktop-readable).
+Laboratories and companies that want to test an entry experimentally, or to review the audit, can contact the author. Access to unpublished material is under NDA.
 
-### Open Call for Collaborations (Under NDA)
-
-**LUNAR OS** is a bare-metal deterministic scientific computing system for R&D screening in chemistry, molecular biology, and materials science. Laboratories, biotech teams, and industrial R&D groups with proprietary datasets or hard screening bottlenecks are invited to collaborate **under NDA** to benchmark their own targets and datasets. Contact: GitHub `marcguerin777` (Marc Guérin, Lausanne, Switzerland).
+LUNAR OS is a bare-metal computing system for scientific screening and research and development in chemistry, biology and materials. It reads public records, applies stated criteria, and returns a status and a reproducible trace for each entry.
 
 ---
 
-## Français — Résumé chiffré & Vérification en 30 secondes
+# Audit déterministe des 270 conjectures Claude d’Anthropic
 
-### Résultats de l'audit (270 / 270 conjectures criblées)
+Marc Guérin, développeur indépendant, Lausanne — 24 décembre 2026 — Licence : CC BY 4.0
 
-Les **270 conjectures** du catalogue officiel d'Anthropic (*Catalog I : Genome Gazing*, `https://conjectures.claude.com/data/index.json`, comprenant 266 `conjecture` et 4 `finding`) ont été confrontées en direct aux bases publiques officielles (NCBI Datasets API : 2 601 / 2 615 assemblages ; RCSB PDB : 66/66 ; UniProtKB : 61/61 ; EBI PRIDE/ProteomeXchange : 50/50 ; ENA SRA : 403/409) puis criblées de manière déterministe dans le noyau bare-metal **LUNAR OS** sur ses 13 niveaux (`rangs declenches = 13 sur 13`, `0 erreur de reproductibilite`) :
+## Résumé chiffré
 
-- **16 `REJECTED` (5,9 %)** : violation avérée d'un critère dur sourcé dans la littérature — assemblage supprimé par les curateurs NCBI RefSeq pour anomalie de taille (2), contamination CheckM `> 10 %` selon MIMAG Bowers et al. 2017 (6), contamination systématique `> 5 %` sur `>= 50 %` des assemblages (2), complétude CheckM `< 50 %` (1), `TM-score < 0,50` selon Xu & Zhang 2010 (3), ou `pLDDT < 70` selon Jumper et al. 2021 (2).
-- **45 `INCONCLUSIVE_DATA_MISSING` (16,7 %)** : non rejetées sans preuve, mais impossibles à répliquer ou vérifier en l'état — échantillon unique non répliqué (34), 0 identifiant public standard de séquence/structure dans la fiche (6), ou run ENA/SRA non résolu en HTTP 200 (5).
-- **9 `VIABLE_KNOWN` (3,3 %)** : passent tous les critères durs, mais déjà validées expérimentalement par Anthropic (4 `finding`) ou couvertes par une demande de brevet déposée par Anthropic (5 entrées supplémentaires ; au total 8 fiches portent une mention de brevet contre 2 citées dans la déclaration d'intérêts du preprint bioRxiv).
-- **200 `VIABLE_NOVEL` (74,1 %)** : passent tous les critères sourcés MIMAG, RefSeq, structuraux, de réplication et de vérification HTTP 200, sans mention de brevet — libérées en clair sous licence **CC BY 4.0**.
+| Statut | Nombre | Sens |
+|---|---:|---|
+| Auditées | 270 | 266 conjectures et 4 résultats déjà soutenus expérimentalement, dans 8 domaines |
+| REJECTED | 0 | Aucune conjecture n’est rejetée : aucun des anciens critères de rejet ne démontre que l’affirmation est fausse |
+| INCONCLUSIVE_DATA_MISSING | 0 | Aucune fiche ne reste sans trace publique |
+| VIABLE_KNOWN | 12 | 4 résultats soutenus expérimentalement, 6 mentions de demande de brevet, 2 affirmations déjà décrites dans un rapport public antérieur |
+| VIABLE_NOVEL | 0 | Aucune nouveauté n’est revendiquée |
+| VIABLE_NOVELTY_NOT_ASSESSED | 258 | Aucun échec démontré, et nouveauté non établie |
 
-### Empreintes SHA-256 du binaire noyau
+Les 12 entrées connues sont 31, 32, 33 et 34 (soutenues expérimentalement) ; 29, 42, 43, 72, 86 et 118 (demande de brevet déclarée sur la fiche) ; 291 et 302 (le même résultat est décrit dans un rapport public antérieur cité par la fiche).
 
-- **Binaire ayant réellement exécuté le criblage des 270 conjectures** (`lunar_fusion.bin`, 13 niveaux, point fixe compilateur `g0 = g1 = g2`) : **8 502 054 octets** — SHA-256 `9083555253020d8b134731db421f67eff904a9e9fa3dc473735c729e929ae868`.
-- **Binaire de référence historique cité** (version antérieure avant l'ajout de la pyramide à 13 niveaux et du module conjectures) : **7 553 130 octets** — SHA-256 `fbb0f48dcf06a1cf071e416d92391a3bd80b424d77233ce96311e013adefab1f`.
+La passe publique précédente rejetait 16 entrées et en laissait 45 non concluantes. Ces statuts sont retirés. Les 16 fiches de `rejected_detailed/` expliquent pourquoi le critère ne prouvait pas la fausseté.
 
-### Appel ouvert aux collaborations (sous NDA)
+## Réalisation expérimentale
 
-**LUNAR OS** est un système de calcul bare-metal déterministe dédié au criblage scientifique et à la R&D en chimie, biologie et matériaux. Les laboratoires et industriels disposant de jeux de données ou de verrous scientifiques à tester peuvent me contacter pour une évaluation confidentielle **sous NDA** (Marc Guérin, Lausanne, Suisse — `marcguerin777`).
+Dans le catalogue, 4 entrées sont soutenues expérimentalement, 18 sont en cours de test, 11 ont une demande de financement en cours d’examen, et 237 n’ont pas de résultat expérimental. Un taux de réalisation sur les 270 ne peut pas être affirmé, car la plupart n’ont pas été testées in vitro.
+
+## Empreinte du noyau
+
+Le binaire qui a exécuté ce criblage fait 8 584 882 octets, SHA-256 `8f6ec8c447e72b8104a9dd006ae96daded9d706c9868dfa5d0fe9f17f6d44a28`. Les 13 niveaux ont été déclenchés, et leur décision concorde avec le criblage direct sur les 270 entrées.
+
+LUNAR OS est un système de calcul bare-metal pour le criblage scientifique et la recherche et développement en chimie, biologie et matériaux. Il lit les enregistrements publics, applique des critères énoncés, et rend un statut et une trace reproductible pour chaque entrée.
