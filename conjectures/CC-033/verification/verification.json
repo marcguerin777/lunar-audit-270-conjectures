@@ -10,7 +10,6 @@
   "claims_insufficient": 3,
   "statuses": [
     "EXPERIMENTALLY_CONFIRMED",
-    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
     "INSUFFICIENT_EVIDENCE"
   ]

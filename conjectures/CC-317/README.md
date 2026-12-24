@@ -2,11 +2,11 @@
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED
-- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-317-580662510173481506`
+- **Experimental Maturity**: E2 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-317-1469598103630257989`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-317-C1` | `ev-neighbours` | In bacterial genomes and metagenomes, HET is often encoded near a Thoeris or other SLOG-domain effec | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 71/97 (73.19%) vs 0/55 (0.00%), delta=+73.19 pp, z=+8.69 | SVG label check (figures/ev-neighbours-chart.svg): 12 numerical values ma | `LUNAR-25.1-CLM-317-1051-1469598103620384313` |
+| `CC-317-C1` | `ev-neighbours` | In bacterial genomes and metagenomes, HET is often encoded near a Thoeris or other SLOG-domain effec | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 71/97 (73.19%) vs 11/68 (16.17%), delta=+57.02 pp, z=+7.21 | Kernel matched contrast #2: 5/17 (29.41%) vs 1/29 (3.45%), delta=+25.97 | `LUNAR-25.1-CLM-317-1051-1469598103620302061` |
 | `CC-317-C2` | `ev-trees` | Gene trees and sequence comparisons suggest that HET has paired with Thoeris genes repeatedly, rathe | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 83%, 55% | `LUNAR-25.1-CLM-317-1052-1469598103620645948` |
-| `CC-317-C3` | `ev-site` | Protein alignments show that the bacterial HET family broadly retains active-site residues of NAD+-c | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 96/97 (98.96%) vs 66/68 (97.05%), delta=+1.91 pp, z=+0.90 | SVG label check (figure.svg): 2 numerical values matched in published SV | `LUNAR-25.1-CLM-317-1053-1469598103607516471` |
-| `CC-317-C4` | `ev-folds` | Structure predictions bring these conserved HET residues together in an arrangement that resembles t | **CONFIRMED_BY_PUBLIC_DATA** | Public PDB 3D geometry: 7NAK (Ca=1120, clashes=0, Rg=42.57 A) | `LUNAR-25.1-CLM-317-1054-1469598103620659119` |
+| `CC-317-C3` | `ev-site` | Protein alignments show that the bacterial HET family broadly retains active-site residues of NAD+-c | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 96/97 (98.96%) vs 66/68 (97.05%), delta=+1.91 pp, z=+0.90 | Internal SVG label check (figure.svg): 2 numerical values matched in Ant | `LUNAR-25.1-CLM-317-1053-1469598103607516471` |
+| `CC-317-C4` | `ev-folds` | Structure predictions bring these conserved HET residues together in an arrangement that resembles t | **CONFIRMED_BY_PUBLIC_DATA** | Independent RCSB PDB 3D residue & coordinate check: 7NAK (matched residues=Glu642, Ca=1120, clashes=0) | `LUNAR-25.1-CLM-317-1054-1469598103620659119` |

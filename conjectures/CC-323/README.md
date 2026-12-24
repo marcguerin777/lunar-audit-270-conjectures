@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-323-21460057340962290`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-323-1469598103620137368`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=5; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-323-C1` | `ev-spacer` | Metagenome contigs show that Cas3-less type I-E elements of Desulfobulbales often lie 50–59 nucleoti | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 27/29 (93.10%) vs 2/1160 (0.17%), delta=+92.93 pp, z=+32.04 | SVG label check (figures/ev-spacer-chart.svg): 9 numerical values matc | `LUNAR-25.1-CLM-323-1075-1469598103609901999` |
-| `CC-323-C2` | `ev-linkage` | Assembled contigs place tyrosine recombinase genes upstream of the Cascade genes of some I-E element | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 8/11 (72.72%) vs 14/34 (41.17%), delta=+31.55 pp, z=+1.82 | SVG label check (figures/ev-linkage-chart.svg): 9 numerical values match | `LUNAR-25.1-CLM-323-1076-1469598103609888297` |
-| `CC-323-C3` | `ev-junction` | Assembled contigs reveal a second family of elements, of type I-C, in which some lineages have tyros | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 23/29 = 79.31% | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-323-1077-1469598103610260531` |
-| `CC-323-C4` | `ev-heldout` | Raw metagenome reads reveal spacer matches at additional insertion sites in both families, although  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 37/83 (44.57%) vs 4/12 (33.33%), delta=+11.24 pp, z=+0.74 | `LUNAR-25.1-CLM-323-1078-1469598103610316076` |
+| `CC-323-C1` | `ev-spacer` | Metagenome contigs show that Cas3-less type I-E elements of Desulfobulbales often lie 50–59 nucleoti | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 27/29 (93.10%) vs 3/223 (1.34%), delta=+91.76 pp, z=+14.35 | Kernel matched contrast #2: 14/16 (87.50%) vs 8/451 (1.77%), delta=+85. | `LUNAR-25.1-CLM-323-1075-1469598103609865727` |
+| `CC-323-C2` | `ev-linkage` | Assembled contigs place tyrosine recombinase genes upstream of the Cascade genes of some I-E element | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 8/11 (72.72%) vs 14/34 (41.17%), delta=+31.55 pp, z=+1.82 | Internal SVG label check (figures/ev-linkage-chart.svg): 9 numerical val | `LUNAR-25.1-CLM-323-1076-1469598103609888297` |
+| `CC-323-C3` | `ev-junction` | Assembled contigs reveal a second family of elements, of type I-C, in which some lineages have tyros | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 23/29 = 79.31% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-323-1077-1469598103610260531` |
+| `CC-323-C4` | `ev-heldout` | Raw metagenome reads reveal spacer matches at additional insertion sites in both families, although  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 37/83 = 44.57% (text stated 45.0%) | `LUNAR-25.1-CLM-323-1078-1469598103610273517` |

@@ -3,10 +3,10 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-163-758234171819405596`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-163-1469598104044586953`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=36, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=36, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-163-C1` | `ev-neighbourhood` | Gene neighborhoods in GTDB genomes show that about half of putative YgiC/YjfC-type ligases are encod | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-neighbourhood-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-163-0567-1469598104035242170` |
-| `CC-163-C2` | `ev-tails` | Protein sequences show that tails encoded beside a ligase usually end in glycine or serine, whereas  | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-tails-chart.svg): 3 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-163-0568-1469598104035247355` |
-| `CC-163-C3` | `ev-spectra` | Public mass spectra show extra mass on the tail of *E. coli* YgiB and on tails from more than 30 oth | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-163-0569-1469598104035260778` |
+| `CC-163-C1` | `ev-neighbourhood` | Gene neighborhoods in GTDB genomes show that about half of putative YgiC/YjfC-type ligases are encod | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-neighbourhood-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-163-0567-1469598104035242170` |
+| `CC-163-C2` | `ev-tails` | Protein sequences show that tails encoded beside a ligase usually end in glycine or serine, whereas  | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-tails-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATIO | `LUNAR-25.1-CLM-163-0568-1469598104035247355` |
+| `CC-163-C3` | `ev-spectra` | Public mass spectra show extra mass on the tail of *E. coli* YgiB and on tails from more than 30 oth | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-163-0569-1469598104035260778` |

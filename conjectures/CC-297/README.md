@@ -3,10 +3,10 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-297-806192837675542446`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-297-1469598103642239210`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-297-C1` | `ev-direct` | Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BT | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/1449 = 0.06% | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-297-0981-1469598103632894458` |
-| `CC-297-C2` | `ev-transcripts` | Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 305/315 (96.82%) vs 33/54 (61.11%), delta=+35.71 pp, z=+8.74 | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-297-0982-1469598103636613124` |
-| `CC-297-C3` | `ev-branch` | RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting ho | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-297-0983-1469598103632913096` |
-| `CC-297-C4` | `ev-genomes` | Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, i | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 88/90 (97.77%) vs 3/810 (0.37%), delta=+97.40 pp, z=+29.08 | SVG label check (figures/ev-genomes-chart.svg): 5 numerical values matc | `LUNAR-25.1-CLM-297-0984-1469598103636955034` |
+| `CC-297-C1` | `ev-direct` | Direct RNA sequencing of golden orb-weaver spiders and a horseshoe crab reveals transcripts whose BT | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/1449 = 0.06% | Internal SVG label check (figure.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-297-0981-1469598103632894458` |
+| `CC-297-C2` | `ev-transcripts` | Long cDNA reads from a tarantula and a velvet spider show that interchromosomal transcripts can run  | **PARTIALLY_SUPPORTED** | Kernel proportion: 41/46 = 89.13% | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-297-0982-1469598103637030284` |
+| `CC-297-C3` | `ev-branch` | RNA-seq reads from the house spider match the branched intermediate of trans-splicing, suggesting ho | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-297-0983-1469598103632913096` |
+| `CC-297-C4` | `ev-genomes` | Genome comparisons show that the dispersed zinc-finger exons are conserved as coding sequence and, i | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 66/108 (61.11%) vs 3/810 (0.37%), delta=+60.74 pp, z=+22.49 | Internal SVG label check (figures/ev-genomes-chart.svg): 5 numerical v | `LUNAR-25.1-CLM-297-0984-1469598103636818364` |

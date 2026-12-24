@@ -3,8 +3,8 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-224-651268550105792539`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-224-1469598104121970122`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=2; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-224-C1` | `ev-retention` | RNA-seq reads show that a clade of foraminifer-like protists retains hundreds of inserts in its mito | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-retention-chart.svg): 7 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-224-0744-1469598104115164780` |
-| `CC-224-C2` | `ev-codon` | Gene alignments place most inserts between matching in-frame codons, as expected for bypassing, and  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 811/842 (96.31%) vs 184/500 (36.80%), delta=+59.51 pp, z=+24.08 | SVG label check (figures/ev-codon-chart.svg): 3 numerical values m | `LUNAR-25.1-CLM-224-0745-1469598104114530081` |
-| `CC-224-C3` | `ev-takeoff` | Codon counts show that, unlike known programmed bypass elements, most inserts between matching codon | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 738/811 (90.99%) vs 46/308 (14.93%), delta=+76.06 pp, z=+24.81 | SVG label check (figures/ev-takeoff-chart.svg): 2 numerical values  | `LUNAR-25.1-CLM-224-0746-1469598104114888611` |
-| `CC-224-C4` | `ev-motifs` | Assembled contigs show that most inserts also share two short sequence motifs, one near each end. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 632/811 (77.92%) vs 412/811 (50.80%), delta=+27.12 pp, z=+11.41 | SVG label check (figures/ev-motifs-chart.svg): 2 numerical values  | `LUNAR-25.1-CLM-224-0747-1469598104114502331` |
+| `CC-224-C1` | `ev-retention` | RNA-seq reads show that a clade of foraminifer-like protists retains hundreds of inserts in its mito | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-retention-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLAN | `LUNAR-25.1-CLM-224-0744-1469598104115164780` |
+| `CC-224-C2` | `ev-codon` | Gene alignments place most inserts between matching in-frame codons, as expected for bypassing, and  | **PARTIALLY_SUPPORTED** | Kernel proportion: 811/842 = 96.31% | Internal SVG label check (figures/ev-codon-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations i | `LUNAR-25.1-CLM-224-0745-1469598104114874945` |
+| `CC-224-C3` | `ev-takeoff` | Codon counts show that, unlike known programmed bypass elements, most inserts between matching codon | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 46/308 = 14.93% | Internal SVG label check (figures/ev-takeoff-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-224-0746-1469598104115111554` |
+| `CC-224-C4` | `ev-motifs` | Assembled contigs show that most inserts also share two short sequence motifs, one near each end. | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 632/811 (77.92%) vs 940/1402 (67.04%), delta=+10.88 pp, z=+5.44 | Internal SVG label check (figures/ev-motifs-chart.svg): 2 numerica | `LUNAR-25.1-CLM-224-0747-1469598104114522163` |

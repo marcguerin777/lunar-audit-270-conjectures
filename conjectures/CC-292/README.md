@@ -3,10 +3,10 @@
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-292-696997066428793054`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-292-1469598103655590809`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=4, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=4, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-292-C1` | `ev-genetics` | Published human genetic data link protein-altering variants in either ERFAD or its binding partner E | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-genetics-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-292-0961-1469598103646716655` |
-| `CC-292-C2` | `ev-relatives` | Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-292-0962-1469598103646721576` |
-| `CC-292-C3` | `ev-snail` | Bulk RNA-seq of a sea snail shows that transcripts for both ERFAD and ERp90 are strongly enriched in | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-292-0963-1469598103646735007` |
-| `CC-292-C4` | `ev-source` | Metabolomic data from one mouse study show that bromotryptophan persists without gut microbes, as ex | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-source-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-292-0964-1469598103646744439` |
+| `CC-292-C1` | `ev-genetics` | Published human genetic data link protein-altering variants in either ERFAD or its binding partner E | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-genetics-chart.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-292-0961-1469598103646716655` |
+| `CC-292-C2` | `ev-relatives` | Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-292-0962-1469598103646721576` |
+| `CC-292-C3` | `ev-snail` | Bulk RNA-seq of a sea snail shows that transcripts for both ERFAD and ERp90 are strongly enriched in | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-292-0963-1469598103646735007` |
+| `CC-292-C4` | `ev-source` | Metabolomic data from one mouse study show that bromotryptophan persists without gut microbes, as ex | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-source-chart.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-292-0964-1469598103646744439` |

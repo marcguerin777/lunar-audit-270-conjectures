@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-301-90073416421856318`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-301-1469598103646371810`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=3; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-301-C1` | `ev-neighbours` | Genome surveys show that tandem repeat arrays are enriched beside the genes of DUF6261 and four othe | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-neighbours-chart.svg): 5 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION, M | `LUNAR-25.1-CLM-301-0993-1469598103637134189` |
-| `CC-301-C2` | `ev-residues` | Sequence comparisons further show that residues of DUF6261 proteins and some relatives covary weakly | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-residues-chart.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-301-0994-1469598103637141125` |
-| `CC-301-C3` | `ev-versions` | Reads from gut virus fractions show that the allele at one *Parabacteroides goldsteinii* DUF6261 loc | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 27/30 (90.00%) vs 14/16 (87.50%), delta=+2.50 pp, z=+0.26 | SVG label check (figures/ev-versions-chart.svg): 4 numerical values matc | `LUNAR-25.1-CLM-301-0995-1469598103624358527` |
+| `CC-301-C1` | `ev-neighbours` | Genome surveys show that tandem repeat arrays are enriched beside the genes of DUF6261 and four othe | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-neighbours-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLA | `LUNAR-25.1-CLM-301-0993-1469598103637134189` |
+| `CC-301-C2` | `ev-residues` | Sequence comparisons further show that residues of DUF6261 proteins and some relatives covary weakly | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-residues-chart.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANA | `LUNAR-25.1-CLM-301-0994-1469598103637141125` |
+| `CC-301-C3` | `ev-versions` | Reads from gut virus fractions show that the allele at one *Parabacteroides goldsteinii* DUF6261 loc | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 27/30 (90.00%) vs 14/16 (87.50%), delta=+2.50 pp, z=+0.26 | Internal SVG label check (figures/ev-versions-chart.svg): 4 numerical va | `LUNAR-25.1-CLM-301-0995-1469598103624358527` |

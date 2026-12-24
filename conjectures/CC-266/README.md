@@ -3,10 +3,10 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-266-347009732325711921`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-266-1469598104080084687`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-266-C1` | `ev-representatives` | Genomes of sister species, pooled across bacteria and archaea, show that divergent spacers differ in | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-representatives-chart.svg): 7 numerical values matched in published SVG | `LUNAR-25.1-CLM-266-0866-1469598103669127925` |
-| `CC-266-C2` | `ev-pooled` | Gene coordinates from further sets of related genomes, pooled across taxa, again show a stronger pre | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-pooled-chart.svg): 9 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-266-0867-1469598103669132854` |
-| `CC-266-C3` | `ev-phyla` | Genomes grouped by phylum show that the contrast between divergent and convergent spacers is cleares | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 33/43 = 76.74% | SVG label check (figures/ev-phyla-chart.svg): 9 numerical values matched in published SVG | `LUNAR-25.1-CLM-266-0868-1469598103668905419` |
-| `CC-266-C4` | `ev-cause` | Indel positions in tandem spacers partly support selection as the cause of the preference, but compa | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-266-0869-1469598103669155709` |
+| `CC-266-C1` | `ev-representatives` | Genomes of sister species, pooled across bacteria and archaea, show that divergent spacers differ in | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-representatives-chart.svg): 7 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-266-0866-1469598103669127925` |
+| `CC-266-C2` | `ev-pooled` | Gene coordinates from further sets of related genomes, pooled across taxa, again show a stronger pre | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-pooled-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATI | `LUNAR-25.1-CLM-266-0867-1469598103669132854` |
+| `CC-266-C3` | `ev-phyla` | Genomes grouped by phylum show that the contrast between divergent and convergent spacers is cleares | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 33/43 = 76.74% | Internal SVG label check (figures/ev-phyla-chart.svg): 9 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-266-0868-1469598103668905419` |
+| `CC-266-C4` | `ev-cause` | Indel positions in tandem spacers partly support selection as the cause of the preference, but compa | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-266-0869-1469598103669155709` |

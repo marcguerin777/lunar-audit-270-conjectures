@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-108-397169432399332348`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-108-1469598103973463148`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-108-C1` | `ev-sources` | Genome searches show that about one in five spacers in the lake-phage arrays matches a chromosome of | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-108-0386-1469598103961803935` |
-| `CC-108-C2` | `ev-stops` | Lake-phage sequences show that a gene’s reading frame continues through the array in five of ten rep | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 200/212 (94.33%) vs 5/1048 (0.47%), delta=+93.86 pp, z=+33.77 | SVG label check (figure.svg): 3 numerical values matched in publishe | `LUNAR-25.1-CLM-108-0387-1469598103961508663` |
-| `CC-108-C3` | `ev-constraint` | Comparisons of near-identical spacers show that nonsynonymous substitutions are depleted in the gene | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-constraint-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-108-0388-1469598103961822543` |
-| `CC-108-C4` | `ev-series` | Strand-specific RNA-seq and freshwater metagenomes show that the arrays are transcribed, persist ove | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 102/103 (99.02%) vs 8/480 (1.66%), delta=+97.36 pp, z=+22.92 | SVG bar geometry (figure.svg): bar=100.00% vs text=99.03% (delta=0.97 | `LUNAR-25.1-CLM-108-0389-1469598103961147676` |
+| `CC-108-C1` | `ev-sources` | Genome searches show that about one in five spacers in the lake-phage arrays matches a chromosome of | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-108-0386-1469598103961803935` |
+| `CC-108-C2` | `ev-stops` | Lake-phage sequences show that a gene’s reading frame continues through the array in five of ten rep | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 200/212 (94.33%) vs 110/7996 (1.37%), delta=+92.96 pp, z=+70.08 | Internal SVG label check (figure.svg): 3 numerical values matched  | `LUNAR-25.1-CLM-108-0387-1469598103961509573` |
+| `CC-108-C3` | `ev-constraint` | Comparisons of near-identical spacers show that nonsynonymous substitutions are depleted in the gene | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-constraint-chart.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-108-0388-1469598103961822543` |
+| `CC-108-C4` | `ev-series` | Strand-specific RNA-seq and freshwater metagenomes show that the arrays are transcribed, persist ove | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 34/634 (5.36%) vs 8/480 (1.66%), delta=+3.70 pp, z=+3.21 | Internal SVG bar check (figure.svg): bar=100.00% vs text=99.03% (delta=0. | `LUNAR-25.1-CLM-108-0389-1469598103961850738` |

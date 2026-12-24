@@ -3,10 +3,10 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-051-501981562969495202`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-051-1469598103883957380`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=13, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=13, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-051-C1` | `ev-heldout` | In metagenomes, a minority of held-out repeat arrays from sampled phage lineages yield candidate sit | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 41/187 (21.92%) vs 20/110 (18.18%), delta=+3.74 pp, z=+0.77 | SVG bar geometry (figures/ev-heldout-chart.svg): bar=21.93% vs text=21 | `LUNAR-25.1-CLM-051-0194-1469598103886239440` |
-| `CC-051-C2` | `ev-unthresholded` | In sequence alignments that include weak matches, held-out arrays remain modestly more accurate than | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 10/13 (76.92%) vs 3/14 (21.42%), delta=+55.50 pp, z=+2.88 | SVG label check (figures/ev-unthresholded-chart.svg): 6 numerical values | `LUNAR-25.1-CLM-051-0195-1469598103886063368` |
-| `CC-051-C3` | `ev-nearby` | DNA sequences from related phages contain a candidate site near the nuclease locus for about one arr | **PARTIALLY_SUPPORTED** | Kernel proportion: 9/110 = 8.18% | SVG label check (figures/ev-nearby-chart.svg): 5 numerical values matched in published SVG | Written limitations in source bl | `LUNAR-25.1-CLM-051-0196-1469598103886309633` |
-| `CC-051-C4` | `ev-phase` | In phage coding sequences, most candidate sites share one orientation and one codon phase, which lea | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 7/7 (100.00%) vs 42/316 (13.29%), delta=+86.71 pp, z=+6.33 | SVG bar geometry (figures/ev-phase-chart.svg): bar=100.00% vs text=100. | `LUNAR-25.1-CLM-051-0197-1469598103886025477` |
+| `CC-051-C1` | `ev-heldout` | In metagenomes, a minority of held-out repeat arrays from sampled phage lineages yield candidate sit | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 41/187 = 21.92% | Internal SVG bar check (figures/ev-heldout-chart.svg): bar=21.93% vs text=21.93% (delta=0.005 pp; 2 bars) | `LUNAR-25.1-CLM-051-0194-1469598103886346882` |
+| `CC-051-C2` | `ev-unthresholded` | In sequence alignments that include weak matches, held-out arrays remain modestly more accurate than | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 10/13 = 76.92% | Internal SVG label check (figures/ev-unthresholded-chart.svg): 6 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-051-0195-1469598103885902918` |
+| `CC-051-C3` | `ev-nearby` | DNA sequences from related phages contain a candidate site near the nuclease locus for about one arr | **PARTIALLY_SUPPORTED** | Kernel proportion: 9/110 = 8.18% | Internal SVG label check (figures/ev-nearby-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in  | `LUNAR-25.1-CLM-051-0196-1469598103886309633` |
+| `CC-051-C4` | `ev-phase` | In phage coding sequences, most candidate sites share one orientation and one codon phase, which lea | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 7/7 (100.00%) vs 4/7 (57.14%), delta=+42.86 pp, z=+1.95 | Internal SVG bar check (figures/ev-phase-chart.svg): bar=100.00% vs text=1 | `LUNAR-25.1-CLM-051-0197-1469598103885687984` |

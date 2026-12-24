@@ -3,10 +3,10 @@
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-152-1150761311528287040`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-152-1469598104051411191`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=132, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=132, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-152-C1` | `ev-map` | Population genomes in gnomAD show that rare 3–4-bp duplications cluster in small hotspots, some of w | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-map-chart.svg): 6 numerical values matched in published SVG | `LUNAR-25.1-CLM-152-0540-1469598104054796563` |
-| `CC-152-C2` | `ev-pileup` | Icelandic family data show that de novo 3–4-bp duplications absent from gnomAD are about 17-fold enr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 38/78 = 48.71% | SVG label check (figures/ev-pileup-chart.svg): 9 numerical values matched in published SVG | `LUNAR-25.1-CLM-152-0541-1469598104054461928` |
-| `CC-152-C3` | `ev-parents` | Parent-of-origin calls from these Icelandic families show that traced 3–4-bp duplications, including | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 244/351 (69.51%) vs 4/45 (8.88%), delta=+60.63 pp, z=+7.91 | SVG label check (figures/ev-parents-chart.svg): 7 numerical values matc | `LUNAR-25.1-CLM-152-0542-1469598104054556641` |
-| `CC-152-C4` | `ev-korea` | Korean family data lack high-confidence indel calls, so the clustering of a few medium-confidence de | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | Written limitations in source block: PREDICTION_ONLY | `LUNAR-25.1-CLM-152-0543-1469598104054818836` |
+| `CC-152-C1` | `ev-map` | Population genomes in gnomAD show that rare 3–4-bp duplications cluster in small hotspots, some of w | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-map-chart.svg): 6 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-152-0540-1469598104054796563` |
+| `CC-152-C2` | `ev-pileup` | Icelandic family data show that de novo 3–4-bp duplications absent from gnomAD are about 17-fold enr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 38/78 = 48.71% | Internal SVG label check (figures/ev-pileup-chart.svg): 9 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-152-0541-1469598104054461928` |
+| `CC-152-C3` | `ev-parents` | Parent-of-origin calls from these Icelandic families show that traced 3–4-bp duplications, including | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 244/351 (69.51%) vs 4/45 (8.88%), delta=+60.63 pp, z=+7.91 | Internal SVG label check (figures/ev-parents-chart.svg): 7 numerical va | `LUNAR-25.1-CLM-152-0542-1469598104054556641` |
+| `CC-152-C4` | `ev-korea` | Korean family data lack high-confidence indel calls, so the clustering of a few medium-confidence de | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY | `LUNAR-25.1-CLM-152-0543-1469598104054818836` |

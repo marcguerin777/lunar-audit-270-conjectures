@@ -10,6 +10,7 @@
   "claims_insufficient": 0,
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "PARTIALLY_SUPPORTED",
+    "PRIOR_ART_FOUND"
   ]
 }

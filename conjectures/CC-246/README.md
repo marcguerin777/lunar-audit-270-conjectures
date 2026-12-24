@@ -3,10 +3,10 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-246-569350937295166137`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-246-1469598104095604852`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=18, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=18, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-246-C1` | `ev-hairpin` | Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 22/22 (100.00%) vs 71/72 (98.61%), delta=+1.39 pp, z=+0.56 | SVG label check (figures/ev-hairpin-chart.svg): 4 numerical values matc | `LUNAR-25.1-CLM-246-0811-1469598104087949664` |
-| `CC-246-C2` | `ev-pairing` | In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 20/21 = 95.23% | SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-246-0812-1469598104087813770` |
-| `CC-246-C3` | `ev-descent` | In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached el | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 8/19 (42.10%) vs 1/43 (2.32%), delta=+39.78 pp, z=+4.10 | `LUNAR-25.1-CLM-246-0813-1469598104083959623` |
-| `CC-246-C4` | `ev-reads` | Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 2/649 (0.30%) vs 0/148 (0.00%), delta=+0.30 pp, z=+0.68 | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-246-0814-1469598104084204339` |
+| `CC-246-C1` | `ev-hairpin` | Genome assemblies of *M. indicus* lack a detectable SECIS on *fwuB* or its same-strand neighbors. | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 71/72 = 98.61% | Internal SVG label check (figures/ev-hairpin-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-246-0811-1469598104087816584` |
+| `CC-246-C2` | `ev-pairing` | In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 20/21 = 95.23% | Internal SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-246-0812-1469598104087813770` |
+| `CC-246-C3` | `ev-descent` | In genome alignments of *M. indicus* and its closest relative, the pairing region of the detached el | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/43 = 2.32% | `LUNAR-25.1-CLM-246-0813-1469598104084201865` |
+| `CC-246-C4` | `ev-reads` | Metagenomic reads from two wild samples of *M. indicus* often carry a cysteine codon instead of the  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 2/649 (0.30%) vs 0/148 (0.00%), delta=+0.30 pp, z=+0.68 | Internal SVG label check (figure.svg): 1 numerical values matched in Anthr | `LUNAR-25.1-CLM-246-0814-1469598104084204339` |

@@ -3,10 +3,10 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-122-919705449527164876`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-122-1469598103955350559`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-122-C1` | `ev-range` | Genomes of corals, some early-diverging fungi, and social amoebae encode extra snRNAs that largely c | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 48/48 (100.00%) vs 0/29 (0.00%), delta=+100.00 pp, z=+8.77 | SVG bar geometry (figures/ev-range-chart.svg): bar=100.00% vs text=100. | `LUNAR-25.1-CLM-122-0438-1469598103942569950` |
-| `CC-122-C2` | `ev-lariats` | RNA-seq reads show that third-class introns use a distinctive branch site and are spliced even in a  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 93/98 (94.89%) vs 0/113 (0.00%), delta=+94.89 pp, z=+13.85 | SVG label check (figures/ev-lariats-chart.svg): 2 numerical values matc | `LUNAR-25.1-CLM-122-0439-1469598103942563440` |
-| `CC-122-C3` | `ev-uncut` | In RNA-seq libraries from corals, which have both known spliceosomes, the splicing of third-class in | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-uncut-chart.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-122-0440-1469598103943138773` |
-| `CC-122-C4` | `ev-pairing` | Sequence comparisons show that the U6-type RNA has coevolved with third-class introns and conserves  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 66/67 = 98.50% | SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-122-0441-1469598103942464083` |
+| `CC-122-C1` | `ev-range` | Genomes of corals, some early-diverging fungi, and social amoebae encode extra snRNAs that largely c | **PARTIALLY_SUPPORTED** | Kernel proportion: 0/29 = 0.00% | Internal SVG label check (figures/ev-range-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in so | `LUNAR-25.1-CLM-122-0438-1469598103943246990` |
+| `CC-122-C2` | `ev-lariats` | RNA-seq reads show that third-class introns use a distinctive branch site and are spliced even in a  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 93/98 (94.89%) vs 0/113 (0.00%), delta=+94.89 pp, z=+13.85 | Internal SVG label check (figures/ev-lariats-chart.svg): 2 numerical va | `LUNAR-25.1-CLM-122-0439-1469598103942563440` |
+| `CC-122-C3` | `ev-uncut` | In RNA-seq libraries from corals, which have both known spliceosomes, the splicing of third-class in | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-uncut-chart.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-122-0440-1469598103943138773` |
+| `CC-122-C4` | `ev-pairing` | Sequence comparisons show that the U6-type RNA has coevolved with third-class introns and conserves  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 66/67 = 98.50% | Internal SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-122-0441-1469598103942464083` |

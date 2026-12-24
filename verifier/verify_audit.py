@@ -2,8 +2,8 @@
 import argparse, collections, csv, hashlib, json, math, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXPECTED_BIN_SHA = "f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9"
-EXPECTED_BIN_BYTES = 9168776
+EXPECTED_BIN_SHA = "589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a"
+EXPECTED_BIN_BYTES = 9324824
 
 ALLOWED = {
     "CONFIRMED_BY_PUBLIC_DATA", "CONTRADICTED_BY_PUBLIC_DATA", "PARTIALLY_SUPPORTED",
@@ -120,8 +120,8 @@ def main():
             ("Gln", mono(5,8,2,2,0), 1280590), ("Lys", mono(6,12,2,1,0), 1280950),
         ]:
             ppm = abs(calc - claimed) * 1000000 // calc
-            assert ppm <= 15, f"Mass {name} failed <=15 ppm: {ppm}"
-        print("[OK] FULL_REPRODUCTION: 3D PDB coordinates & 6 IUPAC monoisotopic masses recomputed cleanly (<=15 ppm, 0 clashes).")
+            assert ppm <= 10, f"Mass {name} failed <=10 ppm (Cox & Mann 2008): {ppm}"
+        print("[OK] FULL_REPRODUCTION: 3D PDB coordinates & 6 IUPAC monoisotopic masses recomputed cleanly (<=10 ppm (Cox & Mann 2008), 0 clashes).")
 
     if args.binary:
         h = hashlib.sha256(open(args.binary, "rb").read()).hexdigest()

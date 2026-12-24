@@ -1,12 +1,12 @@
 # CC-218 — Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-218-261427265633185596`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-218-1469598104132223807`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-218-C1` | `ev-direction` | Genome sequences show that some lambda-type Bacillota prophages carry type III CRISPR arrays without | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 7/7 (100.00%) vs 10/30 (33.33%), delta=+66.67 pp, z=+3.19 | SVG bar geometry (figures/ev-direction-chart.svg): bar=100.00% vs text=1 | `LUNAR-25.1-CLM-218-0721-1469598104124968348` |
+| `CC-218-C1` | `ev-direction` | Genome sequences show that some lambda-type Bacillota prophages carry type III CRISPR arrays without | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 8/9 (88.88%) vs 10/30 (33.33%), delta=+55.55 pp, z=+2.93 | Kernel matched contrast #2: 7/7 (100.00%) vs 5/7 (71.43%), delta=+28.58 p | `LUNAR-25.1-CLM-218-0721-1469598104124959670` |
 | `CC-218-C2` | `ev-reader` | Genome assemblies that contain the arrays sometimes encode a candidate host type III-A system, which | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 11/12 = 91.66% | `LUNAR-25.1-CLM-218-0722-1469598104125035439` |
-| `CC-218-C3` | `ev-selfmatch` | Spacer sequences from some arrays match their own prophage, overwhelmingly on the strand that would  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 330/347 (95.10%) vs 0/30 (0.00%), delta=+95.10 pp, z=+15.13 | SVG label check (figures/ev-selfmatch-chart.svg): 6 numerical values m | `LUNAR-25.1-CLM-218-0723-1469598104124927743` |
-| `CC-218-C4` | `ev-retention` | Sequence comparisons indicate that the prophages retain the matched sites, but the spacers examined  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 21/21 (100.00%) vs 1/140 (0.71%), delta=+99.29 pp, z=+12.35 | SVG bar geometry (figures/ev-retention-chart.svg): bar=100.00% vs text | `LUNAR-25.1-CLM-218-0724-1469598104124954498` |
+| `CC-218-C3` | `ev-selfmatch` | Spacer sequences from some arrays match their own prophage, overwhelmingly on the strand that would  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 2/161 (1.24%) vs 0/30 (0.00%), delta=+1.24 pp, z=+0.61 | Internal SVG label check (figures/ev-selfmatch-chart.svg): 6 numerical valu | `LUNAR-25.1-CLM-218-0723-1469598104125624050` |
+| `CC-218-C4` | `ev-retention` | Sequence comparisons indicate that the prophages retain the matched sites, but the spacers examined  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/140 = 0.71% | Internal SVG label check (figures/ev-retention-chart.svg): 5 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-218-0724-1469598104125634266` |

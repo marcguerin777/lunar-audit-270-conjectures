@@ -3,10 +3,10 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-316-847686041314947047`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-316-1469598103627161059`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-316-C1` | `ev-locus` | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II r | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-316-1047-1469598103621699975` |
-| `CC-316-C2` | `ev-junctions` | Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 88/93 (94.62%) vs 22/1340 (1.64%), delta=+92.98 pp, z=+32.57 | SVG label check (figures/ev-junctions-chart.svg): 8 numerical values  | `LUNAR-25.1-CLM-316-1048-1469598103621535357` |
-| `CC-316-C3` | `ev-artifacts` | RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense str | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-artifacts-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-316-1049-1469598103621716599` |
-| `CC-316-C4` | `ev-relatives` | RNA-seq reads from three other bacterial families link related ribozymes that have different guide l | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 9/10 (90.00%) vs 5/7 (71.42%), delta=+18.58 pp, z=+0.99 | SVG label check (figure.svg): 3 numerical values matched in published SVG  | `LUNAR-25.1-CLM-316-1050-1469598103621492266` |
+| `CC-316-C1` | `ev-locus` | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II r | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-316-1047-1469598103621694728` |
+| `CC-316-C2` | `ev-junctions` | Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 883/1054 (83.77%) vs 22/1340 (1.64%), delta=+82.13 pp, z=+41.14 | Internal SVG label check (figures/ev-junctions-chart.svg): 8 numer | `LUNAR-25.1-CLM-316-1048-1469598103621364398` |
+| `CC-316-C3` | `ev-artifacts` | RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense str | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-artifacts-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-316-1049-1469598103621716599` |
+| `CC-316-C4` | `ev-relatives` | RNA-seq reads from three other bacterial families link related ribozymes that have different guide l | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 5/6 (83.33%) vs 5/7 (71.42%), delta=+11.91 pp, z=+0.51 | Internal SVG label check (figure.svg): 3 numerical values matched in Anthro | `LUNAR-25.1-CLM-316-1050-1469598103621598913` |

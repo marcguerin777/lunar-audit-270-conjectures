@@ -3,10 +3,10 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-050-424190913905584780`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-050-1469598103897507655`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-050-C1` | `ev-insertions` | DNA reads from sea cucumbers show receptor tails inserted at new sites, and in *A. japonicus* most i | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 16/17 (94.11%) vs 13/16 (81.25%), delta=+12.86 pp, z=+1.13 | SVG label check (figures/ev-insertions-chart.svg): 3 numerical values m | `LUNAR-25.1-CLM-050-0190-1469598103882536149` |
-| `CC-050-C2` | `ev-peptides` | Resequencing data from 841 *A. japonicus* samples do not show convincing inheritance of new insertio | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-050-0191-1469598103883009509` |
-| `CC-050-C3` | `ev-genomes` | Genome assemblies of many sea cucumber species contain receptor tails, whose transposon ends evolve  | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-genomes-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-050-0192-1469598103883018685` |
+| `CC-050-C1` | `ev-insertions` | DNA reads from sea cucumbers show receptor tails inserted at new sites, and in *A. japonicus* most i | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 13/16 = 81.25% | Internal SVG label check (figures/ev-insertions-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-050-0190-1469598103882908508` |
+| `CC-050-C2` | `ev-peptides` | Resequencing data from 841 *A. japonicus* samples do not show convincing inheritance of new insertio | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-050-0191-1469598103883009509` |
+| `CC-050-C3` | `ev-genomes` | Genome assemblies of many sea cucumber species contain receptor tails, whose transposon ends evolve  | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-genomes-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-050-0192-1469598103883018685` |
 | `CC-050-C4` | `ev-expression` | RNA-seq shows that tail-expressing cells of *A. japonicus* preferentially express a candidate transp | **PARTIALLY_SUPPORTED** | Published quantitative metrics extracted: 42%, 95%, 22% | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-050-0193-1469598103883154942` |

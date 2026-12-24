@@ -1,12 +1,12 @@
 # CC-033 — Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: EXPERIMENTALLY_CONFIRMED, CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
+- **Statuses (multi-label, PLAN_T614 §9)**: EXPERIMENTALLY_CONFIRMED, COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E4 | **Confrontable Claims**: 3/6
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-033-1116499001195425966`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-033-1469598103914581326`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PRIOR_DESCRIBED (finding; absence of database hits does not establish novelty)
+- **Prior Art Check**: EXPERIMENTAL_FINDING_ANTHROPIC (finding; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,9 +19,9 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-033-C1` | `ev-census` | Genome assemblies show that about half of the stony corals surveyed encode Eco29kI homologs, most of | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion contrast: 60/70 (85.71%) vs 4/48 (8.33%), delta=+77.38 pp, z=+8.29 | SVG label check (figure.svg): 5 numerical values matched in published SVG | `LUNAR-25.1-CLM-033-0122-1469598103900301071` |
-| `CC-033-C2` | `ev-expression` | Public RNA-seq data show that corals transcribe some of their Eco29kI homologs. | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-033-0123-1469598103900639612` |
-| `CC-033-C3` | `ev-descent` | Synteny and synonymous divergence in one major coral clade are consistent with vertical inheritance  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 14/16 = 87.50% | SVG label check (figures/ev-descent-chart.svg): 7 numerical values matched in published SVG | `LUNAR-25.1-CLM-033-0124-1469598103900320914` |
-| `CC-033-C4` | `ev-validation` | Experimental evidence | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-033-0125-1469598103900526892` |
+| `CC-033-C1` | `ev-census` | Genome assemblies show that about half of the stony corals surveyed encode Eco29kI homologs, most of | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Internal SVG label check (figure.svg): 5 numerical values matched in Anth | `LUNAR-25.1-CLM-033-0122-1469598103900692996` |
+| `CC-033-C2` | `ev-expression` | Public RNA-seq data show that corals transcribe some of their Eco29kI homologs. | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-033-0123-1469598103900639612` |
+| `CC-033-C3` | `ev-descent` | Synteny and synonymous divergence in one major coral clade are consistent with vertical inheritance  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 14/16 = 87.50% | Internal SVG label check (figures/ev-descent-chart.svg): 7 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-033-0124-1469598103900320914` |
+| `CC-033-C4` | `ev-validation` | Experimental evidence | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-033-0125-1469598103900526892` |
 | `CC-033-C5` | `ev-cutting` | Cell-free assays of 12 coral homologs show that three of the unpurified preparations cut phage DNA,  | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-033-0126-1469598103900537316` |
-| `CC-033-C6` | `outcome` | Wet-lab experimental validation reported by Anthropic | **EXPERIMENTALLY_CONFIRMED** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-033-0127-1469598103900550747` |
+| `CC-033-C6` | `outcome` | Wet-lab experimental validation reported by Anthropic | **EXPERIMENTALLY_CONFIRMED** | Qualitative narrative block without verifiable numeric counts or directly testable public-DB assertions. | `LUNAR-25.1-CLM-033-0127-1469598103900550747` |

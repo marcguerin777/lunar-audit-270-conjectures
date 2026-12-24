@@ -3,10 +3,10 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-075-727486854609097859`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-075-1469598104006524616`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-075-C1` | `ev-crossovers` | Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megab | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 222/879 (25.25%) vs 40/950 (4.21%), delta=+21.04 pp, z=+12.84 | SVG label check (figures/ev-crossovers-chart.svg): 7 numerical value | `LUNAR-25.1-CLM-075-0275-1469598103995514633` |
-| `CC-075-C2` | `ev-molecules` | Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clone | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-molecules-chart.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-075-0276-1469598103991627306` |
-| `CC-075-C3` | `ev-microc` | Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-microc-chart.svg): 2 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-075-0277-1469598103991632491` |
-| `CC-075-C4` | `ev-genomes` | Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed  | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 6 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-075-0278-1469598103991641667` |
+| `CC-075-C1` | `ev-crossovers` | Single-cell RNA-seq of haploid cells from one *Trichoplax* clone yields a linkage map in which megab | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 222/879 (25.25%) vs 40/950 (4.21%), delta=+21.04 pp, z=+12.84 | Internal SVG label check (figures/ev-crossovers-chart.svg): 7 numeri | `LUNAR-25.1-CLM-075-0275-1469598103995514633` |
+| `CC-075-C2` | `ev-molecules` | Whole-animal DNA reads follow the reference genome, but a chain of rare reads pooled from four clone | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-molecules-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-075-0276-1469598103991627306` |
+| `CC-075-C3` | `ev-microc` | Whole-animal Micro-C contacts in one *Trichoplax adhaerens* clone weakly support the presence of all | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-microc-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATI | `LUNAR-25.1-CLM-075-0277-1469598103991632491` |
+| `CC-075-C4` | `ev-genomes` | Genome sequences of *Trichoplax* and two related placozoans give limited evidence that the proposed  | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-075-0278-1469598103991641667` |

@@ -3,8 +3,8 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-278-76040172604335681`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-278-1469598103656926173`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-278-C1` | `ev-structures` | In predicted structures, some bacterial and metagenomic domains share both the fold of Zα and its th | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 5/5 (100.00%) vs 9/6386 (0.14%), delta=+99.86 pp, z=+47.74 | SVG bar geometry (figures/ev-structures-chart.svg): bar=100.00% vs text | `LUNAR-25.1-CLM-278-0909-1469598103648333540` |
-| `CC-278-C2` | `ev-profiles` | Sequence profiles identify a wider bacterial family of Zα-like domains, whose members usually retain | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 16/16 (100.00%) vs 15/79 (18.98%), delta=+81.02 pp, z=+6.30 | SVG bar geometry (figures/ev-profiles-chart.svg): bar=100.00% vs text= | `LUNAR-25.1-CLM-278-0910-1469598103648235600` |
-| `CC-278-C3` | `ev-census` | A census of prokaryotic genomes shows that the triad-bearing domains are rare but widespread, occurr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 721/178609 = 0.40% | SVG label check (figures/ev-census-chart.svg): 8 numerical values matched in published SVG | `LUNAR-25.1-CLM-278-0911-1469598103648380121` |
+| `CC-278-C1` | `ev-structures` | In predicted structures, some bacterial and metagenomic domains share both the fold of Zα and its th | **PARTIALLY_SUPPORTED** | Kernel proportion: 74/76 = 97.36% | Independent RCSB PDB 3D residue & coordinate check: 1QBJ (matched residues=Asn173,Trp195,Tyr177, Ca=194, clashes=0) | Indepe | `LUNAR-25.1-CLM-278-0909-1469598103648322826` |
+| `CC-278-C2` | `ev-profiles` | Sequence profiles identify a wider bacterial family of Zα-like domains, whose members usually retain | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 542/810 (66.91%) vs 257/474 (54.21%), delta=+12.70 pp, z=+4.53 | Kernel matched contrast #2: 16/16 (100.00%) vs 72/76 (94.74%), delt | `LUNAR-25.1-CLM-278-0910-1469598103648296093` |
+| `CC-278-C3` | `ev-census` | A census of prokaryotic genomes shows that the triad-bearing domains are rare but widespread, occurr | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 721/178609 = 0.40% | Internal SVG label check (figures/ev-census-chart.svg): 8 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-278-0911-1469598103648380121` |

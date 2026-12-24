@@ -3,10 +3,10 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-171-588724560758220952`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-171-1469598104036333032`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-171-C1` | `ev-fatbody` | Whole-fly RNA-seq shows C-to-U changes in fat-body and immune mRNAs after 24 h of *Beauveria* infect | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-fatbody-chart.svg): 7 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-171-0594-1469598104026709507` |
-| `CC-171-C2` | `ev-clusters` | Individual RNA-seq fragments show that C-to-U changes cluster on single fat-body mRNA molecules duri | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 253/3925 (6.44%) vs 7/67592 (0.01%), delta=+6.43 pp, z=+65.13 | SVG label check (figures/ev-clusters-chart.svg): 6 numerical values  | `LUNAR-25.1-CLM-171-0595-1469598104026615185` |
-| `CC-171-C3` | `ev-controls` | In separate RNA-seq studies, flies infected with *Metarhizium robertsii* or killed by *E. muscae* la | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 13/15 (86.66%) vs 13/23128 (0.05%), delta=+86.61 pp, z=+100.10 | SVG label check (figures/ev-controls-chart.svg): 3 numerical values | `LUNAR-25.1-CLM-171-0596-1469598104026393200` |
-| `CC-171-C4` | `ev-context` | In RNA-seq from several insect hosts, the sequence context of C-to-U clusters differs between *Beauv | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-171-0597-1469598104026737291` |
+| `CC-171-C1` | `ev-fatbody` | Whole-fly RNA-seq shows C-to-U changes in fat-body and immune mRNAs after 24 h of *Beauveria* infect | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-fatbody-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANAT | `LUNAR-25.1-CLM-171-0594-1469598104026709507` |
+| `CC-171-C2` | `ev-clusters` | Individual RNA-seq fragments show that C-to-U changes cluster on single fat-body mRNA molecules duri | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 735/20581 (3.57%) vs 7/67592 (0.01%), delta=+3.56 pp, z=+48.96 | Internal SVG label check (figures/ev-clusters-chart.svg): 6 numeric | `LUNAR-25.1-CLM-171-0595-1469598104026736404` |
+| `CC-171-C3` | `ev-controls` | In separate RNA-seq studies, flies infected with *Metarhizium robertsii* or killed by *E. muscae* la | **PARTIALLY_SUPPORTED** | Kernel proportion: 13/23128 = 0.05% | Internal SVG label check (figures/ev-controls-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitation | `LUNAR-25.1-CLM-171-0596-1469598104026728042` |
+| `CC-171-C4` | `ev-context` | In RNA-seq from several insect hosts, the sequence context of C-to-U clusters differs between *Beauv | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-171-0597-1469598104026737291` |

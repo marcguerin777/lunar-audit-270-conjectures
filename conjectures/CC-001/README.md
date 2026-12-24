@@ -3,8 +3,8 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-001-1040525378580289768`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-001-1469598103933965931`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-001-C1` | `ev-splicing` | Sequencing reads from three stalked ciliates reveal arrays of 1- and 2-nt exons that are separated b | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-splicing-chart.svg): 4 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-001-0000-1469598103933964881` |
-| `CC-001-C2` | `ev-outside` | RNA-seq data from other sequencing centers add independent evidence that the *Epistylis* arrays are  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 1070/2014 (53.12%) vs 35/11103 (0.31%), delta=+52.81 pp, z=+78.51 | SVG label check (figure.svg): 1 numerical values matched in publ | `LUNAR-25.1-CLM-001-0001-1469598103933777550` |
-| `CC-001-C3` | `ev-frame` | Codon counts show that the joined exons are depleted of the stop codon TGA in only one reading frame | **PARTIALLY_SUPPORTED** | Kernel proportion: 33/36 = 91.66% | SVG label check (figures/ev-frame-chart.svg): 4 numerical values matched in published SVG | Written limitations in source bl | `LUNAR-25.1-CLM-001-0002-1469598103933404619` |
-| `CC-001-C4` | `ev-alleles` | DNA variants pooled from two species show that the first two positions of the proposed codons vary l | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-001-0003-1469598103933992475` |
+| `CC-001-C1` | `ev-splicing` | Sequencing reads from three stalked ciliates reveal arrays of 1- and 2-nt exons that are separated b | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-splicing-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANA | `LUNAR-25.1-CLM-001-0000-1469598103933964881` |
+| `CC-001-C2` | `ev-outside` | RNA-seq data from other sequencing centers add independent evidence that the *Epistylis* arrays are  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 1070/2014 (53.12%) vs 35/11103 (0.31%), delta=+52.81 pp, z=+78.51 | Internal SVG label check (figure.svg): 1 numerical values matche | `LUNAR-25.1-CLM-001-0001-1469598103933777550` |
+| `CC-001-C3` | `ev-frame` | Codon counts show that the joined exons are depleted of the stop codon TGA in only one reading frame | **PARTIALLY_SUPPORTED** | Kernel proportion: 33/36 = 91.66% | Internal SVG label check (figures/ev-frame-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in  | `LUNAR-25.1-CLM-001-0002-1469598103933404619` |
+| `CC-001-C4` | `ev-alleles` | DNA variants pooled from two species show that the first two positions of the proposed codons vary l | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANAT | `LUNAR-25.1-CLM-001-0003-1469598103933992475` |

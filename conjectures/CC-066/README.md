@@ -3,10 +3,10 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-066-454427971843116080`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-066-1469598103881526116`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=133, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=133, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-066-C1` | `ev-codons` | Alignments of mitochondrial proteins from a fungus found with water striders show that AGC falls mai | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 27/31 (87.09%) vs 1/92 (1.08%), delta=+86.01 pp, z=+9.88 | SVG label check (figures/ev-codons-chart.svg): 7 numerical values matched | `LUNAR-25.1-CLM-066-0244-1469598104000613632` |
-| `CC-066-C2` | `ev-creek` | RNA sequences of a related fungus from a creek tentatively favor arginine at AGC and do not show edi | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 272/273 (99.63%) vs 2/24 (8.33%), delta=+91.30 pp, z=+16.04 | SVG bar geometry (figures/ev-creek-chart.svg): bar=100.00% vs text=99. | `LUNAR-25.1-CLM-066-0245-1469598104000544066` |
+| `CC-066-C1` | `ev-codons` | Alignments of mitochondrial proteins from a fungus found with water striders show that AGC falls mai | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 27/31 (87.09%) vs 1/92 (1.08%), delta=+86.01 pp, z=+9.88 | Internal SVG label check (figures/ev-codons-chart.svg): 7 numerical value | `LUNAR-25.1-CLM-066-0244-1469598104000613632` |
+| `CC-066-C2` | `ev-creek` | RNA sequences of a related fungus from a creek tentatively favor arginine at AGC and do not show edi | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 4/5 (80.00%) vs 10/24 (41.66%), delta=+38.34 pp, z=+1.56 | Internal SVG bar check (figures/ev-creek-chart.svg): bar=100.00% vs text= | `LUNAR-25.1-CLM-066-0245-1469598104000647112` |
 | `CC-066-C3` | `ev-trna` | The strider fungus’s mitochondrial genome lacks the usual tRNA gene for AGU and AGC but encodes a pu | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 9.4% | `LUNAR-25.1-CLM-066-0246-1469598104000702077` |

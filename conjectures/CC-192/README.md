@@ -3,8 +3,8 @@
 - **Domain**: mobile-dna | **Campaign**: FLSHclust / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-192-527571278434515713`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-192-1469598104023778920`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-192-C1` | `ev-genomes` | Germline assemblies of *Oxytricha* and *Tetmemena* place the two halves of a reverse transcriptase g | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 130/314 (41.40%) vs 1/408 (0.24%), delta=+41.16 pp, z=+14.23 | SVG label check (figures/ev-genomes-chart.svg): 2 numerical values ma | `LUNAR-25.1-CLM-192-0662-1469598104013363727` |
-| `CC-192-C2` | `ev-dna` | Raw DNA reads from *Oxytricha* and *Tetmemena* support the split, as they almost always place elemen | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 693/702 (98.71%) vs 2847/2892 (98.44%), delta=+0.27 pp, z=+0.54 | `LUNAR-25.1-CLM-192-0663-1469598104013189084` |
-| `CC-192-C3` | `ev-rna` | RNA-seq of mating *Oxytricha* detects transcripts from both halves of the reverse transcriptase gene | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-rna-chart.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-192-0664-1469598104013752875` |
-| `CC-192-C4` | `ev-enzyme` | Protein alignments from *Oxytricha* and its relatives show that the split falls between conserved mo | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-192-0665-1469598104013758052` |
+| `CC-192-C1` | `ev-genomes` | Germline assemblies of *Oxytricha* and *Tetmemena* place the two halves of a reverse transcriptase g | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 130/314 (41.40%) vs 1/408 (0.24%), delta=+41.16 pp, z=+14.23 | Internal SVG label check (figures/ev-genomes-chart.svg): 2 numerical  | `LUNAR-25.1-CLM-192-0662-1469598104013363727` |
+| `CC-192-C2` | `ev-dna` | Raw DNA reads from *Oxytricha* and *Tetmemena* support the split, as they almost always place elemen | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 2847/2892 = 98.44% | `LUNAR-25.1-CLM-192-0663-1469598104013059863` |
+| `CC-192-C3` | `ev-rna` | RNA-seq of mating *Oxytricha* detects transcripts from both halves of the reverse transcriptase gene | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-rna-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-192-0664-1469598104013752875` |
+| `CC-192-C4` | `ev-enzyme` | Protein alignments from *Oxytricha* and its relatives show that the split falls between conserved mo | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-192-0665-1469598104013758052` |

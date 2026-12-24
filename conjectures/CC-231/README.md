@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-231-329911501859603461`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-231-1469598104114814367`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-231-C1` | `ev-genomes` | Comparisons of closely related cyanobacterial genomes show that replacements of the GUN4 3′ segment  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 8/48 (16.66%) vs 0/114 (0.00%), delta=+16.66 pp, z=+4.47 | SVG label check (figures/ev-genomes-chart.svg): 6 numerical values matche | `LUNAR-25.1-CLM-231-0767-1469598104103435532` |
-| `CC-231-C2` | `ev-molecules` | Lake metagenome reads support the association in wild *Sphaerospermopsis*, whose segments are more d | **PARTIALLY_SUPPORTED** | Kernel proportion: 3/621 = 0.48% | SVG label check (figures/ev-molecules-chart.svg): 3 numerical values matched in published SVG | Written limitations in source | `LUNAR-25.1-CLM-231-0768-1469598104103512951` |
-| `CC-231-C3` | `ev-scar` | Sequences at the edges of smaller changes within the segments show a pyrimidine bias that fits diver | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 31/32 (96.87%) vs 9/24 (37.50%), delta=+59.37 pp, z=+4.87 | SVG label check (figures/ev-scar-chart.svg): 4 numerical values matched  | `LUNAR-25.1-CLM-231-0769-1469598104103403486` |
-| `CC-231-C4` | `ev-cultures` | Reads from clonal cultures do not reveal ongoing replacement beside intact Y1, whose expression in c | **PARTIALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-231-0770-1469598104103529015` |
+| `CC-231-C1` | `ev-genomes` | Comparisons of closely related cyanobacterial genomes show that replacements of the GUN4 3′ segment  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 3/560 (0.53%) vs 0/114 (0.00%), delta=+0.53 pp, z=+0.78 | Kernel matched contrast #2: 8/48 (16.67%) vs 1/560 (0.18%), delta=+16.49 p | `LUNAR-25.1-CLM-231-0767-1469598104103526346` |
+| `CC-231-C2` | `ev-molecules` | Lake metagenome reads support the association in wild *Sphaerospermopsis*, whose segments are more d | **PARTIALLY_SUPPORTED** | Kernel proportion: 3/621 = 0.48% | Internal SVG label check (figures/ev-molecules-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations  | `LUNAR-25.1-CLM-231-0768-1469598104103512951` |
+| `CC-231-C3` | `ev-scar` | Sequences at the edges of smaller changes within the segments show a pyrimidine bias that fits diver | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 28/33 (84.84%) vs 18/22 (81.81%), delta=+3.03 pp, z=+0.30 | Kernel matched contrast #2: 10/11 (90.91%) vs 9/24 (37.50%), delta=+53.4 | `LUNAR-25.1-CLM-231-0769-1469598104103343990` |
+| `CC-231-C4` | `ev-cultures` | Reads from clonal cultures do not reveal ongoing replacement beside intact Y1, whose expression in c | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-231-0770-1469598104103529015` |

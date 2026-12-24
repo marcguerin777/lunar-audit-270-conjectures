@@ -3,10 +3,10 @@
 - **Domain**: mobile-dna | **Campaign**: FLSHclust / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-313-935722081676392175`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-313-1469598103625864207`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-313-C1` | `ev-tags` | Metagenomic contigs reveal short N-terminal leaders shared by thousands of unrelated protein familie | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 21/34 (61.76%) vs 4/2291 (0.17%), delta=+61.59 pp, z=+34.57 | SVG label check (figure.svg): 2 numerical values matched in published  | `LUNAR-25.1-CLM-313-1035-1469598103616190652` |
-| `CC-313-C2` | `ev-motif` | Sequence comparisons indicate that the best-defined leaders end in the cleavage motif of T4-like cap | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 71/71 (100.00%) vs 7/81 (8.64%), delta=+91.36 pp, z=+11.24 | SVG bar geometry (figures/ev-motif-chart.svg): bar=100.00% vs text=99.6 | `LUNAR-25.1-CLM-313-1036-1469598103616225760` |
-| `CC-313-C3` | `ev-clade` | Metagenomic sequences from one gut-phage clade suggest that its leader ending may have changed toget | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 111/143 (77.62%) vs 13/141 (9.21%), delta=+68.41 pp, z=+11.62 | SVG label check (figures/ev-clade-chart.svg): 8 numerical values mat | `LUNAR-25.1-CLM-313-1037-1469598103616153129` |
+| `CC-313-C1` | `ev-tags` | Metagenomic contigs reveal short N-terminal leaders shared by thousands of unrelated protein familie | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 52/122 (42.62%) vs 5/77 (6.49%), delta=+36.13 pp, z=+5.49 | Internal SVG label check (figure.svg): 2 numerical values matched in Ant | `LUNAR-25.1-CLM-313-1035-1469598103616521526` |
+| `CC-313-C2` | `ev-motif` | Sequence comparisons indicate that the best-defined leaders end in the cleavage motif of T4-like cap | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 16/28 (57.14%) vs 7/81 (8.64%), delta=+48.50 pp, z=+5.42 | Kernel matched contrast #2: 71/71 (100.00%) vs 546/548 (99.64%), delta=+0 | `LUNAR-25.1-CLM-313-1036-1469598103616199431` |
+| `CC-313-C3` | `ev-clade` | Metagenomic sequences from one gut-phage clade suggest that its leader ending may have changed toget | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 2/5 (40.00%) vs 13/141 (9.21%), delta=+30.79 pp, z=+2.23 | Internal SVG label check (figures/ev-clade-chart.svg): 8 numerical values | `LUNAR-25.1-CLM-313-1037-1469598103616538227` |
 | `CC-313-C4` | `ev-particles` | Virion proteomes of two cultured relatives contain some leader-bearing proteins, which is at best we | **INSUFFICIENT_EVIDENCE** | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-313-1038-1469598103616384684` |

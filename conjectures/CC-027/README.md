@@ -3,10 +3,10 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-027-982478623622937120`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-027-1469598103907668787`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=11, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-027-C1` | `ev-cuts` | In wastewater sequencing libraries from three continents, the Tn5 cut pattern of one phage fits the  | **PARTIALLY_SUPPORTED** | SVG label check (figures/ev-cuts-chart.svg): 1 numerical values matched in published SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-027-0098-1469598103911057107` |
-| `CC-027-C2` | `ev-windows` | Tn5 cut sites from one New Zealand sample show both patterns along the whole genome, favoring one ph | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-027-0099-1469598103911203586` |
-| `CC-027-C3` | `ev-operon` | Genome annotation reveals a possible source of both bases: a single operon that encodes the Z synthe | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-operon-chart.svg): 3 numerical values matched in published SVG | `LUNAR-25.1-CLM-027-0100-1469598103911210778` |
-| `CC-027-C4` | `ev-census` | Database searches found gene fragments of the phage in many wastewater sequencing runs but did not f | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-027-0101-1469598103911215966` |
+| `CC-027-C1` | `ev-cuts` | In wastewater sequencing libraries from three continents, the Tn5 cut pattern of one phage fits the  | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-cuts-chart.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION | `LUNAR-25.1-CLM-027-0098-1469598103911057107` |
+| `CC-027-C2` | `ev-windows` | Tn5 cut sites from one New Zealand sample show both patterns along the whole genome, favoring one ph | **PARTIALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL | `LUNAR-25.1-CLM-027-0099-1469598103911067275` |
+| `CC-027-C3` | `ev-operon` | Genome annotation reveals a possible source of both bases: a single operon that encodes the Z synthe | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-operon-chart.svg): 3 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-027-0100-1469598103911210778` |
+| `CC-027-C4` | `ev-census` | Database searches found gene fragments of the phage in many wastewater sequencing runs but did not f | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-027-0101-1469598103911215966` |

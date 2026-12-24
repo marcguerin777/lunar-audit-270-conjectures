@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-228-477968831275394247`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-228-1469598104109585620`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-228-C1` | `ev-junction` | Genome sequences around the predicted nuclease gene show that a promoter-like half-site abuts simple | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 57/66 (86.36%) vs 0/5 (0.00%), delta=+86.36 pp, z=+4.68 | SVG label check (figures/ev-junction-chart.svg): 4 numerical values matche | `LUNAR-25.1-CLM-228-0756-1469598104102166371` |
-| `CC-228-C2` | `ev-background` | Genome comparisons show that the half-site precedes almost all AAG and AAGC repeats near the gene, b | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 177/181 (97.79%) vs 16/4529 (0.35%), delta=+97.44 pp, z=+64.84 | SVG label check (figures/ev-background-chart.svg): 3 numerical valu | `LUNAR-25.1-CLM-228-0757-1469598104102347825` |
-| `CC-228-C3` | `ev-codons` | Codon usage and noncoding repeats suggest that the half-site is a signal in the DNA and not merely a | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-codons-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-228-0758-1469598104102389735` |
-| `CC-228-C4` | `ev-length` | Sequences of near-identical loci show that the repeats often differ in length, but leave unresolved  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 57/89 (64.04%) vs 9/37 (24.32%), delta=+39.72 pp, z=+4.07 | SVG label check (figures/ev-length-chart.svg): 2 numerical values matche | `LUNAR-25.1-CLM-228-0759-1469598104102138420` |
+| `CC-228-C1` | `ev-junction` | Genome sequences around the predicted nuclease gene show that a promoter-like half-site abuts simple | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 57/66 (86.36%) vs 0/5 (0.00%), delta=+86.36 pp, z=+4.68 | Internal SVG label check (figures/ev-junction-chart.svg): 4 numerical valu | `LUNAR-25.1-CLM-228-0756-1469598104102166371` |
+| `CC-228-C2` | `ev-background` | Genome comparisons show that the half-site precedes almost all AAG and AAGC repeats near the gene, b | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 177/181 (97.79%) vs 25/138 (18.11%), delta=+79.68 pp, z=+14.63 | Internal SVG label check (figures/ev-background-chart.svg): 3 numer | `LUNAR-25.1-CLM-228-0757-1469598104102240865` |
+| `CC-228-C3` | `ev-codons` | Codon usage and noncoding repeats suggest that the half-site is a signal in the DNA and not merely a | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-codons-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-228-0758-1469598104102389735` |
+| `CC-228-C4` | `ev-length` | Sequences of near-identical loci show that the repeats often differ in length, but leave unresolved  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 80/138 (57.97%) vs 9/37 (24.32%), delta=+33.65 pp, z=+3.64 | Kernel matched contrast #2: 57/89 (64.04%) vs 5/8 (62.50%), delta=+1.54 | `LUNAR-25.1-CLM-228-0759-1469598104102118169` |

@@ -3,8 +3,8 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-250-635556546893850995`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-250-1469598104100260502`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=1; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-250-C1` | `ev-inherited` | In pooled plankton DNA, genes of radiolarians and their relatives contain premature stops where RNA  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 10792/11292 (95.57%) vs 62/1552 (3.99%), delta=+91.58 pp, z=+93.49 | SVG label check (figures/ev-inherited-chart.svg): 4 numerical v | `LUNAR-25.1-CLM-250-0819-1469598104088209682` |
-| `CC-250-C2` | `ev-shift` | In RNA-seq of one *Collozoum* sample, UGG replaces stops more often when they are shifted into frame | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 99/108 (91.66%) vs 96/25230 (0.38%), delta=+91.28 pp, z=+108.33 | SVG label check (figures/ev-shift-chart.svg): 8 numerical values m | `LUNAR-25.1-CLM-250-0820-1469598104088199186` |
-| `CC-250-C3` | `ev-frame` | In RNA-seq of three collodarians, UGG also replaces near-stop codons (one substitution from a stop)  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 3/47 (6.38%) vs 1/187 (0.53%), delta=+5.85 pp, z=+2.77 | SVG label check (figures/ev-frame-chart.svg): 4 numerical values matched in | `LUNAR-25.1-CLM-250-0821-1469598104088421558` |
-| `CC-250-C4` | `ev-relatives` | In sequence alignments, related radiolarians usually have tryptophan where collodarians have an inhe | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 293/397 (73.80%) vs 0/313 (0.00%), delta=+73.80 pp, z=+19.83 | SVG label check (figures/ev-relatives-chart.svg): 3 numerical values  | `LUNAR-25.1-CLM-250-0822-1469598104088151218` |
+| `CC-250-C1` | `ev-inherited` | In pooled plankton DNA, genes of radiolarians and their relatives contain premature stops where RNA  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 1066/4116 (25.89%) vs 62/1552 (3.99%), delta=+21.90 pp, z=+18.42 | Kernel matched contrast #2: 10792/11292 (95.57%) vs 173/460 (37.6 | `LUNAR-25.1-CLM-250-0819-1469598104088409875` |
+| `CC-250-C2` | `ev-shift` | In RNA-seq of one *Collozoum* sample, UGG replaces stops more often when they are shifted into frame | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 40/54 (74.07%) vs 3/50 (6.00%), delta=+68.07 pp, z=+7.04 | Kernel matched contrast #2: 63/460 (13.70%) vs 96/25230 (0.38%), delta=+1 | `LUNAR-25.1-CLM-250-0820-1469598104088156306` |
+| `CC-250-C3` | `ev-frame` | In RNA-seq of three collodarians, UGG also replaces near-stop codons (one substitution from a stop)  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 3/47 (6.38%) vs 2/78 (2.56%), delta=+3.82 pp, z=+1.06 | Internal SVG label check (figures/ev-frame-chart.svg): 4 numerical values ma | `LUNAR-25.1-CLM-250-0821-1469598104088424967` |
+| `CC-250-C4` | `ev-relatives` | In sequence alignments, related radiolarians usually have tryptophan where collodarians have an inhe | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 293/397 (73.80%) vs 4/270 (1.48%), delta=+72.32 pp, z=+18.45 | Internal SVG label check (figures/ev-relatives-chart.svg): 3 numerica | `LUNAR-25.1-CLM-250-0822-1469598104088153398` |

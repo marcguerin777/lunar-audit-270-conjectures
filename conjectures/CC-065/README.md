@@ -3,10 +3,10 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-065-243773084772751818`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-065-1469598103878427950`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=155, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=155, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-065-C1` | `ev-count` | Predicted *Omnitrophales* proteomes show that RSEΦR recurs far beyond chance in some large proteins, | **PARTIALLY_SUPPORTED** | Kernel proportion: 36/6458 = 0.55% | SVG label check (figures/ev-count-chart.svg): 9 numerical values matched in published SVG | Written limitations in source b | `LUNAR-25.1-CLM-065-0240-1469598104001742470` |
-| `CC-065-C2` | `ev-domains` | Homology searches of nine RSEΦR-rich proteins from one *Omnitrophales* genome show that the motif is | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 13/19 (68.42%) vs 4/5219 (0.07%), delta=+68.35 pp, z=+52.28 | SVG label check (figures/ev-domains-chart.svg): 5 numerical values mat | `LUNAR-25.1-CLM-065-0241-1469598104001482307` |
-| `CC-065-C3` | `ev-spread` | Genomes from across the phylum *Omnitrophota* show that RSEΦR-rich proteins are common in *Omnitroph | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 64/66 (96.96%) vs 1/839 (0.11%), delta=+96.85 pp, z=+29.34 | SVG label check (figures/ev-spread-chart.svg): 6 numerical values match | `LUNAR-25.1-CLM-065-0242-1469598104001592626` |
-| `CC-065-C4` | `ev-codons` | Coding sequences show that variants at the motif’s glutamate and last arginine are rare, at roughly  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 186/192 (96.87%) vs 61/113 (53.98%), delta=+42.89 pp, z=+9.22 | SVG label check (figures/ev-codons-chart.svg): 5 numerical values ma | `LUNAR-25.1-CLM-065-0243-1469598104001278280` |
+| `CC-065-C1` | `ev-count` | Predicted *Omnitrophales* proteomes show that RSEΦR recurs far beyond chance in some large proteins, | **PARTIALLY_SUPPORTED** | Kernel proportion: 36/6458 = 0.55% | Internal SVG label check (figures/ev-count-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in | `LUNAR-25.1-CLM-065-0240-1469598104001742470` |
+| `CC-065-C2` | `ev-domains` | Homology searches of nine RSEΦR-rich proteins from one *Omnitrophales* genome show that the motif is | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 13/19 (68.42%) vs 6/11 (54.54%), delta=+13.88 pp, z=+0.76 | Internal SVG label check (figures/ev-domains-chart.svg): 5 numerical val | `LUNAR-25.1-CLM-065-0241-1469598104001683928` |
+| `CC-065-C3` | `ev-spread` | Genomes from across the phylum *Omnitrophota* show that RSEΦR-rich proteins are common in *Omnitroph | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 77/95 (81.05%) vs 1/839 (0.11%), delta=+80.94 pp, z=+27.02 | Kernel matched contrast #2: 64/66 (96.97%) vs 13/29 (44.83%), delta=+52 | `LUNAR-25.1-CLM-065-0242-1469598104001592139` |
+| `CC-065-C4` | `ev-codons` | Coding sequences show that variants at the motif’s glutamate and last arginine are rare, at roughly  | **PARTIALLY_SUPPORTED** | Kernel proportion: 186/192 = 96.87% | Internal SVG label check (figures/ev-codons-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations  | `LUNAR-25.1-CLM-065-0243-1469598104001602350` |

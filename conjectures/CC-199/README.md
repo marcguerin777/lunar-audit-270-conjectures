@@ -3,10 +3,10 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-199-851638606926732282`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-199-1469598104012559927`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=75, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=75, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-199-C1` | `ev-codons` | Protein alignments show that CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and i | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 29/47 (61.70%) vs 6/284 (2.11%), delta=+59.59 pp, z=+12.31 | SVG label check (figures/ev-codons-chart.svg): 7 numerical values match | `LUNAR-25.1-CLM-199-0674-1469598104136414575` |
-| `CC-199-C2` | `ev-controls` | Alignments of control genomes argue against a bias in the method, because CAG favors glutamine in ev | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 16/16 (100.00%) vs 47/74 (63.51%), delta=+36.49 pp, z=+2.89 | SVG label check (figures/ev-controls-chart.svg): 3 numerical values ma | `LUNAR-25.1-CLM-199-0675-1469598104140318747` |
-| `CC-199-C3` | `ev-trna` | tRNA gene sequences point to a possible mechanism, because the CAG-reading tRNA of *Sukunaarchaeum*  | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 5970/6040 (98.84%) vs 15/64 (23.43%), delta=+75.41 pp, z=+43.40 | SVG label check (figure.svg): 3 numerical values matched in publis | `LUNAR-25.1-CLM-199-0676-1469598104140135497` |
-| `CC-199-C4` | `ev-amidotransferase` | Homology searches find candidate genes for GatDE, the amidotransferase that would keep CAA a glutami | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-199-0677-1469598104136603746` |
+| `CC-199-C1` | `ev-codons` | Protein alignments show that CAG mainly occupies conserved glutamate sites in *Sukunaarchaeum* and i | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 29/47 (61.70%) vs 6/284 (2.11%), delta=+59.59 pp, z=+12.31 | Internal SVG label check (figures/ev-codons-chart.svg): 7 numerical val | `LUNAR-25.1-CLM-199-0674-1469598104136414575` |
+| `CC-199-C2` | `ev-controls` | Alignments of control genomes argue against a bias in the method, because CAG favors glutamine in ev | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 16/16 (100.00%) vs 40/40 (100.00%), delta=+0.00 pp, z=+0.00 | Internal SVG label check (figures/ev-controls-chart.svg): 3 numerical  | `LUNAR-25.1-CLM-199-0675-1469598104140367718` |
+| `CC-199-C3` | `ev-trna` | tRNA gene sequences point to a possible mechanism, because the CAG-reading tRNA of *Sukunaarchaeum*  | **PARTIALLY_SUPPORTED** | Kernel proportion: 5970/6040 = 98.84% | Internal SVG label check (figure.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block | `LUNAR-25.1-CLM-199-0676-1469598104140237644` |
+| `CC-199-C4` | `ev-amidotransferase` | Homology searches find candidate genes for GatDE, the amidotransferase that would keep CAA a glutami | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-199-0677-1469598104136603746` |

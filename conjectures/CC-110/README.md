@@ -3,10 +3,10 @@
 - **Domain**: mobile-dna | **Campaign**: FLSHclust / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-110-378308997104566372`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-110-1469598103959213020`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=7, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=7, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-110-C1` | `ev-genomes` | Genome assemblies show that some Clostridia encode an RT without a nearby *cas1* and that, in severa | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-110-0394-1469598103963746785` |
-| `CC-110-C2` | `ev-ends` | Gut metagenome assemblies show that sequences joined to this ncRNA often end in a transcription term | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 265/457 (57.98%) vs 9/50 (18.00%), delta=+39.98 pp, z=+5.39 | SVG label check (figures/ev-ends-chart.svg): 7 numerical values matche | `LUNAR-25.1-CLM-110-0395-1469598103963468835` |
-| `CC-110-C3` | `ev-copies` | Ruminant gut metagenomes nevertheless show that three of ten copies traced at both ends span the who | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 3/10 = 30.00% | SVG label check (figures/ev-copies-chart.svg): 4 numerical values matched in published SVG | `LUNAR-25.1-CLM-110-0396-1469598103963875369` |
-| `CC-110-C4` | `ev-trna` | Metagenome DNA reads also hint at an RNA template: three tRNA copies upstream of the ncRNA have a 3′ | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-110-0397-1469598103963905641` |
+| `CC-110-C1` | `ev-genomes` | Genome assemblies show that some Clostridia encode an RT without a nearby *cas1* and that, in severa | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-110-0394-1469598103963746785` |
+| `CC-110-C2` | `ev-ends` | Gut metagenome assemblies show that sequences joined to this ncRNA often end in a transcription term | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 265/457 (57.98%) vs 181/344 (52.61%), delta=+5.37 pp, z=+1.51 | Internal SVG label check (figures/ev-ends-chart.svg): 7 numerical va | `LUNAR-25.1-CLM-110-0395-1469598103963645154` |
+| `CC-110-C3` | `ev-copies` | Ruminant gut metagenomes nevertheless show that three of ten copies traced at both ends span the who | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-copies-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-110-0396-1469598103963896209` |
+| `CC-110-C4` | `ev-trna` | Metagenome DNA reads also hint at an RNA template: three tRNA copies upstream of the ncRNA have a 3′ | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-110-0397-1469598103963905641` |

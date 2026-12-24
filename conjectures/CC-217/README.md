@@ -3,8 +3,8 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-217-792380346131600635`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-217-1469598104133189092`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-217-C1` | `ev-kinship` | Profile searches detect weak sequence similarity between microbial SLATT proteins and the land-plant | **PARTIALLY_SUPPORTED** | Kernel proportion contrast: 394/441 (89.34%) vs 14/14287 (0.09%), delta=+89.25 pp, z=+112.47 | SVG label check (figures/ev-kinship-chart.svg): 4 numerical value | `LUNAR-25.1-CLM-217-0718-1469598104121888350` |
-| `CC-217-C2` | `ev-induction` | Public transcriptomes connect PF14476 to immune responses, showing that microbes induce half of its  | **PARTIALLY_SUPPORTED** | Kernel proportion: 5/10 = 50.00% | SVG label check (figures/ev-induction-chart.svg): 6 numerical values matched in published SVG | Written limitations in source | `LUNAR-25.1-CLM-217-0719-1469598104122276649` |
+| `CC-217-C1` | `ev-kinship` | Profile searches detect weak sequence similarity between microbial SLATT proteins and the land-plant | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 394/441 (89.34%) vs 23/441 (5.21%), delta=+84.13 pp, z=+25.02 | Internal SVG label check (figures/ev-kinship-chart.svg): 4 numerical | `LUNAR-25.1-CLM-217-0718-1469598104121893982` |
+| `CC-217-C2` | `ev-induction` | Public transcriptomes connect PF14476 to immune responses, showing that microbes induce half of its  | **PARTIALLY_SUPPORTED** | Kernel proportion: 5/10 = 50.00% | Internal SVG label check (figures/ev-induction-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations  | `LUNAR-25.1-CLM-217-0719-1469598104122276649` |
 | `CC-217-C3` | `ev-location` | Proteomic data from *Marchantia* show the product of one microbe-induced PF14476 gene at low abundan | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 49%, 17%, 5% | `LUNAR-25.1-CLM-217-0720-1469598104122104560` |

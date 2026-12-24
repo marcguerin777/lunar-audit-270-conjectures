@@ -3,10 +3,10 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-048-924577333808545440`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-048-1469598103895115686`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=970, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=970, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-048-C1` | `ev-code` | Protein alignments reveal over 100 SR1 gene families that avoid UGA and often place CGA and CGG at a | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 126/212 = 59.43% | SVG label check (figures/ev-code-chart.svg): 7 numerical values matched in published SVG | `LUNAR-25.1-CLM-048-0182-1469598103897399736` |
-| `CC-048-C2` | `ev-junctions` | Genome assemblies show that most UGA-free genes lie among UGA-using SR1 genes rather than on separat | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 23/24 (95.83%) vs 567/848 (66.86%), delta=+28.97 pp, z=+2.99 | `LUNAR-25.1-CLM-048-0183-1469598103897236530` |
+| `CC-048-C1` | `ev-code` | Protein alignments reveal over 100 SR1 gene families that avoid UGA and often place CGA and CGG at a | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 126/212 = 59.43% | Internal SVG label check (figures/ev-code-chart.svg): 7 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-048-0182-1469598103897399736` |
+| `CC-048-C2` | `ev-junctions` | Genome assemblies show that most UGA-free genes lie among UGA-using SR1 genes rather than on separat | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 567/848 = 66.86% | `LUNAR-25.1-CLM-048-0183-1469598103897436917` |
 | `CC-048-C3` | `ev-chromosomes` | Single-contig genome assemblies show that three of six SR1 chromosomes also carry UGA-free families  | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 59% | `LUNAR-25.1-CLM-048-0184-1469598103897853307` |
-| `CC-048-C4` | `ev-transcripts` | Metatranscriptomes contain sequences from several UGA-free families, and some UGA-free genes have up | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 140/150 (93.33%) vs 9/14 (64.28%), delta=+29.05 pp, z=+3.61 | SVG label check (figures/ev-transcripts-chart.svg): 7 numerical values | `LUNAR-25.1-CLM-048-0185-1469598103897243046` |
+| `CC-048-C4` | `ev-transcripts` | Metatranscriptomes contain sequences from several UGA-free families, and some UGA-free genes have up | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 9/14 = 64.28% | Internal SVG label check (figures/ev-transcripts-chart.svg): 7 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-048-0185-1469598103897575519` |

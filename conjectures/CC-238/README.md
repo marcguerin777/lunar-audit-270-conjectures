@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-238-250946945067051790`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-238-1469598104103858783`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-238-C1` | `ev-recurrence` | DNA sequences show that six spacers recur nearly unchanged in otherwise diverged loci of one Cas13a  | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figures/ev-recurrence-chart.svg): 8 numerical values matched in published SVG | `LUNAR-25.1-CLM-238-0791-1469598104092375641` |
-| `CC-238-C2` | `ev-order` | Genome searches show that the six recurring spacers are antisense to Phycocordibacterales rRNA, each | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 15/2065 = 0.72% | SVG label check (figures/ev-order-chart.svg): 7 numerical values matched in published SVG | `LUNAR-25.1-CLM-238-0792-1469598104092388249` |
-| `CC-238-C3` | `ev-host` | Sequence alignments show that the recurring spacers pair only partly with the rRNA of their hosts, t | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 2/9088 = 0.02% | SVG label check (figures/ev-host-chart.svg): 2 numerical values matched in published SVG | `LUNAR-25.1-CLM-238-0793-1469598104092394071` |
-| `CC-238-C4` | `ev-samples` | Metagenomes that contain the recurring spacers do not show a clear excess of Phycocordibacterales or | **COMPUTATIONALLY_SUPPORTED** | SVG label check (figure.svg): 1 numerical values matched in published SVG | `LUNAR-25.1-CLM-238-0794-1469598104092403425` |
+| `CC-238-C1` | `ev-recurrence` | DNA sequences show that six spacers recur nearly unchanged in otherwise diverged loci of one Cas13a  | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-recurrence-chart.svg): 8 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-238-0791-1469598104092375641` |
+| `CC-238-C2` | `ev-order` | Genome searches show that the six recurring spacers are antisense to Phycocordibacterales rRNA, each | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-order-chart.svg): 7 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-238-0792-1469598104092384817` |
+| `CC-238-C3` | `ev-host` | Sequence alignments show that the recurring spacers pair only partly with the rRNA of their hosts, t | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 2/9088 = 0.02% | Internal SVG label check (figures/ev-host-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-238-0793-1469598104092394071` |
+| `CC-238-C4` | `ev-samples` | Metagenomes that contain the recurring spacers do not show a clear excess of Phycocordibacterales or | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-238-0794-1469598104092403425` |

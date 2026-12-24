@@ -3,10 +3,10 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,168,776 bytes, SHA-256 `f2c96dd76c50464a4bd64a73a4c882795d06ecb6daa46c8d3f72b2e171c89ea9`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270-078-74994162628521873`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,324,824 bytes, SHA-256 `589b73e97b184fe0dd2a2f6efe675af989c09c7259488da6cfca820d359c461a`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V4-078-1469598103995369352`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
-- **Prior Art Check**: PARTIALLY_DESCRIBED (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
+- **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
 
 ## Three-Object Separation
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-078-C1` | `ev-arrays` | Five complete genomes from one clade of giant phages each store about 110–130 cassettes, nearly all  | **PARTIALLY_SUPPORTED** | Kernel proportion: 96/102 = 94.11% | SVG label check (figure.svg): 4 numerical values matched in published SVG | Written limitations in source block: ALTERNATIV | `LUNAR-25.1-CLM-078-0287-1469598103996644563` |
-| `CC-078-C2` | `ev-matches` | Short-read assemblies show that the variable region of one large gene usually matches a stored casse | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 7/8 (87.50%) vs 7/231112 (0.00%), delta=+87.50 pp, z=+317.98 | SVG label check (figures/ev-matches-chart.svg): 8 numerical values ma | `LUNAR-25.1-CLM-078-0288-1469598103996633275` |
-| `CC-078-C3` | `ev-reads` | Raw metagenomic short reads show that cassettes found in variable regions are mostly stored in the s | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion contrast: 17/17 (100.00%) vs 69/1153 (5.98%), delta=+94.02 pp, z=+14.75 | SVG bar geometry (figure.svg): bar=100.00% vs text=100.00% (delta=0. | `LUNAR-25.1-CLM-078-0289-1469598103996303771` |
-| `CC-078-C4` | `ev-longreads` | Nanopore reads from cattle place cassette arrays within phage DNA and beside a second variable regio | **INSUFFICIENT_EVIDENCE** | No extractable fraction, contrast, mass, score, PDB coordinate, or SVG numeric match available in published block. | `LUNAR-25.1-CLM-078-0290-1469598103996979501` |
+| `CC-078-C1` | `ev-arrays` | Five complete genomes from one clade of giant phages each store about 110–130 cassettes, nearly all  | **PARTIALLY_SUPPORTED** | Kernel proportion: 96/102 = 94.11% | Internal SVG label check (figure.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: A | `LUNAR-25.1-CLM-078-0287-1469598103996644563` |
+| `CC-078-C2` | `ev-matches` | Short-read assemblies show that the variable region of one large gene usually matches a stored casse | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 7/8 (87.50%) vs 6/32 (18.75%), delta=+68.75 pp, z=+3.71 | Kernel matched contrast #2: 31/57 (54.39%) vs 6/64 (9.38%), delta=+45.01 p | `LUNAR-25.1-CLM-078-0288-1469598103996313685` |
+| `CC-078-C3` | `ev-reads` | Raw metagenomic short reads show that cassettes found in variable regions are mostly stored in the s | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 17/17 (100.00%) vs 59/60 (98.33%), delta=+1.67 pp, z=+0.54 | Kernel matched contrast #2: 28/149 (18.79%) vs 69/1153 (5.98%), delta=+ | `LUNAR-25.1-CLM-078-0289-1469598103996437913` |
+| `CC-078-C4` | `ev-longreads` | Nanopore reads from cattle place cassette arrays within phage DNA and beside a second variable regio | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-078-0290-1469598103996979501` |
