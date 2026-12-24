@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9521092,
-    "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
+    "kernel_bytes": 9523978,
+    "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -1885,8 +1885,8 @@
       "title": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -1894,7 +1894,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-126-1469598103943230290"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-126-1469598103943231244"
     },
     {
       "cc_id": "CC-127",
@@ -2582,8 +2582,8 @@
       "title": "Some archaeal Fic proteins may bind their own promoters through a small \u03b2-sheet domain",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -2591,7 +2591,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-176-1469598104039760484"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-176-1469598104039761446"
     },
     {
       "cc_id": "CC-177",
@@ -2625,7 +2625,7 @@
       "n_svgs": 6,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-178-1469598104025114090"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-178-1469598104025114051"
     },
     {
       "cc_id": "CC-180",
@@ -3466,8 +3466,8 @@
       "title": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3475,7 +3475,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-247-1469598104094507514"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-247-1469598104094508468"
     },
     {
       "cc_id": "CC-250",
@@ -3747,7 +3747,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-271-1469598103668144961"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-271-1469598103668144922"
     },
     {
       "cc_id": "CC-272",
@@ -3883,7 +3883,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891035"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659890994"
     },
     {
       "cc_id": "CC-280",
@@ -3891,7 +3891,7 @@
       "title": "Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3900,7 +3900,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "MIMAG high contamination (>10%): GCF_027925445.1 (11.71%); MIMAG high contamination (>10%): GCF_036621415.1 (12.39%); MIMAG high contamination (>10%): GCF_947241125.1 (10.55%)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-280-1469598103658925761"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-280-1469598103658925943"
     },
     {
       "cc_id": "CC-281",
@@ -3951,7 +3951,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-283-1469598103660351584"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-283-1469598103660351551"
     },
     {
       "cc_id": "CC-284",
@@ -4070,7 +4070,7 @@
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097449"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097410"
     },
     {
       "cc_id": "CC-292",
@@ -4469,8 +4469,8 @@
       "title": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -4478,7 +4478,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259021"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259983"
     },
     {
       "cc_id": "CC-318",
@@ -4512,7 +4512,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-319-1469598103616005841"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-319-1469598103616005800"
     },
     {
       "cc_id": "CC-320",

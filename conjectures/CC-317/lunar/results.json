@@ -3,15 +3,14 @@
   "cid": 317,
   "title": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9521092,
-  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
+  "kernel_bytes": 9523978,
+  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259021",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259983",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED"
   ],
-  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -110,13 +109,13 @@
       "cc_id": "CC-317",
       "block_id": "ev-folds",
       "claim_text": "Structure predictions bring these conserved HET residues together in an arrangement that resembles the active site of the TIR enzyme SARM1.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
       "public_data_sources": "RCSB_PDB_3D:7NAK",
       "data_used": "RCSB_PDB_3D:7NAK [source: conj_317.json#ev-folds + figure.svg sha256:51ee40bcb5de]",
-      "calculated_value": "Verified part: Independent RCSB PDB 3D coordinate check of 7NAK (SARM1 TIR) confirms reference catalytic residue Glu642 (Ca=1120, clashes<2.0 A=0). Unverified part: full 6-residue active-site superposition of the predicted Psychromarinibacter halotolerans HET structure onto 7NAK was not independently recomputed -> PARTIALLY_SUPPORTED",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "calculated_value": "Removed from independent recalculation (v8): checking Glu642 inside reference SARM1 PDB 7NAK alone does not superpose the predicted Psychromarinibacter halotolerans HET structure onto 7NAK.",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -130,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted active site alone does not show that bacterial HET cleaves NAD+. Structure predictions showed no docking of HET with Thoeris proteins from the same locus (0 of 33 pairs), although this test was weak.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620661160"
+      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620664556"
     }
   ]
 }

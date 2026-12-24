@@ -3,15 +3,14 @@
   "cid": 126,
   "title": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9521092,
-  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
+  "kernel_bytes": 9523978,
+  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-126-1469598103943230290",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-126-1469598103943231244",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED"
   ],
-  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -110,13 +109,13 @@
       "cc_id": "CC-126",
       "block_id": "ev-fold",
       "claim_text": "Structural models suggest that the phage radical SAM enzymes have a B12-binding pocket.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
       "public_data_sources": "RCSB_PDB:7KDY,9CCB",
       "data_used": "RCSB_PDB:7KDY,9CCB [source: conj_126.json#ev-fold + figure.svg sha256:7ef8c5966924]",
-      "calculated_value": "Kernel matched contrast #1: 38/38 (100.00%) vs 4/4 (100.00%), delta=+0.00 pp, z=+0.00 | Independent PDB 3D & numbering check (7KDY TokK): stated B12-binding pocket & Ser61/Gly88/Glu111 with TokK counterparts; recalculated 7KDY ligands include B12/SF4/5AD (cofactor verified), auth_seq_id 61=ASP, 88=VAL, 111=PHE (not a contradiction: Ser61/Gly88/Glu111 are phage enzyme numbering); caveat: phage ESMFold2 models are not deposited in public DB -> PARTIALLY_SUPPORTED | Internal SVG bar check (figure.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 2 bars)",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "calculated_value": "Kernel matched contrast #1: 38/38 (100.00%) vs 4/4 (100.00%), delta=+0.00 pp, z=+0.00 | Removed from independent recalculation (v8): checking reference PDBs 7KDY/9CCB alone does not test the ESMFold2 phage radical SAM B12-binding pocket models. | Internal SVG bar check (figure.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 2 bars)",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 38,
       "n1": 38,
       "kernel_p1_bp": 10000,
@@ -130,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "B12 binding has not been measured, and the model still docked B12 when two site residues were replaced, so docking shows only an open pocket of the right shape. The model did not place DNA with confidence.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946465147"
+      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946709497"
     }
   ]
 }

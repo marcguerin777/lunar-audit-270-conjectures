@@ -3,8 +3,8 @@
   "cid": 99,
   "title": "Nascent proteins of some dinoflagellates may influence which guanines are modified in their own mRNAs",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9521092,
-  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
+  "kernel_bytes": 9523978,
+  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-099-1469598103982813200",
   "statuses": [
