@@ -3,10 +3,10 @@
   "cid": 302,
   "title": "The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-302-1469598103632688357",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-302-1469598103632688318",
   "statuses": [
     "PARTIALLY_SUPPORTED",
     "PRIOR_ART_FOUND"
@@ -27,9 +27,9 @@
       "block_id": "ev-ends",
       "claim_text": "Alignments with homologous proteins place UUA at gene ends in one *Polyangiaceae* clade and, less consistently, in several groups of actinomycetes.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_020849655.1,GCA_025057345.1,GCA_025453595.1; PriorArt_Repo_Tables:genome-research/tta-myxobacteria/data/genomes.tsv,orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_020849655.1,GCA_025057345.1,GCA_025453595.1; PriorArt_Repo_Tables:genome-research/tta-myxobacteria/data/genomes.tsv,orphan-codon-screen/data/genus_sample.tsv [source: conj_302.json#ev-ends + figures/ev-ends-chart.svg sha256:fe744262a704]",
-      "calculated_value": "Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_020849655.1(CDS=5669,tRNA=39,GC=73.21%,GAA=3721,GAG=107889,TTA=127,stops={'TAA': 89, 'TAG': 818, 'TGA': 4474, 'TTA': 1}); GCA_025057345.1(CDS=4590,tRNA=47,GC=61.96%,GAA=28185,GAG=71200,TTA=267,stops={'TAA': 660, 'TAG': 482, 'TGA': 2848, 'TTA': 0}) | Independent prior_art/repos table recomputation: genome-research/tta-myxobacteria/data/genomes.tsv(1 matched genomes); orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_020849655.1(comp=96.9%,contam=4.2%,GC=73.2%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 7/7 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=3.33% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv",
+      "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv [source: conj_302.json#ev-ends + figures/ev-ends-chart.svg sha256:fe744262a704]",
+      "calculated_value": "Independent public-table recomputation (reports-tta-stop-codon/results/stop_codon_use.tsv & clade_check.tsv): stated=UUA serves as stop codon at gene ends in Polyangiaceae clade; recalculated=22,412/243,984 (9.19%) genes terminate at TTA/UUA under table 23 across 36 genomes, and 8/20 clade genomes gain CheckM2 completeness under table 23 (up to +13.64 pp, specificity up to +13.13 pp) | Kernel recalculated public-table proportion=9.18% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Apparent gene ends could reflect readthrough or ribosome rescue rather than termination. UUA marked gene ends less consistently (as low as 48%) in two of five clade genera, although each was represented by one low-quality genome.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623890727"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623500384"
     },
     {
       "claim_id": "CC-302-C2",
@@ -54,11 +54,11 @@
       "cc_id": "CC-302",
       "block_id": "ev-tmrna",
       "claim_text": "tmRNA sequences also place UUA at the end of every tag identified in the *Polyangiaceae* clade but of none in its relatives.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_302.json#ev-tmrna + figures/ev-tmrna-chart.svg sha256:b082c5dea90a]",
-      "calculated_value": "Kernel proportion: 15/18 = 83.33% | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_964396175.1(comp=93.3%,contam=0.8%,GC=71.3%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Internal SVG bar check (figures/ev-tmrna-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv)",
+      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv) [source: conj_302.json#ev-tmrna + figures/ev-tmrna-chart.svg sha256:b082c5dea90a]",
+      "calculated_value": "Kernel proportion: 15/18 = 83.33% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG bar check (figures/ev-tmrna-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 15,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "The tags are not independent observations because they most likely reflect one inherited change. Stop-recognition motif changes [8] in release factor 2, an untested candidate for reading UUA [5], do not always coincide with UUA gene ends.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0997-1469598103623280145"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0997-1469598103623272593"
     },
     {
       "claim_id": "CC-302-C3",
@@ -83,9 +83,9 @@
       "block_id": "ev-trna",
       "claim_text": "Searches of the *Polyangiaceae* clade\u2019s genomes did not detect the tRNA that reads UUA as leucine, although most relatives retain it.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_020849655.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_020849655.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_302.json#ev-trna + figure.svg sha256:6c8e51d8f277]",
-      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_020849655.1(CDS=5669,tRNA=39,GC=73.21%,GAA=3721,GAG=107889,TTA=127,stops={'TAA': 89, 'TAG': 818, 'TGA': 4474, 'TTA': 1}) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_020849655.1(comp=96.9%,contam=4.2%,GC=73.2%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=3.33% | Written limitations in source block: MISSING_CONTROL",
+      "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv",
+      "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv [source: conj_302.json#ev-trna + figure.svg sha256:6c8e51d8f277]",
+      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Independent public-table recomputation (reports-tta-stop-codon/results/clade_check.tsv & leu_taa.tsv): stated=Polyangiaceae clade lacks tRNA-Leu(UAA) while outgroups retain it (370/394 = 93.91%); recalculated=8/8 (100.00%) table-23-gaining clade genomes have Leu_TAA=0, and 233/253 (92.09%) surveyed genomes retain Leu_TAA>=1 (delta=-1.82 pp vs 93.91%, concordant) | Kernel recalculated public-table proportion=92.09% | Written limitations in source block: MISSING_CONTROL",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "The tRNA gene could lie in missing sequence or have been overlooked by the searches. Two actinomycete genera without detectable tRNA-Leu(UAA) still have UUAs inside conserved genes, so UUA could be translated anyway.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623208665"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623008509"
     },
     {
       "claim_id": "CC-302-C4",
@@ -114,7 +114,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_302.json#ev-sites + figures/ev-sites-chart.svg sha256:88dc1e72be63]",
       "calculated_value": "Kernel matched contrast #1: 94/95 (98.94%) vs 25/27 (92.59%), delta=+6.35 pp, z=+1.88 | Internal SVG label check (figures/ev-sites-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 94,

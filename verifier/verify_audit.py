@@ -2,8 +2,8 @@
 import argparse, collections, csv, hashlib, json, math, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXPECTED_BIN_SHA = "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d"
-EXPECTED_BIN_BYTES = 9482062
+EXPECTED_BIN_SHA = "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4"
+EXPECTED_BIN_BYTES = 9521092
 
 ALLOWED = {
     "CONFIRMED_BY_PUBLIC_DATA", "CONTRADICTED_BY_PUBLIC_DATA", "PARTIALLY_SUPPORTED",
@@ -82,7 +82,7 @@ def main():
     assert "659/681" in by_id["CC-004-C4"]["calculated_value"] and "219/1417" in by_id["CC-004-C4"]["calculated_value"]
     assert "PDB" not in by_id["CC-076-C1"]["calculated_value"], "CC-076-C1 covariation must NOT be judged by a PDB clash"
     assert by_id["CC-031-C4"]["verdict"] == "EXPERIMENTALLY_CONFIRMED"
-    assert by_id["CC-304-C3"]["verdict"] == "DATA_ERROR" and "GCF_964237555.1" in by_id["CC-304-C3"]["calculated_value"]
+    assert by_id["CC-304-C3"]["verdict"] != "DATA_ERROR" and "GCF_964237555.1" in by_id["CC-304-C3"]["calculated_value"] and "GCF_051225735.1" in by_id["CC-304-C3"]["calculated_value"]
 
     # 6) Audit parity + binary metadata
     au_j = json.load(open(os.path.join(ROOT, "aggregate_results/audit_270_conjectures.json"), encoding="utf-8"))

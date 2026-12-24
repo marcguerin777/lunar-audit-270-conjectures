@@ -3,10 +3,10 @@
   "cid": 183,
   "title": "CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-183-1469598104032735622",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-183-1469598104032735753",
   "statuses": [
     "PARTIALLY_SUPPORTED"
   ],
@@ -25,11 +25,11 @@
       "cc_id": "CC-183",
       "block_id": "ev-azospirillum",
       "claim_text": "Genome assemblies of *Azospirillum* show a type I-C CAST in place of phage genes, usually with both ends beside partial matches to its guides.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_024707145.1; NCBI_Assembly_MIMAG_Flagged",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_024707145.1; NCBI_Assembly_MIMAG_Flagged [source: conj_183.json#ev-azospirillum + figures/ev-azospirillum-chart.svg sha256:c03709e69bcb]",
-      "calculated_value": "Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_024707145.1(CDS=5191,tRNA=53,GC=67.87%,GAA=28198,GAG=53863,TTA=644,stops={'TAA': 825, 'TAG': 962, 'TGA': 2937, 'TTA': 8}) | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 11/11 found, HQ=0, FLAGGED=10 (GCA_052747915.1(contam=8.7%), GCA_054048425.1(contam=11.8%), GCA_054065635.1(contam=12.0%), GCA_054504525.1(contam=10.4%), GCF_004923315.1(contam=7.2%)) | Kernel NCBI genome GAA/(GAA+GAG) ratio=34.36% | Internal SVG label check (figures/ev-azospirillum-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_024707145.1; NCBI_Assembly_MIMAG_Flagged)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_024707145.1; NCBI_Assembly_MIMAG_Flagged) [source: conj_183.json#ev-azospirillum + figures/ev-azospirillum-chart.svg sha256:c03709e69bcb]",
+      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-azospirillum-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -45,7 +45,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Recombination between two insertions [1] could mimic one element copying itself to a second target. Guide positioning is uncertain because only five assemblies adequately match both targets, and ends lie upstream, unlike a type I-F CAST\u2019s [1].",
-      "kernel_trace_id": "LUNAR-25.1-CLM-183-0634-1469598104022919899"
+      "kernel_trace_id": "LUNAR-25.1-CLM-183-0634-1469598104022692327"
     },
     {
       "claim_id": "CC-183-C2",
@@ -57,7 +57,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_183.json#ev-symbionts + figures/ev-symbionts-chart.svg sha256:ad9c024cfe00]",
       "calculated_value": "Kernel matched contrast #1: 34/35 (97.14%) vs 20/22 (90.90%), delta=+6.24 pp, z=+1.03 | Kernel matched contrast #2: 19/36 (52.78%) vs 13/27 (48.15%), delta=+4.63 pp, z=+0.36 | Internal SVG label check (figures/ev-symbionts-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 34,
@@ -81,11 +81,11 @@
       "cc_id": "CC-183",
       "block_id": "ev-scytonema",
       "claim_text": "A cyanobacterial genome and a metagenome add two type V-K CASTs in place of a DNA-modification locus, each with both ends beside targets of its guides.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCF_000153325.1; NCBI_Assembly_MIMAG_Flagged",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCF_000153325.1; NCBI_Assembly_MIMAG_Flagged [source: conj_183.json#ev-scytonema + figures/ev-scytonema-chart.svg sha256:0c9b42a224f3]",
-      "calculated_value": "Kernel matched contrast #1: 25/28 (89.28%) vs 26/30 (86.66%), delta=+2.62 pp, z=+0.31 | Kernel matched contrast #2: 8/52 (15.38%) vs 14/165 (8.48%), delta=+6.90 pp, z=+1.44 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000153325.1(CDS=4380,tRNA=142,GC=40.83%,GAA=56909,GAG=23737,TTA=56087,stops={'TAA': 3153, 'TAG': 583, 'TGA': 508, 'TTA': 9}) | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 6/6 found, HQ=4, FLAGGED=1 (GCF_034438355.1(contam=8.1%)) | Kernel NCBI genome GAA/(GAA+GAG) ratio=70.56% | Internal SVG label check (figures/ev-scytonema-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_000153325.1; NCBI_Assembly_MIMAG_Flagged)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_000153325.1; NCBI_Assembly_MIMAG_Flagged) [source: conj_183.json#ev-scytonema + figures/ev-scytonema-chart.svg sha256:0c9b42a224f3]",
+      "calculated_value": "Kernel matched contrast #1: 25/28 (89.28%) vs 26/30 (86.66%), delta=+2.62 pp, z=+0.31 | Kernel matched contrast #2: 8/52 (15.38%) vs 14/165 (8.48%), delta=+6.90 pp, z=+1.44 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-scytonema-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 25,
@@ -101,7 +101,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "SMALL_SAMPLE",
       "limitations_excerpt": "The locus could have been lost through unguided deletion after one guided insertion, or through recombination between two insertions. A genome survey found guides for both ends in only one of eight candidate type V-K replacements.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-183-0636-1469598104022292463"
+      "kernel_trace_id": "LUNAR-25.1-CLM-183-0636-1469598104022244287"
     },
     {
       "claim_id": "CC-183-C4",
@@ -109,11 +109,11 @@
       "cc_id": "CC-183",
       "block_id": "ev-ecoli",
       "claim_text": "Long reads of edited *recA*+ *Escherichia coli* show that a TnsA-lacking CAST with off-target activity can join distant sites, as one proposed route to replacement requires.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCF_000750555",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCF_000750555 [source: conj_183.json#ev-ecoli + figure.svg sha256:5daa59f90755]",
-      "calculated_value": "Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_000750555(CDS=4398,tRNA=85,GC=51.8%,GAA=53855,GAG=24197,TTA=18967,stops={'TAA': 2753, 'TAG': 302, 'TGA': 1243, 'TTA': 4}) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=1, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=68.99% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_000750555)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_000750555) [source: conj_183.json#ev-ecoli + figure.svg sha256:5daa59f90755]",
+      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -129,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "Joining distant sites does not establish guide-directed replacement, because most joins reflected inversions. The second sites examined did not match guides, and the transposon never received two guides together, so guide positioning of the second end remains untested.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-183-0637-1469598104022489442"
+      "kernel_trace_id": "LUNAR-25.1-CLM-183-0637-1469598104022721103"
     }
   ]
 }

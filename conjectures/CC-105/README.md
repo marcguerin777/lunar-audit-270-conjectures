@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-105-1469598103972561613`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-105-1469598103972561574`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=14, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-105-C1` | `ev-mark` | Sequence matches to foreign genes show that spacers of one *Microcystis* RT-Cas1 array preferentiall | **PARTIALLY_SUPPORTED** | Kernel proportion: 39/9783 = 0.39% | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figure | `LUNAR-25.1-CLM-105-0382-1469598103973313918` |
+| `CC-105-C1` | `ev-mark` | Sequence matches to foreign genes show that spacers of one *Microcystis* RT-Cas1 array preferentiall | **PARTIALLY_SUPPORTED** | Kernel proportion: 39/9783 = 0.39% | Internal SVG label check (figures/ev-mark-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in  | `LUNAR-25.1-CLM-105-0382-1469598103973313918` |
 | `CC-105-C2` | `ev-control` | Reanalyzed laboratory data show that two other RT-Cas1 enzymes, one in *Marinomonas* and one express | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-control-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANAT | `LUNAR-25.1-CLM-105-0383-1469598103973322417` |
 | `CC-105-C3` | `ev-stops` | Stop codon counts in the spacers themselves reveal a preferred reading frame in the *Microcystis* ar | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-stops-chart.svg): 10 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-105-0384-1469598103972942624` |
-| `CC-105-C4` | `ev-folds` | Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 179/351 (50.99%) vs 5/463 (1.07%), delta=+49.92 pp, z=+16.86 | Independent RCSB PDB 3D geometry: 2A6R(ch=6,L1=84,clashes=0,lig=MG) | | `LUNAR-25.1-CLM-105-0385-1469598103973014015` |
+| `CC-105-C4` | `ev-folds` | Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 179/351 (50.99%) vs 5/463 (1.07%), delta=+49.92 pp, z=+16.86 | Data-existence / metadata check only (record exists, sequence length, | `LUNAR-25.1-CLM-105-0385-1469598103973006507` |

@@ -1,10 +1,10 @@
 # CC-018 — A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, DATA_ERROR, INSUFFICIENT_EVIDENCE
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-018-1469598103917015919`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-018-1469598103917020093`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=2, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-018-C1` | `ev-junctions` | Short reads from sesame genomes show that an L1 targets a single 18S site, which also contains splic | **DATA_ERROR** | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 1/1 found, HQ=0, FLAGGED=1 (GCF_000512975.1(suppressed)) | Internal SVG label check (figures/ev-junc | `LUNAR-25.1-CLM-018-0060-1469598103916402743` |
-| `CC-018-C2` | `ev-assemblies` | Genome assemblies show that the sesame L1 retains intact reading frames and that its 18S target sequ | **DATA_ERROR** | Kernel matched contrast #1: 696/700 (99.42%) vs 147/153 (96.07%), delta=+3.35 pp, z=+3.49 | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 7/7 foun | `LUNAR-25.1-CLM-018-0061-1469598103920052182` |
+| `CC-018-C1` | `ev-junctions` | Short reads from sesame genomes show that an L1 targets a single 18S site, which also contains splic | **COMPUTATIONALLY_SUPPORTED** | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_000512975.1 (paired=GCA_000512975.1, current_RefSeq=GCF_0 | `LUNAR-25.1-CLM-018-0060-1469598103916391933` |
+| `CC-018-C2` | `ev-assemblies` | Genome assemblies show that the sesame L1 retains intact reading frames and that its 18S target sequ | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 696/700 (99.42%) vs 147/153 (96.07%), delta=+3.35 pp, z=+3.49 | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies)  | `LUNAR-25.1-CLM-018-0061-1469598103920170140` |
 | `CC-018-C3` | `ev-expression` | Bulk RNA-seq shows that expression of the copied sesame genes is only about twice that of random gen | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-018-0062-1469598103916410285` |
 | `CC-018-C4` | `ev-lines` | Genome reads show that even closely related sesame lines can carry different insertions at the 18S s | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-018-0063-1469598103916415473` |

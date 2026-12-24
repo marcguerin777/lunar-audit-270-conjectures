@@ -1,10 +1,10 @@
 # CC-172 — A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation
 
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
-- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 5/5
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-172-1469598104039562095`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-172-1469598104039562044`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -23,4 +23,4 @@
 | `CC-172-C2` | `ev-starts` | Public Illumina and Nanopore reads point to a break at or near the pairing site in the extracted DNA | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 7/14 (50.00%) vs 8/51 (15.68%), delta=+34.32 pp, z=+2.70 | Internal SVG label check (figures/ev-starts-chart.svg): 5 numerical value | `LUNAR-25.1-CLM-172-0599-1469598104025737055` |
 | `CC-172-C3` | `ev-depends` | Illumina reads show that a short motif alone does not position the break, which can occur on plasmid | **COMPUTATIONALLY_SUPPORTED** | Published quantitative metrics extracted: 5% | `LUNAR-25.1-CLM-172-0600-1469598104025671151` |
 | `CC-172-C4` | `ev-layout` | Genome comparisons in one plasmid family show that some members carry the ribozyme and *acpG* where  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 336/400 (84.00%) vs 26/53 (49.05%), delta=+34.95 pp, z=+5.97 | Kernel matched contrast #2: 184/247 (74.49%) vs 0/17 (0.00%), delta=+ | `LUNAR-25.1-CLM-172-0601-1469598104025477728` |
-| `CC-172-C5` | `ev-x4` | RNA-seq reads from *Thermus* link a related permuted ribozyme to hundreds of host RNA sites, most of | **CONFIRMED_BY_PUBLIC_DATA** | Kernel matched contrast #1: 883/1054 (83.77%) vs 22/1340 (1.64%), delta=+82.13 pp, z=+41.14 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_02146240 | `LUNAR-25.1-CLM-172-0602-1469598104025524323` |
+| `CC-172-C5` | `ev-x4` | RNA-seq reads from *Thermus* link a related permuted ribozyme to hundreds of host RNA sites, most of | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 883/1054 (83.77%) vs 22/1340 (1.64%), delta=+82.13 pp, z=+41.14 | Data-existence / metadata check only (record exists, sequence leng | `LUNAR-25.1-CLM-172-0602-1469598104025346734` |

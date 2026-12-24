@@ -1,10 +1,10 @@
 # CC-288 — The tyrosine tRNA intron of some archaea may guide pseudouridylation of its own tRNA precursor
 
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
-- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA
-- **Experimental Maturity**: E2 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-288-1469598103651194972`
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-288-1469598103651197302`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=10, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-288-C1` | `ev-census` | In genomes of 101 archaeal genera, the tRNA-Tyr intron contains a predicted guide-like motif that is | **CONFIRMED_BY_PUBLIC_DATA** | Kernel matched contrast #1: 101/1355 (7.45%) vs 10/16052 (0.06%), delta=+7.39 pp, z=+32.82 | Independent prior_art/repos table recomputation: genome-research/ar | `LUNAR-25.1-CLM-288-0945-1469598103642465691` |
-| `CC-288-C2` | `ev-shuffles` | Sequences of tRNA-Tyr introns contain the motif more often than shuffled versions with the same stru | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 78/971 = 8.03% | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(52 match | `LUNAR-25.1-CLM-288-0946-1469598103642476935` |
-| `CC-288-C3` | `ev-guides` | Predicted RNA folds show that the hairpin matches active *Pyrococcus abyssi* H/ACA guides in stem le | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 14/15 = 93.33% | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(52 match | `LUNAR-25.1-CLM-288-0947-1469598103641883957` |
-| `CC-288-C4` | `ev-enzymes` | Gene searches show that archaea with the motif usually encode Cbf5 but also an apparently intact Pus | **CONFIRMED_BY_PUBLIC_DATA** | Kernel proportion: 446/483 = 92.33% | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(52 mat | `LUNAR-25.1-CLM-288-0948-1469598103641890713` |
+| `CC-288-C1` | `ev-census` | In genomes of 101 archaeal genera, the tRNA-Tyr intron contains a predicted guide-like motif that is | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 101/1355 (7.45%) vs 10/16052 (0.06%), delta=+7.39 pp, z=+32.82 | Data-existence / metadata check only (record exists, sequence lengt | `LUNAR-25.1-CLM-288-0945-1469598103642465624` |
+| `CC-288-C2` | `ev-shuffles` | Sequences of tRNA-Tyr introns contain the motif more often than shuffled versions with the same stru | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 78/971 = 8.03% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global geno | `LUNAR-25.1-CLM-288-0946-1469598103642476868` |
+| `CC-288-C3` | `ev-guides` | Predicted RNA folds show that the hairpin matches active *Pyrococcus abyssi* H/ACA guides in stem le | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 14/15 = 93.33% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global geno | `LUNAR-25.1-CLM-288-0947-1469598103641883898` |
+| `CC-288-C4` | `ev-enzymes` | Gene searches show that archaea with the motif usually encode Cbf5 but also an apparently intact Pus | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 446/483 = 92.33% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global ge | `LUNAR-25.1-CLM-288-0948-1469598103641890654` |

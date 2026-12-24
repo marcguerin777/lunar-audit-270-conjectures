@@ -3,14 +3,14 @@
   "cid": 270,
   "title": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-270-1469598103665046870",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-270-1469598103665047025",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "PARTIALLY_SUPPORTED",
+    "INSUFFICIENT_EVIDENCE"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
@@ -31,7 +31,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_270.json#ev-contig + figure.svg sha256:9b630a23ec6a]",
       "calculated_value": "Kernel proportion: 48/85 = 56.47% | Internal SVG label check (figure.svg): 4 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
       "k1": 48,
@@ -55,13 +55,13 @@
       "cc_id": "CC-270",
       "block_id": "ev-family",
       "claim_text": "Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that spans three bacterial phyla.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_RefSeq:WP_090445769.1",
-      "data_used": "NCBI_RefSeq:WP_090445769.1 [source: conj_270.json#ev-family + figure.svg sha256:9b630a23ec6a]",
-      "calculated_value": "Independent NCBI RefSeq verification: WP_090445769.1(len=654aa) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=1, MQ=0, 0 flagged",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_RefSeq:WP_090445769.1)",
+      "data_used": "DataExistenceOnly(NCBI_RefSeq:WP_090445769.1) [source: conj_270.json#ev-family + figure.svg sha256:9b630a23ec6a]",
+      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation).",
+      "rule_applied": "Rule R4 (NON_CONFRONTABLE): No confrontable quantitative metric, SVG numeric match, or directly testable public-DB sequence/structure/mass assertion in this block.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "verdict_code": 4,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -75,7 +75,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Rather than being injected, the fusion proteins could act inside their producers, like a *Bdellovibrio* histone [7]. Of five fusion genes with enough flanking DNA, only the sediment gene was found beside an injection system.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-270-0875-1469598103656952820"
+      "kernel_trace_id": "LUNAR-25.1-CLM-270-0875-1469598103656953349"
     },
     {
       "claim_id": "CC-270-C3",
@@ -84,9 +84,9 @@
       "block_id": "ev-folds",
       "claim_text": "Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5; RCSB_PDB_3D:1KX5; UniProtKB_Inactive:A0A1I2WKQ9",
-      "data_used": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5; RCSB_PDB_3D:1KX5; UniProtKB_Inactive:A0A1I2WKQ9 [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
-      "calculated_value": "Independent TMalign 3D superposition: AF-A0A1I2WKQ9_vs_1KX5(ali=73,RMSD=2.12A,TM1=0.106,TM2=0.464) | Independent RCSB PDB 3D geometry: 1KX5(ch=8,L1=135,clashes=0,lig=CL,MN) | Independent UniProtKB currency warning: 1/1 cited accession(s) INACTIVE/OBSOLETE (A0A1I2WKQ9) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5",
+      "data_used": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5 [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
+      "calculated_value": "Independent TMalign 3D superposition (AF-A0A1I2WKQ9_vs_1KX5): stated=C-terminal histone fold similarity (>=0.50), recalculated TM=0.464 (normalized by ref 1KX5 (TM1=0.106), aligned=73, RMSD=2.12 A), delta=-0.036 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed); UniProtKB currency warning: cited accession inactive/obsolete in current UniProtKB (AlphaFold DB v6 model used) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -103,7 +103,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The screen would miss cargo lacking DUF4157 or a modeled C-terminal region. Outside this family, a predicted nuclease also ends in H2A and is encoded in a partial injection system cluster, albeit on one metagenomic contig.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656919310"
+      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656918413"
     },
     {
       "claim_id": "CC-270-C4",
@@ -111,11 +111,11 @@
       "cc_id": "CC-270",
       "block_id": "ev-core",
       "claim_text": "In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that contacts H2B but lack most contacts with H3 and H4.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "RCSB_PDB_3D:1KX5",
-      "data_used": "RCSB_PDB_3D:1KX5 [source: conj_270.json#ev-core + figures/ev-core-chart.svg sha256:9abc15c7c9f5]",
-      "calculated_value": "Kernel proportion: 7/20 = 35.00% | Independent RCSB PDB 3D geometry: 1KX5(ch=8,L1=135,clashes=0,lig=CL,MN) | Internal SVG label check (figures/ev-core-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(RCSB_PDB_3D:1KX5)",
+      "data_used": "DataExistenceOnly(RCSB_PDB_3D:1KX5) [source: conj_270.json#ev-core + figures/ev-core-chart.svg sha256:9abc15c7c9f5]",
+      "calculated_value": "Kernel proportion: 7/20 = 35.00% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-core-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 7,
@@ -131,7 +131,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Conservation could reflect folding constraints rather than action on chromatin. A related injection system [9] could hold at most about ten fusion proteins, versus over 100,000 H2A\u2013H2B pairs per yeast nucleus, weighing against decoy or sequestering roles.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-270-0877-1469598103656576098"
+      "kernel_trace_id": "LUNAR-25.1-CLM-270-0877-1469598103656576142"
     }
   ]
 }

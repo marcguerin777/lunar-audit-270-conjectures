@@ -1,10 +1,10 @@
 # CC-156 — The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Statuses (multi-label, PLAN_T614 §9)**: CONFIRMED_BY_PUBLIC_DATA, PARTIALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-156-1469598104055543634`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-156-1469598104055543800`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=1; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-156-C1` | `ev-genomes` | Sponge genome assemblies show that the E2-fusion gene and Arisong rarely occur without each other an | **PARTIALLY_SUPPORTED** | Independent NCBI RefSeq verification: XP_001428959.1(len=1435aa), XP_019849909.1(len=1331aa) | Internal SVG label check (figures/ev-genomes-chart.svg): 6 numeri | `LUNAR-25.1-CLM-156-0552-1469598104042128192` |
+| `CC-156-C1` | `ev-genomes` | Sponge genome assemblies show that the E2-fusion gene and Arisong rarely occur without each other an | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-156-0552-1469598104042125728` |
 | `CC-156-C2` | `ev-reads` | Raw genomic reads suggest that most of the joint absences tested in sponges are not artifacts of inc | **PARTIALLY_SUPPORTED** | Kernel proportion: 10/11 = 90.90% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SM | `LUNAR-25.1-CLM-156-0553-1469598104042077782` |
-| `CC-156-C3` | `ev-structure` | Domain searches and structure models show that the E2-fusion protein combines an RNA recognition mot | **CONFIRMED_BY_PUBLIC_DATA** | Independent RCSB PDB 3D geometry: 8BTL(ch=3,L1=354,clashes=0,lig=ZN) | Independent NCBI RefSeq verification: XP_019849909.1(len=1331aa) | `LUNAR-25.1-CLM-156-0554-1469598104042143262` |
+| `CC-156-C3` | `ev-structure` | Domain searches and structure models show that the E2-fusion protein combines an RNA recognition mot | **COMPUTATIONALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-156-0554-1469598104042279663` |
 | `CC-156-C4` | `ev-pulldowns` | Small-RNA reads provisionally indicate that Arisong is cleaved in cells, yielding a fragment that ap | **PARTIALLY_SUPPORTED** | Internal SVG label check (figures/ev-pulldowns-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLAN | `LUNAR-25.1-CLM-156-0555-1469598104042284584` |

@@ -3,10 +3,10 @@
   "cid": 4,
   "title": "Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-004-1469598103934866175",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-004-1469598103934866128",
   "statuses": [
     "PARTIALLY_SUPPORTED",
     "METHODOLOGY_ERROR"
@@ -27,9 +27,9 @@
       "block_id": "ev-mass",
       "claim_text": "Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heavier than glutamate at sites encoded by GAA.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "IUPAC_2021_mass",
-      "data_used": "IUPAC_2021_mass [source: conj_4.json#ev-mass + figures/ev-mass-chart.svg sha256:1012ac5be9de]",
-      "calculated_value": "Independent IUPAC 2021 mass (C4H7NO4S, residue): calc=165.0096 Da vs claimed=165.01 Da (err=2 ppm <= 10 ppm, Cox & Mann 2008) | Internal SVG label check (figures/ev-mass-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "IUPAC_2021_mass:C4H7NO4S",
+      "data_used": "IUPAC_2021_mass:C4H7NO4S [source: conj_4.json#ev-mass + figures/ev-mass-chart.svg sha256:1012ac5be9de]",
+      "calculated_value": "Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, residue): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da (2.55 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-mass-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "MISSED_THRESHOLD;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A glutamate adduct could mimic the heavier residue, although pooled masses mostly argue against this. Several tests, including blind and open-mass searches, failed thresholds or missed the residue; one peat control sample expected to contain few *Solirubrobacterales* showed it equally often.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935071327"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935073172"
     },
     {
       "claim_id": "CC-004-C2",
@@ -54,10 +54,10 @@
       "cc_id": "CC-004",
       "block_id": "ev-codon",
       "claim_text": "Farm-soil spectra place the heavier residue mostly at GAA, whereas the synonymous codon GAG usually still gives glutamate.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PRIDE_Proteomics:PXD009096,PXD063748",
-      "data_used": "PRIDE_Proteomics:PXD009096,PXD063748 [source: conj_4.json#ev-codon + figures/ev-codon-chart.svg sha256:7f2c181ca93f]",
-      "calculated_value": "Kernel matched contrast #1: 45/49 (91.83%) vs 1/264 (0.37%), delta=+91.46 pp, z=+16.61 | Kernel matched contrast #2: 26/26 (100.00%) vs 1/78 (1.28%), delta=+98.72 pp, z=+9.94 | Independent PRIDE REST API check: 1/2 live (PXD009096:0files); MISSING/404: PXD063748 | Internal SVG bar check (figures/ev-codon-chart.svg): bar=1.28% vs text=1.28% (delta=0.002 pp; 4 bars) | Written limitations in source block: UNBLINDED, MISSED_THRESHOLD, CONTRADICTING_DATA, ALTERNATIVE_EXPLANATION",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PRIDE_Proteomics:PXD009096,PXD063748)",
+      "data_used": "DataExistenceOnly(PRIDE_Proteomics:PXD009096,PXD063748) [source: conj_4.json#ev-codon + figures/ev-codon-chart.svg sha256:7f2c181ca93f]",
+      "calculated_value": "Kernel matched contrast #1: 45/49 (91.83%) vs 1/264 (0.37%), delta=+91.46 pp, z=+16.61 | Kernel matched contrast #2: 26/26 (100.00%) vs 1/78 (1.28%), delta=+98.72 pp, z=+9.94 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG bar check (figures/ev-codon-chart.svg): bar=1.28% vs text=1.28% (delta=0.002 pp; 4 bars) | Written limitations in source block: UNBLINDED, MISSED_THRESHOLD, CONTRADICTING_DATA, ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R5: Source evidence block explicitly reports unblinded primary count combined with failed blind-test thresholds and/or contradicting data (lim_mask bitmask).",
       "verdict": "METHODOLOGY_ERROR",
       "verdict_code": 5,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "UNBLINDED;MISSED_THRESHOLD;CONTRADICTING_DATA;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The heavier residue could reflect posttranslational modification of proteins or sites that happen to use GAA. The link to GAA, drawn chiefly from one unblinded search, fell short in blind tests on peat and farm soil, and several peptides contradict it.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0009-1469598103938573473"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0009-1469598103938547361"
     },
     {
       "claim_id": "CC-004-C3",
@@ -83,9 +83,9 @@
       "block_id": "ev-sulfur",
       "claim_text": "Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has about one sulfur atom and the formula of homocysteate, C\u2084H\u2087NO\u2084S.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "IUPAC_2021_mass",
-      "data_used": "IUPAC_2021_mass [source: conj_4.json#ev-sulfur + figures/ev-sulfur-chart.svg sha256:a10fada1882f]",
-      "calculated_value": "Kernel proportion: 289/341 = 84.75% | Independent IUPAC 2021 mass (C4H7NO4S, neutral): calc=165.0096 Da vs claimed=165.01 Da (err=2 ppm <= 10 ppm, Cox & Mann 2008) | Internal SVG label check (figures/ev-sulfur-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "IUPAC_2021_mass:C4H7NO4S",
+      "data_used": "IUPAC_2021_mass:C4H7NO4S [source: conj_4.json#ev-sulfur + figures/ev-sulfur-chart.svg sha256:a10fada1882f]",
+      "calculated_value": "Kernel proportion: 289/341 = 84.75% | Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, neutral): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da (2.55 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-sulfur-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Mass alone cannot establish homocysteate, because isomers and other formulas also fit. The residue could arise after translation, as other peat samples showed traces of its mass on methionine and mostly methionine-encoding reads at one site.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943926"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943987"
     },
     {
       "claim_id": "CC-004-C4",
@@ -114,7 +114,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_4.json#ev-genomes + figures/ev-genomes-chart.svg sha256:e121c7344248]",
       "calculated_value": "Kernel matched contrast #1: 659/681 (96.76%) vs 219/1417 (15.45%), delta=+81.31 pp, z=+35.35 | Internal SVG label check (figures/ev-genomes-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY, ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 659,

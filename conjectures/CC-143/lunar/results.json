@@ -3,12 +3,12 @@
   "cid": 143,
   "title": "Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-143-1469598104060367932",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-143-1469598104060368020",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
+    "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
@@ -26,11 +26,11 @@
       "cc_id": "CC-143",
       "block_id": "ev-census",
       "claim_text": "Genome searches show that the 5S rRNA gene is circularly permuted in many Asgard archaea, but not in the other archaea examined.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_001940665.2; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv,orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_001940665.2; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv,orphan-codon-screen/data/genus_sample.tsv [source: conj_143.json#ev-census + figures/ev-census-chart.svg sha256:92c1ae8fb667]",
-      "calculated_value": "Kernel matched contrast #1: 507/837 (60.57%) vs 164/32498 (0.50%), delta=+60.07 pp, z=+122.18 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_001940665.2(CDS=1500,tRNA=47,GC=38.8%,GAA=17463,GAG=13925,TTA=18911,stops={'TAA': 837, 'TAG': 277, 'TGA': 376, 'TTA': 0}) | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(1 matched genomes); orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_001940665.2(comp=98.2%,contam=0.4%,GC=38.0%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=55.63% | Internal SVG label check (figures/ev-census-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_001940665.2; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_001940665.2; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat) [source: conj_143.json#ev-census + figures/ev-census-chart.svg sha256:92c1ae8fb667]",
+      "calculated_value": "Kernel matched contrast #1: 507/837 (60.57%) vs 164/32498 (0.50%), delta=+60.07 pp, z=+122.18 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-census-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 507,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Errors in genome assembly or binning could mimic a permutation, although three complete genomes carry the permuted gene. The apparent confinement to Asgard rests on searches that miss genes permuted at certain positions.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-143-0512-1469598104063725315"
+      "kernel_trace_id": "LUNAR-25.1-CLM-143-0512-1469598104063587184"
     },
     {
       "claim_id": "CC-143-C2",
@@ -54,11 +54,11 @@
       "cc_id": "CC-143",
       "block_id": "ev-rings",
       "claim_text": "RNA-seq reads from two cultured strains of one Asgard order show end-to-start junctions for all four of their permuted 5S RNAs, supporting a circular form.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv; NCBI_Assembly_MIMAG_Flagged",
-      "data_used": "PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv; NCBI_Assembly_MIMAG_Flagged [source: conj_143.json#ev-rings + figures/ev-rings-chart.svg sha256:f1c53a60a67b]",
-      "calculated_value": "Kernel proportion: 1/28741 = 0.00% | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(15 matched genomes) | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 3/3 found, HQ=1, FLAGGED=2 (GCA_055385335.1(contam=8.4%), GCA_055394625.1(contam=9.3%)) | Internal SVG label check (figures/ev-rings-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv; NCBI_Assemb)",
+      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv; NCBI_Assemb) [source: conj_143.json#ev-rings + figures/ev-rings-chart.svg sha256:f1c53a60a67b]",
+      "calculated_value": "Kernel proportion: 1/28741 = 0.00% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-rings-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 1,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Circularity was tested only through reverse transcription, where template switching could mimic circles. The libraries retained at most 1% of the expected 5S rRNA, so the circular fraction is unknown and most molecules could be linear.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-143-0513-1469598104064046551"
+      "kernel_trace_id": "LUNAR-25.1-CLM-143-0513-1469598104063894871"
     },
     {
       "claim_id": "CC-143-C3",
@@ -82,13 +82,13 @@
       "cc_id": "CC-143",
       "block_id": "ev-runs",
       "claim_text": "Public sequencing runs also contain end-to-start junctions for 43 permuted 5S genes, mainly in RNA rather than DNA, indicating that joining follows transcription.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_143.json#ev-runs + figures/ev-runs-chart.svg sha256:0131dcaefb62]",
-      "calculated_value": "Kernel matched contrast #1: 1240/1308 (94.80%) vs 35/1114 (3.14%), delta=+91.66 pp, z=+45.03 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_002728275.1(CDS=1366,tRNA=40,GC=30.57%,GAA=21857,GAG=6360,TTA=23533,stops={'TAA': 879, 'TAG': 156, 'TGA': 274, 'TTA': 3}) | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(1 matched genomes) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=77.46% | Internal SVG label check (figures/ev-runs-chart.svg): 6 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat) [source: conj_143.json#ev-runs + figures/ev-runs-chart.svg sha256:0131dcaefb62]",
+      "calculated_value": "Kernel matched contrast #1: 1240/1308 (94.80%) vs 35/1114 (3.14%), delta=+91.66 pp, z=+45.03 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-runs-chart.svg): 6 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 1240,
       "n1": 1308,
       "kernel_p1_bp": 9480,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Junctions alone do not show that the RNA is circular. For 19 of 43 genes, the loop between the swapped halves was detected less often than expected of circles, although it met this expectation overall.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-143-0514-1469598104063527753"
+      "kernel_trace_id": "LUNAR-25.1-CLM-143-0514-1469598104063739868"
     },
     {
       "claim_id": "CC-143-C4",
@@ -110,11 +110,11 @@
       "cc_id": "CC-143",
       "block_id": "ev-motif",
       "claim_text": "Predicted RNA structures suggest a route to joining, in which the permuted transcripts of most genera examined are cut as in tRNA splicing.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_143.json#ev-motif + figures/ev-motif-chart.svg sha256:e125b7156529]",
-      "calculated_value": "Kernel matched contrast #1: 33/50 (66.00%) vs 1/28 (3.57%), delta=+62.43 pp, z=+5.33 | Kernel matched contrast #2: 93/144 (64.58%) vs 0/81 (0.00%), delta=+64.58 pp, z=+9.44 | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_002728275.1(CDS=1366,tRNA=40,GC=30.57%,GAA=21857,GAG=6360,TTA=23533,stops={'TAA': 879, 'TAG': 156, 'TGA': 274, 'TTA': 3}) | Independent prior_art/repos table recomputation: genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv(1 matched genomes) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=77.46% | Internal SVG bar check (figures/ev-motif-chart.svg): bar=100.00% vs text=99.00% (delta=1.000 pp; 1 bars) | Written limitations in source block: PREDICTION_ONLY",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_002728275.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat) [source: conj_143.json#ev-motif + figures/ev-motif-chart.svg sha256:e125b7156529]",
+      "calculated_value": "Kernel matched contrast #1: 33/50 (66.00%) vs 1/28 (3.57%), delta=+62.43 pp, z=+5.33 | Kernel matched contrast #2: 93/144 (64.58%) vs 0/81 (0.00%), delta=+64.58 pp, z=+9.44 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG bar check (figures/ev-motif-chart.svg): bar=100.00% vs text=99.00% (delta=1.000 pp; 1 bars) | Written limitations in source block: PREDICTION_ONLY",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 33,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures do not establish processing by EndA and RtcB, because neither has been assayed on 5S RNA. Most of the 14 loci examined in detail lacked part of the motif that EndA cuts.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-143-0515-1469598104063373138"
+      "kernel_trace_id": "LUNAR-25.1-CLM-143-0515-1469598104063708832"
     }
   ]
 }

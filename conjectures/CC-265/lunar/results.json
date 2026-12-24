@@ -3,10 +3,10 @@
   "cid": 265,
   "title": "Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-265-1469598104081049814",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-265-1469598104081049728",
   "statuses": [
     "PARTIALLY_SUPPORTED"
   ],
@@ -29,7 +29,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_265.json#ev-virusgroups + figures/ev-virusgroups-chart.svg sha256:fa71e59e179a]",
       "calculated_value": "Kernel matched contrast #1: 134/136 (98.52%) vs 99/52444 (0.18%), delta=+98.34 pp, z=+172.44 | Internal SVG label check (figures/ev-virusgroups-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 134,
@@ -53,11 +53,11 @@
       "cc_id": "CC-265",
       "block_id": "ev-match",
       "claim_text": "Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise match the anticodon of a nearby initiator-like tRNA.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCF_009696275.1",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCF_009696275.1 [source: conj_265.json#ev-match + figures/ev-match-chart.svg sha256:2426539eefd8]",
-      "calculated_value": "Kernel proportion: 16/20 = 80.00% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCF_009696275.1(CDS=5943,tRNA=52,GC=49.29%,GAA=79346,GAG=55315,TTA=12440,stops={'TAA': 2810, 'TAG': 1005, 'TGA': 1959, 'TTA': 7}) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=2, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=58.92% | Internal SVG label check (figures/ev-match-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_009696275.1)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_009696275.1) [source: conj_265.json#ev-match + figures/ev-match-chart.svg sha256:2426539eefd8]",
+      "calculated_value": "Kernel proportion: 16/20 = 80.00% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-match-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 16,
@@ -73,7 +73,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The matches could reflect shared descent or base composition rather than tRNA pairing. In further bacterial genomes and filamentous phages, anticodons predicted start codons less accurately than expected, with one phage set counting against pairing.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-265-0863-1469598103669972333"
+      "kernel_trace_id": "LUNAR-25.1-CLM-265-0863-1469598103669834705"
     },
     {
       "claim_id": "CC-265-C3",
@@ -85,7 +85,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_265.json#ev-kin + figures/ev-kin-chart.svg sha256:90f1790f0678]",
       "calculated_value": "Kernel matched contrast #1: 14/32 (43.75%) vs 2/30 (6.66%), delta=+37.09 pp, z=+3.33 | Internal SVG label check (figures/ev-kin-chart.svg): 5 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 14,
@@ -109,11 +109,11 @@
       "cc_id": "CC-265",
       "block_id": "ev-structure",
       "claim_text": "Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature with initiators but rarely have the full initiator set of anticodon-stem G:C pairs.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PRIDE_Proteomics:PXD011515",
-      "data_used": "PRIDE_Proteomics:PXD011515 [source: conj_265.json#ev-structure + figures/ev-structure-chart.svg sha256:656e0012ac65]",
-      "calculated_value": "Kernel proportion: 192/231 = 83.11% | Independent PRIDE REST API check: 1/1 live (PXD011515:0files) | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PRIDE_Proteomics:PXD011515)",
+      "data_used": "DataExistenceOnly(PRIDE_Proteomics:PXD011515) [source: conj_265.json#ev-structure + figures/ev-structure-chart.svg sha256:656e0012ac65]",
+      "calculated_value": "Kernel proportion: 192/231 = 83.11% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 192,
@@ -129,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structure does not establish initiation, and the tRNA could instead act in elongation [9]. The ends marking a mature tRNA were enriched in RNA over DNA libraries by less than the expected tenfold.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-265-0865-1469598103669890958"
+      "kernel_trace_id": "LUNAR-25.1-CLM-265-0865-1469598103669862798"
     }
   ]
 }

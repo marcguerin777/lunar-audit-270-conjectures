@@ -3,12 +3,12 @@
   "cid": 151,
   "title": "Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-151-1469598104052116023",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-151-1469598104052116185",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
+    "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
@@ -30,7 +30,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_151.json#ev-census + figures/ev-census-chart.svg sha256:73944c19b4f0]",
       "calculated_value": "Kernel matched contrast #1: 147/149 (98.65%) vs 13/948 (1.37%), delta=+97.28 pp, z=+31.28 | Internal SVG label check (figures/ev-census-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 147,
@@ -54,13 +54,13 @@
       "cc_id": "CC-151",
       "block_id": "ev-profiles",
       "claim_text": "Seven nearly closed genomes lack detectable DnaE even when searched with a more sensitive method.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_151.json#ev-profiles + figures/ev-profiles-chart.svg sha256:05466d557f62]",
-      "calculated_value": "Kernel proportion: 34/37 = 91.89% | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(7 matched genomes); sample GCA_001029735.1(comp=100.0%,contam=0.6%,GC=39.0%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 10/10 found, HQ=0, MQ=0, 0 flagged | Internal SVG label check (figures/ev-profiles-chart.svg): 4 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv)",
+      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv) [source: conj_151.json#ev-profiles + figures/ev-profiles-chart.svg sha256:05466d557f62]",
+      "calculated_value": "Kernel proportion: 34/37 = 91.89% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-profiles-chart.svg): 4 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 34,
       "n1": 37,
       "kernel_p1_bp": 9189,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Similarity searches could miss an extremely diverged DnaE or a replicase of unknown family. Another replicase candidate is a family X polymerase, whose active site is intact in 54 of 59 genomes lacking detectable family C.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-151-0537-1469598104055289752"
+      "kernel_trace_id": "LUNAR-25.1-CLM-151-0537-1469598104055289693"
     },
     {
       "claim_id": "CC-151-C3",
@@ -83,9 +83,9 @@
       "block_id": "ev-structures",
       "claim_text": "Six predicted structures attributed to Katanobacteria match the catalytic core of family C polymerases, but most come from other lineages or from known carriers of *dnaE*.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A0G1D4G7_vs_2HNH; RCSB_PDB_3D:2HNH; UniProtKB_Inactive:A0A0G1D4G7; NCBI_Genome_CDS_tRNA:GCA_001773295.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "TMalign_3D:AF-A0A0G1D4G7_vs_2HNH; RCSB_PDB_3D:2HNH; UniProtKB_Inactive:A0A0G1D4G7; NCBI_Genome_CDS_tRNA:GCA_001773295.1; PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_151.json#ev-structures + figure.svg sha256:b95d6028dd40]",
-      "calculated_value": "Independent TMalign 3D superposition: AF-A0A0G1D4G7_vs_2HNH(ali=882,RMSD=3.83A,TM1=0.705,TM2=0.862) | Independent RCSB PDB 3D geometry: 2HNH(ch=1,L1=910,clashes=0,lig=PO4) | Independent UniProtKB currency warning: 1/1 cited accession(s) INACTIVE/OBSOLETE (A0A0G1D4G7) | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_001773295.1(CDS=1165,tRNA=45,GC=39.19%,GAA=14938,GAG=6939,TTA=8881,stops={'TAA': 658, 'TAG': 247, 'TGA': 209, 'TTA': 1}) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(1 matched genomes); sample GCA_001773295.1(comp=92.4%,contam=1.5%,GC=39.1%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=68.28% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
+      "public_data_sources": "TMalign_3D:AF-A0A0G1D4G7_vs_2HNH",
+      "data_used": "TMalign_3D:AF-A0A0G1D4G7_vs_2HNH [source: conj_151.json#ev-structures + figure.svg sha256:b95d6028dd40]",
+      "calculated_value": "Independent TMalign 3D superposition (AF-A0A0G1D4G7_vs_2HNH): stated=family C polymerase core similarity (>=0.50), recalculated TM=0.862 (normalized by ref 2HNH (TM_model=0.705), aligned=882, RMSD=3.83 A), delta=+0.362 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50); UniProtKB currency warning: cited accession inactive/obsolete in current UniProtKB (AlphaFold DB v6 model used) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: SMALL_SAMPLE",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "SMALL_SAMPLE",
       "limitations_excerpt": "The structure search could have missed a polymerase because it covered only one representative per protein cluster. Six models labeled as Katanobacteria matched family C polymerases, and the origins of two remain uncertain.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-151-0538-1469598104055286595"
+      "kernel_trace_id": "LUNAR-25.1-CLM-151-0538-1469598104055510158"
     },
     {
       "claim_id": "CC-151-C4",
@@ -110,13 +110,13 @@
       "cc_id": "CC-151",
       "block_id": "ev-tracking",
       "claim_text": "Single-cell genomes of both lineages and metagenomes of five Katanobacteria species do not reveal a family C gene left out during binning.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_012798115.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv,orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_012798115.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv,orphan-codon-screen/data/genus_sample.tsv [source: conj_151.json#ev-tracking + figure.svg sha256:b95d6028dd40]",
-      "calculated_value": "Kernel proportion: 71/97 = 73.19% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_012798115.1(CDS=798,tRNA=50,GC=33.66%,GAA=12423,GAG=3953,TTA=8337,stops={'TAA': 497, 'TAG': 163, 'TGA': 130, 'TTA': 0}) | Independent prior_art/repos table recomputation: genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv(1 matched genomes); orphan-codon-screen/data/genus_sample.tsv(3 matched genomes); sample GCA_018896215.1(comp=97.3%,contam=0.1%,GC=39.6%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 5/5 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=75.86%",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_012798115.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_012798115.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna) [source: conj_151.json#ev-tracking + figure.svg sha256:b95d6028dd40]",
+      "calculated_value": "Kernel proportion: 71/97 = 73.19% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation).",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 71,
       "n1": 97,
       "kernel_p1_bp": 7319,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Co-occurrence in metagenomes is inconclusive because foreign DNA can also accompany a species. A phage-like element encoding full-length DnaE appeared in all three sequencing runs of one Woykebacterales species.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-151-0539-1469598104055416784"
+      "kernel_trace_id": "LUNAR-25.1-CLM-151-0539-1469598104055631307"
     }
   ]
 }

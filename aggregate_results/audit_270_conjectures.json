@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9482062,
-    "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+    "kernel_bytes": 9521092,
+    "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -24,7 +24,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-001-1469598103933965714"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-001-1469598103933965931"
     },
     {
       "cc_id": "CC-002",
@@ -41,7 +41,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-002-1469598103933000616"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-002-1469598103933000616"
     },
     {
       "cc_id": "CC-004",
@@ -58,7 +58,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-004-1469598103934866175"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-004-1469598103934866128"
     },
     {
       "cc_id": "CC-005",
@@ -75,7 +75,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-005-1469598103938096500"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-005-1469598103938096500"
     },
     {
       "cc_id": "CC-006",
@@ -92,7 +92,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-006-1469598103937393336"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-006-1469598103937393336"
     },
     {
       "cc_id": "CC-007",
@@ -100,7 +100,7 @@
       "title": "CRISPR-like arrays in diverse microbes may capture whole foreign genes",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 5,
@@ -109,7 +109,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-007-1469598103940620373"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-007-1469598103940620291"
     },
     {
       "cc_id": "CC-008",
@@ -117,7 +117,7 @@
       "title": "Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene *VLRB* to the telomere",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 3,
@@ -126,7 +126,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-008-1469598103939524199"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-008-1469598103939524148"
     },
     {
       "cc_id": "CC-009",
@@ -134,7 +134,7 @@
       "title": "A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -143,7 +143,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-009-1469598103925713683"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-009-1469598103925713802"
     },
     {
       "cc_id": "CC-010",
@@ -160,7 +160,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-010-1469598103924746687"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-010-1469598103924746687"
     },
     {
       "cc_id": "CC-011",
@@ -177,7 +177,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-011-1469598103928237836"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-011-1469598103928237836"
     },
     {
       "cc_id": "CC-012",
@@ -185,16 +185,16 @@
       "title": "A gut phage recombinase may shuffle nonidentical repeats within a gene",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "PARTIALLY_SUPPORTED",
+      "statuses": "PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-012-1469598103927139697"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-012-1469598103927139645"
     },
     {
       "cc_id": "CC-013",
@@ -202,7 +202,7 @@
       "title": "Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -211,7 +211,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-013-1469598103930368746"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-013-1469598103930368656"
     },
     {
       "cc_id": "CC-014",
@@ -219,8 +219,8 @@
       "title": "Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "PARTIALLY_SUPPORTED;DATA_ERROR;INSUFFICIENT_EVIDENCE",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 2,
@@ -228,7 +228,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-014-1469598103929136179"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-014-1469598103929139391"
     },
     {
       "cc_id": "CC-015",
@@ -245,7 +245,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-015-1469598103932368388"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-015-1469598103932368388"
     },
     {
       "cc_id": "CC-017",
@@ -262,7 +262,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-017-1469598103917984153"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-017-1469598103917984153"
     },
     {
       "cc_id": "CC-018",
@@ -270,8 +270,8 @@
       "title": "A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;DATA_ERROR;INSUFFICIENT_EVIDENCE",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 3,
@@ -279,7 +279,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-018-1469598103917015919"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-018-1469598103917020093"
     },
     {
       "cc_id": "CC-019",
@@ -296,7 +296,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-019-1469598103919983905"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-019-1469598103919983905"
     },
     {
       "cc_id": "CC-020",
@@ -304,7 +304,7 @@
       "title": "Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -313,7 +313,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-020-1469598103918887619"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-020-1469598103918887568"
     },
     {
       "cc_id": "CC-021",
@@ -321,7 +321,7 @@
       "title": "Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -330,7 +330,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-021-1469598103922114654"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-021-1469598103922114734"
     },
     {
       "cc_id": "CC-022",
@@ -347,7 +347,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-022-1469598103921412820"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-022-1469598103921412820"
     },
     {
       "cc_id": "CC-023",
@@ -364,7 +364,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-023-1469598103920313392"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-023-1469598103920313392"
     },
     {
       "cc_id": "CC-024",
@@ -381,7 +381,7 @@
       "n_svgs": 7,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-024-1469598103923542419"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-024-1469598103923542419"
     },
     {
       "cc_id": "CC-025",
@@ -389,16 +389,16 @@
       "title": "The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-025-1469598103922313987"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-025-1469598103922316190"
     },
     {
       "cc_id": "CC-026",
@@ -415,7 +415,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-026-1469598103908765173"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-026-1469598103908765173"
     },
     {
       "cc_id": "CC-027",
@@ -432,7 +432,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-027-1469598103907668787"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-027-1469598103907668787"
     },
     {
       "cc_id": "CC-028",
@@ -449,7 +449,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-028-1469598103911158141"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-028-1469598103911158141"
     },
     {
       "cc_id": "CC-029",
@@ -466,7 +466,7 @@
       "n_svgs": 4,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-029-1469598103910190845"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-029-1469598103910190845"
     },
     {
       "cc_id": "CC-030",
@@ -483,7 +483,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-030-1469598103913158895"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-030-1469598103913158895"
     },
     {
       "cc_id": "CC-031",
@@ -500,7 +500,7 @@
       "n_svgs": 2,
       "prior_art": "EXPERIMENTAL_FINDING_ANTHROPIC",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-031-1469598103912057336"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-031-1469598103912057297"
     },
     {
       "cc_id": "CC-032",
@@ -517,7 +517,7 @@
       "n_svgs": 1,
       "prior_art": "EXPERIMENTAL_FINDING_ANTHROPIC",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-032-1469598103915286283"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-032-1469598103915286283"
     },
     {
       "cc_id": "CC-033",
@@ -525,16 +525,16 @@
       "title": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "EXPERIMENTALLY_CONFIRMED;CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;DATA_ERROR;INSUFFICIENT_EVIDENCE",
+      "statuses": "EXPERIMENTALLY_CONFIRMED;CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "EXPERIMENTALLY_CONFIRMED",
       "experimental_maturity": "E4",
       "n_claims": 6,
-      "n_confrontable": 4,
-      "n_insufficient": 2,
+      "n_confrontable": 3,
+      "n_insufficient": 3,
       "n_svgs": 3,
       "prior_art": "EXPERIMENTAL_FINDING_ANTHROPIC",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-033-1469598103914581163"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-033-1469598103914581369"
     },
     {
       "cc_id": "CC-034",
@@ -551,7 +551,7 @@
       "n_svgs": 3,
       "prior_art": "EXPERIMENTAL_FINDING_ANTHROPIC",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-034-1469598103901033112"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-034-1469598103901033112"
     },
     {
       "cc_id": "CC-035",
@@ -568,7 +568,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-035-1469598103899939156"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-035-1469598103899939156"
     },
     {
       "cc_id": "CC-036",
@@ -585,7 +585,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-036-1469598103902907255"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-036-1469598103902907255"
     },
     {
       "cc_id": "CC-037",
@@ -602,7 +602,7 @@
       "n_svgs": 6,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-037-1469598103901938916"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-037-1469598103901938916"
     },
     {
       "cc_id": "CC-038",
@@ -619,7 +619,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-038-1469598103905430051"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-038-1469598103905430051"
     },
     {
       "cc_id": "CC-039",
@@ -636,7 +636,7 @@
       "n_svgs": 7,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-039-1469598103904331897"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-039-1469598103904331897"
     },
     {
       "cc_id": "CC-040",
@@ -644,7 +644,7 @@
       "title": "RNA editing of a green-algal endosymbiont\u2019s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton",
       "domain": "central-dogma",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -653,7 +653,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-040-1469598103907560911"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-040-1469598103907560860"
     },
     {
       "cc_id": "CC-042",
@@ -661,7 +661,7 @@
       "title": "Some large phages may read the quadruplet CGGN as a single codon for leucine or glutamate",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE;PRIOR_ART_FOUND",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE;PRIOR_ART_FOUND",
       "primary_bucket": "PRIOR_ART_FOUND",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -670,7 +670,7 @@
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-042-1469598103892781190"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-042-1469598103892781403"
     },
     {
       "cc_id": "CC-043",
@@ -678,16 +678,16 @@
       "title": "A natural glycine tRNA may read four-base codons in an order of gut bacteria",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED;PRIOR_ART_FOUND",
+      "statuses": "PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE;PRIOR_ART_FOUND",
       "primary_bucket": "PRIOR_ART_FOUND",
       "experimental_maturity": "E1",
       "n_claims": 3,
-      "n_confrontable": 3,
-      "n_insufficient": 0,
+      "n_confrontable": 2,
+      "n_insufficient": 1,
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-043-1469598103891684893"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-043-1469598103891685085"
     },
     {
       "cc_id": "CC-044",
@@ -704,7 +704,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-044-1469598103890981119"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-044-1469598103890981119"
     },
     {
       "cc_id": "CC-045",
@@ -721,7 +721,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-045-1469598103894211318"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-045-1469598103894211318"
     },
     {
       "cc_id": "CC-046",
@@ -738,7 +738,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-046-1469598103892982801"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-046-1469598103892982801"
     },
     {
       "cc_id": "CC-048",
@@ -746,16 +746,16 @@
       "title": "SR1 bacteria with a variant genetic code may carry genes that their bacterial hosts translate",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-048-1469598103895113483"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-048-1469598103895115686"
     },
     {
       "cc_id": "CC-049",
@@ -772,7 +772,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-049-1469598103898605016"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-049-1469598103898605016"
     },
     {
       "cc_id": "CC-050",
@@ -789,7 +789,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-050-1469598103897507694"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-050-1469598103897507655"
     },
     {
       "cc_id": "CC-051",
@@ -806,7 +806,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-051-1469598103883957380"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-051-1469598103883957380"
     },
     {
       "cc_id": "CC-052",
@@ -814,7 +814,7 @@
       "title": "Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 6,
@@ -823,7 +823,7 @@
       "n_svgs": 1,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-052-1469598103882729989"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-052-1469598103882730202"
     },
     {
       "cc_id": "CC-053",
@@ -840,7 +840,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-053-1469598103885957131"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-053-1469598103885957131"
     },
     {
       "cc_id": "CC-054",
@@ -857,7 +857,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-054-1469598103884861006"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-054-1469598103884861006"
     },
     {
       "cc_id": "CC-055",
@@ -865,7 +865,7 @@
       "title": "Gar cells may switch expression between two CD2-family genes by somatic DNA inversion",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -874,7 +874,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-055-1469598103888352190"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-055-1469598103888352147"
     },
     {
       "cc_id": "CC-056",
@@ -891,7 +891,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-056-1469598103887385041"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-056-1469598103887385041"
     },
     {
       "cc_id": "CC-057",
@@ -908,7 +908,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-057-1469598103890351893"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-057-1469598103890351893"
     },
     {
       "cc_id": "CC-058",
@@ -925,7 +925,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-058-1469598103889253727"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-058-1469598103889253727"
     },
     {
       "cc_id": "CC-059",
@@ -942,7 +942,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-059-1469598103875705497"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-059-1469598103875705497"
     },
     {
       "cc_id": "CC-060",
@@ -959,7 +959,7 @@
       "n_svgs": 6,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-060-1469598103875000547"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-060-1469598103875000547"
     },
     {
       "cc_id": "CC-063",
@@ -976,7 +976,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-063-1469598103880098218"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-063-1469598103880098218"
     },
     {
       "cc_id": "CC-065",
@@ -984,7 +984,7 @@
       "title": "Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -993,7 +993,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-065-1469598103878427862"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-065-1469598103878427950"
     },
     {
       "cc_id": "CC-066",
@@ -1010,7 +1010,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-066-1469598103881526116"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-066-1469598103881526116"
     },
     {
       "cc_id": "CC-067",
@@ -1027,7 +1027,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-067-1469598103880558763"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-067-1469598103880558763"
     },
     {
       "cc_id": "CC-068",
@@ -1044,7 +1044,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-068-1469598104000966382"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-068-1469598104000966382"
     },
     {
       "cc_id": "CC-069",
@@ -1061,7 +1061,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-069-1469598103999999068"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-069-1469598103999999068"
     },
     {
       "cc_id": "CC-070",
@@ -1078,7 +1078,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-070-1469598104003097203"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-070-1469598104003097203"
     },
     {
       "cc_id": "CC-072",
@@ -1095,7 +1095,7 @@
       "n_svgs": 4,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-072-1469598104005619047"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-072-1469598104005619000"
     },
     {
       "cc_id": "CC-073",
@@ -1112,7 +1112,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-073-1469598104004393797"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-073-1469598104004393797"
     },
     {
       "cc_id": "CC-074",
@@ -1129,7 +1129,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-074-1469598104007490931"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-074-1469598104007490931"
     },
     {
       "cc_id": "CC-075",
@@ -1146,7 +1146,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-075-1469598104006524616"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-075-1469598104006524616"
     },
     {
       "cc_id": "CC-076",
@@ -1154,7 +1154,7 @@
       "title": "Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1163,7 +1163,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-076-1469598103993236581"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-076-1469598103993236499"
     },
     {
       "cc_id": "CC-077",
@@ -1171,7 +1171,7 @@
       "title": "Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1180,7 +1180,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-077-1469598103992140412"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-077-1469598103992140369"
     },
     {
       "cc_id": "CC-078",
@@ -1197,7 +1197,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-078-1469598103995369352"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-078-1469598103995369352"
     },
     {
       "cc_id": "CC-079",
@@ -1214,7 +1214,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-079-1469598103994140093"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-079-1469598103994140093"
     },
     {
       "cc_id": "CC-080",
@@ -1222,7 +1222,7 @@
       "title": "A brook lamprey may somatically rebuild incomplete immunoglobulin V-type genes from donor segments",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1231,7 +1231,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-080-1469598103997369198"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-080-1469598103997369108"
     },
     {
       "cc_id": "CC-081",
@@ -1239,16 +1239,16 @@
       "title": "A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11\u201320 stop codons",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-081-1469598103996269736"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-081-1469598103996271947"
     },
     {
       "cc_id": "CC-082",
@@ -1265,7 +1265,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-082-1469598103999762078"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-082-1469598103999762078"
     },
     {
       "cc_id": "CC-083",
@@ -1273,7 +1273,7 @@
       "title": "A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1282,7 +1282,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-083-1469598103998794769"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-083-1469598103998794982"
     },
     {
       "cc_id": "CC-084",
@@ -1290,7 +1290,7 @@
       "title": "Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist\u2019s mitochondrial RNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1299,7 +1299,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-084-1469598103984984663"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-084-1469598103984984612"
     },
     {
       "cc_id": "CC-085",
@@ -1316,7 +1316,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-085-1469598103983886442"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-085-1469598103983886442"
     },
     {
       "cc_id": "CC-086",
@@ -1333,7 +1333,7 @@
       "n_svgs": 5,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-086-1469598103987113444"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-086-1469598103987113444"
     },
     {
       "cc_id": "CC-087",
@@ -1341,7 +1341,7 @@
       "title": "An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1350,7 +1350,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-087-1469598103986412306"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-087-1469598103986412519"
     },
     {
       "cc_id": "CC-088",
@@ -1367,7 +1367,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-088-1469598103985445170"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-088-1469598103985445170"
     },
     {
       "cc_id": "CC-089",
@@ -1375,7 +1375,7 @@
       "title": "Normally synonymous codons UGU and UGC may encode cysteine and tryptophan, respectively, in pygmy woodlouse mitochondria",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1384,7 +1384,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-089-1469598103988543143"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-089-1469598103988543348"
     },
     {
       "cc_id": "CC-090",
@@ -1401,7 +1401,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-090-1469598103987313838"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-090-1469598103987313838"
     },
     {
       "cc_id": "CC-092",
@@ -1418,7 +1418,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-092-1469598103989837891"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-092-1469598103989837891"
     },
     {
       "cc_id": "CC-093",
@@ -1435,7 +1435,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-093-1469598103976158593"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-093-1469598103976158593"
     },
     {
       "cc_id": "CC-094",
@@ -1452,7 +1452,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-094-1469598103975193538"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-094-1469598103975193538"
     },
     {
       "cc_id": "CC-095",
@@ -1469,7 +1469,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-095-1469598103978158347"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-095-1469598103978158347"
     },
     {
       "cc_id": "CC-097",
@@ -1486,7 +1486,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-097-1469598103980289170"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-097-1469598103980289170"
     },
     {
       "cc_id": "CC-098",
@@ -1494,16 +1494,16 @@
       "title": "Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-098-1469598103979586296"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-098-1469598103979586244"
     },
     {
       "cc_id": "CC-099",
@@ -1520,7 +1520,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-099-1469598103982813200"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-099-1469598103982813200"
     },
     {
       "cc_id": "CC-100",
@@ -1528,7 +1528,7 @@
       "title": "Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1537,7 +1537,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-100-1469598103981585798"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-100-1469598103981586011"
     },
     {
       "cc_id": "CC-101",
@@ -1554,7 +1554,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-101-1469598103967907719"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-101-1469598103967907719"
     },
     {
       "cc_id": "CC-103",
@@ -1562,7 +1562,7 @@
       "title": "Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1571,7 +1571,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-103-1469598103970430838"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-103-1469598103970430789"
     },
     {
       "cc_id": "CC-104",
@@ -1588,7 +1588,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-104-1469598103969463650"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-104-1469598103969463650"
     },
     {
       "cc_id": "CC-105",
@@ -1605,7 +1605,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-105-1469598103972561613"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-105-1469598103972561574"
     },
     {
       "cc_id": "CC-108",
@@ -1622,7 +1622,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-108-1469598103973463148"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-108-1469598103973463148"
     },
     {
       "cc_id": "CC-109",
@@ -1630,7 +1630,7 @@
       "title": "Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1639,7 +1639,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-109-1469598103972760028"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-109-1469598103972759985"
     },
     {
       "cc_id": "CC-110",
@@ -1647,16 +1647,16 @@
       "title": "Some gut Clostridia may acquire genes from other bacteria by reverse transcribing whole mRNAs",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-110-1469598103959210860"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-110-1469598103959213020"
     },
     {
       "cc_id": "CC-111",
@@ -1664,16 +1664,16 @@
       "title": "Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 2,
       "n_insufficient": 2,
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-111-1469598103957981547"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-111-1469598103957983494"
     },
     {
       "cc_id": "CC-112",
@@ -1681,7 +1681,7 @@
       "title": "Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1690,7 +1690,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-112-1469598103961080491"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-112-1469598103961080696"
     },
     {
       "cc_id": "CC-113",
@@ -1707,7 +1707,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-113-1469598103960113343"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-113-1469598103960113343"
     },
     {
       "cc_id": "CC-114",
@@ -1724,7 +1724,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-114-1469598103963604734"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-114-1469598103963604734"
     },
     {
       "cc_id": "CC-115",
@@ -1732,7 +1732,7 @@
       "title": "Ectocarpales brown seaweeds may shuffle receptor exons into new, heritable combinations at an intronic palindrome",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -1741,7 +1741,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-115-1469598103962637420"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-115-1469598103962637377"
     },
     {
       "cc_id": "CC-117",
@@ -1758,7 +1758,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-117-1469598103964508145"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-117-1469598103964508145"
     },
     {
       "cc_id": "CC-118",
@@ -1775,7 +1775,7 @@
       "n_svgs": 4,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-118-1469598103950955850"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-118-1469598103950955850"
     },
     {
       "cc_id": "CC-119",
@@ -1792,7 +1792,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-119-1469598103950254931"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-119-1469598103950254931"
     },
     {
       "cc_id": "CC-120",
@@ -1809,7 +1809,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-120-1469598103953350807"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-120-1469598103953350807"
     },
     {
       "cc_id": "CC-121",
@@ -1826,7 +1826,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-121-1469598103952385749"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-121-1469598103952385749"
     },
     {
       "cc_id": "CC-122",
@@ -1843,7 +1843,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-122-1469598103955350559"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-122-1469598103955350559"
     },
     {
       "cc_id": "CC-123",
@@ -1860,7 +1860,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-123-1469598103954385497"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-123-1469598103954385497"
     },
     {
       "cc_id": "CC-125",
@@ -1877,7 +1877,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-125-1469598103956778464"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-125-1469598103956778464"
     },
     {
       "cc_id": "CC-126",
@@ -1885,16 +1885,16 @@
       "title": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-126-1469598103943229297"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-126-1469598103943230290"
     },
     {
       "cc_id": "CC-127",
@@ -1902,7 +1902,7 @@
       "title": "The lysine codons AAA and AAG may specify different forms of lysine in some soil bacteria",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 3,
@@ -1911,7 +1911,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-127-1469598103942000866"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-127-1469598103942000989"
     },
     {
       "cc_id": "CC-128",
@@ -1928,7 +1928,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-128-1469598103945098927"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-128-1469598103945098927"
     },
     {
       "cc_id": "CC-129",
@@ -1945,7 +1945,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-129-1469598103944131817"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-129-1469598103944131817"
     },
     {
       "cc_id": "CC-131",
@@ -1962,7 +1962,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-131-1469598103946655851"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-131-1469598103946655851"
     },
     {
       "cc_id": "CC-132",
@@ -1979,7 +1979,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-132-1469598103945560482"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-132-1469598103945560482"
     },
     {
       "cc_id": "CC-133",
@@ -1996,7 +1996,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-133-1469598103948525380"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-133-1469598103948525380"
     },
     {
       "cc_id": "CC-134",
@@ -2013,7 +2013,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-134-1469598103947559229"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-134-1469598103947559229"
     },
     {
       "cc_id": "CC-135",
@@ -2030,7 +2030,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-135-1469598104068097666"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-135-1469598104068097666"
     },
     {
       "cc_id": "CC-136",
@@ -2038,7 +2038,7 @@
       "title": "Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2047,7 +2047,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-136-1469598104067392576"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-136-1469598104067392750"
     },
     {
       "cc_id": "CC-137",
@@ -2064,7 +2064,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-137-1469598104070621706"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-137-1469598104070621706"
     },
     {
       "cc_id": "CC-138",
@@ -2081,7 +2081,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-138-1469598104069392459"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-138-1469598104069392459"
     },
     {
       "cc_id": "CC-139",
@@ -2098,7 +2098,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-139-1469598104072490463"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-139-1469598104072490377"
     },
     {
       "cc_id": "CC-140",
@@ -2106,7 +2106,7 @@
       "title": "Rare reverse transcriptase\u2013Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between *dif*-like sites",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2115,7 +2115,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-140-1469598104071525247"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-140-1469598104071525370"
     },
     {
       "cc_id": "CC-141",
@@ -2132,7 +2132,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-141-1469598104075015663"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-141-1469598104075015663"
     },
     {
       "cc_id": "CC-142",
@@ -2149,7 +2149,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-142-1469598104074049401"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-142-1469598104074049362"
     },
     {
       "cc_id": "CC-143",
@@ -2157,7 +2157,7 @@
       "title": "Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2166,7 +2166,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-143-1469598104060367932"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-143-1469598104060368020"
     },
     {
       "cc_id": "CC-144",
@@ -2183,7 +2183,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-144-1469598104059140820"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-144-1469598104059140820"
     },
     {
       "cc_id": "CC-145",
@@ -2200,7 +2200,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-145-1469598104062367803"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-145-1469598104062367803"
     },
     {
       "cc_id": "CC-146",
@@ -2208,7 +2208,7 @@
       "title": "The sole DNA polymerase \u03b4 gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2217,7 +2217,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-146-1469598104061664653"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-146-1469598104061664866"
     },
     {
       "cc_id": "CC-148",
@@ -2234,7 +2234,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-148-1469598104063795684"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-148-1469598104063795684"
     },
     {
       "cc_id": "CC-150",
@@ -2251,7 +2251,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-150-1469598104065796425"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-150-1469598104065796425"
     },
     {
       "cc_id": "CC-151",
@@ -2259,7 +2259,7 @@
       "title": "Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2268,7 +2268,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-151-1469598104052116023"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-151-1469598104052116185"
     },
     {
       "cc_id": "CC-152",
@@ -2285,7 +2285,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-152-1469598104051411191"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-152-1469598104051411191"
     },
     {
       "cc_id": "CC-153",
@@ -2302,7 +2302,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-153-1469598104050445879"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-153-1469598104050445879"
     },
     {
       "cc_id": "CC-155",
@@ -2310,7 +2310,7 @@
       "title": "The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2319,7 +2319,7 @@
       "n_svgs": 1,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-155-1469598104052314603"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-155-1469598104052314552"
     },
     {
       "cc_id": "CC-156",
@@ -2327,7 +2327,7 @@
       "title": "The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2336,7 +2336,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-156-1469598104055543634"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-156-1469598104055543800"
     },
     {
       "cc_id": "CC-157",
@@ -2353,7 +2353,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-157-1469598104054838594"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-157-1469598104054838594"
     },
     {
       "cc_id": "CC-158",
@@ -2370,7 +2370,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-158-1469598104058067627"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-158-1469598104058067836"
     },
     {
       "cc_id": "CC-161",
@@ -2387,7 +2387,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-161-1469598104042191943"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-161-1469598104042191943"
     },
     {
       "cc_id": "CC-163",
@@ -2395,7 +2395,7 @@
       "title": "Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 3,
@@ -2404,7 +2404,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-163-1469598104044586996"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-163-1469598104044586953"
     },
     {
       "cc_id": "CC-164",
@@ -2421,7 +2421,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-164-1469598104047813908"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-164-1469598104047813908"
     },
     {
       "cc_id": "CC-165",
@@ -2438,7 +2438,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-165-1469598104046586503"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-165-1469598104046586712"
     },
     {
       "cc_id": "CC-166",
@@ -2455,7 +2455,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-166-1469598104049683591"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-166-1469598104049683591"
     },
     {
       "cc_id": "CC-168",
@@ -2472,7 +2472,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-168-1469598104035429408"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-168-1469598104035429408"
     },
     {
       "cc_id": "CC-169",
@@ -2480,7 +2480,7 @@
       "title": "A herpesvirus of bichir fish may donate one exon to hundreds of host mRNAs by trans-splicing",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2489,7 +2489,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-169-1469598104034464144"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-169-1469598104034464357"
     },
     {
       "cc_id": "CC-170",
@@ -2497,7 +2497,7 @@
       "title": "A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2506,7 +2506,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-170-1469598104037562156"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-170-1469598104037562326"
     },
     {
       "cc_id": "CC-171",
@@ -2523,7 +2523,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-171-1469598104036333032"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-171-1469598104036333032"
     },
     {
       "cc_id": "CC-172",
@@ -2531,7 +2531,7 @@
       "title": "A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 5,
@@ -2540,7 +2540,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-172-1469598104039562095"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-172-1469598104039562044"
     },
     {
       "cc_id": "CC-174",
@@ -2557,7 +2557,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-174-1469598104037760693"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-174-1469598104037760693"
     },
     {
       "cc_id": "CC-175",
@@ -2565,7 +2565,7 @@
       "title": "Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2574,7 +2574,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-175-1469598104040987691"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-175-1469598104040987896"
     },
     {
       "cc_id": "CC-176",
@@ -2582,7 +2582,7 @@
       "title": "Some archaeal Fic proteins may bind their own promoters through a small \u03b2-sheet domain",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2591,7 +2591,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-176-1469598104039760279"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-176-1469598104039760484"
     },
     {
       "cc_id": "CC-177",
@@ -2599,7 +2599,7 @@
       "title": "Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2608,7 +2608,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-177-1469598104026212265"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-177-1469598104026210430"
     },
     {
       "cc_id": "CC-178",
@@ -2625,7 +2625,7 @@
       "n_svgs": 6,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-178-1469598104025114090"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-178-1469598104025114090"
     },
     {
       "cc_id": "CC-180",
@@ -2642,7 +2642,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-180-1469598104027638106"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-180-1469598104027638106"
     },
     {
       "cc_id": "CC-181",
@@ -2659,7 +2659,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-181-1469598104030606199"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-181-1469598104030606199"
     },
     {
       "cc_id": "CC-182",
@@ -2676,7 +2676,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-182-1469598104029506771"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-182-1469598104029506771"
     },
     {
       "cc_id": "CC-183",
@@ -2693,7 +2693,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-183-1469598104032735622"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-183-1469598104032735753"
     },
     {
       "cc_id": "CC-184",
@@ -2710,7 +2710,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-184-1469598104032030789"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-184-1469598104032030789"
     },
     {
       "cc_id": "CC-186",
@@ -2727,7 +2727,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-186-1469598104017386441"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-186-1469598104017386441"
     },
     {
       "cc_id": "CC-187",
@@ -2735,7 +2735,7 @@
       "title": "A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2744,7 +2744,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-187-1469598104020351168"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-187-1469598104020351256"
     },
     {
       "cc_id": "CC-188",
@@ -2761,7 +2761,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-188-1469598104019386029"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-188-1469598104019386207"
     },
     {
       "cc_id": "CC-189",
@@ -2778,7 +2778,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-189-1469598104022875338"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-189-1469598104022875299"
     },
     {
       "cc_id": "CC-191",
@@ -2795,7 +2795,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-191-1469598104025006117"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-191-1469598104025006117"
     },
     {
       "cc_id": "CC-192",
@@ -2812,7 +2812,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-192-1469598104023778920"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-192-1469598104023778920"
     },
     {
       "cc_id": "CC-193",
@@ -2829,7 +2829,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-193-1469598104010099673"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-193-1469598104010099634"
     },
     {
       "cc_id": "CC-198",
@@ -2846,7 +2846,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-198-1469598104013525024"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-198-1469598104013525024"
     },
     {
       "cc_id": "CC-199",
@@ -2854,16 +2854,16 @@
       "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-199-1469598104012559854"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-199-1469598104012559927"
     },
     {
       "cc_id": "CC-200",
@@ -2880,7 +2880,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-200-1469598104016051077"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-200-1469598104016051077"
     },
     {
       "cc_id": "CC-201",
@@ -2888,7 +2888,7 @@
       "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2897,7 +2897,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-201-1469598104014952826"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-201-1469598104014952906"
     },
     {
       "cc_id": "CC-202",
@@ -2914,7 +2914,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-202-1469598104135622448"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-202-1469598104135622409"
     },
     {
       "cc_id": "CC-204",
@@ -2922,7 +2922,7 @@
       "title": "Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2931,7 +2931,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-204-1469598104137622204"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-204-1469598104137622161"
     },
     {
       "cc_id": "CC-206",
@@ -2939,7 +2939,7 @@
       "title": "A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2948,7 +2948,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-206-1469598104140015174"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-206-1469598104140015131"
     },
     {
       "cc_id": "CC-207",
@@ -2956,7 +2956,7 @@
       "title": "An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2965,7 +2965,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-207-1469598104139049863"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-207-1469598104139048020"
     },
     {
       "cc_id": "CC-208",
@@ -2973,7 +2973,7 @@
       "title": "Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -2982,7 +2982,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-208-1469598104142014963"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-208-1469598104142014914"
     },
     {
       "cc_id": "CC-212",
@@ -2990,16 +2990,16 @@
       "title": "Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-212-1469598104129891570"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-212-1469598104129893517"
     },
     {
       "cc_id": "CC-213",
@@ -3016,7 +3016,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-213-1469598104128797399"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-213-1469598104128797399"
     },
     {
       "cc_id": "CC-216",
@@ -3024,7 +3024,7 @@
       "title": "Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3033,7 +3033,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-216-1469598104130093024"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-216-1469598104130092981"
     },
     {
       "cc_id": "CC-217",
@@ -3050,7 +3050,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-217-1469598104133188883"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-217-1469598104133189092"
     },
     {
       "cc_id": "CC-218",
@@ -3067,7 +3067,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-218-1469598104132223807"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-218-1469598104132223807"
     },
     {
       "cc_id": "CC-219",
@@ -3075,16 +3075,16 @@
       "title": "The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 3,
       "n_confrontable": 3,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-219-1469598104118410426"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-219-1469598104118412629"
     },
     {
       "cc_id": "CC-220",
@@ -3101,7 +3101,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-220-1469598104117316261"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-220-1469598104117316261"
     },
     {
       "cc_id": "CC-221",
@@ -3118,7 +3118,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-221-1469598104120542250"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-221-1469598104120542211"
     },
     {
       "cc_id": "CC-222",
@@ -3135,7 +3135,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-222-1469598104119839301"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-222-1469598104119839301"
     },
     {
       "cc_id": "CC-223",
@@ -3152,7 +3152,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-223-1469598104123068378"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-223-1469598104123068339"
     },
     {
       "cc_id": "CC-224",
@@ -3169,7 +3169,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-224-1469598104121970122"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-224-1469598104121970122"
     },
     {
       "cc_id": "CC-225",
@@ -3177,7 +3177,7 @@
       "title": "Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3186,7 +3186,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-225-1469598104124937010"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-225-1469598104124936967"
     },
     {
       "cc_id": "CC-226",
@@ -3203,7 +3203,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-226-1469598104123969918"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-226-1469598104123969879"
     },
     {
       "cc_id": "CC-228",
@@ -3211,7 +3211,7 @@
       "title": "A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3220,7 +3220,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-228-1469598104109585415"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-228-1469598104109585620"
     },
     {
       "cc_id": "CC-229",
@@ -3237,7 +3237,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-229-1469598104112814832"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-229-1469598104112814832"
     },
     {
       "cc_id": "CC-230",
@@ -3254,7 +3254,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-230-1469598104111586372"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-230-1469598104111586372"
     },
     {
       "cc_id": "CC-231",
@@ -3271,7 +3271,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-231-1469598104114814367"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-231-1469598104114814367"
     },
     {
       "cc_id": "CC-232",
@@ -3279,8 +3279,8 @@
       "title": "Genomic imprinting may silence the maternal allele of dozens of genes in adult peanut leaves",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;DATA_ERROR",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3288,7 +3288,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-232-1469598104113715068"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-232-1469598104113718247"
     },
     {
       "cc_id": "CC-233",
@@ -3305,7 +3305,7 @@
       "n_svgs": 12,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-233-1469598104117207347"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-233-1469598104117207347"
     },
     {
       "cc_id": "CC-234",
@@ -3313,7 +3313,7 @@
       "title": "Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3322,7 +3322,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-234-1469598104116242074"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-234-1469598104116242287"
     },
     {
       "cc_id": "CC-235",
@@ -3330,8 +3330,8 @@
       "title": "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase \u03b5",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;DATA_ERROR",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3339,7 +3339,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-235-1469598104102426655"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-235-1469598104102429865"
     },
     {
       "cc_id": "CC-237",
@@ -3347,7 +3347,7 @@
       "title": "Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*",
       "domain": "genome-rearrangement",
       "campaign": "Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 3,
@@ -3356,7 +3356,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-237-1469598104104562600"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-237-1469598104104560683"
     },
     {
       "cc_id": "CC-238",
@@ -3364,16 +3364,16 @@
       "title": "Some CRISPR-Cas13a systems may use an inherited guide to detect Phycocordibacterales bacteria by their ribosomal RNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-238-1469598104103856623"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-238-1469598104103858783"
     },
     {
       "cc_id": "CC-239",
@@ -3381,7 +3381,7 @@
       "title": "Some root bacteria may use T-DNAs tipped with telomere repeats to transform fungi in nature",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3390,7 +3390,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-239-1469598104102892518"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-239-1469598104102892475"
     },
     {
       "cc_id": "CC-242",
@@ -3407,7 +3407,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-242-1469598104107988097"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-242-1469598104107988097"
     },
     {
       "cc_id": "CC-243",
@@ -3415,7 +3415,7 @@
       "title": "Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3424,7 +3424,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-243-1469598104107285239"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-243-1469598104107285188"
     },
     {
       "cc_id": "CC-245",
@@ -3441,7 +3441,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-245-1469598104092638792"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-245-1469598104092638792"
     },
     {
       "cc_id": "CC-246",
@@ -3449,16 +3449,16 @@
       "title": "An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-246-1469598104095604578"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-246-1469598104095604852"
     },
     {
       "cc_id": "CC-247",
@@ -3475,7 +3475,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-247-1469598104094637337"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-247-1469598104094637337"
     },
     {
       "cc_id": "CC-250",
@@ -3492,7 +3492,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-250-1469598104100260502"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-250-1469598104100260502"
     },
     {
       "cc_id": "CC-252",
@@ -3500,16 +3500,16 @@
       "title": "Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-252-1469598104085352012"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-252-1469598104085351958"
     },
     {
       "cc_id": "CC-254",
@@ -3517,16 +3517,16 @@
       "title": "*Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-254-1469598104087876090"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-254-1469598104087876028"
     },
     {
       "cc_id": "CC-255",
@@ -3543,7 +3543,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-255-1469598104086779879"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-255-1469598104086779879"
     },
     {
       "cc_id": "CC-256",
@@ -3551,7 +3551,7 @@
       "title": "A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3560,7 +3560,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-256-1469598104090006875"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-256-1469598104090006824"
     },
     {
       "cc_id": "CC-257",
@@ -3577,7 +3577,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-257-1469598104088779628"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-257-1469598104088779628"
     },
     {
       "cc_id": "CC-258",
@@ -3594,7 +3594,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-258-1469598104092006578"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-258-1469598104092006578"
     },
     {
       "cc_id": "CC-260",
@@ -3602,16 +3602,16 @@
       "title": "Some group II introns of Loki-type Asgard archaea may self-splice after a noncanonical 3\u2032-terminal guanosine",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 3,
-      "n_confrontable": 3,
-      "n_insufficient": 0,
+      "n_confrontable": 2,
+      "n_insufficient": 1,
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-260-1469598104090206157"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-260-1469598104090206215"
     },
     {
       "cc_id": "CC-261",
@@ -3628,7 +3628,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-261-1469598104076658274"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-261-1469598104076658274"
     },
     {
       "cc_id": "CC-262",
@@ -3645,7 +3645,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-262-1469598104075430823"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-262-1469598104075430823"
     },
     {
       "cc_id": "CC-264",
@@ -3662,7 +3662,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-264-1469598104077560647"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-264-1469598104077560647"
     },
     {
       "cc_id": "CC-265",
@@ -3679,7 +3679,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-265-1469598104081049814"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-265-1469598104081049728"
     },
     {
       "cc_id": "CC-266",
@@ -3696,7 +3696,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-266-1469598104080084687"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-266-1469598104080084687"
     },
     {
       "cc_id": "CC-269",
@@ -3713,7 +3713,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-269-1469598103665752038"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-269-1469598103665751999"
     },
     {
       "cc_id": "CC-270",
@@ -3721,16 +3721,16 @@
       "title": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-270-1469598103665046870"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-270-1469598103665047025"
     },
     {
       "cc_id": "CC-271",
@@ -3738,8 +3738,8 @@
       "title": "Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;DATA_ERROR",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3747,7 +3747,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-271-1469598103668141749"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-271-1469598103668144961"
     },
     {
       "cc_id": "CC-272",
@@ -3755,16 +3755,16 @@
       "title": "Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 7,
       "n_confrontable": 7,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-272-1469598103667176485"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-272-1469598103667178858"
     },
     {
       "cc_id": "CC-273",
@@ -3781,7 +3781,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-273-1469598103670144674"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-273-1469598103670144674"
     },
     {
       "cc_id": "CC-274",
@@ -3789,7 +3789,7 @@
       "title": "*Eremothecium* fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3798,7 +3798,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-274-1469598103669177396"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-274-1469598103669177570"
     },
     {
       "cc_id": "CC-275",
@@ -3806,7 +3806,7 @@
       "title": "Some bacteria may use a U32 protein to bypass an O\u2082-requiring step of sterol synthesis",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3815,7 +3815,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-275-1469598103672275543"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-275-1469598103672275492"
     },
     {
       "cc_id": "CC-276",
@@ -3832,7 +3832,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-276-1469598103671570533"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-276-1469598103671570533"
     },
     {
       "cc_id": "CC-277",
@@ -3840,7 +3840,7 @@
       "title": "Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3849,7 +3849,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-277-1469598103658022363"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-277-1469598103658022312"
     },
     {
       "cc_id": "CC-278",
@@ -3866,7 +3866,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-278-1469598103656926003"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-278-1469598103656925956"
     },
     {
       "cc_id": "CC-279",
@@ -3874,8 +3874,8 @@
       "title": "The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;DATA_ERROR",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3883,7 +3883,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-279-1469598103659887776"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891037"
     },
     {
       "cc_id": "CC-280",
@@ -3900,7 +3900,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "MIMAG high contamination (>10%): GCF_027925445.1 (11.71%); MIMAG high contamination (>10%): GCF_036621415.1 (12.39%); MIMAG high contamination (>10%): GCF_947241125.1 (10.55%)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-280-1469598103658925593"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-280-1469598103658925773"
     },
     {
       "cc_id": "CC-281",
@@ -3908,16 +3908,16 @@
       "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
       "domain": "animals-and-humans",
       "campaign": "Genome gazing / Structural comparison",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-281-1469598103658219520"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-281-1469598103658221731"
     },
     {
       "cc_id": "CC-282",
@@ -3925,7 +3925,7 @@
       "title": "Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3934,7 +3934,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-282-1469598103661318693"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-282-1469598103661318691"
     },
     {
       "cc_id": "CC-283",
@@ -3942,16 +3942,16 @@
       "title": "Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 5,
-      "n_confrontable": 5,
-      "n_insufficient": 0,
+      "n_confrontable": 4,
+      "n_insufficient": 1,
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-283-1469598103660353477"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-283-1469598103660351551"
     },
     {
       "cc_id": "CC-284",
@@ -3959,7 +3959,7 @@
       "title": "Some archaeal relatives of the RNA-guided DNA nuclease TnpB may instead cleave their host\u2019s tRNAs",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3968,7 +3968,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-284-1469598103663318319"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-284-1469598103663318403"
     },
     {
       "cc_id": "CC-286",
@@ -3976,7 +3976,7 @@
       "title": "Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -3985,7 +3985,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-286-1469598103648672051"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-286-1469598103648672000"
     },
     {
       "cc_id": "CC-287",
@@ -3993,7 +3993,7 @@
       "title": "Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4002,7 +4002,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-287-1469598103647969147"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-287-1469598103647969096"
     },
     {
       "cc_id": "CC-288",
@@ -4010,16 +4010,16 @@
       "title": "The tyrosine tRNA intron of some archaea may guide pseudouridylation of its own tRNA precursor",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-288-1469598103651194972"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-288-1469598103651197302"
     },
     {
       "cc_id": "CC-289",
@@ -4036,7 +4036,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-289-1469598103649969835"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-289-1469598103649969835"
     },
     {
       "cc_id": "CC-290",
@@ -4053,7 +4053,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-290-1469598103653064727"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-290-1469598103653064727"
     },
     {
       "cc_id": "CC-291",
@@ -4061,16 +4061,16 @@
       "title": "Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;PARTIALLY_SUPPORTED;PRIOR_ART_FOUND",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE;PRIOR_ART_FOUND",
       "primary_bucket": "PRIOR_ART_FOUND",
       "experimental_maturity": "E1",
       "n_claims": 4,
-      "n_confrontable": 4,
-      "n_insufficient": 0,
+      "n_confrontable": 3,
+      "n_insufficient": 1,
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-291-1469598103652097335"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097410"
     },
     {
       "cc_id": "CC-292",
@@ -4087,7 +4087,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-292-1469598103655590848"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-292-1469598103655590809"
     },
     {
       "cc_id": "CC-293",
@@ -4095,7 +4095,7 @@
       "title": "Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4104,7 +4104,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-293-1469598103654623497"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-293-1469598103654623710"
     },
     {
       "cc_id": "CC-294",
@@ -4112,7 +4112,7 @@
       "title": "Copepod proteins with mirrored cysteine spacing may fold into exceptionally long \u03b2-hairpins held by disulfide ladders",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4121,7 +4121,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-294-1469598103640944286"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944413"
     },
     {
       "cc_id": "CC-295",
@@ -4138,7 +4138,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "MIMAG high contamination (>10%): GCF_001953175.1 (22.71%); MIMAG high contamination (>10%): GCF_014672715.2 (22.37%)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-295-1469598103639714992"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-295-1469598103639715168"
     },
     {
       "cc_id": "CC-296",
@@ -4155,7 +4155,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-296-1469598103642944165"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-296-1469598103642944165"
     },
     {
       "cc_id": "CC-297",
@@ -4172,7 +4172,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-297-1469598103642239210"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-297-1469598103642239210"
     },
     {
       "cc_id": "CC-298",
@@ -4189,7 +4189,7 @@
       "n_svgs": 2,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-298-1469598103645337130"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-298-1469598103645337130"
     },
     {
       "cc_id": "CC-300",
@@ -4206,7 +4206,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-300-1469598103647336883"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-300-1469598103647336883"
     },
     {
       "cc_id": "CC-301",
@@ -4223,7 +4223,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-301-1469598103646371810"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-301-1469598103646371810"
     },
     {
       "cc_id": "CC-302",
@@ -4240,7 +4240,7 @@
       "n_svgs": 4,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-302-1469598103632688357"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-302-1469598103632688318"
     },
     {
       "cc_id": "CC-303",
@@ -4257,7 +4257,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-303-1469598103631987578"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-303-1469598103631987578"
     },
     {
       "cc_id": "CC-304",
@@ -4265,8 +4265,8 @@
       "title": "RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;DATA_ERROR",
-      "primary_bucket": "FLAGGED_METHOD_OR_DATA",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -4274,7 +4274,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "NCBI suppressed assembly: ['GCF_964237555.1']",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-304-1469598103631017079"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-304-1469598103631020223"
     },
     {
       "cc_id": "CC-305",
@@ -4291,7 +4291,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-305-1469598103634118385"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-305-1469598103634118385"
     },
     {
       "cc_id": "CC-306",
@@ -4308,7 +4308,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-306-1469598103632888938"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-306-1469598103632888899"
     },
     {
       "cc_id": "CC-307",
@@ -4325,7 +4325,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-307-1469598103636119149"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-307-1469598103636119149"
     },
     {
       "cc_id": "CC-308",
@@ -4342,7 +4342,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-308-1469598103635414987"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-308-1469598103635414987"
     },
     {
       "cc_id": "CC-310",
@@ -4359,7 +4359,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "MIMAG low completeness (<50%): GCF_002381345.1 (25.3%)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-310-1469598103637545845"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-310-1469598103637545806"
     },
     {
       "cc_id": "CC-311",
@@ -4367,7 +4367,7 @@
       "title": "Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4376,7 +4376,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-311-1469598103623733267"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733392"
     },
     {
       "cc_id": "CC-312",
@@ -4393,7 +4393,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-312-1469598103622768341"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-312-1469598103622768341"
     },
     {
       "cc_id": "CC-313",
@@ -4410,7 +4410,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-313-1469598103625864207"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-313-1469598103625864207"
     },
     {
       "cc_id": "CC-314",
@@ -4427,7 +4427,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-314-1469598103625161311"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-314-1469598103625161311"
     },
     {
       "cc_id": "CC-315",
@@ -4435,16 +4435,16 @@
       "title": "Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-      "experimental_maturity": "E2",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
       "n_insufficient": 0,
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-315-1469598103628389354"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-315-1469598103628391301"
     },
     {
       "cc_id": "CC-316",
@@ -4452,7 +4452,7 @@
       "title": "A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host",
       "domain": "splicing",
       "campaign": "Genome gazing / Transcriptomics",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4461,7 +4461,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-316-1469598103627160885"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-316-1469598103627161059"
     },
     {
       "cc_id": "CC-317",
@@ -4478,7 +4478,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-317-1469598103630258028"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-317-1469598103630258028"
     },
     {
       "cc_id": "CC-318",
@@ -4495,7 +4495,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-318-1469598103629292876"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-318-1469598103629292876"
     },
     {
       "cc_id": "CC-319",
@@ -4503,7 +4503,7 @@
       "title": "Some animal transposases may use a single \u03b1-helix to read both DNA turns of a nucleosome",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "CONFIRMED_BY_PUBLIC_DATA;COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
       "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
@@ -4512,7 +4512,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-319-1469598103616005851"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-319-1469598103616005800"
     },
     {
       "cc_id": "CC-320",
@@ -4529,7 +4529,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-320-1469598103615039702"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-320-1469598103615039702"
     },
     {
       "cc_id": "CC-321",
@@ -4546,7 +4546,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-321-1469598103618136620"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-321-1469598103618136620"
     },
     {
       "cc_id": "CC-322",
@@ -4563,7 +4563,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-322-1469598103616907372"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-322-1469598103616907372"
     },
     {
       "cc_id": "CC-323",
@@ -4580,7 +4580,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-323-1469598103620137368"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-323-1469598103620137368"
     },
     {
       "cc_id": "CC-324",
@@ -4597,7 +4597,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V5-324-1469598103619433462"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-324-1469598103619433462"
     }
   ]
 }

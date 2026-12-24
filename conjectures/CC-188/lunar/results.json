@@ -3,10 +3,10 @@
   "cid": 188,
   "title": "Peptide repeats in a *Bifidobacterium* protein family may pair by a one-to-one code, like DNA bases",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-188-1469598104019386029",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-188-1469598104019386207",
   "statuses": [
     "PARTIALLY_SUPPORTED"
   ],
@@ -25,11 +25,11 @@
       "cc_id": "CC-188",
       "block_id": "ev-bifido",
       "claim_text": "Genome assemblies of three *Bifidobacterium* species reveal predicted \u03b2-hairpins whose two arms of irregularly ordered repeats resemble a sequence and its reverse complement.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_033127725.1; NCBI_Assembly_MIMAG_Flagged",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_033127725.1; NCBI_Assembly_MIMAG_Flagged [source: conj_188.json#ev-bifido + figures/ev-bifido-chart.svg sha256:91a110468c6e]",
-      "calculated_value": "Kernel proportion: 23/23 = 100.00% | Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_033127725.1(CDS=1796,tRNA=46,GC=58.56%,GAA=11760,GAG=21693,TTA=2911,stops={'TAA': 553, 'TAG': 459, 'TGA': 784, 'TTA': 0}) | Independent NCBI Assembly MIMAG audit (Bowers et al. 2017): 5/5 found, HQ=3, FLAGGED=1 (GCA_059728725.1(contam=6.5%)) | Kernel NCBI genome GAA/(GAA+GAG) ratio=35.15% | Internal SVG label check (figures/ev-bifido-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_033127725.1; NCBI_Assembly_MIMAG_Flagged)",
+      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_033127725.1; NCBI_Assembly_MIMAG_Flagged) [source: conj_188.json#ev-bifido + figures/ev-bifido-chart.svg sha256:91a110468c6e]",
+      "calculated_value": "Kernel proportion: 23/23 = 100.00% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-bifido-chart.svg): 3 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 23,
@@ -45,7 +45,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The mirroring could arise without pairing by type if both arms grew by tandem duplication of a few matching pairs. Simulations of such duplication matched all 23 *B. stellenboschense* pairs in up to 23% of trials.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-188-0650-1469598104009039123"
+      "kernel_trace_id": "LUNAR-25.1-CLM-188-0650-1469598104008811264"
     },
     {
       "claim_id": "CC-188-C2",
@@ -56,8 +56,8 @@
       "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_188.json#ev-predictions + figures/ev-predictions-chart.svg sha256:703ab207a2a7]",
-      "calculated_value": "Kernel matched contrast #1: 14/18 (77.77%) vs 12/18 (66.66%), delta=+11.11 pp, z=+0.74 | Kernel matched contrast #2: 2/17 (11.76%) vs 1/18 (5.56%), delta=+6.21 pp, z=+0.66 | Independent UniProtKB status check: inactive/obsolete accession(s) E9RWT0 (Inactive) | Internal SVG bar check (figures/ev-predictions-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "calculated_value": "Kernel matched contrast #1: 14/18 (77.77%) vs 12/18 (66.66%), delta=+11.11 pp, z=+0.74 | Kernel matched contrast #2: 2/17 (11.76%) vs 1/18 (5.56%), delta=+6.21 pp, z=+0.66 | Internal SVG bar check (figures/ev-predictions-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 14,
@@ -85,7 +85,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_188.json#ev-metagenomes + figures/ev-metagenomes-chart.svg sha256:fcca6e1a3efa]",
       "calculated_value": "Kernel proportion: 108/119 = 90.75% (text stated 91.0%) | Internal SVG label check (figures/ev-metagenomes-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Anthropic published counts/contrasts/SVG are internally consistent, NOT independently recalculated from raw public data, and explicit caveats are documented.",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 108,
@@ -109,11 +109,11 @@
       "cc_id": "CC-188",
       "block_id": "ev-stalks",
       "claim_text": "Sequences of bacterial and phage stalk proteins show that other kinds of repeat can also form matching arms.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv",
-      "data_used": "PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv [source: conj_188.json#ev-stalks + figures/ev-stalks-chart.svg sha256:1387ac1070cf]",
-      "calculated_value": "Kernel proportion: 295/329 = 89.66% (text stated 90.0%) | Independent prior_art/repos table recomputation: orphan-codon-screen/data/genus_sample.tsv(4 matched genomes); sample GCA_001858525.1(comp=99.6%,contam=2.2%,GC=51.4%) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 7/7 found, HQ=1, MQ=0, 0 flagged | Internal SVG label check (figures/ev-stalks-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv)",
+      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv) [source: conj_188.json#ev-stalks + figures/ev-stalks-chart.svg sha256:1387ac1070cf]",
+      "calculated_value": "Kernel proportion: 295/329 = 89.66% (text stated 90.0%) | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-stalks-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 295,
@@ -129,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Matching in bacterial stalks could simply reflect tandem duplication, with selection removing mismatched pairs. Their arms matched about as well in the best parallel alignment (84\u201391% of pairs) as in the predicted antiparallel one (90%).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-188-0653-1469598104008807066"
+      "kernel_trace_id": "LUNAR-25.1-CLM-188-0653-1469598104008799514"
     }
   ]
 }

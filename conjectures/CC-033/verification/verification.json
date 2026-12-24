@@ -6,13 +6,12 @@
   "qc_4_editorial_parity": "PASS",
   "figures_downloaded": 5,
   "claims_total": 6,
-  "claims_confrontable": 4,
-  "claims_insufficient": 2,
+  "claims_confrontable": 3,
+  "claims_insufficient": 3,
   "statuses": [
     "EXPERIMENTALLY_CONFIRMED",
     "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
-    "DATA_ERROR",
     "INSUFFICIENT_EVIDENCE"
   ]
 }

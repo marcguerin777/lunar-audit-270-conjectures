@@ -3,10 +3,10 @@
   "cid": 133,
   "title": "Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-133-1469598103948525380",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-133-1469598103948525380",
   "statuses": [
     "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED"
@@ -30,7 +30,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_133.json#ev-match + figures/ev-match-chart.svg sha256:389be77a2de5]",
       "calculated_value": "Kernel proportion: 202/337 = 59.94% (text stated 60.0%) | Internal SVG label check (figures/ev-match-chart.svg): 3 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
       "k1": 202,
@@ -58,7 +58,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_133.json#ev-moves + figures/ev-moves-chart.svg sha256:b3670787feb7]",
       "calculated_value": "Kernel proportion: 26/59 = 44.06% (text stated 44.0%)",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
       "k1": 26,
@@ -86,7 +86,7 @@
       "public_data_sources": "Anthropic_published_text_and_SVG_only",
       "data_used": "Anthropic_published_text_and_SVG_only [source: conj_133.json#ev-alleles + figures/ev-alleles-chart.svg sha256:f09a39fce7d3]",
       "calculated_value": "Kernel matched contrast #1: 27/39 (69.23%) vs 1/20 (5.00%), delta=+64.23 pp, z=+4.68 | Internal SVG label check (figures/ev-alleles-chart.svg): 3 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG figure-text consistency verified by LUNAR OS bare-metal kernel; NOT an independent public-database recalculation; wet-lab proof pending.",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
       "verdict": "COMPUTATIONALLY_SUPPORTED",
       "verdict_code": 8,
       "k1": 27,
@@ -111,10 +111,10 @@
       "block_id": "ev-fold",
       "claim_text": "Protein sequences and structure models indicate that the arrays are fused to putative enzymes resembling Vsr nucleases or, faintly, DNA glycosylases.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A835YZ04_vs_1EMH,AF-A0A835YZ04_vs_1UI0; RCSB_PDB_3D:1EMH,1UI0,3V6T; UniProtKB:A0A835YZ04",
-      "data_used": "TMalign_3D:AF-A0A835YZ04_vs_1EMH,AF-A0A835YZ04_vs_1UI0; RCSB_PDB_3D:1EMH,1UI0,3V6T; UniProtKB:A0A835YZ04 [source: conj_133.json#ev-fold + figures/ev-fold-structure.svg sha256:9faf7b35c122]",
-      "calculated_value": "Independent TMalign 3D superposition: AF-A0A835YZ04_vs_1EMH(ali=170,RMSD=4.23A,TM1=0.205,TM2=0.551); AF-A0A835YZ04_vs_1UI0(ali=170,RMSD=3.68A,TM1=0.212,TM2=0.661) | Independent RCSB PDB 3D geometry: 1EMH(ch=1,L1=223,clashes=0,lig=P2U); 1UI0(ch=1,L1=192,clashes=0,lig=SF4,SO4,URA); 3V6T(ch=2,L1=491,clashes=0,lig=none) | Independent UniProtKB sequence verification: A0A835YZ04(len=709) | Internal SVG label check (figures/ev-fold-structure.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
+      "public_data_sources": "TMalign_3D:AF-A0A835YZ04_vs_1UI0",
+      "data_used": "TMalign_3D:AF-A0A835YZ04_vs_1UI0 [source: conj_133.json#ev-fold + figures/ev-fold-structure.svg sha256:9faf7b35c122]",
+      "calculated_value": "Independent TMalign 3D superposition (AF-A0A835YZ04_vs_1UI0): stated=TM-score 0.67, recalculated TM=0.661 (normalized by ref 1UI0, aligned=170, RMSD=3.68 A), delta=-0.009 vs 0.67, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figures/ev-fold-structure.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
       "verdict": "CONFIRMED_BY_PUBLIC_DATA",
       "verdict_code": 1,
       "k1": 0,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Resemblance alone does not establish DNA binding or enzyme activity. A DNA-free model of one cryptophyte protein argues against TAL-like recognition, because its base-specifying residue lay farther from the coil axis than in TAL effectors.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-133-0476-1469598104069911118"
+      "kernel_trace_id": "LUNAR-25.1-CLM-133-0476-1469598104070062809"
     }
   ]
 }

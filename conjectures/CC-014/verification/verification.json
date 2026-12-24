@@ -10,7 +10,6 @@
   "claims_insufficient": 2,
   "statuses": [
     "PARTIALLY_SUPPORTED",
-    "DATA_ERROR",
     "INSUFFICIENT_EVIDENCE"
   ]
 }

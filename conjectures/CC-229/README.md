@@ -3,8 +3,8 @@
 - **Domain**: animals-and-humans | **Campaign**: Genome gazing / Structural comparison
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 1/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,482,062 bytes, SHA-256 `11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V5-229-1469598104112814832`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-229-1469598104112814832`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=0; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-229-C1` | `ev-rna` | Public RNA-seq data showed *BRCA1* mRNA in outgroup frogs but not in 17 species of spadefoots, musta | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 0/17 (0.00%) vs 0/27 (0.00%), delta=+0.00 pp, z=+0.00 | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ= | `LUNAR-25.1-CLM-229-0760-1469598104101437725` |
-| `CC-229-C2` | `ev-genomes` | Genome searches also found no intact *BRCA1* in spadefoots or mustache toads, which supports gene lo | **INSUFFICIENT_EVIDENCE** | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 15/15 found, HQ=0, MQ=0, 0 flagged | `LUNAR-25.1-CLM-229-0761-1469598104101445912` |
-| `CC-229-C3` | `ev-bard1` | Coding sequences of two European spadefoots suggest that purifying selection still preserves the end | **INSUFFICIENT_EVIDENCE** | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 2/2 found, HQ=0, MQ=0, 0 flagged | `LUNAR-25.1-CLM-229-0762-1469598104101324272` |
+| `CC-229-C1` | `ev-rna` | Public RNA-seq data showed *BRCA1* mRNA in outgroup frogs but not in 17 species of spadefoots, musta | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 0/17 (0.00%) vs 0/27 (0.00%), delta=+0.00 pp, z=+0.00 | Internal SVG label check (figures/ev-rna-chart.svg): 5 numerical values matc | `LUNAR-25.1-CLM-229-0760-1469598104101437725` |
+| `CC-229-C2` | `ev-genomes` | Genome searches also found no intact *BRCA1* in spadefoots or mustache toads, which supports gene lo | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-229-0761-1469598104101445912` |
+| `CC-229-C3` | `ev-bard1` | Coding sequences of two European spadefoots suggest that purifying selection still preserves the end | **INSUFFICIENT_EVIDENCE** | Qualitative narrative block without verifiable numeric counts, chemical formulas, or directly testable public-DB sequence/structure assertions. | `LUNAR-25.1-CLM-229-0762-1469598104101324272` |

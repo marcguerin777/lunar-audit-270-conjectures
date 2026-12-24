@@ -3,13 +3,13 @@
   "cid": 43,
   "title": "A natural glycine tRNA may read four-base codons in an order of gut bacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9482062,
-  "kernel_sha256": "11a5177bfabb4494970b3e1c681b5c342d5fd047a56121ef61d45523fe193d0d",
+  "kernel_bytes": 9521092,
+  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V5-043-1469598103891684893",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-043-1469598103891685085",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
     "PARTIALLY_SUPPORTED",
+    "INSUFFICIENT_EVIDENCE",
     "PRIOR_ART_FOUND"
   ],
   "primary_bucket": "PRIOR_ART_FOUND",
@@ -28,9 +28,9 @@
       "block_id": "ev-insertions",
       "claim_text": "Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is interrupted by an extra C directly before a glycine codon.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv",
-      "data_used": "PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv [source: conj_43.json#ev-insertions + figures/ev-insertions-chart.svg sha256:25decb1d71a3]",
-      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Independent prior_art/repos table recomputation: genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv(11 matched genomes) | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
+      "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-insertions + figures/ev-insertions-chart.svg sha256:25decb1d71a3]",
+      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated=871/879 (99.09%) species with CGG-interrupted reading frames, recalculated=760/782 (97.19%) genomes with cgg_fs>0, delta=-1.90 pp (concordant near-ubiquity of CGG frameshifts across TANB77) | Kernel recalculated public-table proportion=97.18% | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -47,7 +47,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Sequence data cannot distinguish four-base reading from a +1 ribosomal frameshift, because both would yield the same protein; a frameshift, probably helped by the second glycine tRNA, is judged more likely. Codons that would allow tRNA slippage were overrepresented before the extra C, weakly favorin",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893984959"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893809093"
     },
     {
       "claim_id": "CC-043-C2",
@@ -55,13 +55,13 @@
       "cc_id": "CC-043",
       "block_id": "ev-methylation",
       "claim_text": "Methylation signals in nanopore reads suggest that some DNA methyltransferase genes yield active enzymes despite carrying an extra C.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv",
-      "data_used": "PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv [source: conj_43.json#ev-methylation + figure.svg sha256:16d6b5c67bba]",
-      "calculated_value": "Independent prior_art/repos table recomputation: genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv(11 matched genomes)",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv)",
+      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv) [source: conj_43.json#ev-methylation + figure.svg sha256:16d6b5c67bba]",
+      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation).",
+      "rule_applied": "Rule R4 (NON_CONFRONTABLE): No confrontable quantitative metric, SVG numeric match, or directly testable public-DB sequence/structure/mass assertion in this block.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "verdict_code": 4,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -75,7 +75,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "An active enzyme does not show that the extra C is read, because translation could skip it or, given a suitable start codon, produce a separate polypeptide. Some other interrupted methyltransferase genes gave no methylation signal.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0168-1469598103894673125"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0168-1469598103894668566"
     },
     {
       "claim_id": "CC-043-C3",
@@ -84,12 +84,12 @@
       "block_id": "ev-trna",
       "claim_text": "Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "NCBI_Genome_CDS_tRNA:GCA_051886195.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv",
-      "data_used": "NCBI_Genome_CDS_tRNA:GCA_051886195.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
-      "calculated_value": "Independent NCBI Genome CDS/codon/tRNA recomputation: GCA_051886195.1(CDS=1529,tRNA=34,GC=27.36%,GAA=31468,GAG=6007,TTA=22414,stops={'TAA': 1036, 'TAG': 398, 'TGA': 70, 'TTA': 2}) | Independent prior_art/repos table recomputation: genome-research/cgg-skip-tanb77/data/trna/cgg_reader_genomes.tsv(1 matched genomes) | NCBI Assembly MIMAG quality check (Bowers et al. 2017): 1/1 found, HQ=0, MQ=0, 0 flagged | Kernel NCBI genome GAA/(GAA+GAG) ratio=83.97% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Independently recalculated against downloaded public data (RCSB PDB 3D / TMalign, AlphaFold DB v6, UniProtKB, NCBI RefSeq, NCBI Genome CDS/tRNA, prior_art/repos tables, PRIDE API, or IUPAC 2021 mass <=10 ppm [Cox & Mann 2008]) with no severe caveats or inactive/suppressed accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
+      "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
+      "calculated_value": "Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated='most sampled species encode a second glycine tRNA (CGG reader)', recalculated standard cgg_reader detection=15/782 (1.92%), delta=-48.08 pp vs >50% majority threshold (discrepancy likely due to divergent tRNA missed by standard tRNAscan-SE; NOT confirmed) | Kernel recalculated public-table proportion=1.91% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -103,7 +103,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Complementarity alone does not show four-base decoding, because the tRNA could first pair with CGG as a triplet. The tRNA was not found in one 16-species branch that retains at least 47 extra Cs.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894485866"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894680677"
     }
   ]
 }
