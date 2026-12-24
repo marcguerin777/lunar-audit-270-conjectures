@@ -1,10 +1,10 @@
 # CC-081 — A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11–20 stop codons
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,530,482 bytes, SHA-256 `da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-081-1469598103996271947`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,533,121 bytes, SHA-256 `a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-081-1469598103996270729`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=5, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-081-C1` | `ev-cassette` | Genome and metagenome assemblies reveal a recurring cassette that encodes an altered aspartyl-tRNA s | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 67/70 = 95.71% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global geno | `LUNAR-25.1-CLM-081-0299-1469598103985084785` |
+| `CC-081-C1` | `ev-cassette` | Genome and metagenome assemblies reveal a recurring cassette that encodes an altered aspartyl-tRNA s | **PARTIALLY_SUPPORTED** | Kernel proportion: 67/70 = 95.71% | Verified part (Breoghania corrubedonensis DSM 23382 cassette on NZ_QAYG01000004.1): Direct external RefSeq inspection confir | `LUNAR-25.1-CLM-081-0299-1469598103985079402` |
 | `CC-081-C2` | `ev-coding` | Genome comparisons show that the small gene retains UAG at 14 positions and otherwise evolves like a | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 152/154 (98.70%) vs 11/16 (68.75%), delta=+29.95 pp, z=+5.74 | Internal SVG bar check (figures/ev-coding-chart.svg): bar=100.00% vs  | `LUNAR-25.1-CLM-081-0300-1469598103984669859` |
 | `CC-081-C3` | `ev-reads` | Long reads from soil metagenomes show that the small gene also retains most of its UAGs at four loci | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 52/56 = 92.85% | `LUNAR-25.1-CLM-081-0301-1469598103985093327` |
 | `CC-081-C4` | `ev-transcripts` | Soil RNA reads show that some bacteria with the cassette transcribe both the small gene and the tRNA | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-transcripts-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-081-0302-1469598103997996200` |

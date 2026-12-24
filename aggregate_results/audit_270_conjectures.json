@@ -1,12 +1,13 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9530482,
-    "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
+    "kernel_bytes": 9533121,
+    "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
-    "svgs_parsed": 1043
+    "svgs_parsed": 1043,
+    "qemu_determinism_sha256": "0dcc140ee5e48afa1059768edcc06b34bb448aacbfa25c72eb044e9ff0cda55f"
   },
   "conjectures": [
     {
@@ -1239,8 +1240,8 @@
       "title": "A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11\u201320 stop codons",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -1248,7 +1249,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-081-1469598103996271947"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-081-1469598103996270729"
     },
     {
       "cc_id": "CC-082",
@@ -2625,7 +2626,7 @@
       "n_svgs": 6,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-178-1469598104025114051"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-178-1469598104025114090"
     },
     {
       "cc_id": "CC-180",
@@ -3356,7 +3357,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-237-1469598104104560683"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-237-1469598104104560716"
     },
     {
       "cc_id": "CC-238",
@@ -3390,7 +3391,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-239-1469598104102892475"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-239-1469598104102892508"
     },
     {
       "cc_id": "CC-242",
@@ -3466,8 +3467,8 @@
       "title": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase",
       "domain": "mobile-dna",
       "campaign": "FLSHclust / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3475,7 +3476,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-247-1469598104094508468"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-247-1469598104094507514"
     },
     {
       "cc_id": "CC-250",
@@ -3883,7 +3884,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659890994"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891035"
     },
     {
       "cc_id": "CC-280",
@@ -3968,7 +3969,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-284-1469598103663318403"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-284-1469598103663318442"
     },
     {
       "cc_id": "CC-286",
@@ -4121,7 +4122,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944454"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944493"
     },
     {
       "cc_id": "CC-295",

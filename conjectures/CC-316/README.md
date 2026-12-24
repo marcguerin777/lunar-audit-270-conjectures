@@ -3,7 +3,7 @@
 - **Domain**: splicing | **Campaign**: Genome gazing / Transcriptomics
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,530,482 bytes, SHA-256 `da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d`)
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,533,121 bytes, SHA-256 `a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea`)
 - **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-316-1469598103627161059`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1, related_lit; absence of database hits does not establish novelty)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-316-C1` | `ev-locus` | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II r | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-316-1047-1469598103621694728` |
+| `CC-316-C1` | `ev-locus` | The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II r | **PARTIALLY_SUPPORTED** | Partial v19 check on NZ_JAKEDU010000022.1:11,501-12,520 (1,020 nt) confirms 0 annotated CDS / no reverse transcriptase inside the locus and guide-loop motif GGA | `LUNAR-25.1-CLM-316-1047-1469598103621694728` |
 | `CC-316-C2` | `ev-junctions` | Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA  | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 883/1054 (83.77%) vs 22/1340 (1.64%), delta=+82.13 pp, z=+41.14 | Data-existence / metadata check only (record exists, sequence leng | `LUNAR-25.1-CLM-316-1048-1469598103621364398` |
 | `CC-316-C3` | `ev-artifacts` | RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense str | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-artifacts-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-316-1049-1469598103621716599` |
 | `CC-316-C4` | `ev-relatives` | RNA-seq reads from three other bacterial families link related ribozymes that have different guide l | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 5/6 (83.33%) vs 5/7 (71.42%), delta=+11.91 pp, z=+0.51 | Internal SVG label check (figure.svg): 3 numerical values matched in Anthro | `LUNAR-25.1-CLM-316-1050-1469598103621598913` |

@@ -3,10 +3,10 @@
   "cid": 237,
   "title": "Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530482,
-  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
+  "kernel_bytes": 9533121,
+  "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-237-1469598104104560683",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-237-1469598104104560716",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,13 +26,13 @@
       "cc_id": "CC-237",
       "block_id": "ev-signal",
       "claim_text": "Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21\u201322-bp periodicity that stays in phase over about a kilobase.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_RefSeq:NC_022111.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_g)",
-      "data_used": "DataExistenceOnly(NCBI_RefSeq:NC_022111.1; PriorArt_Repo_Tables:genome-research/cgg-skip-tanb77/data/trna/cgg_reader_g) [source: conj_237.json#ev-signal + figures/ev-signal-chart.svg sha256:7fa72edf57b5]",
-      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-signal-chart.svg): 6 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_022111.1(Prevotella)",
+      "data_used": "NCBI_RefSeq:NC_022111.1(Prevotella) [source: conj_237.json#ev-signal + figures/ev-signal-chart.svg sha256:7fa72edf57b5]",
+      "calculated_value": "Verified part (Prevotella NC_022111.1, 1,770,419 bp): Direct external full-genome base-match autocorrelation (3-bp codon-periodicity smoothed) recovers a 21.96-bp periodicity over lags 300-1,100 bp with odd-harmonic z=41.01 (published cutoff >4), (300-1,100)/(60-250) amplitude ratio = 0.785 (published cutoff >0.25), and 1-turn (10.98-bp) phase coherence halving from 0.001256 (60-260 bp) to 0.000648 (1,200-1,400 bp), i.e. ~1.1-1.2 kb (published: 1.0-1.2 kb; 21.96-bp amplitude remains 0.000349 at 1,000-1,200 bp; zero tuning; external FASTA periodicity metrics checked by NebulaQ-S kernel). Unverified part: remaining 357 of 358 genomes across 9,112 Bacteroidales/RFP12 and 197,466 GTDB genomes, palindromic symmetry score (0.92 vs 0.927/0.68), and protein-binding mechanism -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-signal-chart.svg): 6 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Periodicity alone does not show protein binding, because processes such as DNA repair in constant-length steps could also produce it. The selection tests used different genomes and do not address long-range phase or protein binding.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-237-0788-1469598104093446028"
+      "kernel_trace_id": "LUNAR-25.1-CLM-237-0788-1469598104093440645"
     },
     {
       "claim_id": "CC-237-C2",

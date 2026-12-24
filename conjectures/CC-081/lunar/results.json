@@ -3,14 +3,15 @@
   "cid": 81,
   "title": "A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11\u201320 stop codons",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530482,
-  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
+  "kernel_bytes": 9533121,
+  "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-081-1469598103996271947",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-081-1469598103996270729",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
   ],
-  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+  "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -25,13 +26,13 @@
       "cc_id": "CC-081",
       "block_id": "ev-cassette",
       "claim_text": "Genome and metagenome assemblies reveal a recurring cassette that encodes an altered aspartyl-tRNA synthetase and a UAG-matching tRNA, usually beside a small UAG-rich gene.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_003053845.1)",
-      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_003053845.1) [source: conj_81.json#ev-cassette + figures/ev-cassette-chart.svg sha256:e8e3f24d1b98]",
-      "calculated_value": "Kernel proportion: 67/70 = 95.71% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-cassette-chart.svg): 8 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:GCF_003053845.1(NZ_QAYG01000004.1:165372-167622,WP_107990136.1);NCBI_RefSeq:NP_416380.1(E.coli_AspRS)",
+      "data_used": "NCBI_RefSeq:GCF_003053845.1(NZ_QAYG01000004.1:165372-167622,WP_107990136.1);NCBI_RefSeq:NP_416380.1(E.coli_AspRS) [source: conj_81.json#ev-cassette + figures/ev-cassette-chart.svg sha256:e8e3f24d1b98]",
+      "calculated_value": "Kernel proportion: 67/70 = 95.71% | Verified part (Breoghania corrubedonensis DSM 23382 cassette on NZ_QAYG01000004.1): Direct external RefSeq inspection confirms (1) the small gene at 165,372-165,593 (- strand, 222 nt = 74 codons, ATG..TAA) carries 16 internal in-frame TAG (UAG) codons and 0 internal TAA/TGA (published: 11-20 in-frame UAGs); (2) the adjacent 279-nt tRNA at 165,662-165,940 (- strand) carries the UAG-matching CTA (CUA) anticodon at pos 35-37, a 7/7 Watson-Crick acceptor stem (GCCGAAG/CTTCGGC), GTTCGA T-arm, and a 210-nt variable-region insert; and (3) global BLOSUM62 alignment of the adjacent AspRS homolog WP_107990136.1 (541 aa, 165,997-167,622 -) against E. coli AspRS NP_416380.1 (590 aa, 34.1% identity) confirms all 5/5 aspartate-binding pocket substitutions (E171S, K198G, D233H, H448C, R489L) while retaining ATP-binding motif arginines R217/R537, beside the 4 flanking cassette enzymes (zero tuning; external RefSeq checks verified by NebulaQ-S kernel). Unverified part: remaining 69 of 70 cassette loci, 18 of 19 full-length synthetases, Rfam covariance bit score (67 vs 66/<=7), and experimental UAG decoding -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-cassette-chart.svg): 8 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 67,
       "n1": 70,
       "kernel_p1_bp": 9571,
@@ -45,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Sequence alone does not show that the tRNA decodes UAG rather than supplying a nonribosomal pathway [8]. Three leaf-symbiont cassettes retain only five codons of the proposed target gene, yet their other genes remain constrained.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-081-0299-1469598103985084785"
+      "kernel_trace_id": "LUNAR-25.1-CLM-081-0299-1469598103985079402"
     },
     {
       "claim_id": "CC-081-C2",

@@ -3,8 +3,8 @@
   "cid": 199,
   "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530482,
-  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
+  "kernel_bytes": 9533121,
+  "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-199-1469598104012559927",
   "statuses": [

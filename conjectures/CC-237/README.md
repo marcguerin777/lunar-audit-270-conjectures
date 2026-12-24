@@ -3,8 +3,8 @@
 - **Domain**: genome-rearrangement | **Campaign**: Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 3/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,530,482 bytes, SHA-256 `da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-237-1469598104104560683`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,533,121 bytes, SHA-256 `a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-237-1469598104104560716`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=9, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-237-C1` | `ev-signal` | Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity | **COMPUTATIONALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-237-0788-1469598104093446028` |
+| `CC-237-C1` | `ev-signal` | Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21–22-bp periodicity | **PARTIALLY_SUPPORTED** | Verified part (Prevotella NC_022111.1, 1,770,419 bp): Direct external full-genome base-match autocorrelation (3-bp codon-periodicity smoothed) recovers a 21.96- | `LUNAR-25.1-CLM-237-0788-1469598104093440645` |
 | `CC-237-C2` | `ev-alleles` | Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit th | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 16/17 = 94.11% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global geno | `LUNAR-25.1-CLM-237-0789-1469598104092754837` |
 | `CC-237-C3` | `ev-polarised` | Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly high | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-237-0790-1469598104093329317` |

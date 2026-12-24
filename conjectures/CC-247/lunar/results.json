@@ -3,14 +3,15 @@
   "cid": 247,
   "title": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530482,
-  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
+  "kernel_bytes": 9533121,
+  "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-247-1469598104094508468",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-247-1469598104094507514",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
   ],
-  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+  "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -109,13 +110,13 @@
       "cc_id": "CC-247",
       "block_id": "ev-enzymes",
       "claim_text": "Sequence alignments show that the polymerase retains most of its catalytic residues and is under purifying selection, as expected of a functional enzyme.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "TMalign_3D:AF-A0A225DEG1_vs_2PYL",
-      "data_used": "TMalign_3D:AF-A0A225DEG1_vs_2PYL [source: conj_247.json#ev-enzymes + figure.svg sha256:76bce7238026]",
-      "calculated_value": "Removed from independent recalculation (v8): TMalign AF-A0A225DEG1 vs 2PYL does not test catalytic-residue retention across 570 aligned sequences or purifying selection (dN/dS). | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "AlphaFoldDB:AF-A0A225DEG1-F1-model_v6(10-870);RCSB_PDB:2PYL(chainA)",
+      "data_used": "AlphaFoldDB:AF-A0A225DEG1-F1-model_v6(10-870);RCSB_PDB:2PYL(chainA) [source: conj_247.json#ev-enzymes + figure.svg sha256:76bce7238026]",
+      "calculated_value": "Verified part (Planctomycetota PolB_SITDG A0A225DEG1 vs phi29 PDB 2PYL): Direct external TM-align superposition of AlphaFold DB AF-A0A225DEG1 (named segment residues 10-870, 861 aa) onto phi29 polymerase (PDB 2PYL chain A, 573 aa) yields 515 residues aligned, RMSD=4.13 A, TM-score=0.5282 (0.53) normalized by 861-aa model and 0.7684 (0.77) normalized by 2PYL chain A (published: 515 aligned, TM=0.53/0.77, exact match; Xu & Zhang 2010 >=0.50), and directly confirms retention of 6/7 exonuclease and palm catalytic residues (Exo D24/E26/D145/D264, Palm D388/D671; I669 at PolB_SITDG motif; zero tuning; external TM-align score checked by NebulaQ-S kernel). Unverified part: MAFFT conservation across 570 polymerases (95-100%), pairwise dN/dS=0.18 across 10 pairs, and ESMFold2 resolvase models -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -129,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Conservation alone does not show that this polymerase, rather than host enzymes, copies the elements. The resolvase of the best-supported element, from *Planktothrix*, has a substitution at a catalytic residue, so it may be inactive.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104087336574"
+      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104086953667"
     }
   ]
 }
