@@ -4,13 +4,14 @@
   "title": "A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-318-1469598103629292876",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-318-1469598103629291666",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
   ],
-  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+  "primary_bucket": "PARTIALLY_SUPPORTED",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -53,13 +54,13 @@
       "cc_id": "CC-318",
       "block_id": "ev-fold",
       "claim_text": "Structure models predict a zinc-binding deaminase fold that only weakly resembles known deaminases, and the fused UNG retains its catalytic residues.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
-      "calculated_value": "Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ",
+      "data_used": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
+      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A8J2SEF5 vs 1AKZ): recalculated TM=0.938 (normalized by ref 1AKZ (TM1=0.236), aligned=222, RMSD=1.51 A), delta=+0.438 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> PASS (>=0.50). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -73,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Structure models alone do not show that the predicted deaminase is active or targets DNA. Searches of three databases failed to confirm the deaminase fold, and one scored it within the range of unrelated controls.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607003873"
+      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607176691"
     },
     {
       "claim_id": "CC-318-C3",

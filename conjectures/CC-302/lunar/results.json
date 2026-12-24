@@ -4,7 +4,7 @@
   "title": "The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-302-1469598103632688318",
   "statuses": [
@@ -29,7 +29,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv",
       "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv [source: conj_302.json#ev-ends + figures/ev-ends-chart.svg sha256:fe744262a704]",
-      "calculated_value": "Independent public-table recomputation (reports-tta-stop-codon/results/stop_codon_use.tsv & clade_check.tsv): stated=UUA serves as stop codon at gene ends in Polyangiaceae clade; recalculated=22,412/243,984 (9.19%) genes terminate at TTA/UUA under table 23 across 36 genomes, and 8/20 clade genomes gain CheckM2 completeness under table 23 (up to +13.64 pp, specificity up to +13.13 pp) | Kernel recalculated public-table proportion=9.18% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Provenance: independent third-party public repo Cryomics-Lab/reports-tta-stop-codon (R. Eric Collins, Dec 2026, not Anthropic/Claude). Verified part: 22,412/243,984 (9.19%) genes terminate at TTA under table 23; 8/20 clade genomes gain CheckM2 completeness (up to +13.64 pp). Unverified part: actinomycete outgroup comparison. | Kernel recalculated public-table proportion=9.18% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Apparent gene ends could reflect readthrough or ribosome rescue rather than termination. UUA marked gene ends less consistently (as low as 48%) in two of five clade genera, although each was represented by one low-quality genome.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623500384"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623500331"
     },
     {
       "claim_id": "CC-302-C2",
@@ -85,7 +85,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv",
       "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv [source: conj_302.json#ev-trna + figure.svg sha256:6c8e51d8f277]",
-      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Independent public-table recomputation (reports-tta-stop-codon/results/clade_check.tsv & leu_taa.tsv): stated=Polyangiaceae clade lacks tRNA-Leu(UAA) while outgroups retain it (370/394 = 93.91%); recalculated=8/8 (100.00%) table-23-gaining clade genomes have Leu_TAA=0, and 233/253 (92.09%) surveyed genomes retain Leu_TAA>=1 (delta=-1.82 pp vs 93.91%, concordant) | Kernel recalculated public-table proportion=92.09% | Written limitations in source block: MISSING_CONTROL",
+      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Provenance: independent third-party public repo Cryomics-Lab/reports-tta-stop-codon (R. Eric Collins, Dec 2026, not Anthropic/Claude). Verified part: 8/8 (100.0%) table-23-gaining clade genomes have Leu_TAA=0; 233/253 (92.09%) surveyed genomes retain Leu_TAA>=1 vs stated 370/394 (93.91%, delta=-1.82 pp). Unverified part: full 394-genome panel. | Kernel recalculated public-table proportion=92.09% | Written limitations in source block: MISSING_CONTROL",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "The tRNA gene could lie in missing sequence or have been overlooked by the searches. Two actinomycete genera without detectable tRNA-Leu(UAA) still have UUAs inside conserved genes, so UUA could be translated anyway.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623008509"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623008448"
     },
     {
       "claim_id": "CC-302-C4",

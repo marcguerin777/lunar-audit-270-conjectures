@@ -4,11 +4,10 @@
   "title": "Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-280-1469598103658925773",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-280-1469598103658925761",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
     "PARTIALLY_SUPPORTED"
   ],
   "primary_bucket": "PARTIALLY_SUPPORTED",
@@ -61,10 +60,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:6FM1_vs_1GIM;RCSB_PDB:6FM1,1GIM",
       "data_used": "TMalign_3D:6FM1_vs_1GIM;RCSB_PDB:6FM1,1GIM [source: conj_280.json#ev-enzymes + figures/ev-enzymes-chart.svg sha256:760c93e9aeeb]",
-      "calculated_value": "Independent PDB 3D & numbering check (6FM1 PurZ vs 1GIM PurA): stated PurA-numbering Ser13 beside dGMP 2-amino group & Val273 at 2'-OH; recalculated TMalign 6FM1 vs 1GIM: aligned=317, RMSD=2.40 A, TM1=0.839, TM2=0.677 (>=0.50 Xu & Zhang 2010); 6FM1 binds DGP(dGMP)+ATP with SER14 aligned to PurA pos13, 1GIM binds IMP+GDP with ASP13 & VAL273 (no numbering contradiction) | Internal SVG label check (figures/ev-enzymes-chart.svg): 2 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent PDB 3D & TMalign check of 6FM1 (PurZ) vs 1GIM (PurA) confirms fold similarity (TM1=0.839, TM2=0.677 >= 0.50 Xu & Zhang 2010), ligands (DGP+ATP in 6FM1, IMP+GDP in 1GIM), and PurA-numbering alignment (ASP13/VAL273 in 1GIM vs SER14 in 6FM1). Unverified part: dGMP pocket fit of the Mesorhizobium loti ligase ESMFold2 model and exonuclease supply of dGMP were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-enzymes-chart.svg): 2 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -78,7 +77,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A modeled pocket does not establish the ligase\u2019s substrate, partly because the structure predictor could have memorized phage PurZ. Even the best of seven ligase models clashed with the Z precursor dGMP.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-280-0917-1469598103650587268"
+      "kernel_trace_id": "LUNAR-25.1-CLM-280-0917-1469598103650589461"
     },
     {
       "claim_id": "CC-280-C3",
@@ -117,10 +116,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:1XS1_vs_4XJC",
       "data_used": "TMalign_3D:1XS1_vs_4XJC [source: conj_280.json#ev-head + figures/ev-head-chart.svg sha256:3be1c400f294]",
-      "calculated_value": "Kernel proportion: 21/25 = 84.00% | Independent TMalign 3D superposition (1XS1_vs_4XJC): stated=membrane protein fold similarity (>=0.50), recalculated TM=0.931 (normalized by ref 4XJC (TM1=0.858), aligned=175, RMSD=1.34 A), delta=+0.431 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figures/ev-head-chart.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Kernel proportion: 21/25 = 84.00% | Verified part: Independent TMalign 1XS1 vs 4XJC confirms reference fold similarity (TM1=0.858, TM2=0.931 >= 0.50 Xu & Zhang 2010, aligned=175, RMSD=1.34 A). Unverified part: catalytic inactivity of the membrane protein's dCTP deaminase domain and exchange between cassettes were not independently verified -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-head-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 21,
       "n1": 25,
       "kernel_p1_bp": 8400,
@@ -134,7 +133,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The protein could be a membrane anchor rather than an effector, because no sensing or killing mechanism is known. The domain\u2019s inactivity is uncertain, because 68 of 300 ordinary dCTP deaminases also lack Glu138.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-280-0919-1469598103650015372"
+      "kernel_trace_id": "LUNAR-25.1-CLM-280-0919-1469598103650017565"
     }
   ]
 }

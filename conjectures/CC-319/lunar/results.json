@@ -4,9 +4,9 @@
   "title": "Some animal transposases may use a single \u03b1-helix to read both DNA turns of a nucleosome",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-319-1469598103616005800",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-319-1469598103616005841",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -82,13 +82,13 @@
       "cc_id": "CC-319",
       "block_id": "ev-structures",
       "claim_text": "Structural models suggest that the transposase helix can span both DNA turns of a nucleosome, although unrestrained models rarely place it on both covarying bases.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(UniProtKB:A0A6G0TTW6)",
-      "data_used": "DataExistenceOnly(UniProtKB:A0A6G0TTW6) [source: conj_319.json#ev-structures + figures/ev-structures-chart.svg sha256:2441e1a9efc7]",
-      "calculated_value": "Kernel matched contrast #1: 84/90 (93.33%) vs 2/15 (13.33%), delta=+80.00 pp, z=+7.45 | Kernel matched contrast #2: 15/18 (83.33%) vs 8/18 (44.44%), delta=+38.89 pp, z=+2.43 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-structures-chart.svg): 7 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A6G0TTW6_vs_1KX5",
+      "data_used": "TMalign_3D:AF-A0A6G0TTW6_vs_1KX5 [source: conj_319.json#ev-structures + figures/ev-structures-chart.svg sha256:2441e1a9efc7]",
+      "calculated_value": "Kernel matched contrast #1: 84/90 (93.33%) vs 2/15 (13.33%), delta=+80.00 pp, z=+7.45 | Kernel matched contrast #2: 15/18 (83.33%) vs 8/18 (44.44%), delta=+38.89 pp, z=+2.43 | Verified part: Independent TMalign 3D superposition (AF-A0A6G0TTW6 vs 1KX5): recalculated TM=0.303 (normalized by ref 1KX5 (TM1=0.176), aligned=66, RMSD=4.57 A), delta=-0.197 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-structures-chart.svg): 7 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 84,
       "n1": 90,
       "kernel_p1_bp": 9333,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Low-confidence structural models alone do not show that the transposase binds nucleosomes. The helix-containing domain also bridged two naked DNA duplexes in most predictions and fit them as well as it fit a nucleosome.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-319-1061-1469598103605832977"
+      "kernel_trace_id": "LUNAR-25.1-CLM-319-1061-1469598103605755861"
     },
     {
       "claim_id": "CC-319-C4",

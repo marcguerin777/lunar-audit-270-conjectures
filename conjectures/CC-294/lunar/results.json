@@ -4,9 +4,9 @@
   "title": "Copepod proteins with mirrored cysteine spacing may fold into exceptionally long \u03b2-hairpins held by disulfide ladders",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944413",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944454",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -82,13 +82,13 @@
       "cc_id": "CC-294",
       "block_id": "ev-models",
       "claim_text": "Structure models bring the mirrored cysteines of the two arms face to face, as required for a ladder of disulfides.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(RCSB_PDB_3D:1PG1; NCBI_RefSeq:XP_059082307.1)",
-      "data_used": "DataExistenceOnly(RCSB_PDB_3D:1PG1; NCBI_RefSeq:XP_059082307.1) [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
-      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation).",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A553NCY7_vs_1PG1",
+      "data_used": "TMalign_3D:AF-A0A553NCY7_vs_1PG1 [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
+      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent TMalign 3D superposition (AF-A0A553NCY7 vs 1PG1): recalculated TM=0.306 (normalized by ref 1PG1 (TM1=0.063), aligned=17, RMSD=1.85 A), delta=-0.194 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 13,
       "n1": 23,
       "kernel_p1_bp": 5652,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The disulfides are predicted, not measured, and predictors can mispair repetitive sequences. Chai-1 wrongly paired two copies of the same arm in three of four controls, so its models cannot show whether the arms pair.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631584965"
+      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631769266"
     },
     {
       "claim_id": "CC-294-C4",

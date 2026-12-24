@@ -4,15 +4,15 @@
   "title": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-247-1469598104094637337",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-247-1469598104094507514",
   "statuses": [
-    "CONFIRMED_BY_PUBLIC_DATA",
-    "COMPUTATIONALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED"
   ],
-  "primary_bucket": "CONFIRMED_BY_PUBLIC_DATA",
-  "experimental_maturity": "E2",
+  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
     "category": "NO_MATCH_FOUND",
@@ -113,10 +113,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A225DEG1_vs_2PYL",
       "data_used": "TMalign_3D:AF-A0A225DEG1_vs_2PYL [source: conj_247.json#ev-enzymes + figure.svg sha256:76bce7238026]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A225DEG1_vs_2PYL): stated=polymerase fold similarity (>=0.50), recalculated TM=0.768 (normalized by ref 2PYL, aligned=515, RMSD=4.13 A), delta=+0.268 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent TMalign AF-A0A225DEG1 vs 2PYL confirms polymerase fold similarity for 1 homolog (TM_ref=0.768 >= 0.50, Xu & Zhang 2010, aligned=515, RMSD=4.13 A). Unverified part: catalytic-residue retention across 570 aligned sequences and purifying selection (dN/dS) were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Conservation alone does not show that this polymerase, rather than host enzymes, copies the elements. The resolvase of the best-supported element, from *Planktothrix*, has a substitution at a catalytic residue, so it may be inactive.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104086951593"
+      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104086953786"
     }
   ]
 }

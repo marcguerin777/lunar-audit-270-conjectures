@@ -2,7 +2,7 @@
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
     "kernel_bytes": 9521092,
-    "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+    "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
     "determinism": "run1 == run2 (bit-for-bit identical QEMU serial logs)",
     "total_claims": 1083,
     "template_claims": 0
@@ -258,7 +258,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "MISSED_THRESHOLD;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A glutamate adduct could mimic the heavier residue, although pooled masses mostly argue against this. Several tests, including blind and open-mass searches, failed thresholds or missed the residue; one peat control sample expected to contain few *Solirubrobacterales* showed it equally often.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935073172"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935071327"
     },
     {
       "claim_id": "CC-004-C2",
@@ -314,7 +314,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Mass alone cannot establish homocysteate, because isomers and other formulas also fit. The residue could arise after translation, as other peat samples showed traces of its mass on methionine and mostly methionine-encoding reads at one site.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943987"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943926"
     },
     {
       "claim_id": "CC-004-C4",
@@ -1938,7 +1938,7 @@
       "kernel_ppm": 3,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Some peptides could come from glutamine codons in paralogs or a cryptic lineage, because the sampled males were not sequenced. Fewer genes than predicted gave peptides across or beyond a stop (26 rather than 36).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918517947"
+      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918518142"
     },
     {
       "claim_id": "CC-020-C2",
@@ -3433,10 +3433,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC",
       "data_used": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
-      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Independent TMalign 3D superposition (AF-A0A3M6UGL8_vs_3NIC): stated=Eco29kI fold similarity (>=0.50), recalculated TM=0.609 (normalized by ref 3NIC, aligned=147, RMSD=2.73 A), delta=+0.109 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Independent TMalign AF-A0A3M6UGL8 vs 3NIC (Eco29kI) confirms fold similarity (TM_ref=0.609 >= 0.50, Xu & Zhang 2010, aligned=147, RMSD=2.73 A). Unverified part: the survey proportion of stony corals (~half, 40/83) and retention of predicted catalytic residues across coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 40,
       "n1": 83,
       "kernel_p1_bp": 4819,
@@ -3450,7 +3450,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Many of the homologs could be decaying genes, because about 40% are disrupted or lack a catalytic residue. Structure models also failed to confirm Eco29kI family membership, supporting only the broader GIY-YIG fold (Fig. 2).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900277041"
+      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900279234"
     },
     {
       "claim_id": "CC-033-C2",
@@ -4693,7 +4693,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
       "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-insertions + figures/ev-insertions-chart.svg sha256:25decb1d71a3]",
-      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated=871/879 (99.09%) species with CGG-interrupted reading frames, recalculated=760/782 (97.19%) genomes with cgg_fs>0, delta=-1.90 pp (concordant near-ubiquity of CGG frameshifts across TANB77) | Kernel recalculated public-table proportion=97.18% | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Provenance: independent third-party public repo shirishpothi/orphan-codon-screen (Nov 2026, not Anthropic/Claude). Verified part: 760/782 (97.19%) TANB77 genomes have cgg_fs>0 vs stated 871/879 (99.09%, delta=-1.90 pp). Unverified part: non-overlapping species beyond n=782. | Kernel recalculated public-table proportion=97.18% | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -4710,7 +4710,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Sequence data cannot distinguish four-base reading from a +1 ribosomal frameshift, because both would yield the same protein; a frameshift, probably helped by the second glycine tRNA, is judged more likely. Codons that would allow tRNA slippage were overrepresented before the extra C, weakly favorin",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893809093"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893809032"
     },
     {
       "claim_id": "CC-043-C2",
@@ -4746,13 +4746,13 @@
       "cc_id": "CC-043",
       "block_id": "ev-trna",
       "claim_text": "Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
-      "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
-      "calculated_value": "Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated='most sampled species encode a second glycine tRNA (CGG reader)', recalculated standard cgg_reader detection=15/782 (1.92%), delta=-48.08 pp vs >50% majority threshold (discrepancy likely due to divergent tRNA missed by standard tRNAscan-SE; NOT confirmed) | Kernel recalculated public-table proportion=1.91% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
+      "public_data_sources": "Anthropic_published_text_and_SVG_only",
+      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
+      "calculated_value": "Audit note (CC-043-C3): the cgg_reader column in shirishpothi/orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv counts Arg:CCG (13) and Arg:TCG (2), NOT the second glycine tRNA. Neither orphan-codon-screen nor ry-xu/genome-research/cgg-skip-tanb77 provides a genome-wide census table of the second glycine tRNA; therefore this count was NOT recomputed. | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -4766,7 +4766,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Complementarity alone does not show four-base decoding, because the tRNA could first pair with CGG as a triplet. The tRNA was not found in one 16-species branch that retains at least 47 extra Cs.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894680677"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894681986"
     },
     {
       "claim_id": "CC-044-C1",
@@ -4833,10 +4833,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A836CIF6_vs_1CW0",
       "data_used": "TMalign_3D:AF-A0A836CIF6_vs_1CW0 [source: conj_44.json#ev-models + figures/ev-models-chart.svg sha256:2da9c4d06366]",
-      "calculated_value": "Kernel proportion: 6/12 = 50.00% | Independent TMalign 3D superposition (AF-A0A836CIF6_vs_1CW0): stated=nuclease fold similarity (>=0.50), recalculated TM=0.570 (normalized by ref 1CW0, aligned=124, RMSD=3.76 A), delta=+0.070 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figures/ev-models-chart.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Kernel proportion: 6/12 = 50.00% | Verified part: Independent TMalign AF-A0A836CIF6 vs 1CW0 confirms PD-(D/E)xK fold similarity for 1 representative homolog (TM_ref=0.570 >= 0.50, Xu & Zhang 2010, aligned=124, RMSD=3.76 A). Unverified part: all 24 confidently modeled ESM Atlas nuclease domains and the 375 unrelated control structures were not independently superposed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-models-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 6,
       "n1": 12,
       "kernel_p1_bp": 5000,
@@ -4850,7 +4850,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted fold alone does not establish DNA cutting or targeting. Most nuclease domains were modeled with low confidence and could fold differently, although 70 of these 73 also matched PD-(D/E)xK nucleases best.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-044-0172-1469598103893374254"
+      "kernel_trace_id": "LUNAR-25.1-CLM-044-0172-1469598103893376447"
     },
     {
       "claim_id": "CC-044-C4",
@@ -7154,11 +7154,11 @@
       "cc_id": "CC-069",
       "block_id": "ev-census",
       "claim_text": "Genome assemblies reveal thousands of candidate tRNA-type introns in Asgard protein-coding genes, and RNA contigs show exons joined at about 280 junctions.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Table:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
-      "data_used": "PriorArt_Repo_Table:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_69.json#ev-census + figures/ev-census-chart.svg sha256:530e3814ba5b]",
-      "calculated_value": "Kernel proportion: 11/16 = 68.75% | Independent public-table recomputation (genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv, n=3,666 archaea / 400 Asgard): stated='thousands of candidate tRNA-type introns in Asgard protein-coding genes'; recalculated=173/400 (43.25%) Asgard genomes carry candidate BHB introns, sum_obs=373 (strict=164; 996 across all 3,666 archaea) -> PARTIALLY_SUPPORTED (presence confirmed across 43.25% of Asgard, but strict BHB census yields hundreds rather than thousands) | Kernel recalculated public-table proportion=43.25% | Internal SVG label check (figures/ev-census-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
+      "public_data_sources": "ANTHROPIC_REPRODUCED_ANALYSIS:ry-xu/genome-research/archaeal-mrna-introns",
+      "data_used": "ANTHROPIC_REPRODUCED_ANALYSIS:ry-xu/genome-research/archaeal-mrna-introns [source: conj_69.json#ev-census + figures/ev-census-chart.svg sha256:530e3814ba5b]",
+      "calculated_value": "Kernel proportion: 11/16 = 68.75% | Provenance audit (CC-069-C1): ry-xu/genome-research/archaeal-mrna-introns/README.md explicitly states 'AI-generated. The genome scan, read analyses, artefact checks, and write-ups were produced by Claude (Anthropic)'. It is therefore an Anthropic/Claude-produced analysis (NOT independent public data). Its census tables (genomes_main.tsv: obs=996 archaea, 373 Asgard, 164 strict; genomes_wide.tsv: obs=112 archaea, 17 Asgard, 9 strict under Mintaka RULES.md) reproduce Claude's scan rather than independently confirming it. | Internal SVG label check (figures/ev-census-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 11,
@@ -7174,7 +7174,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A predicted motif does not demonstrate splicing. RNA exon junctions may include mapping or assembly artifacts; only 100 of 247 assessed both met the motif criterion and recurred in a second sequencing run.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-069-0255-1469598104005838323"
+      "kernel_trace_id": "LUNAR-25.1-CLM-069-0255-1469598104005739246"
     },
     {
       "claim_id": "CC-069-C2",
@@ -12718,7 +12718,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "B12 binding has not been measured, and the model still docked B12 when two site residues were replaced, so docking shows only an open pocket of the right shape. The model did not place DNA with confidence.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946464944"
+      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946465147"
     },
     {
       "claim_id": "CC-127-C1",
@@ -13345,10 +13345,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A835YZ04_vs_1UI0",
       "data_used": "TMalign_3D:AF-A0A835YZ04_vs_1UI0 [source: conj_133.json#ev-fold + figures/ev-fold-structure.svg sha256:9faf7b35c122]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A835YZ04_vs_1UI0): stated=TM-score 0.67, recalculated TM=0.661 (normalized by ref 1UI0, aligned=170, RMSD=3.68 A), delta=-0.009 vs 0.67, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figures/ev-fold-structure.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent TMalign AF-A0A835YZ04 vs 1UI0 confirms Vsr-nuclease fold similarity (stated TM=0.67, recalculated TM_ref=0.661, delta=-0.009, >=0.50 Xu & Zhang 2010, aligned=170, RMSD=3.68 A). Unverified part: faint DNA-glycosylase resemblance and fusion census across plankton arrays were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-fold-structure.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -13362,7 +13362,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Resemblance alone does not establish DNA binding or enzyme activity. A DNA-free model of one cryptophyte protein argues against TAL-like recognition, because its base-specifying residue lay farther from the coil axis than in TAL effectors.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-133-0476-1469598104070062809"
+      "kernel_trace_id": "LUNAR-25.1-CLM-133-0476-1469598104070065002"
     },
     {
       "claim_id": "CC-134-C1",
@@ -13670,7 +13670,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Proximity does not establish function, because a pocket could merely steer reactive iodine toward one aromatic ring. Other reference structures or alignments put some iodinated sites farther from the sugar, up to 13.8 \u00c5.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-136-0487-1469598104075005240"
+      "kernel_trace_id": "LUNAR-25.1-CLM-136-0487-1469598104075005187"
     },
     {
       "claim_id": "CC-136-C4",
@@ -17478,7 +17478,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The residue could be artifactually oxidized cysteine, which has the same mass. Decoy sequences outscored or tied the main match in three of its four spectra, although decoys also outscored about half of known peptides.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-180-0623-1469598104017494592"
+      "kernel_trace_id": "LUNAR-25.1-CLM-180-0623-1469598104017494539"
     },
     {
       "claim_id": "CC-180-C2",
@@ -18822,7 +18822,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted fold does not show that REC-2 binds or cuts DNA. Scores against unrelated folds reached the range of solved GIY-YIG domains, so the controls failed to separate cleanly.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-198-0671-1469598104137088184"
+      "kernel_trace_id": "LUNAR-25.1-CLM-198-0671-1469598104137088131"
     },
     {
       "claim_id": "CC-198-C3",
@@ -22921,10 +22921,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A225DEG1_vs_2PYL",
       "data_used": "TMalign_3D:AF-A0A225DEG1_vs_2PYL [source: conj_247.json#ev-enzymes + figure.svg sha256:76bce7238026]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A225DEG1_vs_2PYL): stated=polymerase fold similarity (>=0.50), recalculated TM=0.768 (normalized by ref 2PYL, aligned=515, RMSD=4.13 A), delta=+0.268 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent TMalign AF-A0A225DEG1 vs 2PYL confirms polymerase fold similarity for 1 homolog (TM_ref=0.768 >= 0.50, Xu & Zhang 2010, aligned=515, RMSD=4.13 A). Unverified part: catalytic-residue retention across 570 aligned sequences and purifying selection (dN/dS) were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -22938,7 +22938,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Conservation alone does not show that this polymerase, rather than host enzymes, copies the elements. The resolvase of the best-supported element, from *Planktothrix*, has a substitution at a catalytic residue, so it may be inactive.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104086951593"
+      "kernel_trace_id": "LUNAR-25.1-CLM-247-0818-1469598104086953786"
     },
     {
       "claim_id": "CC-250-C1",
@@ -24646,7 +24646,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The predicted architecture could reflect bias from iGluR templates, although the channel fold also appeared without them. The KcsA-like filter shape says nothing about potassium selectivity, because AlphaFold gives that shape to any TVGYG sequence.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-271-0879-1469598103659727419"
+      "kernel_trace_id": "LUNAR-25.1-CLM-271-0879-1469598103659727614"
     },
     {
       "claim_id": "CC-271-C3",
@@ -25486,7 +25486,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures do not establish Z-DNA binding, and the bacterial domains could instead recognize right-handed B-DNA. Three arbitrary three-residue combinations were even more enriched than the triad, and a structure search found weaker-than-predicted enrichment.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103647816290"
+      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103647816229"
     },
     {
       "claim_id": "CC-278-C2",
@@ -25581,10 +25581,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "RCSB_PDB_3D:5FPH",
       "data_used": "RCSB_PDB_3D:5FPH [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
-      "calculated_value": "Independent RCSB PDB 3D catalytic-residue identity check (5FPH): stated residues matched=Arg159,Glu106, Ca=2695, clashes(<2.0 A)=0 | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent RCSB PDB 3D coordinate check of 5FPH confirms reference residues Arg159 & Glu106 (Ca=2695, clashes<2.0 A=0). Unverified part: two-domain fold match and DALI Z-score=28 of sampled bacterial IRG predicted structures against mouse Irga6 were not independently recomputed -> PARTIALLY_SUPPORTED | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -25598,7 +25598,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A similar predicted fold does not establish IRG family membership, because related GTPases fold alike. With structural similarity normalized by bacterial domain length, mouse Irga6 barely beat the next best match (0.72 versus 0.69).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651488561"
+      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651490754"
     },
     {
       "claim_id": "CC-279-C3",
@@ -25693,10 +25693,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:6FM1_vs_1GIM;RCSB_PDB:6FM1,1GIM",
       "data_used": "TMalign_3D:6FM1_vs_1GIM;RCSB_PDB:6FM1,1GIM [source: conj_280.json#ev-enzymes + figures/ev-enzymes-chart.svg sha256:760c93e9aeeb]",
-      "calculated_value": "Independent PDB 3D & numbering check (6FM1 PurZ vs 1GIM PurA): stated PurA-numbering Ser13 beside dGMP 2-amino group & Val273 at 2'-OH; recalculated TMalign 6FM1 vs 1GIM: aligned=317, RMSD=2.40 A, TM1=0.839, TM2=0.677 (>=0.50 Xu & Zhang 2010); 6FM1 binds DGP(dGMP)+ATP with SER14 aligned to PurA pos13, 1GIM binds IMP+GDP with ASP13 & VAL273 (no numbering contradiction) | Internal SVG label check (figures/ev-enzymes-chart.svg): 2 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent PDB 3D & TMalign check of 6FM1 (PurZ) vs 1GIM (PurA) confirms fold similarity (TM1=0.839, TM2=0.677 >= 0.50 Xu & Zhang 2010), ligands (DGP+ATP in 6FM1, IMP+GDP in 1GIM), and PurA-numbering alignment (ASP13/VAL273 in 1GIM vs SER14 in 6FM1). Unverified part: dGMP pocket fit of the Mesorhizobium loti ligase ESMFold2 model and exonuclease supply of dGMP were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-enzymes-chart.svg): 2 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -25710,7 +25710,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A modeled pocket does not establish the ligase\u2019s substrate, partly because the structure predictor could have memorized phage PurZ. Even the best of seven ligase models clashed with the Z precursor dGMP.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-280-0917-1469598103650587268"
+      "kernel_trace_id": "LUNAR-25.1-CLM-280-0917-1469598103650589461"
     },
     {
       "claim_id": "CC-280-C3",
@@ -25749,10 +25749,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:1XS1_vs_4XJC",
       "data_used": "TMalign_3D:1XS1_vs_4XJC [source: conj_280.json#ev-head + figures/ev-head-chart.svg sha256:3be1c400f294]",
-      "calculated_value": "Kernel proportion: 21/25 = 84.00% | Independent TMalign 3D superposition (1XS1_vs_4XJC): stated=membrane protein fold similarity (>=0.50), recalculated TM=0.931 (normalized by ref 4XJC (TM1=0.858), aligned=175, RMSD=1.34 A), delta=+0.431 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figures/ev-head-chart.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Kernel proportion: 21/25 = 84.00% | Verified part: Independent TMalign 1XS1 vs 4XJC confirms reference fold similarity (TM1=0.858, TM2=0.931 >= 0.50 Xu & Zhang 2010, aligned=175, RMSD=1.34 A). Unverified part: catalytic inactivity of the membrane protein's dCTP deaminase domain and exchange between cassettes were not independently verified -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-head-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 21,
       "n1": 25,
       "kernel_p1_bp": 8400,
@@ -25766,7 +25766,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The protein could be a membrane anchor rather than an effector, because no sensing or killing mechanism is known. The domain\u2019s inactivity is uncertain, because 68 of 300 ordinary dCTP deaminases also lack Glu138.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-280-0919-1469598103650015372"
+      "kernel_trace_id": "LUNAR-25.1-CLM-280-0919-1469598103650017565"
     },
     {
       "claim_id": "CC-281-C1",
@@ -25998,13 +25998,13 @@
       "cc_id": "CC-283",
       "block_id": "ev-census",
       "claim_text": "Protein sequences and predicted structures indicate that five Fanzors of *Dolichomastix* and *Mataza* carry an N-terminal nucleotidyltransferase or methyltransferase domain.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(UniProtKB_Inactive:A0A7C4Z2G8)",
-      "data_used": "DataExistenceOnly(UniProtKB_Inactive:A0A7C4Z2G8) [source: conj_283.json#ev-census + figures/ev-census-chart.svg sha256:5fec4296c27e]",
-      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-census-chart.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A1R1YBG5_vs_1EMH",
+      "data_used": "TMalign_3D:AF-A0A1R1YBG5_vs_1EMH [source: conj_283.json#ev-census + figures/ev-census-chart.svg sha256:5fec4296c27e]",
+      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A1R1YBG5 vs 1EMH): recalculated TM=0.341 (normalized by ref 1EMH (TM1=0.305), aligned=134, RMSD=5.97 A), delta=-0.159 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-census-chart.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -26018,7 +26018,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The transferase domains could be passengers on Fanzors that merely cut DNA. All five fusions are incomplete in at least one domain, with two methyltransferases carrying degenerate SAM-binding sites where intact ones were expected.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-283-0928-1469598103655763386"
+      "kernel_trace_id": "LUNAR-25.1-CLM-283-0928-1469598103655691366"
     },
     {
       "claim_id": "CC-283-C2",
@@ -26810,11 +26810,11 @@
       "cc_id": "CC-291",
       "block_id": "ev-codons",
       "claim_text": "Alignments of conserved genes show frequent in-frame UAG codons in five gut bacteria and suggest that UAG encodes glutamate in the four that are Clostridia.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_024404275.1; PriorArt_Repo_Tables:genome-research/tag-bacteria/data/genomes)",
-      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCA_024404275.1; PriorArt_Repo_Tables:genome-research/tag-bacteria/data/genomes) [source: conj_291.json#ev-codons + figures/ev-codons-chart.svg sha256:344c94e1c9ed]",
-      "calculated_value": "Kernel matched contrast #1: 48/48 (100.00%) vs 90/92 (97.82%), delta=+2.18 pp, z=+1.03 | Kernel matched contrast #2: 11/11 (100.00%) vs 27/29 (93.10%), delta=+6.90 pp, z=+0.89 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG bar check (figures/ev-codons-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 3 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Genome_CDS:GCA_024404275.1",
+      "data_used": "NCBI_Genome_CDS:GCA_024404275.1 [source: conj_291.json#ev-codons + figures/ev-codons-chart.svg sha256:344c94e1c9ed]",
+      "calculated_value": "Kernel matched contrast #1: 48/48 (100.00%) vs 90/92 (97.82%), delta=+2.18 pp, z=+1.03 | Kernel matched contrast #2: 11/11 (100.00%) vs 27/29 (93.10%), delta=+6.90 pp, z=+0.89 | Verified part: Independent codon-counting recomputation on downloaded NCBI CDS file GCA_024404275.1_cds_from_genomic.fna.gz (1,624 CDSs, 474,268 codons): recalculated 56 internal in-frame TAG codons (11.8 per 100,000 codons) alongside 140 terminal TAG stops (vs 655 TAA, 690 TGA). Unverified part: conserved-gene alignments across all five gut bacteria species were not independently recomputed -> PARTIALLY_SUPPORTED | Kernel recalculated public-table proportion=3.44% | Internal SVG bar check (figures/ev-codons-chart.svg): bar=100.00% vs text=100.00% (delta=0.000 pp; 3 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 48,
@@ -26830,7 +26830,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Alignments alone cannot rule out that UAG is merely read through or encodes another amino acid. Between assemblies of the bacterium ZC3RG03, UAG was exchanged about as often with CAG (glutamine) as with GAG (glutamate).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-291-0957-1469598103647228007"
+      "kernel_trace_id": "LUNAR-25.1-CLM-291-0957-1469598103647236226"
     },
     {
       "claim_id": "CC-291-C2",
@@ -27202,13 +27202,13 @@
       "cc_id": "CC-294",
       "block_id": "ev-models",
       "claim_text": "Structure models bring the mirrored cysteines of the two arms face to face, as required for a ladder of disulfides.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(RCSB_PDB_3D:1PG1; NCBI_RefSeq:XP_059082307.1)",
-      "data_used": "DataExistenceOnly(RCSB_PDB_3D:1PG1; NCBI_RefSeq:XP_059082307.1) [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
-      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation).",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A553NCY7_vs_1PG1",
+      "data_used": "TMalign_3D:AF-A0A553NCY7_vs_1PG1 [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
+      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent TMalign 3D superposition (AF-A0A553NCY7 vs 1PG1): recalculated TM=0.306 (normalized by ref 1PG1 (TM1=0.063), aligned=17, RMSD=1.85 A), delta=-0.194 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 13,
       "n1": 23,
       "kernel_p1_bp": 5652,
@@ -27222,7 +27222,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The disulfides are predicted, not measured, and predictors can mispair repetitive sequences. Chai-1 wrongly paired two copies of the same arm in three of four controls, so its models cannot show whether the arms pair.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631584965"
+      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631769266"
     },
     {
       "claim_id": "CC-294-C4",
@@ -27905,7 +27905,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv",
       "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/stop_codon_use.tsv,clade_check.tsv [source: conj_302.json#ev-ends + figures/ev-ends-chart.svg sha256:fe744262a704]",
-      "calculated_value": "Independent public-table recomputation (reports-tta-stop-codon/results/stop_codon_use.tsv & clade_check.tsv): stated=UUA serves as stop codon at gene ends in Polyangiaceae clade; recalculated=22,412/243,984 (9.19%) genes terminate at TTA/UUA under table 23 across 36 genomes, and 8/20 clade genomes gain CheckM2 completeness under table 23 (up to +13.64 pp, specificity up to +13.13 pp) | Kernel recalculated public-table proportion=9.18% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Provenance: independent third-party public repo Cryomics-Lab/reports-tta-stop-codon (R. Eric Collins, Dec 2026, not Anthropic/Claude). Verified part: 22,412/243,984 (9.19%) genes terminate at TTA under table 23; 8/20 clade genomes gain CheckM2 completeness (up to +13.64 pp). Unverified part: actinomycete outgroup comparison. | Kernel recalculated public-table proportion=9.18% | Internal SVG label check (figures/ev-ends-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -27922,7 +27922,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Apparent gene ends could reflect readthrough or ribosome rescue rather than termination. UUA marked gene ends less consistently (as low as 48%) in two of five clade genera, although each was represented by one low-quality genome.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623500384"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0996-1469598103623500331"
     },
     {
       "claim_id": "CC-302-C2",
@@ -27961,7 +27961,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv",
       "data_used": "PriorArt_Repo_Table:reports-tta-stop-codon/results/clade_check.tsv,leu_taa.tsv [source: conj_302.json#ev-trna + figure.svg sha256:6c8e51d8f277]",
-      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Independent public-table recomputation (reports-tta-stop-codon/results/clade_check.tsv & leu_taa.tsv): stated=Polyangiaceae clade lacks tRNA-Leu(UAA) while outgroups retain it (370/394 = 93.91%); recalculated=8/8 (100.00%) table-23-gaining clade genomes have Leu_TAA=0, and 233/253 (92.09%) surveyed genomes retain Leu_TAA>=1 (delta=-1.82 pp vs 93.91%, concordant) | Kernel recalculated public-table proportion=92.09% | Written limitations in source block: MISSING_CONTROL",
+      "calculated_value": "Kernel proportion: 370/394 = 93.90% | Provenance: independent third-party public repo Cryomics-Lab/reports-tta-stop-codon (R. Eric Collins, Dec 2026, not Anthropic/Claude). Verified part: 8/8 (100.0%) table-23-gaining clade genomes have Leu_TAA=0; 233/253 (92.09%) surveyed genomes retain Leu_TAA>=1 vs stated 370/394 (93.91%, delta=-1.82 pp). Unverified part: full 394-genome panel. | Kernel recalculated public-table proportion=92.09% | Written limitations in source block: MISSING_CONTROL",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -27978,7 +27978,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "The tRNA gene could lie in missing sequence or have been overlooked by the searches. Two actinomycete genera without detectable tRNA-Leu(UAA) still have UUAs inside conserved genes, so UUA could be translated anyway.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623008509"
+      "kernel_trace_id": "LUNAR-25.1-CLM-302-0998-1469598103623008448"
     },
     {
       "claim_id": "CC-302-C4",
@@ -28826,13 +28826,13 @@
       "cc_id": "CC-311",
       "block_id": "ev-folds",
       "claim_text": "In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and phage RNA polymerases.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_311.json#ev-folds + figures/ev-folds-chart.svg sha256:dd646ee4c97d]",
-      "calculated_value": "Internal SVG label check (figures/ev-folds-chart.svg): 8 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A0T6A308_vs_5IJL",
+      "data_used": "TMalign_3D:AF-A0A0T6A308_vs_5IJL [source: conj_311.json#ev-folds + figures/ev-folds-chart.svg sha256:dd646ee4c97d]",
+      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A0T6A308 vs 5IJL): recalculated TM=0.216 (normalized by model AF-A0A0T6A308 (TM2=0.191), aligned=282, RMSD=8.67 A), delta=-0.284 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed); UniProtKB currency warning: cited accession inactive in current UniProtKB (AlphaFold DB v6 model used). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-folds-chart.svg): 8 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -28846,7 +28846,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The similarity scores rest on a model with low confidence overall, though higher at the active site. Sequence searches failed to link the family to known polymerases, and structure searches failed for some members, including the *Nostoc* protein.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-311-1029-1469598103614304838"
+      "kernel_trace_id": "LUNAR-25.1-CLM-311-1029-1469598103614471540"
     },
     {
       "claim_id": "CC-311-C4",
@@ -29529,10 +29529,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "RCSB_PDB_3D:7NAK",
       "data_used": "RCSB_PDB_3D:7NAK [source: conj_317.json#ev-folds + figure.svg sha256:51ee40bcb5de]",
-      "calculated_value": "Independent RCSB PDB 3D catalytic-residue identity check (7NAK): stated residues matched=Glu642, Ca=1120, clashes(<2.0 A)=0",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Verified part: Independent RCSB PDB 3D coordinate check of 7NAK (SARM1 TIR) confirms reference catalytic residue Glu642 (Ca=1120, clashes<2.0 A=0). Unverified part: full 6-residue active-site superposition of the predicted Psychromarinibacter halotolerans HET structure onto 7NAK was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -29546,7 +29546,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted active site alone does not show that bacterial HET cleaves NAD+. Structure predictions showed no docking of HET with Thoeris proteins from the same locus (0 of 33 pairs), although this test was weak.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620658975"
+      "kernel_trace_id": "LUNAR-25.1-CLM-317-1054-1469598103620661160"
     },
     {
       "claim_id": "CC-318-C1",
@@ -29582,13 +29582,13 @@
       "cc_id": "CC-318",
       "block_id": "ev-fold",
       "claim_text": "Structure models predict a zinc-binding deaminase fold that only weakly resembles known deaminases, and the fused UNG retains its catalytic residues.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
-      "calculated_value": "Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ",
+      "data_used": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
+      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A8J2SEF5 vs 1AKZ): recalculated TM=0.938 (normalized by ref 1AKZ (TM1=0.236), aligned=222, RMSD=1.51 A), delta=+0.438 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> PASS (>=0.50). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -29602,7 +29602,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Structure models alone do not show that the predicted deaminase is active or targets DNA. Searches of three databases failed to confirm the deaminase fold, and one scored it within the range of unrelated controls.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607003873"
+      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607176691"
     },
     {
       "claim_id": "CC-318-C3",
@@ -29722,13 +29722,13 @@
       "cc_id": "CC-319",
       "block_id": "ev-structures",
       "claim_text": "Structural models suggest that the transposase helix can span both DNA turns of a nucleosome, although unrestrained models rarely place it on both covarying bases.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(UniProtKB:A0A6G0TTW6)",
-      "data_used": "DataExistenceOnly(UniProtKB:A0A6G0TTW6) [source: conj_319.json#ev-structures + figures/ev-structures-chart.svg sha256:2441e1a9efc7]",
-      "calculated_value": "Kernel matched contrast #1: 84/90 (93.33%) vs 2/15 (13.33%), delta=+80.00 pp, z=+7.45 | Kernel matched contrast #2: 15/18 (83.33%) vs 8/18 (44.44%), delta=+38.89 pp, z=+2.43 | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-structures-chart.svg): 7 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A6G0TTW6_vs_1KX5",
+      "data_used": "TMalign_3D:AF-A0A6G0TTW6_vs_1KX5 [source: conj_319.json#ev-structures + figures/ev-structures-chart.svg sha256:2441e1a9efc7]",
+      "calculated_value": "Kernel matched contrast #1: 84/90 (93.33%) vs 2/15 (13.33%), delta=+80.00 pp, z=+7.45 | Kernel matched contrast #2: 15/18 (83.33%) vs 8/18 (44.44%), delta=+38.89 pp, z=+2.43 | Verified part: Independent TMalign 3D superposition (AF-A0A6G0TTW6 vs 1KX5): recalculated TM=0.303 (normalized by ref 1KX5 (TM1=0.176), aligned=66, RMSD=4.57 A), delta=-0.197 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-structures-chart.svg): 7 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 84,
       "n1": 90,
       "kernel_p1_bp": 9333,
@@ -29742,7 +29742,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Low-confidence structural models alone do not show that the transposase binds nucleosomes. The helix-containing domain also bridged two naked DNA duplexes in most predictions and fit them as well as it fit a nucleosome.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-319-1061-1469598103605832977"
+      "kernel_trace_id": "LUNAR-25.1-CLM-319-1061-1469598103605755861"
     },
     {
       "claim_id": "CC-319-C4",

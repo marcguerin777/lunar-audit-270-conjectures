@@ -4,7 +4,7 @@
   "title": "Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-067-1469598103880558763",
   "statuses": [

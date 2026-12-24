@@ -4,7 +4,7 @@
   "title": "Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-198-1469598104013525024",
   "statuses": [
@@ -73,7 +73,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A predicted fold does not show that REC-2 binds or cuts DNA. Scores against unrelated folds reached the range of solved GIY-YIG domains, so the controls failed to separate cleanly.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-198-0671-1469598104137088184"
+      "kernel_trace_id": "LUNAR-25.1-CLM-198-0671-1469598104137088131"
     },
     {
       "claim_id": "CC-198-C3",

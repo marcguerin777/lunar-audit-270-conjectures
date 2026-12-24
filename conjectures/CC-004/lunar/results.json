@@ -4,7 +4,7 @@
   "title": "Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-004-1469598103934866128",
   "statuses": [
@@ -46,7 +46,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "MISSED_THRESHOLD;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A glutamate adduct could mimic the heavier residue, although pooled masses mostly argue against this. Several tests, including blind and open-mass searches, failed thresholds or missed the residue; one peat control sample expected to contain few *Solirubrobacterales* showed it equally often.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935073172"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935071327"
     },
     {
       "claim_id": "CC-004-C2",
@@ -102,7 +102,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Mass alone cannot establish homocysteate, because isomers and other formulas also fit. The residue could arise after translation, as other peat samples showed traces of its mass on methionine and mostly methionine-encoding reads at one site.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943987"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943926"
     },
     {
       "claim_id": "CC-004-C4",

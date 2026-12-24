@@ -4,9 +4,9 @@
   "title": "The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-069-1469598103999999068",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-069-1469598103999999029",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,11 +26,11 @@
       "cc_id": "CC-069",
       "block_id": "ev-census",
       "claim_text": "Genome assemblies reveal thousands of candidate tRNA-type introns in Asgard protein-coding genes, and RNA contigs show exons joined at about 280 junctions.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Table:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv",
-      "data_used": "PriorArt_Repo_Table:genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv [source: conj_69.json#ev-census + figures/ev-census-chart.svg sha256:530e3814ba5b]",
-      "calculated_value": "Kernel proportion: 11/16 = 68.75% | Independent public-table recomputation (genome-research/archaeal-mrna-introns/data/census/genomes_main.tsv, n=3,666 archaea / 400 Asgard): stated='thousands of candidate tRNA-type introns in Asgard protein-coding genes'; recalculated=173/400 (43.25%) Asgard genomes carry candidate BHB introns, sum_obs=373 (strict=164; 996 across all 3,666 archaea) -> PARTIALLY_SUPPORTED (presence confirmed across 43.25% of Asgard, but strict BHB census yields hundreds rather than thousands) | Kernel recalculated public-table proportion=43.25% | Internal SVG label check (figures/ev-census-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
+      "public_data_sources": "ANTHROPIC_REPRODUCED_ANALYSIS:ry-xu/genome-research/archaeal-mrna-introns",
+      "data_used": "ANTHROPIC_REPRODUCED_ANALYSIS:ry-xu/genome-research/archaeal-mrna-introns [source: conj_69.json#ev-census + figures/ev-census-chart.svg sha256:530e3814ba5b]",
+      "calculated_value": "Kernel proportion: 11/16 = 68.75% | Provenance audit (CC-069-C1): ry-xu/genome-research/archaeal-mrna-introns/README.md explicitly states 'AI-generated. The genome scan, read analyses, artefact checks, and write-ups were produced by Claude (Anthropic)'. It is therefore an Anthropic/Claude-produced analysis (NOT independent public data). Its census tables (genomes_main.tsv: obs=996 archaea, 373 Asgard, 164 strict; genomes_wide.tsv: obs=112 archaea, 17 Asgard, 9 strict under Mintaka RULES.md) reproduce Claude's scan rather than independently confirming it. | Internal SVG label check (figures/ev-census-chart.svg): 6 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 11,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A predicted motif does not demonstrate splicing. RNA exon junctions may include mapping or assembly artifacts; only 100 of 247 assessed both met the motif criterion and recurred in a second sequencing run.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-069-0255-1469598104005838323"
+      "kernel_trace_id": "LUNAR-25.1-CLM-069-0255-1469598104005739246"
     },
     {
       "claim_id": "CC-069-C2",

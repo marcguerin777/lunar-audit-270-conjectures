@@ -1,10 +1,10 @@
 # CC-043 — A natural glycine tRNA may read four-base codons in an order of gut bacteria
 
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
-- **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE, PRIOR_ART_FOUND
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT_EVIDENCE, PRIOR_ART_FOUND
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 2/3
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-043-1469598103891685085`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-043-1469598103891685044`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: PRIOR_ART_FOUND (patent_disclosure; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,6 +19,6 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-043-C1` | `ev-insertions` | Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is inte | **PARTIALLY_SUPPORTED** | Kernel proportion: 871/879 = 99.08% | Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stat | `LUNAR-25.1-CLM-043-0167-1469598103893809093` |
+| `CC-043-C1` | `ev-insertions` | Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is inte | **PARTIALLY_SUPPORTED** | Kernel proportion: 871/879 = 99.08% | Provenance: independent third-party public repo shirishpothi/orphan-codon-screen (Nov 2026, not Anthropic/Claude). Verifie | `LUNAR-25.1-CLM-043-0167-1469598103893809032` |
 | `CC-043-C2` | `ev-methylation` | Methylation signals in nanopore reads suggest that some DNA methyltransferase genes yield active enz | **INSUFFICIENT_EVIDENCE** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-043-0168-1469598103894668566` |
-| `CC-043-C3` | `ev-trna` | Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair  | **PARTIALLY_SUPPORTED** | Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated='most sampled species encode a seco | `LUNAR-25.1-CLM-043-0169-1469598103894680677` |
+| `CC-043-C3` | `ev-trna` | Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair  | **COMPUTATIONALLY_SUPPORTED** | Audit note (CC-043-C3): the cgg_reader column in shirishpothi/orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv counts Arg:CCG (13) and Arg:TCG (2), NOT the | `LUNAR-25.1-CLM-043-0169-1469598103894681986` |

@@ -4,13 +4,13 @@
   "title": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-033-1469598103914581369",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-033-1469598103914581367",
   "statuses": [
     "EXPERIMENTALLY_CONFIRMED",
-    "CONFIRMED_BY_PUBLIC_DATA",
     "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED",
     "INSUFFICIENT_EVIDENCE"
   ],
   "primary_bucket": "EXPERIMENTALLY_CONFIRMED",
@@ -31,10 +31,10 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC",
       "data_used": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
-      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Independent TMalign 3D superposition (AF-A0A3M6UGL8_vs_3NIC): stated=Eco29kI fold similarity (>=0.50), recalculated TM=0.609 (normalized by ref 3NIC, aligned=147, RMSD=2.73 A), delta=+0.109 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50) | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R1 (INDEPENDENT_PUBLIC_DATA): Claim quantity/identity directly recalculated on independent public data, compared with stated value, concordant under sourced thresholds (<=10 ppm Cox & Mann 2008; TM-score >=0.50 Xu & Zhang 2010; exact public-table count), and free of caveats or inactive accessions.",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "verdict_code": 1,
+      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Independent TMalign AF-A0A3M6UGL8 vs 3NIC (Eco29kI) confirms fold similarity (TM_ref=0.609 >= 0.50, Xu & Zhang 2010, aligned=147, RMSD=2.73 A). Unverified part: the survey proportion of stony corals (~half, 40/83) and retention of predicted catalytic residues across coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 40,
       "n1": 83,
       "kernel_p1_bp": 4819,
@@ -48,7 +48,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Many of the homologs could be decaying genes, because about 40% are disrupted or lack a catalytic residue. Structure models also failed to confirm Eco29kI family membership, supporting only the broader GIY-YIG fold (Fig. 2).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900277041"
+      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900279234"
     },
     {
       "claim_id": "CC-033-C2",

@@ -4,7 +4,7 @@
   "title": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-126-1469598103943230290",
   "statuses": [
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "B12 binding has not been measured, and the model still docked B12 when two site residues were replaced, so docking shows only an open pocket of the right shape. The model did not place DNA with confidence.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946464944"
+      "kernel_trace_id": "LUNAR-25.1-CLM-126-0453-1469598103946465147"
     }
   ]
 }

@@ -4,9 +4,9 @@
   "title": "Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733392",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733433",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -82,13 +82,13 @@
       "cc_id": "CC-311",
       "block_id": "ev-folds",
       "claim_text": "In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and phage RNA polymerases.",
-      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
-      "public_data_sources": "Anthropic_published_text_and_SVG_only",
-      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_311.json#ev-folds + figures/ev-folds-chart.svg sha256:dd646ee4c97d]",
-      "calculated_value": "Internal SVG label check (figures/ev-folds-chart.svg): 8 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A0T6A308_vs_5IJL",
+      "data_used": "TMalign_3D:AF-A0A0T6A308_vs_5IJL [source: conj_311.json#ev-folds + figures/ev-folds-chart.svg sha256:dd646ee4c97d]",
+      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A0T6A308 vs 5IJL): recalculated TM=0.216 (normalized by model AF-A0A0T6A308 (TM2=0.191), aligned=282, RMSD=8.67 A), delta=-0.284 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> BELOW_THRESHOLD (<0.50, NOT confirmed); UniProtKB currency warning: cited accession inactive in current UniProtKB (AlphaFold DB v6 model used). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-folds-chart.svg): 8 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The similarity scores rest on a model with low confidence overall, though higher at the active site. Sequence searches failed to link the family to known polymerases, and structure searches failed for some members, including the *Nostoc* protein.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-311-1029-1469598103614304838"
+      "kernel_trace_id": "LUNAR-25.1-CLM-311-1029-1469598103614471540"
     },
     {
       "claim_id": "CC-311-C4",

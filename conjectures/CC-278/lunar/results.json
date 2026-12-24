@@ -4,7 +4,7 @@
   "title": "Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-278-1469598103656925956",
   "statuses": [
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures do not establish Z-DNA binding, and the bacterial domains could instead recognize right-handed B-DNA. Three arbitrary three-residue combinations were even more enriched than the triad, and a structure search found weaker-than-predicted enrichment.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103647816290"
+      "kernel_trace_id": "LUNAR-25.1-CLM-278-0909-1469598103647816229"
     },
     {
       "claim_id": "CC-278-C2",

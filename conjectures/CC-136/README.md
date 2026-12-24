@@ -3,7 +3,7 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4`)
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,521,092 bytes, SHA-256 `17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317`)
 - **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-136-1469598104067392750`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=3, related_lit; absence of database hits does not establish novelty)
@@ -21,5 +21,5 @@
 |:---|:---|:---|:---|:---|:---|
 | `CC-136-C1` | `ev-seawater` | In seawater mass spectra, mostly from one dataset, nine residues of exported bacterial proteins alwa | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 35/55 = 63.63% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global geno | `LUNAR-25.1-CLM-136-0485-1469598104075358492` |
 | `CC-136-C2` | `ev-cultures` | Mass spectra from *Cellulophaga* cultures, two soils, and one bog show that iodination, mostly of si | **PARTIALLY_SUPPORTED** | Kernel proportion: 5/10 = 50.00% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genom | `LUNAR-25.1-CLM-136-0486-1469598104075313756` |
-| `CC-136-C3` | `ev-pockets` | In protein models superposed on selected reference structures, five of the iodinated seawater trypto | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 5/5 (100.00%) vs 3/15 (20.00%), delta=+80.00 pp, z=+3.16 | Independent 3D coordinate & TMalign check AF-A0A2E9RBD2(170-353) vs 5J6Y( | `LUNAR-25.1-CLM-136-0487-1469598104075005240` |
+| `CC-136-C3` | `ev-pockets` | In protein models superposed on selected reference structures, five of the iodinated seawater trypto | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 5/5 (100.00%) vs 3/15 (20.00%), delta=+80.00 pp, z=+3.16 | Independent 3D coordinate & TMalign check AF-A0A2E9RBD2(170-353) vs 5J6Y( | `LUNAR-25.1-CLM-136-0487-1469598104075005187` |
 | `CC-136-C4` | `ev-genomes` | Genomes that encode the iodinated seawater proteins often contain candidate genes for iodination but | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 40/576 = 6.94% | `LUNAR-25.1-CLM-136-0488-1469598104075176269` |

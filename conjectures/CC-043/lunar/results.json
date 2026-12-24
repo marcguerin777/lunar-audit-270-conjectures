@@ -4,10 +4,11 @@
   "title": "A natural glycine tRNA may read four-base codons in an order of gut bacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
   "kernel_bytes": 9521092,
-  "kernel_sha256": "a5c59cc29e9e05dc59ffeacf5e5e68b27c3fb4fc044f17aaa166431e9b764ac4",
+  "kernel_sha256": "17f3fbeddd28a3bab2621eca3b0c491435835c0a673bc895048f6cb43a5eb317",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-043-1469598103891685085",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-043-1469598103891685044",
   "statuses": [
+    "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED",
     "INSUFFICIENT_EVIDENCE",
     "PRIOR_ART_FOUND"
@@ -30,7 +31,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
       "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-insertions + figures/ev-insertions-chart.svg sha256:25decb1d71a3]",
-      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated=871/879 (99.09%) species with CGG-interrupted reading frames, recalculated=760/782 (97.19%) genomes with cgg_fs>0, delta=-1.90 pp (concordant near-ubiquity of CGG frameshifts across TANB77) | Kernel recalculated public-table proportion=97.18% | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "calculated_value": "Kernel proportion: 871/879 = 99.08% | Provenance: independent third-party public repo shirishpothi/orphan-codon-screen (Nov 2026, not Anthropic/Claude). Verified part: 760/782 (97.19%) TANB77 genomes have cgg_fs>0 vs stated 871/879 (99.09%, delta=-1.90 pp). Unverified part: non-overlapping species beyond n=782. | Kernel recalculated public-table proportion=97.18% | Internal SVG bar check (figures/ev-insertions-chart.svg): bar=100.00% vs text=99.09% (delta=0.910 pp; 1 bars) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -47,7 +48,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Sequence data cannot distinguish four-base reading from a +1 ribosomal frameshift, because both would yield the same protein; a frameshift, probably helped by the second glycine tRNA, is judged more likely. Codons that would allow tRNA slippage were overrepresented before the extra C, weakly favorin",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893809093"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0167-1469598103893809032"
     },
     {
       "claim_id": "CC-043-C2",
@@ -83,13 +84,13 @@
       "cc_id": "CC-043",
       "block_id": "ev-trna",
       "claim_text": "Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv",
-      "data_used": "PriorArt_Repo_Table:orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
-      "calculated_value": "Independent public-table recomputation (orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv, n=782 TANB77 genomes): stated='most sampled species encode a second glycine tRNA (CGG reader)', recalculated standard cgg_reader detection=15/782 (1.92%), delta=-48.08 pp vs >50% majority threshold (discrepancy likely due to divergent tRNA missed by standard tRNAscan-SE; NOT confirmed) | Kernel recalculated public-table proportion=1.91% | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
+      "public_data_sources": "Anthropic_published_text_and_SVG_only",
+      "data_used": "Anthropic_published_text_and_SVG_only [source: conj_43.json#ev-trna + figure.svg sha256:16d6b5c67bba]",
+      "calculated_value": "Audit note (CC-043-C3): the cgg_reader column in shirishpothi/orphan-codon-screen/findings/tanb77_cgg_by_genome.tsv counts Arg:CCG (13) and Arg:TCG (2), NOT the second glycine tRNA. Neither orphan-codon-screen nor ry-xu/genome-research/cgg-skip-tanb77 provides a genome-wide census table of the second glycine tRNA; therefore this count was NOT recomputed. | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -103,7 +104,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Complementarity alone does not show four-base decoding, because the tRNA could first pair with CGG as a triplet. The tRNA was not found in one 16-species branch that retains at least 47 extra Cs.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894680677"
+      "kernel_trace_id": "LUNAR-25.1-CLM-043-0169-1469598103894681986"
     }
   ]
 }
