@@ -3,10 +3,10 @@
   "cid": 279,
   "title": "The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9526357,
-  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
+  "kernel_bytes": 9527800,
+  "kernel_sha256": "3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891035",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-279-1469598103659890994",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -54,13 +54,13 @@
       "cc_id": "CC-279",
       "block_id": "ev-structure",
       "claim_text": "Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1M7MKD6_vs_1TPZ(A),5FPH(A)",
-      "data_used": "TMalign_3D:AF-A0A1M7MKD6_vs_1TPZ(A),5FPH(A) [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
-      "calculated_value": "Verified part: Independent chain-specific TMalign of bacterial IRG model AF-A0A1M7MKD6 against mouse Irga6 1TPZ(chain A) reproduces published score (aligned=335, RMSD=4.16 A, TM_model=0.726, TM_ref=0.688 vs published 0.68; >=0.50 Xu & Zhang 2010; verified in NebulaQ) and against 5FPH(chain A) gives aligned=332, RMSD=3.89 A, TM_model=0.743, TM_ref=0.718. Unverified part: full sampled bacterial IRG panel and DALI Z-score=28 were not independently recomputed -> PARTIALLY_SUPPORTED | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "RCSB_PDB:1TPZ,5FPH;AlphaFold_DB_v6:AF-A0A1M7MKD6",
+      "data_used": "RCSB_PDB:1TPZ,5FPH;AlphaFold_DB_v6:AF-A0A1M7MKD6 [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
+      "calculated_value": "Removed from INDEPENDENT_PUBLIC_DATA (v10): the published 319-residue TM=0.68/0.77 comparison is the Caldimonas tepidiphila IRG ESMFold2 model (347 aa) against 5FPH(A), not Flavobacterium saccharophilum AF-A0A1M7MKD6 (371 aa). The Caldimonas ESMFold2 model was not independently obtained. | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -74,7 +74,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A similar predicted fold does not establish IRG family membership, because related GTPases fold alike. With structural similarity normalized by bacterial domain length, mouse Irga6 barely beat the next best match (0.72 versus 0.69).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651627179"
+      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651493894"
     },
     {
       "claim_id": "CC-279-C3",

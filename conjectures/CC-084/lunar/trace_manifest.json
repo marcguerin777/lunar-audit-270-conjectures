@@ -1,8 +1,8 @@
 {
   "cc_id": "CC-084",
   "conjecture_trace_id": "LUNAR-25.1-C270V6-084-1469598103984984612",
-  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
-  "kernel_bytes": 9526357,
+  "kernel_sha256": "3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe",
+  "kernel_bytes": 9527800,
   "claim_traces": {
     "CC-084-C1": "LUNAR-25.1-CLM-084-0311-1469598103986422873",
     "CC-084-C2": "LUNAR-25.1-CLM-084-0312-1469598103986490708",

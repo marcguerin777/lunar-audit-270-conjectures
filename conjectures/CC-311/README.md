@@ -3,8 +3,8 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,526,357 bytes, SHA-256 `74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-311-1469598103623733433`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,527,800 bytes, SHA-256 `3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-311-1469598103623733392`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=452, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -21,5 +21,5 @@
 |:---|:---|:---|:---|:---|:---|
 | `CC-311-C1` | `ev-cluster` | In genomes of *Nostoc* and of *Chloracidobacterium* relatives, injection-system gene clusters encode | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-311-1027-1469598103614284223` |
 | `CC-311-C2` | `ev-domains` | Profile searches show that one *Nostoc* polymerase and homologs from at least two other bacterial ph | **COMPUTATIONALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-311-1028-1469598103614295662` |
-| `CC-311-C3` | `ev-folds` | In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and  | **PARTIALLY_SUPPORTED** | Verified part: Independent TMalign 3D superposition (AF-A0A0T6A308 vs 5IJL): recalculated TM=0.216 (normalized by model AF-A0A0T6A308 (TM2=0.191), aligned=282,  | `LUNAR-25.1-CLM-311-1029-1469598103614471540` |
+| `CC-311-C3` | `ev-folds` | In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and  | **COMPUTATIONALLY_SUPPORTED** | Removed from INDEPENDENT_PUBLIC_DATA (v10): ev-folds compares active-site 28 A regions of Fulvivirga marina (A0A937FU57) / Corallococcus (A0A3A8GD31) against QD | `LUNAR-25.1-CLM-311-1029-1469598103614304838` |
 | `CC-311-C4` | `ev-site` | Sequence alignments show that this core also retains the catalytic residues expected of an active po | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 109/113 = 96.46% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global ge | `LUNAR-25.1-CLM-311-1030-1469598103614145600` |

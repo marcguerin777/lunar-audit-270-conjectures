@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9526357,
-    "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
+    "kernel_bytes": 9527800,
+    "kernel_sha256": "3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -1163,7 +1163,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-076-1469598103993236499"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-076-1469598103993236532"
     },
     {
       "cc_id": "CC-077",
@@ -3883,7 +3883,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891035"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659890994"
     },
     {
       "cc_id": "CC-280",
@@ -4376,7 +4376,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733433"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733392"
     },
     {
       "cc_id": "CC-312",
@@ -4486,8 +4486,8 @@
       "title": "A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -4495,7 +4495,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-318-1469598103629292876"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-318-1469598103629291666"
     },
     {
       "cc_id": "CC-319",

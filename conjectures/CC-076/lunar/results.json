@@ -3,10 +3,10 @@
   "cid": 76,
   "title": "Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9526357,
-  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
+  "kernel_bytes": 9527800,
+  "kernel_sha256": "3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-076-1469598103993236499",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-076-1469598103993236532",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -110,13 +110,13 @@
       "cc_id": "CC-076",
       "block_id": "ev-measured",
       "claim_text": "Solved complexes of other TPR proteins share part of the predicted geometry, but a table of natural pockets identifies the bound residues barely better than chance.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(RCSB_PDB_3D:4GYO)",
-      "data_used": "DataExistenceOnly(RCSB_PDB_3D:4GYO) [source: conj_76.json#ev-measured + figures/ev-measured-chart.svg sha256:0d71e09968ac]",
-      "calculated_value": "Kernel proportion: 26/35 = 74.28% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-measured-chart.svg): 9 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A0B6X159(15-409)_vs_4GYO(A)",
+      "data_used": "TMalign_3D:AF-A0A0B6X159(15-409)_vs_4GYO(A) [source: conj_76.json#ev-measured + figures/ev-measured-chart.svg sha256:0d71e09968ac]",
+      "calculated_value": "Kernel proportion: 26/35 = 74.28% | Verified part: External TM-align of Pyrinomonas methylaliphatogenes receptor AF-A0A0B6X159(residues 15-409) against RapJ-PhrC 4GYO(chain A) gives aligned=332, RMSD=4.62 A, TM_model=0.644, TM_ref=0.701 (vs published OpenDDE model 0.69/0.75; >=0.50 Xu & Zhang 2010, checked by NebulaQ kernel; note AlphaFold DB v6 model used vs published OpenDDE model). Unverified part: peptide pocket-preference transfer across TPR families and decoy distance comparison (3.6 A vs 4.5 A) were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-measured-chart.svg): 9 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 26,
       "n1": 35,
       "kernel_p1_bp": 7428,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The full two-pocket pattern rests on structure predictions, which are uncertain guides to binding. Two known substitutions, in the receptors RapF [8] and AimR [11], broaden specificity rather than switching it, arguing against strictly selective pockets.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-076-0282-1469598103994530579"
+      "kernel_trace_id": "LUNAR-25.1-CLM-076-0282-1469598103994134255"
     }
   ]
 }
