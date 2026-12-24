@@ -12,9 +12,9 @@
   "claims_per_conjecture_min": 3,
   "claims_per_conjecture_max": 8,
   "claim_verdict_distribution": {
-    "PARTIALLY_SUPPORTED": 436,
+    "PARTIALLY_SUPPORTED": 434,
     "METHODOLOGY_ERROR": 1,
-    "COMPUTATIONALLY_SUPPORTED": 593,
+    "COMPUTATIONALLY_SUPPORTED": 595,
     "INSUFFICIENT_EVIDENCE": 49,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
@@ -28,8 +28,8 @@
   "prior_art_confirmed_conjectures": 8,
   "prior_art_related_literature_conjectures": 159,
   "prior_art_no_match_conjectures": 99,
-  "claims_independent_public_data": 38,
-  "claims_data_existence_check_only": 192,
+  "claims_independent_public_data": 34,
+  "claims_data_existence_check_only": 196,
   "claims_internal_consistency_only": 811,
   "claims_experimental_outcome_reported": 4,
   "mass_threshold_ppm": 10,
@@ -39,7 +39,7 @@
   "kernel_bytes": 9533121,
   "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
-  "audit_version": "v18",
+  "audit_version": "v19-reviewed",
   "claims_non_confrontable": 38,
   "qemu_determinism_sha256": "0dcc140ee5e48afa1059768edcc06b34bb448aacbfa25c72eb044e9ff0cda55f",
   "table_provenance_registry": {
@@ -54,5 +54,5 @@
     "canonical_source": "Petersen et al. 1999 (~2.05 A)",
     "cutoff_2200mA_status": "arbitrary tolerance margin"
   },
-  "audit_status": "IN_PROGRESS / UNFINISHED (30/1083 claims independently confronted on public data; 811 internal consistency, 200 existence-only)"
+  "audit_status": "IN_PROGRESS / UNFINISHED (34/1083 claims independently confronted on public data; 811 internal consistency, 196 existence-only)"
 }

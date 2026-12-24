@@ -6,7 +6,7 @@
   "kernel_bytes": 9533121,
   "kernel_sha256": "a1ed2ebc4cd6f2875ea9e3f5f162989eefb9c93024641156c47372b8521f60ea",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-284-1469598103663318442",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-284-1469598103663318403",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,11 +26,11 @@
       "cc_id": "CC-284",
       "block_id": "ev-proteins",
       "claim_text": "Protein sequences and structure models indicate that hot-spring archaea encode TnpB relatives with a RuvC nuclease domain but without the DNA-recognition lobe.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "AlphaFoldDB:AF-Q8ZTL1-F1-model_v6(PAE3203);RCSB_PDB:8H1J(chainA_RuvC_gt182)",
-      "data_used": "AlphaFoldDB:AF-Q8ZTL1-F1-model_v6(PAE3203);RCSB_PDB:8H1J(chainA_RuvC_gt182) [source: conj_284.json#ev-proteins + figures/ev-proteins-chart.svg sha256:2ba926b561d3]",
-      "calculated_value": "Verified part (PAE3203 vs ISDra2 TnpB RuvC half): Direct external TM-align superposition of AlphaFold DB v6 AF-Q8ZTL1-F1 (PAE3203 of P. aerophilum IM2 NC_003364.1, 331 aa) onto the RuvC half (residues >182, 180 aa) of ISDra2 TnpB (PDB 8H1J chain A) yields TM-score=0.6246 (normalized by reference RuvC half, 139 aligned, RMSD=2.90 A; published: TM=0.62, exact match; Xu & Zhang 2010 >=0.50), while full-length 8H1J chain A (362 aa) drops to TM=0.3635/0.3356, confirming absence of the 182-residue DNA-recognition lobe (zero tuning; external TM-align score checked by NebulaQ-S kernel). Unverified part: Caldarchaeales ESMFold2 model (TM=0.71, unpublished), catalytic-triad 3D spacing across all relatives, and RNA-complex ipSAE scores -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-proteins-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "DataExistenceOnly(RCSB_PDB_3D:8H1J; NCBI_RefSeq:NC_003364.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-intron)",
+      "data_used": "DataExistenceOnly(RCSB_PDB_3D:8H1J; NCBI_RefSeq:NC_003364.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-intron) [source: conj_284.json#ev-proteins + figures/ev-proteins-chart.svg sha256:2ba926b561d3]",
+      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-proteins-chart.svg): 7 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "The relatives could still target DNA, because cutting does not always require the motif the missing lobe recognizes [1][6]. Modeling supported guide binding for the ISDra2 TnpB control but not for the one relative tested.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-284-0933-1469598103654827134"
+      "kernel_trace_id": "LUNAR-25.1-CLM-284-0933-1469598103654708344"
     },
     {
       "claim_id": "CC-284-C2",
