@@ -3,8 +3,8 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,529,650 bytes, SHA-256 `b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-311-1469598103623733433`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,528,823 bytes, SHA-256 `22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-311-1469598103623733392`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=452, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-311-C1` | `ev-cluster` | In genomes of *Nostoc* and of *Chloracidobacterium* relatives, injection-system gene clusters encode | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-311-1027-1469598103614284223` |
 | `CC-311-C2` | `ev-domains` | Profile searches show that one *Nostoc* polymerase and homologs from at least two other bacterial ph | **COMPUTATIONALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-311-1028-1469598103614295662` |
 | `CC-311-C3` | `ev-folds` | In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and  | **COMPUTATIONALLY_SUPPORTED** | Removed from INDEPENDENT_PUBLIC_DATA (v10): ev-folds compares active-site 28 A regions of Fulvivirga marina (A0A937FU57) / Corallococcus (A0A3A8GD31) against QD | `LUNAR-25.1-CLM-311-1029-1469598103614304838` |
-| `CC-311-C4` | `ev-site` | Sequence alignments show that this core also retains the catalytic residues expected of an active po | **PARTIALLY_SUPPORTED** | Kernel proportion: 109/113 = 96.46% | Verified part: Direct sequence & 3D geometry verification on freshly downloaded AlphaFold DB v6 model AF-A0A3A8GD31-F1.pdb | `LUNAR-25.1-CLM-311-1030-1469598103614142460` |
+| `CC-311-C4` | `ev-site` | Sequence alignments show that this core also retains the catalytic residues expected of an active po | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 109/113 = 96.46% | Demoted from INDEPENDENT_PUBLIC_DATA (v12): verifying DYDGD(422-426) and RSP(293) in one reference model AF-A0A3A8GD31 (an | `LUNAR-25.1-CLM-311-1030-1469598103614145600` |

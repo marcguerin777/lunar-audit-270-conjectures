@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9529650,
-    "kernel_sha256": "b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4",
+    "kernel_bytes": 9528823,
+    "kernel_sha256": "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -3747,7 +3747,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-271-1469598103668144963"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-271-1469598103668144922"
     },
     {
       "cc_id": "CC-272",
@@ -4070,7 +4070,7 @@
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097410"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097449"
     },
     {
       "cc_id": "CC-292",
@@ -4376,7 +4376,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733433"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733392"
     },
     {
       "cc_id": "CC-312",
@@ -4469,8 +4469,8 @@
       "title": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -4478,7 +4478,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259021"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-317-1469598103630259983"
     },
     {
       "cc_id": "CC-318",

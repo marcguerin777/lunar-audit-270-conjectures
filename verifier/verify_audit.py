@@ -2,8 +2,8 @@
 import argparse, collections, csv, hashlib, json, math, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXPECTED_BIN_SHA = "b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4"
-EXPECTED_BIN_BYTES = 9529650
+EXPECTED_BIN_SHA = "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee"
+EXPECTED_BIN_BYTES = 9528823
 
 ALLOWED = {
     "CONFIRMED_BY_PUBLIC_DATA", "CONTRADICTED_BY_PUBLIC_DATA", "PARTIALLY_SUPPORTED",

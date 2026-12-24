@@ -3,8 +3,8 @@
   "cid": 46,
   "title": "Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9529650,
-  "kernel_sha256": "b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4",
+  "kernel_bytes": 9528823,
+  "kernel_sha256": "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-046-1469598103892982801",
   "statuses": [

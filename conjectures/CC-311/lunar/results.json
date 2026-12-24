@@ -3,10 +3,10 @@
   "cid": 311,
   "title": "Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9529650,
-  "kernel_sha256": "b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4",
+  "kernel_bytes": 9528823,
+  "kernel_sha256": "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733433",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-311-1469598103623733392",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -110,13 +110,13 @@
       "cc_id": "CC-311",
       "block_id": "ev-site",
       "claim_text": "Sequence alignments show that this core also retains the catalytic residues expected of an active polymerase.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "AF_3D_Catalytic_Motifs:AF-A0A3A8GD31",
-      "data_used": "AF_3D_Catalytic_Motifs:AF-A0A3A8GD31 [source: conj_311.json#ev-site + figure.svg sha256:e60c83e81bda]",
-      "calculated_value": "Kernel proportion: 109/113 = 96.46% | Verified part: Direct sequence & 3D geometry verification on freshly downloaded AlphaFold DB v6 model AF-A0A3A8GD31-F1.pdb (Corallococcus homolog, 795 aa; UniProtKB entry inactive, AlphaFold model public; CA coordinates extracted into NebulaQ ROM, dx/dy/dz/d2/isqrt computed by NebulaQ kernel): confirms unique catalytic D-x-D-x-D motif DYDGD at Asp422-Asp424-Asp426 (CA-CA = 5.767 / 5.914 / 6.610 A) and active-site R-x-P motif RSP at Arg293 (10.56 A from Asp422). Unverified part: conservation across all 113 aligned polymerase cores and IMG/VR phage contigs was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG bar check (figure.svg): bar=100.00% vs text=99.11% (delta=0.885 pp; 1 bars)",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "AlphaFold_DB_v6:AF-A0A3A8GD31",
+      "data_used": "AlphaFold_DB_v6:AF-A0A3A8GD31 [source: conj_311.json#ev-site + figure.svg sha256:e60c83e81bda]",
+      "calculated_value": "Kernel proportion: 109/113 = 96.46% | Demoted from INDEPENDENT_PUBLIC_DATA (v12): verifying DYDGD(422-426) and RSP(293) in one reference model AF-A0A3A8GD31 (and CA-CA distances not stated by the sentence) does not recompute the 113-core alignment counts (110/110 D-x-D-x-D, 109/113 Arg/Lys, 112/113 Pro). Checked https://conjectures.claude.com/data/ (HTTP 404) and conj_311.json: the 113-core alignment is not publicly hosted. | Internal SVG bar check (figure.svg): bar=100.00% vs text=99.11% (delta=0.885 pp; 1 bars)",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 109,
       "n1": 113,
       "kernel_p1_bp": 9646,
@@ -130,7 +130,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Conserved residues alone do not show that the polymerase is active or injected. Outside this alignment, two of four alleles related to the polymerase of a second *Nostoc* species have lost the catalytic motif.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-311-1030-1469598103614142460"
+      "kernel_trace_id": "LUNAR-25.1-CLM-311-1030-1469598103614145600"
     }
   ]
 }
