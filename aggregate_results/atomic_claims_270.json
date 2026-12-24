@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9529462,
-    "kernel_sha256": "172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b",
+    "kernel_bytes": 9530325,
+    "kernel_sha256": "fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6",
     "determinism": "run1 == run2 (bit-for-bit identical QEMU serial logs)",
     "total_claims": 1083,
     "template_claims": 0
@@ -22750,13 +22750,13 @@
       "cc_id": "CC-246",
       "block_id": "ev-pairing",
       "claim_text": "In the *M. indicus* genome sequence, a distant element with a SECIS-like hairpin is complementary to *fwuB* and *hdrA* just past their UGA codons.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_049554935.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat)",
-      "data_used": "DataExistenceOnly(NCBI_Genome_CDS_tRNA:GCF_049554935.1; PriorArt_Repo_Tables:genome-research/archaeal-mrna-introns/dat) [source: conj_246.json#ev-pairing + figures/ev-pairing-chart.svg sha256:44ae36d873e0]",
-      "calculated_value": "Kernel proportion: 20/21 = 95.23% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:GCF_049554935.1(NZ_CP186926.1)",
+      "data_used": "NCBI_RefSeq:GCF_049554935.1(NZ_CP186926.1) [source: conj_246.json#ev-pairing + figures/ev-pairing-chart.svg sha256:44ae36d873e0]",
+      "calculated_value": "Kernel proportion: 20/21 = 95.23% | Verified part (M. indicus distant element complementarity to hdrA and fwuB): Direct external scan of NCBI RefSeq NZ_CP186926.1 (1,414,294 bp) scoring ungapped antiparallel helices (GC=3, AU=2, GU=0.5) between rc(978,125..978,270) and the region just past the selenocysteine UGA of hdrA (complement 94724..96751) and fwuB (complement 1018263..1019570) yields: hdrA = 59.5 points (24-bp helix 9 nt after TGA: 13 GC + 10 AU + 1 GU; published: 59.5, delta=0.0) and fwuB = 42.5 points (17-bp helix 29 nt after TGA: 11 GC + 4 AU + 3 GU; published: 42.5 in second analysis [delta=0.0], 43.5 in first analysis [delta=-1.0]; duplex point sums checked by NebulaQ-S kernel). Unverified part: genome-wide ranking of 124 sites / next-best frame (25.5), 4,184-6,725 cysteine-codon controls, 5,000 random genomic windows (30), and 95 GTDB R232 Methanococcales/Methanopyrales assemblies (20/21 Methanocaldococcus) -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-pairing-chart.svg): 3 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 20,
       "n1": 21,
       "kernel_p1_bp": 9523,
@@ -22770,7 +22770,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Shared ancestry alone could explain the complementarity, because the element derives partly from *hdrA* and *fwuB*. Random genomic stretches can pair somewhere in the *M. indicus* genome as well as the element pairs with *fwuB*.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-246-0812-1469598104087813770"
+      "kernel_trace_id": "LUNAR-25.1-CLM-246-0812-1469598104087808387"
     },
     {
       "claim_id": "CC-246-C3",
@@ -28322,11 +28322,11 @@
       "cc_id": "CC-306",
       "block_id": "ev-karl",
       "claim_text": "Genome sequences of phage KARL-1 and four relatives predict an N-intein of only 12 residues in a split ribonucleotide reductase subunit, NrdA.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(NCBI_RefSeq:YP_009881478.1,YP_009881480.1)",
-      "data_used": "DataExistenceOnly(NCBI_RefSeq:YP_009881478.1,YP_009881480.1) [source: conj_306.json#ev-karl + figure.svg sha256:76c799fce6ca]",
-      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
-      "rule_applied": "Rule R3 (DATA_EXISTENCE_CHECK_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_RefSeq:NC_049441.1(YP_009881478.1,YP_009881480.1)",
+      "data_used": "NCBI_RefSeq:NC_049441.1(YP_009881478.1,YP_009881480.1) [source: conj_306.json#ev-karl + figure.svg sha256:76c799fce6ca]",
+      "calculated_value": "Verified part (phage KARL-1 split NrdA intein structure): Direct external inspection of NCBI RefSeq NC_049441.1 (MH713599) confirms YP_009881478.1 (CDS 40953..41849, 298 aa) and YP_009881480.1 (CDS 42729..44672, 647 aa) are separated by an exact gap of 42729 - 41849 - 1 = 879 nt (published: 879 nt, delta=0; gap difference computed by NebulaQ-S from ROM CDS coordinates). The C-terminus of YP_009881478.1 ends with the 12-residue N-intein CLTPDTKVEILV starting at Cys1 (pos 287-298; published: 12 residues starting with Cys1, delta=0), and the N-terminus of YP_009881480.1 carries block B His58, block F (DTHVFYAATSGTDMVLT), and terminal His-Asn followed by +1 Cys (HNC at pos 129-131, 130-aa C-intein). Unverified part: the four relative assemblies from SRA (ERR10789811, SRR22356103, SRR10769897, SRR35305817), 13 intein-free sister-phage runs, 36 public phage genomes, and phage PA5oct RNA reads (PRJNA534259) -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -28342,7 +28342,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "Splicing is untested, and the protein halves could work without being joined, as those of another split NrdA do [8]. A 12-residue N-intein could also be too short to bind or fold with the C-intein.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-306-1011-1469598103628142094"
+      "kernel_trace_id": "LUNAR-25.1-CLM-306-1011-1469598103628142206"
     },
     {
       "claim_id": "CC-306-C2",

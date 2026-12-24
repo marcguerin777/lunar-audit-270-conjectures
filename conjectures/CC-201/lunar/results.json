@@ -3,8 +3,8 @@
   "cid": 201,
   "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9529462,
-  "kernel_sha256": "172a9617f491f27c2ea9ea0a4bebc54f29f47864655990d49ef5f9f96b6a552b",
+  "kernel_bytes": 9530325,
+  "kernel_sha256": "fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-201-1469598104014952906",
   "statuses": [
