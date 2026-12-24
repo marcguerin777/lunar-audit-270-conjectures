@@ -3,8 +3,8 @@
 - **Domain**: genetic-codes | **Campaign**: Genome gazing / Proteomics reanalysis
 - **Statuses (multi-label, PLAN_T614 §9)**: PARTIALLY_SUPPORTED, METHODOLOGY_ERROR
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,523,978 bytes, SHA-256 `59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-004-1469598103934866128`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,526,357 bytes, SHA-256 `74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-004-1469598103934866050`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=199, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -19,7 +19,7 @@
 
 | Claim ID | Block | Exact Claim | LUNAR Kernel Verdict | Calculated Value & Evidence | Kernel TRACE_ID |
 |:---|:---|:---|:---|:---|:---|
-| `CC-004-C1` | `ev-mass` | Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heav | **PARTIALLY_SUPPORTED** | Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, residue): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da (2.55 ppm <= 10 ppm threshold, Cox &  | `LUNAR-25.1-CLM-004-0008-1469598103935071327` |
+| `CC-004-C1` | `ev-mass` | Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heav | **PARTIALLY_SUPPORTED** | Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C4H7NO4S = 165.009579 Da, <=10 ppm Cox & Mann 2008); raw soil mass spectra were n | `LUNAR-25.1-CLM-004-0008-1469598103935071268` |
 | `CC-004-C2` | `ev-codon` | Farm-soil spectra place the heavier residue mostly at GAA, whereas the synonymous codon GAG usually  | **METHODOLOGY_ERROR** | Kernel matched contrast #1: 45/49 (91.83%) vs 1/264 (0.37%), delta=+91.46 pp, z=+16.61 | Kernel matched contrast #2: 26/26 (100.00%) vs 1/78 (1.28%), delta=+98. | `LUNAR-25.1-CLM-004-0009-1469598103938547361` |
-| `CC-004-C3` | `ev-sulfur` | Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has abo | **PARTIALLY_SUPPORTED** | Kernel proportion: 289/341 = 84.75% | Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, neutral): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da | `LUNAR-25.1-CLM-004-0010-1469598103938943926` |
+| `CC-004-C3` | `ev-sulfur` | Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has abo | **PARTIALLY_SUPPORTED** | Kernel proportion: 289/341 = 84.75% | Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C4H7NO4S isotope/sulfur formula, <=10 ppm C | `LUNAR-25.1-CLM-004-0010-1469598103938943875` |
 | `CC-004-C4` | `ev-genomes` | *Solirubrobacterales* genomes with candidate genes for inserting the heavier residue nearly always l | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 659/681 (96.76%) vs 219/1417 (15.45%), delta=+81.31 pp, z=+35.35 | Internal SVG label check (figures/ev-genomes-chart.svg): 6 numeri | `LUNAR-25.1-CLM-004-0011-1469598103938624335` |

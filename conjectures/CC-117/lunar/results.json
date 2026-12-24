@@ -3,8 +3,8 @@
   "cid": 117,
   "title": "Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-117-1469598103964508145",
   "statuses": [
@@ -27,9 +27,9 @@
       "block_id": "ev-structure",
       "claim_text": "AlphaFold models of the TLH domain resemble the fold shared by tyrosine recombinases and topoisomerase IB.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A0C3S111_vs_1CRX",
-      "data_used": "TMalign_3D:AF-A0A0C3S111_vs_1CRX [source: conj_117.json#ev-structure + figures/ev-structure-chart.svg sha256:b89acce56534]",
-      "calculated_value": "Kernel proportion: 32/34 = 94.11% | Independent TMalign 3D superposition (AF-A0A0C3S111_vs_1CRX): stated=tyrosine recombinase fold similarity (>=0.50), recalculated TM=0.424 (normalized by ref 1CRX (TM1=0.396), aligned=170, RMSD=3.89 A), delta=-0.076 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed) | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "TMalign_3D:AF-A0A0C3S111(113-341)_vs_1CRX(A:130-341)",
+      "data_used": "TMalign_3D:AF-A0A0C3S111(113-341)_vs_1CRX(A:130-341) [source: conj_117.json#ev-structure + figures/ev-structure-chart.svg sha256:b89acce56534]",
+      "calculated_value": "Kernel proportion: 32/34 = 94.11% | Verified part: Independent segment/chain TMalign AF-A0A0C3S111(113-341) vs 1CRX(A:130-341) reproduces published score (aligned=147, RMSD=3.47 A, TM_model=0.506, TM_ref=0.540 vs published 147, 0.51 and 0.54; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: full multi-homolog TLH panel beyond AF-A0A0C3S111 was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The resemblance could reflect chance or convergence, because it mainly covers half of a largely helical domain. None of 312 TLH models confidently placed the catalytic tyrosine, whereas 75 of 306 fungal recombinase models did.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-117-0418-1469598103952124529"
+      "kernel_trace_id": "LUNAR-25.1-CLM-117-0418-1469598103952145490"
     },
     {
       "claim_id": "CC-117-C2",

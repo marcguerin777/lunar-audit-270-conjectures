@@ -3,8 +3,8 @@
   "cid": 270,
   "title": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-270-1469598103665047025",
   "statuses": [
@@ -84,9 +84,9 @@
       "block_id": "ev-folds",
       "claim_text": "Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5",
-      "data_used": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5 [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A1I2WKQ9_vs_1KX5): stated=C-terminal histone fold similarity (>=0.50), recalculated TM=0.464 (normalized by ref 1KX5 (TM1=0.106), aligned=73, RMSD=2.12 A), delta=-0.036 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed); UniProtKB currency warning: cited accession inactive/obsolete in current UniProtKB (AlphaFold DB v6 model used) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9(549-654)_vs_1KX5(C)",
+      "data_used": "TMalign_3D:AF-A0A1I2WKQ9(549-654)_vs_1KX5(C) [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
+      "calculated_value": "Verified part (structural component only): Independent segment/chain TMalign AF-A0A1I2WKQ9(549-654) vs 1KX5(chain C) reproduces published C-terminal histone fold score (aligned=95, RMSD=2.12 A, TM_model=0.811, TM_ref=0.678 vs published 95, 0.81 and 0.68; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: rarity of a C-terminal histone across 66.7M AlphaFold DB models / 4,528 DUF4157 cargo proteins was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -103,7 +103,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The screen would miss cargo lacking DUF4157 or a modeled C-terminal region. Outside this family, a predicted nuclease also ends in H2A and is encoded in a partial injection system cluster, albeit on one metagenomic contig.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656918413"
+      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656590439"
     },
     {
       "claim_id": "CC-270-C4",

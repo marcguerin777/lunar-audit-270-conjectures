@@ -3,8 +3,8 @@
   "cid": 92,
   "title": "Tandem arrays of one-codon exons may encode a variable segment in fungal proteins with the HET cell-death domain",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-092-1469598103989837891",
   "statuses": [

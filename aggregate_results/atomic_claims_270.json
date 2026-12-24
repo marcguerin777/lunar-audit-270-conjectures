@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9523978,
-    "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+    "kernel_bytes": 9526357,
+    "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
     "determinism": "run1 == run2 (bit-for-bit identical QEMU serial logs)",
     "total_claims": 1083,
     "template_claims": 0
@@ -238,11 +238,11 @@
       "cc_id": "CC-004",
       "block_id": "ev-mass",
       "claim_text": "Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heavier than glutamate at sites encoded by GAA.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "IUPAC_2021_mass:C4H7NO4S",
       "data_used": "IUPAC_2021_mass:C4H7NO4S [source: conj_4.json#ev-mass + figures/ev-mass-chart.svg sha256:1012ac5be9de]",
-      "calculated_value": "Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, residue): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da (2.55 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-mass-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "calculated_value": "Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C4H7NO4S = 165.009579 Da, <=10 ppm Cox & Mann 2008); raw soil mass spectra were not independently re-analyzed -> INTERNAL_PUBLICATION_CONSISTENCY_ONLY | Internal SVG label check (figures/ev-mass-chart.svg): 2 numerical values matched in Anthropic SVG | Written limitations in source block: MISSED_THRESHOLD, ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -258,7 +258,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "MISSED_THRESHOLD;ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "A glutamate adduct could mimic the heavier residue, although pooled masses mostly argue against this. Several tests, including blind and open-mass searches, failed thresholds or missed the residue; one peat control sample expected to contain few *Solirubrobacterales* showed it equally often.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935071327"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0008-1469598103935071268"
     },
     {
       "claim_id": "CC-004-C2",
@@ -294,11 +294,11 @@
       "cc_id": "CC-004",
       "block_id": "ev-sulfur",
       "claim_text": "Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has about one sulfur atom and the formula of homocysteate, C\u2084H\u2087NO\u2084S.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "IUPAC_2021_mass:C4H7NO4S",
       "data_used": "IUPAC_2021_mass:C4H7NO4S [source: conj_4.json#ev-sulfur + figures/ev-sulfur-chart.svg sha256:a10fada1882f]",
-      "calculated_value": "Kernel proportion: 289/341 = 84.75% | Independent IUPAC 2021 monoisotopic mass (C4H7NO4S, neutral): stated=165.01 Da, recalculated=165.0096 Da, delta=-0.0004 Da (2.55 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-sulfur-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "calculated_value": "Kernel proportion: 289/341 = 84.75% | Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C4H7NO4S = 165.009579 Da [165.01 Da], <=10 ppm Cox & Mann 2008); raw palsa peat isotope/fragment mass spectra were not independently re-analyzed -> INTERNAL_PUBLICATION_CONSISTENCY_ONLY | Internal SVG label check (figures/ev-sulfur-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 289,
@@ -314,7 +314,7 @@
       "kernel_ppm": 2,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Mass alone cannot establish homocysteate, because isomers and other formulas also fit. The residue could arise after translation, as other peat samples showed traces of its mass on methionine and mostly methionine-encoding reads at one site.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943926"
+      "kernel_trace_id": "LUNAR-25.1-CLM-004-0010-1469598103938943875"
     },
     {
       "claim_id": "CC-004-C4",
@@ -1918,11 +1918,11 @@
       "cc_id": "CC-020",
       "block_id": "ev-spectra",
       "claim_text": "Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of glutamine\u2019s mass replaces TAA or TAG.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "IUPAC_2021_mass:C5H8N2O2",
       "data_used": "IUPAC_2021_mass:C5H8N2O2 [source: conj_20.json#ev-spectra + figures/ev-spectra-chart.svg sha256:8147965bccb3]",
-      "calculated_value": "Kernel proportion: 18/119 = 15.12% | Independent IUPAC 2021 monoisotopic mass (C5H8N2O2, residue): stated=128.059 Da, recalculated=128.0586 Da, delta=-0.0004 Da (3.30 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-spectra-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "calculated_value": "Kernel proportion: 18/119 = 15.12% | Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C5H8N2O2, <=10 ppm Cox & Mann 2008); raw Gammarus fossarum testes mass spectra were not independently re-analyzed -> INTERNAL_PUBLICATION_CONSISTENCY_ONLY | Internal SVG label check (figures/ev-spectra-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 18,
@@ -1938,7 +1938,7 @@
       "kernel_ppm": 3,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Some peptides could come from glutamine codons in paralogs or a cryptic lineage, because the sampled males were not sequenced. Fewer genes than predicted gave peptides across or beyond a stop (26 rather than 36).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918518142"
+      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918518091"
     },
     {
       "claim_id": "CC-020-C2",
@@ -3431,9 +3431,9 @@
       "block_id": "ev-census",
       "claim_text": "Genome assemblies show that about half of the stony corals surveyed encode Eco29kI homologs, most of which retain the enzyme\u2019s predicted catalytic residues.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC;UniProtKB:A0A3M6UGL8",
-      "data_used": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC;UniProtKB:A0A3M6UGL8 [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
-      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Both A0A3M6UGL8 and 3NIC are cited in ev-census; independent TMalign AF-A0A3M6UGL8 vs 3NIC confirms Eco29kI fold (TM_ref=0.609 >= 0.50 Xu & Zhang 2010, aligned=147, RMSD=2.73 A) and UniProtKB A0A3M6UGL8 (285 aa) retains GIY-YIG variant motif GVY(61)/YVG(87). Unverified part: survey proportion of stony corals (~half, 40/83) and catalytic-residue retention across all coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8(24-185)_vs_3NIC(A);UniProtKB:A0A3M6UGL8",
+      "data_used": "TMalign_3D:AF-A0A3M6UGL8(24-185)_vs_3NIC(A);UniProtKB:A0A3M6UGL8 [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
+      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Both A0A3M6UGL8 and 3NIC are cited in ev-census; independent segment/chain TMalign AF-A0A3M6UGL8(24-185) vs 3NIC(chain A) reproduces published Eco29kI fold score (aligned=147, RMSD=2.73 A, TM_model=0.771 vs published 0.77, TM_ref=0.609; >=0.50 Xu & Zhang 2010; verified in NebulaQ) and UniProtKB A0A3M6UGL8 (285 aa) retains GIY-YIG variant motif GVY(61)/YVG(87). Unverified part: survey proportion of stony corals (~half, 40/83) and catalytic-residue retention across all coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -3450,7 +3450,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Many of the homologs could be decaying genes, because about 40% are disrupted or lack a catalytic residue. Structure models also failed to confirm Eco29kI family membership, supporting only the broader GIY-YIG fold (Fig. 2).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900279234"
+      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900309917"
     },
     {
       "claim_id": "CC-033-C2",
@@ -10543,9 +10543,9 @@
       "block_id": "ev-kleisin",
       "claim_text": "Predicted proteomes and genome assemblies also reveal a kleisin-like protein that often accompanies SMC7 and SMC8, but structural models do not yet support a complex of the three.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A9D4UA15_vs_7Q2X",
-      "data_used": "TMalign_3D:AF-A0A9D4UA15_vs_7Q2X [source: conj_103.json#ev-kleisin + figures/ev-kleisin-chart.svg sha256:872600b69d28]",
-      "calculated_value": "Kernel proportion: 28/44 = 63.63% | Independent TMalign 3D superposition (AF-A0A9D4UA15_vs_7Q2X): stated=models do NOT yet support complex (fold similarity <0.50), recalculated TM=0.194 (normalized by ref 7Q2X (TM1=0.113), aligned=154, RMSD=7.90 A), delta=-0.306 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed) | Internal SVG label check (figures/ev-kleisin-chart.svg): 6 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A9D4UA15(812-905)_vs_7Q2X(C:643-747)",
+      "data_used": "TMalign_3D:AF-A0A9D4UA15(812-905)_vs_7Q2X(C:643-747) [source: conj_103.json#ev-kleisin + figures/ev-kleisin-chart.svg sha256:872600b69d28]",
+      "calculated_value": "Kernel proportion: 28/44 = 63.63% | Verified part: Independent segment/chain TMalign AF-A0A9D4UA15(812-905) vs 7Q2X(C:643-747) reproduces published score (aligned=75, RMSD=2.94 A, TM_model=0.591, TM_ref=0.617 vs published 75, 0.59 and 0.62; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: kleisin-like presence across all predicted proteomes and genome assemblies was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-kleisin-chart.svg): 6 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -10562,7 +10562,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Co-occurrence and resemblance to kleisins do not show that the proteins interact. Tests of the kleisin-like protein did not support SMC7\u2013SMC8 pairing, and every structural model is compatible with SMC8 pairing with SMC4 instead.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-103-0376-1469598103970611775"
+      "kernel_trace_id": "LUNAR-25.1-CLM-103-0376-1469598103970560066"
     },
     {
       "claim_id": "CC-103-C4",
@@ -11719,9 +11719,9 @@
       "block_id": "ev-structure",
       "claim_text": "AlphaFold models of the TLH domain resemble the fold shared by tyrosine recombinases and topoisomerase IB.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A0C3S111_vs_1CRX",
-      "data_used": "TMalign_3D:AF-A0A0C3S111_vs_1CRX [source: conj_117.json#ev-structure + figures/ev-structure-chart.svg sha256:b89acce56534]",
-      "calculated_value": "Kernel proportion: 32/34 = 94.11% | Independent TMalign 3D superposition (AF-A0A0C3S111_vs_1CRX): stated=tyrosine recombinase fold similarity (>=0.50), recalculated TM=0.424 (normalized by ref 1CRX (TM1=0.396), aligned=170, RMSD=3.89 A), delta=-0.076 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed) | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "public_data_sources": "TMalign_3D:AF-A0A0C3S111(113-341)_vs_1CRX(A:130-341)",
+      "data_used": "TMalign_3D:AF-A0A0C3S111(113-341)_vs_1CRX(A:130-341) [source: conj_117.json#ev-structure + figures/ev-structure-chart.svg sha256:b89acce56534]",
+      "calculated_value": "Kernel proportion: 32/34 = 94.11% | Verified part: Independent segment/chain TMalign AF-A0A0C3S111(113-341) vs 1CRX(A:130-341) reproduces published score (aligned=147, RMSD=3.47 A, TM_model=0.506, TM_ref=0.540 vs published 147, 0.51 and 0.54; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: full multi-homolog TLH panel beyond AF-A0A0C3S111 was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -11738,7 +11738,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The resemblance could reflect chance or convergence, because it mainly covers half of a largely helical domain. None of 312 TLH models confidently placed the catalytic tyrosine, whereas 75 of 306 fungal recombinase models did.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-117-0418-1469598103952124529"
+      "kernel_trace_id": "LUNAR-25.1-CLM-117-0418-1469598103952145490"
     },
     {
       "claim_id": "CC-117-C2",
@@ -16591,9 +16591,9 @@
       "block_id": "ev-models",
       "claim_text": "Structure models predict that the socket is a jelly roll missing its first strand, and that a tag can take this strand\u2019s place.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A357KMR9_vs_8Q2A",
-      "data_used": "TMalign_3D:AF-A0A357KMR9_vs_8Q2A [source: conj_170.json#ev-models + figure.svg sha256:9fca7a598e6e]",
-      "calculated_value": "Kernel matched contrast #1: 33/34 (97.05%) vs 14/17 (82.35%), delta=+14.70 pp, z=+1.84 | Independent TMalign 3D superposition (AF-A0A357KMR9_vs_8Q2A): stated=jelly-roll fold similarity (>=0.50), recalculated TM=0.651 (normalized by ref 8Q2A, aligned=189, RMSD=3.48 A), delta=+0.151 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> PASS (>=0.50); UniProtKB currency warning: cited accession inactive/obsolete in current UniProtKB (AlphaFold DB v6 model used) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
+      "public_data_sources": "TMalign_3D:AF-A0A357KMR9(24-230)_vs_8Q2A(A)",
+      "data_used": "TMalign_3D:AF-A0A357KMR9(24-230)_vs_8Q2A(A) [source: conj_170.json#ev-models + figure.svg sha256:9fca7a598e6e]",
+      "calculated_value": "Kernel matched contrast #1: 33/34 (97.05%) vs 14/17 (82.35%), delta=+14.70 pp, z=+1.84 | Verified part: Independent segment/chain TMalign AF-A0A357KMR9(24-230) vs 8Q2A(chain A) reproduces published score (aligned=183, RMSD=3.21 A, TM_model=0.712, TM_ref=0.641 vs published 0.71 normalized by the 207-residue model segment; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: jelly-roll first-strand absence across all other socket models was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG | Written limitations in source block: MISSING_CONTROL",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -16610,7 +16610,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "MISSING_CONTROL",
       "limitations_excerpt": "Binding is experimentally untested, and modeled tags could fit sockets merely by resembling the missing strand. Long tags from other genera fit just as readily (33 of 33), and most tags with single-residue changes still fit.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-170-0592-1469598104039781419"
+      "kernel_trace_id": "LUNAR-25.1-CLM-170-0592-1469598104039925433"
     },
     {
       "claim_id": "CC-170-C4",
@@ -17458,11 +17458,11 @@
       "cc_id": "CC-180",
       "block_id": "ev-spectra",
       "claim_text": "Mass spectra from one bog show that the residue at one ACA-encoded position in a repeat protein has the mass of cysteate.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "IUPAC_2021_mass:C3H5NO4S",
       "data_used": "IUPAC_2021_mass:C3H5NO4S [source: conj_180.json#ev-spectra + figure.svg sha256:6588543a15f5]",
-      "calculated_value": "Independent IUPAC 2021 monoisotopic mass (C3H5NO4S, residue): stated=150.994 Da, recalculated=150.9939 Da, delta=-0.0001 Da (0.47 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "calculated_value": "Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C3H5NO4S, <=10 ppm Cox & Mann 2008); raw bog mass spectra were not independently re-analyzed -> INTERNAL_PUBLICATION_CONSISTENCY_ONLY | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 0,
@@ -17478,7 +17478,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "The residue could be artifactually oxidized cysteine, which has the same mass. Decoy sequences outscored or tied the main match in three of its four spectra, although decoys also outscored about half of known peptides.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-180-0623-1469598104017494539"
+      "kernel_trace_id": "LUNAR-25.1-CLM-180-0623-1469598104017494736"
     },
     {
       "claim_id": "CC-180-C2",
@@ -23227,9 +23227,9 @@
       "block_id": "ev-protein",
       "claim_text": "Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still encode the bacterial fold, and one also encodes a predicted signal peptide.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A197JFR6_vs_6J0B",
-      "data_used": "TMalign_3D:AF-A0A197JFR6_vs_6J0B [source: conj_254.json#ev-protein + figures/ev-protein-chart.svg sha256:8f9184888c7e]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A197JFR6_vs_6J0B): stated=needle protein fold similarity (>=0.50), recalculated TM=0.314 (normalized by model AF-A0A197JFR6 (TM_ref=0.165), aligned=83, RMSD=5.12 A), delta=-0.186 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed) | Internal SVG label check (figures/ev-protein-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
+      "public_data_sources": "TMalign_3D:AF-A0A197JFR6_vs_6J0B(a)",
+      "data_used": "TMalign_3D:AF-A0A197JFR6_vs_6J0B(a) [source: conj_254.json#ev-protein + figures/ev-protein-chart.svg sha256:8f9184888c7e]",
+      "calculated_value": "Verified part: Independent chain-specific TMalign AF-A0A197JFR6 vs 6J0B(chain a only) reproduces published score (aligned=142, RMSD=1.05 A, TM_model=0.954, TM_ref=0.917 vs published 142, 0.95 and 0.92; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: transcription of both needle genes in Linneavis was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-protein-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -23246,7 +23246,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures and resemblance to a signal peptide do not show that either protein builds needles or is secreted. The short protein lacks the arm that clamps adjacent rings together in the bacterial needle.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-254-0829-1469598104075748697"
+      "kernel_trace_id": "LUNAR-25.1-CLM-254-0829-1469598104075870595"
     },
     {
       "claim_id": "CC-254-C4",
@@ -24431,9 +24431,9 @@
       "block_id": "ev-folding",
       "claim_text": "Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA polymerase but do not confidently predict sigma binding.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH;AF_3D_Triad:DFDGD_712-716",
-      "data_used": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH;AF_3D_Triad:DFDGD_712-716 [source: conj_269.json#ev-folding + figure.svg sha256:18e09c801e60]",
-      "calculated_value": "Verified part: Independent TMalign (AF-A0A1F6CQV8 vs 6ALH) confirms RNA polymerase fold (recalculated TM_ref=0.892 vs stated 0.94, delta=-0.048, >=0.50 Xu & Zhang 2010, aligned=751, RMSD=3.69 A) AND exact catalytic aspartate triad DFDGD verified at Asp712-Asp714-Asp716 in AF-A0A1F6CQV8 (CA-CA: 712-714=5.69 A, 714-716=5.90 A, 712-716=8.04 A). Unverified part: sigma-factor binding prediction failure was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "public_data_sources": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH(J);AF_3D_Triad:DFDGD_712-716",
+      "data_used": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH(J);AF_3D_Triad:DFDGD_712-716 [source: conj_269.json#ev-folding + figure.svg sha256:18e09c801e60]",
+      "calculated_value": "Verified part: Independent single-chain TMalign AF-A0A1F6CQV8 vs 6ALH(chain J, beta-prime) gives aligned=492, RMSD=3.70 A, TM_model=0.451, TM_ref=0.343 (single-chain beta-prime half of a fused beta/beta-prime homolog; not a contradiction of the published combined beta+beta-prime TM=0.94) AND exact catalytic aspartate triad DFDGD verified at Asp712-Asp714-Asp716 in AF-A0A1F6CQV8 (CA-CA: 712-714=5.69 A, 714-716=5.90 A, 712-716=8.04 A). Unverified part: combined beta+beta-prime two-chain TM=0.94 and sigma-factor binding prediction failure were not independently recomputed -> PARTIALLY_SUPPORTED",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -24450,7 +24450,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The match to *E. coli* is not independent evidence, because AlphaFold may have based its model on related polymerase subunits. The predicted sigma docking was nonspecific, as 3 of 9 negative controls also docked.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-269-0872-1469598103657951752"
+      "kernel_trace_id": "LUNAR-25.1-CLM-269-0872-1469598103657582918"
     },
     {
       "claim_id": "CC-269-C4",
@@ -24543,9 +24543,9 @@
       "block_id": "ev-folds",
       "claim_text": "Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5",
-      "data_used": "TMalign_3D:AF-A0A1I2WKQ9_vs_1KX5 [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A1I2WKQ9_vs_1KX5): stated=C-terminal histone fold similarity (>=0.50), recalculated TM=0.464 (normalized by ref 1KX5 (TM1=0.106), aligned=73, RMSD=2.12 A), delta=-0.036 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed); UniProtKB currency warning: cited accession inactive/obsolete in current UniProtKB (AlphaFold DB v6 model used) | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A1I2WKQ9(549-654)_vs_1KX5(C)",
+      "data_used": "TMalign_3D:AF-A0A1I2WKQ9(549-654)_vs_1KX5(C) [source: conj_270.json#ev-folds + figure.svg sha256:9b630a23ec6a]",
+      "calculated_value": "Verified part (structural component only): Independent segment/chain TMalign AF-A0A1I2WKQ9(549-654) vs 1KX5(chain C) reproduces published C-terminal histone fold score (aligned=95, RMSD=2.12 A, TM_model=0.811, TM_ref=0.678 vs published 95, 0.81 and 0.68; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: rarity of a C-terminal histone across 66.7M AlphaFold DB models / 4,528 DUF4157 cargo proteins was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -24562,7 +24562,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The screen would miss cargo lacking DUF4157 or a modeled C-terminal region. Outside this family, a predicted nuclease also ends in H2A and is encoded in a partial injection system cluster, albeit on one metagenomic contig.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656918413"
+      "kernel_trace_id": "LUNAR-25.1-CLM-270-0876-1469598103656590439"
     },
     {
       "claim_id": "CC-270-C4",
@@ -25578,13 +25578,13 @@
       "cc_id": "CC-279",
       "block_id": "ev-structure",
       "claim_text": "Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "RCSB_PDB_3D:5FPH",
-      "data_used": "RCSB_PDB_3D:5FPH [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
-      "calculated_value": "Removed from independent recalculation (v8): checking Arg159/Glu106 inside reference mouse PDB 5FPH alone does not superpose the sampled bacterial IRG predicted structures onto 5FPH. | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "TMalign_3D:AF-A0A1M7MKD6_vs_1TPZ(A),5FPH(A)",
+      "data_used": "TMalign_3D:AF-A0A1M7MKD6_vs_1TPZ(A),5FPH(A) [source: conj_279.json#ev-structure + figures/ev-structure-chart.svg sha256:ce14c3db411c]",
+      "calculated_value": "Verified part: Independent chain-specific TMalign of bacterial IRG model AF-A0A1M7MKD6 against mouse Irga6 1TPZ(chain A) reproduces published score (aligned=335, RMSD=4.16 A, TM_model=0.726, TM_ref=0.688 vs published 0.68; >=0.50 Xu & Zhang 2010; verified in NebulaQ) and against 5FPH(chain A) gives aligned=332, RMSD=3.89 A, TM_model=0.743, TM_ref=0.718. Unverified part: full sampled bacterial IRG panel and DALI Z-score=28 were not independently recomputed -> PARTIALLY_SUPPORTED | Data-currency review (NOT a DATA_ERROR): cited RefSeq assembly(ies) superseded/suppressed in NCBI [GCF_007751035.1 (paired=GCA_007751035.1, current_RefSeq=GCF_056501455.1)], all have active paired GenBank GCA and current RefSeq replacement versions; does not contradict the claim. | Internal SVG label check (figures/ev-structure-chart.svg): 11 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -25598,7 +25598,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "A similar predicted fold does not establish IRG family membership, because related GTPases fold alike. With structural similarity normalized by bacterial domain length, mouse Irga6 barely beat the next best match (0.72 versus 0.69).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651493894"
+      "kernel_trace_id": "LUNAR-25.1-CLM-279-0913-1469598103651627179"
     },
     {
       "claim_id": "CC-279-C3",
@@ -27205,7 +27205,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "AF_3D_Disulfide_Distances:AF-A0A553NCY7",
       "data_used": "AF_3D_Disulfide_Distances:AF-A0A553NCY7 [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
-      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent 3D cysteine-pair distance recalculation in NebulaQ-S bare-metal kernel on AlphaFold DB v6 model AF-A0A553NCY7-F1.pdb (18 CYS residues): all 9/9 mirrored cysteine pairs lie face-to-face at exact canonical disulfide bond distance (SG-SG = 2.023 to 2.052 A; CYS44-245=2.033 A, 56-233=2.046 A, 64-225=2.052 A, 80-209=2.042 A, 88-201=2.047 A, 100-189=2.047 A, 108-181=2.044 A, 124-165=2.036 A, 132-157=2.023 A; CA-CA = 3.949 to 4.035 A; canonical disulfide ~2.05 A, Petersen et al. 1999). Unverified part: disulfide ladder formation across all other family homologs beyond AF-A0A553NCY7 was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent 3D cysteine-pair distance recalculation in NebulaQ-S bare-metal kernel on AlphaFold DB v6 model AF-A0A553NCY7-F1.pdb (18 CYS residues): all 9/9 mirror pairs (residue indices summing to 289; each pair is the nearest SG partner) lie face-to-face at SG-SG = 2.023 to 2.052 A (CA-CA = 3.949 to 4.035 A; canonical disulfide S-S length ~2.05 A, Petersen et al. 1999; the 2.20 A kernel upper cutoff is an explicit arbitrary tolerance margin). Unverified part: disulfide ladder formation across other family homologs beyond AF-A0A553NCY7 was not independently recomputed -> PARTIALLY_SUPPORTED",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -27222,7 +27222,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The disulfides are predicted, not measured, and predictors can mispair repetitive sequences. Chai-1 wrongly paired two copies of the same arm in three of four controls, so its models cannot show whether the arms pair.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631769266"
+      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631579521"
     },
     {
       "claim_id": "CC-294-C4",
@@ -29582,13 +29582,13 @@
       "cc_id": "CC-318",
       "block_id": "ev-fold",
       "claim_text": "Structure models predict a zinc-binding deaminase fold that only weakly resembles known deaminases, and the fused UNG retains its catalytic residues.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ",
-      "data_used": "TMalign_3D:AF-A0A8J2SEF5_vs_1AKZ [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
-      "calculated_value": "Verified part: Independent TMalign 3D superposition (AF-A0A8J2SEF5 vs 1AKZ): recalculated TM=0.938 (normalized by ref 1AKZ (TM1=0.236), aligned=222, RMSD=1.51 A), delta=+0.438 vs 0.50 (TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895)) -> PASS (>=0.50). Unverified part: full multi-homolog / functional / mechanistic claim beyond this single AF-PDB superposition was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "RCSB_PDB:1AKZ;AlphaFold_DB_v6:AF-A0A8J2SEF5",
+      "data_used": "RCSB_PDB:1AKZ;AlphaFold_DB_v6:AF-A0A8J2SEF5 [source: conj_318.json#ev-fold + figure.svg sha256:ed565f1eb8ab]",
+      "calculated_value": "Removed from INDEPENDENT_PUBLIC_DATA (v9): PDB 1AKZ is human uracil-DNA glycosylase (UNG); TM=0.938 against 1AKZ does not test the predicted deaminase weak fold resemblance (published TM 0.55-0.56 vs controls 0.48-0.50) or UNG catalytic-residue retention. | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -29602,7 +29602,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Structure models alone do not show that the predicted deaminase is active or targets DNA. Searches of three databases failed to confirm the deaminase fold, and one scored it within the range of unrelated controls.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607176691"
+      "kernel_trace_id": "LUNAR-25.1-CLM-318-1056-1469598103607003873"
     },
     {
       "claim_id": "CC-318-C3",

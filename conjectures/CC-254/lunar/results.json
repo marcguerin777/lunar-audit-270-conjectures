@@ -3,8 +3,8 @@
   "cid": 254,
   "title": "*Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-254-1469598104087876028",
   "statuses": [
@@ -84,9 +84,9 @@
       "block_id": "ev-protein",
       "claim_text": "Structure predictions indicate that both needle genes transcribed in *Linnemannia elongata* still encode the bacterial fold, and one also encodes a predicted signal peptide.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A197JFR6_vs_6J0B",
-      "data_used": "TMalign_3D:AF-A0A197JFR6_vs_6J0B [source: conj_254.json#ev-protein + figures/ev-protein-chart.svg sha256:8f9184888c7e]",
-      "calculated_value": "Independent TMalign 3D superposition (AF-A0A197JFR6_vs_6J0B): stated=needle protein fold similarity (>=0.50), recalculated TM=0.314 (normalized by model AF-A0A197JFR6 (TM_ref=0.165), aligned=83, RMSD=5.12 A), delta=-0.186 vs 0.50, threshold=TM-score >= 0.50 (Xu & Zhang 2010, Bioinformatics 26(7):889-895) -> BELOW_THRESHOLD (<0.50, NOT confirmed) | Internal SVG label check (figures/ev-protein-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
+      "public_data_sources": "TMalign_3D:AF-A0A197JFR6_vs_6J0B(a)",
+      "data_used": "TMalign_3D:AF-A0A197JFR6_vs_6J0B(a) [source: conj_254.json#ev-protein + figures/ev-protein-chart.svg sha256:8f9184888c7e]",
+      "calculated_value": "Verified part: Independent chain-specific TMalign AF-A0A197JFR6 vs 6J0B(chain a only) reproduces published score (aligned=142, RMSD=1.05 A, TM_model=0.954, TM_ref=0.917 vs published 142, 0.95 and 0.92; >=0.50 Xu & Zhang 2010; verified in NebulaQ). Unverified part: transcription of both needle genes in Linneavis was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figures/ev-protein-chart.svg): 4 numerical values matched in Anthropic SVG | Written limitations in source block: PREDICTION_ONLY",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -103,7 +103,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "PREDICTION_ONLY",
       "limitations_excerpt": "Predicted structures and resemblance to a signal peptide do not show that either protein builds needles or is secreted. The short protein lacks the arm that clamps adjacent rings together in the bacterial needle.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-254-0829-1469598104075748697"
+      "kernel_trace_id": "LUNAR-25.1-CLM-254-0829-1469598104075870595"
     },
     {
       "claim_id": "CC-254-C4",

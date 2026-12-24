@@ -3,8 +3,8 @@
   "cid": 33,
   "title": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-033-1469598103914581367",
   "statuses": [
@@ -29,9 +29,9 @@
       "block_id": "ev-census",
       "claim_text": "Genome assemblies show that about half of the stony corals surveyed encode Eco29kI homologs, most of which retain the enzyme\u2019s predicted catalytic residues.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC;UniProtKB:A0A3M6UGL8",
-      "data_used": "TMalign_3D:AF-A0A3M6UGL8_vs_3NIC;UniProtKB:A0A3M6UGL8 [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
-      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Both A0A3M6UGL8 and 3NIC are cited in ev-census; independent TMalign AF-A0A3M6UGL8 vs 3NIC confirms Eco29kI fold (TM_ref=0.609 >= 0.50 Xu & Zhang 2010, aligned=147, RMSD=2.73 A) and UniProtKB A0A3M6UGL8 (285 aa) retains GIY-YIG variant motif GVY(61)/YVG(87). Unverified part: survey proportion of stony corals (~half, 40/83) and catalytic-residue retention across all coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
+      "public_data_sources": "TMalign_3D:AF-A0A3M6UGL8(24-185)_vs_3NIC(A);UniProtKB:A0A3M6UGL8",
+      "data_used": "TMalign_3D:AF-A0A3M6UGL8(24-185)_vs_3NIC(A);UniProtKB:A0A3M6UGL8 [source: conj_33.json#ev-census + figure.svg sha256:78738815f65f]",
+      "calculated_value": "Kernel matched contrast #1: 40/83 (48.19%) vs 4/48 (8.33%), delta=+39.86 pp, z=+4.65 | Verified part: Both A0A3M6UGL8 and 3NIC are cited in ev-census; independent segment/chain TMalign AF-A0A3M6UGL8(24-185) vs 3NIC(chain A) reproduces published Eco29kI fold score (aligned=147, RMSD=2.73 A, TM_model=0.771 vs published 0.77, TM_ref=0.609; >=0.50 Xu & Zhang 2010; verified in NebulaQ) and UniProtKB A0A3M6UGL8 (285 aa) retains GIY-YIG variant motif GVY(61)/YVG(87). Unverified part: survey proportion of stony corals (~half, 40/83) and catalytic-residue retention across all coral homologs were not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 5 numerical values matched in Anthropic SVG",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -48,7 +48,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Many of the homologs could be decaying genes, because about 40% are disrupted or lack a catalytic residue. Structure models also failed to confirm Eco29kI family membership, supporting only the broader GIY-YIG fold (Fig. 2).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900279234"
+      "kernel_trace_id": "LUNAR-25.1-CLM-033-0122-1469598103900309917"
     },
     {
       "claim_id": "CC-033-C2",

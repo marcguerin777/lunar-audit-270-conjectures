@@ -19,29 +19,29 @@
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "conjecture_primary_bucket_distribution": {
-    "PARTIALLY_SUPPORTED": 217,
+    "PARTIALLY_SUPPORTED": 216,
     "FLAGGED_METHOD_OR_DATA": 1,
-    "INTERNAL_CONSISTENCY_ONLY": 40,
+    "INTERNAL_CONSISTENCY_ONLY": 41,
     "PRIOR_ART_FOUND": 8,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "prior_art_confirmed_conjectures": 8,
   "prior_art_related_literature_conjectures": 159,
   "prior_art_no_match_conjectures": 99,
-  "claims_independent_public_data": 28,
+  "claims_independent_public_data": 24,
   "claims_data_existence_check_only": 202,
-  "claims_internal_consistency_only": 811,
+  "claims_internal_consistency_only": 815,
   "claims_experimental_outcome_reported": 4,
   "mass_threshold_ppm": 10,
   "mass_threshold_source": "Cox & Mann 2008, Nature Biotechnology 26:1367-1372",
   "mimag_assembly_quality_flagged_conjectures": 4,
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
-  "audit_version": "v8",
+  "audit_version": "v9",
   "claims_non_confrontable": 38,
-  "qemu_determinism_sha256": "804b04c1c3424c62fd5aa341d330423ad18e1b34413d2258692732bd18771296",
+  "qemu_determinism_sha256": "2b41d1179ddec9aaba0f22c781492ad5fc0aa18753d8f50aa467300fad438ff2",
   "table_provenance_registry": {
     "shirishpothi/orphan-codon-screen": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (used for CC-043-C1 only; CC-043-C3 removed because cgg_reader is Arg tRNA, not second Gly tRNA)",
     "Cryomics-Lab/reports-tta-stop-codon": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (R. Eric Collins, used for CC-302-C1 & CC-302-C3)",
@@ -51,6 +51,7 @@
     "pairs": 9,
     "ok_le_2200mA": 9,
     "max_sg_mA": 2051,
-    "source": "Petersen et al. 1999"
+    "canonical_source": "Petersen et al. 1999 (~2.05 A)",
+    "cutoff_2200mA_status": "arbitrary tolerance margin"
   }
 }

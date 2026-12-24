@@ -3,10 +3,10 @@
   "cid": 20,
   "title": "Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-020-1469598103918887568",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-020-1469598103918887785",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,11 +26,11 @@
       "cc_id": "CC-020",
       "block_id": "ev-spectra",
       "claim_text": "Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of glutamine\u2019s mass replaces TAA or TAG.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "verification_scope": "INTERNAL_PUBLICATION_CONSISTENCY_ONLY",
       "public_data_sources": "IUPAC_2021_mass:C5H8N2O2",
       "data_used": "IUPAC_2021_mass:C5H8N2O2 [source: conj_20.json#ev-spectra + figures/ev-spectra-chart.svg sha256:8147965bccb3]",
-      "calculated_value": "Kernel proportion: 18/119 = 15.12% | Independent IUPAC 2021 monoisotopic mass (C5H8N2O2, residue): stated=128.059 Da, recalculated=128.0586 Da, delta=-0.0004 Da (3.30 ppm <= 10 ppm threshold, Cox & Mann 2008, Nat. Biotechnol. 26:1367-1372) | Internal SVG label check (figures/ev-spectra-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "calculated_value": "Kernel proportion: 18/119 = 15.12% | Chemical formula-mass consistency check only (IUPAC 2021 monoisotopic mass for C5H8N2O2, <=10 ppm Cox & Mann 2008); raw Gammarus fossarum testes mass spectra were not independently re-analyzed -> INTERNAL_PUBLICATION_CONSISTENCY_ONLY | Internal SVG label check (figures/ev-spectra-chart.svg): 9 numerical values matched in Anthropic SVG | Written limitations in source block: ALTERNATIVE_EXPLANATION",
+      "rule_applied": "Rule R3 (INTERNAL_PUBLICATION_CONSISTENCY_ONLY): Published counts/SVG are internally consistent (and/or public record existence checked only), NOT independently recalculated against the claim statement, and explicit caveats are documented.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
       "k1": 18,
@@ -46,7 +46,7 @@
       "kernel_ppm": 3,
       "limitation_tags": "ALTERNATIVE_EXPLANATION",
       "limitations_excerpt": "Some peptides could come from glutamine codons in paralogs or a cryptic lineage, because the sampled males were not sequenced. Fewer genes than predicted gave peptides across or beyond a stop (26 rather than 36).",
-      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918518142"
+      "kernel_trace_id": "LUNAR-25.1-CLM-020-0068-1469598103918518091"
     },
     {
       "claim_id": "CC-020-C2",

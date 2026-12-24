@@ -3,7 +3,7 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,523,978 bytes, SHA-256 `59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738`)
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,526,357 bytes, SHA-256 `74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd`)
 - **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-269-1469598103665751999`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=333, related_lit; absence of database hits does not establish novelty)
@@ -21,5 +21,5 @@
 |:---|:---|:---|:---|:---|:---|
 | `CC-269-C1` | `ev-pairing` | Genomes of 241 bacterial species encode a fused homolog of RNA polymerase β and β′, nearly always do | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 21/22 (95.45%) vs 0/57 (0.00%), delta=+95.45 pp, z=+8.61 | Internal SVG label check (figures/ev-pairing-chart.svg): 7 numerical valu | `LUNAR-25.1-CLM-269-0870-1469598103657705647` |
 | `CC-269-C2` | `ev-conservation` | Protein alignments show that the homolog nearly always retains the catalytic aspartates and is conse | **PARTIALLY_SUPPORTED** | Kernel proportion: 2054/2072 = 99.13% | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global  | `LUNAR-25.1-CLM-269-0871-1469598103657333752` |
-| `CC-269-C3` | `ev-folding` | Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA  | **PARTIALLY_SUPPORTED** | Verified part: Independent TMalign (AF-A0A1F6CQV8 vs 6ALH) confirms RNA polymerase fold (recalculated TM_ref=0.892 vs stated 0.94, delta=-0.048, >=0.50 Xu & Zha | `LUNAR-25.1-CLM-269-0872-1469598103657951752` |
+| `CC-269-C3` | `ev-folding` | Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA  | **PARTIALLY_SUPPORTED** | Verified part: Independent single-chain TMalign AF-A0A1F6CQV8 vs 6ALH(chain J, beta-prime) gives aligned=492, RMSD=3.70 A, TM_model=0.451, TM_ref=0.343 (single- | `LUNAR-25.1-CLM-269-0872-1469598103657582918` |
 | `CC-269-C4` | `ev-residence` | Single-contig genomes of 53 species place the homolog gene on the chromosome, with the sigma gene up | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 428/500 = 85.60% | Internal SVG label check (figures/ev-residence-chart.svg): 8 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-269-0873-1469598103657698260` |

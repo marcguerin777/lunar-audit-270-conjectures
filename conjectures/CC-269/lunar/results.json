@@ -3,8 +3,8 @@
   "cid": 269,
   "title": "A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-269-1469598103665751999",
   "statuses": [
@@ -83,9 +83,9 @@
       "block_id": "ev-folding",
       "claim_text": "Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA polymerase but do not confidently predict sigma binding.",
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH;AF_3D_Triad:DFDGD_712-716",
-      "data_used": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH;AF_3D_Triad:DFDGD_712-716 [source: conj_269.json#ev-folding + figure.svg sha256:18e09c801e60]",
-      "calculated_value": "Verified part: Independent TMalign (AF-A0A1F6CQV8 vs 6ALH) confirms RNA polymerase fold (recalculated TM_ref=0.892 vs stated 0.94, delta=-0.048, >=0.50 Xu & Zhang 2010, aligned=751, RMSD=3.69 A) AND exact catalytic aspartate triad DFDGD verified at Asp712-Asp714-Asp716 in AF-A0A1F6CQV8 (CA-CA: 712-714=5.69 A, 714-716=5.90 A, 712-716=8.04 A). Unverified part: sigma-factor binding prediction failure was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "public_data_sources": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH(J);AF_3D_Triad:DFDGD_712-716",
+      "data_used": "TMalign_3D:AF-A0A1F6CQV8_vs_6ALH(J);AF_3D_Triad:DFDGD_712-716 [source: conj_269.json#ev-folding + figure.svg sha256:18e09c801e60]",
+      "calculated_value": "Verified part: Independent single-chain TMalign AF-A0A1F6CQV8 vs 6ALH(chain J, beta-prime) gives aligned=492, RMSD=3.70 A, TM_model=0.451, TM_ref=0.343 (single-chain beta-prime half of a fused beta/beta-prime homolog; not a contradiction of the published combined beta+beta-prime TM=0.94) AND exact catalytic aspartate triad DFDGD verified at Asp712-Asp714-Asp716 in AF-A0A1F6CQV8 (CA-CA: 712-714=5.69 A, 714-716=5.90 A, 712-716=8.04 A). Unverified part: combined beta+beta-prime two-chain TM=0.94 and sigma-factor binding prediction failure were not independently recomputed -> PARTIALLY_SUPPORTED",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The match to *E. coli* is not independent evidence, because AlphaFold may have based its model on related polymerase subunits. The predicted sigma docking was nonspecific, as 3 of 9 negative controls also docked.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-269-0872-1469598103657951752"
+      "kernel_trace_id": "LUNAR-25.1-CLM-269-0872-1469598103657582918"
     },
     {
       "claim_id": "CC-269-C4",

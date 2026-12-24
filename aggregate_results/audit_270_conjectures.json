@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9523978,
-    "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+    "kernel_bytes": 9526357,
+    "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -58,7 +58,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-004-1469598103934866128"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-004-1469598103934866050"
     },
     {
       "cc_id": "CC-005",
@@ -313,7 +313,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-020-1469598103918887568"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-020-1469598103918887785"
     },
     {
       "cc_id": "CC-021",
@@ -2642,7 +2642,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-180-1469598104027638106"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-180-1469598104027638067"
     },
     {
       "cc_id": "CC-181",
@@ -3883,7 +3883,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659890994"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-279-1469598103659891035"
     },
     {
       "cc_id": "CC-280",
@@ -4486,8 +4486,8 @@
       "title": "A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -4495,7 +4495,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-318-1469598103629291666"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-318-1469598103629292876"
     },
     {
       "cc_id": "CC-319",

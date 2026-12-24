@@ -3,8 +3,8 @@
   "cid": 294,
   "title": "Copepod proteins with mirrored cysteine spacing may fold into exceptionally long \u03b2-hairpins held by disulfide ladders",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9523978,
-  "kernel_sha256": "59d809a24686e2dcd215bf1d78f68dbe83e37bbc2a226e1e2a300cb36a009738",
+  "kernel_bytes": 9526357,
+  "kernel_sha256": "74f3c0c429c25ebdeca69a728f096a22b435f6008bdcbee764f3baa3f377a9fd",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-294-1469598103640944454",
   "statuses": [
@@ -85,7 +85,7 @@
       "verification_scope": "INDEPENDENT_PUBLIC_DATA",
       "public_data_sources": "AF_3D_Disulfide_Distances:AF-A0A553NCY7",
       "data_used": "AF_3D_Disulfide_Distances:AF-A0A553NCY7 [source: conj_294.json#ev-models + figure.svg sha256:c1279801892a]",
-      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent 3D cysteine-pair distance recalculation in NebulaQ-S bare-metal kernel on AlphaFold DB v6 model AF-A0A553NCY7-F1.pdb (18 CYS residues): all 9/9 mirrored cysteine pairs lie face-to-face at exact canonical disulfide bond distance (SG-SG = 2.023 to 2.052 A; CYS44-245=2.033 A, 56-233=2.046 A, 64-225=2.052 A, 80-209=2.042 A, 88-201=2.047 A, 100-189=2.047 A, 108-181=2.044 A, 124-165=2.036 A, 132-157=2.023 A; CA-CA = 3.949 to 4.035 A; canonical disulfide ~2.05 A, Petersen et al. 1999). Unverified part: disulfide ladder formation across all other family homologs beyond AF-A0A553NCY7 was not independently recomputed -> PARTIALLY_SUPPORTED",
+      "calculated_value": "Kernel proportion: 13/23 = 56.52% | Verified part: Independent 3D cysteine-pair distance recalculation in NebulaQ-S bare-metal kernel on AlphaFold DB v6 model AF-A0A553NCY7-F1.pdb (18 CYS residues): all 9/9 mirror pairs (residue indices summing to 289; each pair is the nearest SG partner) lie face-to-face at SG-SG = 2.023 to 2.052 A (CA-CA = 3.949 to 4.035 A; canonical disulfide S-S length ~2.05 A, Petersen et al. 1999; the 2.20 A kernel upper cutoff is an explicit arbitrary tolerance margin). Unverified part: disulfide ladder formation across other family homologs beyond AF-A0A553NCY7 was not independently recomputed -> PARTIALLY_SUPPORTED",
       "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
       "verdict": "PARTIALLY_SUPPORTED",
       "verdict_code": 3,
@@ -102,7 +102,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The disulfides are predicted, not measured, and predictors can mispair repetitive sequences. Chai-1 wrongly paired two copies of the same arm in three of four controls, so its models cannot show whether the arms pair.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631769266"
+      "kernel_trace_id": "LUNAR-25.1-CLM-294-0971-1469598103631579521"
     },
     {
       "claim_id": "CC-294-C4",
