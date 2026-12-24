@@ -3,8 +3,8 @@
   "cid": 217,
   "title": "Some land-plant proteins induced by microbes may be related to bacterial SLATT anti-phage proteins",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9527800,
-  "kernel_sha256": "3faf9c510da5b3043280a96db901f0280f19e167b8314c4f991ed965d39b17fe",
+  "kernel_bytes": 9529650,
+  "kernel_sha256": "b11d7d673eb4af6869ede9fad0099aba37d8f70b59db4c403627ac1ad0269ba4",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-217-1469598104133189092",
   "statuses": [
