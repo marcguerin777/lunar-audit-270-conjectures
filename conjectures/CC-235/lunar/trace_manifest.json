@@ -1,8 +1,8 @@
 {
   "cc_id": "CC-235",
   "conjecture_trace_id": "LUNAR-25.1-C270V6-235-1469598104102429865",
-  "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
-  "kernel_bytes": 9528731,
+  "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
+  "kernel_bytes": 9528627,
   "claim_traces": {
     "CC-235-C1": "LUNAR-25.1-CLM-235-0784-1469598104107367839",
     "CC-235-C2": "LUNAR-25.1-CLM-235-0785-1469598104107711666",

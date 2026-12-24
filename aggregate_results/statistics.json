@@ -12,9 +12,9 @@
   "claims_per_conjecture_min": 3,
   "claims_per_conjecture_max": 8,
   "claim_verdict_distribution": {
-    "PARTIALLY_SUPPORTED": 429,
+    "PARTIALLY_SUPPORTED": 428,
     "METHODOLOGY_ERROR": 1,
-    "COMPUTATIONALLY_SUPPORTED": 600,
+    "COMPUTATIONALLY_SUPPORTED": 601,
     "INSUFFICIENT_EVIDENCE": 49,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
@@ -36,12 +36,12 @@
   "mass_threshold_source": "Cox & Mann 2008, Nature Biotechnology 26:1367-1372",
   "mimag_assembly_quality_flagged_conjectures": 4,
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9528731,
-  "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
+  "kernel_bytes": 9528627,
+  "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
   "determinism_verified": true,
-  "audit_version": "v14",
+  "audit_version": "v15",
   "claims_non_confrontable": 38,
-  "qemu_determinism_sha256": "bedb3cfc2e19655a4bd4fc0a09c27c731354868154aea5702be273bf32e8253f",
+  "qemu_determinism_sha256": "514f18cec629ee190471f8e53c20cbb3e452ff7d9cdba2cff0fe3de47901e07d",
   "table_provenance_registry": {
     "shirishpothi/orphan-codon-screen": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (used for CC-043-C1 only; CC-043-C3 removed because cgg_reader is Arg tRNA, not second Gly tRNA)",
     "Cryomics-Lab/reports-tta-stop-codon": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (R. Eric Collins, used for CC-302-C1 & CC-302-C3)",

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9528731,
-    "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
+    "kernel_bytes": 9528627,
+    "kernel_sha256": "bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -143,7 +143,7 @@
       "n_svgs": 4,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-009-1469598103925713843"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-009-1469598103925713802"
     },
     {
       "cc_id": "CC-010",
@@ -2149,7 +2149,7 @@
       "n_svgs": 5,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-142-1469598104074049362"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-142-1469598104074049401"
     },
     {
       "cc_id": "CC-143",

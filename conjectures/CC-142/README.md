@@ -3,8 +3,8 @@
 - **Domain**: gene-editors | **Campaign**: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,528,731 bytes, SHA-256 `c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-142-1469598104074049362`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,528,627 bytes, SHA-256 `bb3d54938a92cded88f2b4e7ccbc8679fb3c1efe50f0e2b0584c64fad4135815`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-142-1469598104074049401`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: NO_MATCH_FOUND (epmc_exact_hits=0, broader_hits=8; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-142-C1` | `ev-code` | *Hematodinium* protein sequences show that, under the plant code, a few PPR-deaminase fusions match  | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 3/17 (17.64%) vs 0/52 (0.00%), delta=+17.64 pp, z=+3.10 | Kernel matched contrast #2: 7/15 (46.67%) vs 5/16 (31.25%), delta=+15.41 p | `LUNAR-25.1-CLM-142-0508-1469598104060834055` |
 | `CC-142-C2` | `ev-map` | Sequencing reads of *Hematodinium* sp. show that at least 25 mitochondrial positions, including site | **PARTIALLY_SUPPORTED** | Kernel matched contrast #1: 70352/124899 (56.32%) vs 9/1259 (0.71%), delta=+55.61 pp, z=+39.53 | Internal SVG label check (figures/ev-map-chart.svg): 6 numerica | `LUNAR-25.1-CLM-142-0509-1469598104064640335` |
 | `CC-142-C3` | `ev-relatives` | RNA sequences of related parasites show that several fusions are retained together with their edited | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 1/3000 = 0.03% | Internal SVG label check (figures/ev-relatives-chart.svg): 2 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-142-0510-1469598104060906130` |
-| `CC-142-C4` | `ev-fold` | The predicted structure of a related protein suggests that the domain proposed to make these edits r | **PARTIALLY_SUPPORTED** | Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the cl | `LUNAR-25.1-CLM-142-0511-1469598104060912450` |
+| `CC-142-C4` | `ev-fold` | The predicted structure of a related protein suggests that the domain proposed to make these edits r | **PARTIALLY_SUPPORTED** | Verified part (structural fold match of the Polarella domain to bacterial toxin-type deaminase): External TM-align of AlphaFold DB AF-A0A813FCG5-F1 (published r | `LUNAR-25.1-CLM-142-0511-1469598104064736753` |
