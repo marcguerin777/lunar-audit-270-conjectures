@@ -3,15 +3,14 @@
   "cid": 176,
   "title": "Some archaeal Fic proteins may bind their own promoters through a small \u03b2-sheet domain",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9527798,
-  "kernel_sha256": "0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc",
+  "kernel_bytes": 9528731,
+  "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-176-1469598104039760484",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-176-1469598104039761446",
   "statuses": [
-    "COMPUTATIONALLY_SUPPORTED",
-    "PARTIALLY_SUPPORTED"
+    "COMPUTATIONALLY_SUPPORTED"
   ],
-  "primary_bucket": "PARTIALLY_SUPPORTED",
+  "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
   "experimental_maturity": "E1",
   "mimag_assembly_quality_metadata": [],
   "prior_art": {
@@ -110,13 +109,13 @@
       "cc_id": "CC-176",
       "block_id": "ev-structure",
       "claim_text": "In an AlphaFold model, six covarying residues of archaeal Fic proteins line one face of the \u03b2-sheet in the same order as their bases in the box.",
-      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
-      "public_data_sources": "TMalign_3D:AF-A0A849QMJ7_vs_3JU0(A)",
-      "data_used": "TMalign_3D:AF-A0A849QMJ7_vs_3JU0(A) [source: conj_176.json#ev-structure + figure.svg sha256:b52256fef03b]",
-      "calculated_value": "Kernel proportion: 13/24 = 54.16% | Verified part (structural fold component only): External TM-align of AlphaFold DB model AF-A0A849QMJ7 against integrase arm-binding domain 3JU0(chain A) reproduces the published score (aligned=52, RMSD=2.47 A, TM_model=0.615 vs published 0.61 normalized by model length, delta=+0.005, TM_ref=0.421; >=0.50 Xu & Zhang 2010, checked by NebulaQ kernel). Unverified part: spatial ordering of the six covarying residues along one face of the beta-sheet (rho=0.986, P~0.005, spanning 26 A) was not independently recomputed -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "verdict_code": 3,
+      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
+      "public_data_sources": "AlphaFold_DB_v6:AF-A0A849QMJ7;RCSB_PDB:3JU0",
+      "data_used": "AlphaFold_DB_v6:AF-A0A849QMJ7;RCSB_PDB:3JU0 [source: conj_176.json#ev-structure + figure.svg sha256:b52256fef03b]",
+      "calculated_value": "Kernel proportion: 13/24 = 54.16% | Demoted from INDEPENDENT_PUBLIC_DATA (v14): the claim sentence (conj_176.json#ev-structure) asserts six covarying residues of archaeal Fic proteins line one face of the beta-sheet in the same spatial order as their bases in the box (6/6 outward vs 13/24, spatial order rho=0.986, P~0.005, sequence order rho=-0.232, span 26 A). The six residue indices are not listed in conj_176.json or its SVGs, so residue orientation, spatial order, and 26 A span were NOT recomputed. Note: external TM-align of AF-A0A849QMJ7 vs PDB 3JU0:A reproduced only the figure caption weak-resemblance TM-score (aligned=52, RMSD=2.47 A, TM_model=0.615 vs published 0.61, TM_ref=0.421 vs reversed 0.42), which does not test the sentence quantity. | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "verdict_code": 8,
       "k1": 13,
       "n1": 24,
       "kernel_p1_bp": 5416,
@@ -130,7 +129,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "Shared descent could explain why the six residues covary with box bases. Homology to solved DNA-binding \u03b2-sheets is not established, because the domain matched two arm-binding Pfam families no better than the best reversed-sequence control.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-176-0614-1469598104029588157"
+      "kernel_trace_id": "LUNAR-25.1-CLM-176-0614-1469598104030001043"
     }
   ]
 }

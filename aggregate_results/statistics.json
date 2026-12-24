@@ -19,29 +19,29 @@
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "conjecture_primary_bucket_distribution": {
-    "PARTIALLY_SUPPORTED": 218,
+    "PARTIALLY_SUPPORTED": 217,
     "FLAGGED_METHOD_OR_DATA": 1,
-    "INTERNAL_CONSISTENCY_ONLY": 39,
+    "INTERNAL_CONSISTENCY_ONLY": 40,
     "PRIOR_ART_FOUND": 8,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
   "prior_art_confirmed_conjectures": 8,
   "prior_art_related_literature_conjectures": 159,
   "prior_art_no_match_conjectures": 99,
-  "claims_independent_public_data": 24,
-  "claims_data_existence_check_only": 204,
+  "claims_independent_public_data": 25,
+  "claims_data_existence_check_only": 203,
   "claims_internal_consistency_only": 813,
   "claims_experimental_outcome_reported": 4,
   "mass_threshold_ppm": 10,
   "mass_threshold_source": "Cox & Mann 2008, Nature Biotechnology 26:1367-1372",
   "mimag_assembly_quality_flagged_conjectures": 4,
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9527798,
-  "kernel_sha256": "0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc",
+  "kernel_bytes": 9528731,
+  "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
   "determinism_verified": true,
-  "audit_version": "v13",
+  "audit_version": "v14",
   "claims_non_confrontable": 38,
-  "qemu_determinism_sha256": "26c8a877daa32b493127cddc20fbd1fb1a022169f8ab6b1700320fe1f04412d9",
+  "qemu_determinism_sha256": "bedb3cfc2e19655a4bd4fc0a09c27c731354868154aea5702be273bf32e8253f",
   "table_provenance_registry": {
     "shirishpothi/orphan-codon-screen": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (used for CC-043-C1 only; CC-043-C3 removed because cgg_reader is Arg tRNA, not second Gly tRNA)",
     "Cryomics-Lab/reports-tta-stop-codon": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (R. Eric Collins, used for CC-302-C1 & CC-302-C3)",
@@ -54,5 +54,5 @@
     "canonical_source": "Petersen et al. 1999 (~2.05 A)",
     "cutoff_2200mA_status": "arbitrary tolerance margin"
   },
-  "audit_status": "IN_PROGRESS (24/1083 claims independently confronted on public data; 813 internal consistency, 204 existence-only)"
+  "audit_status": "IN_PROGRESS / UNFINISHED (25/1083 claims independently confronted on public data; 813 internal consistency, 203 existence-only)"
 }

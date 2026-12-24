@@ -3,10 +3,10 @@
   "cid": 9,
   "title": "A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9527798,
-  "kernel_sha256": "0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc",
+  "kernel_bytes": 9528731,
+  "kernel_sha256": "c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92",
   "determinism_verified": true,
-  "conjecture_trace_id": "LUNAR-25.1-C270V6-009-1469598103925713802",
+  "conjecture_trace_id": "LUNAR-25.1-C270V6-009-1469598103925713843",
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
     "PARTIALLY_SUPPORTED"
@@ -26,13 +26,13 @@
       "cc_id": "CC-009",
       "block_id": "ev-store",
       "claim_text": "The genome assembly of a mouse-gut isolate contains 137 dispersed templates for one gene segment (the slot) and encodes a DGR-type reverse transcriptase.",
-      "verification_scope": "DATA_EXISTENCE_CHECK_ONLY",
-      "public_data_sources": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv)",
-      "data_used": "DataExistenceOnly(PriorArt_Repo_Tables:orphan-codon-screen/data/genus_sample.tsv) [source: conj_9.json#ev-store + figure.svg sha256:7f4d38bd7bd9]",
-      "calculated_value": "Data-existence / metadata check only (record exists, sequence length, clash-free PDB, PRIDE project metadata, or global genome stats not directly testing the claim's statement; NOT counted as independent verification or confirmation). | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
-      "rule_applied": "Rule R8 (DATA_EXISTENCE_CHECK_ONLY): Internal arithmetic and/or SVG consistency verified by LUNAR OS bare-metal kernel (plus record-existence metadata where applicable); NOT an independent recalculation of the claim statement; wet-lab proof pending.",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "verdict_code": 8,
+      "verification_scope": "INDEPENDENT_PUBLIC_DATA",
+      "public_data_sources": "NCBI_Raw_Genome:GCA_910575705.1(MGBC000147)",
+      "data_used": "NCBI_Raw_Genome:GCA_910575705.1(MGBC000147) [source: conj_9.json#ev-store + figure.svg sha256:7f4d38bd7bd9]",
+      "calculated_value": "Verified part: Direct FASTA scan of NCBI assembly GCA_910575705.1 (1,845,098 bp = 1.85 Mb in 11 contigs, exact match) searching both strands for the two shared 10-nt template ends (GCACGATTTC .. CAGCGTCCGG, 150-350 nt) recovers 129 dispersed templates (130 loci incl. 1 slot, delta -8 at 0 mismatches) and 138 dispersed templates (139 loci incl. 1 slot, delta +1 at <=1 mismatch vs published 137), in 62 clusters at 2 kb (delta +2 vs 60), with 128-135 stop-free ORFs (straddling published 133; external scan counts checked by NebulaQ-S kernel). Unverified part: DGR-type reverse transcriptase and Avd Pfam annotation, downstream hairpin prediction (125/137 vs 10-21% controls), dN/dS (0.28-0.31), and sister species in frog/lizard gut DNA (PRJNA1132180, PRJEB76898) -> PARTIALLY_SUPPORTED | Internal SVG label check (figure.svg): 1 numerical values matched in Anthropic SVG",
+      "rule_applied": "Rule R3 (INDEPENDENT_PUBLIC_DATA): Independent public-DB / IUPAC check completed, but explicit methodological/interpretive caveats or inactive UniProtKB accessions are present.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "verdict_code": 3,
       "k1": 0,
       "n1": 0,
       "kernel_p1_bp": 0,
@@ -46,7 +46,7 @@
       "kernel_ppm": 0,
       "limitation_tags": "",
       "limitations_excerpt": "The default explanation remains gene conversion from DNA [6], not reverse transcription. Hairpin priming lacks clear support: stronger hairpins did not consistently mean more copying, one hairpinless template was copied, and few templates retain the enzyme-binding region.",
-      "kernel_trace_id": "LUNAR-25.1-CLM-009-0028-1469598103925447840"
+      "kernel_trace_id": "LUNAR-25.1-CLM-009-0028-1469598103925444505"
     },
     {
       "claim_id": "CC-009-C2",

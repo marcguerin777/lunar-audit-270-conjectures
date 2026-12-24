@@ -1,10 +1,10 @@
 # CC-176 — Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain
 
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
-- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
+- **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,527,798 bytes, SHA-256 `0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc`)
-- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-176-1469598104039760484`
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,528,731 bytes, SHA-256 `c0babfb0e3ee3ba0954ea5d4d35f61e0f8a222a7f5a427432cc7d5ff74242d92`)
+- **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-176-1469598104039761446`
 - **MIMAG Assembly Quality Metadata**: None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=171, related_lit; absence of database hits does not establish novelty)
 - **Reports**: [English PDF](reports/report_en.pdf) | [PDF Français](reports/report_fr.pdf)
@@ -22,4 +22,4 @@
 | `CC-176-C1` | `ev-boxes` | In archaeal genomes, Fic genes that encode the β-sheet domain are preceded by paired 10-bp boxes abo | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-boxes-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-176-0611-1469598104030165571` |
 | `CC-176-C2` | `ev-exchange` | Sequence comparisons of archaeal genes indicate that the boxes tend to accompany the domain from one | **COMPUTATIONALLY_SUPPORTED** | Kernel matched contrast #1: 87/94 (92.55%) vs 80/111 (72.07%), delta=+20.48 pp, z=+3.76 | Kernel matched contrast #2: 166/257 (64.59%) vs 1/220 (0.45%), delta=+ | `LUNAR-25.1-CLM-176-0612-1469598104029633363` |
 | `CC-176-C3` | `ev-covariation` | Alignments of related archaeal genes further show that individual residues of the domain covary with | **COMPUTATIONALLY_SUPPORTED** | Internal SVG label check (figures/ev-covariation-chart.svg): 4 numerical values matched in Anthropic SVG | `LUNAR-25.1-CLM-176-0613-1469598104030184179` |
-| `CC-176-C4` | `ev-structure` | In an AlphaFold model, six covarying residues of archaeal Fic proteins line one face of the β-sheet  | **PARTIALLY_SUPPORTED** | Kernel proportion: 13/24 = 54.16% | Verified part (structural fold component only): External TM-align of AlphaFold DB model AF-A0A849QMJ7 against integrase arm- | `LUNAR-25.1-CLM-176-0614-1469598104029588157` |
+| `CC-176-C4` | `ev-structure` | In an AlphaFold model, six covarying residues of archaeal Fic proteins line one face of the β-sheet  | **COMPUTATIONALLY_SUPPORTED** | Kernel proportion: 13/24 = 54.16% | Demoted from INDEPENDENT_PUBLIC_DATA (v14): the claim sentence (conj_176.json#ev-structure) asserts six covarying residues o | `LUNAR-25.1-CLM-176-0614-1469598104030001043` |
