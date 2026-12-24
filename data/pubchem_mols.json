@@ -1,0 +1,92 @@
+{
+  "L-homocysteic acid": {
+    "http": 200,
+    "conj": 4,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/L-homocysteic%20acid/property/MolecularFormula,MolecularWeight,MonoisotopicMass,CanonicalSMILES,IsomericSMILES,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount/JSON",
+    "props": {
+      "CID": 177491,
+      "MolecularFormula": "C4H9NO5S",
+      "MolecularWeight": "183.19",
+      "SMILES": "C(CS(=O)(=O)O)[C@@H](C(=O)O)N",
+      "ConnectivitySMILES": "C(CS(=O)(=O)O)C(C(=O)O)N",
+      "XLogP": -3.6,
+      "MonoisotopicMass": "183.02014356",
+      "TPSA": 126,
+      "HBondDonorCount": 3,
+      "HBondAcceptorCount": 6,
+      "RotatableBondCount": 4
+    }
+  },
+  "L-cysteic acid": {
+    "http": 200,
+    "conj": 180,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/L-cysteic%20acid/property/MolecularFormula,MolecularWeight,MonoisotopicMass,CanonicalSMILES,IsomericSMILES,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount/JSON",
+    "props": {
+      "CID": 72886,
+      "MolecularFormula": "C3H7NO5S",
+      "MolecularWeight": "169.16",
+      "SMILES": "C([C@@H](C(=O)O)N)S(=O)(=O)O",
+      "ConnectivitySMILES": "C(C(C(=O)O)N)S(=O)(=O)O",
+      "XLogP": -4.5,
+      "MonoisotopicMass": "169.00449350",
+      "TPSA": 126,
+      "HBondDonorCount": 3,
+      "HBondAcceptorCount": 6,
+      "RotatableBondCount": 3
+    }
+  },
+  "spermidine": {
+    "http": 200,
+    "conj": 163,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spermidine/property/MolecularFormula,MolecularWeight,MonoisotopicMass,CanonicalSMILES,IsomericSMILES,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount/JSON",
+    "props": {
+      "CID": 1102,
+      "MolecularFormula": "C7H19N3",
+      "MolecularWeight": "145.25",
+      "SMILES": "C(CCNCCCN)CN",
+      "ConnectivitySMILES": "C(CCNCCCN)CN",
+      "XLogP": -1,
+      "MonoisotopicMass": "145.157897619",
+      "TPSA": 64.1,
+      "HBondDonorCount": 3,
+      "HBondAcceptorCount": 3,
+      "RotatableBondCount": 7
+    }
+  },
+  "L-glutamine": {
+    "http": 200,
+    "conj": 20,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/L-glutamine/property/MolecularFormula,MolecularWeight,MonoisotopicMass,CanonicalSMILES,IsomericSMILES,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount/JSON",
+    "props": {
+      "CID": 5961,
+      "MolecularFormula": "C5H10N2O3",
+      "MolecularWeight": "146.14",
+      "SMILES": "C(CC(=O)N)[C@@H](C(=O)O)N",
+      "ConnectivitySMILES": "C(CC(=O)N)C(C(=O)O)N",
+      "XLogP": -3.1,
+      "MonoisotopicMass": "146.06914218",
+      "TPSA": 106,
+      "HBondDonorCount": 3,
+      "HBondAcceptorCount": 4,
+      "RotatableBondCount": 4
+    }
+  },
+  "L-lysine": {
+    "http": 200,
+    "conj": 127,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/L-lysine/property/MolecularFormula,MolecularWeight,MonoisotopicMass,CanonicalSMILES,IsomericSMILES,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount/JSON",
+    "props": {
+      "CID": 5962,
+      "MolecularFormula": "C6H14N2O2",
+      "MolecularWeight": "146.19",
+      "SMILES": "C(CCN)C[C@@H](C(=O)O)N",
+      "ConnectivitySMILES": "C(CCN)CC(C(=O)O)N",
+      "XLogP": -3,
+      "MonoisotopicMass": "146.10552769",
+      "TPSA": 89.3,
+      "HBondDonorCount": 3,
+      "HBondAcceptorCount": 4,
+      "RotatableBondCount": 5
+    }
+  }
+}

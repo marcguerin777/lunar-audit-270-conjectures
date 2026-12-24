@@ -1,0 +1,42 @@
+{
+  "cc_id": "CC-020",
+  "official_id": 20,
+  "consultation_date": "2026-12-24",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_980912865.2"
+    ],
+    "sra": [
+      "ERR15133388",
+      "ERR15492831",
+      "ERR17889310",
+      "ERR386132",
+      "SRR35649715",
+      "SRR8089722"
+    ],
+    "bioproject": [
+      "PRJEB108694",
+      "PRJEB108695",
+      "PRJEB121234",
+      "PRJEB5098",
+      "PRJEB56296",
+      "PRJNA1163041",
+      "PRJNA497972",
+      "PRJNA556212"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [
+      "PXD000576",
+      "PXD001002",
+      "PXD008622",
+      "PXD013656",
+      "PXD013712",
+      "PXD017017",
+      "PXD040344",
+      "PXD064337"
+    ],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

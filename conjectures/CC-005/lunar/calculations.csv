@@ -1,0 +1,5 @@
+claim_id,criterion_family,verdict,criterion_ref,evidence,kernel_trace_id
+CC-005-A1,Family_A_Data_Existence,DATA_ERROR,CRIT-A1/A2,"3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)",967454907576513104
+CC-005-B1,Family_B_D_Molecular_Geometry_Mass,INSUFFICIENT_EVIDENCE,CRIT-D1/D2/D3,No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation,967454907576513104
+CC-005-E1,Family_E_Prior_Art_Novelty,PARTIALLY_SUPPORTED,CRIT-E1,"Related literature returned by Europe PMC (epmc_hits=18, related_lit); requires domain-expert adjudication",967454907576513104
+CC-005-C1,Family_C_Biological_Mechanism,INSUFFICIENT_EVIDENCE,CRIT-C1,No completed independent wet-lab confirmation recorded (requires experimental protocol),967454907576513104

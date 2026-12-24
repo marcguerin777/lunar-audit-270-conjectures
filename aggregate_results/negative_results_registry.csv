@@ -1,0 +1,10 @@
+cc_id,official_id,category,detail
+CC-005,5,DATA_ERROR,"3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)"
+CC-082,82,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-137,137,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-152,152,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-233,233,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-242,242,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-264,264,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-301,301,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-313,313,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet

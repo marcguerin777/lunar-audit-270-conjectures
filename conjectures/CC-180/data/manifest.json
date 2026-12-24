@@ -1,0 +1,18 @@
+{
+  "cc_id": "CC-180",
+  "official_id": 180,
+  "consultation_date": "2026-12-24",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [
+      "PXD009096",
+      "PXD019912"
+    ],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

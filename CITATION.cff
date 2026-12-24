@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this audit protocol, registries, or verification tools, please cite it as below."
+title: "LUNAR-ANTHROPIC-CONJECTURE-AUDIT: Independent Scientific Audit of Anthropic's 270 Claude Conjectures by LUNAR OS"
+authors:
+  - family-names: "Guérin"
+    given-names: "Marc"
+date-released: "2026-12-24"
+url: "https://github.com/marcguerin777/lunar-audit-270-conjectures"
+license: "CC-BY-4.0"

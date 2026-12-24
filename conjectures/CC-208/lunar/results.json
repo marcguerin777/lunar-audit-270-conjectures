@@ -1,0 +1,70 @@
+{
+  "cc_id": "CC-208",
+  "official_id": 208,
+  "trace_id": "465462673163393845",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-208-A1",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "domain": "cellular-complexity",
+      "criterion_family": "Family_A_Data_Existence",
+      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/A2",
+      "evidence": "Public DB content downloaded & verified: PDB=1, UniProt/RefSeq=1, NCBI_GCA=3, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
+      "kernel_trace_id": "465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-B1",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "domain": "cellular-complexity",
+      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
+      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1/D2/D3",
+      "evidence": "3D PDB: n=1, mean_CA-CA=3.812A (Engh&Huber 1991), Rg=21.42A, clashes=0 | 3D_pair(4HKR:A Gly170-Phe171=3.784A)",
+      "kernel_trace_id": "465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-E1",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "domain": "cellular-complexity",
+      "criterion_family": "Family_E_Prior_Art_Novelty",
+      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1",
+      "evidence": "Related literature returned by Europe PMC (epmc_hits=8, related_lit); requires domain-expert adjudication",
+      "kernel_trace_id": "465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C1",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "domain": "cellular-complexity",
+      "criterion_family": "Family_C_Biological_Mechanism",
+      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1",
+      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
+      "kernel_trace_id": "465462673163393845"
+    }
+  ],
+  "pdb_pair": {
+    "cid": 208,
+    "pdb": "4HKR",
+    "chain": "A",
+    "res1": "Gly170",
+    "x1": 56.947,
+    "y1": 46.901,
+    "z1": 57.761,
+    "res2": "Phe171",
+    "x2": 57.578,
+    "y2": 47.37,
+    "z2": 54.06,
+    "dist_A": 3.784,
+    "n_matched_residues": 2
+  }
+}

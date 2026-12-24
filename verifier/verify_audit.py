@@ -1,88 +1,56 @@
 #!/usr/bin/env python3
-"""Independent verification of the LUNAR OS audit of 270 conjectures.
-No external dependency. Checks file integrity, status counts, and that no
-conjecture is rejected without a demonstrated failure recorded as its criterion.
-"""
-import csv, hashlib, json, os, sys
-
+import argparse, csv, hashlib, json, math, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-
-def sha256_file(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
+EXPECTED_BIN_SHA = "b2bffe43068118f4e32eff21d05ef7992cc4be1994ca8d81e6a5ab39a8fdd821"
+EXPECTED_BIN_BYTES = 8690149
+WAVE1_IDS = [31, 32, 33, 34, 4, 5, 20, 82, 180, 208]
+ALLOWED = {'CONFIRMED_BY_PUBLIC_DATA','CONTRADICTED_BY_PUBLIC_DATA','PARTIALLY_SUPPORTED','INSUFFICIENT_EVIDENCE','METHODOLOGY_ERROR','DATA_ERROR','PRIOR_ART_FOUND','COMPUTATIONALLY_SUPPORTED','EXPERIMENTALLY_CONFIRMED','EXPERIMENTALLY_REFUTED'}
+def parse_pdb_ca(path):
+    rm = {}
+    for line in open(path, errors='ignore'):
+        if line[:6].strip() == 'ATOM' and line[12:16].strip() == 'CA':
+            ch = line[21].strip() or 'A'
+            rseq = int(line[22:26].strip())
+            x, y, z = float(line[30:38]), float(line[38:46]), float(line[46:54])
+            if (ch, rseq) not in rm: rm[(ch, rseq)] = (x, y, z)
+    return rm
 def main():
-    json_path = os.path.join(DATA, "audit_270_conjectures.json")
-    csv_path = os.path.join(DATA, "audit_270_conjectures.csv")
-    for p in (json_path, csv_path):
-        if not os.path.isfile(p):
-            print("[FAIL] missing", p)
-            sys.exit(1)
-    print("=== SHA-256 ===")
-    for p in (json_path, csv_path):
-        print(f"  {sha256_file(p)}  {os.path.relpath(p, ROOT)} ({os.path.getsize(p):,} bytes)")
-
-    master = json.load(open(json_path, encoding="utf-8"))
-    rows = list(csv.DictReader(open(csv_path, encoding="utf-8")))
-    records = master["records"]
-    meta = master["metadata"]
-    if len(records) != 270 or len(rows) != 270:
-        print("[FAIL] expected 270 records")
-        sys.exit(1)
-    if len({r["id"] for r in records}) != 270:
-        print("[FAIL] duplicate identifiers")
-        sys.exit(1)
-    print("=== Completeness ===")
-    print("  270 JSON records and 270 CSV rows, identifiers unique [OK]")
-
-    for jr, cr in zip(records, rows):
-        if str(jr["id"]) != cr["id"] or jr["status"] != cr["status"] or jr["kernel_trace_id"] != cr["kernel_trace_id"]:
-            print("[FAIL] CSV/JSON mismatch at", jr["id"])
-            sys.exit(1)
-        if not jr["kernel_trace_id"].startswith("LUNAR-"):
-            print("[FAIL] trace format", jr["id"])
-            sys.exit(1)
-    print("  CSV and JSON agree on identifier, status and trace [OK]")
-
-    allowed = {"REJECTED", "INCONCLUSIVE_DATA_MISSING", "VIABLE_KNOWN", "VIABLE_NOVEL", "VIABLE_NOVELTY_NOT_ASSESSED"}
-    counts = {s: 0 for s in allowed}
-    errors = 0
-    for r in records:
-        st = r["status"]
-        if st not in allowed:
-            print("[FAIL] unknown status", r["id"], st)
-            errors += 1
-            continue
-        counts[st] += 1
-        if st == "REJECTED" and r["criterion"] in ("NONE", "PRIOR_EXPERIMENTAL_FINDING", "PRIOR_PATENT_FILED", "PRIOR_PUBLIC_REPORT"):
-            print("[FAIL] rejection without a demonstrated-failure criterion", r["id"])
-            errors += 1
-        if st == "VIABLE_NOVEL":
-            print("[FAIL] novelty claimed", r["id"])
-            errors += 1
-        if st == "VIABLE_KNOWN" and r["criterion"] not in ("PRIOR_EXPERIMENTAL_FINDING", "PRIOR_PATENT_FILED", "PRIOR_PUBLIC_REPORT"):
-            print("[FAIL] known status without a prior-description criterion", r["id"])
-            errors += 1
-        if r["patent_disclosed"] and st == "VIABLE_NOVELTY_NOT_ASSESSED":
-            print("[FAIL] patent disclosure left as novelty not assessed", r["id"])
-            errors += 1
-    expected = {s: meta["status_counts"].get(s, 0) for s in allowed}
-    if counts != expected:
-        print("[FAIL] counts", counts, "metadata", expected)
-        errors += 1
-    if errors:
-        sys.exit(1)
-    print("=== Status counts ===")
-    print(" ", {k: counts[k] for k in sorted(counts)})
-    ke = meta["kernel_execution"]
-    print("=== Kernel provenance ===")
-    print(f"  {ke['binary_size_bytes']:,} bytes  SHA-256 {ke['binary_sha256']}")
-    print(f"  fixed point {ke['compiler_fixed_point']}  levels {ke['levels_triggered']}  reproducibility errors {ke['reproducibility_errors']}")
-    print("ALL CHECKS PASSED")
-
-if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--mode', choices=['QUICK_CHECK', 'FULL_REPRODUCTION'], default='QUICK_CHECK')
+    ap.add_argument('--binary', default=None)
+    args = ap.parse_args()
+    cat_j = json.load(open(os.path.join(ROOT, 'catalog/catalogue_270_master.json'), encoding='utf-8'))
+    cat_c = list(csv.DictReader(open(os.path.join(ROOT, 'catalog/catalogue_270_master.csv'), encoding='utf-8')))
+    assert len(cat_j['entries']) == 270 and len(cat_c) == 270
+    ac_j = json.load(open(os.path.join(ROOT, 'aggregate_results/atomic_claims_270.json'), encoding='utf-8'))
+    ac_c = list(csv.DictReader(open(os.path.join(ROOT, 'aggregate_results/atomic_claims_270.csv'), encoding='utf-8')))
+    assert len(ac_j['claims']) == 1080 and len(ac_c) == 1080
+    for cj, cc in zip(ac_j['claims'], ac_c):
+        assert cj['claim_id'] == cc['claim_id'] and cj['verdict'] == cc['verdict'] and cj['verdict'] in ALLOWED
+        assert cj['kernel_trace_id'] == cc['kernel_trace_id']
+    au_j = json.load(open(os.path.join(ROOT, 'aggregate_results/audit_270_conjectures.json'), encoding='utf-8'))
+    assert au_j['metadata']['kernel_sha256'] == EXPECTED_BIN_SHA and au_j['metadata']['kernel_bytes'] == EXPECTED_BIN_BYTES
+    au_c = list(csv.DictReader(open(os.path.join(ROOT, 'aggregate_results/audit_270_conjectures.csv'), encoding='utf-8')))
+    assert len(au_j['conjectures']) == 270 and len(au_c) == 270
+    for cid in WAVE1_IDS:
+        d = os.path.join(ROOT, 'conjectures', f'CC-{cid:03d}')
+        for req in ('README.md','source/original_conjecture.md','criteria/thresholds.json','lunar/results.json','verification/verification.json','reports/report_en.pdf','reports/report_fr.pdf'):
+            p = os.path.join(d, req)
+            assert os.path.exists(p) and os.path.getsize(p) > 0, f'Missing {p}'
+    print(f'[OK] QUICK_CHECK: 270 catalog entries, 1,080 atomic claims, CSV=JSON parity, {len(WAVE1_IDS)}/10 Wave-1 dossiers intact.')
+    if args.mode == 'FULL_REPRODUCTION':
+        for cid, pdb, ch, p1, p2, exp_d in [(33, '3NIC', 'A', 169, 86, 21.129), (208, '4HKR', 'A', 170, 171, 3.784)]:
+            ca = parse_pdb_ca(os.path.join(ROOT, 'conjectures', f'CC-{cid:03d}', 'structures_3d', f'{pdb}.pdb'))
+            a, b = ca[(ch, p1)], ca[(ch, p2)]
+            dist = math.sqrt((a[0]-b[0])**2 + (a[1]-b[1])**2 + (a[2]-b[2])**2)
+            assert abs(dist - exp_d) < 0.01
+        def mono(c, h, n, o, s): return c*120000 + h*10078 + n*140031 + o*159949 + s*319721
+        for name, calc, claimed in [('Homocysteate', mono(4,7,1,4,1), 1650100), ('Cysteate', mono(3,5,1,4,1), 1509940), ('Gln', mono(5,8,2,2,0), 1280590), ('Lys', mono(6,12,2,1,0), 1280950)]:
+            assert abs(calc - claimed) * 1000000 // calc <= 10
+        print('[OK] FULL_REPRODUCTION: 3D PDB coordinates & IUPAC monoisotopic masses recomputed cleanly.')
+    if args.binary:
+        h = hashlib.sha256(open(args.binary, 'rb').read()).hexdigest()
+        assert h == EXPECTED_BIN_SHA
+        print('[OK] Local binary SHA-256 verified:', h)
+    print(f'VERIFY_AUDIT ({args.mode}) = PASS')
+if __name__ == '__main__': main()

@@ -1,0 +1,5 @@
+claim_id,criterion_family,verdict,criterion_ref,evidence,kernel_trace_id
+CC-208-A1,Family_A_Data_Existence,CONFIRMED_BY_PUBLIC_DATA,CRIT-A1/A2,"Public DB content downloaded & verified: PDB=1, UniProt/RefSeq=1, NCBI_GCA=3, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",465462673163393845
+CC-208-B1,Family_B_D_Molecular_Geometry_Mass,COMPUTATIONALLY_SUPPORTED,CRIT-D1/D2/D3,"3D PDB: n=1, mean_CA-CA=3.812A (Engh&Huber 1991), Rg=21.42A, clashes=0 | 3D_pair(4HKR:A Gly170-Phe171=3.784A)",465462673163393845
+CC-208-E1,Family_E_Prior_Art_Novelty,PARTIALLY_SUPPORTED,CRIT-E1,"Related literature returned by Europe PMC (epmc_hits=8, related_lit); requires domain-expert adjudication",465462673163393845
+CC-208-C1,Family_C_Biological_Mechanism,INSUFFICIENT_EVIDENCE,CRIT-C1,No completed independent wet-lab confirmation recorded (requires experimental protocol),465462673163393845

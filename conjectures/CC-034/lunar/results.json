@@ -1,0 +1,56 @@
+{
+  "cc_id": "CC-034",
+  "official_id": 34,
+  "trace_id": "409090337157588736",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-034-A1",
+      "cc_id": "CC-034",
+      "official_id": 34,
+      "domain": "mobile-dna",
+      "criterion_family": "Family_A_Data_Existence",
+      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/A2",
+      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=13, SRA=18, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
+      "kernel_trace_id": "409090337157588736"
+    },
+    {
+      "claim_id": "CC-034-B1",
+      "cc_id": "CC-034",
+      "official_id": 34,
+      "domain": "mobile-dna",
+      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
+      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-D1/D2/D3",
+      "evidence": "No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation",
+      "kernel_trace_id": "409090337157588736"
+    },
+    {
+      "claim_id": "CC-034-E1",
+      "cc_id": "CC-034",
+      "official_id": 34,
+      "domain": "mobile-dna",
+      "criterion_family": "Family_E_Prior_Art_Novelty",
+      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-E1",
+      "evidence": "Experimentally supported finding in Anthropic Catalog I (positive control baseline)",
+      "kernel_trace_id": "409090337157588736"
+    },
+    {
+      "claim_id": "CC-034-C1",
+      "cc_id": "CC-034",
+      "official_id": 34,
+      "domain": "mobile-dna",
+      "criterion_family": "Family_C_Biological_Mechanism",
+      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-C1",
+      "evidence": "Experimentally supported finding declared in Anthropic Catalog I (E4)",
+      "kernel_trace_id": "409090337157588736"
+    }
+  ],
+  "pdb_pair": null
+}

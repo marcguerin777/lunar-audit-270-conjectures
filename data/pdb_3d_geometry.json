@@ -1,0 +1,1155 @@
+{
+  "1BM8": {
+    "pdb_id": "1BM8",
+    "format": "pdb",
+    "n_atoms": 1007,
+    "n_ca": 99,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 12.07,
+    "mean_ca_ca_A": 3.804,
+    "n_ca_pairs": 98,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 99
+  },
+  "1CRX": {
+    "pdb_id": "1CRX",
+    "format": "pdb",
+    "n_atoms": 6474,
+    "n_ca": 643,
+    "n_chains": 6,
+    "has_nucleic_acid": true,
+    "rg_A": 30.227,
+    "mean_ca_ca_A": 3.796,
+    "n_ca_pairs": 640,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "PTR"
+    ],
+    "res_map_size": 643
+  },
+  "1CW0": {
+    "pdb_id": "1CW0",
+    "format": "pdb",
+    "n_atoms": 1748,
+    "n_ca": 155,
+    "n_chains": 4,
+    "has_nucleic_acid": true,
+    "rg_A": 16.084,
+    "mean_ca_ca_A": 3.814,
+    "n_ca_pairs": 154,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 155
+  },
+  "1EMH": {
+    "pdb_id": "1EMH",
+    "format": "pdb",
+    "n_atoms": 2172,
+    "n_ca": 223,
+    "n_chains": 3,
+    "has_nucleic_acid": true,
+    "rg_A": 16.472,
+    "mean_ca_ca_A": 3.815,
+    "n_ca_pairs": 222,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "P2U"
+    ],
+    "res_map_size": 223
+  },
+  "1FOU": {
+    "pdb_id": "1FOU",
+    "format": "pdb",
+    "n_atoms": 25272,
+    "n_ca": 3084,
+    "n_chains": 12,
+    "has_nucleic_acid": false,
+    "rg_A": 50.549,
+    "mean_ca_ca_A": 3.8,
+    "n_ca_pairs": 3060,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 3084
+  },
+  "1GEF": {
+    "pdb_id": "1GEF",
+    "format": "pdb",
+    "n_atoms": 3635,
+    "n_ca": 459,
+    "n_chains": 4,
+    "has_nucleic_acid": false,
+    "rg_A": 23.573,
+    "mean_ca_ca_A": 3.803,
+    "n_ca_pairs": 453,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "SO4"
+    ],
+    "res_map_size": 459
+  },
+  "1GXL": {
+    "pdb_id": "1GXL",
+    "format": "pdb",
+    "n_atoms": 6486,
+    "n_ca": 813,
+    "n_chains": 4,
+    "has_nucleic_acid": false,
+    "rg_A": 44.193,
+    "mean_ca_ca_A": 3.798,
+    "n_ca_pairs": 809,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 813
+  },
+  "1JFF": {
+    "pdb_id": "1JFF",
+    "format": "pdb",
+    "n_atoms": 6578,
+    "n_ca": 838,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 28.637,
+    "mean_ca_ca_A": 3.794,
+    "n_ca_pairs": 833,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "GDP",
+      "GTP",
+      "MG",
+      "TA1",
+      "ZN"
+    ],
+    "res_map_size": 838
+  },
+  "1KX5": {
+    "pdb_id": "1KX5",
+    "format": "pdb",
+    "n_atoms": 13607,
+    "n_ca": 974,
+    "n_chains": 10,
+    "has_nucleic_acid": true,
+    "rg_A": 36.937,
+    "mean_ca_ca_A": 3.804,
+    "n_ca_pairs": 966,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "CL",
+      "MN"
+    ],
+    "res_map_size": 974
+  },
+  "1LN0": {
+    "pdb_id": "1LN0",
+    "format": "pdb",
+    "n_atoms": 1579,
+    "n_ca": 186,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 18.453,
+    "mean_ca_ca_A": 3.801,
+    "n_ca_pairs": 184,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "SO4"
+    ],
+    "res_map_size": 186
+  },
+  "1MK0": {
+    "pdb_id": "1MK0",
+    "format": "pdb",
+    "n_atoms": 804,
+    "n_ca": 97,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 12.369,
+    "mean_ca_ca_A": 3.8,
+    "n_ca_pairs": 96,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "BME",
+      "CIT"
+    ],
+    "res_map_size": 97
+  },
+  "1PG1": {
+    "pdb_id": "1PG1",
+    "format": "pdb",
+    "n_atoms": 5980,
+    "n_ca": 360,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 8.466,
+    "mean_ca_ca_A": 3.831,
+    "n_ca_pairs": 340,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "NH2"
+    ],
+    "res_map_size": 18
+  },
+  "1QBJ": {
+    "pdb_id": "1QBJ",
+    "format": "pdb",
+    "n_atoms": 1898,
+    "n_ca": 194,
+    "n_chains": 6,
+    "has_nucleic_acid": true,
+    "rg_A": 23.031,
+    "mean_ca_ca_A": 3.794,
+    "n_ca_pairs": 191,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 194
+  },
+  "1UI0": {
+    "pdb_id": "1UI0",
+    "format": "pdb",
+    "n_atoms": 1512,
+    "n_ca": 192,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 15.541,
+    "mean_ca_ca_A": 3.81,
+    "n_ca_pairs": 191,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "SF4",
+      "SO4",
+      "URA"
+    ],
+    "res_map_size": 192
+  },
+  "1WDN": {
+    "pdb_id": "1WDN",
+    "format": "pdb",
+    "n_atoms": 1740,
+    "n_ca": 223,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 17.531,
+    "mean_ca_ca_A": 3.798,
+    "n_ca_pairs": 222,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "GLN"
+    ],
+    "res_map_size": 223
+  },
+  "1XS1": {
+    "pdb_id": "1XS1",
+    "format": "pdb",
+    "n_atoms": 9020,
+    "n_ca": 1158,
+    "n_chains": 6,
+    "has_nucleic_acid": false,
+    "rg_A": 30.814,
+    "mean_ca_ca_A": 3.795,
+    "n_ca_pairs": 1152,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "DUT",
+      "MG"
+    ],
+    "res_map_size": 1158
+  },
+  "2A6R": {
+    "pdb_id": "2A6R",
+    "format": "pdb",
+    "n_atoms": 4325,
+    "n_ca": 503,
+    "n_chains": 6,
+    "has_nucleic_acid": false,
+    "rg_A": 31.802,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 497,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG"
+    ],
+    "res_map_size": 503
+  },
+  "2HNH": {
+    "pdb_id": "2HNH",
+    "format": "pdb",
+    "n_atoms": 7207,
+    "n_ca": 919,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 32.769,
+    "mean_ca_ca_A": 3.81,
+    "n_ca_pairs": 909,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "PO4"
+    ],
+    "res_map_size": 910
+  },
+  "2PYL": {
+    "pdb_id": "2PYL",
+    "format": "pdb",
+    "n_atoms": 5165,
+    "n_ca": 573,
+    "n_chains": 3,
+    "has_nucleic_acid": true,
+    "rg_A": 26.448,
+    "mean_ca_ca_A": 3.816,
+    "n_ca_pairs": 570,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "2DA",
+      "EDO",
+      "MG",
+      "TTP"
+    ],
+    "res_map_size": 571
+  },
+  "2W01": {
+    "pdb_id": "2W01",
+    "format": "pdb",
+    "n_atoms": 8911,
+    "n_ca": 1193,
+    "n_chains": 6,
+    "has_nucleic_acid": false,
+    "rg_A": 35.935,
+    "mean_ca_ca_A": 3.806,
+    "n_ca_pairs": 1187,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 1193
+  },
+  "3HN0": {
+    "pdb_id": "3HN0",
+    "format": "pdb",
+    "n_atoms": 4463,
+    "n_ca": 590,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 24.468,
+    "mean_ca_ca_A": 3.803,
+    "n_ca_pairs": 546,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "EDO",
+      "MSE",
+      "PEG",
+      "PO4"
+    ],
+    "res_map_size": 554
+  },
+  "3JU0": {
+    "pdb_id": "3JU0",
+    "format": "pdb",
+    "n_atoms": 737,
+    "n_ca": 95,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 13.268,
+    "mean_ca_ca_A": 3.783,
+    "n_ca_pairs": 94,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 95
+  },
+  "3KTQ": {
+    "pdb_id": "3KTQ",
+    "format": "pdb",
+    "n_atoms": 4678,
+    "n_ca": 539,
+    "n_chains": 3,
+    "has_nucleic_acid": true,
+    "rg_A": 25.362,
+    "mean_ca_ca_A": 3.8,
+    "n_ca_pairs": 538,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "DCT",
+      "DOC",
+      "MG"
+    ],
+    "res_map_size": 539
+  },
+  "3LDY": {
+    "pdb_id": "3LDY",
+    "format": "pdb",
+    "n_atoms": 1513,
+    "n_ca": 150,
+    "n_chains": 3,
+    "has_nucleic_acid": true,
+    "rg_A": 14.928,
+    "mean_ca_ca_A": 3.818,
+    "n_ca_pairs": 141,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "CA",
+      "ZN"
+    ],
+    "res_map_size": 142
+  },
+  "3NIC": {
+    "pdb_id": "3NIC",
+    "format": "pdb",
+    "n_atoms": 16758,
+    "n_ca": 1674,
+    "n_chains": 16,
+    "has_nucleic_acid": true,
+    "rg_A": 50.742,
+    "mean_ca_ca_A": 3.788,
+    "n_ca_pairs": 1666,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "PO4"
+    ],
+    "res_map_size": 1674
+  },
+  "3V6T": {
+    "pdb_id": "3V6T",
+    "format": "pdb",
+    "n_atoms": 8562,
+    "n_ca": 992,
+    "n_chains": 6,
+    "has_nucleic_acid": true,
+    "rg_A": 35.669,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 975,
+    "bad_ca_bonds": 2,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 978
+  },
+  "3VW4": {
+    "pdb_id": "3VW4",
+    "format": "pdb",
+    "n_atoms": 3637,
+    "n_ca": 242,
+    "n_chains": 6,
+    "has_nucleic_acid": true,
+    "rg_A": 30.841,
+    "mean_ca_ca_A": 3.8,
+    "n_ca_pairs": 240,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "SO4"
+    ],
+    "res_map_size": 242
+  },
+  "4GYO": {
+    "pdb_id": "4GYO",
+    "format": "pdb",
+    "n_atoms": 6127,
+    "n_ca": 731,
+    "n_chains": 4,
+    "has_nucleic_acid": false,
+    "rg_A": 32.527,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 719,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "CL"
+    ],
+    "res_map_size": 726
+  },
+  "4HKR": {
+    "pdb_id": "4HKR",
+    "format": "pdb",
+    "n_atoms": 2346,
+    "n_ca": 325,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 21.418,
+    "mean_ca_ca_A": 3.812,
+    "n_ca_pairs": 319,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "BA",
+      "FE",
+      "ZN"
+    ],
+    "res_map_size": 325
+  },
+  "4W5N": {
+    "pdb_id": "4W5N",
+    "format": "pdb",
+    "n_atoms": 6816,
+    "n_ca": 806,
+    "n_chains": 2,
+    "has_nucleic_acid": true,
+    "rg_A": 30.463,
+    "mean_ca_ca_A": 3.792,
+    "n_ca_pairs": 800,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "IPH",
+      "MG"
+    ],
+    "res_map_size": 806
+  },
+  "4XJC": {
+    "pdb_id": "4XJC",
+    "format": "pdb",
+    "n_atoms": 8359,
+    "n_ca": 1054,
+    "n_chains": 6,
+    "has_nucleic_acid": false,
+    "rg_A": 31.577,
+    "mean_ca_ca_A": 3.79,
+    "n_ca_pairs": 1047,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "PEG",
+      "TTP"
+    ],
+    "res_map_size": 1054
+  },
+  "5FPH": {
+    "pdb_id": "5FPH",
+    "format": "pdb",
+    "n_atoms": 21834,
+    "n_ca": 2695,
+    "n_chains": 7,
+    "has_nucleic_acid": false,
+    "rg_A": 46.734,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 2613,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "GNP",
+      "MG",
+      "MSE",
+      "TRS"
+    ],
+    "res_map_size": 2695
+  },
+  "5GAE": {
+    "pdb_id": "5GAE",
+    "format": "pdb",
+    "n_atoms": 94868,
+    "n_ca": 3886,
+    "n_chains": 36,
+    "has_nucleic_acid": true,
+    "rg_A": 82.606,
+    "mean_ca_ca_A": 3.803,
+    "n_ca_pairs": 3852,
+    "bad_ca_bonds": 1,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 3886
+  },
+  "5GAF": {
+    "pdb_id": "5GAF",
+    "format": "pdb",
+    "n_atoms": 95718,
+    "n_ca": 3889,
+    "n_chains": 36,
+    "has_nucleic_acid": true,
+    "rg_A": 82.527,
+    "mean_ca_ca_A": 3.796,
+    "n_ca_pairs": 3855,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "GNP",
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 3889
+  },
+  "5J6Y": {
+    "pdb_id": "5J6Y",
+    "format": "pdb",
+    "n_atoms": 1472,
+    "n_ca": 197,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 15.802,
+    "mean_ca_ca_A": 3.789,
+    "n_ca_pairs": 187,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "BGC",
+      "CA",
+      "GLC"
+    ],
+    "res_map_size": 188
+  },
+  "5WEO": {
+    "pdb_id": "5WEO",
+    "format": "pdb",
+    "n_atoms": 31032,
+    "n_ca": 3950,
+    "n_chains": 4,
+    "has_nucleic_acid": false,
+    "rg_A": 63.042,
+    "mean_ca_ca_A": 3.786,
+    "n_ca_pairs": 3930,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "CYZ",
+      "GLU"
+    ],
+    "res_map_size": 3950
+  },
+  "6ALH": {
+    "pdb_id": "6ALH",
+    "format": "pdb",
+    "n_atoms": 26005,
+    "n_ca": 3166,
+    "n_chains": 8,
+    "has_nucleic_acid": true,
+    "rg_A": 47.536,
+    "mean_ca_ca_A": 3.794,
+    "n_ca_pairs": 3156,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 3166
+  },
+  "6FM1": {
+    "pdb_id": "6FM1",
+    "format": "pdb",
+    "n_atoms": 5301,
+    "n_ca": 686,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 23.983,
+    "mean_ca_ca_A": 3.82,
+    "n_ca_pairs": 684,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "ATP",
+      "CL",
+      "DGP",
+      "GOL",
+      "MG"
+    ],
+    "res_map_size": 686
+  },
+  "6J0B": {
+    "pdb_id": "6J0B",
+    "format": "pdb",
+    "n_atoms": 46788,
+    "n_ca": 6000,
+    "n_chains": 24,
+    "has_nucleic_acid": false,
+    "rg_A": 59.806,
+    "mean_ca_ca_A": 3.801,
+    "n_ca_pairs": 5976,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 6000
+  },
+  "6QW6": {
+    "pdb_id": "6QW6",
+    "format": "cif",
+    "n_atoms": 89236,
+    "n_ca": 10357,
+    "n_chains": 39,
+    "has_nucleic_acid": true,
+    "rg_A": 86.073,
+    "mean_ca_ca_A": 3.8,
+    "n_ca_pairs": 10278,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "GTP",
+      "IHP",
+      "M7M",
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 10350
+  },
+  "6QYD": {
+    "pdb_id": "6QYD",
+    "format": "cif",
+    "n_atoms": 1161205,
+    "n_ca": 151260,
+    "n_chains": 400,
+    "has_nucleic_acid": false,
+    "rg_A": 252.055,
+    "mean_ca_ca_A": 3.792,
+    "n_ca_pairs": 149540,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 149940
+  },
+  "6RO4": {
+    "pdb_id": "6RO4",
+    "format": "pdb",
+    "n_atoms": 19813,
+    "n_ca": 2349,
+    "n_chains": 9,
+    "has_nucleic_acid": true,
+    "rg_A": 50.412,
+    "mean_ca_ca_A": 3.808,
+    "n_ca_pairs": 2329,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "SF4",
+      "ZN"
+    ],
+    "res_map_size": 2349
+  },
+  "6Y93": {
+    "pdb_id": "6Y93",
+    "format": "pdb",
+    "n_atoms": 2591,
+    "n_ca": 221,
+    "n_chains": 4,
+    "has_nucleic_acid": true,
+    "rg_A": 22.72,
+    "mean_ca_ca_A": 3.877,
+    "n_ca_pairs": 219,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 221
+  },
+  "6ZI1": {
+    "pdb_id": "6ZI1",
+    "format": "cif",
+    "n_atoms": 1421,
+    "n_ca": 165,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 16.058,
+    "mean_ca_ca_A": 3.862,
+    "n_ca_pairs": 161,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 165
+  },
+  "7EO0": {
+    "pdb_id": "7EO0",
+    "format": "pdb",
+    "n_atoms": 6802,
+    "n_ca": 887,
+    "n_chains": 6,
+    "has_nucleic_acid": false,
+    "rg_A": 35.745,
+    "mean_ca_ca_A": 3.818,
+    "n_ca_pairs": 879,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 887
+  },
+  "7JQ6": {
+    "pdb_id": "7JQ6",
+    "format": "pdb",
+    "n_atoms": 29821,
+    "n_ca": 1789,
+    "n_chains": 5,
+    "has_nucleic_acid": false,
+    "rg_A": 38.803,
+    "mean_ca_ca_A": 3.806,
+    "n_ca_pairs": 1744,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MSE",
+      "SO4"
+    ],
+    "res_map_size": 1789
+  },
+  "7KDY": {
+    "pdb_id": "7KDY",
+    "format": "pdb",
+    "n_atoms": 10669,
+    "n_ca": 1332,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 35.699,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 1322,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "5AD",
+      "B12",
+      "GOL",
+      "K",
+      "MET",
+      "SF4",
+      "WCD"
+    ],
+    "res_map_size": 1325
+  },
+  "7KFT": {
+    "pdb_id": "7KFT",
+    "format": "pdb",
+    "n_atoms": 11680,
+    "n_ca": 1427,
+    "n_chains": 5,
+    "has_nucleic_acid": false,
+    "rg_A": 43.124,
+    "mean_ca_ca_A": 3.807,
+    "n_ca_pairs": 1417,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 1427
+  },
+  "7NAK": {
+    "pdb_id": "7NAK",
+    "format": "pdb",
+    "n_atoms": 17935,
+    "n_ca": 1120,
+    "n_chains": 8,
+    "has_nucleic_acid": false,
+    "rg_A": 42.57,
+    "mean_ca_ca_A": 3.811,
+    "n_ca_pairs": 1112,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "1QD"
+    ],
+    "res_map_size": 1120
+  },
+  "7NCR": {
+    "pdb_id": "7NCR",
+    "format": "pdb",
+    "n_atoms": 5588,
+    "n_ca": 668,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 31.602,
+    "mean_ca_ca_A": 3.802,
+    "n_ca_pairs": 664,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 668
+  },
+  "7Q2X": {
+    "pdb_id": "7Q2X",
+    "format": "pdb",
+    "n_atoms": 18176,
+    "n_ca": 2098,
+    "n_chains": 6,
+    "has_nucleic_acid": true,
+    "rg_A": 47.058,
+    "mean_ca_ca_A": 3.81,
+    "n_ca_pairs": 2076,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "ADP",
+      "BEF",
+      "MG"
+    ],
+    "res_map_size": 2098
+  },
+  "7VEW": {
+    "pdb_id": "7VEW",
+    "format": "pdb",
+    "n_atoms": 9708,
+    "n_ca": 1220,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 33.723,
+    "mean_ca_ca_A": 3.808,
+    "n_ca_pairs": 1216,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "ADA",
+      "EPE",
+      "GAD",
+      "GOL",
+      "TLA"
+    ],
+    "res_map_size": 1218
+  },
+  "8BTL": {
+    "pdb_id": "8BTL",
+    "format": "pdb",
+    "n_atoms": 5186,
+    "n_ca": 657,
+    "n_chains": 3,
+    "has_nucleic_acid": false,
+    "rg_A": 30.146,
+    "mean_ca_ca_A": 3.808,
+    "n_ca_pairs": 654,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "ZN"
+    ],
+    "res_map_size": 657
+  },
+  "8GB1": {
+    "pdb_id": "8GB1",
+    "format": "pdb",
+    "n_atoms": 29290,
+    "n_ca": 1802,
+    "n_chains": 4,
+    "has_nucleic_acid": false,
+    "rg_A": 38.229,
+    "mean_ca_ca_A": 3.808,
+    "n_ca_pairs": 1791,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "FE",
+      "YWI"
+    ],
+    "res_map_size": 1801
+  },
+  "8H1J": {
+    "pdb_id": "8H1J",
+    "format": "pdb",
+    "n_atoms": 5772,
+    "n_ca": 362,
+    "n_chains": 4,
+    "has_nucleic_acid": true,
+    "rg_A": 26.215,
+    "mean_ca_ca_A": 3.801,
+    "n_ca_pairs": 360,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "ZN"
+    ],
+    "res_map_size": 362
+  },
+  "8J12": {
+    "pdb_id": "8J12",
+    "format": "pdb",
+    "n_atoms": 10695,
+    "n_ca": 809,
+    "n_chains": 5,
+    "has_nucleic_acid": true,
+    "rg_A": 33.995,
+    "mean_ca_ca_A": 3.805,
+    "n_ca_pairs": 803,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 809
+  },
+  "8Q2A": {
+    "pdb_id": "8Q2A",
+    "format": "pdb",
+    "n_atoms": 10182,
+    "n_ca": 699,
+    "n_chains": 3,
+    "has_nucleic_acid": false,
+    "rg_A": 27.854,
+    "mean_ca_ca_A": 3.791,
+    "n_ca_pairs": 695,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "CA"
+    ],
+    "res_map_size": 699
+  },
+  "8UN9": {
+    "pdb_id": "8UN9",
+    "format": "pdb",
+    "n_atoms": 7496,
+    "n_ca": 458,
+    "n_chains": 2,
+    "has_nucleic_acid": false,
+    "rg_A": 25.66,
+    "mean_ca_ca_A": 3.818,
+    "n_ca_pairs": 452,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG"
+    ],
+    "res_map_size": 458
+  },
+  "8WT6": {
+    "pdb_id": "8WT6",
+    "format": "pdb",
+    "n_atoms": 14737,
+    "n_ca": 1247,
+    "n_chains": 10,
+    "has_nucleic_acid": true,
+    "rg_A": 37.616,
+    "mean_ca_ca_A": 3.819,
+    "n_ca_pairs": 1240,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG"
+    ],
+    "res_map_size": 1246
+  },
+  "9B0L": {
+    "pdb_id": "9B0L",
+    "format": "pdb",
+    "n_atoms": 7049,
+    "n_ca": 466,
+    "n_chains": 5,
+    "has_nucleic_acid": true,
+    "rg_A": 26.167,
+    "mean_ca_ca_A": 3.802,
+    "n_ca_pairs": 465,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 466
+  },
+  "9C68": {
+    "pdb_id": "9C68",
+    "format": "pdb",
+    "n_atoms": 2760,
+    "n_ca": 328,
+    "n_chains": 3,
+    "has_nucleic_acid": true,
+    "rg_A": 19.65,
+    "mean_ca_ca_A": 3.806,
+    "n_ca_pairs": 325,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 328
+  },
+  "9CCB": {
+    "pdb_id": "9CCB",
+    "format": "pdb",
+    "n_atoms": 3301,
+    "n_ca": 419,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 21.791,
+    "mean_ca_ca_A": 3.808,
+    "n_ca_pairs": 413,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "B12",
+      "CA",
+      "SF4"
+    ],
+    "res_map_size": 417
+  },
+  "9CEY": {
+    "pdb_id": "9CEY",
+    "format": "pdb",
+    "n_atoms": 7525,
+    "n_ca": 607,
+    "n_chains": 4,
+    "has_nucleic_acid": true,
+    "rg_A": 29.225,
+    "mean_ca_ca_A": 3.81,
+    "n_ca_pairs": 605,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "ZN"
+    ],
+    "res_map_size": 607
+  },
+  "9GC3": {
+    "pdb_id": "9GC3",
+    "format": "pdb",
+    "n_atoms": 15046,
+    "n_ca": 1673,
+    "n_chains": 5,
+    "has_nucleic_acid": true,
+    "rg_A": 41.075,
+    "mean_ca_ca_A": 3.846,
+    "n_ca_pairs": 1668,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [],
+    "res_map_size": 1673
+  },
+  "9MTY": {
+    "pdb_id": "9MTY",
+    "format": "pdb",
+    "n_atoms": 7102,
+    "n_ca": 586,
+    "n_chains": 7,
+    "has_nucleic_acid": true,
+    "rg_A": 29.936,
+    "mean_ca_ca_A": 3.812,
+    "n_ca_pairs": 580,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG"
+    ],
+    "res_map_size": 586
+  },
+  "9PQF": {
+    "pdb_id": "9PQF",
+    "format": "pdb",
+    "n_atoms": 904,
+    "n_ca": 113,
+    "n_chains": 1,
+    "has_nucleic_acid": false,
+    "rg_A": 13.483,
+    "mean_ca_ca_A": 3.806,
+    "n_ca_pairs": 112,
+    "bad_ca_bonds": 0,
+    "clashes": 0,
+    "hetatms": [
+      "MG",
+      "MLI"
+    ],
+    "res_map_size": 113
+  }
+}

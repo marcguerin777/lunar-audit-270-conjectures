@@ -1,0 +1,6 @@
+# Benchmark and Comparison Protocol
+
+1. **Tool-level comparison (VIA-align vs structural aligners)**: VIA-align v0.3.1 is a protein structure search/alignment tool, NOT the entire Claude scientific pipeline. It must be compared only against tools of the same class (DALI, Foldseek, TM-align, DaliLite) on ECOD, Pfam, and SCOPe, respecting Anthropic's separation between development sets and held-out test sets.
+2. **Pipeline-level comparison (Anthropic published results vs LUNAR OS)**: Because Anthropic's internal agent prompts, model checkpoints, and private logs are not public, we compare Anthropic's published results against LUNAR OS outputs on documented public data and pre-registered criteria.
+3. **Positive controls (Section 20.F)**: Anthropic's 4 experimentally supported findings (CC-031, CC-032, CC-033, CC-034) are audited first in Wave 1 as known biological baselines before interpreting unvalidated conjectures.
+4. **Data contamination control (Section 20.D)**: Verify whether data used to construct an Anthropic conjecture are separated from independent validation checks.

@@ -1,0 +1,6 @@
+source,url,role
+Claude Conjectures,https://conjectures.claude.com/,Original catalog (270 entries)
+Anthropic bioRxiv preprint,https://conjectures.claude.com/,Scaling agentic discovery reveals anomalous biological phenomena
+mgdb documentation,https://conjectures.claude.com/mgdb,15B+ protein/DNA archive connector
+VIA-align,https://github.com/anthropics/via-align,Open-source structure aligner v0.3.1 (Apache 2.0)
+anthropics/life-sciences,https://github.com/anthropics/life-sciences,Public Anthropic life-sciences repository

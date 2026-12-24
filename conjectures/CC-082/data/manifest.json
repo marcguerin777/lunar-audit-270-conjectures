@@ -1,0 +1,15 @@
+{
+  "cc_id": "CC-082",
+  "official_id": 82,
+  "consultation_date": "2026-12-24",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

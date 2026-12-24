@@ -1,0 +1,5 @@
+date,scope,old_status,new_status,reason,process
+2026-12-24T00:46:00+01:00,270 conjectures,UNAUDITED,"BINARY_SCREEN_V1 (16 rej, 45 inc)",Initial pass using CheckM/RefSeq/TM/pLDDT as rejection flags,LUNAR OS initial pass
+2026-12-24T01:15:00+01:00,270 conjectures,BINARY_SCREEN_V1,"APPLICABILITY_REVIEW (0 rej, 0 inc, 12 known, 258 unassessed)","CheckM/TM/pLDDT/RefSeq length suppression are quality observations, not biological refutation (commit 15ab759)",LUNAR OS t612
+2026-12-24T02:39:00+01:00,270 conjectures,APPLICABILITY_REVIEW,INTERNAL_T613_ABORTED (never published),Removed C270_PRIOR==0 -> VIABLE_NOVEL rule per PLAN_T614: absence of Europe PMC hit never proves novelty,PLAN_T614 compliance check
+2026-12-24T02:50:00+01:00,"270 conjectures (1,080 atomic claims; 10 Wave-1 QC dossiers)",APPLICABILITY_REVIEW,PLAN_T614_ATOMIC_CLAIMS_WAVE1,"Adopted 10-status atomic-claim classification, 5-family criteria, real PDB/UniProt/RefSeq/IUPAC/PubChem/EuropePMC confrontation, Wave 1 (10 QC-1..QC-4 dossiers)","LUNAR OS LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2) sha256=b2bffe43068118f4"

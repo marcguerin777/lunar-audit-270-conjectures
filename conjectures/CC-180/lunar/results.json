@@ -1,0 +1,56 @@
+{
+  "cc_id": "CC-180",
+  "official_id": 180,
+  "trace_id": "287043856788551398",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-180-A1",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "domain": "genetic-codes",
+      "criterion_family": "Family_A_Data_Existence",
+      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/A2",
+      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=0, SRA=0, PRIDE=2 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
+      "kernel_trace_id": "287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-B1",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "domain": "genetic-codes",
+      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
+      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1/D2/D3",
+      "evidence": "IUPAC monoisotopic residue mass <=10 ppm (Cox&Mann 2008) + PubChem Lipinski/Veber pass",
+      "kernel_trace_id": "287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-E1",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "domain": "genetic-codes",
+      "criterion_family": "Family_E_Prior_Art_Novelty",
+      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1",
+      "evidence": "Related literature returned by Europe PMC (epmc_hits=182, related_lit); requires domain-expert adjudication",
+      "kernel_trace_id": "287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C1",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "domain": "genetic-codes",
+      "criterion_family": "Family_C_Biological_Mechanism",
+      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1",
+      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
+      "kernel_trace_id": "287043856788551398"
+    }
+  ],
+  "pdb_pair": null
+}

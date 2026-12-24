@@ -1,21 +1,7 @@
-Creative Commons Attribution 4.0 International (CC BY 4.0)
+# Licensing Structure (Separated by Asset Type)
 
-Copyright (c) 2026 Marc Guérin, Lausanne, Switzerland
-
-This work (audit datasets, verification scripts, Lean 4 formal proofs, comparative reports,
-and open-science dossiers) is licensed under the Creative Commons Attribution 4.0
-International License.
-
-You are free to:
-  - Share — copy and redistribute the material in any medium or format for any purpose,
-    even commercially.
-  - Adapt — remix, transform, and build upon the material for any purpose, even commercially.
-
-Under the following terms:
-  - Attribution — You must give appropriate credit (Marc Guérin, LUNAR OS Audit of
-    Anthropic's 270 Claude Conjectures, 2026), provide a link to the license, and indicate
-    if changes were made.
-  - No additional restrictions — You may not apply legal terms or technological measures
-    that legally restrict others from doing anything the license permits.
-
-Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+This repository does NOT apply a single blanket CC BY 4.0 license to third-party scientific datasets:
+1. LUNAR OS Audit Documentation, Protocols, Methodology, and Reports: CC BY 4.0 (Author: Marc Guérin).
+2. Independent Verification Scripts (verifier/*.py) and Lean 4 Formal Proofs (lean_proofs/): MIT License.
+3. Third-Party Scientific Databases and Structures: RCSB PDB (.pdb) under CC0 1.0; UniProtKB, NCBI RefSeq/Assembly, ENA/SRA, PRIDE, PubChem, Europe PMC remain under their respective original licenses (see data/licenses.csv).
+4. Original Anthropic Claude Conjectures text and VIA-align (Apache 2.0): remain under Anthropic's original terms and licenses.

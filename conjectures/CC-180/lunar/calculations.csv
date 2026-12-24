@@ -1,0 +1,5 @@
+claim_id,criterion_family,verdict,criterion_ref,evidence,kernel_trace_id
+CC-180-A1,Family_A_Data_Existence,CONFIRMED_BY_PUBLIC_DATA,CRIT-A1/A2,"Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=0, SRA=0, PRIDE=2 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",287043856788551398
+CC-180-B1,Family_B_D_Molecular_Geometry_Mass,COMPUTATIONALLY_SUPPORTED,CRIT-D1/D2/D3,IUPAC monoisotopic residue mass <=10 ppm (Cox&Mann 2008) + PubChem Lipinski/Veber pass,287043856788551398
+CC-180-E1,Family_E_Prior_Art_Novelty,PARTIALLY_SUPPORTED,CRIT-E1,"Related literature returned by Europe PMC (epmc_hits=182, related_lit); requires domain-expert adjudication",287043856788551398
+CC-180-C1,Family_C_Biological_Mechanism,INSUFFICIENT_EVIDENCE,CRIT-C1,No completed independent wet-lab confirmation recorded (requires experimental protocol),287043856788551398

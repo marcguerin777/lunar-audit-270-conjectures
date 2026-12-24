@@ -1,0 +1,5 @@
+claim_id,criterion_family,verdict,criterion_ref,evidence,kernel_trace_id
+CC-032-A1,Family_A_Data_Existence,CONFIRMED_BY_PUBLIC_DATA,CRIT-A1/A2,"Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=1, NCBI_GCA=0, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",990079627038711039
+CC-032-B1,Family_B_D_Molecular_Geometry_Mass,INSUFFICIENT_EVIDENCE,CRIT-D1/D2/D3,No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation,990079627038711039
+CC-032-E1,Family_E_Prior_Art_Novelty,EXPERIMENTALLY_CONFIRMED,CRIT-E1,Experimentally supported finding in Anthropic Catalog I (positive control baseline),990079627038711039
+CC-032-C1,Family_C_Biological_Mechanism,EXPERIMENTALLY_CONFIRMED,CRIT-C1,Experimentally supported finding declared in Anthropic Catalog I (E4),990079627038711039

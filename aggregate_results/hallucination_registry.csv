@@ -1,0 +1,10 @@
+cc_id,official_id,domain,anomaly_category,severity,verdict,proof,cheating_proven
+CC-005,5,genetic-codes,Identifiant inexistant / non resolu,HIGH,DATA_ERROR,"3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)",NO
+CC-082,82,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-137,137,cellular-complexity,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-152,152,animals-and-humans,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-233,233,animals-and-humans,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-242,242,mobile-dna,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-264,264,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-301,301,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+CC-313,313,mobile-dna,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO

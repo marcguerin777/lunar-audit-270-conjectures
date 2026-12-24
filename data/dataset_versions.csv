@@ -1,0 +1,10 @@
+database,version_or_date,access_date,items_retrieved,license
+Anthropic Claude Conjectures Catalog I,1797962665,2026-12-24,270,Anthropic terms
+RCSB PDB (3D atomic coordinates),2026-12-24,2026-12-24,66,CC0 1.0
+UniProtKB REST API,2026-12-24,2026-12-24,61,CC BY 4.0
+NCBI RefSeq (E-utilities),2026-12-24,2026-12-24,87,Public domain (US Gov)
+NCBI Datasets Genome Assembly (GCA/GCF),v2 (2026-12-24),2026-12-24,2615,Public domain (US Gov)
+ENA / NCBI SRA,2026-12-24,2026-12-24,6592,INSDC public data
+PRIDE / ProteomeXchange,v2 (2026-12-24),2026-12-24,50,CC0 / original depositor
+PubChem PUG REST,2026-12-24,2026-12-24,5,Public domain (NIH)
+Europe PMC REST API,cutoff 2026-12-17,2026-12-24,372,EMBL-EBI / publisher terms

@@ -1,0 +1,6 @@
+asset_category,license,notes
+"LUNAR OS audit reports, methodology, and tables",CC BY 4.0,Author: Marc Guérin
+Verification scripts (verifier/*.py) & Lean 4 proofs,MIT License,Independent verification software
+Third-party PDB structures,CC0 1.0 (RCSB PDB),Original experimental provenance preserved
+Third-party NCBI / PubChem / UniProt / PRIDE / Europe PMC records,Original database licenses apply,Not relicensed under CC BY 4.0
+Anthropic Catalog I original text & VIA-align,Anthropic terms / Apache 2.0 (VIA-align),Original text never altered

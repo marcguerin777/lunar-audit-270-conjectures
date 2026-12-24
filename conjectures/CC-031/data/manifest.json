@@ -1,0 +1,23 @@
+{
+  "cc_id": "CC-031",
+  "official_id": 31,
+  "consultation_date": "2026-12-24",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [
+      "PRJEB59221",
+      "PRJNA1115801",
+      "PRJNA364805",
+      "PRJNA957733"
+    ],
+    "refseq": [],
+    "pdb": [
+      "8WT6",
+      "9MTY"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

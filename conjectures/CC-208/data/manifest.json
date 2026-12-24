@@ -1,0 +1,48 @@
+{
+  "cc_id": "CC-208",
+  "official_id": 208,
+  "consultation_date": "2026-12-24",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_963730985.1",
+      "GCF_000060345.1",
+      "GCF_008931805.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "WP_041250095.1"
+    ],
+    "pdb": [
+      "4HKR"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/4HKR.pdb",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "sha256": "285c63767513aef75881dc72b017d79be5ea71242d93372da4ed7450d4ef2317",
+      "geometry": {
+        "pdb_id": "4HKR",
+        "format": "pdb",
+        "n_atoms": 2346,
+        "n_ca": 325,
+        "n_chains": 2,
+        "has_nucleic_acid": false,
+        "rg_A": 21.418,
+        "mean_ca_ca_A": 3.812,
+        "n_ca_pairs": 319,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "BA",
+          "FE",
+          "ZN"
+        ],
+        "res_map_size": 325
+      }
+    }
+  ]
+}

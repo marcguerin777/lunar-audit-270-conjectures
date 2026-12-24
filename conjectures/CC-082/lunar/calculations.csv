@@ -1,0 +1,5 @@
+claim_id,criterion_family,verdict,criterion_ref,evidence,kernel_trace_id
+CC-082-A1,Family_A_Data_Existence,INSUFFICIENT_EVIDENCE,CRIT-A1/A2,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,582956819061495745
+CC-082-B1,Family_B_D_Molecular_Geometry_Mass,INSUFFICIENT_EVIDENCE,CRIT-D1/D2/D3,No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation,582956819061495745
+CC-082-E1,Family_E_Prior_Art_Novelty,INSUFFICIENT_EVIDENCE,CRIT-E1,"0 exact Europe PMC hits before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of hit is NOT proof of novelty",582956819061495745
+CC-082-C1,Family_C_Biological_Mechanism,INSUFFICIENT_EVIDENCE,CRIT-C1,No completed independent wet-lab confirmation recorded (requires experimental protocol),582956819061495745

@@ -1,0 +1,6 @@
+{
+  "cc_id": "CC-005",
+  "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
+  "kernel_bytes": 8690149,
+  "kernel_sha256": "b2bffe43068118f4e32eff21d05ef7992cc4be1994ca8d81e6a5ab39a8fdd821"
+}

@@ -1,0 +1,6 @@
+# Audit Limitations and Current Progress
+
+1. **Wave 1 Progress**: Master catalog (270/270), atomic-claim decomposition (1,080/1,080), public database downloads (66 PDB, 61 UniProt, 87 RefSeq, 2,615 NCBI GCA, 50 PRIDE, 5 PubChem, 372 Europe PMC queries), and bare-metal LUNAR OS kernel execution (270/270) are complete. 10/270 individual conjecture dossiers (CC-031, CC-032, CC-033, CC-034, CC-004, CC-005, CC-020, CC-082, CC-180, CC-208) have completed full QC-1 to QC-4 individual reports (EN and FR PDFs); the remaining 260/270 dossiers are pending individual deep write-up.
+2. **Tool-level structural aligner binaries**: DALI, Foldseek, and TM-align are not yet installed on this execution box; therefore head-to-head CPU/memory/sensitivity benchmarks against VIA-align v0.3.1 are explicitly marked PENDING rather than estimated.
+3. **Raw sequencing/proteomics re-assembly**: Full FASTQ/RAW re-alignment from petabyte-scale SRA/PRIDE archives is outside single-box storage limits; current verification covers metadata, sequences, 3D coordinates, and IUPAC mass formulas.
+4. **No novelty claims**: 0 independent novel discoveries are claimed in Wave 1.

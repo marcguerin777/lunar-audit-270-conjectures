@@ -1,0 +1,45 @@
+{
+  "conjectures_cataloged": 270,
+  "individual_dossiers_qc1_to_qc4_completed": 10,
+  "individual_dossiers_pending": 260,
+  "atomic_claims_evaluated": 1080,
+  "atomic_claim_verdict_counts": {
+    "CONFIRMED_BY_PUBLIC_DATA": 261,
+    "INSUFFICIENT_EVIDENCE": 587,
+    "COMPUTATIONALLY_SUPPORTED": 56,
+    "PARTIALLY_SUPPORTED": 159,
+    "DATA_ERROR": 1,
+    "PRIOR_ART_FOUND": 8,
+    "EXPERIMENTALLY_CONFIRMED": 8
+  },
+  "by_domain": {
+    "splicing": 43,
+    "genetic-codes": 44,
+    "gene-editors": 60,
+    "genome-rearrangement": 33,
+    "cellular-complexity": 33,
+    "animals-and-humans": 21,
+    "central-dogma": 3,
+    "mobile-dna": 33
+  },
+  "anomalies_logged": 9,
+  "data_errors": 1,
+  "missing_standard_public_ids": 8,
+  "experimentally_confirmed_in_anthropic_catalog": 4,
+  "prior_art_explicitly_documented": 8,
+  "related_literature_europe_pmc": 159,
+  "zero_exact_europe_pmc_hits_not_proven_novel": 99,
+  "independent_discoveries_claimed": 0,
+  "maturity_levels": {
+    "E4": 4,
+    "E1": 54,
+    "E0": 212
+  },
+  "kernel_binary": {
+    "version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
+    "bytes": 8690149,
+    "sha256": "b2bffe43068118f4e32eff21d05ef7992cc4be1994ca8d81e6a5ab39a8fdd821",
+    "repro_err": 0,
+    "levels_agreement_ecarts": 0
+  }
+}
