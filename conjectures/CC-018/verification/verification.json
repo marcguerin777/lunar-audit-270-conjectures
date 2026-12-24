@@ -10,6 +10,7 @@
   "claims_insufficient": 1,
   "statuses": [
     "COMPUTATIONALLY_SUPPORTED",
+    "PARTIALLY_SUPPORTED",
     "INSUFFICIENT_EVIDENCE"
   ]
 }

@@ -12,9 +12,9 @@
   "claims_per_conjecture_min": 3,
   "claims_per_conjecture_max": 8,
   "claim_verdict_distribution": {
-    "PARTIALLY_SUPPORTED": 430,
+    "PARTIALLY_SUPPORTED": 431,
     "METHODOLOGY_ERROR": 1,
-    "COMPUTATIONALLY_SUPPORTED": 599,
+    "COMPUTATIONALLY_SUPPORTED": 598,
     "INSUFFICIENT_EVIDENCE": 49,
     "EXPERIMENTALLY_CONFIRMED": 4
   },
@@ -28,20 +28,20 @@
   "prior_art_confirmed_conjectures": 8,
   "prior_art_related_literature_conjectures": 159,
   "prior_art_no_match_conjectures": 99,
-  "claims_independent_public_data": 29,
-  "claims_data_existence_check_only": 199,
-  "claims_internal_consistency_only": 813,
+  "claims_independent_public_data": 30,
+  "claims_data_existence_check_only": 200,
+  "claims_internal_consistency_only": 811,
   "claims_experimental_outcome_reported": 4,
   "mass_threshold_ppm": 10,
   "mass_threshold_source": "Cox & Mann 2008, Nature Biotechnology 26:1367-1372",
   "mimag_assembly_quality_flagged_conjectures": 4,
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530325,
-  "kernel_sha256": "fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6",
+  "kernel_bytes": 9530482,
+  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
   "determinism_verified": true,
-  "audit_version": "v17",
+  "audit_version": "v18",
   "claims_non_confrontable": 38,
-  "qemu_determinism_sha256": "20aca653154e9678a0fbafe574c5f997cf12e6937fe70350cacf515e62c17a67",
+  "qemu_determinism_sha256": "24b10f7802c6464eb337f5b5d88fe2cedfab6fff055799c37eee6905aeb31f11",
   "table_provenance_registry": {
     "shirishpothi/orphan-codon-screen": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (used for CC-043-C1 only; CC-043-C3 removed because cgg_reader is Arg tRNA, not second Gly tRNA)",
     "Cryomics-Lab/reports-tta-stop-codon": "INDEPENDENT_THIRD_PARTY_PUBLIC_REPO (R. Eric Collins, used for CC-302-C1 & CC-302-C3)",
@@ -54,5 +54,5 @@
     "canonical_source": "Petersen et al. 1999 (~2.05 A)",
     "cutoff_2200mA_status": "arbitrary tolerance margin"
   },
-  "audit_status": "IN_PROGRESS / UNFINISHED (29/1083 claims independently confronted on public data; 813 internal consistency, 199 existence-only)"
+  "audit_status": "IN_PROGRESS / UNFINISHED (30/1083 claims independently confronted on public data; 811 internal consistency, 200 existence-only)"
 }

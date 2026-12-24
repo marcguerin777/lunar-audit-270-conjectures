@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9530325,
-    "kernel_sha256": "fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6",
+    "kernel_bytes": 9530482,
+    "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -270,8 +270,8 @@
       "title": "A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA",
       "domain": "gene-editors",
       "campaign": "FLSHclust / Genome gazing / Structural comparison (VIA-align)",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED;INSUFFICIENT_EVIDENCE",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 3,
@@ -279,7 +279,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-018-1469598103917020093"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-018-1469598103917018883"
     },
     {
       "cc_id": "CC-019",
@@ -1792,7 +1792,7 @@
       "n_svgs": 4,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-119-1469598103950254931"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-119-1469598103950254964"
     },
     {
       "cc_id": "CC-120",
@@ -2302,7 +2302,7 @@
       "n_svgs": 3,
       "prior_art": "NO_MATCH_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-153-1469598104050445879"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-153-1469598104050445918"
     },
     {
       "cc_id": "CC-155",
@@ -3449,8 +3449,8 @@
       "title": "An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA",
       "domain": "genetic-codes",
       "campaign": "Genome gazing / Proteomics reanalysis",
-      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
-      "primary_bucket": "PARTIALLY_SUPPORTED",
+      "statuses": "COMPUTATIONALLY_SUPPORTED",
+      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -3458,7 +3458,7 @@
       "n_svgs": 3,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-246-1469598104095605690"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-246-1469598104095604852"
     },
     {
       "cc_id": "CC-247",
@@ -4308,7 +4308,7 @@
       "n_svgs": 2,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-306-1469598103632888938"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-306-1469598103632888899"
     },
     {
       "cc_id": "CC-307",

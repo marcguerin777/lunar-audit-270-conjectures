@@ -3,8 +3,8 @@
   "cid": 156,
   "title": "The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9530325,
-  "kernel_sha256": "fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6",
+  "kernel_bytes": 9530482,
+  "kernel_sha256": "da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-156-1469598104055543800",
   "statuses": [

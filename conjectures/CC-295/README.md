@@ -3,7 +3,7 @@
 - **Domain**: cellular-complexity | **Campaign**: Structural comparison (VIA-align) / Genome gazing
 - **Statuses (multi-label, PLAN_T614 §9)**: COMPUTATIONALLY_SUPPORTED, PARTIALLY_SUPPORTED
 - **Experimental Maturity**: E1 | **Confrontable Claims**: 4/4
-- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,530,325 bytes, SHA-256 `fc467f5af5caf97ab4e1bd4d24395e66c4549a97991f08b114e7cdccdc4bb2e6`)
+- **LUNAR OS Kernel**: `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)` (9,530,482 bytes, SHA-256 `da5bb115982304d1b0ebd56dee18f38c47bed34cd7545214b37d2c014fda7f2d`)
 - **Conjecture TRACE_ID**: `LUNAR-25.1-C270V6-295-1469598103639715168`
 - **MIMAG Assembly Quality Metadata**: MIMAG high contamination (>10%): GCF_001953175.1 (22.71%); MIMAG high contamination (>10%): GCF_014672715.2 (22.37%)
 - **Prior Art Check**: RELATED_LITERATURE (epmc_hits=1446, related_lit; absence of database hits does not establish novelty)
