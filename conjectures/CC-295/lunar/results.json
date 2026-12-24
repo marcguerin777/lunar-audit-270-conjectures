@@ -3,8 +3,8 @@
   "cid": 295,
   "title": "Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed",
   "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-  "kernel_bytes": 9528823,
-  "kernel_sha256": "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee",
+  "kernel_bytes": 9527798,
+  "kernel_sha256": "0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc",
   "determinism_verified": true,
   "conjecture_trace_id": "LUNAR-25.1-C270V6-295-1469598103639715168",
   "statuses": [

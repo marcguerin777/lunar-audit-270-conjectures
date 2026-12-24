@@ -25,7 +25,7 @@ Independent, reproducible scientific audit of all **270** conjectures published 
 | `CONTRADICTED_BY_PUBLIC_DATA` | **0** |
 | MIMAG assembly quality notes (metadata only) | **4** conjectures (Bowers et al. 2017; not attributed as Claude errors) |
 | Prior art confirmed in literature | **8** conjectures (absence of database hits never proves novelty) |
-| LUNAR OS bare-metal binary | `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)`, **9,528,823 bytes**, SHA-256 `22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee` (2/2 identical QEMU runs) |
+| LUNAR OS bare-metal binary | `LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)`, **9,527,798 bytes**, SHA-256 `0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc` (2/2 identical QEMU runs) |
 
 ## Verification
 

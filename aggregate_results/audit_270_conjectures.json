@@ -1,8 +1,8 @@
 {
   "metadata": {
     "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "kernel_bytes": 9528823,
-    "kernel_sha256": "22f1f34a159f00757a29df037d9e0472b23c33f8f4dc5a0f8a2e8b1ba8d100ee",
+    "kernel_bytes": 9527798,
+    "kernel_sha256": "0c2a41510e88f7649ebcd76970d06d70b0c5d6f5c174019b7172f5757e03adfc",
     "conjectures_total": 270,
     "atomic_claims_total": 1083,
     "figures_downloaded": 1319,
@@ -2582,8 +2582,8 @@
       "title": "Some archaeal Fic proteins may bind their own promoters through a small \u03b2-sheet domain",
       "domain": "cellular-complexity",
       "campaign": "Structural comparison (VIA-align) / Genome gazing",
-      "statuses": "COMPUTATIONALLY_SUPPORTED",
-      "primary_bucket": "INTERNAL_CONSISTENCY_ONLY",
+      "statuses": "COMPUTATIONALLY_SUPPORTED;PARTIALLY_SUPPORTED",
+      "primary_bucket": "PARTIALLY_SUPPORTED",
       "experimental_maturity": "E1",
       "n_claims": 4,
       "n_confrontable": 4,
@@ -2591,7 +2591,7 @@
       "n_svgs": 5,
       "prior_art": "RELATED_LITERATURE",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-176-1469598104039761446"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-176-1469598104039760484"
     },
     {
       "cc_id": "CC-177",
@@ -4070,7 +4070,7 @@
       "n_svgs": 2,
       "prior_art": "PRIOR_ART_FOUND",
       "mimag_notes": "None flagged (all checked assemblies within MIMAG thresholds or no GCA cited)",
-      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097449"
+      "kernel_trace_id": "LUNAR-25.1-C270V6-291-1469598103652097410"
     },
     {
       "cc_id": "CC-292",
