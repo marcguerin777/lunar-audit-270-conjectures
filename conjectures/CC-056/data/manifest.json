@@ -1,0 +1,23 @@
+{
+  "cc_id": "CC-056",
+  "official_id": 56,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/56",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_043744795.1",
+      "GCF_025583945.1"
+    ],
+    "sra": [
+      "SRR29483437"
+    ],
+    "bioproject": [
+      "PRJNA781406"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

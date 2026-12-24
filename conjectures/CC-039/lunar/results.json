@@ -1,0 +1,108 @@
+{
+  "cc_id": "CC-039",
+  "official_id": 39,
+  "trace_id": "LUNAR-25.1-C270-039-464870846796983081",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-039-C1",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-039 (Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small): 4 NCBI GCA/GCF; 68 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (4 NCBI GCA/GCF; 68 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C2",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Short reads from about a fifth of surveyed Mucorales strains reveal swarms of small DNAs that include some giant-virus genes and, in one clone, persist through spores.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C3",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long reads argue against a chromosomal source for the small DNAs in seven libraries and place three RNA polymerase genes on separate molecules in *Mucor plumbeus*.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C4",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In Hi-C libraries from five samples, the small DNAs were ligated mostly to one another, as expected if they lie close together in the cell.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C5",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA-seq reads from one study show that small DNAs with a giant-virus early promoter motif are transcribed from just downstream of it.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C6",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomes from a dairy suggest that a swarm may also cross between *Mucor* species as a set.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C7",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomic reads from the Tyrolean Iceman reveal a *Mucor* swarm whose small DNAs carry ancient-DNA damage yet are mostly identical to present-day ones.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-039; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C8",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-039: Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small extrachromosomal DNAs",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=3); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    },
+    {
+      "claim_id": "CC-039-C9",
+      "cc_id": "CC-039",
+      "official_id": 39,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-039: Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small extrachromosomal DNAs",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-039; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-039-464870846796983081"
+    }
+  ],
+  "pdb_pair": null
+}

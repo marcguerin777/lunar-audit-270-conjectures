@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-204",
+  "official_id": 204,
+  "trace_id": "LUNAR-25.1-C270-204-928648469387853104",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-204-C1",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-204 (Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the res): 6 NCBI GCA/GCF; 29 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (6 NCBI GCA/GCF; 29 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C2",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq reveals host-like splice junctions in *Wolbachia* RNA from fly embryos, and also in symbiont RNA from some carpenter ant samples and a filarial worm.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-204; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C3",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq of injected embryos from one fly stock shows that antisense *Wolbachia* RNA nearly disappears when the fly\u2019s RNA polymerase II is inhibited.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-204; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C4",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA sequencing of uninjected flies shows signs of host capping and polyadenylation on *Wolbachia* RNA, each in one stock, and links the spliced RNA to the infecting strain.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-204; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C5",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA reads from the tested flies and ants do not reveal any high-frequency inherited insert that could be the template for the spliced RNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-204; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C6",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-204: Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=3, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    },
+    {
+      "claim_id": "CC-204-C7",
+      "cc_id": "CC-204",
+      "official_id": 204,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-204: Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-204; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-204-928648469387853104"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,22 @@
+{
+  "cc_id": "CC-260",
+  "official_id": 260,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/260",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_004524535.1",
+      "GCA_019306345.1",
+      "GCA_021498095.1",
+      "GCA_041305945.1",
+      "GCA_964525635.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

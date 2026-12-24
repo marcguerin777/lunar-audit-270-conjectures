@@ -1,0 +1,44 @@
+{
+  "cc_id": "CC-189",
+  "official_id": 189,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/189",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "8H1J"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/8H1J.pdb",
+      "pdb_id": "8H1J",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.1,
+      "sha256": "ecac59c8eb5d0bf8429d3e6e0ac63d897a94d34d15f0f64cba95e755972e3191",
+      "geometry": {
+        "pdb_id": "8H1J",
+        "format": "pdb",
+        "n_atoms": 5772,
+        "n_ca": 362,
+        "n_chains": 4,
+        "has_nucleic_acid": true,
+        "rg_A": 26.215,
+        "mean_ca_ca_A": 3.801,
+        "n_ca_pairs": 360,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "ZN"
+        ],
+        "res_map_size": 362
+      }
+    }
+  ]
+}

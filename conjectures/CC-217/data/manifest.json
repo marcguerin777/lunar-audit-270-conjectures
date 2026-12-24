@@ -1,0 +1,21 @@
+{
+  "cc_id": "CC-217",
+  "official_id": 217,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/217",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": [
+      "C7N251",
+      "M5X531",
+      "O65451",
+      "Q9XEC5"
+    ]
+  },
+  "structures_3d": []
+}

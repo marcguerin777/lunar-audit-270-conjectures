@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-034)
 
 - Declared status: finding
+- Domain: mobile-dna
+- Campaign: FLSHclust / Genome gazing
 - Accessions: {
   "gca_gcf": [
     "GCA_003991215.1",

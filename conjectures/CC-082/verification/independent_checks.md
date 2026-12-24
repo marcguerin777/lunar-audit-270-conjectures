@@ -1,6 +1,6 @@
 # Independent Verification (CC-082)
 
 - QC-1..QC-4: PASS
-- Experimental readiness: E0
-- Protocol: Obtain full public sequence accessions for TIGR-Tas guides/targets (currently absent from catalog sheet); run cell-free DNA cleavage/binding assay with mutated half-sites.
-- Criteria: Pass: specific overlapping half-site recognition above scrambled negative control; Fail: no specific binding.
+- Experimental Readiness: E0
+- Proposed Protocol: Independently re-process raw public sequencing/proteomics data for CC-082, then perform targeted wet-lab validation with positive and negative controls (minimum n=3 replicates).
+- Pass/Fail Criteria: Pass: independent raw reanalysis + wet-lab assay confirms predicted phenotype vs negative control; Fail: signal disappears under control.

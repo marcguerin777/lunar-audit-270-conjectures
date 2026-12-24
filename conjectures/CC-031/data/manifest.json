@@ -2,6 +2,7 @@
   "cc_id": "CC-031",
   "official_id": 31,
   "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/31",
   "accessions": {
     "gca_gcf": [],
     "sra": [],
@@ -19,5 +20,56 @@
     "pxd": [],
     "uniprot": []
   },
-  "structures_3d": []
+  "structures_3d": [
+    {
+      "file": "structures_3d/8WT6.pdb",
+      "pdb_id": "8WT6",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 2.5,
+      "sha256": "928fe3500718d59946da53a4e77760992c5bff3f3e90b8f84a4c9d48d830a68e",
+      "geometry": {
+        "pdb_id": "8WT6",
+        "format": "pdb",
+        "n_atoms": 14737,
+        "n_ca": 1247,
+        "n_chains": 10,
+        "has_nucleic_acid": true,
+        "rg_A": 37.616,
+        "mean_ca_ca_A": 3.819,
+        "n_ca_pairs": 1240,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MG"
+        ],
+        "res_map_size": 1246
+      }
+    },
+    {
+      "file": "structures_3d/9MTY.pdb",
+      "pdb_id": "9MTY",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.05,
+      "sha256": "8000f2ada063b47c5c5eaf4fbc7ec54abe989fb54e3bf139452178954561c472",
+      "geometry": {
+        "pdb_id": "9MTY",
+        "format": "pdb",
+        "n_atoms": 7102,
+        "n_ca": 586,
+        "n_chains": 7,
+        "has_nucleic_acid": true,
+        "rg_A": 29.936,
+        "mean_ca_ca_A": 3.812,
+        "n_ca_pairs": 580,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MG"
+        ],
+        "res_map_size": 586
+      }
+    }
+  ]
 }

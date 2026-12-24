@@ -1,0 +1,115 @@
+{
+  "cc_id": "CC-283",
+  "official_id": 283,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/283",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_002104985.1",
+      "GCA_025765595.1",
+      "GCF_025526975.1"
+    ],
+    "sra": [
+      "ERR599138",
+      "SRR1296727",
+      "SRR1296843",
+      "SRR1296860",
+      "SRR14597288",
+      "SRR17236519",
+      "SRR18591395",
+      "SRR23911096",
+      "SRR23911097",
+      "SRR27966862",
+      "SRR27966863",
+      "SRR27966864",
+      "SRR27966865",
+      "SRR32281493",
+      "SRR35156644",
+      "SRR35552949",
+      "SRR35553012",
+      "SRR35555406",
+      "SRR35555750",
+      "SRR35556036",
+      "SRR3948204",
+      "SRR3948205",
+      "SRR3948206",
+      "SRR3948207",
+      "SRR3948208",
+      "SRR3948209",
+      "SRR3948210",
+      "SRR4170013",
+      "SRR5506698",
+      "SRR6873775",
+      "SRR6873778",
+      "SRR7504841",
+      "SRR7504855"
+    ],
+    "bioproject": [
+      "PRJEB47226",
+      "PRJEB52999",
+      "PRJNA248394"
+    ],
+    "refseq": [],
+    "pdb": [
+      "1EMH",
+      "9CEY"
+    ],
+    "pxd": [],
+    "uniprot": [
+      "Q12291"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1EMH.pdb",
+      "pdb_id": "1EMH",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.8,
+      "sha256": "085f1a02e96820bc64637ff734ea1a4028f0ad045c0a83084332f7565a45872c",
+      "geometry": {
+        "pdb_id": "1EMH",
+        "format": "pdb",
+        "n_atoms": 2172,
+        "n_ca": 223,
+        "n_chains": 3,
+        "has_nucleic_acid": true,
+        "rg_A": 16.472,
+        "mean_ca_ca_A": 3.815,
+        "n_ca_pairs": 222,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "P2U"
+        ],
+        "res_map_size": 223
+      }
+    },
+    {
+      "file": "structures_3d/9CEY.pdb",
+      "pdb_id": "9CEY",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.22,
+      "sha256": "7b03f2493d0fb18945b51563e330c95967d800f387bb976b356220f8b91a68fd",
+      "geometry": {
+        "pdb_id": "9CEY",
+        "format": "pdb",
+        "n_atoms": 7525,
+        "n_ca": 607,
+        "n_chains": 4,
+        "has_nucleic_acid": true,
+        "rg_A": 29.225,
+        "mean_ca_ca_A": 3.81,
+        "n_ca_pairs": 605,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MG",
+          "ZN"
+        ],
+        "res_map_size": 607
+      }
+    }
+  ]
+}

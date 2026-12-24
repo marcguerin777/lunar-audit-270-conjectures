@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-265",
+  "official_id": 265,
+  "trace_id": "LUNAR-25.1-C270-265-1114193536836959799",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-265-C1",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-265 (Some gut phages may encode an initiator tRNA that starts translation at the arginine codon): 16 NCBI GCA/GCF; 1 PRIDE PXD (PXD011515) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (16 NCBI GCA/GCF; 1 PRIDE PXD (PXD011515)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C2",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Cataloged human gut phage genomes with three or more predicted AGG start codons nearly always encode an otherwise rare, initiator-like tRNA(CCU).",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-265; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C3",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Bacterial genomes contain a few related groups of prophages in which predicted start codons likewise match the anticodon of a nearby initiator-like tRNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-265; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C4",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Alignments between related phages show that the same genes have predicted AGG starts more often in carriers of the initiator-like tRNA(CCU) than in noncarriers.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-265; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C5",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Predicted structures show that the tRNAs linked to nonstandard starts mostly share a further feature with initiators but rarely have the full initiator set of anticodon-stem G:C pairs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-265; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C6",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-265: Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=19, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    },
+    {
+      "claim_id": "CC-265-C7",
+      "cc_id": "CC-265",
+      "official_id": 265,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-265: Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-265; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-265-1114193536836959799"
+    }
+  ],
+  "pdb_pair": null
+}

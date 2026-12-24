@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-060",
+  "official_id": 60,
+  "trace_id": "LUNAR-25.1-C270-060-134024080118916527",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-060-C1",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-060 (Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of): 62 NCBI GCA/GCF; 49 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (62 NCBI GCA/GCF; 49 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C2",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long reads and assemblies of *Adineta vaga* reveal about 1,450 segments that are missing from most DNA molecules of both haplotypes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-060; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C3",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Short reads of 22 lines founded from single eggs suggest that DNA molecules with and without the segments come from one inherited genome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-060; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C4",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Sequencing reads from two *Adineta* species indicate that segments also occur as free DNA, the expected product of excision.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-060; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C5",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long reads and Hi-C from other bdelloids show that rare segments are overrepresented in one egg library and appear confined to some nuclei.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-060; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C6",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-060: Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    },
+    {
+      "claim_id": "CC-060-C7",
+      "cc_id": "CC-060",
+      "official_id": 60,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-060: Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-060; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-060-134024080118916527"
+    }
+  ],
+  "pdb_pair": null
+}

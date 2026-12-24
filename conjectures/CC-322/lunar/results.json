@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-322",
+  "official_id": 322,
+  "trace_id": "LUNAR-25.1-C270-322-1020901371037222062",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-322-C1",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-322 (The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cel): 5 NCBI GCA/GCF; 4 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (5 NCBI GCA/GCF; 4 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C2",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In bulk RNA-seq from one experiment in human T24 cells, each of three *MITD1* siRNAs reduced a rare class of mRNA deletions, termed scars.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-322; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C3",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Fly RNA-seq shows that stocks with little *MITD1* mRNA almost entirely lack deletions in one long noncoding RNA, extending the association to whole animals.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-322; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C4",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq of cattle and hens shows that natural *MITD1* missense alleles are also associated with fewer scars and, in hens, with a shifted cut-site preference.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-322; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C5",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Cross-species RNA-seq and protein alignments further show that, in most amniotes examined, the nucleotide after the cut varies with MITD1 residue 127.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-322; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C6",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-322: The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    },
+    {
+      "claim_id": "CC-322-C7",
+      "cc_id": "CC-322",
+      "official_id": 322,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-322: The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-322; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-322-1020901371037222062"
+    }
+  ],
+  "pdb_pair": null
+}

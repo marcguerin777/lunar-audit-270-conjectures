@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-122",
+  "official_id": 122,
+  "trace_id": "LUNAR-25.1-C270-122-919705449527164876",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-122-C1",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-122 (Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remov): 35 NCBI GCA/GCF; 10 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (35 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C2",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes of corals, some early-diverging fungi, and social amoebae encode extra snRNAs that largely co-occur with a rare third class of introns.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-122; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C3",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA-seq reads show that third-class introns use a distinctive branch site and are spliced even in a protist without a detectable minor spliceosome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-122; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C4",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In RNA-seq libraries from corals, which have both known spliceosomes, the splicing of third-class introns varies in part independently of major and minor splicing.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-122; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C5",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence comparisons show that the U6-type RNA has coevolved with third-class introns and conserves most of the U6 active site, suggesting roles in binding and catalysis.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-122; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C6",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-122: Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=2, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    },
+    {
+      "claim_id": "CC-122-C7",
+      "cc_id": "CC-122",
+      "official_id": 122,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-122: Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-122; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-122-919705449527164876"
+    }
+  ],
+  "pdb_pair": null
+}

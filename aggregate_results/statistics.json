@@ -1,16 +1,31 @@
 {
-  "conjectures_cataloged": 270,
-  "individual_dossiers_qc1_to_qc4_completed": 10,
-  "individual_dossiers_pending": 260,
-  "atomic_claims_evaluated": 1080,
-  "atomic_claim_verdict_counts": {
-    "CONFIRMED_BY_PUBLIC_DATA": 261,
-    "INSUFFICIENT_EVIDENCE": 587,
-    "COMPUTATIONALLY_SUPPORTED": 56,
-    "PARTIALLY_SUPPORTED": 159,
-    "DATA_ERROR": 1,
+  "audit_date": "2026-12-24",
+  "kernel_version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
+  "kernel_bytes": 8718960,
+  "kernel_sha256": "bd211f57d36282a1c889ae666bc9cf4e135afe5eeceedaebdb130d5108bf50a5",
+  "conjectures_total": 270,
+  "dossiers_completed": 270,
+  "pdfs_generated": 540,
+  "atomic_claims_total": 1896,
+  "unique_claim_texts": 1896,
+  "claims_per_conjecture_min": 5,
+  "claims_per_conjecture_max": 10,
+  "claims_per_conjecture_mean": 7.02,
+  "atomic_claim_verdicts": {
+    "CONFIRMED_BY_PUBLIC_DATA": 253,
+    "INSUFFICIENT_EVIDENCE": 1351,
+    "COMPUTATIONALLY_SUPPORTED": 89,
+    "PARTIALLY_SUPPORTED": 174,
+    "DATA_ERROR": 9,
     "PRIOR_ART_FOUND": 8,
-    "EXPERIMENTALLY_CONFIRMED": 8
+    "EXPERIMENTALLY_CONFIRMED": 12
+  },
+  "conjecture_overall_buckets": {
+    "PARTIALLY_SUPPORTED": 241,
+    "DATA_ERROR": 5,
+    "PRIOR_ART_FOUND": 8,
+    "EXPERIMENTALLY_CONFIRMED": 4,
+    "INSUFFICIENT_EVIDENCE": 12
   },
   "by_domain": {
     "splicing": 43,
@@ -22,24 +37,14 @@
     "central-dogma": 3,
     "mobile-dna": 33
   },
-  "anomalies_logged": 9,
-  "data_errors": 1,
-  "missing_standard_public_ids": 8,
-  "experimentally_confirmed_in_anthropic_catalog": 4,
-  "prior_art_explicitly_documented": 8,
-  "related_literature_europe_pmc": 159,
-  "zero_exact_europe_pmc_hits_not_proven_novel": 99,
-  "independent_discoveries_claimed": 0,
-  "maturity_levels": {
-    "E4": 4,
-    "E1": 54,
-    "E0": 212
+  "by_maturity": {
+    "E0": 215,
+    "E1": 51,
+    "E4": 4
   },
-  "kernel_binary": {
-    "version": "LUNAR OS v25.1 bare-metal (NebulaQ-S, fixed-point g0=g1=g2)",
-    "bytes": 8690149,
-    "sha256": "b2bffe43068118f4e32eff21d05ef7992cc4be1994ca8d81e6a5ab39a8fdd821",
-    "repro_err": 0,
-    "levels_agreement_ecarts": 0
-  }
+  "anomalies_logged": 13,
+  "prior_art_found": 8,
+  "prior_art_partial": 159,
+  "prior_art_no_match": 99,
+  "independent_discoveries_validated": 0
 }

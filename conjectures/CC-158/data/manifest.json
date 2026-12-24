@@ -1,0 +1,103 @@
+{
+  "cc_id": "CC-158",
+  "official_id": 158,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/158",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_001017685.1",
+      "GCA_003788615.2",
+      "GCA_016880775.1",
+      "GCA_047301335.1"
+    ],
+    "sra": [
+      "SRR11908113",
+      "SRR11908123",
+      "SRR11911110",
+      "SRR11911111",
+      "SRR25428682",
+      "SRR28618645",
+      "SRR30282548",
+      "SRR31099112",
+      "SRR35184254",
+      "SRR3750631",
+      "SRR3928116",
+      "SRR3928117",
+      "SRR4051876",
+      "SRR41478657",
+      "SRR41478670",
+      "SRR41478672",
+      "SRR8529726",
+      "SRR8529727"
+    ],
+    "bioproject": [
+      "PRJDB26220",
+      "PRJNA1034038",
+      "PRJNA1148795",
+      "PRJNA1201137",
+      "PRJNA1443680",
+      "PRJNA478366",
+      "PRJNA635772",
+      "PRJNA655985"
+    ],
+    "refseq": [],
+    "pdb": [
+      "1FOU",
+      "6QYD",
+      "7JQ6"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1FOU.pdb",
+      "pdb_id": "1FOU",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.2,
+      "sha256": "190ab496cfa7026a424b4a246b56b8de86f897f23c95378649027e790ee33290",
+      "geometry": {
+        "pdb_id": "1FOU",
+        "format": "pdb",
+        "n_atoms": 25272,
+        "n_ca": 3084,
+        "n_chains": 12,
+        "has_nucleic_acid": false,
+        "rg_A": 50.549,
+        "mean_ca_ca_A": 3.8,
+        "n_ca_pairs": 3060,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [],
+        "res_map_size": 3084
+      }
+    },
+    {
+      "file": "structures_3d/7JQ6.pdb",
+      "pdb_id": "7JQ6",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.9,
+      "sha256": "e63b2f77d9afaf0b046764ffe61a91f6583e46fe8f75f971e80ed23866c77ddc",
+      "geometry": {
+        "pdb_id": "7JQ6",
+        "format": "pdb",
+        "n_atoms": 29821,
+        "n_ca": 1789,
+        "n_chains": 5,
+        "has_nucleic_acid": false,
+        "rg_A": 38.803,
+        "mean_ca_ca_A": 3.806,
+        "n_ca_pairs": 1744,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MSE",
+          "SO4"
+        ],
+        "res_map_size": 1789
+      }
+    }
+  ]
+}

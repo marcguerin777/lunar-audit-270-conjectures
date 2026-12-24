@@ -1,0 +1,45 @@
+{
+  "cc_id": "CC-278",
+  "official_id": 278,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/278",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "WP_023096322.1",
+      "WP_114797382.1"
+    ],
+    "pdb": [
+      "1QBJ"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1QBJ.pdb",
+      "pdb_id": "1QBJ",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.1,
+      "sha256": "984b5cb5b9aa530eb46154b4a611ded03b0853c07124e9e177cc2211a6f476ac",
+      "geometry": {
+        "pdb_id": "1QBJ",
+        "format": "pdb",
+        "n_atoms": 1898,
+        "n_ca": 194,
+        "n_chains": 6,
+        "has_nucleic_acid": true,
+        "rg_A": 23.031,
+        "mean_ca_ca_A": 3.794,
+        "n_ca_pairs": 191,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [],
+        "res_map_size": 194
+      }
+    }
+  ]
+}

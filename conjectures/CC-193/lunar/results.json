@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-193",
+  "official_id": 193,
+  "trace_id": "LUNAR-25.1-C270-193-178502295383730516",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-193-C1",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-193 (A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine): 9 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (9 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C2",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome and metagenome assemblies show that some standard-code bacteria, mainly *Bacteroidota*, carry a gene for a tRNA whose UCA anticodon is complementary to UGA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-193; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C3",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein alignments show that UGA most often matches glycine in UGA-rich genes beside the UCA-anticodon tRNA gene, although most matches come from one gene family.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-193; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C4",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein searches show that the UGA-rich genes have close homologs in *Absconditabacteria* as well as in *Bacteroidota*, but leave open which group is nearer.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-193; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C5",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein alignments of the UGA-rich genes also show an excess of tryptophan matches at the arginine codon CGA, but do not settle whether this codon is reassigned.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-193; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C6",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-193: A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=17, related_lit, best DOI: 10.1016/j.jmb.2025.169063); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    },
+    {
+      "claim_id": "CC-193-C7",
+      "cc_id": "CC-193",
+      "official_id": 193,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-193: A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-193; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-193-178502295383730516"
+    }
+  ],
+  "pdb_pair": null
+}

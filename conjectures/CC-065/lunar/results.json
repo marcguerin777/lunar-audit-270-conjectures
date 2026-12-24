@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-065",
+  "official_id": 65,
+  "trace_id": "LUNAR-25.1-C270-065-243773084772751818",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-065-C1",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-065 (Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Om): 1 NCBI GCA/GCF; 3 PRIDE PXD (PXD009096, PXD019912, PXD042980) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF; 3 PRIDE PXD (PXD009096, PXD019912, PXD042980)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C2",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Predicted *Omnitrophales* proteomes show that RSE\u03a6R recurs far beyond chance in some large proteins, and that stretches resembling export signals are enriched just after the motif.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-065; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C3",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Homology searches of nine RSE\u03a6R-rich proteins from one *Omnitrophales* genome show that the motif is depleted about 4- to 11-fold inside recognizable domains.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-065; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C4",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes from across the phylum *Omnitrophota* show that RSE\u03a6R-rich proteins are common in *Omnitrophales*, mostly in one family, but nearly absent from the other orders.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-065; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C5",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Coding sequences show that variants at the motif\u2019s glutamate and last arginine are rare, at roughly chance level, and that its serine is almost always encoded by TCN codons.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-065; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C6",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-065: Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=155, related_lit, best DOI: 10.1038/s41467-025-60995-9); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    },
+    {
+      "claim_id": "CC-065-C7",
+      "cc_id": "CC-065",
+      "official_id": 65,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-065: Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-065; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-065-243773084772751818"
+    }
+  ],
+  "pdb_pair": null
+}

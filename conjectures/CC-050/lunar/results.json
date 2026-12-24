@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-050",
+  "official_id": 50,
+  "trace_id": "LUNAR-25.1-C270-050-424190913905584780",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-050-C1",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-050 (Sea cucumbers may expand their genome\u2019s coding capacity by assembling diverse receptors th): 8 NCBI GCA/GCF; 19 SRA/ENA runs; 1 PRIDE PXD (PXD008374) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (8 NCBI GCA/GCF; 19 SRA/ENA runs; 1 PRIDE PXD (PXD008374)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C2",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "DNA reads from sea cucumbers show receptor tails inserted at new sites, and in *A. japonicus* most insertions lie downstream of broadly defined Ig exons.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-050; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C3",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Resequencing data from 841 *A. japonicus* samples do not show convincing inheritance of new insertions, suggesting that tails move mainly in somatic cells.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-050; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C4",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies of many sea cucumber species contain receptor tails, whose transposon ends evolve slowly, as expected under selection.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-050; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C5",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA-seq shows that tail-expressing cells of *A. japonicus* preferentially express a candidate transposase and that a minority of receptor mRNAs join tails to distant exons.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-050; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C6",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-050: Sea cucumbers may expand their genome\u2019s coding capacity by assembling diverse receptors through somatic transposition",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=5, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    },
+    {
+      "claim_id": "CC-050-C7",
+      "cc_id": "CC-050",
+      "official_id": 50,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-050: Sea cucumbers may expand their genome\u2019s coding capacity by assembling diverse receptors through somatic transposition",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-050; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-050-424190913905584780"
+    }
+  ],
+  "pdb_pair": null
+}

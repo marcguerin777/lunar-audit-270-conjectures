@@ -1,0 +1,78 @@
+{
+  "cc_id": "CC-084",
+  "official_id": 84,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/84",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "ERR11630394",
+      "ERR17627288",
+      "ERR17627314",
+      "ERR17627371",
+      "ERR17627391",
+      "ERR17627392",
+      "ERR17627393",
+      "ERR17627394",
+      "SRR11570458",
+      "SRR13557793",
+      "SRR13557795",
+      "SRR18184159",
+      "SRR23247664",
+      "SRR30280420",
+      "SRR34148723",
+      "SRR6490520",
+      "SRR6943224",
+      "SRR7093796",
+      "SRR7096238",
+      "SRR8554083",
+      "SRR8554091",
+      "SRR8554098",
+      "SRR8556099",
+      "SRR8556101",
+      "SRR8556102",
+      "SRR8556103",
+      "SRR8556138",
+      "SRR9648364"
+    ],
+    "bioproject": [
+      "PRJEB58634",
+      "PRJNA1301652",
+      "PRJNA603240",
+      "PRJNA633240"
+    ],
+    "refseq": [],
+    "pdb": [
+      "3VW4"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/3VW4.pdb",
+      "pdb_id": "3VW4",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.7,
+      "sha256": "bada8d9fd79b9c49a7d4ad026240667d1be6da2f64cb14e548904f017ebb4ba6",
+      "geometry": {
+        "pdb_id": "3VW4",
+        "format": "pdb",
+        "n_atoms": 3637,
+        "n_ca": 242,
+        "n_chains": 6,
+        "has_nucleic_acid": true,
+        "rg_A": 30.841,
+        "mean_ca_ca_A": 3.8,
+        "n_ca_pairs": 240,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "SO4"
+        ],
+        "res_map_size": 242
+      }
+    }
+  ]
+}

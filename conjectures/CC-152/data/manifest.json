@@ -1,0 +1,18 @@
+{
+  "cc_id": "CC-152",
+  "official_id": 152,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/152",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_000001405.15"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

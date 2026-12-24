@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-175",
+  "official_id": 175,
+  "trace_id": "LUNAR-25.1-C270-175-364408980749702830",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-175-C1",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-175 (Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their o): 1 PDB (6QW6); 25 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (6QW6); 25 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C2",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Comparisons with known RNA families show that an element in some fungal and protist introns weakly resembles U6 and shares conserved nucleotides with the U6 active site.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-175; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C3",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome assemblies show that a short stretch of the U6-like element is usually complementary to its intron\u2019s 5\u2032 splice site, and that the two evolve together.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-175; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C4",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA-seq reads further show that one intron of the amoeba *Dictyostelium discoideum* uses the branch point predicted from its element.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-175; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C5",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome assemblies and DNA reads show that in some lineages the element has a possible partner, a U4-like gene that was repeatedly lost with it.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-175; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C6",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-175: Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=9, related_lit, best DOI: 10.1007/s44307-024-00009-9); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    },
+    {
+      "claim_id": "CC-175-C7",
+      "cc_id": "CC-175",
+      "official_id": 175,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-175: Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-175; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-175-364408980749702830"
+    }
+  ],
+  "pdb_pair": null
+}

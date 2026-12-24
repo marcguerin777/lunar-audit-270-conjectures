@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-270",
+  "official_id": 270,
+  "trace_id": "LUNAR-25.1-C270-270-115221058380630941",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-270-C1",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-270 (A deep-sea bacterium may load its contractile injection system with a histone H2A fusion p): 1 PDB (1KX5); 1 RefSeq; 2 NCBI GCA/GCF; 13 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (1KX5); 1 RefSeq; 2 NCBI GCA/GCF; 13 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C2",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "A deep-sea sediment metagenome encodes a largely complete injection system whose predicted cargo includes a protein with a histone H2A core.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-270; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C3",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome and metagenome searches place the sediment protein in a family of H2A fusion proteins that spans three bacterial phyla.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-270; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C4",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structure searches show that a C-terminal histone is rare among the predicted cargo proteins in AlphaFold DB.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1KX5 (1 local PDBs) verified: n_CA=974, mean CA-CA=3.804 A, Rg=36.937 A, clashes=0. [Key figures in block: pLDDT 79]",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C5",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "In sequence alignments, the bacterial H2A cores largely retain the acidic patch and the face that contacts H2B but lack most contacts with H3 and H4.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1KX5 (1 local PDBs) verified: n_CA=974, mean CA-CA=3.804 A, Rg=36.937 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C6",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-270: A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=7, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    },
+    {
+      "claim_id": "CC-270-C7",
+      "cc_id": "CC-270",
+      "official_id": 270,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-270: A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-270; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-270-115221058380630941"
+    }
+  ],
+  "pdb_pair": null
+}

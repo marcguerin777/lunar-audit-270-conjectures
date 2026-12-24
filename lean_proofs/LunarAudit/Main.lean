@@ -1,6 +1,13 @@
-import LunarAudit.Rules
+import LunarAudit.Core.Constraints
+import LunarAudit.Core.Filtering
+import LunarAudit.Core.Reproducibility
+import LunarAudit.Biology.StructuralConstraints
 
-open LunarAudit
-
-def main : IO Unit := do
-  IO.println "LUNAR OS Lean 4 (PLAN_T614): atomic-claim and threshold theorems type-checked OK."
+#check LunarAudit.Core.zero_epmc_hits_never_proves_novelty
+#check LunarAudit.Core.mimag_or_sra_violation_is_data_error
+#check LunarAudit.Core.molecular_contradiction_iff_violation
+#check LunarAudit.Core.data_error_does_not_collapse_molecular
+#check LunarAudit.Core.eval_deterministic
+#check LunarAudit.Core.distSq3D_symm
+#check LunarAudit.Biology.audited_iupac_masses_pass_10ppm
+#check LunarAudit.Biology.flagged_assemblies_fail_mimag

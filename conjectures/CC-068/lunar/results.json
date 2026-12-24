@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-068",
+  "official_id": 68,
+  "trace_id": "LUNAR-25.1-C270-068-705142855320753494",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-068-C1",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-068 (Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes): 2 NCBI GCA/GCF; 10 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C2",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long-read assemblies place one complete 16S rRNA gene at the same locus in each of four closed T4-like phage genomes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-068; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C3",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw, unassembled DNA reads from many projects also link the 16S gene to phage DNA rather than to a cellular rRNA operon.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-068; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C4",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence alignments show that the phage 16S genes form a divergent lineage that largely retains conserved bases, although less strictly than related bacterial genes do.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-068; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C5",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Water metatranscriptomes contain a rare RNA that matches the phage 16S gene and bears a possible methyl mark of incorporation into small ribosomal subunits.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-068; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C6",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-068: Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    },
+    {
+      "claim_id": "CC-068-C7",
+      "cc_id": "CC-068",
+      "official_id": 68,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-068: Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-068; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-068-705142855320753494"
+    }
+  ],
+  "pdb_pair": null
+}

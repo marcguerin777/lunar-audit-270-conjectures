@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-315",
+  "official_id": 315,
+  "trace_id": "LUNAR-25.1-C270-315-223648917213428129",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-315-C1",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-315 (Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryote): 1 PDB (6RO4); 3 UniProt (A0R450, O13768, Q6E6J3); 1 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (6RO4); 3 UniProt (A0R450, O13768, Q6E6J3); 1 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C2",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In bacterial genomes, eukaryote-type XPB is nearly always accompanied by a related, helicase-less protein, and the two are usually gained and lost together.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-315; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C3",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence searches identify p52 and XPB as the closest eukaryotic matches to helicase-less proteins from outside Actinomycetota, but do not consistently favor either.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-315; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C4",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "In structure predictions, the helicase-less protein docks on XPB in the same pose as p52, but control pairs adopt this pose about as often.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 6RO4 (1 local PDBs) verified: n_CA=2349, mean CA-CA=3.808 A, Rg=50.412 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C5",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In one published set of pull-downs from *Mycobacterium smegmatis*, the helicase-less protein was recovered with RNA polymerase but never in the same pull-down as XPB.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-315; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C6",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-315: Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=8, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    },
+    {
+      "claim_id": "CC-315-C7",
+      "cc_id": "CC-315",
+      "official_id": 315,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-315: Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-315; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-315-223648917213428129"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-206",
+  "official_id": 206,
+  "trace_id": "LUNAR-25.1-C270-206-413764978895828973",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-206-C1",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-206 (A single mobile element may use separate integrases to insert into bacterial and DPANN arc): 3 NCBI GCA/GCF; 21 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF; 21 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C2",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Metagenomic reads from one groundwater sample show a 62-kb element joined to both bacterial and archaeal tRNA genes through two attachment sites, each at a different integrase gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-206; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C3",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Assembled contigs link the element to archaeal DNA well beyond the tRNA gene, supporting an insertion in the archaeon\u2019s chromosome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-206; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C4",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Read coverage and consensus sequences from two metagenomic runs suggest that both hosts carry the complete element, without fixed differences between their copies.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-206; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C5",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "A genome census shows that other bacteria encode related tyrosine integrases whose attachment sites match DPANN tRNA genes, and that a second integrase gene often lies nearby.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-206; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C6",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-206: A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=85, related_lit, best DOI: 10.1093/nar/gkag106); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    },
+    {
+      "claim_id": "CC-206-C7",
+      "cc_id": "CC-206",
+      "official_id": 206,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-206: A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-206; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-206-413764978895828973"
+    }
+  ],
+  "pdb_pair": null
+}

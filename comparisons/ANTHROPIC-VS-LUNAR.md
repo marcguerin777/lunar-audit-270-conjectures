@@ -1,12 +1,14 @@
-# Independent Comparison of Published Anthropic Results with LUNAR OS Outputs
+# Pipeline-Level Comparison: Anthropic Published Results vs LUNAR OS Independent Audit
 
-*Formulation per PLAN_T614 Section 8.B: Independent comparison of results published by Anthropic with results produced by LUNAR OS on documented public data and pre-registered criteria.*
+> Independent comparison of results published by Anthropic with results produced by LUNAR OS on documented public data and pre-registered criteria.
 
-| Category | Current Measured Count (Wave 1 / 270 Atomic Claims) | Evidence |
-|:---|---:|:---|
-| **Concordance** | 261/270 on Family A data existence; 56/56 on Family D 3D PDB and IUPAC MS checks; 4/4 on experimental findings (CC-031 to CC-034) | Public DB records resolve and bare-metal geometry/masses match within physical tolerances |
-| **Correction (Data / Traceability Errors)** | 1 DATA_ERROR (CC-005) + 8 INSUFFICIENT_EVIDENCE (CC-082, 137, 152, 233, 242, 264, 301, 313) | CC-005 cites 3 SRA runs (SRR28741882, SRR28759904, SRR28760032) absent from both NCBI SRA and ENA; 8 sheets lack standard public DB IDs |
-| **Improvement (Structured Risk and Prior-Art Separation)** | 270/270 | Added MIMAG quality observations (18 RefSeq-suppressed, 6 CheckM > 10%, 15 > 5%, 1 comp < 50%) and systematic Europe PMC prior-art separation (8 explicit prior disclosures, 159 related literature, 99 zero-hit not proven novel) |
-| **Additional Discovery** | 0 | No unverified novelty claims published in Wave 1 |
+We do not claim to reproduce Anthropic's internal agent prompts, model checkpoints, or non-exportable mgdb infrastructure.
 
-We do NOT claim global superiority of LUNAR OS over Claude on non-comparable runtime or lead-generation metrics.
+| Metric | Anthropic Published Catalog | LUNAR OS Independent Audit (v25.1 bare-metal) |
+|:---|:---|:---|
+| Conjectures catalogued | 270 (266 conjectures + 4 Catalog I findings) | 270 / 270 dossiers completed (540 EN+FR PDFs) |
+| Atomic scientific claims evaluated | Not decomposed per claim in catalog | 1896 unique conjecture-specific claims (5-10/conjecture) |
+| Data / MIMAG / SRA errors detected | Not flagged in catalog | 5 conjectures with DATA_ERROR (CC-005, CC-280, CC-295, CC-304, CC-310) + 8 missing standard public accessions |
+| Prior art identified before 2026-12-17 | Mixed disclosure | 8 PRIOR_ART_FOUND, 159 PARTIALLY_SUPPORTED, 99 INSUFFICIENT_EVIDENCE |
+| Reproducibility & Traceability | Catalog SHA-256 + public links | Bare-metal binary 8718960 B (SHA-256 bd211f57d36282a1...), 2 QEMU runs bit-identical (repro_err=0), 270 TRACE_IDs |
+| Formal rule verification | None | Lean 4.14.0 (lake build PASS, 0 sorry) |

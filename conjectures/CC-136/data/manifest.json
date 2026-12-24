@@ -1,0 +1,103 @@
+{
+  "cc_id": "CC-136",
+  "official_id": 136,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/136",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_002693325",
+      "GCA_002722645",
+      "GCA_003972865",
+      "GCA_022451045",
+      "GCA_938091905",
+      "GCA_964508175",
+      "GCA_965206595",
+      "GCA_965215345",
+      "GCA_965243025"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "5J6Y",
+      "7VEW"
+    ],
+    "pxd": [
+      "PXD005440",
+      "PXD008895",
+      "PXD009096",
+      "PXD010000",
+      "PXD011738",
+      "PXD014877",
+      "PXD017153",
+      "PXD018067",
+      "PXD019912",
+      "PXD020896",
+      "PXD030684",
+      "PXD034365",
+      "PXD034421",
+      "PXD045395",
+      "PXD057908",
+      "PXD066074"
+    ],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/5J6Y.pdb",
+      "pdb_id": "5J6Y",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.03,
+      "sha256": "7eb14c5308e2ec3e84e464a0e60551652f07e0fb38abb74a6a946f30d8e76185",
+      "geometry": {
+        "pdb_id": "5J6Y",
+        "format": "pdb",
+        "n_atoms": 1472,
+        "n_ca": 197,
+        "n_chains": 1,
+        "has_nucleic_acid": false,
+        "rg_A": 15.802,
+        "mean_ca_ca_A": 3.789,
+        "n_ca_pairs": 187,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "BGC",
+          "CA",
+          "GLC"
+        ],
+        "res_map_size": 188
+      }
+    },
+    {
+      "file": "structures_3d/7VEW.pdb",
+      "pdb_id": "7VEW",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.92,
+      "sha256": "9abc06f352668c258ccd5fb8e6df1dc467f75bbd9678e4cf0fdc5d4d07a47cec",
+      "geometry": {
+        "pdb_id": "7VEW",
+        "format": "pdb",
+        "n_atoms": 9708,
+        "n_ca": 1220,
+        "n_chains": 2,
+        "has_nucleic_acid": false,
+        "rg_A": 33.723,
+        "mean_ca_ca_A": 3.808,
+        "n_ca_pairs": 1216,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "ADA",
+          "EPE",
+          "GAD",
+          "GOL",
+          "TLA"
+        ],
+        "res_map_size": 1218
+      }
+    }
+  ]
+}

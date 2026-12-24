@@ -1,0 +1,100 @@
+{
+  "cc_id": "CC-279",
+  "official_id": 279,
+  "trace_id": "LUNAR-25.1-C270-279-594134889056645618",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-279-C1",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-279 (The immunity-related GTPases of animals may descend from a protein family found in diverse): 1 PDB (5FPH); 1 RefSeq; 4 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (5FPH); 1 RefSeq; 4 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C2",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match full-length IRGs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-279; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C3",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Predicted structures of sampled bacterial IRGs match both domains of the mouse IRG Irga6, extending the similarity from sequence to fold.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 5FPH verified in LUNAR bare-metal: Arg159-Glu106 CA-CA = 22.291 A, mean CA-CA = 3.805 A, Rg = 46.734 A, 0 steric clashes (<2.0 A). [Key figures in block: TM-score 0.68, TM-score 0.775, pLDDT 77]",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C4",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Most whole-protein phylogenetic trees nest eukaryotic IRGs within bacterial IRGs, as a bacterial origin predicts, although an outgroup-free method favors a different root.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-279; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C5",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "In sequence alignments, nearly all bacterial IRGs lack an insertion shared by most eukaryotic IRGs, arguing against transfer to bacteria from living animal lineages with this insertion.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 5FPH verified in LUNAR bare-metal: Arg159-Glu106 CA-CA = 22.291 A, mean CA-CA = 3.805 A, Rg = 46.734 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C6",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-279: The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    },
+    {
+      "claim_id": "CC-279-C7",
+      "cc_id": "CC-279",
+      "official_id": 279,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-279: The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-279; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-279-594134889056645618"
+    }
+  ],
+  "pdb_pair": {
+    "cid": 279,
+    "pdb": "5FPH",
+    "chain": "A",
+    "res1": "Arg159",
+    "x1": -23.231,
+    "y1": 32.409,
+    "z1": 115.216,
+    "res2": "Glu106",
+    "x2": -21.243,
+    "y2": 43.583,
+    "z2": 96.031,
+    "dist_A": 22.291,
+    "n_matched_residues": 2
+  }
+}

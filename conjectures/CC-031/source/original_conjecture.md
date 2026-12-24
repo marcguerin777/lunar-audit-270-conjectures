@@ -20,6 +20,8 @@ Cas nucleases recognize a DNA target with one long RNA guide [1], whereas TIGR�
 
 Phage nucleases may use short, repeat-encoded RNA guides to cut 8-bp sites. (a) Cas nucleases recognize longer sites, whereas two overlapping five-nucleotide guides of the phage nucleases are predicted to pair with opposite DNA strands across 8 bp. Dashed outlines indicate proposals or expectations. (b) The two candidate guides have complementary ends (one or two nucleotides) in 92% of 1,398 repeats, compared with 37% by chance. (c) Nuclease-encoding genomes are depleted of the 7–9-bp sites predicted from their own guides, as expected for cleavage targets. The controls, the same sites reversed, occur as often as chance predicts.
 
+### Genome sequences link FRIDGE, an undescribed RuvC nuclease family, to repeats with two candidate guides, whose predicted DNA sites are depleted in the same genomes.
+
 A reanalysis of proteins encoded beside repeat arrays [5], followed by homology searches, identified 14,702 FRIDGE family members of three sequence types (I–III). The genomes and contigs encoding them were mostly phage-like (407 of 422 classified in a nonrandom sample, 121 of them by their listing in IMG/VR alone). Many of the nuclease genes lay beside variable repeats resembling one internal loop of an IS110 bridge RNA. At 285 loci, 53% of repeats were predicted to form such a loop, compared with 6% of shuffled copies. In the bridge RNA, the loop contains two guides that pair with opposite DNA strands and overlap at a short core, so the guides have complementary ends [3]. Repeats within a locus differed most in two five-nucleotide segments, one on each strand of their predicted loop. Like the bridge-RNA guides, these candidate guides had complementary ends (one or two nucleotides) in 92% of 1,398 repeats, compared with 37% by chance (Fig. 1b). Comparison with structures of the related nuclease TasR [2] and recombinase IS621 [6] suggested that these guides overlap at a two-base core, giving an 8-bp site (Fig. 2a), although some repeats instead fit 7- or 9-bp sites. Because some bacteria and phages avoid restriction sites [7], genomes encoding the nuclease were expected to lack their own predicted sites. Indeed, 43 complete genomes contained just 13 copies of these sites (7–9 bp), compared with 359 expected by chance (Fig. 2b), and the depletion remained when only 8-bp sites were counted.
 
 ![A RuvC nuclease gene lies beside repeats whose two candidate guides predict an 8-bp DNA site, and bars show that 43 genomes with this locus hold 13 site copies against 359 expected and 523 reversed control sites against 526, while related genomes without the locus hold 35% of the expected copies.](figures/ev-genomes-chart.svg)
@@ -33,7 +35,11 @@ Genomes encoding the RuvC nuclease are depleted of their own predicted DNA sites
 - **Method** AlphaFold2 models were compared with known structures using Foldseek and DALI, and homologs were collected with DIAMOND (E ≤ 0.001) and HMMER. The classified genomes and contigs were drawn from 1,050 representatives. Repeats were detected by blastn self-comparison and, separately, with 54 Infernal covariance models. After the repeats were masked, a custom program counted exact copies of each site on both strands. Expected counts came from per-genome Markov models or, for the 33 lineages, from six null models. The test of related genomes and the 43-genome count, which allowed cores of one to three bases, were specified in advance, the latter when related totals were already known. The analyses of guide complementarity and core length were exploratory, as were scans of 140 guide arrangements and 180 spacings.
 - **Outputs** The analysis gave the sequence type of each protein, the class of each genome or contig, and the fold, variable positions, and predicted site of each repeat. Observed and expected copies of predicted and control sites were tabulated by contig, genome, and lineage.
 
+### Experimental evidence
+
 Four of 24 FRIDGE homologs cut both strands of their predicted sites, and an active-site mutation or a duplex without the site lowered cleavage to about 4% or less. These experiments are reported in the technical paper [9].
+
+### New in vitro cleavage assays show that 4 of 24 homologs cut their predicted sites.
 
 To test the predicted sites directly, 24 homologs were screened in a cell-free system, in which each was expressed with one natural repeat and incubated with a DNA duplex containing the corresponding site (Fig. 3a). Four homologs showed clear cleavage, ranging from 11% to more than 90% per strand (Fig. 3b). This activity depended on both the DNA sequence matching the guide RNA and an intact RuvC nuclease domain.
 
@@ -47,6 +53,8 @@ To test the predicted sites directly, 24 homologs were screened in a cell-free s
 - **Inputs** The assays used 24 homologs, including gp138 of phage PauloDiaboli (QIG57856.1, genome MN908685.1), and five active-site mutants (Asp to Ala). The substrates were 60-bp duplexes, labeled on both strands, with or without the site.
 - **Method** After expression in PURExpress, each homolog was incubated with its duplex for 2 h at 30 °C, and the cleaved fraction of each strand was measured on urea gels. Separate assays of five homologs, with controls, were run in duplicate.
 - **Outputs** The assays gave the percentage of each strand cleaved for each homolog, mutant and duplex.
+
+### Potential follow-ups
 
 *If a family of phage nucleases uses short RNA guides to cut 8-bp DNA sites…*
 
@@ -64,16 +72,24 @@ To test the predicted sites directly, 24 homologs were screened in a cell-free s
 10. Levy et al. 2015, Nature. “CRISPR adaptation biases explain preference for acquisition of foreign DNA.” In *Escherichia coli*, CRISPR spacers were acquired preferentially from foreign DNA, in a process promoted by DNA breaks at stalled replication forks. [Link](https://doi.org/10.1038/nature14302)
 11. Elhanati et al. 2014, Proceedings of the National Academy of Sciences. “Quantifying selection in immune receptor repertoires.” Sequences of human T-cell receptor β chains were used to quantify the selection that follows random receptor generation, and diversity fell during this selection. [Link](https://doi.org/10.1073/pnas.1409572111)
 
+### Repeat-associated protein clusters
+
 Proteins encoded beside repeat arrays, from the supplementary table of Altae-Tran et al. 2023
+
+### Phage genomes and contigs
 
 Sequences from IMG/VR, IMG/M, ENA, NCBI, and Logan, including *Microbacterium* phage PauloDiaboli
 
 - [MN908685.1](https://www.ncbi.nlm.nih.gov/nuccore/MN908685.1)
 
+### Protein Data Bank
+
 Published structures of the IS621 recombinase and the TasR nuclease
 
 - [8WT6](https://www.rcsb.org/structure/8WT6)
 - [9MTY](https://www.rcsb.org/structure/9MTY)
+
+### Environmental RNA reads
 
 Public metatranscriptomes mapped to the nuclease genes and their repeats
 
@@ -82,6 +98,10 @@ Public metatranscriptomes mapped to the nuclease genes and their repeats
 - [PRJNA364805](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA364805)
 - [PRJNA1115801](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1115801)
 
+### Acknowledgment
+
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.
+
+### Disclosure
 
 A patent application related to this conjecture has been filed.

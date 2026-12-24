@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-226",
+  "official_id": 226,
+  "trace_id": "LUNAR-25.1-C270-226-577966195724548844",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-226-C1",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-226 (Some unlinked genes in a calcareous sponge may share 3\u2032 coding exons by trans-splicing): 3 NCBI GCA/GCF; 18 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF; 18 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C2",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Bulk RNA-seq of three *L. chagosensis* animals shows that two constant regions, or tails, are each joined reproducibly to dozens of different donor exons.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-226; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C3",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Shotgun DNA reads from the related sponge *Pericharax* fit one or a few copies of each tail, rather than one copy for every donor.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-226; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C4",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genomic data from other sponges reveal a few loci related to tail 2 but do not show whether the *L. chagosensis* donors form a cluster.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-226; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C5",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-derived genotypes of three animals suggest linkage to the tail for some frequently joined donors but not for rarely joined ones.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-226; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C6",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-226: Some unlinked genes in a calcareous sponge may share 3\u2032 coding exons by trans-splicing",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    },
+    {
+      "claim_id": "CC-226-C7",
+      "cc_id": "CC-226",
+      "official_id": 226,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-226: Some unlinked genes in a calcareous sponge may share 3\u2032 coding exons by trans-splicing",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-226; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-226-577966195724548844"
+    }
+  ],
+  "pdb_pair": null
+}

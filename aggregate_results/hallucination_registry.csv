@@ -1,10 +1,14 @@
-cc_id,official_id,domain,anomaly_category,severity,verdict,proof,cheating_proven
-CC-005,5,genetic-codes,Identifiant inexistant / non resolu,HIGH,DATA_ERROR,"3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)",NO
-CC-082,82,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-137,137,cellular-complexity,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-152,152,animals-and-humans,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-233,233,animals-and-humans,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-242,242,mobile-dna,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-264,264,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-301,301,gene-editors,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
-CC-313,313,mobile-dna,Absence d'identifiant public standard,MEDIUM,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet,NO
+cc_id,official_id,anomaly_type,severity,evidence,kernel_trace_id
+CC-005,5,Identifiant inexistant,HIGH,"3 cited SRA runs (SRR28741882, SRR28759904, SRR28760032) return 0 records in both ENA Portal API and NCBI SRA esearch (verified 2026-12-24).",LUNAR-25.1-C270-005-967454907576513104
+CC-082,82,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-082-582956819061495745
+CC-137,137,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-137-142771855165243135
+CC-152,152,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-152-368506024794448801
+CC-233,233,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-233-896243832477160819
+CC-242,242,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-242-1046562783157746877
+CC-264,264,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-264-1024929958490011347
+CC-280,280,Résultat mal interprété,MEDIUM,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_027925445.1 (11.71%), GCF_036621415.1 (12.39%), GCF_947241125.1 (10.55%).",LUNAR-25.1-C270-280-95126207176198913
+CC-295,295,Résultat mal interprété,MEDIUM,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_001953175.1 (22.71%), GCF_014672715.2 (22.37%).",LUNAR-25.1-C270-295-337530875434859465
+CC-301,301,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-301-792684479098422671
+CC-304,304,Résultat mal interprété,HIGH,Cited NCBI assembly GCF_964237555.1 is SUPPRESSED in NCBI Assembly (removed during standard annotation processing).,LUNAR-25.1-C270-304-202723138907488108
+CC-310,310,Résultat mal interprété,MEDIUM,"Cited NCBI assembly GCF_002381345.1 has CheckM completeness 25.3% (< 50% MIMAG medium-quality threshold, Bowers et al. 2017).",LUNAR-25.1-C270-310-490911147148542756
+CC-313,313,Résultat non reproductible,MEDIUM,Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.,LUNAR-25.1-C270-313-309708876425841182

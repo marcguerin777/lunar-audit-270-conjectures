@@ -16,6 +16,8 @@ In prokaryotes, both stop codons [1][2][3] and sense codons [4][5][6] can acquir
 
 Some soil *Solirubrobacterales* may read the glutamate codon GAA as a 23rd amino acid. (a) Typical bacteria insert glutamate at GAA, whereas these *Solirubrobacterales* may insert a heavier residue (X), perhaps homocysteate. A homocysteine synthase homolog (enzyme 1) may make X, and a leucyl-tRNA synthetase homolog (enzyme 2) may load it onto a longer tRNA. Solid lines mark observations (genes, for the enzymes), and dashed lines mark proposals. (b) An unblinded search of farm-soil protein mass spectra placed X at all 26 counted GAA sites, already known to carry it, but at only 1 of 78 sites encoded by the synonymous control GAG. A wider count gave 45 of 49 and 1 of 264, respectively. (c) The usual GAA tRNA, tRNA-Glu(UUC), was not found in 659 of 681 genomes encoding both enzymes (97%), compared with 219 of 1,417 genomes of relatives without these enzymes (15%).
 
+### Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heavier than glutamate at sites encoded by GAA.
+
 Public mass spectra of soil peptides were matched to genes, usually from the same soil, so that the mass of each residue could be paired with its codon. In a GroEL peptide from Dutch farm soil, the residue at a GAG codon had the mass of glutamate (129.04 Da), but the residue at a nearby GAA was heavier (Fig. 2a). Across pooled measurements, this heavier residue weighed 165.010 ± 0.001 Da, the mass of homocysteate. Because any mass can match some spectra by chance, control masses were also tested. In one set of peptide fractions from a Swedish palsa (a frozen peat mound), the heavier residue matched 12 spectra, whereas the controls matched only 0.29 spectra on average (Fig. 2b). A second set from the same extract gave a similar excess of matches. Most of the palsa and farm-soil matches, but almost none of the control matches examined, were traced by homology to just three genera of *Solirubrobacterales*. The residue also appeared in a California meadow soil, mostly in one protein family, and in one run of a Scottish soil (in genes that mostly use GAA, so these matches alone do not test the codon), whereas Minnesota bog peat gave only marginal support.
 
 ![Bars above a GroEL peptide and its codons show 129.04 Da at GAG and 165.01 Da at GAA, beside four soils with this heavier residue: 12 matched spectra against 0.29 for control masses in Swedish palsa, 5 against 4.43 in Dutch farm soil, and detections in California and Scotland.](figures/ev-mass-chart.svg)
@@ -28,6 +30,8 @@ Mass spectra from four soils show a residue (X) heavier than glutamate at GAA co
 - **Inputs** PRIDE spectra from Dutch farm soil, twelve fractions of one Swedish palsa extract (sets A and B), three further peat samples from the same mire, and Minnesota bog peat. Spectra from a California meadow soil, measured by the farm soil’s laboratory, and from a Scottish soil, measured by a separate laboratory. Metagenomes of the farm soil (8.55 million genes) and the palsa (6.98 million genes), and bog DNA from other cores. GTDB release 232 (199,247 genomes).
 - **Method** A custom program matched spectra to tryptic peptides within 10 ppm. A match was counted if it scored at least 14 (about 1% false discovery rate for unmodified set A peptides) and outscored unmodified peptides by three points. The closest homologs of matched proteins were identified with DIAMOND. Peptides from the Scottish soil were sequenced de novo, without DNA, by a program trained on the peat spectra. Cutoffs and spectrum-count controls were specified in advance. The search that first identified the residue, the all-gene search of set A, some palsa controls, and one GroEL match were exploratory. The analysis of pooled masses against the HCl adduct was exploratory.
 - **Outputs** Residue masses at GAA (37 measurements) and GAG (18), the number of spectra matched by each mass at five score cutoffs, and each matched protein’s closest homolog.
+
+### Farm-soil spectra place the heavier residue mostly at GAA, whereas the synonymous codon GAG usually still gives glutamate.
 
 The two glutamate codons were compared in *Solirubrobacterales* proteins from farm soil to test whether the heavier residue is inserted by the ribosome or made by modifying glutamate after translation. A protein-wide modification should affect both GAA and GAG sites, whereas a reassignment of GAA should leave GAG unaffected. When the residue was sought at every glutamate codon, it appeared at all 26 counted GAA sites (sites already known to carry it) but at only 1 of 78 GAG sites (Fig. 3a). A second, wider count likewise placed it at 45 of 49 GAA sites but at only 1 of 264 GAG sites. Such a contrast could still arise from a modification confined to proteins whose genes favor GAA, as only 12 of the 77 unmodified GAG sites in the first count could be assigned to proteins in which the residue was detected. The two codons were therefore also compared within single peptides. Two farm-soil peptides each showed the heavier residue at GAA and glutamate at GAG in the same spectrum (Fig. 3b). This pattern recurred in peptides from six protein families in the Scottish and California meadow soils. On balance, the favored interpretation is that the codon determines where the heavier residue appears.
 
@@ -42,6 +46,8 @@ Mass spectra of farm-soil *Solirubrobacterales* proteins place a residue heavier
 - **Method** The first count excluded sites encoded by both codons in the soil’s DNA, and each counted site was either its peptide’s only glutamate or localized by the search program. Only peptides without the residue had to be traced to these *Solirubrobacterales* by DNA reads. In the second count, peptide mass or score margin was used to localize sites. Scottish and California meadow codons came from the same sample for two protein families and from other samples or reference genomes for four. The farm-soil reanalysis covered 97 sites and was partly blind. The search of every glutamate, the reanalysis threshold, and the decision rule for the further farm-soil runs were specified in advance, whereas the count of protein families and the strict attribution of palsa proteins were exploratory.
 - **Outputs** Numbers of sites with the heavier residue or glutamate at each codon, and the codon that the reads show at each site.
 
+### Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has about one sulfur atom and the formula of homocysteate, C₄H₇NO₄S.
+
 Sulfur atoms were counted in palsa peptides, because homocysteate has one and glutamate has none. The count relied on sulfur-34, which enlarges the isotope peak that lies two mass units above a peptide’s main peak. Across 20 peptides with the heavier residue, this isotope peak indicated about one added sulfur atom per GAA site. The median number of added atoms per peptide rose from near zero without the residue to 0.82 with one such site, 1.75 with two, and 3.0 with three (Fig. 4). The whole formula was tested in one peptide, which ends in the residue and so releases it as a free amino acid on fragmentation. The mass of this fragment matched the formula of free homocysteate to within 2.2 ppm. However, homocysteate shares that formula with isomers, of which the closest, 3-methylcysteate, has its sulfonate on the β rather than the γ carbon. A sulfonate on the β carbon tends to be lost during fragmentation. This loss occurred in 289 of 341 reference peptides with cysteate, a proxy for 3-methylcysteate, but in none of 36 with homocysteate. The heavier residue did not show the loss in any palsa or bog peptide examined, so the comparison leans toward homocysteate.
 
 ![A dot plot shows median added sulfur rising from near zero in 236 control peptides to 0.82, 1.75, 3.0 and 4.86 atoms in 20 palsa peptides with one to four heavier residues, along a dashed line that ends at the structure of homocysteate and far above a flat line that ends at glutamate, while false matches give 0.83 per site and the mass of one fragment fits free homocysteate within 2.2 ppm.](figures/ev-sulfur-chart.svg)
@@ -55,6 +61,8 @@ Mass spectra suggest that the heavier residue (X), found where glutamate is expe
 - **Method** A custom program measured the ratio of the M+2 peak to the monoisotopic peak (M) as each peptide eluted, subtracted the ratio calculated without added sulfur, and divided the excess by one sulfur atom’s contribution. A post hoc filter kept envelopes that spanned 25 scans and had an M+1 peak within 7% of its calculated height. Formulas for the free amino acid (the y1 ion) were enumerated within 5 ppm. Losses of H₂SO₃ and SO₃ were counted with a cutoff that was exploratory for the 12 peptides from the bog and set A, and specified in advance for the 6 from set B.
 - **Outputs** Added sulfur atoms in each peptide, the formula of the free amino acid, and the number of peptides in each group with sulfonate loss.
 
+### *Solirubrobacterales* genomes with candidate genes for inserting the heavier residue nearly always lack the usual tRNA for GAA and rarely use GAA at catalytic glutamates.
+
 Genomes of nine *Solirubrobacterales* genera, including the main sources of the heavier residue, encode an unusually long tRNA for GAA (with an enlarged D loop) and two extra enzymes. One enzyme, a pyridoxal phosphate-dependent relative of the homocysteine synthase MetM [10], is proposed to make the residue. The other, which would load it onto the long tRNA, belongs to a subfamily of leucyl-tRNA synthetase (LeuRS) homologs. This subfamily is common in two lineages that contain all nine genera (702 of 801 genomes) but was not found in 1,406 other *Solirubrobacterales* genomes, about 50 of which encode related spare copies without the first enzyme. The long tRNA itself was detected in mature form in soil RNA. The usual tRNA for GAA, however, was apparently absent from 97% of genomes with both enzymes, compared with 15% of relatives’ genomes (Fig. 5a). Codon use was also compared at catalytic glutamates, where GAA should be avoided if it specifies any residue without a carboxylate. Relatives used GAA at 6–8% of these sites, but genomes with the candidate genes used it at only 0.03–0.3% (up to 0.9% with other lists of sites; Fig. 5b). Within these genomes, GAA was more common at other conserved glutamates (1.8% of sites matched for conservation, 1.4% in a second set). Gene content and codon use thus fit a code in which GAA is read separately from GAG.
 
 ![Beside two cells, one with the usual tRNA and one with two enzymes, bars show that the usual tRNA for GAA was not found in 15% of relatives and 97% of genomes with both enzymes, and that GAA encodes 0.03–0.3% of catalytic glutamates in genomes with both enzymes, against 6–8% in relatives and 1.4–1.8% of their own other conserved glutamates.](figures/ev-genomes-chart.svg)
@@ -67,6 +75,8 @@ Gene content and codon use in some *Solirubrobacterales* fit separate reading of
 - **Inputs** From GTDB release 232, 2,207 *Solirubrobacterales* genomes for gene content, including the two lineages with the candidate genes (Palsa-744, and VAYN01 with VRUE01), and 2,436 genomes of the class *Thermoleophilia* for codon alignments. Eleven stranded RNA projects and one study of ligated soil small RNA (PRJNA1107220). Swiss-Prot and Pfam 39.
 - **Method** Genomes were grouped by their genes and not by codon use, and the tRNA comparison excluded 109 genomes with a partial gene set. IQ-TREE (LG+G4) was used to build protein trees. Catalytic sites annotated in Swiss-Prot were mapped to alignment columns without regard to codons and compared with columns matched for conservation. A read of the long tRNA was scored as mature if its 3′ end had an untemplated CC or CCA. The search of the small RNA study was exploratory.
 - **Outputs** Presence of each gene in each genome, counts of mature tRNA ends, and GAA use in each class of glutamate.
+
+### Potential follow-ups
 
 *If some soil bacteria read the glutamate codon GAA as a 23rd amino acid…*
 
@@ -88,6 +98,8 @@ Gene content and codon use in some *Solirubrobacterales* fit separate reading of
 13. Johansson et al. 2008, Molecular and Cellular Biology. “Eukaryotic Wobble Uridine Modifications Promote a Functionally Redundant Decoding System.” In *Saccharomyces cerevisiae*, two kinds of side chain on the wobble uridine of tRNA anticodons promoted decoding of G-ending codons. [Link](https://doi.org/10.1128/mcb.01542-07)
 14. Kirino et al. 2004, Proceedings of the National Academy of Sciences. “Codon-specific translational defect caused by a wobble modification deficiency in mutant tRNA from a human mitochondrial disease.” Point mutations left a human mitochondrial leucine tRNA deficient in its wobble uridine modification, and lack of the modification alone severely reduced translation of UUG but not UUA. [Link](https://doi.org/10.1073/pnas.0405173101)
 
+### Soil metaproteomes
+
 PRIDE and MassIVE mass spectra of an unlabeled Dutch farm soil, a Swedish palsa, a Minnesota bog peat, a California meadow soil, a California forest soil, and a Scottish soil, plus peptide tables of that farm soil, of plant pots filled with it and given ¹³CO₂ (spectra also searched), and of soil later collected from the same field and given ¹³C-methanol (sources across these sets: PRIDE, EMBL-EBI; Li et al. 2019, Frontiers in Microbiology, doi:10.3389/fmicb.2019.02706; Woodcroft et al. 2018, Nature, doi:10.1038/s41586-018-0338-1; Wilson et al. 2021, PNAS, doi:10.1073/pnas.2004192118; Butterfield et al. 2016, PeerJ, doi:10.7717/peerj.2687; Malik et al. 2018, Nature Communications, doi:10.1038/s41467-018-05980-1)
 
 - [PXD011738](https://www.ebi.ac.uk/pride/archive/projects/PXD011738)
@@ -101,11 +113,15 @@ PRIDE and MassIVE mass spectra of an unlabeled Dutch farm soil, a Swedish palsa,
 - [PXD010526](https://www.ebi.ac.uk/pride/archive/projects/PXD010526)
 - [PXD063748](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD063748)
 
+### Farm soil DNA
+
 Reads and assemblies of the Dutch farm soil (2 runs) and of plant pots filled with it (12), bearing the shown peptides
 
 - [PRJNA488251](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488251)
 - [ERZ23579035](https://www.ebi.ac.uk/ena/browser/view/ERZ23579035)
 - [ERZ23832062](https://www.ebi.ac.uk/ena/browser/view/ERZ23832062)
+
+### Palsa and peat DNA
 
 Metagenome runs of the Swedish palsa and Minnesota peat used as search databases (listed: one palsa assembly, three palsa runs, and two of 29 peat runs)
 
@@ -116,7 +132,11 @@ Metagenome runs of the Swedish palsa and Minnesota peat used as search databases
 - [SRR7028231](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7028231)
 - [SRR5828269](https://www.ncbi.nlm.nih.gov/sra/?term=SRR5828269)
 
+### GTDB release 232
+
 Genomes of *Solirubrobacterales* and *Thermoleophilia* for gene content and codon alignments
+
+### Soil RNA projects
 
 Soil RNA runs (PRJNA284199 unstranded) showing expression and the matured long tRNA(UUC)
 
@@ -125,6 +145,10 @@ Soil RNA runs (PRJNA284199 unstranded) showing expression and the matured long t
 - [PRJNA682830](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA682830)
 - [PRJNA1107220](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1107220)
 
+### Swiss-Prot and Pfam
+
 Annotations of catalytic and metal-binding glutamates (Pfam 39)
+
+### Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

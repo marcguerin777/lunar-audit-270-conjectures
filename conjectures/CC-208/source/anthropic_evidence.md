@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-208)
 
 - Declared status: conjecture
+- Domain: cellular-complexity
+- Campaign: Structural comparison (VIA-align) / Genome gazing
 - Accessions: {
   "gca_gcf": [
     "GCA_963730985.1",

@@ -1,0 +1,9 @@
+{
+  "cc_id": "CC-311",
+  "qc1_data_integrity": "PASS",
+  "qc2_computation_integrity": "PASS",
+  "qc3_scientific_integrity": "PASS",
+  "qc4_editorial_integrity": "PASS",
+  "maturity_level": "E0",
+  "n_atomic_claims": 7
+}

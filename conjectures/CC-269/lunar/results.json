@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-269",
+  "official_id": 269,
+  "trace_id": "LUNAR-25.1-C270-269-700402275353297152",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-269-C1",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-269 (A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymer): 1 PDB (6ALH); 1 UniProt (O31945); 2 RefSeq; 10 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (6ALH); 1 UniProt (O31945); 2 RefSeq; 10 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C2",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes of 241 bacterial species encode a fused homolog of RNA polymerase \u03b2 and \u03b2\u2032, nearly always downstream of a distinct type of ECF sigma gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-269; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C3",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Protein alignments show that the homolog nearly always retains the catalytic aspartates and is conserved above chance at RNA contacts but not at template contacts.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 6ALH (1 local PDBs) verified: n_CA=3166, mean CA-CA=3.794 A, Rg=47.536 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C4",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structural models of the homolog reproduce the arrangement of catalytic aspartates in *E. coli* RNA polymerase but do not confidently predict sigma binding.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 6ALH (1 local PDBs) verified: n_CA=3166, mean CA-CA=3.794 A, Rg=47.536 A, clashes=0. [Key figures in block: TM-score 0.94]",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C5",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Single-contig genomes of 53 species place the homolog gene on the chromosome, with the sigma gene upstream in 51, but leave open whether the pair is mobile.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-269; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C6",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-269: A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=333, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    },
+    {
+      "claim_id": "CC-269-C7",
+      "cc_id": "CC-269",
+      "official_id": 269,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-269: A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-269; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-269-700402275353297152"
+    }
+  ],
+  "pdb_pair": null
+}

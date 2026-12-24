@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-311",
+  "official_id": 311,
+  "trace_id": "LUNAR-25.1-C270-311-515096754675410659",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-311-C1",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-311 (Contractile injection systems of some bacteria may carry an RNA polymerase as cargo): 2 UniProt (H8MIB9, O31945); 10 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 UniProt (H8MIB9, O31945); 10 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C2",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In genomes of *Nostoc* and of *Chloracidobacterium* relatives, injection-system gene clusters encode a predicted RNA polymerase with a cargo-like N terminus.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-311; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C3",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Profile searches show that one *Nostoc* polymerase and homologs from at least two other bacterial phyla contain a domain characteristic of cargo proteins.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-311; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C4",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In AlphaFold models, the core shared by these candidate cargo proteins resembles fungal, plant, and phage RNA polymerases.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-311; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C5",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence alignments show that this core also retains the catalytic residues expected of an active polymerase.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-311; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C6",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-311: Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=452, related_lit, best DOI: 10.3389/fbioe.2026.1940225); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    },
+    {
+      "claim_id": "CC-311-C7",
+      "cc_id": "CC-311",
+      "official_id": 311,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-311: Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-311; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-311-515096754675410659"
+    }
+  ],
+  "pdb_pair": null
+}

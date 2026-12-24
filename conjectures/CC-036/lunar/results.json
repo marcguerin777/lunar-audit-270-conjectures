@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-036",
+  "official_id": 36,
+  "trace_id": "LUNAR-25.1-C270-036-400897624198219897",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-036-C1",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-036 (Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in): 27 NCBI GCA/GCF; 9 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "3 ENA runs (ERR2135445, ERR2135447, ERR2135448) resolve in ENA (valid read_run/read_experiment) with blank scientific_name and return 0 records in NCBI SRA esearch.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C2",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies from three genera of bdelloid rotifers contain genes for all seven steps of the shikimate pathway.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C3",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA sequencing reads link the shikimate pathway genes to flanking rotifer DNA in *Adineta ricciae* and *Macrotrachela quadricornifera*.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C4",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Bulk RNA-seq shows that *Adineta ricciae* weakly transcribes its shikimate gene cluster and splices out the cluster\u2019s three introns.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C5",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein database searches show that the predicted proteins of two rotifers best match shikimate enzymes and retain the enzymes\u2019 most conserved active-site residues.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-036; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C6",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-036: Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    },
+    {
+      "claim_id": "CC-036-C7",
+      "cc_id": "CC-036",
+      "official_id": 36,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-036: Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-036; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-036-400897624198219897"
+    }
+  ],
+  "pdb_pair": null
+}

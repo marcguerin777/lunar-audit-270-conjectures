@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-207",
+  "official_id": 207,
+  "trace_id": "LUNAR-25.1-C270-207-1052673016387935257",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-207-C1",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-207 (An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain): 1 RefSeq; 12 NCBI GCA/GCF; 65 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 RefSeq; 12 NCBI GCA/GCF; 65 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C2",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome assemblies of 11 shark species contain an extra V-D-J locus whose constant gene encodes an immunoglobulin domain on a TCR alpha-like membrane anchor.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-207; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C3",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long DNA reads reveal rare rearrangements of the locus in six of eight shark species, in a pattern that suggests a somatic origin.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-207; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C4",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq shows that at least seven shark species transcribe the rearranged locus and that in-frame junctions are overrepresented in some samples.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-207; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C5",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Single-nucleus RNA-seq of dogfish skin links transcription of the locus to T-cell rather than B-cell markers.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-207; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C6",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-207: An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=8, related_lit, best DOI: 10.1093/molbev/mss128); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    },
+    {
+      "claim_id": "CC-207-C7",
+      "cc_id": "CC-207",
+      "official_id": 207,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-207: An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-207; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-207-1052673016387935257"
+    }
+  ],
+  "pdb_pair": null
+}

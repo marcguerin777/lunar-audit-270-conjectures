@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-118",
+  "official_id": 118,
+  "trace_id": "LUNAR-25.1-C270-118-851523842845381749",
+  "overall_status": "PRIOR_ART_FOUND",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-118-C1",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-118 (Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon): 3 NCBI GCA/GCF; 14 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF; 14 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C2",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence alignments from one virus family show that UAG, usually with one extra nucleotide, interrupts some capsid genes, mainly where relatives conserve alanine, tyrosine, or histidine.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-118; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C3",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw sequencing reads contain the extra nucleotide, yet substitution rates indicate that the interrupted capsid genes remain under purifying selection.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-118; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C4",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Viral contigs with UAG sites usually also encode a UAG-pairing tRNA whose amino acid, where predictable from the acceptor end, generally matches the residue conserved in relatives.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-118; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C5",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Predicted anticodon loops are complementary to most UAG sites in held-out lineages but leave open whether the tRNAs pair with the fourth nucleotide.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-118; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C6",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-118: Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon",
+      "verdict": "PRIOR_ART_FOUND",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Prior description identified before 2026-12-17: patent_disclosure (best DOI: N/A, title: ).",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    },
+    {
+      "claim_id": "CC-118-C7",
+      "cc_id": "CC-118",
+      "official_id": 118,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-118: Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-118; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-118-851523842845381749"
+    }
+  ],
+  "pdb_pair": null
+}

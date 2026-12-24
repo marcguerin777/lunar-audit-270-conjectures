@@ -1,55 +1,85 @@
 {
   "cc_id": "CC-208",
   "official_id": 208,
-  "trace_id": "465462673163393845",
+  "trace_id": "LUNAR-25.1-C270-208-465462673163393845",
+  "overall_status": "PARTIALLY_SUPPORTED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-208-A1",
-      "cc_id": "CC-208",
-      "official_id": 208,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=1, UniProt/RefSeq=1, NCBI_GCA=3, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "465462673163393845"
-    },
-    {
-      "claim_id": "CC-208-B1",
-      "cc_id": "CC-208",
-      "official_id": 208,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "3D PDB: n=1, mean_CA-CA=3.812A (Engh&Huber 1991), Rg=21.42A, clashes=0 | 3D_pair(4HKR:A Gly170-Phe171=3.784A)",
-      "kernel_trace_id": "465462673163393845"
-    },
-    {
-      "claim_id": "CC-208-E1",
-      "cc_id": "CC-208",
-      "official_id": 208,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Related literature returned by Europe PMC (epmc_hits=8, related_lit); requires domain-expert adjudication",
-      "kernel_trace_id": "465462673163393845"
-    },
     {
       "claim_id": "CC-208-C1",
       "cc_id": "CC-208",
       "official_id": 208,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-208 (Some bacteria may encode distant homologs of Orai, the calcium channel that activates T ce): 1 PDB (4HKR); 1 RefSeq; 3 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (4HKR); 1 RefSeq; 3 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C2",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence profile comparisons identify Orai and a family of bacterial membrane proteins as each other\u2019s best match among Pfam families.",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "465462673163393845"
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-208; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C3",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Metagenome sequences reveal a second, rarer clade of bacterial proteins that matches both the candidate family and Orai.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-208; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C4",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Residue covariation extends the comparison to structure, predicting contacts in the candidate family that partly fit those of fly Orai.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4HKR verified in LUNAR bare-metal: Gly170-Phe171 CA-CA = 3.784 A, mean CA-CA = 3.812 A, Rg = 21.418 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C5",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Predicted structures, however, add no independent evidence of homology, and charge distribution suggests that most family members are inverted in the membrane relative to Orai.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4HKR verified in LUNAR bare-metal: Gly170-Phe171 CA-CA = 3.784 A, mean CA-CA = 3.812 A, Rg = 21.418 A, 0 steric clashes (<2.0 A). [Key figures in block: TM-score., pLDDT 85]",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C6",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-208: Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=8, related_lit, best DOI: 10.1159/000363506); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
+    },
+    {
+      "claim_id": "CC-208-C7",
+      "cc_id": "CC-208",
+      "official_id": 208,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-208: Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-208; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-208-465462673163393845"
     }
   ],
   "pdb_pair": {

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-304",
+  "official_id": 304,
+  "trace_id": "LUNAR-25.1-C270-304-202723138907488108",
+  "overall_status": "DATA_ERROR",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-304-C1",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-304 (RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies): 98 NCBI GCA/GCF; 3 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Cited NCBI assembly GCF_964237555.1 is SUPPRESSED in NCBI Assembly (removed during standard annotation processing).",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C2",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "In the human reference genome, some retrocopies carry excess A-to-G changes where the parent mRNA folds into an Alu hairpin.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_964237555.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C3",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "In the rhesus macaque genome, one hairpin sequence shows an A-to-G excess when copied through RNA but not when duplicated as DNA.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_964237555.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C4",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Across 96 mammalian genome assemblies, dense A-to-G clusters are likewise far more common in hairpins copied through RNA than in those duplicated as DNA.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_964237555.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C5",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Animal genome assemblies show that long runs of A-to-G changes are nearly absent from the young repeats of species without a functional ADAR.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_964237555.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C6",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-304: RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=14, related_lit, best DOI: 10.3390/cells9112362); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    },
+    {
+      "claim_id": "CC-304-C7",
+      "cc_id": "CC-304",
+      "official_id": 304,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-304: RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-304; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-304-202723138907488108"
+    }
+  ],
+  "pdb_pair": null
+}

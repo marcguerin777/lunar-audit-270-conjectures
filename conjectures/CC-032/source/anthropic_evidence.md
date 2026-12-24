@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-032)
 
 - Declared status: finding
+- Domain: cellular-complexity
+- Campaign: Structural comparison (VIA-align) / Genome gazing
 - Accessions: {
   "gca_gcf": [],
   "sra": [],

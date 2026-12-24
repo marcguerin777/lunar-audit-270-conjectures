@@ -1,10 +1,6 @@
 cc_id,official_id,category,detail
-CC-005,5,DATA_ERROR,"3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)"
-CC-082,82,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-137,137,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-152,152,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-233,233,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-242,242,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-264,264,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-301,301,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
-CC-313,313,INSUFFICIENT_EVIDENCE,0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet
+CC-005,5,UNRESOLVED_SRA,"3 cited SRA runs (SRR28741882, SRR28759904, SRR28760032) return 0 records in both ENA Portal API and NCBI SRA esearch (verified 2026-12-24)."
+CC-280,280,HIGH_CONTAMINATION_MIMAG,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_027925445.1 (11.71%), GCF_036621415.1 (12.39%), GCF_947241125.1 (10.55%)."
+CC-295,295,HIGH_CONTAMINATION_MIMAG,"Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_001953175.1 (22.71%), GCF_014672715.2 (22.37%)."
+CC-304,304,SUPPRESSED_ASSEMBLY,Cited NCBI assembly GCF_964237555.1 is SUPPRESSED in NCBI Assembly (removed during standard annotation processing).
+CC-310,310,LOW_COMPLETENESS_MIMAG,"Cited NCBI assembly GCF_002381345.1 has CheckM completeness 25.3% (< 50% MIMAG medium-quality threshold, Bowers et al. 2017)."

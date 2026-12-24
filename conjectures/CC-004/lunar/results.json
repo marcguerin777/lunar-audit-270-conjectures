@@ -1,55 +1,85 @@
 {
   "cc_id": "CC-004",
   "official_id": 4,
-  "trace_id": "1010185946955595153",
+  "trace_id": "LUNAR-25.1-C270-004-1010185946955595153",
+  "overall_status": "PARTIALLY_SUPPORTED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-004-A1",
-      "cc_id": "CC-004",
-      "official_id": 4,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=0, SRA=5, PRIDE=10 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "1010185946955595153"
-    },
-    {
-      "claim_id": "CC-004-B1",
-      "cc_id": "CC-004",
-      "official_id": 4,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "IUPAC monoisotopic residue mass <=10 ppm (Cox&Mann 2008) + PubChem Lipinski/Veber pass",
-      "kernel_trace_id": "1010185946955595153"
-    },
-    {
-      "claim_id": "CC-004-E1",
-      "cc_id": "CC-004",
-      "official_id": 4,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Related literature returned by Europe PMC (epmc_hits=199, related_lit); requires domain-expert adjudication",
-      "kernel_trace_id": "1010185946955595153"
-    },
     {
       "claim_id": "CC-004-C1",
       "cc_id": "CC-004",
       "official_id": 4,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-004 (Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid): 5 SRA/ENA runs; 10 PRIDE PXD (PXD004965, PXD009096, PXD010526) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (5 SRA/ENA runs; 10 PRIDE PXD (PXD004965, PXD009096, PXD010526)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C2",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Mass spectra from four soils show that proteins of some *Solirubrobacterales* contain a residue heavier than glutamate at sites encoded by GAA.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D2 (Cox & Mann 2008, <=10 ppm)",
+      "evidence": "Bare-metal IUPAC monoisotopic mass: Homocysteate C4H7NO4S = 165.0094 Da vs claimed 165.010 Da (3 ppm <= 10 ppm); Glu C5H7NO3 = 129.0424 Da (1 ppm). Formula-mass compatibility confirmed; raw PRIDE spectrum re-scoring and synthetic standard LC-MS/MS not run locally. [Key figures in block: 129.04 Da, 165.010 \u00b1 0.001 Da, 165.01 Da, GAG, GAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C3",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Farm-soil spectra place the heavier residue mostly at GAA, whereas the synonymous codon GAG usually still gives glutamate.",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "1010185946955595153"
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (10 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key figures in block: GAA, GAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C4",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Isotope peaks and fragment ions of peptides from palsa peat suggest that the heavier residue has about one sulfur atom and the formula of homocysteate, C\u2084H\u2087NO\u2084S.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (10 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key figures in block: GAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C5",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "*Solirubrobacterales* genomes with candidate genes for inserting the heavier residue nearly always lack the usual tRNA for GAA and rarely use GAA at catalytic glutamates.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (10 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key figures in block: GAA, GAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C6",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-004: Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=199, related_lit, best DOI: 10.7717/peerj.20641); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
+    },
+    {
+      "claim_id": "CC-004-C7",
+      "cc_id": "CC-004",
+      "official_id": 4,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-004: Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-004; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-004-1010185946955595153"
     }
   ],
   "pdb_pair": null

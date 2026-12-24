@@ -1,0 +1,71 @@
+# Anthropic Declared Evidence (CC-080)
+
+- Declared status: conjecture
+- Domain: genome-rearrangement
+- Campaign: Genome gazing
+- Accessions: {
+  "gca_gcf": [
+    "GCA_018977245",
+    "GCA_062039094.1",
+    "GCA_964197795.3",
+    "GCA_964197885.3",
+    "GCA_965212235",
+    "GCF_015708825",
+    "GCF_964198595",
+    "GCF_965212315.1"
+  ],
+  "sra": [
+    "ERR13342812",
+    "ERR13342829",
+    "ERR13342839",
+    "ERR13343096"
+  ],
+  "bioproject": [
+    "PRJDB18801",
+    "PRJDB2502",
+    "PRJEB48230",
+    "PRJEB68291",
+    "PRJEB77117",
+    "PRJEB77190",
+    "PRJEB77191",
+    "PRJNA1008522",
+    "PRJNA1024071",
+    "PRJNA1025373",
+    "PRJNA1032121",
+    "PRJNA1058534",
+    "PRJNA1194219",
+    "PRJNA1459322",
+    "PRJNA1506098",
+    "PRJNA243927",
+    "PRJNA357048",
+    "PRJNA377918",
+    "PRJNA382290",
+    "PRJNA385973",
+    "PRJNA420358",
+    "PRJNA472778",
+    "PRJNA50489",
+    "PRJNA512907",
+    "PRJNA553689",
+    "PRJNA558325",
+    "PRJNA561093",
+    "PRJNA561123",
+    "PRJNA565360",
+    "PRJNA574829",
+    "PRJNA667554",
+    "PRJNA668041",
+    "PRJNA691994",
+    "PRJNA693019",
+    "PRJNA749754",
+    "PRJNA779416",
+    "PRJNA783432",
+    "PRJNA794988",
+    "PRJNA902967",
+    "PRJNA910194",
+    "PRJNA953978"
+  ],
+  "refseq": [],
+  "pdb": [],
+  "pxd": [],
+  "uniprot": []
+}
+- DOIs (16): 10.1016/0092-8674, 10.1016/j.celrep.2023.112933, 10.1038/nature12467, 10.1038/ni1419, 10.1038/s41467-024-51763-2, 10.1038/s41467-025-61187-1, 10.1038/s41467-026-78825-x, 10.1038/s41588-017-0036-1, 10.1073/pnas.1720871115, 10.1126/science.1067308, 10.1126/science.1088069, 10.2174/138920212799860670, 10.3389/fimmu.2018.01059, 10.3390/genes2010048, 10.4049/jimmunol.174.5.2885, 10.4049/jimmunol.1900597

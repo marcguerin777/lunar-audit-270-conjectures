@@ -1,0 +1,97 @@
+{
+  "cc_id": "CC-037",
+  "official_id": 37,
+  "trace_id": "LUNAR-25.1-C270-037-685972382254647720",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-037-C1",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-037 (*Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA gene): 12 NCBI GCA/GCF; 10 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (12 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C2",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long reads and genome assemblies show that, across insect species, different types of TALE-like gene accompany C-to-T changes at different rRNA gene sites.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-037; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C3",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Population resequencing shows, however, that the association between TALE-like genes and C-to-T changes is weak or absent within five moth and butterfly species.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-037; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C4",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Haplotype comparisons, mostly in moths and butterflies, reveal excess heritable C/T variation elsewhere in the genome, at sequences that resemble two of the rRNA gene sites.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-037; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C5",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "A genome assembly and raw reads from one grasshopper group show a second kind of rRNA gene change: insertions beside the predicted targets of two putative TALE-like nucleases.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-037; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: 53/390 reads]",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C6",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome data from a Hawaiian spider extend the pattern beyond insects and *Wolbachia*: inherited C-to-T alleles are enriched beside sites resembling the predicted binding motif of a *Cardinium* TALE-like protein.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-037; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C7",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-037: *Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    },
+    {
+      "claim_id": "CC-037-C8",
+      "cc_id": "CC-037",
+      "official_id": 37,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-037: *Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-037; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-037-685972382254647720"
+    }
+  ],
+  "pdb_pair": null
+}

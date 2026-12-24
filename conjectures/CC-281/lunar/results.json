@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-281",
+  "official_id": 281,
+  "trace_id": "LUNAR-25.1-C270-281-992488601339669125",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-281-C1",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-281 (A common human frameshift may reduce and shorten the long form of the muscle protein sarca): 4 UniProt (I3L4D6, P13666, Q7TQ48); 2 RefSeq resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (4 UniProt (I3L4D6, P13666, Q7TQ48); 2 RefSeq) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C2",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome sequences show that the human reference allele of *SRL* is frameshifted in the long-form exon, and that a natural one-base deletion restores the reading frame.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-281; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C3",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Population genotypes show that the frameshifted reference allele is common, with 22.8% of gnomAD genomes carrying two copies.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-281; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C4",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq of heart and skeletal muscle shows that the reference allele yields less long-form mRNA, even though splicing can bypass its frameshift.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-281; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C5",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genetic association data link the reference allele to lower plasma levels of a long-form peptide and to a slightly shorter QRS duration on the electrocardiogram.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-281; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C6",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-281: A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=89, related_lit, best DOI: 10.1002/mgg3.70325); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    },
+    {
+      "claim_id": "CC-281-C7",
+      "cc_id": "CC-281",
+      "official_id": 281,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-281: A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-281; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-281-992488601339669125"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-152",
+  "official_id": 152,
+  "trace_id": "LUNAR-25.1-C270-152-368506024794448801",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-152-C1",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-152 (De novo 3\u20134-bp duplications in human genomic hotspots may be predominantly maternal, unlik): 1 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C2",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Population genomes in gnomAD show that rare 3\u20134-bp duplications cluster in small hotspots, some of which lie where oocyte-expressed genes converge.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-152; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C3",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Icelandic family data show that de novo 3\u20134-bp duplications absent from gnomAD are about 17-fold enriched in the same hotspots.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-152; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C4",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Parent-of-origin calls from these Icelandic families show that traced 3\u20134-bp duplications, including those listed in gnomAD, are mostly maternal inside the hotspots but mostly paternal elsewhere.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-152; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C5",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Korean family data lack high-confidence indel calls, so the clustering of a few medium-confidence de novo duplications in the hotspots falls short of a replication.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-152; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C6",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-152: De novo 3\u20134-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=132, related_lit, best DOI: 10.1093/nargab/lqaf153); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    },
+    {
+      "claim_id": "CC-152-C7",
+      "cc_id": "CC-152",
+      "official_id": 152,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-152: De novo 3\u20134-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-152; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-152-368506024794448801"
+    }
+  ],
+  "pdb_pair": null
+}

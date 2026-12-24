@@ -14,6 +14,8 @@ In flies, readthrough of a single stop can be tissue-specific [1] and can insert
 
 Testis ribosomes of the amphipod *Gammarus fossarum* may insert glutamine at several stop codons along one mRNA. (a) Translation of an ordinary testis mRNA ends at TAA or TAG (octagons), whereas stop-rich testis mRNAs contain several such codons in frame (positions are illustrative). Separate detected peptides (solid) cross these stops with a residue of glutamine’s mass (Gln), suggesting that a ribosome reads through them to make one protein (dashed). (b) Testis mass spectra from 20 males revealed stop-crossing peptides for 18 of 119 stop-rich genes (15.1%) and 0 of 1,390 ordinary genes, which are controls from the same samples and have a well-defined terminal TAA or TAG. (c) In the 11 of 39 candidate spectra from three males that passed the strictest fragment-ion annotation, the residue at the stop measured 128.055–128.062 Da. This range matches glutamine (128.059 Da) rather than lysine (128.095 Da), a possible mimic of similar mass.
 
+### Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of glutamine’s mass replaces TAA or TAG.
+
 A search of public spectra from the whole testes of 20 males identified 47 peptides that cross an in-frame stop. These peptides covered 41 stops in 18 of the 119 stop-rich genes examined (Fig. 2a). By contrast, the search did not detect readthrough in 1,390 ordinary proteins from the same samples. Accepted peptides had to outscore every reversed decoy, as 89 candidates did. Stop-crossing peptides were found in all but two of the males, and those at 21 stops recurred among males of one genetic lineage. These 21 stops lay in nine genes, five of which had recurring peptides at two or more stops. Four stop-crossing peptides also reappeared in a second testis study from the same laboratory. Because lysine or a glycine–alanine pair can mimic glutamine, the residue at the stop was examined more closely. In the 11 spectra (of 39 candidates) that passed the strictest annotation, this residue measured 128.055–128.062 Da (Figs. 1c, 2b). That range matches glutamine (128.059 Da) rather than lysine (128.095 Da). Glycine–alanine has the same mass as glutamine but usually yields an extra fragment ion, which appeared in only 7 of 297 spectra. Together, these results suggest that testis ribosomes can insert glutamine at several stops along one mRNA.
 
 ![Bars show 47 stop-crossing peptides from stop-rich genes in amphipod testes against none from ordinary proteins, and an arrow leads from the residue at the stop to its measured mass range, which contains glutamine and lies far from lysine.](figures/ev-spectra-chart.svg)
@@ -27,6 +29,8 @@ In *Gammarus fossarum* testis peptides, a residue of glutamine’s mass replaces
 - **Method** A custom program matched the spectra to sequences in which each stop was replaced first by glutamine and then by any residue. Reversed sequences and TGA-crossing candidates from other reading frames served as decoys, and sensitivity was measured by the recovery of control peptides placed in 400 genes. Assignments were checked by blinded annotation of fragment ions and by a wider, open-modification search. Males were assigned to lineages from their variant peptides. Recurrence was counted at stops also examined in pooled RNA, omitting three males of unclear lineage and the five stops at which some alleles encode glutamine. The acceptance criteria, expected sensitivity and expected gene counts were specified in advance.
 - **Outputs** For each gene and male, peptides and spectra were counted upstream of, across, and downstream of stops. For each crossed stop, the assigned residue, its mass, and its recurrence among males were recorded.
 
+### Bulk RNA-seq reads from other *G. fossarum* individuals show that most of the crossed positions examined are stop codons rather than glutamine codons.
+
 Stop-crossing peptides could arise without readthrough if allelic variation or U-to-C editing replaced the stop in the mRNA with a glutamine codon (CAA or CAG). To test this possibility, the codons at the crossed positions were counted in pooled RNA of animals from the same river as the 20 males that gave the testis spectra. In this pool, glutamine codons were rare at each of the 21 stops whose peptides recurred among males of one lineage, exceeding 0.2% of reads at only two (0.5% and 1.9%). Alleles are therefore an unlikely source of the peptides at these 21 stops. In a wider set of 91 RNA-seq runs, TAA or TAG appeared in at least 20 runs at 36 of the 41 crossed stops, although this search of assembled contigs missed two glutamine alleles seen in the pool. Editing was tested in RNA from one other male, at the in-frame stops of a separate set of 13 genes. After two outlying stops were excluded, the C that editing would produce appeared in only 1 of 2,439 reads, compared with 1 of 786 reads at control sites. For most of the stops examined, the counts thus argue against both alleles and editing in the sampled animals.
 
 **Limitations.** RNA from other animals may miss glutamine alleles in the males that gave the peptides. The presumed stop with the best-scoring peptide match is a glutamine codon in DNA from 10 of 11 animals.
@@ -35,6 +39,8 @@ Stop-crossing peptides could arise without readthrough if allelic variation or U
 - **Inputs** The RNA pool was one library (ENA PRJEB5098, run ERR386132 [7]) that combined four tissues, including the testes of 173 males, from animals of several lineages of the *G. pulex*–*G. fossarum* species complex, *G. pulex* among them [7]. The wider set of 91 *G. fossarum* RNA-seq runs (PRJEB56296, PRJNA497972, PRJNA556212, and PRJEB5098) included this pool. The editing test used one stranded library (SRR8089722) from the male that gave the reference transcriptome.
 - **Method** Custom programs located each stop by its flanking sequences and counted the codons at that position. The pool and the stranded library were searched as raw reads, whereas the 91 runs were searched as assembled contigs, by exact matching. Editing was measured in 13 male-specific genes as the fraction of sense reads with C at the first position of a stop. The editing thresholds and the tests of whether the 20 males share the pool’s alleles were specified in advance. The exclusion of two outlying stops from the editing test was exploratory.
 - **Outputs** Codon frequencies at each crossed stop were recorded for the pool and for each run.
+
+### DNA sequences from wild *G. fossarum* and its relatives suggest that the stop-rich genes belong to the amphipod rather than to a symbiont.
 
 DNA reads from 227 animals covered 948 stop positions in the stop-rich genes. As in the RNA, most of these positions (92.8%) were TAA or TAG, and only 1.9% were glutamine codons. These genes could nonetheless belong to a resident protist, as did stop-rich transcripts sequenced from an insect [8]. Ciliates are candidates, because some read TAA and TAG as glutamine, and a ciliate is known from the hemolymph around the *G. fossarum* testis [9]. The amphipod’s transcriptome does include ciliate sequences, but these differed from the stop-rich genes in two ways. First, the ciliate sequences had TAA and TAG mainly where homologous proteins have glutamic acid, not glutamine, as in ciliates that read both codons as glutamic acid [10]. Second, the ciliate sequences’ few DNA reads were spread unevenly among animals, as expected for a symbiont, whereas the stop-rich genes were spread evenly, at 0.65–0.9 times the dosage of ordinary amphipod genes. Related amphipods also have stop-rich genes: all nine genes with recurring stop-crossing peptides have stop-containing homologs in *G. oceanicus* and *Niphargus gammariformis*, although most crossed stops are not shared. Moreover, six of the nine genes occupy conserved locations, beside ordinary spliced genes, in *N. gammariformis* and a third relative, *G. nekkensis*. Together, these comparisons argue against a resident ciliate as the source of the genes.
 
@@ -45,6 +51,8 @@ DNA reads from 227 animals covered 948 stop positions in the stop-rich genes. As
 - **Method** Custom programs matched the sequences flanking each stop to ddRAD reads (at least 94% identity) and counted codons without using base qualities. Dosage was estimated in each animal from DNA fragment counts relative to ordinary amphipod genes. To identify spliced genes, transcripts were aligned to single *G. nekkensis* long reads, and gaps bounded by GT and AG were counted as introns. The search for neighboring genes was partly exploratory.
 - **Outputs** The searches gave each animal’s codons at the stop positions and each gene’s DNA fragment count, location, and neighbors.
 
+### Whole-body mass spectra of a second crustacean, the woodlouse *Porcellio laevis*, also contain recurring peptides with glutamine’s mass in place of TAA or TAG.
+
 Stop-rich genes also occur in woodlice, members of another crustacean order (the isopods). To test whether their stops are crossed as in the amphipod, three *P. laevis* mass spectrometry runs from a different laboratory were searched against 242 such genes. The first run yielded a set of candidate stop-crossing peptides, of which four (from three genes) were accepted, including one that crossed two consecutive stops. Of all the candidates from this run, accepted or not, five recurred in the second run and six in the third. By contrast, readthrough was not detected in the 690–879 ordinary proteins examined per run. The stop-crossing peptides had the masses expected for glutamine (or a glycine–alanine pair) at the stop, to within 2.6 parts per million (ppm), whereas lysine would give errors of 22–83 ppm. Alleles encoding glutamine could give the same masses without readthrough. However, across 53 RNA-seq runs of the woodlouse, glutamine codons did not exceed 1.3% of reads at any crossed stop (apart from one duplicated sequence fragment). The stops therefore appear to be fixed in the sequenced animals.
 
 **Limitations.** The peptides come from ungenotyped animals, so glutamine-encoding alleles are not excluded. The first run’s result was marginal: one peptide barely passed a threshold set by a flawed control, and the later runs added little independent support.
@@ -53,6 +61,8 @@ Stop-rich genes also occur in woodlice, members of another crustacean order (the
 - **Inputs** Three whole-body runs with ion-trap fragment spectra (PRIDE PXD064337), deposited as *P. scaber* but matching *P. laevis* in sequence, were searched against 242 stop-rich genes. Further spectra came from the sea slater (*Ligia oceanica*; three runs in the same project) and from whole *G. fossarum* and *G. pulex* (PXD017017, PXD013656, PXD013712). Codons were counted in raw reads from 53 RNA-seq runs of *P. laevis*.
 - **Method** A custom program matched the spectra to sequences in which each stop was replaced first by glutamine and then by any residue. Matches were filtered to a 1% false discovery rate among ordinary proteins, whose terminal stops served as negative controls. Sensitivity was measured by the recovery of control peptides. Because fragment ions were measured at low resolution, glutamine was distinguished from lysine by the masses of whole peptides. The gene list, the expected sensitivity and the acceptance and recurrence criteria were specified in advance, but the score threshold was not.
 - **Outputs** Stop-crossing peptides were recorded for each gene and run, and codon frequencies were recorded for each crossed stop.
+
+### Potential follow-ups
 
 *If testis ribosomes of an amphipod insert glutamine at several stop codons along one mRNA…*
 
@@ -74,9 +84,13 @@ Stop-rich genes also occur in woodlice, members of another crustacean order (the
 13. Li et al. 2022, Nature. “A male germ-cell-specific ribosome controls male fertility.” Mouse male germ cells assembled a specialized ribosome containing RPL39L, which regulated the folding of a subset of proteins essential for sperm formation. [Link](https://doi.org/10.1038/s41586-022-05508-0)
 14. Heaphy et al. 2016, Molecular Biology and Evolution. “Novel Ciliate Genetic Code Variants Including the Reassignment of All Three Stop Codons to Sense Codons in Condylostoma magnum.” Transcriptome analysis suggested that all three stop codons of the ciliate *Condylostoma magnum* specified amino acids at internal positions but terminated translation near mRNA 3′ ends. [Link](https://doi.org/10.1093/molbev/msw166)
 
+### Testis proteomes
+
 Testis mass spectra of 20 single *Gammarus fossarum* males from one study
 
 - [PXD008622](https://www.ebi.ac.uk/pride/archive/projects/PXD008622)
+
+### Other *G. fossarum* proteomes
 
 Older testis and ovary runs, gut cecum and gill runs of *G. fossarum*, and whole *G. fossarum* and *G. pulex*
 
@@ -87,9 +101,13 @@ Older testis and ovary runs, gut cecum and gill runs of *G. fossarum*, and whole
 - [PXD013656](https://www.ebi.ac.uk/pride/archive/projects/PXD013656)
 - [PXD013712](https://www.ebi.ac.uk/pride/archive/projects/PXD013712)
 
+### Transcriptome assembly
+
 De novo transcriptome of *G. fossarum* used as search database
 
 - [GHDA01](https://www.ncbi.nlm.nih.gov/Traces/wgs/GHDA01)
+
+### Population RNA
 
 Pooled tissue RNA of the *G. fossarum* population of the testis study’s river, which included *G. pulex* lineages, and RNA of other animals, single or pooled
 
@@ -98,6 +116,8 @@ Pooled tissue RNA of the *G. fossarum* population of the testis study’s river,
 - [PRJNA497972](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA497972)
 - [PRJEB56296](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB56296)
 - [PRJNA556212](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA556212)
+
+### DNA reads
 
 ddRAD reads of 227 wild *G. fossarum*, and reads or assemblies of four other amphipods and one ciliate (ERR17889310 is a genome library deposited as the isopod *Proasellus anophtalmus*)
 
@@ -108,6 +128,8 @@ ddRAD reads of 227 wild *G. fossarum*, and reads or assemblies of four other amp
 - [ERR15133388](https://www.ebi.ac.uk/ena/browser/view/ERR15133388)
 - [SDVV01](https://www.ncbi.nlm.nih.gov/Traces/wgs/SDVV01)
 - [ERR17889310](https://www.ebi.ac.uk/ena/browser/view/ERR17889310)
+
+### Woodlouse proteomes
 
 Whole-body mass spectra of the woodlouse *Porcellio laevis* and the sea slater *Ligia oceanica*, with RNA reads of both species and DNA reads of the woodlouse
 

@@ -1,55 +1,85 @@
 {
   "cc_id": "CC-020",
   "official_id": 20,
-  "trace_id": "349600047250068078",
+  "trace_id": "LUNAR-25.1-C270-020-349600047250068078",
+  "overall_status": "PARTIALLY_SUPPORTED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-020-A1",
-      "cc_id": "CC-020",
-      "official_id": 20,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=1, SRA=6, PRIDE=8 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "349600047250068078"
-    },
-    {
-      "claim_id": "CC-020-B1",
-      "cc_id": "CC-020",
-      "official_id": 20,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "IUPAC monoisotopic residue mass <=10 ppm (Cox&Mann 2008) + PubChem Lipinski/Veber pass",
-      "kernel_trace_id": "349600047250068078"
-    },
-    {
-      "claim_id": "CC-020-E1",
-      "cc_id": "CC-020",
-      "official_id": 20,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Related literature returned by Europe PMC (epmc_hits=2, related_lit); requires domain-expert adjudication",
-      "kernel_trace_id": "349600047250068078"
-    },
     {
       "claim_id": "CC-020-C1",
       "cc_id": "CC-020",
       "official_id": 20,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-020 (Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRN): 1 NCBI GCA/GCF; 6 SRA/ENA runs; 8 PRIDE PXD (PXD000576, PXD001002, PXD008622) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF; 6 SRA/ENA runs; 8 PRIDE PXD (PXD000576, PXD001002, PXD008622)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C2",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Mass spectra of *Gammarus fossarum* testes reveal stop-crossing peptides in which a residue of glutamine\u2019s mass replaces TAA or TAG.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D2 (Cox & Mann 2008, <=10 ppm)",
+      "evidence": "Bare-metal IUPAC monoisotopic mass: Gln C5H8N2O2 = 128.0584 Da (4 ppm) vs Lys C6H12N2O = 128.0947 Da (2 ppm); delta = 0.0363 Da (284 ppm), resolvable by Orbitrap MS. Raw spectrum re-analysis not executed locally. [Key figures in block: 128.062 Da, 128.059 Da, 128.095 Da, TAA, TAG, TGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C3",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Bulk RNA-seq reads from other *G. fossarum* individuals show that most of the crossed positions examined are stop codons rather than glutamine codons.",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "349600047250068078"
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-020; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: TAA, TAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C4",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "DNA sequences from wild *G. fossarum* and its relatives suggest that the stop-rich genes belong to the amphipod rather than to a symbiont.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-020; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: TAA, TAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C5",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Whole-body mass spectra of a second crustacean, the woodlouse *Porcellio laevis*, also contain recurring peptides with glutamine\u2019s mass in place of TAA or TAG.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (8 PXD, 1 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C6",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-020: Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=2, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
+    },
+    {
+      "claim_id": "CC-020-C7",
+      "cc_id": "CC-020",
+      "official_id": 20,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-020: Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-020; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-020-349600047250068078"
     }
   ],
   "pdb_pair": null

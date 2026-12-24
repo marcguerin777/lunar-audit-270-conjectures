@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-105",
+  "official_id": 105,
+  "trace_id": "LUNAR-25.1-C270-105-198909600447976564",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-105-C1",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-105 (A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translatin): 1 PDB (2A6R); 12 NCBI GCA/GCF; 5 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (2A6R); 12 NCBI GCA/GCF; 5 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C2",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence matches to foreign genes show that spacers of one *Microcystis* RT-Cas1 array preferentially start five nucleotides after an in-frame codon ending in adenine.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-105; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C3",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Reanalyzed laboratory data show that two other RT-Cas1 enzymes, one in *Marinomonas* and one expressed in *Escherichia coli*, acquire spacers without this codon signature.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-105; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C4",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Stop codon counts in the spacers themselves reveal a preferred reading frame in the *Microcystis* array and in some of its cyanobacterial relatives.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-105; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C5",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structure models and gene neighborhoods show that many loci of this RT-Cas1 lineage encode a protein predicted to fold like RelE toxins, which cleave mRNA on ribosomes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 2A6R (1 local PDBs) verified: n_CA=503, mean CA-CA=3.805 A, Rg=31.802 A, clashes=0. [Key figures in block: pLDDT 75, pLDDT 81]",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C6",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-105: A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=14, related_lit, best DOI: 10.3389/fmicb.2016.02077); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    },
+    {
+      "claim_id": "CC-105-C7",
+      "cc_id": "CC-105",
+      "official_id": 105,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-105: A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-105; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-105-198909600447976564"
+    }
+  ],
+  "pdb_pair": null
+}

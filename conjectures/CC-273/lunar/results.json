@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-273",
+  "official_id": 273,
+  "trace_id": "LUNAR-25.1-C270-273-529148552973286744",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-273-C1",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-273 (Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in ): 1 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C2",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Aligned genomes of 447 placental mammals show that the five hair-cell genes and *TMEM274* are lost together more often than genes in random sets.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C3",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw sequencing reads support most of the inactivating mutations, and mammalian genomes outside the alignment partly reproduce the co-loss.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C4",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Mouse inner-ear RNA-seq shows that the same five genes are strongly enriched in vestibular hair cells.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C5",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Mouse knockout data for two of the five genes do not reveal a function in hair cells.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-273; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C6",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-273: Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=160, related_lit, best DOI: 10.3389/fncel.2026.1888383); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    },
+    {
+      "claim_id": "CC-273-C7",
+      "cc_id": "CC-273",
+      "official_id": 273,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-273: Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-273; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-273-529148552973286744"
+    }
+  ],
+  "pdb_pair": null
+}

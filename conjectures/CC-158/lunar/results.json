@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-158",
+  "official_id": 158,
+  "trace_id": "LUNAR-25.1-C270-158-278142454940986721",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-158-C1",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-158 (The mitochondria of some truffles and morels may have acquired capsid genes from tailed ba): 3 PDB (1FOU, 6QYD, 7JQ6); 4 NCBI GCA/GCF; 18 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 PDB (1FOU, 6QYD, 7JQ6); 4 NCBI GCA/GCF; 18 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C2",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Sequence profiles and predicted structures identify the head genes of a tailed phage (capsid, portal, and packaging ATPase) in truffles and their relatives.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1FOU (2 local PDBs) verified: n_CA=3084, mean CA-CA=3.8 A, Rg=50.549 A, clashes=0. [Key figures in block: TM-score 0.80]",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C3",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long DNA reads show that capsid and portal genes lie within the mitochondrial genomes of one morel and one truffle.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-158; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C4",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Sequencing reads from one sample of the truffle *Tuber shii* reveal head genes on a free DNA circle, which may also lie in mitochondria.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-158; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C5",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome comparisons suggest that fungal mitochondria acquired the head genes more than once, possibly from a phage of the endobacterium *Moeniiplasma*.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-158; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: TGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C6",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-158: The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    },
+    {
+      "claim_id": "CC-158-C7",
+      "cc_id": "CC-158",
+      "official_id": 158,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-158: The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-158; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-158-278142454940986721"
+    }
+  ],
+  "pdb_pair": null
+}

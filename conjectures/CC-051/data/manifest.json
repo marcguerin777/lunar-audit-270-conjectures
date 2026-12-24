@@ -1,0 +1,27 @@
+{
+  "cc_id": "CC-051",
+  "official_id": 51,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/51",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_943369355.1"
+    ],
+    "sra": [
+      "SRR30309635",
+      "SRR36166229",
+      "SRR37972341",
+      "SRR37972368",
+      "SRR41205495"
+    ],
+    "bioproject": [],
+    "refseq": [
+      "YP_009843906.1",
+      "YP_009843924.1"
+    ],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

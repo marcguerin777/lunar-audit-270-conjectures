@@ -1,6 +1,6 @@
 # Independent Verification (CC-208)
 
 - QC-1..QC-4: PASS
-- Experimental readiness: E1
-- Protocol: Express recombinant protein & perform structural/functional assay targeting Gly170-Phe171 region (4HKR.pdb experimental X-ray structure verified, CA-CA 3.784 A).
-- Criteria: Pass: site-directed mutagenesis alters measured activity vs WT positive control; Fail: no functional effect.
+- Experimental Readiness: E1
+- Proposed Protocol: Express recombinant protein corresponding to CC-208 (4HKR structural reference) and run biochemical functional assay with active-site point mutant negative control.
+- Pass/Fail Criteria: Pass: statistically significant activity vs mutant negative control across >=3 replicates; Fail: no specific activity.

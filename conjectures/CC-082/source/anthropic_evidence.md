@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-082)
 
 - Declared status: conjecture
+- Domain: gene-editors
+- Campaign: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - Accessions: {
   "gca_gcf": [],
   "sra": [],

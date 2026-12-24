@@ -1,55 +1,85 @@
 {
   "cc_id": "CC-005",
   "official_id": 5,
-  "trace_id": "967454907576513104",
+  "trace_id": "LUNAR-25.1-C270-005-967454907576513104",
+  "overall_status": "DATA_ERROR",
   "atomic_claims": [
-    {
-      "claim_id": "CC-005-A1",
-      "cc_id": "CC-005",
-      "official_id": 5,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "DATA_ERROR",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "3 cited SRA runs absent from both NCBI SRA and ENA: SRR28741882, SRR28759904, SRR28760032 (33 other SRA runs resolve)",
-      "kernel_trace_id": "967454907576513104"
-    },
-    {
-      "claim_id": "CC-005-B1",
-      "cc_id": "CC-005",
-      "official_id": 5,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation",
-      "kernel_trace_id": "967454907576513104"
-    },
-    {
-      "claim_id": "CC-005-E1",
-      "cc_id": "CC-005",
-      "official_id": 5,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Related literature returned by Europe PMC (epmc_hits=18, related_lit); requires domain-expert adjudication",
-      "kernel_trace_id": "967454907576513104"
-    },
     {
       "claim_id": "CC-005-C1",
       "cc_id": "CC-005",
       "official_id": 5,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-005 (Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense stra): 36 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "3 cited SRA runs (SRR28741882, SRR28759904, SRR28760032) return 0 records in both ENA Portal API and NCBI SRA esearch (verified 2026-12-24).",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C2",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "PacBio reads of native *Emiliania* DNA show excess A-rich insertions at sense-strand C-T sites in genes, and this excess nearly vanishes in cDNA copies.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1 (INSDC SRA)",
+      "evidence": "Assertion relies on sequencing reads whose cited SRA accessions (SRR28741882, SRR28759904, SRR28760032) do not exist in ENA or NCBI SRA.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C3",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "In bisulfite reads of *Emiliania*, cytosines in CTT and CTC resist conversion more often on the sense strand, and resistant CTT sites have more PacBio insertions.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1 (INSDC SRA)",
+      "evidence": "Assertion relies on sequencing reads whose cited SRA accessions (SRR28741882, SRR28759904, SRR28760032) do not exist in ENA or NCBI SRA.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C4",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "In nanopore reads, excess errors at bisulfite-resistant sites also favor the sense strand in one of three analyses, and more weakly in another.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1 (INSDC SRA)",
+      "evidence": "Assertion relies on sequencing reads whose cited SRA accessions (SRR28741882, SRR28759904, SRR28760032) do not exist in ENA or NCBI SRA.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C5",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "PacBio and bisulfite reads reveal weaker or possibly different sense-strand signals in some dinoflagellates, whereas four haptophyte relatives of *Emiliania* do not show a clear signal.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1 (INSDC SRA)",
+      "evidence": "Assertion relies on sequencing reads whose cited SRA accessions (SRR28741882, SRR28759904, SRR28760032) do not exist in ENA or NCBI SRA.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C6",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-005: Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=18, related_lit, best DOI: 10.1371/journal.ppat.1006775); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
+    },
+    {
+      "claim_id": "CC-005-C7",
+      "cc_id": "CC-005",
+      "official_id": 5,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-005: Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "967454907576513104"
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-005; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-005-967454907576513104"
     }
   ],
   "pdb_pair": null

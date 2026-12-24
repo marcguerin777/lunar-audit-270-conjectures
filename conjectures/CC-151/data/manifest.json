@@ -1,0 +1,80 @@
+{
+  "cc_id": "CC-151",
+  "official_id": 151,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/151",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_000503835.1",
+      "GCA_001029735.1",
+      "GCA_001773215.1",
+      "GCA_001773295.1",
+      "GCA_012798115.1",
+      "GCA_014729135.1",
+      "GCA_018896215.1",
+      "GCA_020429845.1",
+      "GCA_020631855.1",
+      "GCA_040876265.1",
+      "GCA_041659805.1",
+      "GCA_049322215.1",
+      "GCA_964387275.1",
+      "GCA_964540135.1",
+      "GCA_964563965.1",
+      "GCA_965230915.1",
+      "GCA_965231125.1"
+    ],
+    "sra": [
+      "SRR1658468",
+      "SRR25435939",
+      "SRR3309152",
+      "SRR3309324",
+      "SRR3309327",
+      "SRR3500544",
+      "SRR3972149",
+      "SRR3989297",
+      "SRR3989304",
+      "SRR3989306",
+      "SRR3989307",
+      "SRR3989430",
+      "SRR3990168",
+      "SRR3990170",
+      "SRR3990171",
+      "SRR3990172",
+      "SRR944699"
+    ],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "2HNH"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/2HNH.pdb",
+      "pdb_id": "2HNH",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.3,
+      "sha256": "1d96677789094d859d25a6d766c31690a0e6578164133497c80be21ab15960bc",
+      "geometry": {
+        "pdb_id": "2HNH",
+        "format": "pdb",
+        "n_atoms": 7207,
+        "n_ca": 919,
+        "n_chains": 1,
+        "has_nucleic_acid": false,
+        "rg_A": 32.769,
+        "mean_ca_ca_A": 3.81,
+        "n_ca_pairs": 909,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "PO4"
+        ],
+        "res_map_size": 910
+      }
+    }
+  ]
+}

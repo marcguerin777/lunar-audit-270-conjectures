@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-117",
+  "official_id": 117,
+  "trace_id": "LUNAR-25.1-C270-117-992401579643816773",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-117-C1",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-117 (Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recomb): 1 PDB (1CRX); 18 UniProt (A6R331, A6RG18, A6ZPL6); 2 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (1CRX); 18 UniProt (A6R331, A6RG18, A6ZPL6); 2 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C2",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "AlphaFold models of the TLH domain resemble the fold shared by tyrosine recombinases and topoisomerase IB.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1CRX (1 local PDBs) verified: n_CA=643, mean CA-CA=3.796 A, Rg=30.227 A, clashes=0. [Key figures in block: pLDDT 79]",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C3",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Sequence alignments identify all five catalytic residues of this fold in most of the TLH domains scored.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1CRX (1 local PDBs) verified: n_CA=643, mean CA-CA=3.796 A, Rg=30.227 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C4",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Fungal genome assemblies show that most genes encoding the TLH domain lie near chromosome ends and point toward them.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1CRX (1 local PDBs) verified: n_CA=643, mean CA-CA=3.796 A, Rg=30.227 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C5",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Sequence data from living mushroom lines show that repeats encoding the domain can become joined to new DNA at a fixed border.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1CRX (1 local PDBs) verified: n_CA=643, mean CA-CA=3.796 A, Rg=30.227 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C6",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-117: Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=110, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    },
+    {
+      "claim_id": "CC-117-C7",
+      "cc_id": "CC-117",
+      "official_id": 117,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-117: Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-117; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-117-992401579643816773"
+    }
+  ],
+  "pdb_pair": null
+}

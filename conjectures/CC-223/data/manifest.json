@@ -1,0 +1,49 @@
+{
+  "cc_id": "CC-223",
+  "official_id": 223,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/223",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "9C68"
+    ],
+    "pxd": [],
+    "uniprot": [
+      "B7GB54",
+      "C1EFE8",
+      "C1N795",
+      "D0N437",
+      "F0WBH1",
+      "W7U454"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/9C68.pdb",
+      "pdb_id": "9C68",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.82,
+      "sha256": "5d1a4c0d52f4cc2c531bca7edfededa3b51e43233c5a2e5a8c22779177a634f9",
+      "geometry": {
+        "pdb_id": "9C68",
+        "format": "pdb",
+        "n_atoms": 2760,
+        "n_ca": 328,
+        "n_chains": 3,
+        "has_nucleic_acid": true,
+        "rg_A": 19.65,
+        "mean_ca_ca_A": 3.806,
+        "n_ca_pairs": 325,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [],
+        "res_map_size": 328
+      }
+    }
+  ]
+}

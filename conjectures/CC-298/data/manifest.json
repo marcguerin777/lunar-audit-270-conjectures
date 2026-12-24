@@ -1,0 +1,27 @@
+{
+  "cc_id": "CC-298",
+  "official_id": 298,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/298",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "SRR10051070",
+      "SRR10051071",
+      "SRR11867987",
+      "SRR14480496",
+      "SRR1713039",
+      "SRR30678949"
+    ],
+    "bioproject": [
+      "PRJEB9717",
+      "PRJNA1129866",
+      "PRJNA1161710"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

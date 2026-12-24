@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-180)
 
 - Declared status: conjecture
+- Domain: genetic-codes
+- Campaign: Genome gazing / Proteomics reanalysis
 - Accessions: {
   "gca_gcf": [],
   "sra": [],

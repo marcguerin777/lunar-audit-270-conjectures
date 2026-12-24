@@ -20,6 +20,8 @@ Ebg was discovered through selection on lactose [1], the substrate of LacZ (Fig.
 
 The *Escherichia coli* β-galactosidase Ebg may cleave collagen-derived galactosyl-hydroxylysine (Gal-Hyl). (a) The β-galactosidase LacZ splits lactose, which Ebg barely cleaves. In the proposed steps (dashed), the glucosidase YgjK would remove glucose (Glc) from a collagen glycan, leaving Gal-Hyl, which Ebg would cleave. (b) In *E. coli* K-12, the genes for Ebg’s two subunits and its repressor lie near genes for a predicted permease (YgjI) and YgjK. Genes are drawn to scale. (c) In the proposed route, YgjK would act in the periplasm, YgjI would import Gal-Hyl, and Ebg would split it in the cytoplasm.
 
+### Neighboring genes and predicted protein structures in *E. coli* K-12 point to galactosyl-hydroxylysine (Gal-Hyl) from collagen as a candidate substrate for Ebg.
+
 The *ebg* locus encodes the two subunits of Ebg (EbgA and EbgC), a repressor (EbgR), and a proposed permease (YgjI, also called EbgB), predicted from its sequence to be a transport protein [6] (Fig. 1b). The link of the *ebg* locus to collagen comes from a nearby gene for YgjK, a glucosidase of the structurally characterized glycoside hydrolase family 63 [3][7]. A glycosynthase mutant of YgjK (E727A), which attaches glucose to monosaccharides instead of removing it, gave its highest yield with galactose, suggesting that the natural substrates of YgjK contain the resulting disaccharide, 2-O-α-glucosyl-galactose [4]. Collagen carries the same disaccharide on hydroxylysine, and a 2014 doctoral thesis proposed that YgjK and neighboring β-galactosidases degrade such glycans [5]. However, the thesis did not establish what Ebg cleaves or how Ebg relates to YgjK. The neighboring genes and predicted structures now suggest that the two enzymes act in sequence. YgjK, which is predicted to be periplasmic, would first remove the glucose from the hydroxylysine-linked disaccharide, leaving Gal-Hyl (Fig. 1c). YgjI would then transport Gal-Hyl into the cytoplasm, where Ebg would split it into galactose and hydroxylysine. Together, the three proteins would form a pathway that takes up and breaks down the glycosylated hydroxylysine of collagen.
 
 **Limitations.** Neighboring genes and predicted structures do not demonstrate function. The proposed pathway would release hydroxylysine, yet a known route for degrading it was rarer in genomes encoding Ebg-clade enzymes (0.9%) than in control genomes (5.9%).
@@ -29,7 +31,11 @@ The *ebg* locus encodes the two subunits of Ebg (EbgA and EbgC), a repressor (Eb
 - **Method** The neighboring genes and predicted structures were interpreted alongside the published work on YgjK to infer a candidate substrate. When genomes were compared for hydroxylysine breakdown, genera were weighted equally.
 - **Outputs** The analysis gave a scale map of the locus, a candidate substrate for Ebg, and a proposed series of uptake and breakdown steps.
 
+### Experimental evidence
+
 At 10 mM, Gal-Hyl was partly cleaved by purified Ebg, supporting the proposal that Gal-Hyl is a substrate of Ebg. These experiments are reported in the technical paper [8].
+
+### New assays with purified protein indicate that Gal-Hyl is cleaved by Ebg itself.
 
 The purified EbgA–EbgC complex (EbgAC) was incubated with 10 mM Gal-Hyl. Within 5 min, about 20–33% of the Gal-Hyl was converted to products that co-migrated with galactose and hydroxylysine, but only 25–40% was cleaved by 18 h (Fig. 2). EbgA alone gave no clear product at any time point. After 18 h, no product was detected without enzyme, and only a trace was detected when the presumed nucleophile of EbgAC was mutated (E512Q). With purified LacZ, a faint spot was seen after 18 h, about a third of the 5-min EbgAC spot. These results are consistent with Gal-Hyl being cleaved at the active site of Ebg.
 
@@ -42,6 +48,8 @@ Thin-layer chromatography of purified enzymes with Gal-Hyl. Std, standards; Mut,
 - **Inputs** Purified EbgAC, its E512Q mutant, EbgA alone, and LacZ were tested on Gal-Hyl (10 mM). Galactose and hydroxylysine (10 mM each) were used as standards.
 - **Method** Gal-Hyl was incubated at 37 °C with EbgAC (0.67 µM) or EbgA for 5 min, 2 h, and 18 h, or with E512Q, LacZ, or no enzyme for 18 h, and 1-µL samples were separated by thin-layer chromatography and stained with orcinol or ninhydrin (photographs were only straightened and cropped).
 - **Outputs** The assays gave the spot pattern for each Gal-Hyl reaction and a rough estimate of the fraction cleaved by EbgAC.
+
+### Potential follow-ups
 
 *If the Escherichia coli β-galactosidase Ebg cleaves galactosyl-hydroxylysine from collagen…*
 
@@ -61,6 +69,10 @@ Thin-layer chromatography of purified enzymes with Gal-Hyl. Std, standards; Mut,
 11. Huang et al. 2015, Nature Communications. “Sialic acid catabolism drives intestinal inflammation and microbial dysbiosis in mice.” In mice with colitis, sialidase activity from *B. vulgatus*, among other sources, released sialic acid from intestinal tissue, which promoted *E. coli* outgrowth. [Link](https://doi.org/10.1038/ncomms9141)
 12. Shogan et al. 2015, Science Translational Medicine. “Collagen degradation and MMP9 activation by Enterococcus faecalis contribute to intestinal anastomotic leak.” In rats, leaking intestinal anastomoses (surgical reconnections) were colonized by *E. faecalis* strains with increased ability to degrade collagen and to activate the host protease MMP9. [Link](https://doi.org/10.1126/scitranslmed.3010658)
 
+### E. coli K-12 genome
+
 Annotated reference genome of *Escherichia coli* K-12 MG1655 (RefSeq NC_000913.3) containing the *ebg* locus (*ebgA*, b3076, 3,222,633–3,225,725) and *ygjK* (b3080, 3,228,888–3,231,239)
+
+### Disclosure
 
 A patent application related to this conjecture has been filed.

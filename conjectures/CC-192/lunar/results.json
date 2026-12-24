@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-192",
+  "official_id": 192,
+  "trace_id": "LUNAR-25.1-C270-192-527571278434515713",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-192-C1",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-192 (A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separ): 5 NCBI GCA/GCF; 16 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (5 NCBI GCA/GCF; 16 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C2",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Germline assemblies of *Oxytricha* and *Tetmemena* place the two halves of a reverse transcriptase gene on different short elements and suggest that such elements insert separately.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-192; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C3",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw DNA reads from *Oxytricha* and *Tetmemena* support the split, as they almost always place elements of different families apart and do not show the two halves joined.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-192; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C4",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq of mating *Oxytricha* detects transcripts from both halves of the reverse transcriptase gene but none that join them.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-192; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C5",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein alignments from *Oxytricha* and its relatives show that the split falls between conserved motifs A and B of the reverse transcriptase.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-192; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C6",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-192: A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    },
+    {
+      "claim_id": "CC-192-C7",
+      "cc_id": "CC-192",
+      "official_id": 192,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-192: A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-192; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-192-527571278434515713"
+    }
+  ],
+  "pdb_pair": null
+}

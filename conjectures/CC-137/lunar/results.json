@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-137",
+  "official_id": 137,
+  "trace_id": "LUNAR-25.1-C270-137-142771855165243135",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-137-C1",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-137 (Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C2",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Most of the representative *Heimdallarchaeaceae* genomes surveyed, chiefly those of one genus, contain the repeat-protein gene, often in several copies beside short peptide genes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-137; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C3",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences from 34 *Heimdallarchaeaceae* genomes show that the repeat proteins covary at particular positions with the peptides encoded beside them.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-137; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C4",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Repeat-protein sequences usually distinguish the peptides encoded beside them from those of related proteins, and they predict two of four peptide residues in a second genus.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-137; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C5",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Gene neighborhoods show that short peptides are also encoded beside a second, distant class of repeat proteins.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-137; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C6",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-137: Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=7, related_lit, best DOI: 10.1128/mbio.00715-19); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    },
+    {
+      "claim_id": "CC-137-C7",
+      "cc_id": "CC-137",
+      "official_id": 137,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-137: Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-137; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-137-142771855165243135"
+    }
+  ],
+  "pdb_pair": null
+}

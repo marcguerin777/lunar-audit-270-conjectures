@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-243",
+  "official_id": 243,
+  "trace_id": "LUNAR-25.1-C270-243-49670168404437762",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-243-C1",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-243 (Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcrip): 1 NCBI GCA/GCF; 2 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C2",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Public genomes and metagenomes contain CRISPR spacers, some newly added, that match the known DNA product of the reverse transcriptase DRT2.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C3",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome surveys and laboratory reads extend such matches to some retrons and possibly to G2L4-type and Cas1-associated reverse transcriptases.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C4",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Spacers and a conserved RNA motif predict that an uncharacterized reverse transcriptase, UG39, makes tandem repeats, and sequencing reads contain such repeats.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C5",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "The base composition of spacers likewise suggests that a second uncharacterized reverse transcriptase, UG9, makes DNA with only purines on one strand.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-243; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C6",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-243: Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=167, related_lit, best DOI: 10.1038/s41564-026-02480-7); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    },
+    {
+      "claim_id": "CC-243-C7",
+      "cc_id": "CC-243",
+      "official_id": 243,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-243: Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-243; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-243-49670168404437762"
+    }
+  ],
+  "pdb_pair": null
+}

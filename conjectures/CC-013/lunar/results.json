@@ -1,0 +1,97 @@
+{
+  "cc_id": "CC-013",
+  "official_id": 13,
+  "trace_id": "LUNAR-25.1-C270-013-342836854600183935",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-013-C1",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-013 (Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of build): 1 PDB (3HN0); 1 RefSeq; 3 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (3HN0); 1 RefSeq; 3 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C2",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies reveal thousands of bacteria that encode [FeFe]-hydrogenase (HydA) without any detectable maturase, far more than assembly gaps can explain.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-013; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C3",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw sequencing reads from 96 maturase-less isolates support the absence of two maturases, HydG and HydE, independently of genome assembly.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-013; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C4",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "A genome census shows that maturase-less genomes are enriched for putative importers of unknown cargo, even when compared with their close relatives.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-013; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C5",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Published culture data are mixed on whether maturase-less bacteria with a putative importer make H\u2082 when grown without neighboring microbes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-013; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C6",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Experimental 3D PDB structure(s) cited by CC-013 (3HN0) satisfy stereochemical CA-CA geometry without steric clashes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDBs verified (3HN0): 3HN0 has n_CA=590, mean CA-CA=3.803 A, Rg=24.468 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C7",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-013: Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=7, related_lit, best DOI: 10.1038/s41564-025-02154-w); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    },
+    {
+      "claim_id": "CC-013-C8",
+      "cc_id": "CC-013",
+      "official_id": 13,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-013: Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-013; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-013-342836854600183935"
+    }
+  ],
+  "pdb_pair": null
+}

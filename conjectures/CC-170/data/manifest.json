@@ -1,0 +1,50 @@
+{
+  "cc_id": "CC-170",
+  "official_id": 170,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/170",
+  "accessions": {
+    "gca_gcf": [
+      "GCF_003015185.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "8Q2A"
+    ],
+    "pxd": [
+      "PXD021036"
+    ],
+    "uniprot": [
+      "D9PLQ0"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/8Q2A.pdb",
+      "pdb_id": "8Q2A",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.2,
+      "sha256": "4254297c11ed6cb7311c55a2ca53c08d57aa864f70a4004cdcd251cfbee7a3ed",
+      "geometry": {
+        "pdb_id": "8Q2A",
+        "format": "pdb",
+        "n_atoms": 10182,
+        "n_ca": 699,
+        "n_chains": 3,
+        "has_nucleic_acid": false,
+        "rg_A": 27.854,
+        "mean_ca_ca_A": 3.791,
+        "n_ca_pairs": 695,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "CA"
+        ],
+        "res_map_size": 699
+      }
+    }
+  ]
+}

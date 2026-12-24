@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-093",
+  "official_id": 93,
+  "trace_id": "LUNAR-25.1-C270-093-558651017059194420",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-093-C1",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-093 (Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosin): 21 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (21 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C2",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "DNA and RNA reads from *A. intermedia* reveal hundreds of mitochondrial editing sites and a family of helix-array proteins, many with a nuclease motif.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-093; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C3",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In scans of mitochondrial sequence, a recognition code matches a minority of these arrays to positions 16\u201318 nt upstream of sites where editing doubles an A.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-093; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C4",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In pooled metagenome assemblies of five uncultured relatives from one clade, the unchanged code again matches arrays to sequences upstream of editing sites.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-093; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C5",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In nine environmental genomes from this clade, a retrained code pinpoints an observed or inferred editing site for about one helix-array protein in seven.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-093; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C6",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-093: Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=3); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    },
+    {
+      "claim_id": "CC-093-C7",
+      "cc_id": "CC-093",
+      "official_id": 93,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-093: Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-093; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-093-558651017059194420"
+    }
+  ],
+  "pdb_pair": null
+}

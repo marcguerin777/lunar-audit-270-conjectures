@@ -2,6 +2,7 @@
   "cc_id": "CC-208",
   "official_id": 208,
   "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/208",
   "accessions": {
     "gca_gcf": [
       "GCA_963730985.1",
@@ -22,7 +23,10 @@
   "structures_3d": [
     {
       "file": "structures_3d/4HKR.pdb",
+      "pdb_id": "4HKR",
       "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.3511,
       "sha256": "285c63767513aef75881dc72b017d79be5ea71242d93372da4ed7450d4ef2317",
       "geometry": {
         "pdb_id": "4HKR",

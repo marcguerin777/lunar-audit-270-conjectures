@@ -20,6 +20,8 @@ The rarity of restriction–modification in eukaryotes has been attributed to th
 
 Some stony coral homologs of the bacterial restriction enzyme Eco29kI may cut DNA. (a) Eco29kI cuts phage DNA at a specific site, whereas the homologs may cut at scattered sites. Solid features were observed, and dashed features are proposed. Crosses mark absent recognition residues. (b) Homologs were detected in at least 40 of 83 stony coral species, compared with 4 of 48 named sea anemones. (c) Most homologs scored by data mining retain all six predicted catalytic residues of Eco29kI (scissors, 60 of 70) but lack its three target-recognition residues (circles, at most 1 of 57 retains any).
 
+### Genome assemblies show that about half of the stony corals surveyed encode Eco29kI homologs, most of which retain the enzyme’s predicted catalytic residues.
+
 Profile searches detected homologs in at least 40 of 83 stony coral species, compared with 4 of 48 named sea anemones (Fig. 1b). Of the 98 stony coral species listed by NCBI in December 2026, 50 had a homolog, although none of the 27 *Acropora* species did. Raw genome reads from one of the corals, *Astreopora*, argue that its homolog belongs to the coral genome rather than to a contaminant: the gene had nearly the same read depth as single-copy loci, and read pairs linked it, albeit indirectly, to coral DNA. To compare functional residues, homologs from 36 coral species were aligned to Eco29kI. The enzyme’s predicted catalytic residues [5] were largely conserved, with all six present in 60 of the 70 homologs that could be scored (Fig. 1c). By contrast, its three target-recognition residues [10] were almost entirely absent. All 57 complete homologs examined lacked Arg86 and His163, and at most one retained Arg169, although replacing Arg86 alone leaves Eco29kI fully active [5]. The homologs also appeared to lack a partner methyltransferase, as do some endonucleases that cut modified DNA [11]. A search for bacterial-type cytosine-5 methyltransferases recovered all 139 intact bacterial genes used as positive controls but found no such gene in coral DNA from the 36 species. Many stony corals thus appear to encode an Eco29kI-like nuclease domain without the rest of a restriction–modification system.
 
 ![A predicted coral protein and the solved restriction enzyme Eco29kI are shown separately and superposed, with similar folds and dots marking five predicted catalytic positions.](figures/ev-fold-structure.svg)
@@ -33,6 +35,8 @@ A coral homolog is predicted to share Eco29kI’s GIY-YIG fold. One example, a *
 - **Method** Assemblies were translated in six frames and searched with hmmsearch, first with PF09517 and then with a profile of coral homologs. The search that found homologs in 40 species covered 180 older and 133 newer assemblies released by December 3, 2026. A separate search covered 182 of the 185 stony coral assemblies (98 species) that NCBI listed on December 5, 2026. The aligned homologs (36 species) came from a separate search of 83 coral assemblies, one per species, released by February 6, 2026. Methyltransferase searches covered these 36 species and a set of 42 homolog-carrying species. Read depth and read-pair links at the *Astreopora* homolog were compared with those at 100 single-copy coral loci. Three ESMFold2 models were compared with Eco29kI and I-TevI by TM-score. The dN/dS threshold and the TM-score margin were specified in advance. Earlier reports of such homologs were sought in papers and preprints, including a screen for recent horizontal transfers in the coral *Montipora capitata* [12].
 - **Outputs** Presence of homologs in each species, their number and positions in each assembly, the catalytic and target-recognition residues of each homolog, and methyltransferase matches in each species.
 
+### Public RNA-seq data show that corals transcribe some of their Eco29kI homologs.
+
 Mapping of RNA-seq reads from four coral genera detected homolog mRNA in nearly every sample and revealed spliced transcripts in *Stylophora*. RNA of an *Astreopora* homolog, which largely matches a published gene model [13], was present in the only public RNA-seq run from that species. Likewise, the annotated gene for a *Pocillopora* homolog had RNA-seq support from 9 of at least 49 samples. Some of the homologs are therefore transcribed in the animal.
 
 **Limitations.** Transcription alone does not show that the homologs are translated or functional. One homolog was not detected in the two small RNA-seq runs from its genus.
@@ -41,6 +45,8 @@ Mapping of RNA-seq reads from four coral genera detected homolog mRNA in nearly 
 - **Inputs** Public RNA-seq reads from four coral genera, including *Stylophora* and *Pocillopora*, and from the sea anemone *Exaiptasia diaphana*, with the gene annotation of the *Pocillopora* homolog (GCF_003704095.1). Treatment datasets covered cGAMP, heat, and *Vibrio*. Further series covered tissue loss disease in *Pocillopora* sp. (SRP686082; 48 libraries) and *Orbicella faveolata* (26 runs), *Vibrio* in *Pocillopora favosa* (SRP605462; 48 runs), and heat (SRP748489; 56 runs).
 - **Method** Transcripts and splicing were detected by mapping reads to the homolog sequences, and fold changes were calculated for each treatment. The criteria for induction were specified in advance. In the further series, a homolog counted as induced if its expression rose at least twofold in every genotype and this rise ranked in the top 2% of a panel of about 1,000 genes.
 - **Outputs** Presence and splicing of homolog mRNA in each sample, and its fold change under each treatment.
+
+### Synteny and synonymous divergence in one major coral clade are consistent with vertical inheritance of the homologs at a single locus.
 
 To distinguish vertical inheritance from horizontal transfer, homologs were compared among the “robust” corals, one of the two major clades of stony corals. As expected of inherited genes, homologs from several coral families occupy the same locus, sharing flanking genes in 14 of 16 assemblies from these families (Fig. 3a). However, this synteny was not found in the other clade or in sea anemones, and the *Astreopora* homolog lies elsewhere. Inherited homologs should also have diverged at synonymous sites about as much as the rest of the genome. Between families of robust corals, the median ratio of homolog to genome divergence was indeed close to 1, compared with only 0.18–0.25 for an inferred transfer into *Montipora* that served as the positive control (Fig. 3b). Ratios remained high (nearly all 0.8 or more) across the deepest split in the best-supported species tree, which separates Pocilloporidae from the other families. Together, synteny and divergence suggest that the homologs at the shared locus have been inherited since that split, which predates the *Desmophyllum* lineage. If fossils about 160 million years old [14] belong to this lineage, the inheritance would span more than 150 million years.
 
@@ -55,7 +61,11 @@ Synteny and synonymous divergence of Eco29kI homologs in robust corals, a major 
 - **Method** Open reading frames were searched with DIAMOND for exons and with hmmsearch for homologs. A homolog counted as syntenic if it shared a contig with POGLUT1-like and SRPK-like genes. Values of dS were estimated by the Nei–Gojobori method, with bootstrapping over codons, and with yn00. For each species pair, homolog dS was compared with the genome median and with the dS of the two flanking genes. FastTree species trees were compared by approximately unbiased tests in IQ-TREE. Ages were estimated from nucleotides with MCMCtree, with the split between the robust and complex clades calibrated at 220–265 or 188–225 million years. The thresholds for inheritance and age were specified in advance, and alternative priors were exploratory.
 - **Outputs** Flanking genes in each assembly, dS ratios for each species pair, tests of each species-tree topology, and relative and absolute ages under each dating scheme.
 
+### Experimental evidence
+
 Twelve coral Eco29kI homologs were expressed in a cell-free system, and three of the unpurified preparations cut phage DNA, whereas their active-site mutants mostly left it intact. The *Echinopora horrida* and *Astreopora myriophthalma* preparations degraded the DNA completely, and the *Pocillopora grandis* preparation cut it partly. These experiments are reported in the technical paper [15].
+
+### Cell-free assays of 12 coral homologs show that three of the unpurified preparations cut phage DNA, two strongly and one partly.
 
 Cell-free expression was used to test whether 12 homologs cut DNA from phages lambda and ΦX174. As a control, each homolog was paired with an active-site mutant carrying the glutamate-to-alanine substitution that abolishes cleavage by Eco29kI [5]. Three wild-type preparations cut the DNA under every condition tested, whereas the corresponding mutants mostly left it intact. The *Echinopora horrida* and *Astreopora myriophthalma* preparations degraded both DNAs completely, and the *Pocillopora grandis* preparation produced smears (Fig. 4b). The three homologs thus appear to cut DNA without a strict cleavage site (Figs. 1a, 4b).
 
@@ -69,6 +79,8 @@ Cell-free expression was used to test whether 12 homologs cut DNA from phages la
 - **Inputs** Twelve synthetic coral genes, recoded for *Escherichia coli*, and the active-site mutant of each. The active homologs came from *E. horrida* (OZ118730.1, positions 1,802,562–1,803,605, one of two tandem copies), *A. myriophthalma* (BLFK01000994.1), and *P. grandis* (identical to UniProt A0A3M6UGL8, whose source genome is filed as *P. damicornis* and tentatively identified as *P. capitata*). Lambda and ΦX174 RF I DNA served as substrates.
 - **Method** Proteins were made from linear PCR templates with PURExpress (NEB E6800). The assay used one tube for each of three conditions (magnesium, magnesium plus manganese, and 16 h at 16 °C), and products were resolved on agarose gels.
 - **Outputs** Whether each homolog cut DNA under each condition.
+
+### Potential follow-ups
 
 *If some stony coral homologs of the restriction enzyme Eco29kI are active nucleases…*
 
@@ -96,6 +108,8 @@ Cell-free expression was used to test whether 12 homologs cut DNA from phages la
 19. Mayer et al. 2025, Journal of Virology. “Mimivirus transcription and translation occur at well-defined locations within amoeba host cells.” In *Acanthamoeba*, Mimivirus replicated in cytoplasmic viral factories, and its genes were transcribed at well-defined sites within them. [Link](https://doi.org/10.1128/jvi.00554-25)
 20. Weynberg et al. 2017, PeerJ. “Coral-associated viral communities show high levels of diversity and host auxiliary functions.” Viral metagenomes from Great Barrier Reef corals, which also host algae and other protists, contained sequences assigned to large DNA virus families, including *Mimiviridae* and *Poxviridae*. [Link](https://doi.org/10.7717/peerj.4054)
 
+### Coral genome assemblies
+
 Assemblies containing coral homologs (two *Stylophora pistillata* homologs lie in GCF_002571385.2 and are listed below as UniProt entries), including *Echinopora horrida*, *Astreopora myriophthalma*, and *Pocillopora* (filed as *P. damicornis*)
 
 - [GCA_964199735.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964199735.2/)
@@ -113,6 +127,8 @@ Assemblies containing coral homologs (two *Stylophora pistillata* homologs lie i
 - [BLFK01000994.1](https://www.ncbi.nlm.nih.gov/nuccore/BLFK01000994.1)
 - [NW_020844002.1](https://www.ncbi.nlm.nih.gov/nuccore/NW_020844002.1)
 
+### UniProt protein entries
+
 Coral entries annotated in the Eco29kI family, and bacterial R.Eco29kI
 
 - [A0A3M6UGL8](https://www.uniprot.org/uniprotkb/A0A3M6UGL8)
@@ -123,17 +139,25 @@ Coral entries annotated in the Eco29kI family, and bacterial R.Eco29kI
 - [A0AAU9X3U9](https://www.uniprot.org/uniprotkb/A0AAU9X3U9)
 - [Q46944](https://www.uniprot.org/uniprotkb/Q46944)
 
+### Pfam RE_Eco29kI family
+
 Profile used to find the nuclease domain
 
 - [PF09517](https://www.ebi.ac.uk/interpro/entry/pfam/PF09517/)
+
+### Sea anemone assemblies
 
 *Exaiptasia diaphana* assemblies, a line without and a line with the gene
 
 - [GCF_001417965.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001417965.1/)
 - [GCA_024322265.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_024322265.1/)
 
+### Eco29kI crystal structure
+
 R.Eco29kI bound to DNA, for mapping catalytic and recognition residues
 
 - [3NIC](https://www.rcsb.org/structure/3NIC)
+
+### Acknowledgment
 
 For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community.

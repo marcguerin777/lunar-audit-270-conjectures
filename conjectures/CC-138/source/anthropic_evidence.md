@@ -1,0 +1,78 @@
+# Anthropic Declared Evidence (CC-138)
+
+- Declared status: conjecture
+- Domain: mobile-dna
+- Campaign: FLSHclust / Genome gazing
+- Accessions: {
+  "gca_gcf": [
+    "GCA_000300575.2",
+    "GCA_001682475.1",
+    "GCF_000300575.1"
+  ],
+  "sra": [
+    "SRR10849351",
+    "SRR11563379",
+    "SRR11565950",
+    "SRR11565952",
+    "SRR15044023",
+    "SRR15044024",
+    "SRR15044025",
+    "SRR15044027",
+    "SRR15044029",
+    "SRR15044030",
+    "SRR32236573",
+    "SRR35109405",
+    "SRR6337267",
+    "SRR6337271",
+    "SRR9030689",
+    "SRR9030886"
+  ],
+  "bioproject": [
+    "PRJDB19605",
+    "PRJDB41039",
+    "PRJDB43524",
+    "PRJDB44117",
+    "PRJEB45883",
+    "PRJEB52214",
+    "PRJEB98569",
+    "PRJNA1074499",
+    "PRJNA1106218",
+    "PRJNA1140397",
+    "PRJNA1140854",
+    "PRJNA1185483",
+    "PRJNA1225585",
+    "PRJNA1241130",
+    "PRJNA1241334",
+    "PRJNA1241445",
+    "PRJNA1247874",
+    "PRJNA1271140",
+    "PRJNA1290832",
+    "PRJNA1310044",
+    "PRJNA1312980",
+    "PRJNA1355005",
+    "PRJNA1521065",
+    "PRJNA275107",
+    "PRJNA309475",
+    "PRJNA369308",
+    "PRJNA390140",
+    "PRJNA448591",
+    "PRJNA512907",
+    "PRJNA514729",
+    "PRJNA530013",
+    "PRJNA544931",
+    "PRJNA61007",
+    "PRJNA628580",
+    "PRJNA67597",
+    "PRJNA743905",
+    "PRJNA770841",
+    "PRJNA771693",
+    "PRJNA797863",
+    "PRJNA951506",
+    "PRJNA980963"
+  ],
+  "refseq": [],
+  "pdb": [],
+  "pxd": [],
+  "uniprot": []
+}
+- DOIs (13): 10.1016/j.cell.2024.09.033, 10.1038/s41467-023-38301-2, 10.1038/s41598-017-01592-9, 10.1046/j.1365-294x.2003.01847.x, 10.1073/pnas.95.5.2134, 10.1101/2022.07.19.500677, 10.1101/2024.05.16.594327, 10.1128/jvi.00955-10, 10.1128/mbio.03470-20, 10.1371/journal.pgen.1007792, 10.1371/journal.pone.0101932, 10.1371/journal.ppat.1010889, 10.4161/rna.6.4.9334

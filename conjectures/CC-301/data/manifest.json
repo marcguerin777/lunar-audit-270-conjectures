@@ -1,0 +1,19 @@
+{
+  "cc_id": "CC-301",
+  "official_id": 301,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/301",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [
+      "PRJEB73455",
+      "PRJNA812410"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-189",
+  "official_id": 189,
+  "trace_id": "LUNAR-25.1-C270-189-521757652919853934",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-189-C1",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-189 (CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the pr): 1 PDB (8H1J) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (8H1J)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C2",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomic phage contigs show that CRISPR-like cassettes inside one family of TnpB/Cas12f-like genes nearly always preserve the reading frame.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-189; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C3",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence comparisons between related genes suggest that repeats and spacers are renewed after a cassette has entered the gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-189; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C4",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Many cassette sequences also contain a hairpin that is predicted to pair with the repeat, as in a guide RNA scaffold.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 8H1J (1 local PDBs) verified: n_CA=362, mean CA-CA=3.801 A, Rg=26.215 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C5",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Alignments with TnpB place the cassettes in predicted surface turns of a protein whose RuvC nuclease domain appears inactive.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 8H1J (1 local PDBs) verified: n_CA=362, mean CA-CA=3.801 A, Rg=26.215 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C6",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-189: CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    },
+    {
+      "claim_id": "CC-189-C7",
+      "cc_id": "CC-189",
+      "official_id": 189,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-189: CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-189; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-189-521757652919853934"
+    }
+  ],
+  "pdb_pair": null
+}

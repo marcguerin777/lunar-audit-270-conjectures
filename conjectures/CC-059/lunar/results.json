@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-059",
+  "official_id": 59,
+  "trace_id": "LUNAR-25.1-C270-059-532097881566981134",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-059-C1",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-059 (Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gen): 1 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C2",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences from 22,173 protein clusters show that arrays of DUF7487 repeats match the codons of a neighboring gene far more often than shuffled arrays do.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-059; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C3",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In metagenome assemblies, a simpler model extends the match to genes unlike its training genes, but the match is weaker there and its support declines as possible homologs are removed.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-059; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C4",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In genomes where the DUF7487 gene interrupts its neighbor, the repeats loosely match the codons at the insertion junction.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-059; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C5",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In silico swaps of synonymous codons favor a match to amino acids, but occasional matches in noncoding sequence lean toward DNA, leaving open which molecule the repeats read.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-059; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C6",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-059: Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    },
+    {
+      "claim_id": "CC-059-C7",
+      "cc_id": "CC-059",
+      "official_id": 59,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-059: Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-059; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-059-532097881566981134"
+    }
+  ],
+  "pdb_pair": null
+}

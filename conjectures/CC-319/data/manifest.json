@@ -1,0 +1,21 @@
+{
+  "cc_id": "CC-319",
+  "official_id": 319,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/319",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "SRR28164559",
+      "SRR28164560",
+      "SRR28164561",
+      "SRR28164562"
+    ],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-131",
+  "official_id": 131,
+  "trace_id": "LUNAR-25.1-C270-131-331852375859853519",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-131-C1",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-131 (Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal): 9 NCBI GCA/GCF; 22 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (9 NCBI GCA/GCF; 22 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C2",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomic reads from cats, dogs, and pigs contain CRISPR spacers that exactly match the host\u2019s chromosomes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-131; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C3",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In assembled arrays that also match a second animal species, the spacers that match the host are commonly newer.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-131; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C4",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomic reads from pig mouths reveal relatives of an elk *Treponema pedis* array, as predicted from its pig-matching spacer.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-131; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C5",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Allele counts indicate that *Treponema pedis* in the sampled pigs is not closely related to KS1, a cattle isolate with many of the same spacers.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-131; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C6",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-131: Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=5, related_lit, best DOI: 10.2147/vmrr.s366533); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    },
+    {
+      "claim_id": "CC-131-C7",
+      "cc_id": "CC-131",
+      "official_id": 131,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-131: Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-131; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-131-331852375859853519"
+    }
+  ],
+  "pdb_pair": null
+}

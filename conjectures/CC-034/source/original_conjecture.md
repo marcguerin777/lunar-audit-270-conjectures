@@ -20,6 +20,8 @@ Inteins are selfish genetic elements that propagate in microbes and viruses, inc
 
 In some invertebrates, inteins (self-splicing protein segments) may move between the DNA polymerase genes of Polinton transposons. (a) Inherited inteins should diverge with their polymerase genes, yet some divergent genes in the same genome carry similar inteins (solid), suggesting transfer without the polymerase (dashed). Triangles mark inverted repeats. (b) In the nudibranch *Phyllidia flava*, two types of polymerase gene (A and B) differ at 37% of synonymous sites, compared with 1.3% for their inteins. Dashes mark the divergence expected of inherited inteins. Values are medians over 174 nonindependent Polinton pairs, chosen for 25–50% polymerase divergence, and amount to one comparison. (c) In three tests, a minority of invertebrate species (main test: nudibranch, brittle star, razor clam) were counted as showing transfer (main 3/7, repeat 5/16–20, short-read 2/20). The short-read test is less sensitive. The paler bar end marks the range of 16–20 species tested. Some cases were weak or failed checks, and ordinary recombination could also explain the pattern.
 
+### Genome assemblies and sequencing reads show that inteins, intact or degraded, interrupt the catalytic site of Polinton polymerases in at least ten animal phyla.
+
 Inteins were known in iridoviruses that infect invertebrates [6][7], and some Polinton polymerases were known to contain endonuclease domains [8][9], possibly derived from inteins [10]. A search of 3,153 invertebrate assemblies found inteins in Polinton polymerases, most clearly in mollusks, acoel worms, a ribbon worm, and a brittle star. Beyond these four phyla, public sequencing reads extended the range to flatworms, annelid tube worms, solitary entoprocts, and three bryozoans. Arthropods and one box jellyfish genus carried mostly degraded inteins, bringing the total to ten phyla, and a single jaw worm sample probably adds another. By contrast, inteins were not found in the Polinton polymerases of more than 1,500 vertebrate species, mostly fishes, or in animals’ own proteins in assemblies of about 9,000 species. Where inteins did occur, many retained the intact junctions that protein splicing requires. Eleven animals from the four best-supported phyla each carried 24–126 such inteins, although in one acoel most lay outside the polymerase. To test whether precise splicing would restore an uninterrupted polymerase, the inteins of these animals were removed in silico. Nearly all of the resulting polymerases (571 of 574) aligned to intein-free copies without a gap where the intein had been. In addition, all 428 full-length inteins examined contained a predicted homing endonuclease, the enzyme by which inteins are thought to spread.
 
 **Limitations.** The taxonomic range could be narrower, because inteins in several phyla are known only from reads, some of uncertain source. Although reads from annelids and bryozoans contained inteins, searches of their assemblies found none.
@@ -28,6 +30,8 @@ Inteins were known in iridoviruses that infect invertebrates [6][7], and some Po
 - **Inputs** The main search covered 3,153 invertebrate assemblies from NCBI (to February 6, 2026), including those of *Amphiscolops* (GCA_964187785.1), *Tubulanus* (GCF_964204645.1), and *Phyllidia* (GCA_964266695.1). A second search covered 3,351 invertebrate assemblies (released from September 3, 2025, to December 3, 2026), the box jellyfish *Morbakka* (GCA_003991215.1), and UniProt TrEMBL 2026_04. Further inputs were public reads, about 80,000 Polinton polymerase copies from vertebrates, and database polymerases from the sea slugs *Elysia crispata* and *Elysia marginata* (whose assembly contains an asfarvirus-like polymerase, probably from a co-sequenced virus [11]).
 - **Method** Assemblies were scanned for inteins with a custom program. Junctions were counted as intact if the first and last residues of the intein, and the residue after it, were those that splicing requires. After removal of its intein, each polymerase was aligned to intein-free copies from the same genome. Full-length inteins were compared with homing endonuclease families. Arthropod and box jellyfish copies came from public reads and from the second search, which used Pfam models PF14890, PF05203, and PF05204.
 - **Outputs** The number of inteins with intact junctions per genome, and intein presence per phylum. Alignment gaps, endonuclease family, and type of surrounding gene for each copy examined.
+
+### Genome assemblies of a nudibranch, a brittle star and, less clearly, a razor clam contain divergent polymerase genes with similar inteins, consistent with transfer between Polintons.
 
 To test for transfer, pairs of Polinton copies from the same genome were compared at synonymous sites. An inherited intein should diverge along with its polymerase gene, whereas transfer would place similar inteins in divergent genes, as has been argued for phage inteins [12] (Fig. 1a). Three of seven species showed the pattern expected from transfer. Their ratios of intein to polymerase divergence were only 0.03–0.28, compared with more than 0.5 in the other four (*Felimida* only on longer stretches; Fig. 2b). The pattern was sharpest in the nudibranch *Phyllidia flava*, where two types of polymerase gene differed at 37% of synonymous sites but their inteins differed at only 1.3% (Fig. 2a). It also appeared in two-thirds of the pairs from the brittle star *Acrocnida brachiata* and was least pronounced in the razor clam *Solen grandis*. Unassembled long reads (unavailable for *Solen*) reproduced the pattern in *Phyllidia* and *Acrocnida*, arguing against assembly error. When the test was repeated blind on 16–20 further species, five showed the pattern. However, two of these cases were weak, and just one of the five persisted when nonsynonymous sites were included. A less sensitive short-read test detected the pattern in only 2 of 20 species. The pattern expected from transfer thus recurs, but in a minority of the species tested (Fig. 1c).
 
@@ -42,6 +46,8 @@ Divergent polymerase genes of Polinton transposons carry similar inteins in thre
 - **Method** The ratio of intein to polymerase divergence was calculated blind for pairs whose polymerases differed by at least 25% at synonymous sites, and a ratio below 0.5 was counted as showing the pattern; the repeat test also required two control criteria, and four further species with a ratio below 0.5 failed at least one. Reported divergences are uncorrected medians for nonindependent pairs that differed by 25–50%. Long reads were grouped into copies by their outer flanks and, for *Phyllidia*, were regrouped post hoc. To control for recombination, the sharing of inteins among divergent copies was compared with that of equal-length polymerase segments. Lineages with similar inteins were also compared at other Polinton segments and at synonymous sites beside the intein. Recent intein invasions were sought at about 4,200 Polinton insertions shared between haplotypes, individuals or duplications in 28 species. The ratio test and the tests of sharing were specified in advance, whereas the expected number of invasions was an exploratory estimate.
 - **Outputs** Median synonymous divergences, their intein-to-polymerase ratio, and counts of shared inteins and control segments, per assembly. Intein presence per shared insertion.
 
+### Phylogenetic analyses likewise suggest intein transfer and show that the residues needed for protein splicing remain conserved.
+
 Separate trees were built for the inteins and the polymerases in the animal assemblies. If each intein was inherited with its polymerase, the two trees should agree. Instead, they conflicted at well-supported branches, and at least six intein transfers were needed to reconcile them. The placement of 26 inteins from the clam *Lutraria* suggests transfer even between distantly related polymerases that differ at about half of their residues. The trees also suggest at least three exchanges of inteins or their endonucleases with large DNA viruses, in line with reports that viruses carry inteins [6] and possibly donate them [3]. Whatever their origin, the Polinton inteins interrupt the catalytic site, so the polymerase would work only after splicing. Selection should therefore preserve the five intein residues that carry out this reaction. To test this prediction, changes shared by three or more copies were counted in gene lineages with an open reading frame. The five residues had only one such change, compared with 100–200 expected by chance. In lineages with a disrupted frame, they were less conserved (35 changes, compared with 120 expected). The conservation of these residues in genes that could still encode a polymerase fits a continued need for splicing.
 
 **Limitations.** Conservation alone does not establish splicing, because some related non-splicing proteins retain the same residues. The apparent intein transfer between distantly related *Lutraria* polymerases narrowly missed the support cutoff and may be a tree-building artifact. Depending on the alignment, the number of intein or endonuclease exchanges with viruses could be as low as two.
@@ -50,6 +56,8 @@ Separate trees were built for the inteins and the polymerases in the animal asse
 - **Inputs** Intein and Polinton polymerase sequences came from animal assemblies and reads, including those of acoels, brittle stars, the ribbon worm *Tubulanus polymorphus*, and mollusks such as *Lutraria rhynchaena*. Further reads came from one jaw worm sample (SRR33745536) and from entoprocts sequenced with a scale worm (ATLASea, ERR15564197). Viral and archaeal inteins were taken from databases.
 - **Method** The analyses used a custom program. Conflicts between intein and polymerase trees were counted at 90% branch support, and the animal inteins were compared with viral and archaeal inteins and with Swiss-Prot proteins. Shared changes at the five splicing residues were counted across four phyla and compared with the number expected by chance. The threshold for this test was specified in advance, when intact copies were already known to retain the residues.
 - **Outputs** Inferred transfers between polymerase lineages and exchanges with viruses. Observed and expected numbers of changes at the splicing residues.
+
+### Public stranded RNA-seq data show that the intein-containing polymerase gene is transcribed at low levels in two sea slugs.
 
 To distinguish transcripts from contaminating genomic DNA, RNA-seq read pairs over the intein were counted by strand. Reads from transcripts should map to the coding strand, whereas reads from DNA should map to both strands. In the nudibranch sea slug *Phyllidia flava*, nearly all read pairs mapped to the coding strand (68, compared with 3 on the opposite strand; Fig. 3). A second sea slug, *Tylodina rafinesquii*, showed a similar bias (210 read pairs compared with 12). By contrast, when genomic DNA reads from these animals were processed in the same way, they mapped evenly to the two strands (Fig. 3). The bias therefore reflects transcription, although the transcripts were scarce (1–3 read pairs per kilobase per million read pairs). RNA reads also crossed the junction at each end of the intein, indicating that both species transcribe the intein and polymerase together.
 
@@ -64,6 +72,8 @@ Two sea slugs weakly transcribe the intein-containing polymerase gene, possibly 
 - **Method** Read pairs over the whole intein and both of its junctions with the polymerase were counted by strand and normalized per kilobase per million read pairs. Genomic DNA reads served as the control for strand bias, and the flanking DNA was examined for read-through. The strand thresholds and the read-through test were specified in advance.
 - **Outputs** Read pairs on each strand, coverage of the junctions and normalized expression, per species.
 
+### Public RNA-seq data show that an intein also interrupts an animal’s own essential gene, the spliceosome gene PRP8 of a midge.
+
 RNA-seq data [13] from a midge filed as *Podonomus* sp. revealed an intein in PRP8, a core spliceosome protein. This intein lies outside a transposon and belongs to a different family from the Polinton inteins, with relatives at the same site in a protist [3]. Its 456 residues are in frame with the rest of PRP8, and reads crossed both junctions. All 199 sequenced fragments that could be classified contained the intein, whereas all 14 from a control midge lacked it. The flanking sequences were closest to those of another midge, *Parochlus steinenii*, arguing against contamination. *Parochlus* itself carries a broken intein, probably acquired separately, inside an intron two codons away. By contrast, the site was empty in RNA from about 12,900 other animal species. The assembly search above could not find this intein, because *Podonomus* has no genome assembly. The *Podonomus* intein has intact splicing residues, although its endonuclease is probably impaired. Because PRP8 is essential and no intein-free version was found, the intein very probably splices itself out of the protein.
 
 **Limitations.** The *Podonomus* evidence comes from one RNA sample and no DNA, so an intein-free gene copy is not excluded. Protein splicing was not observed, and PRP8 might work unspliced.
@@ -73,7 +83,11 @@ RNA-seq data [13] from a midge filed as *Podonomus* sp. revealed an intein in PR
 - **Method** Reads were searched for the insertion site with and without the intein, allowing any synonymous codons. The PRP8 sequence on each side was compared separately with those of insects, fungi, and algae. The first tests were specified after ten reads had shown the junctions; the fragment counts come from a separate reanalysis, specified after the first results were known.
 - **Outputs** Fragments with and without the intein, divergence of each flank, and intein presence per species.
 
+### Experimental evidence
+
 Five inteins from an acoel worm, two sea slugs, a brittle star and a razor clam were placed between SNAP-tag and GFP and made in a cell-free system. These experiments are reported in the technical paper [14].
+
+### Animal intein protein splicing occurs in cell-free reactions.
 
 From each, a 52 kDa product carrying both tags was obtained, which was absent or faint when the C-terminal Asn was changed to Ala (Fig. 4b). The product was cut to the expected size by TEV protease, and no template lacking its intein was found in long reads.
 
@@ -86,6 +100,8 @@ From each, a 52 kDa product carrying both tags was obtained, which was absent or
 - **Test** Five inteins were placed between SNAP-tag and GFP and assayed on gels for cell-free splicing.
 - **Controls** Asn-to-Ala variants, a published archaeal intein (positive control) and an intein-free size marker were included.
 - **Replicates** The product was obtained for all five inteins in two independent syntheses.
+
+### Potential follow-ups
 
 *If inteins move between the DNA polymerase genes of Polinton transposons in some invertebrates…*
 
@@ -112,10 +128,14 @@ From each, a 52 kDa product carrying both tags was obtained, which was absent or
 18. Goddard and Burt 1999, Proceedings of the National Academy of Sciences. “Recurrent invasion and extinction of a selfish gene.” A survey of 20 yeast species supported cycles of invasion, degeneration, and loss of an intron’s homing endonuclease gene, consistent with long-term persistence requiring frequent horizontal transmission. [Link](https://doi.org/10.1073/pnas.96.24.13880)
 19. Widen et al. 2023, Science. “Virus-like transposons cross the species barrier and drive the evolution of genetic incompatibilities.” In nematodes, Mavericks (also called Polintons) gained a herpesvirus-like fusogen, leading to widespread exchange of cargo genes between extremely divergent species. [Link](https://doi.org/10.1126/science.ade0705)
 
+### Acoel, ribbon worm genomes
+
 Public assemblies of the acoel *Amphiscolops* sp. and ribbon worm *Tubulanus polymorphus*
 
 - [GCA_964187785.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964187785.1/)
 - [GCF_964204645.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964204645.1/)
+
+### Marine invertebrate genomes
 
 Public assemblies of the nudibranch *Phyllidia flava* and further sea slug, brittle star, and clam builds
 
@@ -125,15 +145,23 @@ Public assemblies of the nudibranch *Phyllidia flava* and further sea slug, brit
 - [GCA_051362365.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051362365.1/)
 - [GCA_978679055.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_978679055.1/)
 
+### Box jellyfish genome
+
 Older public assembly of the box jellyfish *Morbakka*
 
 - [GCA_003991215.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003991215.1/)
+
+### Acoel RNA reads
 
 Public 2025 RNA reads of the acoel *Amphiscolops* sp.
 
 - [ERR14986701](https://www.ebi.ac.uk/ena/browser/view/ERR14986701)
 
+### UniProt
+
 Protein database, releases 2026_03 and TrEMBL 2026_04
+
+### Pfam intein models
 
 Protein family models for intein and homing-nuclease domains
 
@@ -141,12 +169,16 @@ Protein family models for intein and homing-nuclease domains
 - [PF05203](https://www.ebi.ac.uk/interpro/entry/pfam/PF05203/)
 - [PF05204](https://www.ebi.ac.uk/interpro/entry/pfam/PF05204/)
 
+### Midge RNA and genome data
+
 RNA reads of two midges, and the genome and reads of *Parochlus steinenii*
 
 - [SRR6155949](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6155949)
 - [SRR6155952](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6155952)
 - [GCA_038502155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038502155.1/)
 - [SRP079706](https://www.ncbi.nlm.nih.gov/sra/?term=SRP079706)
+
+### Acknowledgment
 
 For GCA_965120465.1 and ERR15564197, produced by the ATLASea programme: The ATLASea Consortium is supported by the French State, managed by the National Research Agency (ANR) under the France 2030 investment plan, with the following references: ANR-22-EXAT-0001, ANR-22-EXAT-0002, ANR-22-EXAT-0003, ANR-22-EXAT-0004.
 

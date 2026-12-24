@@ -1,0 +1,100 @@
+{
+  "cc_id": "CC-271",
+  "official_id": 271,
+  "trace_id": "LUNAR-25.1-C270-271-1018278011947731594",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-271-C1",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-271 (Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potas): 2 PDB (1WDN, 5WEO); 1 RefSeq; 17 NCBI GCA/GCF; 2 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 PDB (1WDN, 5WEO); 1 RefSeq; 17 NCBI GCA/GCF; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C2",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes of ten cnidarians share a large family of iGluR-like genes, most of which encode the complete filter motif of potassium channels.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-271; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C3",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "AlphaFold models of five family members show the pore joined to the putative ligand-binding domain as it is in iGluRs.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 5WEO verified in LUNAR bare-metal: Arg485-Glu705 CA-CA = 18.307 A, mean CA-CA = 3.798 A, Rg = 17.531 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C4",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Phylogenetic trees nevertheless place the family outside conventional animal iGluRs, and alignments indicate that the glutamate-binding arginine is not conserved.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 5WEO verified in LUNAR bare-metal: Arg485-Glu705 CA-CA = 18.307 A, mean CA-CA = 3.798 A, Rg = 17.531 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C5",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Single-cell RNA-seq links the family to neurons in four cnidarians and to mature stinging cells in one of them, *Hydractinia*.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-271; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C6",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-271: Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=7, related_lit, best DOI: 10.1186/s12915-014-0084-2); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    },
+    {
+      "claim_id": "CC-271-C7",
+      "cc_id": "CC-271",
+      "official_id": 271,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-271: Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-271; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-271-1018278011947731594"
+    }
+  ],
+  "pdb_pair": {
+    "cid": 271,
+    "pdb": "5WEO",
+    "chain": "A",
+    "res1": "Arg485",
+    "x1": 164.136,
+    "y1": 136.24,
+    "z1": 177.593,
+    "res2": "Glu705",
+    "x2": 161.323,
+    "y2": 137.698,
+    "z2": 159.562,
+    "dist_A": 18.307,
+    "n_matched_residues": 2
+  }
+}

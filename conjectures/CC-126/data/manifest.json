@@ -1,0 +1,116 @@
+{
+  "cc_id": "CC-126",
+  "official_id": 126,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/126",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "DRR596271",
+      "ERR12982444",
+      "ERR14314264",
+      "ERR14314266",
+      "ERR17627290",
+      "SRR12447084",
+      "SRR12447086",
+      "SRR12447092",
+      "SRR12447095",
+      "SRR23370819",
+      "SRR27534539",
+      "SRR29243423",
+      "SRR29243437",
+      "SRR29871630",
+      "SRR30977708",
+      "SRR34720678",
+      "SRR35305832",
+      "SRR35831521",
+      "SRR35866690",
+      "SRR37062725",
+      "SRR37062729",
+      "SRR37062730",
+      "SRR37829894",
+      "SRR37829895",
+      "SRR37837382",
+      "SRR38976579",
+      "SRR39886600",
+      "SRR39915457",
+      "SRR39925902",
+      "SRR40218710",
+      "SRR41178442",
+      "SRR41178443",
+      "SRR41605818"
+    ],
+    "bioproject": [
+      "PRJNA1279599",
+      "PRJNA1496759",
+      "PRJNA656110"
+    ],
+    "refseq": [],
+    "pdb": [
+      "7KDY",
+      "9CCB"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/7KDY.pdb",
+      "pdb_id": "7KDY",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.939,
+      "sha256": "20b98d5bdb8bb1e8debfba002a1416715c8797eb1e975d561bcf0fa66afe9571",
+      "geometry": {
+        "pdb_id": "7KDY",
+        "format": "pdb",
+        "n_atoms": 10669,
+        "n_ca": 1332,
+        "n_chains": 2,
+        "has_nucleic_acid": false,
+        "rg_A": 35.699,
+        "mean_ca_ca_A": 3.805,
+        "n_ca_pairs": 1322,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "5AD",
+          "B12",
+          "GOL",
+          "K",
+          "MET",
+          "SF4",
+          "WCD"
+        ],
+        "res_map_size": 1325
+      }
+    },
+    {
+      "file": "structures_3d/9CCB.pdb",
+      "pdb_id": "9CCB",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.08,
+      "sha256": "38b39de6f9e972a2f22c86fce99c88cfb0de8874252c5fcdfbd41217678b0913",
+      "geometry": {
+        "pdb_id": "9CCB",
+        "format": "pdb",
+        "n_atoms": 3301,
+        "n_ca": 419,
+        "n_chains": 1,
+        "has_nucleic_acid": false,
+        "rg_A": 21.791,
+        "mean_ca_ca_A": 3.808,
+        "n_ca_pairs": 413,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "B12",
+          "CA",
+          "SF4"
+        ],
+        "res_map_size": 417
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cc_id": "CC-100",
+  "official_id": 100,
+  "trace_id": "LUNAR-25.1-C270-100-145380352877926124",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-100-C1",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-100 (Some double-stranded RNA viruses of plants may have introns that the host spliceosome remo): 1 PDB (7NCR); 49 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (7NCR); 49 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C2",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA-seq reads show that three dsRNA viruses of radish, rose, and eelgrass lose intron-like sequences from most of their polyadenylated RNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-100; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C3",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Reads from total RNA and one dsRNA sample tentatively suggest that the radish virus genome, unlike most of the polyadenylated RNA, retains the intron.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-100; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C4",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "RNA reads from nonplant samples add modest evidence that the radish virus genome retains the intron, and radish DNA reads do not reveal a copy of the virus.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-100; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C5",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein sequence comparisons show that splicing would give the radish virus coat protein a C-terminus that is conserved in distant relatives.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-100; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C6",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Experimental 3D PDB structure(s) cited by CC-100 (7NCR) satisfy stereochemical CA-CA geometry without steric clashes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDBs verified (7NCR): 7NCR has n_CA=668, mean CA-CA=3.802 A, Rg=31.602 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C7",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-100: Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=604, related_lit, best DOI: 10.3389/fmicb.2026.1819878); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    },
+    {
+      "claim_id": "CC-100-C8",
+      "cc_id": "CC-100",
+      "official_id": 100,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-100: Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-100; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-100-145380352877926124"
+    }
+  ],
+  "pdb_pair": null
+}

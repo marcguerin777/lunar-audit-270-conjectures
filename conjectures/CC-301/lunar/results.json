@@ -1,0 +1,75 @@
+{
+  "cc_id": "CC-301",
+  "official_id": 301,
+  "trace_id": "LUNAR-25.1-C270-301-792684479098422671",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-301-C1",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-301 (Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside thei): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    },
+    {
+      "claim_id": "CC-301-C2",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome surveys show that tandem repeat arrays are enriched beside the genes of DUF6261 and four other protein families.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-301; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    },
+    {
+      "claim_id": "CC-301-C3",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence comparisons further show that residues of DUF6261 proteins and some relatives covary weakly with bases in the adjacent array.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-301; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    },
+    {
+      "claim_id": "CC-301-C4",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Reads from gut virus fractions show that the allele at one *Parabacteroides goldsteinii* DUF6261 locus predicts which of two distant arrays has a coverage peak.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-301; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    },
+    {
+      "claim_id": "CC-301-C5",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-301: Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=3); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    },
+    {
+      "claim_id": "CC-301-C6",
+      "cc_id": "CC-301",
+      "official_id": 301,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-301: Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-301; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-301-792684479098422671"
+    }
+  ],
+  "pdb_pair": null
+}

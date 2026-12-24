@@ -2,6 +2,7 @@
   "cc_id": "CC-033",
   "official_id": 33,
   "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/33",
   "accessions": {
     "gca_gcf": [
       "GCA_014529365.1",
@@ -39,7 +40,10 @@
   "structures_3d": [
     {
       "file": "structures_3d/3NIC.pdb",
+      "pdb_id": "3NIC",
       "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.8,
       "sha256": "e3ca93de5f13bae82a09cf3c0105f3d581d098520d6f346e5dea26cce36fb2b1",
       "geometry": {
         "pdb_id": "3NIC",

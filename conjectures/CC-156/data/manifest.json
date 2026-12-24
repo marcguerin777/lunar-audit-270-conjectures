@@ -1,0 +1,76 @@
+{
+  "cc_id": "CC-156",
+  "official_id": 156,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/156",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_965278805.2"
+    ],
+    "sra": [
+      "ERR10857169",
+      "ERR11436237",
+      "ERR12015695",
+      "ERR12666651",
+      "ERR13382532",
+      "ERR13510315",
+      "ERR13605529",
+      "ERR14708143",
+      "ERR14749922",
+      "ERR14749974",
+      "ERR14835534",
+      "ERR14842676",
+      "ERR15170344",
+      "ERR15170360",
+      "ERR15495292",
+      "ERR15606417",
+      "ERR15677628",
+      "ERR16680695",
+      "SRR28476278",
+      "SRR37881881"
+    ],
+    "bioproject": [
+      "PRJEB33364",
+      "PRJEB38766",
+      "PRJNA1154650"
+    ],
+    "refseq": [
+      "XP_001428959.1",
+      "XP_019849909.1"
+    ],
+    "pdb": [
+      "8BTL"
+    ],
+    "pxd": [],
+    "uniprot": [
+      "A0BSP4"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/8BTL.pdb",
+      "pdb_id": "8BTL",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.2,
+      "sha256": "a63b81ae6a62df697422ccf6a0e889d03faeba7b48cdbe145a175018880e68d8",
+      "geometry": {
+        "pdb_id": "8BTL",
+        "format": "pdb",
+        "n_atoms": 5186,
+        "n_ca": 657,
+        "n_chains": 3,
+        "has_nucleic_acid": false,
+        "rg_A": 30.146,
+        "mean_ca_ca_A": 3.808,
+        "n_ca_pairs": 654,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "ZN"
+        ],
+        "res_map_size": 657
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-280",
+  "official_id": 280,
+  "trace_id": "LUNAR-25.1-C270-280-95126207176198913",
+  "overall_status": "DATA_ERROR",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-280-C1",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-280 (Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antip): 4 PDB (1XS1, 4XJC, 6FM1, 8UN9); 1 UniProt (P50837); 1 RefSeq; 248 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "DATA_ERROR",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Cited NCBI assemblies exceed 10% CheckM contamination (MIMAG medium-quality threshold, Bowers et al. 2017): GCF_027925445.1 (11.71%), GCF_036621415.1 (12.39%), GCF_947241125.1 (10.55%).",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C2",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Bacterial genomes spanning at least 11 phyla encode a family of PurZ-type ligases, usually at the center of a three-gene cassette.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_027925445.1, GCF_036621415.1, GCF_947241125.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C3",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structure models and alignments suggest that the ligase pocket largely fits the Z precursor dGMP, which the cassette\u2019s exonuclease could supply.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1XS1 (4 local PDBs) verified: n_CA=1158, mean CA-CA=3.795 A, Rg=30.814 A, clashes=0. [Key figures in block: pLDDT 96]",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C4",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Gene neighborhoods in the larger of two genome sets show that restriction-modification defense genes are enriched near the ligase gene.",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-A2 (MIMAG, Bowers et al. 2017)",
+      "evidence": "Assertion relies in part on NCBI assemblies flagged by MIMAG/suppression QC (GCF_027925445.1, GCF_036621415.1, GCF_947241125.1); raw re-assembly not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C5",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Alignments and structure models suggest that the membrane protein, a candidate effector, has an inactive dCTP deaminase domain and is exchanged between cassettes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 1XS1 (4 local PDBs) verified: n_CA=1158, mean CA-CA=3.795 A, Rg=30.814 A, clashes=0. [Key figures in block: TM-score 0.74, pLDDT 90]",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C6",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-280: Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_broader_hits=8, max_title_overlap=0.38, best DOI: 10.1128/spectrum.01952-26); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    },
+    {
+      "claim_id": "CC-280-C7",
+      "cc_id": "CC-280",
+      "official_id": 280,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-280: Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-280; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-280-95126207176198913"
+    }
+  ],
+  "pdb_pair": null
+}

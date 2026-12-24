@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-307",
+  "official_id": 307,
+  "trace_id": "LUNAR-25.1-C270-307-212928368585331815",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-307-C1",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-307 (Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile e): 12 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (12 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C2",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Metagenomic reads support an intact Rep\u2013exonuclease\u2013polymerase gene and show that one mobile element carrying it is integrated in an archaeal genome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-307; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C3",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Codon comparisons in three gene pairs indicate that purifying selection maintains each domain of the fusion, including the predicted Rep.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-307; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C4",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein alignments show that the predicted Rep, although divergent, retains both of the tyrosines that would nick DNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-307; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: TM-score.]",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C5",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenome assemblies reveal a candidate target for the Rep, a predicted rolling-circle origin inside the fused gene itself.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-307; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C6",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-307: Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=35, related_lit, best DOI: 10.1128/mmbr.00222-20); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    },
+    {
+      "claim_id": "CC-307-C7",
+      "cc_id": "CC-307",
+      "official_id": 307,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-307: Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-307; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-307-212928368585331815"
+    }
+  ],
+  "pdb_pair": null
+}

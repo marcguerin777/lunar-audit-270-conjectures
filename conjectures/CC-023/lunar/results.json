@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-023",
+  "official_id": 23,
+  "trace_id": "LUNAR-25.1-C270-023-105493803059557446",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-023-C1",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-023 (Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base p): 3 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C2",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Alignments of *Wolbachia*-family arrays to insect rRNA genes show that the loop residues His, Asn, and Ser mostly match the bases C, T, and A, respectively.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-023; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C3",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Across 935 insect genome assemblies, the resulting code located the known C-to-T sites of held-out arrays far better than shuffled controls did.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-023; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C4",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Repeat order may specify an array\u2019s target, because the code predicted C-to-T sites for a minority of long arrays with unknown targets but almost never after their repeats were shuffled.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-023; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C5",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "The code lacks a reliable rule for G, but a repeat may favor this base when the following repeat in the protein has Lys or Arg just after the loop residue.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-023; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C6",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-023: Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=21, related_lit, best DOI: 10.3390/v17070922); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    },
+    {
+      "claim_id": "CC-023-C7",
+      "cc_id": "CC-023",
+      "official_id": 23,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-023: Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-023; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-023-105493803059557446"
+    }
+  ],
+  "pdb_pair": null
+}

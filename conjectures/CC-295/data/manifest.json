@@ -1,0 +1,94 @@
+{
+  "cc_id": "CC-295",
+  "official_id": 295,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/295",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_000143165.1",
+      "GCA_001005265.1",
+      "GCA_004299845.1",
+      "GCA_965115855.1",
+      "GCF_000017685.1",
+      "GCF_000020145.1",
+      "GCF_001953175.1",
+      "GCF_003966975.1",
+      "GCF_009905215.1",
+      "GCF_014672715.2",
+      "GCF_023525255.1",
+      "GCF_039749495.1",
+      "GCF_900184705.1",
+      "GCF_900890705.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "WP_076004057.1"
+    ],
+    "pdb": [
+      "5GAE",
+      "5GAF"
+    ],
+    "pxd": [],
+    "uniprot": [
+      "P0AGA2",
+      "P0AGD7",
+      "P10121"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/5GAE.pdb",
+      "pdb_id": "5GAE",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.33,
+      "sha256": "e21a9110527318510c5162fe00ad7209e2bbf40df6c42b405a40796b98dc51bb",
+      "geometry": {
+        "pdb_id": "5GAE",
+        "format": "pdb",
+        "n_atoms": 94868,
+        "n_ca": 3886,
+        "n_chains": 36,
+        "has_nucleic_acid": true,
+        "rg_A": 82.606,
+        "mean_ca_ca_A": 3.803,
+        "n_ca_pairs": 3852,
+        "bad_ca_bonds": 1,
+        "clashes": 0,
+        "hetatms": [
+          "MG",
+          "ZN"
+        ],
+        "res_map_size": 3886
+      }
+    },
+    {
+      "file": "structures_3d/5GAF.pdb",
+      "pdb_id": "5GAF",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 4.3,
+      "sha256": "d0b0d57a4acc5b841ab9b820dca5db6f5245f5637f29e0e65dd9b8c29e75f4fc",
+      "geometry": {
+        "pdb_id": "5GAF",
+        "format": "pdb",
+        "n_atoms": 95718,
+        "n_ca": 3889,
+        "n_chains": 36,
+        "has_nucleic_acid": true,
+        "rg_A": 82.527,
+        "mean_ca_ca_A": 3.796,
+        "n_ca_pairs": 3855,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "GNP",
+          "MG",
+          "ZN"
+        ],
+        "res_map_size": 3889
+      }
+    }
+  ]
+}

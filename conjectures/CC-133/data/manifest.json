@@ -1,0 +1,108 @@
+{
+  "cc_id": "CC-133",
+  "official_id": 133,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/133",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "ERR14822400",
+      "ERR14822403",
+      "ERR16662437",
+      "ERR16662438",
+      "ERR16714162",
+      "SRR32280806"
+    ],
+    "bioproject": [
+      "PRJEB120985",
+      "PRJEB52999",
+      "PRJEB67502",
+      "PRJNA1515334"
+    ],
+    "refseq": [],
+    "pdb": [
+      "1EMH",
+      "1UI0",
+      "3V6T"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1EMH.pdb",
+      "pdb_id": "1EMH",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.8,
+      "sha256": "085f1a02e96820bc64637ff734ea1a4028f0ad045c0a83084332f7565a45872c",
+      "geometry": {
+        "pdb_id": "1EMH",
+        "format": "pdb",
+        "n_atoms": 2172,
+        "n_ca": 223,
+        "n_chains": 3,
+        "has_nucleic_acid": true,
+        "rg_A": 16.472,
+        "mean_ca_ca_A": 3.815,
+        "n_ca_pairs": 222,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "P2U"
+        ],
+        "res_map_size": 223
+      }
+    },
+    {
+      "file": "structures_3d/1UI0.pdb",
+      "pdb_id": "1UI0",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.5,
+      "sha256": "da02a34283c35355e5b901d273fe15f9264b1be1727dc671707de9a88746b7db",
+      "geometry": {
+        "pdb_id": "1UI0",
+        "format": "pdb",
+        "n_atoms": 1512,
+        "n_ca": 192,
+        "n_chains": 1,
+        "has_nucleic_acid": false,
+        "rg_A": 15.541,
+        "mean_ca_ca_A": 3.81,
+        "n_ca_pairs": 191,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "SF4",
+          "SO4",
+          "URA"
+        ],
+        "res_map_size": 192
+      }
+    },
+    {
+      "file": "structures_3d/3V6T.pdb",
+      "pdb_id": "3V6T",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.85,
+      "sha256": "8596e2e2c6fba55fda8fa26fa7e5b345df5067fa03f7f221608ce999873c71b3",
+      "geometry": {
+        "pdb_id": "3V6T",
+        "format": "pdb",
+        "n_atoms": 8562,
+        "n_ca": 992,
+        "n_chains": 6,
+        "has_nucleic_acid": true,
+        "rg_A": 35.669,
+        "mean_ca_ca_A": 3.805,
+        "n_ca_pairs": 975,
+        "bad_ca_bonds": 2,
+        "clashes": 0,
+        "hetatms": [],
+        "res_map_size": 978
+      }
+    }
+  ]
+}

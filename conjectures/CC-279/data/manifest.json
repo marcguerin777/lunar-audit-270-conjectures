@@ -1,0 +1,54 @@
+{
+  "cc_id": "CC-279",
+  "official_id": 279,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/279",
+  "accessions": {
+    "gca_gcf": [
+      "GCF_000744835.1",
+      "GCF_003569765.1",
+      "GCF_007751035.1",
+      "GCF_937926365.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "WP_072976126.1"
+    ],
+    "pdb": [
+      "5FPH"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/5FPH.pdb",
+      "pdb_id": "5FPH",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.2,
+      "sha256": "9cf8be57c74fed1f1ce4eaaa143322d0d86402e643fa00787f81f366107d603c",
+      "geometry": {
+        "pdb_id": "5FPH",
+        "format": "pdb",
+        "n_atoms": 21834,
+        "n_ca": 2695,
+        "n_chains": 7,
+        "has_nucleic_acid": false,
+        "rg_A": 46.734,
+        "mean_ca_ca_A": 3.805,
+        "n_ca_pairs": 2613,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "GNP",
+          "MG",
+          "MSE",
+          "TRS"
+        ],
+        "res_map_size": 2695
+      }
+    }
+  ]
+}

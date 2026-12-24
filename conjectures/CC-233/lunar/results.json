@@ -1,0 +1,97 @@
+{
+  "cc_id": "CC-233",
+  "official_id": 233,
+  "trace_id": "LUNAR-25.1-C270-233-896243832477160819",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-233-C1",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-233 (Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slo): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C2",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Simultaneous EEG and MRI show that MRI phase tracks the magnetic field predicted from slow waves in ten original sleepers and, with the analysis unchanged, in five additional sleepers.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-233; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C3",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Simultaneous EEG and MRI show a phase shift that partly matches the predicted frontal pattern, peaks at the slow wave\u2019s trough, and has the expected order of magnitude.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-233; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C4",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Sleep EEG and MRI show a model-dependent phase shift: brightness and swapped-EEG controls behave as expected, the frontal model fails six other controls, and the detailed model passes most.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-233; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C5",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Simultaneous EEG and MRI suggest that heartbeat, tissue conductivity, blood oxygenation, and breathing are unlikely causes of the phase shift and that flow, movement, and permittivity remain possible causes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-233; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C6",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Sleep and waking fMRI give mixed evidence both that the phase shift follows each sleeper\u2019s own functional networks and that a related shift appears after waking adults see letters.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-233; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C7",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-233: Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=247, related_lit, best DOI: 10.1016/j.bj.2024.100824); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    },
+    {
+      "claim_id": "CC-233-C8",
+      "cc_id": "CC-233",
+      "official_id": 233,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-233: Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-233; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-233-896243832477160819"
+    }
+  ],
+  "pdb_pair": null
+}

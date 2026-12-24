@@ -1,55 +1,85 @@
 {
   "cc_id": "CC-082",
   "official_id": 82,
-  "trace_id": "582956819061495745",
+  "trace_id": "LUNAR-25.1-C270-082-582956819061495745",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
   "atomic_claims": [
-    {
-      "claim_id": "CC-082-A1",
-      "cc_id": "CC-082",
-      "official_id": 82,
-      "domain": "gene-editors",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "0 standard PDB/UniProt/RefSeq/NCBI_Assembly/SRA/PRIDE accessions on catalog sheet",
-      "kernel_trace_id": "582956819061495745"
-    },
-    {
-      "claim_id": "CC-082-B1",
-      "cc_id": "CC-082",
-      "official_id": 82,
-      "domain": "gene-editors",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation",
-      "kernel_trace_id": "582956819061495745"
-    },
-    {
-      "claim_id": "CC-082-E1",
-      "cc_id": "CC-082",
-      "official_id": 82,
-      "domain": "gene-editors",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "0 exact Europe PMC hits before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of hit is NOT proof of novelty",
-      "kernel_trace_id": "582956819061495745"
-    },
     {
       "claim_id": "CC-082-C1",
       "cc_id": "CC-082",
       "official_id": 82,
-      "domain": "gene-editors",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-082 (Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others ): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "582956819061495745"
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C2",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of dual-repeat arrays with a variable ninth spacer base show an excess of guides whose two ninth bases are complementary.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C3",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of stem-loop arrays extend the excess of complementary ninth bases to a second type of TIGR array.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C4",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Searches of viral and metagenomic DNA show that stem-loop guides best match sites of 17 bp, the length expected if their spacers share one base pair.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C5",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of dual-repeat arrays with a fixed ninth base show a different pattern, a modest tendency for a guide\u2019s two spacers to share one reading frame.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-082; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C6",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-082: Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
+    },
+    {
+      "claim_id": "CC-082-C7",
+      "cc_id": "CC-082",
+      "official_id": 82,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-082: Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-082; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-082-582956819061495745"
     }
   ],
   "pdb_pair": null

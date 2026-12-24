@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-234",
+  "official_id": 234,
+  "trace_id": "LUNAR-25.1-C270-234-75982720672256083",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-234-C1",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-234 (Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage): 3 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C2",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of conserved phage genes contain predicted binding sites for a small minority of the two-armed nucleases, mostly at one spacing between the arms.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-234; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C3",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "With gut-phage genes as training data, a refitted recognition code raises the share of nuclease variants with a predicted site to about 1 in 10.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-234; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C4",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of microviruses, a group unrelated to tailed phages, also contain predicted sites, mainly in the major capsid gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-234; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C5",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In bacterial genomes, the nuclease genes are enriched in gut species, and about a third of those examined lie near mobility genes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-234; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C6",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-234: Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=95, related_lit, best DOI: 10.1111/1751-7915.70416); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    },
+    {
+      "claim_id": "CC-234-C7",
+      "cc_id": "CC-234",
+      "official_id": 234,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-234: Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-234; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-234-75982720672256083"
+    }
+  ],
+  "pdb_pair": null
+}

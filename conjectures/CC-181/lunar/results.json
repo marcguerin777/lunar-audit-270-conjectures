@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-181",
+  "official_id": 181,
+  "trace_id": "LUNAR-25.1-C270-181-918156831120538168",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-181-C1",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-181 (A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targe): 3 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C2",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "A Black Sea metagenome reveals an aerobic bacterium whose nearly complete genome assembly lacks DNA ligase and eight tRNA synthetases.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-181; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C3",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "In the same metagenome, a ciliate encodes copies of the missing ligase and seven of the missing synthetases, each marked by a shared N-terminal tag.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-181; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C4",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA sequencing runs and marker-gene surveys from several seas detect the bacterium far more often where the ciliate or its tag is present.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-181; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C5",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metatranscriptomes from Helgoland plankton tanks and Monterey Bay further show that the ciliate transcribes tagged genes in waters that also contain the bacterium.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-181; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C6",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-181: A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=18, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    },
+    {
+      "claim_id": "CC-181-C7",
+      "cc_id": "CC-181",
+      "official_id": 181,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-181: A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-181; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-181-918156831120538168"
+    }
+  ],
+  "pdb_pair": null
+}

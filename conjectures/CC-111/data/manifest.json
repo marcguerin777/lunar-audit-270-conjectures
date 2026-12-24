@@ -1,0 +1,96 @@
+{
+  "cc_id": "CC-111",
+  "official_id": 111,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/111",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_000978405.1",
+      "GCA_004024745.2",
+      "GCA_023065765.1",
+      "GCA_028533215.1",
+      "GCA_028534125.1",
+      "GCA_030028035.1",
+      "GCA_964059215.1",
+      "GCF_000442215.2",
+      "GCF_030028045.1"
+    ],
+    "sra": [
+      "ERR13148090",
+      "ERR13148169",
+      "ERR13300949",
+      "ERR13300997",
+      "ERR13319172",
+      "ERR13319220",
+      "ERR13898443",
+      "ERR13898444",
+      "ERR13898445",
+      "ERR15457310",
+      "ERR15457493",
+      "ERR15457541",
+      "ERR15457589",
+      "ERR15521002",
+      "ERR15521049",
+      "ERR15521096",
+      "SRR13515416",
+      "SRR14569519",
+      "SRR14572852",
+      "SRR17072457",
+      "SRR2183469",
+      "SRR5663646",
+      "SRR5663647",
+      "SRR5663648",
+      "SRR5663649",
+      "SRR5663650",
+      "SRR8270566"
+    ],
+    "bioproject": [
+      "PRJEB5208",
+      "PRJEB60870",
+      "PRJEB75318",
+      "PRJEB79268",
+      "PRJNA1142151",
+      "PRJNA1149524",
+      "PRJNA293689",
+      "PRJNA388863",
+      "PRJNA389773",
+      "PRJNA399399",
+      "PRJNA607961",
+      "PRJNA694317",
+      "PRJNA767781",
+      "PRJNA892714",
+      "PRJNA892805"
+    ],
+    "refseq": [],
+    "pdb": [
+      "7EO0"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/7EO0.pdb",
+      "pdb_id": "7EO0",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.75,
+      "sha256": "1572ac8c0f63771e28e49f31ddfa6bb24e0c564ca51a8faf7b9a086bf3f34be3",
+      "geometry": {
+        "pdb_id": "7EO0",
+        "format": "pdb",
+        "n_atoms": 6802,
+        "n_ca": 887,
+        "n_chains": 6,
+        "has_nucleic_acid": false,
+        "rg_A": 35.745,
+        "mean_ca_ca_A": 3.818,
+        "n_ca_pairs": 879,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [],
+        "res_map_size": 887
+      }
+    }
+  ]
+}

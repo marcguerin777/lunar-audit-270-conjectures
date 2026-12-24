@@ -1,0 +1,49 @@
+{
+  "cc_id": "CC-076",
+  "official_id": 76,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/76",
+  "accessions": {
+    "gca_gcf": [
+      "GCF_000016645.1",
+      "GCF_039523515.1"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "4GYO"
+    ],
+    "pxd": [],
+    "uniprot": [
+      "A5FI60"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/4GYO.pdb",
+      "pdb_id": "4GYO",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.16,
+      "sha256": "1832950ebf55cb42802afe3216e63290856c7e9427e747246c683dece2e08e69",
+      "geometry": {
+        "pdb_id": "4GYO",
+        "format": "pdb",
+        "n_atoms": 6127,
+        "n_ca": 731,
+        "n_chains": 4,
+        "has_nucleic_acid": false,
+        "rg_A": 32.527,
+        "mean_ca_ca_A": 3.805,
+        "n_ca_pairs": 719,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "CL"
+        ],
+        "res_map_size": 726
+      }
+    }
+  ]
+}

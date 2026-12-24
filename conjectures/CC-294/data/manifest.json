@@ -1,0 +1,56 @@
+{
+  "cc_id": "CC-294",
+  "official_id": 294,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/294",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_900607525.1",
+      "GCF_007210705.1",
+      "GCF_016086655.4"
+    ],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "XP_059082307.1"
+    ],
+    "pdb": [
+      "1PG1"
+    ],
+    "pxd": [
+      "PXD005778",
+      "PXD021156",
+      "PXD072693"
+    ],
+    "uniprot": [
+      "Q9BLZ1"
+    ]
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1PG1.pdb",
+      "pdb_id": "1PG1",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "SOLUTION NMR",
+      "resolution_A": null,
+      "sha256": "168a6060fd3cec0b7a70900176075552e32d947d91abf4166cdd7c56f39a1344",
+      "geometry": {
+        "pdb_id": "1PG1",
+        "format": "pdb",
+        "n_atoms": 5980,
+        "n_ca": 360,
+        "n_chains": 1,
+        "has_nucleic_acid": false,
+        "rg_A": 8.466,
+        "mean_ca_ca_A": 3.831,
+        "n_ca_pairs": 340,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "NH2"
+        ],
+        "res_map_size": 18
+      }
+    }
+  ]
+}

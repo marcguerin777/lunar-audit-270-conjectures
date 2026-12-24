@@ -1,0 +1,71 @@
+{
+  "cc_id": "CC-282",
+  "official_id": 282,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/282",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "1LN0",
+      "8J12"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/1LN0.pdb",
+      "pdb_id": "1LN0",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.0,
+      "sha256": "ca3c4604dfdfff0583dd3fb5ab498f3f5667cdb8b0bb344e29764cd7bea384d9",
+      "geometry": {
+        "pdb_id": "1LN0",
+        "format": "pdb",
+        "n_atoms": 1579,
+        "n_ca": 186,
+        "n_chains": 2,
+        "has_nucleic_acid": false,
+        "rg_A": 18.453,
+        "mean_ca_ca_A": 3.801,
+        "n_ca_pairs": 184,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "SO4"
+        ],
+        "res_map_size": 186
+      }
+    },
+    {
+      "file": "structures_3d/8J12.pdb",
+      "pdb_id": "8J12",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.08,
+      "sha256": "7515ac2fb96475cd96611a10ccd4ce2bb3725075f24212a7d054c2dfe89f07cb",
+      "geometry": {
+        "pdb_id": "8J12",
+        "format": "pdb",
+        "n_atoms": 10695,
+        "n_ca": 809,
+        "n_chains": 5,
+        "has_nucleic_acid": true,
+        "rg_A": 33.995,
+        "mean_ca_ca_A": 3.805,
+        "n_ca_pairs": 803,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MG",
+          "ZN"
+        ],
+        "res_map_size": 809
+      }
+    }
+  ]
+}

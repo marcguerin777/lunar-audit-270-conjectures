@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-316",
+  "official_id": 316,
+  "trace_id": "LUNAR-25.1-C270-316-847686041314947047",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-316-C1",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-316 (A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus*): 2 RefSeq; 1 NCBI GCA/GCF; 29 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 RefSeq; 1 NCBI GCA/GCF; 29 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C2",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "The genome sequence of the *T. tengchongensis* type strain contains a circularly permuted group II ribozyme that does not encode a protein.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C3",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Chimeric RNA-seq reads from one *T. tengchongensis* study link the ribozyme to hundreds of host RNA sites, most of which match its guide loop.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C4",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq reads from three libraries show that nearly all junctions are exact and lie on the sense strand, which argues against ordinary library artifacts.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C5",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq reads from three other bacterial families link related ribozymes that have different guide loops to a few host sites that match those loops.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-316; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C6",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-316: A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: 10.1101/cshperspect.a003616); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    },
+    {
+      "claim_id": "CC-316-C7",
+      "cc_id": "CC-316",
+      "official_id": 316,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-316: A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-316; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-316-847686041314947047"
+    }
+  ],
+  "pdb_pair": null
+}

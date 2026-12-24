@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-111",
+  "official_id": 111,
+  "trace_id": "LUNAR-25.1-C270-111-158013945040407339",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-111-C1",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-111 (Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those): 1 PDB (7EO0); 9 NCBI GCA/GCF; 27 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (7EO0); 9 NCBI GCA/GCF; 27 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C2",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genomic reads reveal the CH1-deleted IgG gene *H1* in all five common hippos examined but not in pygmy hippos.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C3",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq from one common hippo indicates that *H1* is expressed and accounts for about a quarter of IgG transcripts.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C4",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "In structure predictions, most H1 variable domains dock poorly with light chains, but two of the four most completely sequenced domains dock well.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 7EO0 (1 local PDBs) verified: n_CA=887, mean CA-CA=3.818 A, Rg=35.745 A, clashes=0. [Key figures in block: pLDDT 91]",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C5",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome assemblies show that whales and ruminants, both relatives of hippos, retain a CH1-like exon in nearly all detected IgG genes, suggesting separate losses in hippos and camelids.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-111; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C6",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-111: Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    },
+    {
+      "claim_id": "CC-111-C7",
+      "cc_id": "CC-111",
+      "official_id": 111,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-111: Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-111; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-111-158013945040407339"
+    }
+  ],
+  "pdb_pair": null
+}

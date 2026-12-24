@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-300",
+  "official_id": 300,
+  "trace_id": "LUNAR-25.1-C270-300-216269831259217116",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-300-C1",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-300 (The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and gui): 4 NCBI GCA/GCF; 17 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (4 NCBI GCA/GCF; 17 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C2",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies of primates and guinea pig contain piRNA-sized inserts with LINE-1 hallmarks, and some of the inserts match the main egg piRNA clusters.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-300; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C3",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA sequencing reads from mouse lemurs indicate that the tested inserts are true insertions rather than assembly errors, and that many are recent.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-300; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C4",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Small-RNA reads from guinea pig, macaque and human eggs preferentially share their 5\u2032 ends with cluster-matching inserts, suggesting that the templates were mature piRNAs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-300; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C5",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences of the lemur Y chromosome, which eggs lack, also contain inserts that match egg piRNA clusters, arguing that copying is not confined to eggs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-300; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C6",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-300: The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=25, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    },
+    {
+      "claim_id": "CC-300-C7",
+      "cc_id": "CC-300",
+      "official_id": 300,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-300: The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-300; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-300-216269831259217116"
+    }
+  ],
+  "pdb_pair": null
+}

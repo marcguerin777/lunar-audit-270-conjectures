@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-040",
+  "official_id": 40,
+  "trace_id": "LUNAR-25.1-C270-040-397221779387583513",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-040-C1",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-040 (RNA editing of a green-algal endosymbiont\u2019s mRNA may turn many stop-codon-rich transcripts): 1 NCBI GCA/GCF; 47 SRA/ENA runs; 2 PRIDE PXD (PXD014230, PXD045395) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF; 47 SRA/ENA runs; 2 PRIDE PXD (PXD014230, PXD045395)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C2",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In seawater RNA assemblies, transcripts rich in stop codons share the purine/pyrimidine pattern of protein-coding mRNAs yet differ from them at nearly half of aligned positions.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-040; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C3",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Seawater DNA reads for the best-supported pairings carry the stop-rich sequence far more often than the mRNA sequence, as expected if the genes themselves are stop-rich.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-040; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C4",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw RNA reads reveal apparent editing intermediates, in which one part matches the mRNA and the other matches the stop-rich transcript.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-040; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C5",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Protein similarity searches suggest that the mRNAs come from lineages resembling green algae with relic nuclei and encode typical products of nuclear genes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-040; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C6",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-040: RNA editing of a green-algal endosymbiont\u2019s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    },
+    {
+      "claim_id": "CC-040-C7",
+      "cc_id": "CC-040",
+      "official_id": 40,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-040: RNA editing of a green-algal endosymbiont\u2019s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-040; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-040-397221779387583513"
+    }
+  ],
+  "pdb_pair": null
+}

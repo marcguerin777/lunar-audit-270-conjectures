@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-086",
+  "official_id": 86,
+  "trace_id": "LUNAR-25.1-C270-086-978334060838552964",
+  "overall_status": "PRIOR_ART_FOUND",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-086-C1",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-086 (*Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nuc): 2 NCBI GCA/GCF; 13 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 NCBI GCA/GCF; 13 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C2",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Seawater DNA contigs and single long reads show that some *Amoebophrya*-like genes continue in the +1 reading frame after an in-frame UAG or UAA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-086; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG, UAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C3",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In seawater mRNA from genes identified by an in-frame UAG or UAA, most scorable sites retain the +1 shift, often where homologous proteins have alanine.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-086; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG, UAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C4",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Raw seawater DNA reads show that two candidate alanine tRNA genes with enlarged anticodon loops co-occur with the shifting genes across samples.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-086; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG, UAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C5",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Two single-cell genomes and two genome bins of related protists also show +1 shifts after UAG or UAA, but mainly where another stop codon follows.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-086; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG, UAA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C6",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-086: *Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide",
+      "verdict": "PRIOR_ART_FOUND",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Prior description identified before 2026-12-17: patent_disclosure (best DOI: 10.1111/jpy.70160, title: Unveiling the phylogenetic position of the type species of the syndinean genus Amoebophrya and broad).",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    },
+    {
+      "claim_id": "CC-086-C7",
+      "cc_id": "CC-086",
+      "official_id": 86,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-086: *Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-086; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-086-978334060838552964"
+    }
+  ],
+  "pdb_pair": null
+}

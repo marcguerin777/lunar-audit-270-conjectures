@@ -1,0 +1,108 @@
+{
+  "cc_id": "CC-052",
+  "official_id": 52,
+  "trace_id": "LUNAR-25.1-C270-052-119791787598685481",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-052-C1",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-052 (Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac tr): 12 NCBI GCA/GCF; 40 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (12 NCBI GCA/GCF; 40 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C2",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long DNA reads from one sevengill shark show the same haplotype in two forms, with the piggyBac segment either intact or precisely excised.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C3",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA reads from two other sharks and a skate show separate excisions on both haplotypes of each animal, which a single early event cannot explain.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C4",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA reads from white and epaulette sharks show that, unlike the piggyBac segment, other TTAA-flanked elements are almost never found excised.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C5",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies show that the piggyBac segment encodes a candidate enzyme for its own excision, an intact transposase under purifying selection.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C6",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA reads pooled across species show that excision is about five times as frequent in T-cell-rich samples as in T-cell-poor samples.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C7",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq from the sevengill shark shows that the haplotype with the excision produces nearly all mRNA of the remaining CD3 gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-052; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C8",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-052: Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    },
+    {
+      "claim_id": "CC-052-C9",
+      "cc_id": "CC-052",
+      "official_id": 52,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-052: Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-052; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-052-119791787598685481"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-314",
+  "official_id": 314,
+  "trace_id": "LUNAR-25.1-C270-314-526550909488214760",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-314-C1",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-314 (Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-vir): 1 NCBI GCA/GCF; 39 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF; 39 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C2",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome comparisons identify bacterial homologs of two rod-virus capsid proteins, a short one linked to 12-bp spacing and a long one linked to 22-bp spacing along DNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-314; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C3",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Metagenomic reads from a lake sediment and two peat bogs show fragment ends every 12 bp on DNA assigned to WOR-3, the phylum whose order Tepidihabitantales encodes the short capsid protein.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-314; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C4",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Peat metagenomes likewise show fragment ends every 22 bp at one planctomycete locus that encodes the long capsid protein.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-314; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C5",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNase-treated viromes from a fourth site, a wetland soil, are enriched for about ten regions of a WOR-3 chromosome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-314; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C6",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-314: Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-virus capsid proteins",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=49, related_lit, best DOI: 10.7554/elife.65587); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    },
+    {
+      "claim_id": "CC-314-C7",
+      "cc_id": "CC-314",
+      "official_id": 314,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-314: Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-virus capsid proteins",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-314; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-314-526550909488214760"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-067",
+  "official_id": 67,
+  "trace_id": "LUNAR-25.1-C270-067-582040814304909052",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-067-C1",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-067 (Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitocho): 4 NCBI GCA/GCF; 27 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (4 NCBI GCA/GCF; 27 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C2",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenome assemblies reveal two probably fungal mitochondrial genomes whose annotated genes are interrupted by 328 stops after valine but resume two nucleotides later.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-067; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAA, UAG, UGA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C3",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA from independent samples shows the same pattern in a third genome, with 181 annotated stops after valine, and in further mitochondrial fragments.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-067; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C4",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence alignments partly reproduce the two-nucleotide skips without the annotation rule, and protein profiles favor a single valine at these sites.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-067; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C5",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Public RNA-seq data are too sparse to show whether the two nucleotides are skipped by the ribosome or removed by RNA editing.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-067; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C6",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-067: Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=5, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    },
+    {
+      "claim_id": "CC-067-C7",
+      "cc_id": "CC-067",
+      "official_id": 67,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-067: Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-067; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-067-582040814304909052"
+    }
+  ],
+  "pdb_pair": null
+}

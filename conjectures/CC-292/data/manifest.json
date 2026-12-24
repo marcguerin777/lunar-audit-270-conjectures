@@ -1,0 +1,23 @@
+{
+  "cc_id": "CC-292",
+  "official_id": 292,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/292",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [
+      "PRJEB12262"
+    ],
+    "refseq": [
+      "NP_001095841.1"
+    ],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": [
+      "Q8IWF2",
+      "Q9P2K2"
+    ]
+  },
+  "structures_3d": []
+}

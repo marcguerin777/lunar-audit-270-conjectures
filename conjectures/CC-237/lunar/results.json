@@ -1,0 +1,75 @@
+{
+  "cc_id": "CC-237",
+  "official_id": 237,
+  "trace_id": "LUNAR-25.1-C270-237-967036614254888003",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-237-C1",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-237 (Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some): 34 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (34 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    },
+    {
+      "claim_id": "CC-237-C2",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Assemblies of 358 bacterial genomes, nearly all from *Bacteroidales*, contain a 21\u201322-bp periodicity that stays in phase over about a kilobase.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    },
+    {
+      "claim_id": "CC-237-C3",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Polymorphism data pooled from 73 *Bacteroidales* species show a slight excess of alleles that fit the periodicity or its one-turn component.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    },
+    {
+      "claim_id": "CC-237-C4",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Outgroup comparisons in eight species show that newly arisen silent alleles also reach slightly higher frequencies when they improve the fit to the periodicity.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-237; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    },
+    {
+      "claim_id": "CC-237-C5",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-237: Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=9, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    },
+    {
+      "claim_id": "CC-237-C6",
+      "cc_id": "CC-237",
+      "official_id": 237,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-237: Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-237; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-237-967036614254888003"
+    }
+  ],
+  "pdb_pair": null
+}

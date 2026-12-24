@@ -1,55 +1,74 @@
 {
   "cc_id": "CC-031",
   "official_id": 31,
-  "trace_id": "853643071099603935",
+  "trace_id": "LUNAR-25.1-C270-031-853643071099603935",
+  "overall_status": "EXPERIMENTALLY_CONFIRMED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-031-A1",
-      "cc_id": "CC-031",
-      "official_id": 31,
-      "domain": "gene-editors",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=2, UniProt/RefSeq=0, NCBI_GCA=0, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "853643071099603935"
-    },
-    {
-      "claim_id": "CC-031-B1",
-      "cc_id": "CC-031",
-      "official_id": 31,
-      "domain": "gene-editors",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "3D PDB: n=2, mean_CA-CA=3.816A (Engh&Huber 1991), Rg=33.78A, clashes=0",
-      "kernel_trace_id": "853643071099603935"
-    },
-    {
-      "claim_id": "CC-031-E1",
-      "cc_id": "CC-031",
-      "official_id": 31,
-      "domain": "gene-editors",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "EXPERIMENTALLY_CONFIRMED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Experimentally supported finding in Anthropic Catalog I (positive control baseline)",
-      "kernel_trace_id": "853643071099603935"
-    },
     {
       "claim_id": "CC-031-C1",
       "cc_id": "CC-031",
       "official_id": 31,
-      "domain": "gene-editors",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-031 (A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites): 2 PDB (8WT6, 9MTY) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 PDB (8WT6, 9MTY)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
+    },
+    {
+      "claim_id": "CC-031-C2",
+      "cc_id": "CC-031",
+      "official_id": 31,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome sequences link FRIDGE, an undescribed RuvC nuclease family, to repeats with two candidate guides, whose predicted DNA sites are depleted in the same genomes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-031; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
+    },
+    {
+      "claim_id": "CC-031-C3",
+      "cc_id": "CC-031",
+      "official_id": 31,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "New in vitro cleavage assays show that 4 of 24 homologs cut their predicted sites.",
       "verdict": "EXPERIMENTALLY_CONFIRMED",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "Experimentally supported finding declared in Anthropic Catalog I (E4)",
-      "kernel_trace_id": "853643071099603935"
+      "criterion_ref": "Catalog I wet-lab finding",
+      "evidence": "Reported wet-lab experimental assay in Anthropic Catalog I (CC-031, positive control baseline); independent third-party lab replication pending.",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
+    },
+    {
+      "claim_id": "CC-031-C4",
+      "cc_id": "CC-031",
+      "official_id": 31,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Experimental 3D PDB structure(s) cited by CC-031 (8WT6, 9MTY) satisfy stereochemical CA-CA geometry without steric clashes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDBs verified (8WT6, 9MTY): 8WT6 has n_CA=1247, mean CA-CA=3.819 A, Rg=37.616 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
+    },
+    {
+      "claim_id": "CC-031-C5",
+      "cc_id": "CC-031",
+      "official_id": 31,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-031: A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Anthropic Catalog I experimental finding (CC-031); prior-art scan before 2026-12-17 logged (finding).",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
+    },
+    {
+      "claim_id": "CC-031-C6",
+      "cc_id": "CC-031",
+      "official_id": 31,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-031: A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "Experimental validation reported in Anthropic Catalog I for CC-031 (positive control baseline, maturity E4); independent third-party replication still recommended.",
+      "kernel_trace_id": "LUNAR-25.1-C270-031-853643071099603935"
     }
   ],
   "pdb_pair": null

@@ -1,0 +1,29 @@
+{
+  "cc_id": "CC-128",
+  "official_id": 128,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/128",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "ERR16079310",
+      "ERR16079448",
+      "ERR16079582",
+      "ERR16079824"
+    ],
+    "bioproject": [
+      "PRJEB106128",
+      "PRJNA1188274",
+      "PRJNA1285464",
+      "PRJNA481409",
+      "PRJNA593830",
+      "PRJNA607328",
+      "PRJNA694540"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

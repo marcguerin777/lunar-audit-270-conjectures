@@ -1,0 +1,97 @@
+{
+  "cc_id": "CC-109",
+  "official_id": 109,
+  "trace_id": "LUNAR-25.1-C270-109-680341171045035969",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-109-C1",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-109 (Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts): 1 PDB (9GC3); 2 NCBI GCA/GCF; 139 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (9GC3); 2 NCBI GCA/GCF; 139 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C2",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence assemblies from foraminifera reveal a family of zinc-finger genes with predicted +1 frameshift sites at codons for about 30 different tRNAs, mostly one tRNA per gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-109; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C3",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Zinc-finger recognition codes predict that, on average, the foraminiferal proteins favor the gene for their cognate tRNA as a DNA target.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-109; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C4",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Dinoflagellate assemblies reveal a possible parallel in an unrelated family of AP2-like genes, most of which have an upstream open reading frame (uORF) ending in a run of codons for one tRNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-109; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C5",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Ribosome profiling of two dinoflagellates shows that ribosomes occupy the uORFs of AP2-like genes more densely than the main ORFs but accumulate inconsistently on the codon runs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-109; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C6",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Experimental 3D PDB structure(s) cited by CC-109 (9GC3) satisfy stereochemical CA-CA geometry without steric clashes.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDBs verified (9GC3): 9GC3 has n_CA=1673, mean CA-CA=3.846 A, Rg=41.075 A, 0 steric clashes (<2.0 A).",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C7",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-109: Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=4); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    },
+    {
+      "claim_id": "CC-109-C8",
+      "cc_id": "CC-109",
+      "official_id": 109,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-109: Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-109; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-109-680341171045035969"
+    }
+  ],
+  "pdb_pair": null
+}

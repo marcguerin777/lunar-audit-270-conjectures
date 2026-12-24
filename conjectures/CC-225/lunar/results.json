@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-225",
+  "official_id": 225,
+  "trace_id": "LUNAR-25.1-C270-225-2547130031659359",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-225-C1",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-225 (Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays): 14 NCBI GCA/GCF; 10 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (14 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C2",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Flavobacterial genomes contain hundreds of gene arrays marked by a short repeat that clusters downstream of small serine resolvase genes from three clades.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-225; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C3",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence comparisons show that, in the two main resolvase clades, the repeat also resembles half of the site that the enzyme is predicted to cut.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-225; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C4",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome alignments of related marine flavobacteria place the same cassettes beside different neighbors, suggesting that cassettes have moved at the repeat.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-225; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C5",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw DNA reads suggest that any ongoing cassette movement is rare in the four pure cultures examined.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-225; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C6",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-225: Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    },
+    {
+      "claim_id": "CC-225-C7",
+      "cc_id": "CC-225",
+      "official_id": 225,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-225: Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-225; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-225-2547130031659359"
+    }
+  ],
+  "pdb_pair": null
+}

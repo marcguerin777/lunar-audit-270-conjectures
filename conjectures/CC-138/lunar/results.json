@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-138",
+  "official_id": 138,
+  "trace_id": "LUNAR-25.1-C270-138-323536676577531817",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-138-C1",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-138 (A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome): 3 NCBI GCA/GCF; 16 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (3 NCBI GCA/GCF; 16 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C2",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Covariance-model searches show that part of ORFan3 resembles a group I intron in sequence and predicted structure.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-138; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C3",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Mushroom genomic reads do not reveal the DNA copy that ORFan3 would have if it were a conventional intron.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-138; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C4",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Mushroom RNA-seq reads instead show ORFan3 joined to the hypovirus AbV2 at many sites, most of which are predicted targets of reverse splicing.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-138; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C5",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Stranded RNA-seq reveals similar junctions on viral minus strands, mainly for an ORFan3 relative from a spruce-root fungus, indicating that the joined RNAs are copied.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-138; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C6",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-138: A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=203, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    },
+    {
+      "claim_id": "CC-138-C7",
+      "cc_id": "CC-138",
+      "official_id": 138,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-138: A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-138; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-138-323536676577531817"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-264",
+  "official_id": 264,
+  "trace_id": "LUNAR-25.1-C270-264-1024929958490011347",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-264-C1",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-264 (Phages may encode solitary restriction enzymes that target sites missing from their own ge): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C2",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Phage sequences, mostly metagenomic contigs, link each of five solitary nuclease families to the near-total loss of one short DNA site.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-264; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C3",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome comparisons show that when related phages carry different nucleases at the same locus, the missing site tends to change with the nuclease.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-264; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C4",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence variants indicate that new copies of CCGG continue to be purged from phages with the CCGG-family gene, and from relatives that lack both gene and site.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-264; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C5",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome sequences are consistent with two ways to carry the nucleases safely: GATC loss in cultured *Pelagibacter* phages and a predicted CCGG methyltransferase in bacteria.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-264; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C6",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-264: Phages may encode solitary restriction enzymes that target sites missing from their own genomes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=90, related_lit, best DOI: 10.1128/ecosalplus.esp-0014-2022); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    },
+    {
+      "claim_id": "CC-264-C7",
+      "cc_id": "CC-264",
+      "official_id": 264,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-264: Phages may encode solitary restriction enzymes that target sites missing from their own genomes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-264; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-264-1024929958490011347"
+    }
+  ],
+  "pdb_pair": null
+}

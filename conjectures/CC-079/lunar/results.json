@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-079",
+  "official_id": 79,
+  "trace_id": "LUNAR-25.1-C270-079-471736351249460949",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-079-C1",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-079 (Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain ant): 34 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (34 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C2",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "DNA reads from *Cyclothone* reveal a heavy-chain and a light-chain antibody gene whose segments are already joined, apparently in the germline.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-079; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C3",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "In pooled DNA reads from ten *Cyclothone* fish, every antibody V sequence recovered with probes matched one of the two joined genes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-079; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C4",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Pooled DNA reads from the same *Cyclothone* fish did not reveal any unjoined antibody segments, although they contained unjoined T-cell receptor V segments.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-079; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C5",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Coding sequences from three *Cyclothone* species suggest that the joined genes have been maintained by selection, whereas several other genes of the antibody response have decayed.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-079; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C6",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-079: Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    },
+    {
+      "claim_id": "CC-079-C7",
+      "cc_id": "CC-079",
+      "official_id": 79,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-079: Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-079; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-079-471736351249460949"
+    }
+  ],
+  "pdb_pair": null
+}

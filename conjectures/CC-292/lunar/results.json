@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-292",
+  "official_id": 292,
+  "trace_id": "LUNAR-25.1-C270-292-696997066428793054",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-292-C1",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-292 (Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate ): 2 UniProt (Q8IWF2, Q9P2K2); 1 RefSeq resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 UniProt (Q8IWF2, Q9P2K2); 1 RefSeq) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C2",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Published human genetic data link protein-altering variants in either ERFAD or its binding partner ERp90 to lower blood levels of 6-bromotryptophan.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-292; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C3",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Published enzyme assays show that two ERFAD homologs, sponge OroF and bacterial DarH, are brominases, suggesting a reaction that could explain the genetic associations.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-292; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C4",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Bulk RNA-seq of a sea snail shows that transcripts for both ERFAD and ERp90 are strongly enriched in a gland that makes brominated dye precursors.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-292; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C5",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metabolomic data from one mouse study show that bromotryptophan persists without gut microbes, as expected of a host product, but human data are inconclusive.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-292; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C6",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-292: Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=4, related_lit, best DOI: 10.1073/pnas.0900742106); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    },
+    {
+      "claim_id": "CC-292-C7",
+      "cc_id": "CC-292",
+      "official_id": 292,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-292: Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-292; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-292-696997066428793054"
+    }
+  ],
+  "pdb_pair": null
+}

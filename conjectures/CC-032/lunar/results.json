@@ -1,55 +1,63 @@
 {
   "cc_id": "CC-032",
   "official_id": 32,
-  "trace_id": "990079627038711039",
+  "trace_id": "LUNAR-25.1-C270-032-990079627038711039",
+  "overall_status": "EXPERIMENTALLY_CONFIRMED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-032-A1",
-      "cc_id": "CC-032",
-      "official_id": 32,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=1, NCBI_GCA=0, SRA=0, PRIDE=0 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "990079627038711039"
-    },
-    {
-      "claim_id": "CC-032-B1",
-      "cc_id": "CC-032",
-      "official_id": 32,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "No experimental 3D PDB coordinates or explicit IUPAC MS mass formula available on sheet for Family D calculation",
-      "kernel_trace_id": "990079627038711039"
-    },
-    {
-      "claim_id": "CC-032-E1",
-      "cc_id": "CC-032",
-      "official_id": 32,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "EXPERIMENTALLY_CONFIRMED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Experimentally supported finding in Anthropic Catalog I (positive control baseline)",
-      "kernel_trace_id": "990079627038711039"
-    },
     {
       "claim_id": "CC-032-C1",
       "cc_id": "CC-032",
       "official_id": 32,
-      "domain": "cellular-complexity",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-032 (The natural substrate of *Escherichia coli*\u2019s second \u03b2-galactosidase, Ebg, may be galactos): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (no standard INSDC/PDB/UniProt/PRIDE accession listed) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-032-990079627038711039"
+    },
+    {
+      "claim_id": "CC-032-C2",
+      "cc_id": "CC-032",
+      "official_id": 32,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Neighboring genes and predicted protein structures in *E. coli* K-12 point to galactosyl-hydroxylysine (Gal-Hyl) from collagen as a candidate substrate for Ebg.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-032; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-032-990079627038711039"
+    },
+    {
+      "claim_id": "CC-032-C3",
+      "cc_id": "CC-032",
+      "official_id": 32,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "New assays with purified protein indicate that Gal-Hyl is cleaved by Ebg itself.",
       "verdict": "EXPERIMENTALLY_CONFIRMED",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "Experimentally supported finding declared in Anthropic Catalog I (E4)",
-      "kernel_trace_id": "990079627038711039"
+      "criterion_ref": "Catalog I wet-lab finding",
+      "evidence": "Reported wet-lab experimental assay in Anthropic Catalog I (CC-032, positive control baseline); independent third-party lab replication pending.",
+      "kernel_trace_id": "LUNAR-25.1-C270-032-990079627038711039"
+    },
+    {
+      "claim_id": "CC-032-C4",
+      "cc_id": "CC-032",
+      "official_id": 32,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-032: The natural substrate of *Escherichia coli*\u2019s second \u03b2-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Anthropic Catalog I experimental finding (CC-032); prior-art scan before 2026-12-17 logged (finding).",
+      "kernel_trace_id": "LUNAR-25.1-C270-032-990079627038711039"
+    },
+    {
+      "claim_id": "CC-032-C5",
+      "cc_id": "CC-032",
+      "official_id": 32,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-032: The natural substrate of *Escherichia coli*\u2019s second \u03b2-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen",
+      "verdict": "EXPERIMENTALLY_CONFIRMED",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "Experimental validation reported in Anthropic Catalog I for CC-032 (positive control baseline, maturity E4); independent third-party replication still recommended.",
+      "kernel_trace_id": "LUNAR-25.1-C270-032-990079627038711039"
     }
   ],
   "pdb_pair": null

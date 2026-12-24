@@ -1,0 +1,24 @@
+{
+  "cc_id": "CC-281",
+  "official_id": 281,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/281",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [],
+    "bioproject": [],
+    "refseq": [
+      "XP_028697439.1",
+      "XP_073884839.1"
+    ],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": [
+      "I3L4D6",
+      "P13666",
+      "Q7TQ48",
+      "Q86TD4"
+    ]
+  },
+  "structures_3d": []
+}

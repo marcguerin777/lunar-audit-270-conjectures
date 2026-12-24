@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-076",
+  "official_id": 76,
+  "trace_id": "LUNAR-25.1-C270-076-1137757174369132277",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-076-C1",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-076 (Some receptors of soil bacteria may recognize individual peptide residues through pockets ): 1 PDB (4GYO); 1 UniProt (A5FI60); 2 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (4GYO); 1 UniProt (A5FI60); 2 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C2",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Gene pairs from one receptor family show that the peptide\u2019s five core residues covary with receptor pockets, four of which consistently predict their residue better than the nearest relative does.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4GYO (1 local PDBs) verified: n_CA=731, mean CA-CA=3.805 A, Rg=32.527 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C3",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structure predictions for selected receptors of this family usually place the peptide in the pockets that covariation identified.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4GYO (1 local PDBs) verified: n_CA=731, mean CA-CA=3.805 A, Rg=32.527 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C4",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Structure predictions suggest that 16 selected pockets, nearly all from other TPR families, can be combined to favor designated peptides on a minority of the scaffolds tested.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4GYO (1 local PDBs) verified: n_CA=731, mean CA-CA=3.805 A, Rg=32.527 A, clashes=0.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C5",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Solved complexes of other TPR proteins share part of the predicted geometry, but a table of natural pockets identifies the bound residues barely better than chance.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 4GYO (1 local PDBs) verified: n_CA=731, mean CA-CA=3.805 A, Rg=32.527 A, clashes=0. [Key figures in block: pLDDT 96]",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C6",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-076: Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1430, related_lit, best DOI: 10.3390/pharmaceutics18101326); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    },
+    {
+      "claim_id": "CC-076-C7",
+      "cc_id": "CC-076",
+      "official_id": 76,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-076: Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-076; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-076-1137757174369132277"
+    }
+  ],
+  "pdb_pair": null
+}

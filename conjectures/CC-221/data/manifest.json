@@ -1,0 +1,85 @@
+{
+  "cc_id": "CC-221",
+  "official_id": 221,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/221",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_022239325.1",
+      "GCA_943846595.1",
+      "GCA_963925945.1",
+      "GCF_001735715.1"
+    ],
+    "sra": [
+      "ERR11733768",
+      "ERR13319378",
+      "ERR14749951",
+      "ERR2762146",
+      "ERR3589588",
+      "ERR4674071",
+      "ERR4918863",
+      "ERR9769234",
+      "ERR9769263",
+      "SRR13002036",
+      "SRR20299298",
+      "SRR20299299",
+      "SRR20299301",
+      "SRR20299303",
+      "SRR27602035",
+      "SRR32407451"
+    ],
+    "bioproject": [
+      "PRJEB52999",
+      "PRJEB96019",
+      "PRJNA1198199",
+      "PRJNA1211653",
+      "PRJNA1220791",
+      "PRJNA1220805",
+      "PRJNA1227241",
+      "PRJNA1256200",
+      "PRJNA1347440",
+      "PRJNA1435553",
+      "PRJNA529454",
+      "PRJNA751542",
+      "PRJNA816919",
+      "PRJNA855972",
+      "PRJNA946664",
+      "PRJNA998863"
+    ],
+    "refseq": [],
+    "pdb": [
+      "3KTQ"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/3KTQ.pdb",
+      "pdb_id": "3KTQ",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.3,
+      "sha256": "2ca54f18e28f5676813b22f28e9261c5719fe7c6a03142ddaedfa783e51b1f4a",
+      "geometry": {
+        "pdb_id": "3KTQ",
+        "format": "pdb",
+        "n_atoms": 4678,
+        "n_ca": 539,
+        "n_chains": 3,
+        "has_nucleic_acid": true,
+        "rg_A": 25.362,
+        "mean_ca_ca_A": 3.8,
+        "n_ca_pairs": 538,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "DCT",
+          "DOC",
+          "MG"
+        ],
+        "res_map_size": 539
+      }
+    }
+  ]
+}

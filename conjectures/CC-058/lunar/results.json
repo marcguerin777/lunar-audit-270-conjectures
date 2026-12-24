@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-058",
+  "official_id": 58,
+  "trace_id": "LUNAR-25.1-C270-058-98898883176579466",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-058-C1",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-058 (Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons): 14 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (14 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C2",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Groundwater and hot-spring RNA reads from six archaeal Cas12f loci show tracrRNA joined to crRNA exactly where splicing would join them.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-058; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C3",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Metagenomic DNA from the same loci lacks the junction seen in RNA, which argues against a tracrRNA\u2013crRNA fusion in the genome.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-058; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C4",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequences from archaeal genome bins predict part of a bulge-helix-bulge in all seven groups of Cas12f loci examined, but the full fold in only two.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-058; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C5",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome bins show that the identified host species encode tRNA-splicing enzymes but lack a detectable RNase III gene, suggesting another route of guide processing.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-058; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C6",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-058: Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=4, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    },
+    {
+      "claim_id": "CC-058-C7",
+      "cc_id": "CC-058",
+      "official_id": 58,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-058: Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-058; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-058-98898883176579466"
+    }
+  ],
+  "pdb_pair": null
+}

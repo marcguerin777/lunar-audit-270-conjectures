@@ -1,55 +1,74 @@
 {
   "cc_id": "CC-180",
   "official_id": 180,
-  "trace_id": "287043856788551398",
+  "trace_id": "LUNAR-25.1-C270-180-287043856788551398",
+  "overall_status": "PARTIALLY_SUPPORTED",
   "atomic_claims": [
-    {
-      "claim_id": "CC-180-A1",
-      "cc_id": "CC-180",
-      "official_id": 180,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_A_Data_Existence",
-      "claim_statement": "Cited public sequence/structure/proteomics identifiers exist and resolve with intact content",
-      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
-      "criterion_ref": "CRIT-A1/A2",
-      "evidence": "Public DB content downloaded & verified: PDB=0, UniProt/RefSeq=0, NCBI_GCA=0, SRA=0, PRIDE=2 (HTTP 200 + parsed payload; confirms data existence only, not biological truth)",
-      "kernel_trace_id": "287043856788551398"
-    },
-    {
-      "claim_id": "CC-180-B1",
-      "cc_id": "CC-180",
-      "official_id": 180,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_B_D_Molecular_Geometry_Mass",
-      "claim_statement": "Cited 3D experimental PDB geometry and/or IUPAC monoisotopic masses satisfy physical constraints",
-      "verdict": "COMPUTATIONALLY_SUPPORTED",
-      "criterion_ref": "CRIT-D1/D2/D3",
-      "evidence": "IUPAC monoisotopic residue mass <=10 ppm (Cox&Mann 2008) + PubChem Lipinski/Veber pass",
-      "kernel_trace_id": "287043856788551398"
-    },
-    {
-      "claim_id": "CC-180-E1",
-      "cc_id": "CC-180",
-      "official_id": 180,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_E_Prior_Art_Novelty",
-      "claim_statement": "Prior-art status in Europe PMC, patents, and cited reports before 2026-12-17",
-      "verdict": "PARTIALLY_SUPPORTED",
-      "criterion_ref": "CRIT-E1",
-      "evidence": "Related literature returned by Europe PMC (epmc_hits=182, related_lit); requires domain-expert adjudication",
-      "kernel_trace_id": "287043856788551398"
-    },
     {
       "claim_id": "CC-180-C1",
       "cc_id": "CC-180",
       "official_id": 180,
-      "domain": "genetic-codes",
-      "criterion_family": "Family_C_Biological_Mechanism",
-      "claim_statement": "Claimed biological mechanism is experimentally demonstrated",
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-180 (The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacte): 2 PRIDE PXD (PXD009096, PXD019912) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (2 PRIDE PXD (PXD009096, PXD019912)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C2",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Mass spectra from one bog show that the residue at one ACA-encoded position in a repeat protein has the mass of cysteate.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D2 (Cox & Mann 2008, <=10 ppm)",
+      "evidence": "Bare-metal IUPAC monoisotopic mass: Cysteate C3H5NO4S = 150.9938 Da vs claimed 150.994 Da (1 ppm <= 10 ppm); Thr C4H7NO2 = 101.0475 Da (1 ppm). Formula-mass compatibility confirmed; genetic encoding vs post-translational Cys trioxidation requires wet-lab control. [Key figures in block: 150.994 Da, 49.946 Da, ACA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C3",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Genomes from one clade of RAAP-2 bacteria also suggest that ACA encodes an anionic residue and show that the codon is enriched in extracellular protein regions.",
       "verdict": "INSUFFICIENT_EVIDENCE",
-      "criterion_ref": "CRIT-C1",
-      "evidence": "No completed independent wet-lab confirmation recorded (requires experimental protocol)",
-      "kernel_trace_id": "287043856788551398"
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (2 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key figures in block: ACA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C4",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "criterion_family": "D: Physical & Chemical",
+      "claim_text": "Genome comparisons within the family RAAP-2 identify candidate genes for making cysteate and loading it onto tRNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / CRIT-D2 (raw MS/MS reanalysis required)",
+      "evidence": "Cited PRIDE/genome metadata resolved (2 PXD, 0 GCA/GCF), but raw LC-MS/MS spectra (.raw/.mzML) and site-specific codon counts were NOT re-searched locally. [Key figures in block: ACA]",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C5",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-180: The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=182, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
+    },
+    {
+      "claim_id": "CC-180-C6",
+      "cc_id": "CC-180",
+      "official_id": 180,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-180: The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-180; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-180-287043856788551398"
     }
   ],
   "pdb_pair": null

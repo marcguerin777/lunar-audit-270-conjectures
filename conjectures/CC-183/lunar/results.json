@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-183",
+  "official_id": 183,
+  "trace_id": "LUNAR-25.1-C270-183-633116657480614258",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-183-C1",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-183 (CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may): 29 NCBI GCA/GCF; 15 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (29 NCBI GCA/GCF; 15 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C2",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies of *Azospirillum* show a type I-C CAST in place of phage genes, usually with both ends beside partial matches to its guides.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-183; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C3",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genomes and sequencing reads of marine animal symbionts also show type I-F CASTs in place of capsule or defense loci, with guide targets beside only about half of their ends.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-183; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C4",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "A cyanobacterial genome and a metagenome add two type V-K CASTs in place of a DNA-modification locus, each with both ends beside targets of its guides.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-183; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C5",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Long reads of edited *recA*+ *Escherichia coli* show that a TnsA-lacking CAST with off-target activity can join distant sites, as one proposed route to replacement requires.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-183; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C6",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-183: CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Zero exact hits in Europe PMC scan before 2026-12-17 (epmc_exact_hits=0, broader_hits=8); absence of database hits NEVER proves scientific novelty.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    },
+    {
+      "claim_id": "CC-183-C7",
+      "cc_id": "CC-183",
+      "official_id": 183,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-183: CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-183; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-183-633116657480614258"
+    }
+  ],
+  "pdb_pair": null
+}

@@ -1,6 +1,8 @@
 # Anthropic Declared Evidence (CC-033)
 
 - Declared status: finding
+- Domain: gene-editors
+- Campaign: FLSHclust / Genome gazing / Structural comparison (VIA-align)
 - Accessions: {
   "gca_gcf": [
     "GCA_014529365.1",

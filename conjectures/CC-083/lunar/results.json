@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-083",
+  "official_id": 83,
+  "trace_id": "LUNAR-25.1-C270-083-1060617612469561020",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-083-C1",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-083 (A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA): 12 SRA/ENA runs; 2 PRIDE PXD (PXD015964, PXD020664) resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (12 SRA/ENA runs; 2 PRIDE PXD (PXD015964, PXD020664)) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C2",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "RNA-seq reads from chicken feces, mouse feces and pure lactobacillus cultures cross the junction predicted for a circle, whereas fecal DNA reads do not.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-083; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C3",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Public sequence assemblies show that such junctions recur at predicted splice sites in RNA from at least 46 studies.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-083; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C4",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome sequences link the ribozyme to prophages and suggest that, given a choice of splice sites, it would usually make a circle with no stop codon.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-083; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C5",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Ribosome profiling and proteome data do not show that the circle is translated, although its sequence has some features of a protein-coding gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-083; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C6",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-083: A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=8, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    },
+    {
+      "claim_id": "CC-083-C7",
+      "cc_id": "CC-083",
+      "official_id": 83,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-083: A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-083; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-083-1060617612469561020"
+    }
+  ],
+  "pdb_pair": null
+}

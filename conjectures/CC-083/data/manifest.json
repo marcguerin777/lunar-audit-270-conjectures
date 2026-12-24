@@ -1,0 +1,48 @@
+{
+  "cc_id": "CC-083",
+  "official_id": 83,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/83",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "DRR818180",
+      "DRR849357",
+      "DRR849374",
+      "DRR849431",
+      "ERR10674158",
+      "ERR1779293",
+      "SRR24806589",
+      "SRR24806590",
+      "SRR32008185",
+      "SRR32008186",
+      "SRR32008187",
+      "SRR9163110"
+    ],
+    "bioproject": [
+      "PRJDB39016",
+      "PRJDB41612",
+      "PRJEB100772",
+      "PRJEB43173",
+      "PRJEB78860",
+      "PRJEB9443",
+      "PRJNA1081775",
+      "PRJNA1111849",
+      "PRJNA1194609",
+      "PRJNA1240593",
+      "PRJNA1305566",
+      "PRJNA533038",
+      "PRJNA695265",
+      "PRJNA898513",
+      "PRJNA942264"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [
+      "PXD015964",
+      "PXD020664"
+    ],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

@@ -1,0 +1,29 @@
+{
+  "cc_id": "CC-243",
+  "official_id": 243,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/243",
+  "accessions": {
+    "gca_gcf": [
+      "GCF_021654535.1"
+    ],
+    "sra": [
+      "SRR25230097",
+      "SRR25764600"
+    ],
+    "bioproject": [
+      "PRJEB36029",
+      "PRJNA1207805",
+      "PRJNA1224817",
+      "PRJNA301768",
+      "PRJNA625964",
+      "PRJNA675863",
+      "PRJNA800779"
+    ],
+    "refseq": [],
+    "pdb": [],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": []
+}

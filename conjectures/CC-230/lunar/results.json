@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-230",
+  "official_id": 230,
+  "trace_id": "LUNAR-25.1-C270-230-220873851436194117",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-230-C1",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-230 (Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes): 1 NCBI GCA/GCF resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 NCBI GCA/GCF) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C2",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Long DNA reads and assemblies place nearly half of one IS1380 clade\u2019s copies, newer and older alike, within 1 kb downstream of a tRNA gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-230; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C3",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence comparisons of related elements indicate that a tRNA-complementary stretch in the transposon\u2019s tail covaries loosely with the neighboring tRNA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-230; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C4",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Comparisons between branches of the clade link one gain and one loss of complementarity in the tail to corresponding shifts in insertion site.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-230; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C5",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Sequence alignments suggest that the tail forms a conserved RNA structure, and RNA reads indicate that the tail is transcribed in one branch.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-230; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C6",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-230: Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    },
+    {
+      "claim_id": "CC-230-C7",
+      "cc_id": "CC-230",
+      "official_id": 230,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-230: Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-230; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-230-220873851436194117"
+    }
+  ],
+  "pdb_pair": null
+}

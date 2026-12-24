@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-242",
+  "official_id": 242,
+  "trace_id": "LUNAR-25.1-C270-242-1046562783157746877",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-242-C1",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-242 (*Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem wit): no standard INSDC/PDB/UniProt/PRIDE accession listed resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "Catalog sheet lists 0 standard public sequence/structure/proteomics accessions (NCBI/ENA/PDB/UniProt/PRIDE); independent raw-data verification blocked.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C2",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genomes of 10,944 *Patescibacteriota* species together contain thousands of recombinase-free units that end in a shared motif and often lie in tandem arrays.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-242; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C3",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome coordinates show that the arrays often begin a short distance downstream of a tRNA gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-242; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C4",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Comparisons of related genomes show occasional precise gain or loss of units that directly follow a tRNA gene, but little turnover within arrays.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-242; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C5",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Genome coordinates also show that *Patescibacteriota* genes for large serine recombinases, candidate enzymes for moving the units, often face a tRNA end.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-242; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C6",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-242: *Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    },
+    {
+      "claim_id": "CC-242-C7",
+      "cc_id": "CC-242",
+      "official_id": 242,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-242: *Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-242; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-242-1046562783157746877"
+    }
+  ],
+  "pdb_pair": null
+}

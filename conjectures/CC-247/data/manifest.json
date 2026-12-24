@@ -1,0 +1,67 @@
+{
+  "cc_id": "CC-247",
+  "official_id": 247,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/247",
+  "accessions": {
+    "gca_gcf": [],
+    "sra": [
+      "ERR15462212",
+      "ERR15660424",
+      "ERR17367011",
+      "SRR27558939",
+      "SRR29384764",
+      "SRR30117798",
+      "SRR30117799",
+      "SRR30117800",
+      "SRR31799200",
+      "SRR33985132",
+      "SRR35645343",
+      "SRR36204698",
+      "SRR37771149",
+      "SRR38976599",
+      "SRR40194066",
+      "SRR41407543"
+    ],
+    "bioproject": [
+      "PRJEB114346",
+      "PRJNA1293716"
+    ],
+    "refseq": [],
+    "pdb": [
+      "2PYL"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/2PYL.pdb",
+      "pdb_id": "2PYL",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.2,
+      "sha256": "42c4dfb5ef3f4af2d84cf221188f20b1b7ca4be4bdb8dcee60d5ee1a98c4c2f7",
+      "geometry": {
+        "pdb_id": "2PYL",
+        "format": "pdb",
+        "n_atoms": 5165,
+        "n_ca": 573,
+        "n_chains": 3,
+        "has_nucleic_acid": true,
+        "rg_A": 26.448,
+        "mean_ca_ca_A": 3.816,
+        "n_ca_pairs": 570,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "2DA",
+          "EDO",
+          "MG",
+          "TTP"
+        ],
+        "res_map_size": 571
+      }
+    }
+  ]
+}

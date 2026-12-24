@@ -1,0 +1,93 @@
+{
+  "cc_id": "CC-274",
+  "official_id": 274,
+  "consultation_date": "2026-12-24",
+  "official_url": "https://conjectures.claude.com/genome-gazing/274",
+  "accessions": {
+    "gca_gcf": [
+      "GCA_000412225.2",
+      "GCA_000710315.1",
+      "GCA_000968835.1",
+      "GCA_062053292.1",
+      "GCF_000002515.2",
+      "GCF_000026365.1",
+      "GCF_000091025.4",
+      "GCF_000142805.1",
+      "GCF_000146045.2",
+      "GCF_000235365.1",
+      "GCF_001548555.1"
+    ],
+    "sra": [
+      "DRR1020574",
+      "DRR1020575",
+      "DRR1020576",
+      "SRR11191066",
+      "SRR11730474",
+      "SRR11814697",
+      "SRR11814711",
+      "SRR11814787",
+      "SRR11814790",
+      "SRR11814794",
+      "SRR11814797",
+      "SRR11814808",
+      "SRR11814815",
+      "SRR11814846",
+      "SRR11814857",
+      "SRR11814870",
+      "SRR11814930",
+      "SRR11814964",
+      "SRR11840508",
+      "SRR15569066",
+      "SRR17531649",
+      "SRR17531650",
+      "SRR17531651",
+      "SRR18210040",
+      "SRR24758194",
+      "SRR24758197",
+      "SRR24758205",
+      "SRR24758207",
+      "SRR24994263",
+      "SRR28909775",
+      "SRR30186934",
+      "SRR31190754",
+      "SRR31190756",
+      "SRR35336433",
+      "SRR41825694"
+    ],
+    "bioproject": [],
+    "refseq": [],
+    "pdb": [
+      "9B0L"
+    ],
+    "pxd": [],
+    "uniprot": []
+  },
+  "structures_3d": [
+    {
+      "file": "structures_3d/9B0L.pdb",
+      "pdb_id": "9B0L",
+      "provenance": "EXPERIMENTAL (RCSB PDB)",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 2.99,
+      "sha256": "48e6c1b21f7f6fc0127a0c6bea3c15a1814c6df0ab2ee8183e30498ddca92e8c",
+      "geometry": {
+        "pdb_id": "9B0L",
+        "format": "pdb",
+        "n_atoms": 7049,
+        "n_ca": 466,
+        "n_chains": 5,
+        "has_nucleic_acid": true,
+        "rg_A": 26.167,
+        "mean_ca_ca_A": 3.802,
+        "n_ca_pairs": 465,
+        "bad_ca_bonds": 0,
+        "clashes": 0,
+        "hetatms": [
+          "MG",
+          "ZN"
+        ],
+        "res_map_size": 466
+      }
+    }
+  ]
+}

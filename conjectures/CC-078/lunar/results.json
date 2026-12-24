@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-078",
+  "official_id": 78,
+  "trace_id": "LUNAR-25.1-C270-078-74994162628521873",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-078-C1",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-078 (Some giant phages may diversify a protein by copying stored DNA cassettes into its gene): 32 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (32 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C2",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Five complete genomes from one clade of giant phages each store about 110\u2013130 cassettes, nearly all free of stop codons in one reading frame.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-078; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C3",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Short-read assemblies show that the variable region of one large gene usually matches a stored cassette almost exactly, as expected if the cassettes are donors.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-078; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C4",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw metagenomic short reads show that cassettes found in variable regions are mostly stored in the same sample, and that these regions vary within samples more than the arrays do.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-078; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C5",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Nanopore reads from cattle place cassette arrays within phage DNA and beside a second variable region, outside the large gene.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-078; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C6",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-078: Some giant phages may diversify a protein by copying stored DNA cassettes into its gene",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=1, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    },
+    {
+      "claim_id": "CC-078-C7",
+      "cc_id": "CC-078",
+      "official_id": 78,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-078: Some giant phages may diversify a protein by copying stored DNA cassettes into its gene",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-078; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-078-74994162628521873"
+    }
+  ],
+  "pdb_pair": null
+}

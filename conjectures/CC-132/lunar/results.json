@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-132",
+  "official_id": 132,
+  "trace_id": "LUNAR-25.1-C270-132-1063971378903874491",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-132-C1",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-132 (Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leuci): 4 NCBI GCA/GCF; 10 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (4 NCBI GCA/GCF; 10 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C2",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Codon alignments show that the Lake Mendota element and four related lineages use AUA mostly where a relative with almost no AUA codons has leucine.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-132; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C3",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Homologous proteins from diverse bacteria also have leucine far more often than isoleucine where the Mendota element uses AUA.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-132; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C4",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Gene sequences show that the Mendota element encodes a tRNA whose anticodon matches AUA but whose structure has features of leucine tRNAs.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-132; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C5",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Lake Mendota metatranscriptomes show that the element produces mRNAs containing AUA and that its tRNA(UAU) genes are transcribed.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-132; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C6",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-132: Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=77, related_lit, best DOI: 10.1038/s41467-022-33633-x); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    },
+    {
+      "claim_id": "CC-132-C7",
+      "cc_id": "CC-132",
+      "official_id": 132,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-132: Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-132; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-132-1063971378903874491"
+    }
+  ],
+  "pdb_pair": null
+}

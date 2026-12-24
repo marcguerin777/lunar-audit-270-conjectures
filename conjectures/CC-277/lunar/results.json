@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-277",
+  "official_id": 277,
+  "trace_id": "LUNAR-25.1-C270-277-514479486184039680",
+  "overall_status": "PARTIALLY_SUPPORTED",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-277-C1",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-277 (Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segm): 1 PDB (9PQF); 20 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (1 PDB (9PQF); 20 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C2",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Metagenome assemblies, mostly from soil, mud, and peat, contain thousands of small circles that share a motif, including a few with virus-like genes.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-277; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C3",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Read pairs and DNA libraries from peat provide evidence that the assembled circles correspond to circular DNA molecules.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-277; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C4",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "B: Molecular & Structural",
+      "claim_text": "Sequence alignments and structure predictions suggest that many circles encode proteins in a ciliate genetic code, including a split replication protein and a capsid.",
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "criterion_ref": "CRIT-D1 (Engh & Huber 1991)",
+      "evidence": "Experimental RCSB PDB 9PQF (1 local PDBs) verified: n_CA=113, mean CA-CA=3.806 A, Rg=13.483 A, clashes=0. [Key figures in block: pLDDT 69, TAA, TAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C5",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Read counts in 180 public libraries group most of the widespread circles into about 20 sets of several hundred that can recur between sites.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-277; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C6",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-277: Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments",
+      "verdict": "PARTIALLY_SUPPORTED",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Related literature exists before 2026-12-17 (epmc_hits=11, related_lit, best DOI: N/A); novelty of exact claim not established.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    },
+    {
+      "claim_id": "CC-277-C7",
+      "cc_id": "CC-277",
+      "official_id": 277,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-277: Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-277; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-277-514479486184039680"
+    }
+  ],
+  "pdb_pair": null
+}

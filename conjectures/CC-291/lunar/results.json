@@ -1,0 +1,86 @@
+{
+  "cc_id": "CC-291",
+  "official_id": 291,
+  "trace_id": "LUNAR-25.1-C270-291-535437487322728652",
+  "overall_status": "PRIOR_ART_FOUND",
+  "atomic_claims": [
+    {
+      "claim_id": "CC-291-C1",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "A: Identity & Existence",
+      "claim_text": "Public source datasets cited for CC-291 (Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutam): 8 NCBI GCA/GCF; 2 SRA/ENA runs resolve with intact content and meet MIMAG/INSDC quality standards.",
+      "verdict": "CONFIRMED_BY_PUBLIC_DATA",
+      "criterion_ref": "CRIT-A1/CRIT-A2 (Bowers et al. 2017)",
+      "evidence": "All cited public identifiers (8 NCBI GCA/GCF; 2 SRA/ENA runs) resolve with verified content metadata (organism, length/resolution/title) in official public APIs.",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C2",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Alignments of conserved genes show frequent in-frame UAG codons in five gut bacteria and suggest that UAG encodes glutamate in the four that are Clostridia.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-291; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG, UAA, UGA, GAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C3",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Genome assemblies of all five bacteria also lack a detectable RF1 gene (*prfA*), and the genes that normally flank it are joined in three species, which suggests a deletion.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-291; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C4",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "C: Biological Context",
+      "claim_text": "Raw metagenomic reads likewise do not yield a lineage-matched *prfA* for any of the five species, although they firmly support its absence in only two.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-291; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally.",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C5",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "B: Molecular Coherence",
+      "claim_text": "Gene predictions show that three of the four Clostridia also encode a glutamate-type tRNA that could read UAG.",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-B1 / CRIT-C1 (raw reanalysis pending)",
+      "evidence": "Specific claim extracted verbatim from CC-291; public accession metadata checked where listed, but full raw read/genome/metagenome/mgdb re-computation was not executed locally. [Key figures in block: UAG]",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C6",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "E: Novelty & Prior Art",
+      "claim_text": "Prior-art status before 2026-12-17 for the phenomenon claimed in CC-291: Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate",
+      "verdict": "PRIOR_ART_FOUND",
+      "criterion_ref": "CRIT-E1 (Europe PMC / Crossref / patent scan)",
+      "evidence": "Prior description identified before 2026-12-17: self_cited_prior_report (best DOI: N/A, title: ).",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    },
+    {
+      "claim_id": "CC-291-C7",
+      "cc_id": "CC-291",
+      "official_id": 291,
+      "criterion_family": "C: Biological & Experimental",
+      "claim_text": "Wet-lab experimental demonstration of the proposed biological mechanism in CC-291: Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "criterion_ref": "CRIT-C1 / Experimental Maturity E0-E4",
+      "evidence": "No independent wet-lab demonstration exists yet for the biological mechanism proposed in CC-291; computational compatibility never substitutes for experiment.",
+      "kernel_trace_id": "LUNAR-25.1-C270-291-535437487322728652"
+    }
+  ],
+  "pdb_pair": null
+}
